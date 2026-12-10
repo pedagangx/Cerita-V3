@@ -4373,6 +4373,16 @@ senarai_fail:
   - 11_ALAT/pengurus_urus_niaga_perubahan.py
   - 11_ALAT/penyusun_arahan.py
   - 11_ALAT/penyusun_segmen.py
+- id_dokumen: FAIL-11-ALAT-AUDIT-LOKASI-PY
+  laluan_fail: 11_ALAT/audit_lokasi.py
+  kelas_kandungan: ALAT
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/SKEMA_LOKASI_V2.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-11-ALAT-AUTORITI-KELULUSAN-PY
   laluan_fail: 11_ALAT/autoriti_kelulusan.py
   kelas_kandungan: MODUL_V16
