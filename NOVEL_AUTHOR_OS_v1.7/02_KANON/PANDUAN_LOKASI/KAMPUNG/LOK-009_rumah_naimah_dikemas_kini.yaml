@@ -123,31 +123,8 @@ lokasi:
       - baldi
       - gayung
   prop:
-    ada:
-    - nama: katil queen
-      simpan: B1
-      guna: tapak, spring
-      ruang: B1
-    - nama: meja belajar Salina
-      simpan: B2
-      guna: penanda kanak
-      ruang: B2
-    - nama: peti sejuk
-      simpan: dapur
-      guna: rutin
-      ruang: D1
-    - nama: rak buku
-      simpan: B2
-      guna: penutup kecil
-      ruang: B2
-    - nama: periuk
-      simpan: dapur
-      guna: masakan harian
-      ruang: D1
-    boleh_ditambah:
-    - tikar
-    - kain batik
-    - tuala
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: katil
@@ -169,25 +146,6 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
-  gasting_alias:
-  - 'Tahap risiko: SEDERHANA'
-  - 'Faktor risiko: rumah jiran berdekatan'
-  - 'Faktor risiko: bunyi papan'
-  - 'Naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi'
-  - 'Nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina
-    mungkin sedar'
-  - 'Dapur Naimah: Masakan sederhana kampung - asam pedas, gulai, ikan kering - mudah tetapi sedap'
-  - 'Kuih: Salina bawa kuih balik sekolah - kuih muih kampung, rasa budak'
-  - 'Kopi O: Rutin pagi Naimah - kopi kampung, manis pekat'
-  - 'Selepas intim: Rasa peluh, rasa kain basah - rasa terlarang di rumah kakak'
-  - 'Katil queen: Spring bunyi — penanda aktiviti (bila Salim tiada)'
-  - 'TV: Bunyi — penanda kehadiran, penanda risiko (Salim dengar?)'
-  - 'Meja Salina: Buku, kertas — penanda budak, penanda kehadiran Salina'
-  - 'Pintu bilik Salina: Pintu nipis — bunyi buka tutup, penanda risiko (Salina sedar?)'
-  - 'Salim balik: Suami — BREK, risiko tertinggi bila suami ada'
-  - 'Salina sedar: Anak tiri 14 — boleh dengar, boleh nampak'
-  - 'Jiran rapat: Dinding nipis — bunyi tembus'
-  - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'
   ciri_sensori:
     visual:
     - Dinding papan, cat pudar — peneroka asal
@@ -274,27 +232,6 @@ lokasi:
     nota_kerja_london_belum_bermula: Kosong
     nota_kerja_selepas_london_bersyarat: Kosong
     nota: Tiada penghuni tetap
-  risiko_intim:
-    tahap: SEDERHANA
-    faktor:
-    - rumah jiran berdekatan
-    - bunyi papan
-  fungsi_naratif:
-    per_watak:
-      naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
-      nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina
-        mungkin sedar
-  nota_penulisan:
-  - 'Katil queen: Spring bunyi — penanda aktiviti (bila Salim tiada)'
-  - 'TV: Bunyi — penanda kehadiran, penanda risiko (Salim dengar?)'
-  - 'Meja Salina: Buku, kertas — penanda budak, penanda kehadiran Salina'
-  - 'Pintu bilik Salina: Pintu nipis — bunyi buka tutup, penanda risiko (Salina sedar?)'
-  - 'Salim balik: Suami — BREK, risiko tertinggi bila suami ada'
-  - 'Salina sedar: Anak tiri 14 — boleh dengar, boleh nampak'
-  - 'Jiran rapat: Dinding nipis — bunyi tembus'
-  - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'
-  - Rumah ada 4 bilik untuk 3 penghuni; B3 dan B4 kosong
-  lapuk: false
   garis_pandang:
     nampak:
     - halaman depan dari lorong
@@ -302,3 +239,14 @@ lokasi:
     tidak_nampak:
     - dalam rumah dari lorong
     - bilik B2 dari jalan
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor: []
+  fungsi_naratif:
+    jalan_cerita:
+      per_watak:
+        naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
+        nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina
+          mungkin sedar
+    tema: null
+    per_watak: {}

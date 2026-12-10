@@ -48,18 +48,8 @@ lokasi:
       - tandas
       - cermin dinding
   prop:
-    ada:
-    - nama: meja
-      simpan: B1
-      guna: ruang kerja
-      ruang: B1
-    - nama: rak
-      simpan: B1
-      guna: simpanan
-      ruang: B1
-    boleh_ditambah:
-    - bantal
-    - tuala
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: katil bujang
@@ -76,26 +66,6 @@ lokasi:
     - bantal
     - tuala
     risiko_utama: Bangunan sama LOK-013; jiran; koridor awam
-  gasting_alias:
-  - 'Tahap risiko: TINGGI'
-  - 'Faktor risiko: Bangunan sama LOK-013'
-  - 'Faktor risiko: jiran'
-  - 'Faktor risiko: koridor awam'
-  - 'Marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat'
-  - 'Claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin
-    datang'
-  - 'Nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar; bau parfum
-    mahal di bantal'
-  - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
-  - 'Selepas intim: Rasa parfum mahal di bibir - bau melekat, rasa jenama'
-  - 'Daerah Pasaran (dari tingkap): Kopi "tarikh", kuih, roti segar - bau dan rasa bandar'
-  - 'Minuman Claris: Latte, teh gelembung - minuman elit kampus'
-  - 'Cermin besar: Penanda kesombongan - Claris lihat diri, penilaian status, penanda keintiman'
-  - 'Almari jenama: Penanda status - baju mahal, kasut, beg - penanda elit kampus'
-  - 'Telefon: Marcus di sebelah talian - alat saksi, alat kawalan, alat risiko'
-  - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
-  - 'Parfum: Bau mahal yang melekat - penanda kehadiran Claris, penanda keintiman (bau di bantal)'
-  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
   ciri_sensori:
     visual:
     - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak
@@ -148,26 +118,14 @@ lokasi:
     - bilik lain
   risiko_intim:
     tahap: TINGGI
-    faktor:
-    - Bangunan sama LOK-013
-    - jiran
-    - koridor awam
+    faktor: []
   fungsi_naratif:
-    per_watak:
-      marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
-      claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin
-        datang
-      nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar; bau parfum
-        mahal di bantal
-  nota_penulisan:
-  - 'Daerah Pasaran (dari tingkap): Kopi "tarikh", kuih, roti segar - bau dan rasa bandar'
-  - 'Minuman Claris: Latte, teh gelembung - minuman elit kampus'
-  - 'Cermin besar: Penanda kesombongan - Claris lihat diri, penilaian status, penanda keintiman'
-  - 'Almari jenama: Penanda status - baju mahal, kasut, beg - penanda elit kampus'
-  - 'Telefon: Marcus di sebelah talian - alat saksi, alat kawalan, alat risiko'
-  - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
-  - 'Parfum: Bau mahal yang melekat - penanda kehadiran Claris, penanda keintiman (bau di bantal)'
-  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
-  - GDSA ada 769 bilik; ini bilik Claris. Bilik Roslina ialah LOK-013 di tingkat lain — jangan campur adegan antara
-    dua bilik.
-  lapuk: false
+    jalan_cerita:
+      per_watak:
+        marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
+        claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin
+          datang
+        nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar; bau
+          parfum mahal di bantal
+    tema: null
+    per_watak: {}

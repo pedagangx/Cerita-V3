@@ -40,23 +40,8 @@ lokasi:
       perabot:
       - pagar rendah
   prop:
-    ada:
-    - nama: pokok rambutan
-      simpan: RB
-      guna: naung dan tutup pandangan
-      ruang: RB
-    - nama: tali baju
-      simpan: HB
-      guna: kain kering
-      ruang: HB
-    - nama: pagar kayu
-      simpan: PG
-      guna: sempadan
-      ruang: PG
-    boleh_ditambah:
-    - tikar
-    - kain
-    - tuala
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: bawah pokok rambutan
@@ -74,30 +59,6 @@ lokasi:
     - kain
     - tuala
     risiko_utama: Luar terbuka; pagar rendah tidak menghalang pandangan; jiran boleh lalu; tanah lembap
-  gasting_alias:
-  - 'Tahap risiko: SEDERHANA'
-  - 'Faktor risiko: Luar terbuka'
-  - 'Faktor risiko: pagar rendah tidak menghalang pandangan'
-  - 'Faktor risiko: jiran boleh lalu'
-  - 'Faktor risiko: tanah lembap'
-  - 'Halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
-    kelembaman; kini tempat transgresi'
-  - 'Nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan terlarang
-    luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa'
-  - 'Naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku di bawah rambutan
-    malam'
-  - 'Air paip dari dapur: Besi, sedikit tanah — air kampung'
-  - 'Kuih kampung (jika bawa keluar): Kuih talam, kuih lapis — santan dan gula'
-  - Dapur luar digunakan sejak awal — tradisi kampung, memasak dengan tungku kayu
-  - 'Dapur luar tungku kayu: Tradisi kampung — asap, periuk besi, api kayu — bau dan bunyi unik'
-  - 'Rambutan masak: Manis, sedikit masam, airnya sejuk — buah musim'
-  - 'Peluh: Masin, hangat — rasa keintiman luar'
-  - 'Pokok rambutan: Saksi bisu — dahan rendah, buah gugur, akar besar — penanda tempat, penanda musim'
-  - 'Pagar kayu: Saksi sempadan — rendah, lapuk — penanda risiko (jiran nampak)'
-  - 'Daun kering: Saksi lantai — derai bila bergerak — penanda bunyi, penanda risiko (bunyi langkah)'
-  - 'Tali sidai: Saksi rutin — kain basah menggantung — penanda halaman, penanda kehadiran Halimah'
-  - 'Bulan/bintang: Saksi langit — cahaya temaram — penanda waktu, penanda keterbukaan'
-  - 'Terbuka: Tiada dinding, tiada bumbung — sesiapa boleh nampak dari jiran, dari lorong'
   ciri_sensori:
     visual:
     - Pokok rambutan tua — dahan rendah, rimbun, buah merah bergantung (musim)
@@ -167,28 +128,15 @@ lokasi:
     - belakang pokok dari pintu dapur
   risiko_intim:
     tahap: SEDERHANA
-    faktor:
-    - Luar terbuka
-    - pagar rendah tidak menghalang pandangan
-    - jiran boleh lalu
-    - tanah lembap
+    faktor: []
   fungsi_naratif:
-    per_watak:
-      halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
-        kelembaman; kini tempat transgresi
-      nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan terlarang
-        luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
-      naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku di bawah rambutan
-        malam
-  nota_penulisan:
-  - 'Rambutan masak: Manis, sedikit masam, airnya sejuk — buah musim'
-  - 'Peluh: Masin, hangat — rasa keintiman luar'
-  - 'Pokok rambutan: Saksi bisu — dahan rendah, buah gugur, akar besar — penanda tempat, penanda musim'
-  - 'Pagar kayu: Saksi sempadan — rendah, lapuk — penanda risiko (jiran nampak)'
-  - 'Daun kering: Saksi lantai — derai bila bergerak — penanda bunyi, penanda risiko (bunyi langkah)'
-  - 'Tali sidai: Saksi rutin — kain basah menggantung — penanda halaman, penanda kehadiran Halimah'
-  - 'Bulan/bintang: Saksi langit — cahaya temaram — penanda waktu, penanda keterbukaan'
-  - 'Terbuka: Tiada dinding, tiada bumbung — sesiapa boleh nampak dari jiran, dari lorong'
-  - Ini halaman belakang rumah Halimah (LOK-006), bukan rumah berasingan — lot R132 dikongsi
-  lapuk: false
-  induk_lokasi: LOK-006
+    jalan_cerita:
+      per_watak:
+        halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia
+          cari kelembaman; kini tempat transgresi
+        nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan terlarang
+          luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
+        naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku di bawah
+          rambutan malam
+    tema: null
+    per_watak: {}

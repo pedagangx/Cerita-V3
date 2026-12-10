@@ -1,7 +1,7 @@
 id_skema: SKEMA-LOKASI-2
 versi: 2.0.0
 menggantikan: SKEMA-LOKASI-1 (blok gasting longgar)
-sebab: Medan seragam, padat, boleh dibaca mesin; gasting dipecah kepada medan berstruktur.
+sebab: Medan seragam, padat, boleh dibaca mesin. gasting_alias, had_akses dan lapuk dibuang (DISEMBER-LOK-001 §5a); gasting dipecah kepada medan berstruktur.
 aplikasi: Semua fail dalam 02_KANON/PANDUAN_LOKASI/
 
 peraturan_saiz:
@@ -47,7 +47,6 @@ medan_lokasi:
       tingkap: "arah atau null"
       pintu: "arah atau null"
       perabot: []
-    had_akses: "nota ringkas apa yang boleh dilihat dari luar"
 
   prop:
     ada: "[] objek sedia ada"
@@ -102,4 +101,3 @@ medan_lokasi:
 
   nota_penulisan: "[] lakukan, jangan, inspirasi"
 
-  lapuk: false

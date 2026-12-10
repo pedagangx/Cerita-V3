@@ -897,6 +897,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-PEMETAAN-LOKASI-YAML
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/PEMETAAN_LOKASI.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-PULAU-PINANG-LOK-026-HOTEL-MURAH-GEORGETOWN-PULAU-PINANG-YAML
   laluan_fail: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   kelas_kandungan: KANON
@@ -1381,6 +1390,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-AUDIT-DISEMBER-LOK-001-MD
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/AUDIT_DISEMBER-LOK-001.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-GABUNG-2026-12-10-LOK-022-PASAR-PAGI-FELDA-JITRA-YAML
   laluan_fail: 02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/LOK-022_pasar_pagi_felda_jitra.yaml

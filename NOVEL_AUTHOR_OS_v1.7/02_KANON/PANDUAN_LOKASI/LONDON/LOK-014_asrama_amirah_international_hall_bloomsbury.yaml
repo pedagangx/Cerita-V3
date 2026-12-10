@@ -64,18 +64,8 @@ lokasi:
       - meja makan
     jumlah_bilik: 1
   prop:
-    ada:
-    - nama: meja belajar
-      simpan: B1
-      guna: kerja
-      ruang: B1
-    - nama: komputer riba
-      simpan: B1
-      guna: komunikasi
-      ruang: B1
-    boleh_ditambah:
-    - bantal
-    - tuala
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: katil bujang
@@ -92,23 +82,6 @@ lokasi:
     - bantal
     - tuala
     risiko_utama: 850 pelajar; koridor sibuk; dinding nipis
-  gasting_alias:
-  - 'Tahap risiko: TINGGI'
-  - 'Faktor risiko: 850 pelajar'
-  - 'Faktor risiko: koridor sibuk'
-  - 'Faktor risiko: dinding nipis'
-  - 'Nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato'' di ruang
-    biasa'
-  - 'Kopi/teh: Mesin disediakan - rasa sarapan cepat sebelum kelas'
-  - 'Selepas intim: Rasa peluh muda, syampu bandar - rasa asrama, bukan mewah'
-  - 'Dewan makan: Makanan British - daging panggang, pai gembala, puding roti - rasa asrama'
-  - 'Pantri kongsi: Maggi, nasi goreng (masak sendiri), makanan pelajar antarabangsa - rasa pelajar'
-  - 'Kad kunci: Penanda akses - siapa masuk, bilik mana, bila - dicatat'
-  - 'Makan dewan: Tempat makan bersama - siapa duduk dengan siapa, siapa tiada'
-  - 'Halaman: Tempat sosial - siapa baca, siapa bercakap, siapa berdua'
-  - 'Cucibasin cermin: Tempat Amirah bersiap - dua wajah (bandar vs kampung Melayu)'
-  - 'Telefon: Bapanya Dato'' Razali di KL - alat saksi, alat kawalan, alat risiko'
-  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
   ciri_sensori:
     visual:
     - 'Bloomsbury: Daerah sastera dan akademik - seni bina Georgian, taman dataran, pintu batu'
@@ -168,21 +141,11 @@ lokasi:
     - bilik lain
   risiko_intim:
     tahap: TINGGI
-    faktor:
-    - 850 pelajar
-    - koridor sibuk
-    - dinding nipis
+    faktor: []
   fungsi_naratif:
-    per_watak:
-      nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato' di ruang
-        biasa
-  nota_penulisan:
-  - 'Dewan makan: Makanan British - daging panggang, pai gembala, puding roti - rasa asrama'
-  - 'Pantri kongsi: Maggi, nasi goreng (masak sendiri), makanan pelajar antarabangsa - rasa pelajar'
-  - 'Kad kunci: Penanda akses - siapa masuk, bilik mana, bila - dicatat'
-  - 'Makan dewan: Tempat makan bersama - siapa duduk dengan siapa, siapa tiada'
-  - 'Halaman: Tempat sosial - siapa baca, siapa bercakap, siapa berdua'
-  - 'Cucibasin cermin: Tempat Amirah bersiap - dua wajah (bandar vs kampung Melayu)'
-  - 'Telefon: Bapanya Dato'' Razali di KL - alat saksi, alat kawalan, alat risiko'
-  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
-  lapuk: false
+    jalan_cerita:
+      per_watak:
+        nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato' di
+          ruang biasa
+    tema: null
+    per_watak: {}

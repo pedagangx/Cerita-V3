@@ -124,31 +124,8 @@ lokasi:
       - baldi
       - gayung
   prop:
-    ada:
-    - nama: TV kecil
-      simpan: ruang tamu
-      guna: bunyi latar, penanda ada orang
-      ruang: RT
-    - nama: katil queen
-      simpan: B1
-      guna: tapak, spring bunyi
-      ruang: B1
-    - nama: peti sejuk kecil
-      simpan: dapur
-      guna: rutin
-      ruang: D1
-    - nama: kain kering
-      simpan: halaman belakang
-      guna: penutup pandangan
-      ruang: LUAR
-    - nama: dinding zink bilik air
-      simpan: bilik air
-      guna: sejuk, bunyi
-      ruang: BA1
-    boleh_ditambah:
-    - tikar
-    - tuala
-    - bantal tambahan
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: katil queen
@@ -170,17 +147,6 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
-  gasting_alias:
-  - 'Tahap risiko: SEDERHANA'
-  - 'Faktor risiko: rumah jiran berdekatan'
-  - 'Faktor risiko: bunyi papan'
-  - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
-  - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
-  - 'TV kecil: Bunyi — penanda Wahida ada, penanda Wahida jaga'
-  - 'Halimah di R132 seberang jurang belakang: Ibu — mungkin datang, mungkin sedar'
-  - 'Jarak R132: jurang 30 m; keboleh-dengaran bergantung pada bunyi dan keadaan'
-  - 'Mengandung: Wahida subur — risiko kehamilan'
-  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
   ciri_sensori:
     visual:
     - Dinding papan, cat pudar — peneroka asal
@@ -257,22 +223,6 @@ lokasi:
     fasa_1_1996: Kosong
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-  risiko_intim:
-    tahap: SEDERHANA
-    faktor:
-    - rumah jiran berdekatan
-    - bunyi papan
-  nota_penulisan:
-  - 'TV kecil: Bunyi — penanda Wahida ada, penanda Wahida jaga'
-  - 'Halimah di R132 seberang jurang belakang: Ibu — mungkin datang, mungkin sedar'
-  - 'Jarak R132: jurang 30 m; keboleh-dengaran bergantung pada bunyi dan keadaan'
-  - 'Mengandung: Wahida subur — risiko kehamilan'
-  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
-  - Najmuddin suami Wahida — bukan pasangan bersyarat lagi; dosier WATAK-024 mengesahkannya
-  - 'Wahida subur — peraturan seks: pancut luar'
-  lapuk: false
-  status_pasangan_dalam_pemetaan: 'Najmuddin — berkahwin dengan Wahida selepas tangkapan khalwat palsu oleh bapa
-    Wahida; tiada cinta. Sumber: WATAK-007 dan WATAK-024 (kedua-dua DILULUSKAN_DAN_DIKUNCI).'
   garis_pandang:
     nampak:
     - pintu hadapan dari lorong
@@ -281,11 +231,17 @@ lokasi:
     - dalam rumah dari lorong
     - bilik tengah tanpa tingkap
     - dapur dari jalan
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor: []
   fungsi_naratif:
-    jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat palsu;
-      isteri muda menunggu suami yang jarang ada
-    tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
-    per_watak:
-      wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
-      najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
-      nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+    jalan_cerita:
+      jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat palsu;
+        isteri muda menunggu suami yang jarang ada
+      tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
+      per_watak:
+        wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
+        najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
+        nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+    tema: null
+    per_watak: {}

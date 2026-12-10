@@ -110,27 +110,8 @@ lokasi:
       - baldi
       - gayung
   prop:
-    ada:
-    - nama: mesin jahit
-      simpan: JD
-      guna: bunyi dan kerja
-      ruang: JD
-    - nama: langsir kain
-      simpan: RT
-      guna: privasi berlapis
-      ruang: RT
-    - nama: cermin penuh badan
-      simpan: JD
-      guna: pandang diri
-      ruang: JD
-    - nama: manekin
-      simpan: JD
-      guna: bentuk badan
-      ruang: JD
-    boleh_ditambah:
-    - kain batik
-    - bantal
-    - selimut
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: katil queen
@@ -153,13 +134,6 @@ lokasi:
     - bantal
     - selimut
     risiko_utama: Kedai jahitan di depan — pelanggan boleh datang; langsir berlapis tetapi nipis; jalan utama
-  gasting_alias:
-  - 'Tahap risiko: SEDERHANA'
-  - 'Faktor risiko: Kedai jahitan di depan — pelanggan boleh datang'
-  - 'Faktor risiko: langsir berlapis tetapi nipis'
-  - 'Faktor risiko: jalan utama'
-  - 'Fungsi jalan cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang
-    jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar'
   ciri_sensori:
     visual:
     - cahaya neon putih ruang jahitan (siang + malam)
@@ -205,11 +179,10 @@ lokasi:
     - bilik atas dari RT
   risiko_intim:
     tahap: SEDERHANA
-    faktor:
-    - Kedai jahitan di depan — pelanggan boleh datang
-    - langsir berlapis tetapi nipis
-    - jalan utama
+    faktor: []
   fungsi_naratif:
-    jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang jahitan
-      malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar
-  lapuk: false
+    jalan_cerita:
+      jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang jahitan
+        malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar
+    tema: null
+    per_watak: {}

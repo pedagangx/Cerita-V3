@@ -135,31 +135,8 @@ lokasi:
       - baldi
       - gayung
   prop:
-    ada:
-    - nama: katil queen
-      simpan: B1
-      guna: tapak, spring
-      ruang: B1
-    - nama: kipas siling
-      simpan: B1
-      guna: sejuk dan bunyi
-      ruang: B1
-    - nama: periuk dan kuali
-      simpan: dapur
-      guna: rutin
-      ruang: D1
-    - nama: kain kering
-      simpan: halaman
-      guna: penutup pandangan
-      ruang: LUAR
-    - nama: almari dua pintu
-      simpan: B1
-      guna: simpanan pakaian
-      ruang: B1
-    boleh_ditambah:
-    - tikar mengkuang
-    - tuala
-    - selimut lipat
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: katil queen
@@ -181,25 +158,6 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
-  gasting_alias:
-  - 'Tahap risiko: SEDERHANA'
-  - 'Faktor risiko: rumah jiran berdekatan'
-  - 'Faktor risiko: bunyi papan'
-  - 'Halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
-    sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang'
-  - 'Nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi'
-  - 'Dapur Halimah: Asam pedas, kari, ikan kering - mudah kampung, masakan ibu'
-  - 'Kopi O: Rutin pagi Halimah - kopi kampung, manis pekat, sebelum solat subuh'
-  - 'Kuih muih: Halimah buat kuih sesekali - kuih talam, kuih koci - rasa kampung'
-  - 'Selepas intim: Rasa peluh ibu, rasa kain basah - rasa terlarang, rasa pecah tabu tertinggi'
-  - 'Gambar keluarga lama: Tiada gambar Megat+Faridah — penanda pecah keluarga'
-  - 'Katil bilik Nazri (asal): Tilam bujang — bilik Nazri semasa kecil, kini kosong — penanda kehilangan'
-  - 'Kasut Megat di pintu: Bau peluh, penanda kehadiran — bila kasut tiada, Megat sering tiada; hadir apabila pulang'
-  - 'Halimah di rumah: Ibu kandung — BREK tertinggi, sentuhan = pecah tabu'
-  - 'Jiran rapat: Dinding papan nipis — bunyi tembus, garis pandang bergantung pada kedudukan'
-  - 'Mengandung: Halimah subur — risiko kehamilan'
-  - 'Cara mengurangkan risiko: Waktu malam (semua tidur); bilik berkunci; tetapi dinding nipis'
-  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 5 bilik
   ciri_sensori:
     visual:
     - Dinding papan kayu gelap, kusam — peneroka asal, cat pudar
@@ -294,27 +252,6 @@ lokasi:
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: Nazri jika menetap; belum diputuskan
     nota: Cadangan hanya untuk Bahagian 2
-  risiko_intim:
-    tahap: SEDERHANA
-    faktor:
-    - rumah jiran berdekatan
-    - bunyi papan
-  fungsi_naratif:
-    per_watak:
-      halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
-        sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
-      nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
-  nota_penulisan:
-  - 'Gambar keluarga lama: Tiada gambar Megat+Faridah — penanda pecah keluarga'
-  - 'Katil bilik Nazri (asal): Tilam bujang — bilik Nazri semasa kecil, kini kosong — penanda kehilangan'
-  - 'Kasut Megat di pintu: Bau peluh, penanda kehadiran — bila kasut tiada, Megat sering tiada; hadir apabila pulang'
-  - 'Halimah di rumah: Ibu kandung — BREK tertinggi, sentuhan = pecah tabu'
-  - 'Jiran rapat: Dinding papan nipis — bunyi tembus, garis pandang bergantung pada kedudukan'
-  - 'Mengandung: Halimah subur — risiko kehamilan'
-  - 'Cara mengurangkan risiko: Waktu malam (semua tidur); bilik berkunci; tetapi dinding nipis'
-  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 5 bilik
-  - Faridah bukan dilarang masuk — Halimah hanya keberatan; kehadirannya menjadi ketegangan, bukan penghalang
-  lapuk: false
   garis_pandang:
     nampak:
     - halaman depan dan kasut di pintu dari lorong
@@ -324,3 +261,14 @@ lokasi:
     - dalam rumah dari lorong
     - bilik B5 tanpa tingkap
     - dapur dari jalan
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor: []
+  fungsi_naratif:
+    jalan_cerita:
+      per_watak:
+        halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
+          sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
+        nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
+    tema: null
+    per_watak: {}

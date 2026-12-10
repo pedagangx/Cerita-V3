@@ -3,7 +3,6 @@ id_lokasi: LOK-025
 status: DILULUSKAN
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
-nota_asal: Dinaik taraf daripada DRAF semasa penyelarasan 10 Dis 2026 — rumah sudah muncul dalam prosa Bab 09 D4.
 lokasi:
   pencetus: '#rumahfarah'
   nama_lain:
@@ -85,32 +84,8 @@ lokasi:
       - cerek
     had_akses: Tirai ruang tamu mengawal pandangan dari luar; rumah kosong hanya bila keluarga keluar
   prop:
-    ada:
-    - nama: pemain video dan tape
-      simpan: bawah TV
-      guna: tontonan bersama, pencetus suasana
-      had: era 1996, tiada cakera
-      ruang: RT
-    - nama: tirai tingkap
-      simpan: tingkap ruang tamu
-      guna: kawalan pandangan
-      had: boleh ditarik, nipis
-      ruang: RT
-    - nama: kain batik lipat
-      simpan: sofa
-      guna: alas, selimut
-      had: pendek
-      ruang: RT
-    - nama: surat khabar lama
-      simpan: rak bawah TV
-      guna: lapik, pembalut, penyembunyi
-      had: mudah koyak
-      ruang: RT
-    boleh_ditambah:
-    - bantal
-    - tikar
-    - lilin
-    - air minuman
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: sofa kulit keras
@@ -138,21 +113,6 @@ lokasi:
     - selimut
     - tuala
     risiko_utama: Rumah keluarga — ahli keluarga boleh pulang; gerai ikan sebelah berbunyi; tirai nipis
-  gasting_alias:
-  - 'Tahap risiko: TINGGI'
-  - 'Faktor risiko: rumah keluarga'
-  - 'Faktor risiko: ahli keluarga boleh pulang'
-  - 'Faktor risiko: jiran gerai'
-  - 'Faktor risiko: tirai nipis'
-  - 'Farah: Pemilik masa, perempuan yang malu tetapi menjemput'
-  - 'Nazri: Tetamu lelaki di rumah keluarga'
-  - 'Fungsi jalan cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri'
-  - 'Fungsi tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta'
-  - air manis
-  - kuih
-  - 'Lakukan: guna TV dan tape sebagai pencetus, bukan hiasan'
-  - 'Jangan: lupa jendela masa — keluarga balik bila-bila'
-  - 'Benih tergantung: siapa penonton tape sebelum Farah'
   ciri_sensori:
     visual:
     - TV berbunyi
@@ -201,20 +161,13 @@ lokasi:
     - isi bilik dari ruang tamu
   risiko_intim:
     tahap: TINGGI
-    faktor:
-    - rumah keluarga
-    - ahli keluarga boleh pulang
-    - jiran gerai
-    - tirai nipis
+    faktor: []
   fungsi_naratif:
-    jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
-    tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
-    per_watak:
-      farah: Pemilik masa, perempuan yang malu tetapi menjemput
-      nazri: Tetamu lelaki di rumah keluarga
-  nota_penulisan:
-  - 'Lakukan: guna TV dan tape sebagai pencetus, bukan hiasan'
-  - 'Jangan: lupa jendela masa — keluarga balik bila-bila'
-  - 'Benih tergantung: siapa penonton tape sebelum Farah'
-  penampilan_pertama: Bab 09 D4
-  lapuk: false
+    jalan_cerita:
+      jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
+      tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
+      per_watak:
+        farah: Pemilik masa, perempuan yang malu tetapi menjemput
+        nazri: Tetamu lelaki di rumah keluarga
+    tema: null
+    per_watak: {}

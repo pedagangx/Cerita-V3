@@ -249,8 +249,10 @@ for p in fail:
         if ruj != lid and ruj not in id_wujud and not glob.glob(os.path.join(ARKIB, '**', ruj + '_*'), recursive=True):
             laporan['P_RUJUKAN_LOK_MATI'].append(f'{nf} -> {ruj}')
 
-    if lk.get('lapuk') is True and d.get('status') != 'DRAF':
-        laporan['Q_LAPUK_TAPI_BUKAN_DRAF'].append(nf)
+    # Q: medan warisan yang sepatutnya sudah tiada (DISEMBER-LOK-001 §5a)
+    for medan in ('gasting_alias', 'lapuk', 'had_akses'):
+        if medan in lk:
+            laporan['Q_MEDAN_WARISAN_BELUM_DIBUANG'].append(f'{nf}: {medan}')
 
 # K
 for lid, fs in id_terlihat.items():

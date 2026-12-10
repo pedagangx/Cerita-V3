@@ -124,7 +124,6 @@ def penukar(fail: Path, peta: dict) -> dict:
                 "per_watak": pecah["perwatakan"],
             } if (lk.get("fungsi_naratif") or pecah["perwatakan"]) else None,
             "nota_penulisan": pecah["nota"][:8],
-            "lapuk": lk.get("lapuk", False),
         },
     }
     # buang medan null

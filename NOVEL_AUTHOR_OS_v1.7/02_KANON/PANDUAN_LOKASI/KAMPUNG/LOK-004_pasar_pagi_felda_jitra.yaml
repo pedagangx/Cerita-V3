@@ -15,6 +15,7 @@ lokasi:
   jenis: Awam
   zon: kampung
   privasi: 1
+  era: '1996'
   penerangan_fizikal:
   - Tapak pasar terbuka tepi jalan raya utama Felda Jitra — gelanggang tanah padat, bumbung zink satu bahagian
   - 'Gerai kekal papan dan zink: ikan, sayur, daging dan ayam, kuih, runcit (budu, belacan, ikan masin), pakaian
@@ -47,31 +48,8 @@ lokasi:
       perabot:
       - lori ikan
   prop:
-    ada:
-    - nama: dacing
-      simpan: G2
-      guna: timbang ikan
-      ruang: G2
-    - nama: papan pemotong
-      simpan: G2
-      guna: kerja potong
-      ruang: G2
-    - nama: guni
-      simpan: G3
-      guna: lapik dan pembalut
-      ruang: G3
-    - nama: bekas air dan longkang
-      simpan: hujung gerai ikan
-      guna: cuci ikan
-      ruang: G2
-    - nama: payung kain
-      simpan: gerai luar
-      guna: naung
-      ruang: LUAR
-    boleh_ditambah:
-    - tikar
-    - tuala
-    - surat khabar lama
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: stor gerai
@@ -89,24 +67,6 @@ lokasi:
     - guni
     - tuala
     risiko_utama: Awam sepenuhnya; jiran nampak dan dengar; bau ikan; lorong sempit
-  gasting_alias:
-  - 'Tahap risiko: TINGGI'
-  - 'Faktor risiko: Awam sepenuhnya'
-  - 'Faktor risiko: jiran nampak dan dengar'
-  - 'Faktor risiko: bau ikan'
-  - 'Faktor risiko: lorong sempit'
-  - 'Rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat dengar berita,
-    tempat bisik rahsia'
-  - 'Halimah: Pasar = tempat beli ikan, tempat jumpa kawan - ibu yang bangga; tetapi juga tempat berbisik tentang
-    Nazri'
-  - 'Habibah: Pasar = tempat cari ubat, tempat jumpa Rozita - janda warak; tetapi juga tempat dengar berita kampung'
-  - 'Kuih pagi: Kuih muih gerai kuih - kuih talam, kuih lapis, kuih seri muka - rasa sarapan kampung'
-  - 'Kopi O: Kopi kampung di gerai kopi - manis pekat, rasa pagi pasar'
-  - 'Ikan: Ikan kembung, ikan pari, ikan tenggiri - rasa laut, rasa segar'
-  - 'Buah: Buah tempatan di gerai buah - rambutan, langsat, durian (musim) - rasa kampung'
-  - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
-  - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
-  - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'
   ciri_sensori:
     visual:
     - Kanopi terpal biru, cahaya matahari tembus di tepi
@@ -150,32 +110,15 @@ lokasi:
     - belakang kanopi dari lorong
   risiko_intim:
     tahap: TINGGI
-    faktor:
-    - awam sepenuhnya
-    - jiran nampak dan dengar
-    - bau ikan kuat
-    - lorong sempit
-    - subuh hingga tengah hari sahaja
-    sengaja: true
-    nota: Privasi 1 disengajakan. Objek intim di sini hanya untuk aksi cepat dan berdiri, bukan adegan panjang;
-      stor gerai dan lorong sisi terlalu sempit dan berbau.
+    faktor: []
   fungsi_naratif:
-    per_watak:
-      rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
-      halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
-      habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
-      lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
-    jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang; jendela
-      awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
-  nota_penulisan:
-  - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
-  - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
-  - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'
-  - 'Harga epok 1996: kembung RM2.50-4.00/kg, pari RM1.50-2.50/kg, sotong RM5-8/kg'
-  - Tiada telefon bimbit; pembalut surat khabar dan guni, bukan beg plastik; timbangan mekanikal; ais blok
-  - Gerai Lokman dan Rozita di hujung barisan ikan, dekat laluan masuk — orang mesti lalu depan
-  - Privasi 1 disengajakan — sesuai untuk aksi singkat, bukan adegan panjang
-  lapuk: false
-  era: '1996'
-nota_asal: Gabungan bekas LOK-004 dan bekas LOK-022 pada 10 Dis 2026. Fail kini satu; semua pencetus lama jadi nama_lain.
-  Versi asal dalam 02_KANON/_ARKIB/LOKASI/gabung_2026-12-10.
+    jalan_cerita:
+      per_watak:
+        rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
+        halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
+        habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
+        lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
+      jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang; jendela
+        awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+    tema: null
+    per_watak: {}

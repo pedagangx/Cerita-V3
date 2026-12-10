@@ -45,18 +45,8 @@ lokasi:
       - meja
       - kerusi
   prop:
-    ada:
-    - nama: rak buku
-      simpan: RAK
-      guna: tutup pandangan
-      ruang: RAK
-    - nama: meja panjang
-      simpan: MEJA
-      guna: kerja
-      ruang: MEJA
-    boleh_ditambah:
-    - tuala
-    - selimut nipis
+    ada: []
+    boleh_ditambah: []
   objek_seks:
     sedia:
     - nama: karel individu
@@ -73,28 +63,6 @@ lokasi:
     - tuala
     - selimut nipis
     risiko_utama: Semi-awam; pelajar lain; CCTV; bunyi bergema
-  gasting_alias:
-  - 'Tahap risiko: SEDERHANA'
-  - 'Faktor risiko: Semi-awam'
-  - 'Faktor risiko: pelajar lain'
-  - 'Faktor risiko: CCTV'
-  - 'Faktor risiko: bunyi bergema'
-  - 'Angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
-    dan fizikal'
-  - 'Natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
-    terlarang'
-  - 'Nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden, bukan
-    jiran kampung'
-  - 'Kopi: Dari kafe perpustakaan atau dibawa — pahit, sejuk — penanda mahasiswa'
-  - 'Air paip: Dari air pancut — besi, sedikit klorin — air bandar'
-  - 'Gula-gula / makanan ringan: Dibawa pelajar — penanda belajar panjang'
-  - 'CCTV: Saksi elektronik — pemantauan berterusan, rekod — penanda risiko tertinggi'
-  - 'Rak buku: Saksi bisu — kayu, buku — perlindungan separa dari pandangan, tetapi bukan dari CCTV'
-  - 'Buku: Saksi akademik — halaman, debu — penanda ruang, penanda keintinan di celah ilmu'
-  - 'Lampu neon: Saksi cahaya — terang, putih — penanda ruang awam, penanda tiada privasi visual'
-  - 'Kad kunci: Saksi akses — siapa masuk, bila — dicatat, penanda risiko'
-  - 'CCTV: Pemantauan berterusan — rekod visual, penanda risiko tertinggi'
-  - 'Ruang awam: Pelajar lain, kakitangan, keselamatan — sesiapa boleh lalu'
   ciri_sensori:
     visual:
     - Rak buku tinggi — kayu, logam, buku bersusun — penanda akademik
@@ -153,26 +121,15 @@ lokasi:
     - belakang rak
   risiko_intim:
     tahap: SEDERHANA
-    faktor:
-    - Semi-awam
-    - pelajar lain
-    - CCTV
-    - bunyi bergema
+    faktor: []
   fungsi_naratif:
-    per_watak:
-      angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
-        dan fizikal
-      natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
-        terlarang
-      nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden, bukan
-        jiran kampung
-  nota_penulisan:
-  - 'Gula-gula / makanan ringan: Dibawa pelajar — penanda belajar panjang'
-  - 'CCTV: Saksi elektronik — pemantauan berterusan, rekod — penanda risiko tertinggi'
-  - 'Rak buku: Saksi bisu — kayu, buku — perlindungan separa dari pandangan, tetapi bukan dari CCTV'
-  - 'Buku: Saksi akademik — halaman, debu — penanda ruang, penanda keintinan di celah ilmu'
-  - 'Lampu neon: Saksi cahaya — terang, putih — penanda ruang awam, penanda tiada privasi visual'
-  - 'Kad kunci: Saksi akses — siapa masuk, bila — dicatat, penanda risiko'
-  - 'CCTV: Pemantauan berterusan — rekod visual, penanda risiko tertinggi'
-  - 'Ruang awam: Pelajar lain, kakitangan, keselamatan — sesiapa boleh lalu'
-  lapuk: false
+    jalan_cerita:
+      per_watak:
+        angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
+          dan fizikal
+        natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
+          terlarang
+        nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden, bukan
+          jiran kampung
+    tema: null
+    per_watak: {}
