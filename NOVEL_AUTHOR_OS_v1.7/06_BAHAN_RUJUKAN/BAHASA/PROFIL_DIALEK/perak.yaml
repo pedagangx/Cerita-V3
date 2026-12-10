@@ -1,0 +1,48 @@
+id_profil: DIALEK-PERAK
+versi: 1.3.0
+bidang_kuasa: Perak
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Perak Melayu"
+- "Zon peralihan Melayu dan Selatan"
+kelompok_daerah:
+- Kuala Kangsar/Perak Tengah
+- Hulu Perak
+- Larut-Matang/Kerian
+- Kinta
+- Hilir Perak
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - "\"Rakan (varian pusat terpilih)\""
+  - "Mike (varian pusat terpilih)"
+  - "deme (konteks/daerah-sensitif)"
+  kosa_kata: []
+  partikel: []
+  irama:
+  - "Sistem kata ganti nama Perak pusat apabila kanun menyokongnya"
+  - "Daerah lain mungkin berbeza"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya lebih awal? Mereka sudah sampai tadi.
+  ringan: Kenapa mike tak beritahu teman awal? Mereka dah sampai tadi.
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Penggunaan “teman” dan “mike” bergantung pada daerah serta latar penutur."
+- "Gabungkan penanda utara dan tengah hanya apabila riwayat perpindahan watak menyokongnya."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

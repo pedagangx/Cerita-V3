@@ -1,0 +1,126 @@
+id_indeks: MALAYSIA-DIALEK-PROFIL-1
+versi: 1.3.0
+liputan:
+  keadaan: 13
+  persekutuan_wilayah: 3
+  profil: 16
+pemilihan_urutan:
+- bidang_kuasa
+- daerah_pentadbiran_atau_bandar
+- keluarga_bahasa_repertoir
+- penjanaan
+- mobiliti_sejarah
+- hubungan
+- laras
+- perasaan
+- giliran_matlamat
+- kepekatan
+pilihan_sandaran: "Gunakan bahasa percakapan umum dengan kepekatan dialek 0 hingga 1. Elakkan mereka-reka penanda dialek negeri."
+profil:
+  PERLIS:
+    bidang_kuasa: Perlis
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/perlis.yaml
+    senarai_nama_lain:
+    - perlis
+  KEDAH:
+    bidang_kuasa: Kedah
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+    senarai_nama_lain:
+    - kedah
+  PULAU_PINANG:
+    bidang_kuasa: Pulau Pinang
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/pulau_pinang.yaml
+    senarai_nama_lain:
+    - penang
+    - pulau pinang
+  PERAK:
+    bidang_kuasa: Perak
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/perak.yaml
+    senarai_nama_lain:
+    - perak
+  SELANGOR:
+    bidang_kuasa: Selangor
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/selangor.yaml
+    senarai_nama_lain:
+    - selangor
+  KUALA_LUMPUR:
+    bidang_kuasa: Wilayah Persekutuan Kuala Lumpur
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kuala_lumpur.yaml
+    senarai_nama_lain:
+    - kl
+    - kuala lumpur
+  PUTRAJAYA:
+    bidang_kuasa: Wilayah Persekutuan Putrajaya
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/putrajaya.yaml
+    senarai_nama_lain:
+    - putrajaya
+  NEGERI_SEMBILAN:
+    bidang_kuasa: Negeri Sembilan
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/negeri_sembilan.yaml
+    senarai_nama_lain:
+    - n9
+    - negeri sembilan
+  MELAKA:
+    bidang_kuasa: Melaka
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/melaka.yaml
+    senarai_nama_lain:
+    - malacca
+    - melaka
+  JOHOR:
+    bidang_kuasa: Johor
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/johor.yaml
+    senarai_nama_lain:
+    - johor
+  PAHANG:
+    bidang_kuasa: Pahang
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/pahang.yaml
+    senarai_nama_lain:
+    - pahang
+  KELANTAN:
+    bidang_kuasa: Kelantan
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kelantan.yaml
+    senarai_nama_lain:
+    - kelantan
+  TERENGGANU:
+    bidang_kuasa: Terengganu
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/terengganu.yaml
+    senarai_nama_lain:
+    - ganu
+    - terengganu
+  SABAH:
+    bidang_kuasa: Sabah
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/sabah.yaml
+    senarai_nama_lain:
+    - sabah
+  SARAWAK:
+    bidang_kuasa: Sarawak
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/sarawak.yaml
+    senarai_nama_lain:
+    - sarawak
+  LABUAN:
+    bidang_kuasa: Wilayah Persekutuan Labuan
+    laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/labuan.yaml
+    senarai_nama_lain:
+    - labuan
+profil_nama_lain_ke:
+  perlis: PERLIS
+  kedah: KEDAH
+  penang: PULAU_PINANG
+  pulau pinang: PULAU_PINANG
+  perak: PERAK
+  selangor: SELANGOR
+  kl: KUALA_LUMPUR
+  kuala lumpur: KUALA_LUMPUR
+  putrajaya: PUTRAJAYA
+  negeri sembilan: NEGERI_SEMBILAN
+  n9: NEGERI_SEMBILAN
+  melaka: MELAKA
+  malacca: MELAKA
+  johor: JOHOR
+  pahang: PAHANG
+  kelantan: KELANTAN
+  terengganu: TERENGGANU
+  ganu: TERENGGANU
+  sabah: SABAH
+  sarawak: SARAWAK
+  labuan: LABUAN

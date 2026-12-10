@@ -1,0 +1,39 @@
+id_dokumen: LOK-012
+id_lokasi: LOK-012
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  id_lokasi: LOK-012
+  zon: london
+  tajuk: Rumah Maggie — rumah teres bata merah, berhampiran King's College
+  pencetus: '#rumahmaggie'
+  nama_lain:
+  - '#rumah_maggie'
+  - '#rumah_bata_merah'
+  nama_lokasi: Rumah teres bata merah, kawasan senyap, beberapa minit berjalan kaki dari King's College
+  jenis: Rumah teres dua tingkat (privat)
+  keputusan_pengguna: '17 Sep 2026: rumah teres bata merah (enjin asal IM1 + jalan cerita ringkas diluluskan),
+    BUKAN pangsapuri 190 Strand'
+  penerangan_fizikal:
+  - Fasad bata merah kemas, lantai berkilat, permaidani tebal, perabot kayu gelap
+  - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap
+    jalan senyap
+  - Maggie tinggal lantai bawah; Nazri sewa bilik atas
+  pemilik:
+  - Maggie (tuan rumah wanita)
+  akses:
+  - Maggie, Nazri (penyewa)
+  - Sophia (pasangan Maggie — penggunaan bebas)
+  - tetamu dengan kebenaran
+  ciri_sensori:
+    bau:
+    - kayu gelap
+    - lilin vanila (baru dipadam)
+    - kopi Maggie
+    bunyi:
+    - langkah Maggie atas lantai kayu
+    - hujan atas tingkap
+    - kereta jauh
+  risiko_intim: bilik atas + lantai kayu = bunyi berderit; jiran berdekatan (teres) = bunyi menjalar
+  fungsi_naratif: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)

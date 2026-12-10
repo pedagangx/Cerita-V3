@@ -1,0 +1,43 @@
+id_enjin: ENJIN-PLOT-RINGKAS
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Kembangkan premis, jangkaan pembaca dan pengakhiran yang diniatkan menjadi plot ringkas dengan sebab dan akibat yang jelas."
+senarai_masukan:
+- 01_PROJEK/RINGKASAN_PROJEK.yaml
+- 01_PROJEK/KONTRAK_NARATIF.yaml
+- 02_KANON/PANDUAN_NOVEL.yaml
+- 02_KANON/PANDUAN_WATAK.yaml
+- 02_KANON/PANDUAN_WATAK
+- 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+- 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+- 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+- 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+syarat_wajib: []
+proses:
+- "Kenal pasti jangkaan pembaca dan kekangan cerita."
+- "Sediakan tiga pilihan struktur cerita secara keseluruhan."
+- "Uji jalinan sebab dan akibat serta harga yang perlu ditanggung oleh watak."
+- "Nilai skor kesesuaian kreatif (CFS) dan tekanan tema."
+- "Pilih struktur dan nyatakan sebabnya."
+- "Senaraikan keputusan yang masih terbuka."
+senarai_keluaran:
+- ringkas_plot
+- janji_peta
+- makro_perkembangan_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+- 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+- 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+- 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+artifak_kontrak:
+- 00_KAWALAN/SKEMA_ARTIFAK/skema_plot_ringkas.yaml

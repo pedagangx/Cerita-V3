@@ -1,0 +1,31 @@
+id_enjin: ENJIN-TANPA-RUJUKAN-AUDIT
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Pastikan setiap fail berdaftar, dapat ditemukan dan mempunyai kegunaan dalam laluan, enjin, pengesah, alat atau kerja manusia."
+senarai_masukan:
+- 00_KAWALAN/DAFTAR_FAIL.yaml
+- 00_KAWALAN/DAFTAR_LALUAN.yaml
+- 00_KAWALAN/LEJAR_PENGGUNAAN_RUJUKAN.yaml
+- 08_PENGESAH/DAFTAR_PENGESAH.yaml
+rujukan: []
+syarat_wajib: []
+proses:
+- "Senaraikan semua fail."
+- "Bandingkan dengan daftar."
+- "Pastikan rujukan dalam laluan dan enjin boleh ditemukan."
+- "Kenal pasti proses atau pihak yang menggunakan fail."
+- "Pastikan simpanan khas dikecualikan daripada carian biasa."
+- "Laporkan fail yang tidak dirujuk dan sasaran rujukan yang tiada."
+senarai_keluaran:
+- laporan_tanpa_rujukan_audit
+- laporan_tiada_rujukan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+- 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

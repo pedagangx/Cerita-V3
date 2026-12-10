@@ -1,0 +1,82 @@
+dikunci_laluan_fail: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/PLOT-RINGKAS-SEGITIGA-LARANGAN-001__v001.yaml
+diluluskan_pada: '2026-12-05T19:59:03.291770+00:00'
+id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+id_kunci: KUNCI-PLOT-RINGKAS-SEGITIGA-LARANGAN-001-V1
+kelulusan_bertandatangan:
+  id_kunci: PENGARANG-435fae9e8eb94647be8e093b1f0d7bf5
+  muatan:
+    dikeluarkan_pada: '2026-12-05T19:57:39.939450+00:00'
+    id_kelulusan: 22ca3e90d5894300a90b603ece3bce39
+    id_projek: NOVEL-SEGITIGA-LARANGAN-001
+    luput_pada: '2026-12-05T20:57:39.939450+00:00'
+    penyemak: N N
+    skop_sha256: b8a3b0c7fa4c53df39191b6a764237013ed571aee1fc478ccaa45ecf6ffe9f36
+    tindakan: KUNCI_ARTIFAK
+    versi: 1
+  tandatangan: b95a9d0dc1c5681dbb2b9c0f4e3441f26f1f383dd8d4ce4dd080709519c24113b9297e65611d526965ada412166110170d4564ab1eccacfa02b4f2998707bb06
+metadata_penguncian:
+  diluluskan_oleh: N N
+  kuasa_rujukan: KANON
+  laporan_pengesah:
+    id_laporan: SEMAK-414ca84e86fa8faf
+    id_proses: SEMAKAN_STRUKTUR_V16
+    laporan_laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/laporan_semak_plot_ringkas.yaml
+    laporan_sha256: 877f5dd35df8ec2134e72dc219c4f2c35977096a4ec6b5c6885d27088c5a7185
+    status: LULUS
+    subjek_sha256: 414ca84e86fa8faf42a67a11ddd8496f066ef3a3465eda9577aa6bd05c4173c1
+  rekod_kelulusan:
+    id_kelulusan: 22ca3e90d5894300a90b603ece3bce39
+    penyemak: N N
+    skop_sha256: b8a3b0c7fa4c53df39191b6a764237013ed571aee1fc478ccaa45ecf6ffe9f36
+  rekod_penguncian: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/PLOT-RINGKAS-SEGITIGA-LARANGAN-001__v001.lock.yaml
+  status: DILULUSKAN_DAN_DIKUNCI
+  tarikh_kelulusan: '2026-12-05T19:59:03.291770+00:00'
+rekod_kelulusan:
+  id_kelulusan: 22ca3e90d5894300a90b603ece3bce39
+  penyemak: N N
+  skop_sha256: b8a3b0c7fa4c53df39191b6a764237013ed571aee1fc478ccaa45ecf6ffe9f36
+sha256_bagi_sebelum_penguncian_muatan: dce8d2ee4ddcb01be67336242143e9e899d7e152c7bf2be907a4b422fc4c7f62
+skop:
+  id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+  laporan:
+    id_laporan: SEMAK-414ca84e86fa8faf
+    id_proses: SEMAKAN_STRUKTUR_V16
+    laporan_laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/laporan_semak_plot_ringkas.yaml
+    laporan_sha256: 877f5dd35df8ec2134e72dc219c4f2c35977096a4ec6b5c6885d27088c5a7185
+    status: LULUS
+    subjek_sha256: 414ca84e86fa8faf42a67a11ddd8496f066ef3a3465eda9577aa6bd05c4173c1
+  penyemak: N N
+  sasaran: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/PLOT-RINGKAS-SEGITIGA-LARANGAN-001__v001.yaml
+  sumber: 07_ARTIFAK/10_DALAM_SEMAKAN/PLOT-RINGKAS-SEGITIGA-LARANGAN-001.yaml
+  sumber_sha256: 414ca84e86fa8faf42a67a11ddd8496f066ef3a3465eda9577aa6bd05c4173c1
+  versi: 1
+sumber_asal_teks: "asal_usul: Disarikan daripada bible cerita (rujukan Cerita), KEPUTUSAN_PENGARANG 001-106 dan kanun Bab\
+  \ 01-08 oleh ejen untuk\n  pengaktifan enjin v1.6; kelulusan pengarang melalui kunci bertandatangan.\nbelum_diputuskan_keputusan:\
+  \ null\ncadangan_perubahan: null\ngambaran_masukan:\n  id_watak:\n  - WATAK-001\n  - WATAK-002\n  - WATAK-005\n  - WATAK-020\n\
+  \  - WATAK-036\n  - WATAK-037\n  versi_sumber:\n  - laluan_fail: 01_PROJEK/KEPUTUSAN_PENGARANG.yaml\n    sha256: 70d3a7ac24655faf1c47c09c40634214a216a60d89e9303dacc434b37a42bb06\n\
+  \  - laluan_fail: 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml\n    sha256: 9ddfe26109c157e39c0ac32b74ca9d7ccb94c2f5d9757f7bb70b2c7dd1c1506c\n\
+  id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001\njenis_artifak: PLOT_RINGKAS\nkandungan:\n  janji_peta:\n  - Malam pertama\
+  \ Nazri-Saodah (Bab 01) membuka ilmu inti\n  - Urutan Aminah tujuh langkah (Bab 07) membuka hasrat tertekan\n  - Malam pertama\
+  \ Aminah (Bab 08) membuktikan ilmu melebihi brek\n  - Harijadi Rohani 18 Jun 1996 di hotel Bandar Jitra\n  - Krisis 1997-98\
+  \ memotong kemewahan Dato Razali dan mengalihkan Mariana kepada Nazri\n  - 'Arc B13: Habibah bunting pelamin Jalil Julai\
+  \ 1996 — rahsia menunggu meletus selepas F3'\n  - Nazri bertolak ke London Sept 1996 dan pulang Jun 2000\n  pengakhiran_arah:\
+  \ Nazri pulang Jun 2000 daripada London kepada keluarga yang berubah; ilmu kekal dalam genggaman sebagai\n    beban yang\
+  \ dia pilih pikul sendiri, harga dibayar oleh setiap generasi.\n  premis: Anak luar nikah Halimah yang dibesarkan Nek Odah\
+  \ pulang selepas SPM 1995 dan menerima ilmu bidan-pengasah tersembunyi\n    keluarganya — ilmu yang membuka pintu kepada\
+  \ kuasa, tabu dan hubungan yang tidak sepatutnya, dari kampung ke London dan\n    kembali semula.\n  pusat_soalan: Bolehkah\
+  \ Nazri memegang ilmu yang menaikkan hasrat melebihi brek tanpa dimakan olehnya — rasa yang mengatasi\n    dilema itu kekuatan\
+  \ atau ketagihan?\n  ringkasan_cerita_satu_ayat: Nazri, lepasan SPM 18 tahun di kampung Jitra 1996, mewarisi ilmu pengasah\
+  \ turun-temurun keluarganya\n    dan terjerat dalam tabu, kuasa dan ketagihan yang menguji had antara rasa dan dilema merentas\
+  \ generasi.\n  sebab_teras:\n  - Ketagihan fisis dan psikologi kepada ilmu dan rasa yang dibukanya\n  - Kuasa dan kerendahan\
+  \ dalam hubungan batin merentas generasi\n  - Ilmu terlarang sebagai warisan keluarga yang tidak boleh ditolak\n  - Dilema\
+  \ moral lawan nafsu yang mengatasi brek\n  - Krisis ekonomi 1997-98 memaksa keluarga dan pilihan hidup berubah\n  watak_arka:\n\
+  \  - 'Nazri (WATAK-001): lepasan SPM naif menjadi pewaris ilmu yang berkuasa dan bergelut dengan ketagihannya'\n  - 'Nek\
+  \ Odah (WATAK-002): penjaga ilmu menurunkan segalanya sebelum sempat sempurna'\n  - 'Halimah (WATAK-005): ibu yang membayar\
+  \ harga hubungan lampau dalam diam'\n  - 'Aminah (WATAK-036): ustazah yang hasrat tertekan dibebaskan oleh ilmu'\n  - 'Rohani\
+  \ (WATAK-037): guru yang menjadi pengalaman pertama Nazri di luar kampung'\n  - 'Megat (WATAK-020): bapa kandung yang tidak\
+  \ pernah diakui'\nkitar_hayat_sejarah:\n- pada: '2026-12-05T19:45:57.222398+00:00'\n  pelaku: ejen\n  sebab: Kanon novel\
+  \ disarikan untuk pengaktifan enjin v1.6 dan sumber peristiwa backfill\n  status_dari: DRAF\n  status_ke: DALAM_SEMAKAN\n\
+  \  sumber_rujukan_sha256: fb16367c7db10ca34f1e65991a3f196087af76e114d2b34ae153bdcbed0a8048\n  tindakan: SERAHKAN\nkuasa_rujukan:\
+  \ KANON\nlaporan_pengesah: null\nmasa_dicipta: '2026-12-05T19:45:00+00:00'\nstatus: DALAM_SEMAKAN\ntajuk: Segitiga Larangan\
+  \ — Plot Ringkas Kanun Novel\nversi: 1\n"
+versi: 1

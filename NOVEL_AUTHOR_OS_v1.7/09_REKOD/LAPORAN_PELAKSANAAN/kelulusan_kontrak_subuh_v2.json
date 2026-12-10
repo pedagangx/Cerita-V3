@@ -1,0 +1,14 @@
+{
+  "muatan": {
+    "versi": 1,
+    "id_kelulusan": "5e0cf8fc0252480e9bde6411d6595d0b",
+    "id_projek": "NOVEL-SEGITIGA-LARANGAN-001",
+    "tindakan": "KUNCI_ARTIFAK",
+    "skop_sha256": "059f1fe79d5eef97c03972cca39f3133f5e5b19010e1c038e761a4092831f3dc",
+    "penyemak": "N N",
+    "dikeluarkan_pada": "2026-12-06T01:05:46.499256+00:00",
+    "luput_pada": "2026-12-06T02:05:46.499256+00:00"
+  },
+  "id_kunci": "PENGARANG-435fae9e8eb94647be8e093b1f0d7bf5",
+  "tandatangan": "424ad8ef3fa6e03c3359505c512c5e9db63ed58bd9709d7a675d264f65fa7e4778b782f83c3bb7596570737da2aaa6e21c18692a5c33d9341d234cf801aa480a"
+}

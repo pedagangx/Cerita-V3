@@ -1,0 +1,15 @@
+id_laporan: MELAYU-JAMINAN-MUTU-s03-2026-11-28T05:57:09.545632+00:00
+versi_skema: 1.5.0
+masa_dicipta: '2026-11-28T05:57:09.545632+00:00'
+laluan_masukan: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/Segmen_Bab_02/s03.yaml
+masukan_sha256: 42fd3edf6b164218f1aaac8a7d331705761274668884eb903ed3656b71795b5e
+medan: null
+status: LULUS
+skop: SARINGAN_AWAL_PERLU_DISERTAI_SEMAKAN_BAHASA_DAN_PERTIMBANGAN_PENUTUR_JATI
+ukuran:
+  perkataan: 474
+  aksara: 3182
+dasar_dilindungi_bahagian: DIALEK_PERALIHAN_BAHASA_NAMA_DAN_PETIKAN_DIKECUALIKAN_DARIPADA_SEMAKAN_PENCERITA
+dapatan: []
+wajib_manual_semakan: false
+laporan_sha256: 32d7e17ff063c8797da0f75c6f474f3c9da9f239f2d9c8ec9f2829464bba004c

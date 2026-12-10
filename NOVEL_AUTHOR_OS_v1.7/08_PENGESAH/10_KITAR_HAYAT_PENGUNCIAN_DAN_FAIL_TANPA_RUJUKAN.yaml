@@ -1,0 +1,28 @@
+id_pengesah: VAL-KITAR-HAYAT-KUNCI-TANPA-RUJUKAN
+versi: 1.2.0
+tujuan: "Lindungi zon kitar hayat, keutuhan penguncian, hubungan antara bahan dan kebolehkesanan penggunaan setiap fail."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Peralihan status dibenarkan."
+- "Nilai cincangan sepadan dengan rekod penguncian."
+- "Tiada fail ditulis ganti."
+- "Setiap fail telah didaftarkan."
+- "Setiap fail dalam daftar wujud."
+- "Kegunaan setiap fail dapat dikenal pasti."
+- "Setiap pakej rujukan mempunyai kegunaan yang dinyatakan."
+- "Simpanan khas dikecualikan daripada carian biasa."
+kegagalan_kod:
+- TIDAK_SAH_PERALIHAN
+- KUNCI_CINCANGAN_TIDAK_SEPADAN
+- TULIS_GANTI_PERCUBAAN
+- TANPA_RUJUKAN_FAIL
+- TIADA_DIDAFTARKAN_FAIL
+- TIADA_PENGGUNA_FAIL
+- TIDAK_DIGUNAKAN_RUJUKAN
+- LUAR_TALIAN_SIMPANAN_DIINDEKS
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

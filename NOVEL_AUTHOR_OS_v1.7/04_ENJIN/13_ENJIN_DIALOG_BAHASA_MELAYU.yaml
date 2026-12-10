@@ -1,0 +1,59 @@
+id_enjin: ENJIN-MELAYU-DIALOG
+versi: 1.3.0
+tugas_kelas: bahasa
+tujuan: Hasilkan dialog bahasa Melayu Malaysia yang bertindak balas terhadap ujaran sebelumnya. Gunakan bahasa baku bagi
+  pencerita dan laras percakapan yang sesuai bagi setiap watak.
+senarai_masukan:
+- 03_GAYA/LARAS_BAHASA.yaml
+- 03_GAYA/IRAMA_DIALOG.yaml
+- 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+- 05_KEADAAN/KEADAAN_WATAK.yaml
+- 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+- 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+- 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+- 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+- 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+- 06_BAHAN_RUJUKAN/BAHASA/RUJUKAN_RINGKAS_DIALOG_DIALEK_MALAYSIA.md
+- 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+- 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+syarat_wajib:
+- Kenal pasti penutur dan pendengar.
+- Kenal pasti bahasa atau dialek yang dikuasai penutur. Jika belum diketahui, gunakan bahasa percakapan yang umum dan
+  mudah difahami.
+- Pastikan zaman, tempat dan hubungan antara watak diketahui.
+- Hadkan kepekatan dialek mengikut bukti yang tersedia.
+- Pastikan maksud persetujuan dalam dialog intim dewasa jelas.
+proses:
+- Kenal pasti isi ujaran dan tujuan perbualan.
+- Kaitkan dengan giliran sebelumnya.
+- Pilih tindakan yang dilakukan melalui ujaran dan maksud tersirat.
+- Pilih laras dan kata ganti nama mengikut pendengar.
+- Cari satu profil dialek yang tepat.
+- Bina irama dan susunan ayat sebelum memasukkan penanda dialek.
+- Pilih beberapa kata setempat atau partikel yang wajar.
+- Gunakan ejaan dialek secara terpilih pada peringkat akhir.
+- Semak perbezaan suara dan kewajaran pertuturan.
+- Buang penanda yang kedengaran seperti senarai.
+- Hasilkan dialog serta rekod semakan di luar prosa.
+senarai_keluaran:
+- dialog_draf
+- suara_jejak
+- tidak_disahkan_item
+- dicadangkan_suara_keadaan_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+- 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+- 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+- 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+dasar_kegagalan: Gunakan bahasa percakapan yang umum dan mudah difahami. Hentikan tugas jika profil khusus diperlukan
+  tetapi belum dapat disahkan. Elakkan mereka-reka dialek.

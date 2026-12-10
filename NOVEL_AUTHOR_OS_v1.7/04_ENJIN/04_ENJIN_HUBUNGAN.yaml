@@ -1,0 +1,33 @@
+id_enjin: ENJIN-HUBUNGAN
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Jejaki beberapa dimensi hubungan dari sudut setiap pihak."
+senarai_masukan:
+- 02_KANON/PANDUAN_WATAK.yaml
+- 02_KANON/PANDUAN_WATAK
+- 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
+- 02_KANON/PETA_KUASA_SOSIAL.yaml
+- 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+- 05_KEADAAN/LEJAR_PERISTIWA.yaml
+rujukan: []
+syarat_wajib: []
+proses:
+- "Baca ukuran hubungan dua hala bagi pasangan watak."
+- "Ambil kira peristiwa yang disaksikan dan cara setiap watak mentafsirkannya."
+- "Bezakan keadaan yang kelihatan kepada umum daripada keadaan peribadi."
+- "Jejaki kesan yang muncul kemudian dan usaha memulihkan hubungan."
+- "Cadangkan perubahan hubungan."
+senarai_keluaran:
+- hubungan_gambaran_semasa
+- hubungan_perubahan_keadaan
+- kuasa_risiko_bendera
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+- 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

@@ -1,0 +1,28 @@
+id_keadaan: KEADAAN-KEINTIMAN-KESINAMBUNGAN
+versi_skema: 1.0.0
+sumber_kraf: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+prinsip: "adegan seks watak sama TIDAK boleh ulang — pembeza ikut formula (peralihan kuasa, tujuan, EMPAT, ritual, taruhan)"
+format_entri: "[unit] akta/posisi | cara mula | panggilan | jagaan selepas | imej tunjang | konflik dalaman | benih"
+watak: {}
+cara_guna: "SEBELUM jana adegan intim: baca baris watak terlibat (apa dah dipakai = larangan ulang). SELEPAS lulus: tambah adengan baharu"
+pasangan:
+  SAODAH-NAZRI:
+    adegan:
+    - 'Bab 1 adegan 5 — malam pertama: gelap, pelita dipadam, tilam arwah, tangan
+      bidan mengajar'
+    cara_mula:
+    - alasan mengajar
+    - keputusan dibuat 2 hari lebih awal
+    - 'persetujuan lisan: ''hang tak wajib'''
+    panggilan:
+    - Nek (kekal)
+    - Rie (kekal)
+    sudah_dipakai:
+    - 'mubaligh-guru: tangan mengajar'
+    - gelap bilik utama
+    - sisi tilam kiri
+    belum_dipakai:
+    - pagi
+    - bilik air
+    - mandi bersama
+    - pakaian separuh

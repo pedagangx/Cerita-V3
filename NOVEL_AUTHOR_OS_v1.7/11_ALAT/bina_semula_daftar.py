@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+from pathlib import Path
+from datetime import date
+import re
+import yaml
+
+AKAR = Path(__file__).resolve().parents[1]
+DAFTAR = AKAR / '00_KAWALAN' / 'DAFTAR_FAIL.yaml'
+
+AWALAN_PELAKSANAAN = (
+    '07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/',
+    '07_ARTIFAK/10_DALAM_SEMAKAN/',
+    '07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/',
+    '07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN/',
+    '07_ARTIFAK/90_SIMPANAN_KHAS_PENGGUNA/',
+    '09_REKOD/LAPORAN_PELAKSANAAN/',
+    '09_REKOD/TRANSAKSI_V16/',
+    '12_RINTIS/pelaksanaan/',
+)
+
+
+def masa_pelaksanaan_dijana(laluan_fail: str) -> bool:
+    return laluan_fail.endswith('/BACA_DAHULU.md') is False and laluan_fail.startswith(AWALAN_PELAKSANAAN)
+
+
+# Fail baru sengaja tidak dianggap berwayar sehingga penggunanya
+# dinamakan di sini.  Ini mengekalkan registri pembangunan semula deterministik dan mencegah
+# peraturan yatim piatu daripada dilemahkan semata-mata untuk membuat pas audit.
+LALAI_METADATA = {
+    '10_UJIAN/fixture_neutral_rc2.zip': ('UJIAN', 'SISTEM', ['10_UJIAN/uji_regresi_v16.py']),
+    '03_GAYA/PANDUAN_PROSA_V170.md': ('GAYA', 'SISTEM', ['11_ALAT/penyusun_arahan.py', '00_KAWALAN/PROFIL_BACAAN_TUGAS_V16.yaml']),
+    '09_REKOD/semak_bahasa_bab09_v16.yaml': ('REKOD', 'PROJEK', ['11_ALAT/penyemak_bahasa_melayu.py']),
+    '02_KANON/PETA_FASA_LOKASI.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_NOVEL.yaml', '02_KANON/TAKWIM_KRONOLOGI.yaml']),
+    '00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.5.md': ('KAWALAN', 'SISTEM', ['00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md', 'BACA_DAHULU.md']),
+    '00_KAWALAN/SKEMA_ARTIFAK/skema_segmen_prosa.yaml': ('KAWALAN', 'SISTEM', ['00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml', '11_ALAT/penghurai_dan_pembaik_respons.py', '11_ALAT/penyusun_segmen.py']),
+    '00_KAWALAN/SKEMA_PAKEJ_KONTEKS.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py']),
+    '00_KAWALAN/DASAR_KONTEKS.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py']),
+    '00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml': ('KAWALAN', 'SISTEM', ['01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml', '11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py', '11_ALAT/semak_rintis.py']),
+    '00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml': ('KAWALAN', 'SISTEM', ['04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '11_ALAT/penyesuai_luaran_manual.py']),
+    '00_KAWALAN/MATRIKS_SYARAT_MUTU.yaml': ('KAWALAN', 'SISTEM', ['04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '11_ALAT/pelaksana_audit_mutu.py']),
+    '00_KAWALAN/PADANAN_SYARAT_PELAKSANAAN.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/penyemak_syarat_pelaksanaan.py']),
+    '00_KAWALAN/KESERASIAN_SKEMA.yaml': ('KAWALAN', 'SISTEM', ['08_PENGESAH/sahkan_sistem.py', 'PERALIHAN_v1.3_KE_v1.4.md']),
+    '01_PROJEK/SEMAKAN_PANGGILAN_WATAK.md': ('PROJEK', 'PROJEK', ['01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml', 'BACA_DAHULU.md']),
+    '01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml': ('PROJEK', 'PROJEK', ['11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py', '11_ALAT/semak_rintis.py']),
+    '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml': ('ENJIN', 'SISTEM', ['00_KAWALAN/DAFTAR_LALUAN.yaml', 'BACA_DAHULU.md']),
+    '05_KEADAAN/LEJAR_ASAL_USUL_KONTEKS.yaml': ('KEADAAN', 'PROJEK', ['11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyesuai_luaran_manual.py']),
+    '05_KEADAAN/KEADAAN_TITIK_SEMAK_PELAKSANAAN.yaml': ('KEADAAN', 'PROJEK', ['11_ALAT/penyesuai_luaran_manual.py', '11_ALAT/penyusun_segmen.py']),
+    '07_ARTIFAK/TEMPLAT_REKOD_AUDIT_MUTU.yaml': ('TEMPLAT_ARTIFAK', 'SISTEM', ['11_ALAT/pelaksana_audit_mutu.py']),
+    '09_REKOD/REKOD_PELAKSANAAN_MODEL.yaml': ('REKOD', 'PROJEK', ['11_ALAT/penyesuai_luaran_manual.py']),
+    '09_REKOD/JURNAL_URUS_NIAGA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/pengurus_urus_niaga_perubahan.py']),
+    '10_UJIAN/uji_pelaksanaan_v15.py': ('UJI', 'SISTEM', ['10_UJIAN/jalankan_ujian.py']),
+    '11_ALAT/pencari_artifak.py': ('ALAT', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/kitar_hayat_artifak.py': ('ALAT', 'SISTEM', ['00_KAWALAN/DASAR_KITAR_HAYAT.yaml', 'sistem_pengarang.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/pembina_pakej_konteks.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/pengurus_urus_niaga_perubahan.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/penyemak_bahasa_melayu.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/penyesuai_luaran_manual.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml']),
+    '11_ALAT/semak_rintis.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/penyusun_arahan.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/pelaksana_audit_mutu.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/penghurai_dan_pembaik_respons.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/asas_pelaksanaan.py': ('ALAT', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py', '11_ALAT/penghurai_dan_pembaik_respons.py', '11_ALAT/penyusun_segmen.py', '11_ALAT/pelaksana_audit_mutu.py', '11_ALAT/pengurus_urus_niaga_perubahan.py']),
+    '11_ALAT/penyemak_syarat_pelaksanaan.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '11_ALAT/penyusun_segmen.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '12_RINTIS/PROJEK_RINTIS_MINIMUM/perakuan.yaml': ('RINTIS', 'PROJEK', ['11_ALAT/pelaksana_audit_mutu.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '12_RINTIS/PROJEK_RINTIS_MINIMUM/permintaan_konteks.yaml': ('RINTIS', 'PROJEK', ['11_ALAT/pembina_pakej_konteks.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '12_RINTIS/PROJEK_RINTIS_MINIMUM/contoh_respons.txt': ('RINTIS', 'PROJEK', ['11_ALAT/penghurai_dan_pembaik_respons.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '12_RINTIS/PROJEK_RINTIS_MINIMUM/keadaan_rintis.yaml': ('RINTIS', 'PROJEK', ['11_ALAT/semak_rintis.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '00_KAWALAN/DAFTAR_LALUAN.yaml', 'BACA_DAHULU.md']),
+    '12_RINTIS/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['11_ALAT/kitar_hayat_artifak.py', '11_ALAT/pelaksana_audit_mutu.py']),
+    '09_REKOD/RANGKA/u01.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/RANGKA/u01-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/RANGKA/u02-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/RANGKA/u03.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/RANGKA/u03-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/RANGKA/u04-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/RANGKA/u04-pakej.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/RANGKA/u05-pakej.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml.bak': ('REKOD', 'PROJEK', ['09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml']),
+    'PERALIHAN_v1.3_KE_v1.4.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md']),
+    'REKOD_PEMBINAAN_DAN_UJIAN.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md', 'STATUS_PELAKSANAAN.md']),
+    'STATUS_PELAKSANAAN.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md']),
+}
+
+
+def senarai_fail():
+    laluan = []
+    for calon in AKAR.rglob("*"):
+        if not calon.is_file() or "__pycache__" in calon.parts or calon.suffix == ".pyc":
+            continue
+        laluan_fail = calon.relative_to(AKAR).as_posix()
+        if not masa_pelaksanaan_dijana(laluan_fail):
+            laluan.append(laluan_fail)
+    return sorted(laluan)
+
+
+def utama():
+    wiring=yaml.safe_load((AKAR/'00_KAWALAN/DAFTAR_MODUL_V16.yaml').read_text())['pengguna_fail']
+    for path,consumers in wiring.items():
+        LALAI_METADATA[path]=('MODUL_V16','SISTEM',consumers)
+    semasa = yaml.safe_load(DAFTAR.read_text(encoding="utf-8")) if DAFTAR.exists() else {'senarai_fail': []}
+    oleh_laluan_fail = {butiran_2['laluan_fail']: butiran_2 for butiran_2 in semasa.get('senarai_fail', [])}
+    dibina_semula = []
+    for laluan_fail in senarai_fail():
+        lama = oleh_laluan_fail.get(laluan_fail, {})
+        lalai_kelas, lalai_kuasa_rujukan, lalai_pengguna_fail = LALAI_METADATA.get(
+            laluan_fail, ('TIDAK_DIKELASKAN', 'TIDAK_DITUGASKAN', [])
+        )
+        # Fail watak individu: dirujuk oleh indeks watak (02_KANON/PANDUAN_WATAK.yaml),
+        # yang pula dirujuk oleh enjin dan laluan.
+        if laluan_fail.startswith('02_KANON/PANDUAN_WATAK/'):
+            lalai_kelas, lalai_kuasa_rujukan = 'KANON', 'KANON'
+            lalai_pengguna_fail = ['02_KANON/PANDUAN_WATAK.yaml']
+        # Fail lokasi individu: dirujuk oleh indeks lokasi (02_KANON/PANDUAN_LOKASI.yaml),
+        # yang pula dirujuk oleh enjin dan laluan.
+        if laluan_fail.startswith('02_KANON/PANDUAN_LOKASI/'):
+            lalai_kelas, lalai_kuasa_rujukan = 'KANON', 'KANON'
+            lalai_pengguna_fail = ['02_KANON/PANDUAN_LOKASI.yaml']
+        dibina_semula.append({
+            'id_dokumen': lama.get('id_dokumen', 'FAIL-' + re.sub(r"[^A-Z0-9]+", "-", laluan_fail.upper()).strip("-")),
+            'laluan_fail': laluan_fail,
+            'kelas_kandungan': lama.get('kelas_kandungan', lalai_kelas),
+            'kuasa_rujukan': lama.get('kuasa_rujukan', lalai_kuasa_rujukan),
+            'kitar_hayat': lama.get('kitar_hayat', 'KONFIGURASI'),
+            'dasar_bacaan': lama.get('dasar_bacaan', 'LALAI'),
+            'boleh_diubah': lama.get('boleh_diubah', False),
+            'dirujuk_oleh': sorted(set(lama.get('dirujuk_oleh') or []) | set(lalai_pengguna_fail)),
+        })
+    keluaran = {
+        'id_daftar': semasa.get('id_daftar', 'FAIL-DAFTAR-1'),
+        'versi': (AKAR/'VERSI').read_text().strip(),
+        'masa_dijana': date.today().isoformat(),
+        'dijana_oleh': '11_ALAT/bina_semula_daftar.py',
+        'peraturan': semasa.get('peraturan', []),
+        'senarai_fail': dibina_semula,
+    }
+    DAFTAR.write_text(yaml.safe_dump(keluaran, sort_keys=False, allow_unicode=True, width=120), encoding="utf-8")
+    baharu_anak_yatim = [butiran_2['laluan_fail'] for butiran_2 in dibina_semula if not butiran_2['dirujuk_oleh']]
+    print(f"Didaftarkan {len(dibina_semula)} senarai fail; {len(baharu_anak_yatim)} memerlukan tugasan pengguna yang jelas.")
+    for butiran_2 in baharu_anak_yatim: print(f"- {butiran_2}")
+    return 1 if baharu_anak_yatim else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(utama())

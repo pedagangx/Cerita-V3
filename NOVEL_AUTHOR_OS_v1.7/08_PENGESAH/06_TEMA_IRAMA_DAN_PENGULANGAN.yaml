@@ -1,0 +1,24 @@
+id_pengesah: VAL-TEMA-IRAMA-PENGULANGAN
+versi: 1.2.0
+tujuan: "Kesan adegan yang tidak membawa perubahan, penyataan tema secara langsung, motif yang tidak berkembang dan pengulangan teknik penulisan."
+lalai_tahap_keseriusan: AMARAN
+semakan:
+- "Adegan menghasilkan perubahan nilai yang berkekalan."
+- "Tema tergambar melalui pilihan watak."
+- "Makna motif berkembang."
+- "Bentuk adegan terdahulu tidak diulang bulat-bulat."
+- "Pengulangan saluran deria dan metafora terkawal."
+- "Keperluan watak untuk merenung peristiwa tidak dibiarkan tertangguh terlalu lama."
+kegagalan_kod:
+- RENDAH_SVS
+- TEMA_DINYATAKAN_TIDAK_DRAMA
+- MOTIF_STATIK
+- ADEGAN_BENTUK_ULANG
+- DERIA_ULANG
+- RENUNGAN_HUTANG
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

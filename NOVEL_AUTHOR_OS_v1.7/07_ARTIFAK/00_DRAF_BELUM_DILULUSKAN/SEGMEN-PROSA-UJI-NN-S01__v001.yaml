@@ -1,0 +1,248 @@
+id_dokumen: SEGMEN-PROSA-UJI-NN-S01
+tajuk: Ujian Enjin — Nazri × Naimah, Segmen 1 (Peluk, Buka)
+jenis_artifak: SEGMEN_PROSA
+versi_skema: 1.5.0
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: '2026-11-28T15:47:59.018516+00:00'
+dicipta_oleh: LUARAN_MODEL_BELUM_DIPERCAYAI_IMPORT
+gambaran_masukan:
+  id_laluan: LALUAN-RINTIS-PERCUBAAN
+  id_pakej_konteks: UJI-NN-PAKEJ-01
+  konteks_pakej_sha256: 2b4c7e30e575211de4ce748aa7433a950c0126789992a1000d36d0adf7bddcbe
+  versi_sumber:
+  - laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+    sha256: a7e79d6b6bfe94445e66de0eede0c4d83a913caf0718148fa1b7ea5d76c08482
+  - laluan_fail: 00_KAWALAN/INDEKS_PENCETUS.yaml
+    sha256: 569edfda6dfe3d231ef92b6bbbcba4a0c014ab7693f9c8f502003b5f8fa47d2b
+  - laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    sha256: e09df39e698b7fd66d241f49e6bd9041b6282582e3acca922a1cd14d260ed461
+  - laluan_fail: 00_KAWALAN/DASAR_KONTEKS.yaml
+    sha256: 801591334ba5232f91f460c490c9f1d30b7497adef4cbab3eed433d554e1065d
+  - laluan_fail: 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    sha256: ed38ebd606d570761ac1fb11f19fb00dbd3fbe0233b50a8cae615d6ba5d496e3
+  - laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    sha256: f5065bb581242d6a0df9b4ee9d210903eea931e040af3a88dcd74e52c5640aeb
+  - laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    sha256: 9312069778ef596573ace7ce37b92b006805d8bcd4f28f5a7d2dc787f43bb8e6
+  - laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+    sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  - laluan_fail: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    sha256: d6c8991e2847c4c9ade35e60ac3f6edb84ea6a3b6761db2debcee4f4fcb67426
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+  - laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+    sha256: a05bbbd5bea220e1f94ff80954ba610e3983728d43df2290d0a467febd1aee8e
+  - laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+    sha256: b415f8c36d0381cfaed17764caa5d66e1221fb40ca7c66dcf30c0d2886d8052f
+  - laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+    sha256: 4bbcc99b65642a02da5c4247ef3dd5170e98bd2bc4c0da12907575a392f69eba
+  - laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+    sha256: 5497139ccfef9bb80bce0a816eecaf263e692b94ef3316f9c44955d337502655
+  - laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+    sha256: 4b5884a03ce0703428bda6466d5f35955880ddd6ec90a81e21c3835f0707f992
+  - laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+    sha256: 8740b4e961d2edad1dcd9c01bfa37d82309435bca71ccbcbe85305cff4a27252
+  - laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    sha256: 0bc2b5df03237a310ed5a8e7637bc0f1e0c1624210ff8ba70c403585bc35811b
+  - laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    sha256: 3144c8aac537fccc0528b24478624a491e8d000c6c8a09f4e12f74b752579598
+  - laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+    sha256: 67b53f6f4f822dac746dca8cf79097cd8121179ee41b3eb37269e0704d9b9176
+  - laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+    sha256: 50cd717596b2d7ee1d5314e790a0ab02f45b9b455bd5674b5700769407ee4bc4
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+    sha256: 260af65aae65c8df62a273a72e3a6e57f136f32b6356f5c3f8d97f9dfe6be4f3
+  - laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+    sha256: fd7ce3582cd72b3aa186c887b09a518951e632e3364d9c67e7bcc9ba3497d1ea
+  - laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+    sha256: f9b8767ded1f98425be5080c007ed066f9d7313cc23977ea846d8c43eef21d27
+  - laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
+    sha256: b28133653a36c58280924a720f444581b70e001dfbd20db06ac9f377ef68c49b
+  - laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+    sha256: 10694c4dab67e8bb2eb02a0c10d493473b51cc1ad7080f5c7d66c0cfa7a96567
+  - laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
+    sha256: 014e3a9f4ce5b27837fa42453096e615047ef24a9dab7684308ad440c42b28f0
+  - laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+    sha256: ba2e9e49be0cd2f00ea98cd5839e883754d281870f22f9ad72cd61f73e6fc5b3
+  - laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+    sha256: 83bb2f553eb6c85369d7af441ae7cd6259a423cbcf423006b5dbddf62281c6f3
+  - laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+    sha256: d137d43b3b695b1ef4804f458d7c880042a5d2ad7f1dd60284f320b521e9f9f2
+  - laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+    sha256: 63b2b68b95786b37385d29c49ec6293556241f6a5b7ab2567384c47d73f5a5d8
+  - laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+    sha256: 9deb6011d194aedd895a84e4aa7f6e35c9d99c9c04b2c17d24095fbfaf4d2448
+  - laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+    sha256: a5fdbc1e73ef631b5539eb5684ea0bb528a83378d1346a89fb3122db7c489cb2
+  - laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml
+    sha256: e2a90b5ecce784a448739ac49d44fc0ea3fb332bf09c6598f1d55593f73420f1
+  - laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-009_SALINA.yaml
+    sha256: 020ee29ee1fdd7607542db92c9abfd8e7c0ec580fac047ca794730095af84de3
+  - laluan_fail: KONTEKS_DALAM_PERMINTAAN
+    sha256: be83c4e7eeedb0cc21f9ce6c7d51b7344f5cffd8ad0f4fb4611906f8b3ee60d4
+asal_usul:
+- asal_respons_laluan_fail: 12_RINTIS/pelaksanaan/uji-nazri-naimah/s01/respons.md
+  asal_respons_sha256: 3c9913254eacd74de608e3fa8739249c402adf6406def5bf913b32f16a0b5029
+kandungan:
+  id_bab: BAB-UJI-01
+  urutan_bab: 1
+  id_adegan: UJI-NN-INTIM
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  indeks_segmen: 1
+  senarai_id_detik:
+  - PELUK
+  - BUKA
+  segmen_terakhir: false
+  segmen_prosa: 'Hujan berhenti sebaik Nazri sampai ke halaman. Air masih menitis dari cucur atap ke dalam tempayan yang penuh
+    separuh. Dia ketuk pintu dua kali, perlahan, kerana tahu Salina sudah tidur.
+
+
+    Pintu terbuka. Naimah berdiri di sebaliknya, kain lampin baru dilipat di pinggang. Rambutnya lepas, basah di hujung kerana
+    baru mandi. Baju kurung kapas putihnya sudah kusut di bahagian dada, dua tompok gelap yang belum kering.
+
+
+    "Rie." Dia tersenyum, tetapi matanya letih. "Malam-malam ni?"
+
+
+    "Nek suruh hantar kuih." Nazri mengangkat bungkusan daun pisang. "Dia kata akak tak datang petang tadi."
+
+
+    "Salim tak balik." Naimah mengambilnya, membelek, lalu meletakkannya di atas meja tanpa membuka. "Duduk kejap."
+
+
+    Nazri duduk di kerusi rotan. Buaian di sudut berdecit perlahan; bayi di dalamnya menggerakkan tangan dalam tidur. Bilik
+    itu berbau susu dan bedak bayi dan sesuatu yang lebih tua, kapur dinding yang lembap.
+
+
+    Naimah tidak duduk di kerusi. Dia duduk di lantai, bersandar pada kaki kerusi, lututnya hampir menyentuh kaki Nazri.
+
+
+    "Kak Naimah penat ke?"
+
+
+    "Penat." Dia menyandarkan kepalanya pada lutut Nazri. "Bukan penat buat kerja."
+
+
+    Nazri tidak bertanya apa. Dia tahu.
+
+
+    Selepas itu Naimah bangun, mematikan lampu besar, meninggalkan pelita di meja. Dia berdiri di hadapan Nazri, dan kemudian
+    — tanpa kata — dia memeluknya.
+
+
+    Bukan peluk adik. Bukan peluk singkat yang biasa dia beri di pintu dapur Nek Odah. Tangannya masuk ke belakang leher Nazri
+    dan tinggal. Badannya menekan, hangat, dan Nazri dapat merasai nafasnya di tepi telinganya, satu-satu, lambat.
+
+
+    Nazri tidak bergerak. Dia menunggu; kalau dia bergerak, peluk itu akan berakhir.
+
+
+    Naimah tidak melepaskan. Kain bajunya lembut di pipi Nazri. Di bawahnya, badan yang pernah dia lihat dari jauh sepanjang
+    hidupnya menekan; Nazri merasai denyut di bawah tulang rusuknya.
+
+
+    Hujan menitis. Buaian berdecit. Bayi tidak bangun.
+
+
+    Akhirnya Naimah berundur sedikit. Bukan jauh. Cukup untuk melihat muka Nazri.
+
+
+    Dia memandang lama. Nazri melihat sesuatu di matanya — bukan nafsu, belum; lebih kepada keputusan yang sudah dibuat sebelum
+    dia sampai.
+
+
+    "Rie tahu apa akak buat ni?"
+
+
+    "Tahu."
+
+
+    "Salim—"
+
+
+    "Akak yang buat."
+
+
+    Naimah mengangguk, perlahan, seperti mengesahkan sesuatu kepada dirinya sendiri. Kemudian tangannya naik ke butang pertama
+    baju kurungnya.
+
+
+    Butang itu kecil. Kapas. Bunyinya hampir tiada — cuma geseran kain dan kuku. Satu. Dua. Dia membukanya seperti orang membuka
+    baju selepas kerja, cuma kali ini matanya tidak lepas dari mata Nazri.
+
+
+    Baju itu terbuka sampai ke pinggang. Di bawahnya, bra kapas putih, dan di atas kain bra itu, dua tompok susu yang lebih
+    gelap. Naimah tidak menutupnya.
+
+
+    Nazri menelan.
+
+
+    "Jangan tengok macam tu." Suara Naimah rendah, tetapi tidak marah.
+
+
+    "Akak yang buka."
+
+
+    Naimah ketawa kecil — nafas sahaja. Dia memegang tangan Nazri dan meletakkannya di pinggangnya, di atas kain batik yang
+    masih terikat. Kain itu tebal, kemas, ikatan di kiri.
+
+
+    "Buka," katanya.
+
+
+    Jari Nazri mencari simpulan itu. Dia tidak biasa. Simpulannya ketat, dan tangannya berpeluh. Naimah menunggu, tidak membantu;
+    menunggu itu sebahagian daripada apa yang dia mahu.
+
+
+    Buaian berdecit lebih kuat. Bayi mengerakkan badan.
+
+
+    Naimah membeku. Tangannya naik ke dada, menutup bra dengan baju yang terbuka. Dia memandang ke arah buaian, dan untuk
+    tiga saat bilik itu hanya bunyi hujan.
+
+
+    Kemudian bayi diam semula.
+
+
+    Naimah mengeluarkan nafas yang panjang. Dia berpaling kepada Nazri, dan kali ini dia tersenyum — senyum yang berbeza,
+    senyum orang yang baru terlepas.
+
+
+    "Cepat," katanya. Dan dia sendiri yang menarik simpulan kain itu.
+
+
+    Kain batik jatuh ke lantai dengan bunyi berat.'
+  kapsul_sambungan:
+    id_detik_terakhir: BUKA
+    permulaan_segmen_seterusnya: Kain sudah jatuh. Naimah berdiri dalam baju kurung terbuka dan bra kapas; Nazri masih berpakaian
+      penuh. Pelita di meja, buaian di sudut, pintu tidak berkunci.
+    kedudukan_dan_objek_aktif:
+    - Naimah berdiri, baju kurung terbuka ke pinggang, kain batik di lantai
+    - Nazri duduk di kerusi rotan, berpakaian penuh
+    - Buaian bayi di sudut bilik; pelita di atas meja; pintu tidak berkunci
+    kesan_emosi_yang_berlarutan:
+    - Naimah — keputusan sudah dibuat sebelum Nazri sampai; kesepian lebih kuat daripada rasa salah
+    - Nazri — mengikut, bukan memimpin; menunggu dijadikan syarat
+    tindakan_belum_selesai:
+    - Nazri belum menanggalkan pakaiannya sendiri
+    - Posisi pertama belum ditetapkan
+ketidakpastian:
+- Nama dan umur bayi Naimah belum dimuktamadkan dalam kanun; segmen ini hanya menyebut 'bayi'.
+- Salina (9) disebut tidur di bilik belakang — perlu disahkan sama ada dia anak tiri Salim seperti dalam kanun semasa.
+- Unit had: pengarang menyebut '3,200 ayat' untuk bab; enjin memakai 3,200 PERKATAAN. Perlu keputusan.
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+cadangan_penyuntingan:
+- Pertimbangkan menambah satu detik bunyi luar (anjing, motosikal) untuk menguatkan risiko Salim balik.
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null

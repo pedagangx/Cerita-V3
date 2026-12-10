@@ -1,0 +1,36 @@
+id_pengesah: VAL-TAHAP-KETERPERINCIAN-JUSTIFIKASI
+versi: 1.3.0
+tujuan: "Semak bahawa pemerian terperinci memenuhi fungsi cerita, mematuhi had dan mengambil kira akibat selepas adegan."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Semakan kelayakan telah lulus."
+- "Cara pengolahan mematuhi semua had yang berkenaan."
+- "Bukti bagi skor keintiman naratif dan skor nilai adegan telah direkodkan."
+- "Terdapat perubahan yang berkekalan."
+- "Pengulangan mematuhi had."
+- "Kesan selepas adegan telah dirancang."
+- "Pengarang telah meluluskan pengolahan pada aras E4 atau E5."
+- "E0 hingga E5 menetapkan had tanpa mewajibkan urutan menaik."
+- "Setiap paksi pengolahan mempunyai alasan tersendiri."
+- "Setiap perubahan keamatan pada detik cerita mempunyai sebab."
+- "Tiada peningkatan secara automatik."
+- "Bahasa kiasan mengekalkan kejelasan persetujuan dan risiko."
+kegagalan_kod:
+- KELAYAKAN_TIDAK_LULUS
+- TAHAP_KETERPERINCIAN_HAD_MAKSIMUM_MELEBIHI
+- RENDAH_NARATIF_NILAI
+- TIADA_TAHAN_LAMA_PERUBAHAN_KEADAAN
+- SAUH_TERLALU_BANYAK_DIGUNAKAN
+- KESAN_SUSULAN_TIADA
+- PENGARANG_KELULUSAN_TIADA
+- LINEAR_TANGGA_ANDAIAN
+- PAKSI_JUSTIFIKASI_TIADA
+- TIDAK_TERCAUSED_INTENSITI_MELOMPAT
+- AUTOMATIK_PENINGKATAN_BERTAHAP
+- KIASAN_KESELAMATAN_KEKABURAN
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

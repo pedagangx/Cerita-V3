@@ -1,0 +1,42 @@
+id_enjin: ENJIN-CUACA-MUSIM
+versi: 1.3.0
+tugas_kelas: dunia
+tujuan: "Tentukan musim, monsun, cahaya siang, cuaca, hujan dan angin serta kesannya pada tempat dan waktu adegan."
+senarai_masukan:
+- 02_KANON/TAKWIM_KRONOLOGI.yaml
+- 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
+- 02_KANON/PANDUAN_LOKASI.yaml
+- 05_KEADAAN/JAM_INDUK.yaml
+- 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+- 05_KEADAAN/LEJAR_PERISTIWA.yaml
+- 05_KEADAAN/KEADAAN_DUNIA.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_MUSIM_DAN_CUACA_MALAYSIA.md
+syarat_wajib:
+- "cap masa dan zon masa yang tepat"
+- "Lokasi dinyatakan dengan tepat."
+- "jenis_sumber_rujukan diisytiharkan sebagai kanon ramalan atau simulasi"
+- "klimatologi yang tidak dibentangkan sebagai pemerhatian"
+proses:
+- "Rujuk takwim iklim dan nyatakan ketidakpastian pada sempadan musim."
+- "Tentukan fasa cahaya matahari."
+- "Baca atau anggarkan cuaca serta nyatakan tahap keyakinan."
+- "Ambil kira hujan, angin, awan, jarak penglihatan dan suhu."
+- "Jejaki kesan pada permukaan, pakaian, tubuh, bunyi, perjalanan dan peristiwa."
+- "Simpan kesan yang berlarutan serta bahaya yang timbul."
+- "Tandakan bahan berkaitan untuk semakan apabila maklumat cuaca berubah."
+senarai_keluaran:
+- musim_penyelesaian
+- cuaca_gambaran_semasa
+- persekitaran_perubahan_keadaan
+- hilir_kesan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+- 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+dasar_kegagalan: "LABEL_SIMULASI_DAN_KEYAKINAN_ATAU_HENTI; JANGAN_SEKALI_KALI_REKAAN_PEMERHATIAN"

@@ -1,0 +1,45 @@
+id_dasar: KITAR-HAYAT-1
+zon:
+  DRAF:
+    laluan_fail: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    baca_lalai: false
+    kanonik: false
+  DALAM_SEMAKAN:
+    laluan_fail: 07_ARTIFAK/10_DALAM_SEMAKAN
+    baca_lalai: false
+    kanonik: false
+  DILULUSKAN_DAN_DIKUNCI:
+    laluan_fail: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+    baca_lalai: true
+    kanonik: true
+    tidak_dapat_diubah: true
+  DISUNTING:
+    laluan_fail: 07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN
+    baca_lalai: false
+    kanonik: false
+  PENGGUNA_SAHAJA:
+    laluan_fail: 07_ARTIFAK/90_SIMPANAN_KHAS_PENGGUNA
+    baca_lalai: false
+    kanonik: false
+    dasar_bacaan: PENGGUNA_TERANG_SAHAJA
+    dikecualikan_dari_indeks: true
+peralihan:
+- "DRAF->DALAM_SEMAKAN"
+- "DALAM_SEMAKAN->DRAF"
+- "DALAM_SEMAKAN->DITOLAK"
+- "DITOLAK->DRAF"
+- "DALAM_SEMAKAN->DILULUSKAN_DAN_DIKUNCI"
+- "DILULUSKAN_DAN_DIKUNCI->DISUNTING"
+kelulusan_memerlukan:
+- pengarang_pengesahan_pengguna
+- pengesah_lulus
+- diselesaikan_konflik
+- versi
+- sha256
+- kebergantungan_gambaran_semasa
+pengguna_sahaja_buka_pencetus: "/arkib.buka"
+senyap_tulis_ganti: DILARANG
+peralihan_pelaksanaan:
+  pre_kelulusan: 11_ALAT/kitar_hayat_artifak.py
+  kelulusan_kunci: 11_ALAT/luluskan_artifak.py
+  ditolak_lokasi: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN

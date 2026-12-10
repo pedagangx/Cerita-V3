@@ -1,0 +1,70 @@
+id_audit: AUDIT-SEGMEN_PROSA-2026-11-28T16:46:02.838176+00:00
+versi_skema: 1.5.0
+id_proses: SEGMEN_PROSA
+keterangan: Segmen mempunyai pertalian yang jelas, mematuhi had dan disertai kapsul sambungan apabila diperlukan.
+subjek_laluan_fail: 12_RINTIS/pelaksanaan/uji-nazri-naimah/s02/segmen_02.yaml
+subjek_sha256: d3d9915eacc204cf0d77e79356b33938b3162f0a6b8da5813042f9e1b70e65c3
+masa_dicipta: '2026-11-28T16:46:02.838260+00:00'
+status: DISEKAT
+ringkasan:
+  lulus: 4
+  amaran: 0
+  gagal: 0
+  disekat: 1
+semakan:
+- id_semak: prosa_hadir
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: sebenar='Nazri memegang bahunya dan memusingkannya perlahan, dan Naimah membenarkan dirinya dipusingkan seperti
+    orang yang sudah menyerahkan keputusan kepada tangan orang lain. Dinding papan di sisi pintu bilik air itu sejuk di belakangnya,
+    dan dia merasakan sejuk itu menjalar dari tulang belikat ke bawah sementara bahang di dadanya masih membakar. Nazri mengangkat
+    satu pehanya dan menyelukkan lututnya di antara dua kaki Naimah, dan Naimah berdiri di situ dengan sebelah kaki terangkat,
+    tuala masih di lantai, lampu ruang tamu menyala penuh di atas kepalanya.\n\nDan pada saat itulah, ketika lutut Nazri menekan
+    di antara pehanya, kesedarannya datang balik seperti air sejuk disimbah ke muka.\n\nDia sedang berdiri telanjang di rumahnya
+    sendiri, di bawah lampu ruang tamu, dan lelaki yang tangannya memegang pehanya itu ialah adik kandungnya sendiri — anak
+    lelaki yang dia tolong mandikan ketika dia berumur tujuh tahun, budak yang dia ajar mengaji selepas maghrib, budak yang
+    dia panggil Rie sejak dia boleh bercakap. Suaminya tiada dan anak tirinya tidur di bilik tengah dengan pintu nipis yang
+    tidak pernah betul-betul rapat. Anaknya sendiri tidur dalam buaian di bilik belakang, dan buaian itu berkeriut perlahan
+    setiap kali bayi itu bergerak.\n\nDia sepatutnya menolak, memakai tuala semula, masuk bilik dan tidak keluar sehingga
+    Nazri pulang. Tetapi tubuhnya tidak mahu menolak, dan itulah perkara yang paling menakutkan — bukan Nazri, bukan dosa,
+    tetapi hakikat bahawa dia sudah tahu apa yang dia mahu sejak pintu bilik air terbuka tadi, dan dia hanya menunggu seseorang
+    melakukan sesuatu supaya dia tidak perlu memutuskan sendiri.\n\nNazri menundukkan kepala ke dadanya. Dia mencium tulang
+    selangka Naimah dahulu, kemudian turun perlahan ke atas, dan ketika mulutnya sampai ke puting yang masih penuh susu itu,
+    Naimah mengeluarkan bunyi pertama yang benar-benar keluar dari kerongkongnya — bukan erangan, tetapi desahan panjang yang
+    bergetar, seperti orang yang menahan nafas terlalu lama dan akhirnya dilepaskan. Nazri menghisap, dan Naimah merasakan
+    susu itu keluar sedikit di bawah lidahnya, dan dia terkejut dengan betapa sensitifnya bahagian tubuh yang selama tiga
+    bulan ini hanya tahu tugas memberi makan. Setiap hisapan mengalir terus ke bawah perutnya, ke satu tempat yang sudah basah
+    dan tidak sabar, dan lututnya mula bergetar sehingga dia terpaksa memegang bahu Nazri untuk berdiri tegak.\n\nNazri melepaskan
+    mulutnya dan mendongak, dan Naimah melihat matanya dalam jarak yang terlalu dekat untuk berbohong.\n\n"Rie," katanya,
+    dan suaranya pecah di tengah perkataan.\n\nNazri tidak menjawab dengan ayat. Dia membuka butang seluar dengan satu tangan,
+    menurunkannya sekadar cukup, dan Naimah melihat zakar itu keluar dari kain — tebal, urat menonjol, kepala licin dan berwarna
+    lebih gelap daripada kulit di sekelilingnya. Dia tidak pernah melihat zakar adiknya sejak dia kecil, dan yang dia lihat
+    sekarang bukan lagi badan budak. Dia tidak menoleh dan tidak menutup mata, hanya melihat, dan dia tahu Nazri melihat dia
+    melihat.\n\nNazri mengangkat pehanya lebih tinggi dan meletakkan kepala zakarnya di mulut faraj Naimah, dan berhenti di
+    situ tanpa menolak masuk. Naimah merasakan tekanan itu, bulat dan hangat, menekan di tempat yang paling dia inginkan,
+    dan seluruh badannya menggigil sekali seperti orang kesejukan walaupun udara malam itu tidak sejuk.\n\nNazri menunggu
+    tanpa menolak masuk, dan Naimah tahu dia sedang ditanya.\n\nJawapannya keluar bukan sebagai ayat. Dia menggerakkan pinggulnya
+    sedikit ke depan, dan Nazri menerima jawapan itu dan masuk perlahan-lahan — tidak menujah, tetapi menekan dan membuka
+    jalan sedikit demi sedikit, dan Naimah merasakan dinding dalamannya mengembang untuk menerima sesuatu yang lebih tebal
+    daripada yang pernah dia rasakan sejak tiga bulan lalu. Dia menahan nafas dan Nazri juga menahan nafas, kemudian dia masuk
+    sepenuhnya, dan kedua-duanya berdiri diam di situ, tersandar pada dinding papan yang sejuk, dengan lampu ruang tamu menyala
+    di atas kepala mereka dan buaian di bilik belakang masih berkeriut.'
+- id_semak: senarai_id_detik
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: sebenar=['DINDING', 'SEDAR', 'HISAP', 'MASUK']
+- id_semak: indeks_segmen
+  status: LULUS
+  jenis: MEDAN_GTE
+  butiran: sebenar=2
+- id_semak: irama_ayat_aliran
+  status: LULUS
+  jenis: IRAMA_AYAT
+  butiran: ayat=25 median=20 nisbah_pendek=0.0% larian_pendek=0 terpanjang=51
+- id_semak: naratif_aliran_semakan
+  status: DISEKAT
+  jenis: MANUAL_PERAKUAN
+  butiran: Ujian manual diperlukan
+bukti: {}
+perakuan: {}
+laporan_sha256: a3c1c09e56c6a7f64ef9c9a489be40aaa0c34cb43569218c1f4c40b7a83cb0b4

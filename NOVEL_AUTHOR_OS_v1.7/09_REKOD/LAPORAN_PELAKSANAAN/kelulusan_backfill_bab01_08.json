@@ -1,0 +1,14 @@
+{
+  "muatan": {
+    "versi": 1,
+    "id_kelulusan": "6c8b1a60c3ea4e9c8da2cf887df41a79",
+    "id_projek": "NOVEL-SEGITIGA-LARANGAN-001",
+    "tindakan": "TRANSAKSI_KEADAAN",
+    "skop_sha256": "469b711b0fe4838e99fdc1c4dbb6d564378431498c37c29fc0fb2b7f1797593c",
+    "penyemak": "N N",
+    "dikeluarkan_pada": "2026-12-06T00:50:51.957124+00:00",
+    "luput_pada": "2026-12-06T01:50:51.957124+00:00"
+  },
+  "id_kunci": "PENGARANG-435fae9e8eb94647be8e093b1f0d7bf5",
+  "tandatangan": "ca99f298b6177a81d7d4577dd6bc895a3919e1ee4d91842c7de8dfc6461b18a7d5b4720d287caa00c00a169948b4fb9e0c2974c8f7914eb4038a82822933a809"
+}

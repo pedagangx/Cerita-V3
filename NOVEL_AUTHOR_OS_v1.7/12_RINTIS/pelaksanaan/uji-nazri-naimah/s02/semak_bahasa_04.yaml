@@ -1,0 +1,15 @@
+id_laporan: MELAYU-JAMINAN-MUTU-segmen_04-2026-11-28T16:46:03.452310+00:00
+versi_skema: 1.5.0
+masa_dicipta: '2026-11-28T16:46:03.452331+00:00'
+laluan_masukan: 12_RINTIS/pelaksanaan/uji-nazri-naimah/s02/segmen_04.yaml
+masukan_sha256: 29012a68fdea0e0a6d5a2206bb5356ad8bd0b9b329bfd2fc8f0c5bfaca4b186e
+medan: null
+status: LULUS
+skop: SARINGAN_AWAL_PERLU_DISERTAI_SEMAKAN_BAHASA_DAN_PERTIMBANGAN_PENUTUR_JATI
+ukuran:
+  perkataan: 406
+  aksara: 2661
+dasar_dilindungi_bahagian: DIALEK_PERALIHAN_BAHASA_NAMA_DAN_PETIKAN_DIKECUALIKAN_DARIPADA_SEMAKAN_PENCERITA
+dapatan: []
+wajib_manual_semakan: false
+laporan_sha256: 6b9ca672e70a51a400147fff94e39bf46b5142b16b32a94d855e68768926251b

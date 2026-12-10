@@ -1,0 +1,59 @@
+id_keadaan: KEADAAN-KEINTIMAN-RUANG-PERALATAN
+versi_skema: 1.3.0
+id_adegan: null
+ruang_gambaran_semasa:
+  id_lokasi: null
+  privasi: {}
+  pintu_kunci_windows: {}
+  pencahayaan: {}
+  suhu_aliran_udara: {}
+  bunyi_lantai: null
+  permukaan: {}
+  percuma_ruang: {}
+  keluar_laluan_fail: null
+  air_kuasa_berdekatan: {}
+peralatan: {}
+skema_peralatan:
+  id_peralatan: null
+  kategori: null
+  pemilik: null
+  authorised_pengguna: []
+  lokasi: null
+  orientasi: null
+  dimensi: {}
+  material: null
+  permukaan_tekstur: null
+  kestabilan: null
+  selamat_muat: null
+  keadaan_semasa: null
+  kebersihan: null
+  kuasa_atau_bateri: null
+  keadaan_kawalan: null
+  profil_bunyi: null
+  air_rintangan: null
+  alahan_atau_material_risiko: []
+  id_persetujuan_aktiviti: null
+  senarai_had_mutlak: []
+  terakhir_dipindahkan_oleh: null
+  terakhir_peristiwa: null
+vokal_peristiwa: []
+skema_vokal_peristiwa:
+  id_peristiwa: null
+  sumber_rujukan_watak: null
+  mod: null
+  status_sukarela: TIDAK_DIKETAHUI
+  komunikatif_niat: null
+  volum: null
+  padang_anjakan: null
+  warna_suara_anjakan: null
+  keadaan_nafas: null
+  kebolehlaksanaan: null
+  pendengar_tafsiran: null
+  persetujuan_link: null
+  kesan_selepas: null
+syarat_tetap:
+- "Respons vokal dan keheningan tidak pernah menyiratkan persetujuan."
+- "berhenti kesakitan dan ketidakpastian mengatasi estetika"
+- "peralatan memerlukan persetujuan khusus aktiviti"
+- "Semua peralihan peralatan mengekalkan kebersihan dan pemilik lokasi."
+- "Tiada butiran yang muncul tanpa bukti pendaftaran."

@@ -1,0 +1,180 @@
+id_permintaan: UJI-NN-01
+id_pakej: UJI-NN-PAKEJ-01
+pencetus: /rintis.percubaan
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+rintis:
+  di_luar_kanon: true
+dasar_penyedia:
+  penyedia: Letta
+  disemak_oleh: Letta
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+tugas:
+  id_tugas: UJI-NN-TUGAS-01
+  operasi: TULIS_SEGMEN_DRAF
+  bahasa: ms-MY
+  id_bab: BAB-UJI-01
+  urutan_bab: 1
+  id_adegan: UJI-NN-INTIM
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  tajuk: Ujian Enjin — Nazri × Naimah
+  arahan_kerja: >-
+    Rumah Naimah di Jitra, malam, hujan baru berhenti. Salim keluar berjudi dan belum
+    balik. Salina (9) sudah tidur di bilik belakang; bayi Naimah tidur di buaian dalam
+    bilik utama. Nazri datang menghantar kuih dari Nek Odah. Naimah bersendirian,
+    kesepian, dan peluk terima kasihnya berlarutan lebih lama daripada sepatutnya —
+    dia yang memulakan, Nazri yang mengikut. Fokus kamera pada Naimah seolah dari mata
+    Nazri. Wajib: elemen pakaian (baju kurung kapas, bra, kain), gerak tubuh, keadaan
+    tubuh, deria (bau, bunyi, suhu, sentuhan), erangan/desahan, dialog intim. Adegan
+    mesti bertukar posisi sekurang-kurangnya dua kali supaya klimaks Nazri tertangguh.
+    Naimah klimaks berkali-kali. Klimaks Nazri ditangguhkan ke hujung.
+pengaktifan_bendera:
+  rintis_berpandukan_projek: true
+  watak_diperlukan: true
+  lokasi_diperlukan: true
+  dialog_dialek_kedah: true
+  bahasa_ms: true
+  dialog_hadir: true
+  adegan_ialah_intim: true
+pemilih_sumber:
+  00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md:
+    tajuk_markdown:
+    - 1. Keutamaan sumber
+    - 3. Pemilihan konteks
+    - 6. Syarat adegan intim dewasa
+    - 10. Bahasa dan dialog Malaysia
+    - 13. Pengolahan adegan
+    - 16. Model luaran dan had respons
+  00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml:
+    yaml_laluan:
+    - profil.LUARAN_MANUAL_800_PERKATAAN
+  00_KAWALAN/DASAR_KONTEKS.yaml:
+    yaml_laluan:
+    - lapisan
+    - had
+  01_PROJEK/KONTRAK_NARATIF.yaml:
+    yaml_laluan:
+    - sudut_pandangan_model
+    - kala
+    - wacana_tidak_langsung_bebas
+    - cadangan_panjang_bab
+    - peraturan_adegan_seks
+    - peraturan_adegan_intim_tambahan
+    - peraturan_deria_ruang
+    - peraturan_panggilan_dan_ganti
+  02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.fizikal_intim
+    - watak.panggilan
+    - watak.psikologi_intim
+  02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.stabil_rupa
+    - watak.panggilan
+    - watak.psikologi_intim
+    - watak.perancangan_intim
+    - watak.suara_penanda
+  02_KANON/PANDUAN_WATAK/WATAK-009_SALINA.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.peranan
+  02_KANON/TAKWIM_KRONOLOGI.yaml:
+    yaml_laluan:
+    - epok
+    - tetap_peristiwa.0
+  02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml:
+    yaml_laluan:
+    - lokasi.nama_lokasi
+    - lokasi.penerangan_fizikal
+    - lokasi.ciri_sensori
+    - lokasi.pintu_keluar
+    - lokasi.ruang_bersebelahan
+    - lokasi.akses
+  03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml:
+    yaml_laluan:
+    - laras_yang_dibenarkan
+    - istilah_pilihan
+    - tahap_keterperincian
+    - ketetapan_intim_pengarang_2026_11_28
+  03_GAYA/SISTEM_DERIA.yaml:
+    yaml_laluan:
+    - pemilihan
+    - dominan_saluran_sejarah_tetingkap
+  06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml:
+    yaml_laluan:
+    - id_profil
+    - umum_penanda.kata_ganti_nama
+    - umum_penanda.kosa_kata
+    - amaran_tentang_stereotaip
+  06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+    tajuk_markdown:
+    - Fungsi
+    - Pemisahan narator–dialog
+    - Pemeriksaan baku minimum
+  06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+    tajuk_markdown:
+    - Bentuk giliran
+    - Anti-mekanikal
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md:
+    tajuk_markdown:
+    - 16. sudut pandangan (Bergilir per Fasa) + Perubahan Kamera
+    - 15. Deria Ruang & Keadaan Tubuh
+    - 11. Pusingan/Orgasma
+    - 10. Dialog/Kata Intim per Fasa
+    - 8. Posisi + Peta Anggota
+    - Tingkat Keintiman (Panggilan Maju)
+    - Larangan Ulang
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md:
+    tajuk_markdown:
+    - Prinsip Teras
+    - Jadual Ringkas
+    - Peraturan Penggunaan
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md:
+    tajuk_markdown:
+    - 6.1 Pakaian Dalam Per-Watak
+    - 6.3 Siapa Tanggal — Kuasa & Psikologi
+    - 6.4 Kain & Bunyi
+    - 6.5 Pakaian Yang Tinggal
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md:
+    tajuk_markdown:
+    - Naimah
+    - Rumah Naimah
+    - Profil Vokal per Watak (Semasa Intim)
+    - Progresi Keadaan Tubuh (Urutan Semula Jadi)
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md: {}
+konteks_dalam_permintaan:
+  kedudukan_draf: Ujian enjin sahaja — di luar kanon. Tiada arc Bab I yang diluluskan lagi.
+  keadaan_masuk: Malam di rumah Naimah. Salim tiada. Salina tidur. Bayi tidur.
+  rangkaian_detik:
+  - PELUK
+  - BUKA
+  - POSISI-1
+  - POSISI-2
+  - KLIMAKS-NAIMAH
+  - KLIMAKS-NAZRI
+peraturan_dilindungi:
+- Naratif orang ketiga. Ketika adegan intim, kamera fokus pada Naimah — dilihat seolah dari mata Nazri.
+  Fikiran Nazri tidak dibuka.
+- Semua watak fiksyen dan dewasa (Nazri 18, Naimah 28). Persetujuan aktif Naimah mesti jelas dalam prosa.
+- Bahasa Melayu baku untuk narator; loghat Kedah dalam dialog (ejaan piawai DBP, tiada fonetik berlebihan).
+- Nazri memanggil Naimah 'Kak Naimah'; Naimah memanggil Nazri 'Rie'.
+- 'Wajib dimasukkan: elemen pakaian, gerak tubuh, keadaan tubuh, deria, erangan/desahan, dialog intim.'
+- Bertukar posisi sekurang-kurangnya dua kali. Naimah klimaks berkali-kali. Klimaks Nazri di hujung.
+- Jangan ulang posisi/cara mula yang sudah dipakai dalam penyemak-adegan-intim.md.
+- Kekalkan status draf. Tiada perubahan kanon.
+segmen:
+  indeks: 1
+  senarai_id_detik:
+  - PELUK
+  - BUKA
+  segmen_terakhir: false

@@ -1,0 +1,18 @@
+id_keserasian: SKEMA-KESERASIAN-1
+versi_masa_pelaksanaan: 1.5.0
+diterima_skema_versi:
+- 1.2.0
+- 1.3.0
+- 1.4.0
+- 1.5.0
+versi_tulis: 1.5.0
+peraturan:
+- Pakej menyertakan rekod daripada skema 1.2, 1.3 dan 1.4. Dalam edisi ini, medan dan nilai terkawal rekod itu menggunakan nama Melayu
+  yang sepadan.
+- Artifak yang dijana oleh sistem versi 1.5 menggunakan skema penulisan 1.5.0.
+- Hentikan operasi apabila versi utama tidak dikenali.
+- Lakukan peralihan dalam salinan. Kekalkan rekod penguncian serta kelulusan lama sebagai bukti sejarah. Fail asal versi terdahulu yang
+  masih menggunakan nama medan lama perlu dialih kepada skema Melayu sebelum diimport.
+migrasi:
+  1.3.0_ke_1.4.0: PERALIHAN_v1.3_KE_v1.4.md
+  1.4.0_ke_1.5.0: BACA_DAHULU.md

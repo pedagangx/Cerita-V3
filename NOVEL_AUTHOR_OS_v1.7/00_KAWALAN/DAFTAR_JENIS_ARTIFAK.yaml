@@ -1,0 +1,56 @@
+id_daftar: ARTIFAK-SENARAI-JENIS-1
+versi: 1.3.0
+skema_asas: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+jenis_tidak_diketahui_artifak: TOLAK
+senarai_jenis:
+  SEGMEN_PROSA:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_segmen_prosa.yaml
+    penerbit_laluan:
+    - LALUAN-RESPONS-IMPORT
+    approvable: false
+  PLOT_RINGKAS:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_plot_ringkas.yaml
+    penerbit_laluan:
+    - LALUAN-PLOT-RINGKAS
+    approvable: true
+  PLOT_TERPERINCI:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_plot_terperinci.yaml
+    penerbit_laluan:
+    - LALUAN-PLOT-TERPERINCI
+    approvable: true
+  KONTRAK_BAB:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_kontrak_bab.yaml
+    penerbit_laluan:
+    - LALUAN-PLOT-TERPERINCI
+    approvable: true
+  KONTRAK_ADEGAN:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_kontrak_adegan.yaml
+    penerbit_laluan:
+    - LALUAN-ADEGAN-RANCANGAN
+    approvable: true
+  RANCANGAN_ADEGAN_INTIM:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_rancangan_adegan_intim.yaml
+    penerbit_laluan:
+    - LALUAN-KEINTIMAN-ADEGAN
+    - LALUAN-ADEGAN-PENGOLAHAN
+    approvable: true
+  DRAF_PROSA:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_draf_prosa.yaml
+    penerbit_laluan:
+    - LALUAN-ADEGAN-PROSA
+    approvable: true
+  HASIL_PENYUNTINGAN:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_hasil_penyuntingan.yaml
+    penerbit_laluan:
+    - LALUAN-PENYUNTINGAN
+    approvable: true
+  PENYUSUNAN_MANUSKRIP:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_penyusunan_manuskrip.yaml
+    penerbit_laluan:
+    - LALUAN-SUSUN-MANUSKRIP
+    approvable: true
+  CADANGAN:
+    skema: 00_KAWALAN/SKEMA_ARTIFAK/skema_cadangan.yaml
+    penerbit_laluan:
+    - LALUAN-CADANGAN
+    approvable: true

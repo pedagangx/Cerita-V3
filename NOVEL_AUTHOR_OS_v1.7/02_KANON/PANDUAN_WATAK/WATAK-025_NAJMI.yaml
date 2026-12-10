@@ -1,0 +1,28 @@
+id_dokumen: WATAK-025
+id_watak: WATAK-025
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Najmi
+  kelahiran_tarikh: '1972-12-17'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - abang Nazri
+  - anggota tentera
+  - tunang Suraya
+  panggilan:
+    naratif: Najmi
+    umum: Abang Mi
+    oleh_protagonis: Abang Mi
+    kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
+    intim: '—'
+    nota_panggilan: 'Keputusan pengarang 29 Nov 2026: kekal. Hierarki adik-beradik tidak runtuh.'
+  nota: 'Anggota tentera — sedang dalam perkhidmatan pada 1996. Belum dihantar sebagai askar PBB; dihantar KEMUDIAN, ketika Nazri belajar di London.'
+  peranan_seks: tiada
+  status_hubungan: Bertunang dengan Suraya
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

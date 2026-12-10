@@ -1,0 +1,165 @@
+id_dokumen: SL-B02-SEGMEN-01
+tajuk: Ilmu yang Diangkat, bahagian 1
+jenis_artifak: SEGMEN_PROSA
+versi_skema: 1.5.0
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: '2026-11-28T05:57:05.286689+00:00'
+dicipta_oleh: LUARAN_MODEL_BELUM_DIPERCAYAI_IMPORT
+gambaran_masukan:
+  id_laluan: LALUAN-RINTIS-PERCUBAAN
+  id_pakej_konteks: SL-B02-PAKEJ-01
+  konteks_pakej_sha256: 233fd8ca9d16d69d84e8ef418386701f939b8f5598b5a78a3c3138d6a7f19586
+  versi_sumber:
+  - laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+    sha256: 694c6d70f5a7286679cdc0e4a659a0c7349dff6f897a5d63d343e9461b730275
+  - laluan_fail: 00_KAWALAN/INDEKS_PENCETUS.yaml
+    sha256: 569edfda6dfe3d231ef92b6bbbcba4a0c014ab7693f9c8f502003b5f8fa47d2b
+  - laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    sha256: e09df39e698b7fd66d241f49e6bd9041b6282582e3acca922a1cd14d260ed461
+  - laluan_fail: 00_KAWALAN/DASAR_KONTEKS.yaml
+    sha256: 801591334ba5232f91f460c490c9f1d30b7497adef4cbab3eed433d554e1065d
+  - laluan_fail: 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    sha256: ed38ebd606d570761ac1fb11f19fb00dbd3fbe0233b50a8cae615d6ba5d496e3
+  - laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    sha256: f5065bb581242d6a0df9b4ee9d210903eea931e040af3a88dcd74e52c5640aeb
+  - laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    sha256: 9312069778ef596573ace7ce37b92b006805d8bcd4f28f5a7d2dc787f43bb8e6
+  - laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+    sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  - laluan_fail: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    sha256: d6c8991e2847c4c9ade35e60ac3f6edb84ea6a3b6761db2debcee4f4fcb67426
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+  - laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+    sha256: f8e5ebea2da758c519090da41ce0f7dc6fb82e3265c638c8dfdb1536414206af
+  - laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+    sha256: 84387ed96bc1e09fe1568c6e9868af82b91f2163caf9c073b9fcafd1032c5ca7
+  - laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+    sha256: 1a8aceda189cd83516ce7abc79bddf680f6729848e1f2308f0217ec7ce7a2491
+  - laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+    sha256: a5951ba26baf9af672739bf42c3da47429dc18d246ada73cd4019e1efb59b21c
+  - laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+    sha256: 8740b4e961d2edad1dcd9c01bfa37d82309435bca71ccbcbe85305cff4a27252
+  - laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    sha256: 0bc2b5df03237a310ed5a8e7637bc0f1e0c1624210ff8ba70c403585bc35811b
+  - laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    sha256: 3144c8aac537fccc0528b24478624a491e8d000c6c8a09f4e12f74b752579598
+  - laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+    sha256: 67b53f6f4f822dac746dca8cf79097cd8121179ee41b3eb37269e0704d9b9176
+  - laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+    sha256: 50cd717596b2d7ee1d5314e790a0ab02f45b9b455bd5674b5700769407ee4bc4
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+    sha256: 260af65aae65c8df62a273a72e3a6e57f136f32b6356f5c3f8d97f9dfe6be4f3
+  - laluan_fail: KONTEKS_DALAM_PERMINTAAN
+    sha256: 4c650326a28334c98ba194d31dc0279543dde73423186f96b33365827b5d549c
+asal_usul:
+- asal_respons_laluan_fail: 12_RINTIS/pelaksanaan/bab-02/s01/respons.txt
+  asal_respons_sha256: 01056fedac7a49bf703e3f05439f4e8e968d65885369aafb77072dac721e1bf3
+kandungan:
+  id_bab: BAB-02
+  urutan_bab: 2
+  id_adegan: B02-KUNJUNGAN
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  indeks_segmen: 1
+  senarai_id_detik:
+  - NAMA
+  segmen_terakhir: false
+  segmen_prosa: 'Namanya sudah ada dalam buku Nek Odah. Rozita nampak ekor huruf z itu terjulur dari bawah piring, panjang
+    dan senget macam mata kail yang pernah tersangkut pada ibu jarinya. Dia masih di muka pintu, memegang dua ekor kembung
+    dalam mangkuk tingkat yang sudah kehilangan tingkat atasnya.
+
+
+    “Awat nama saya ada di situ?”
+
+
+    Nek Odah mengalihkan piring. Memang namanya. Di sebelahnya ada satu garisan pendek, kemudian kertas kosong sampai ke tepi.
+
+
+    “Tadi ada orang sebut nama hang,” kata Nek Odah.
+
+
+    “Siapa?”
+
+
+    “Mulut aku sendiri. Masuklah dulu, Ita. Air ikan dah menitik atas kaki hang.”
+
+
+    Sejuknya baru terasa apabila ditegur. Rozita melangkah masuk, mengesat buku lalinya dengan hujung kain. Dari surau di
+    seberang kebun masih kedengaran suara orang berwirid selepas maghrib. Dia memilih waktu itu supaya sempat pulang sebelum
+    Lokman selesai mengasah pisau untuk berniaga esok. Dekat sangat rumah mereka. Dari gerainya dia dapat melihat orang mengibas
+    alas kaki di tangga bidan. Malam ini tiga belas langkah di antara dua pagar itu terasa cukup jauh untuk dia berlatih satu
+    ayat sampai lancar. Sekarang ayat itu hilang.
+
+
+    “Ikan ni elok lagi,” katanya. “Kalau Nek Odah nak masak asam, jangan buang kepala.”
+
+
+    Nek Odah menjenguk ke dalam mangkuk. “Hang pernah nampak kepala ikan dalam tong sampah aku?”
+
+
+    Rozita ketawa juga. Sejak dulu kalau dia beri ikan, perempuan tua ini lebih suka mengorek pipinya daripada makan isi.
+    Yang menyuruh jangan buang kepala itu mulut orang yang sudah sampai ke rumah jiran dan tiba-tiba mahu balik.
+
+
+    Nazri muncul di pintu dapur dengan kain lap tersangkut di bahu. Selama ini Rozita menyangka dia masih boleh mengagak tinggi
+    budak itu dengan memandang takuk pada tiang gerai. Dulu di situlah Nazri dan budak-budak lain beratur minta ditanda dengan
+    pensel. Apabila Nazri melangkah melintasi ambang bilik, dia terpaksa menundukkan kepala sedikit.
+
+
+    “Rie simpan ikan ni, Nek?”
+
+
+    “Tanya orang yang bawa.”
+
+
+    Nazri menghulurkan tangan. Rozita masih memegang tangkai mangkuknya. Semasa dia teragak-agak, setitik air jatuh lagi,
+    kali ini ke papan di antara kaki mereka. Nazri meletakkan kain lap di bawah mangkuk, kemudian mengangkat kedua-duanya
+    sekali. “Nanti Rie pulangkan mangkuk, Kak Ita.”
+
+
+    Bunyi langkahnya menghala ke dapur. Nek Odah menarik kerusi rotan ke sisi meja kecil. Di lantai terbentang tilam nipis
+    yang biasa dilihat Rozita dari tingkap. Dia memilih kerusi. Dari situ dia dapat memerhatikan buku itu. Sampulnya dibuat
+    daripada kotak biskut, bahagian gambar disembunyikan di sebelah dalam. Secebis lengan budak lelaki yang memegang biskut
+    kelihatan dekat tulang buku.
+
+
+    “Lokman ada mai?” tanyanya.
+
+
+    Nek Odah menarik piring ke tepi. Ada bulatan coklat bekas teh di atas kertas. “Suami hang tak ada kena-mengena dengan
+    tulisan aku.”
+
+
+    Kalau begitu, siapa yang menyangka dia perlu datang? Sebelah pagi tadi dia sendiri pun belum berani mengakuinya. Rozita
+    mengusap bekas tangkai mangkuk pada telapak tangannya. Dua jalur merah makin pudar, sedangkan pada meja itu namanya tertulis
+    dengan dakwat.
+
+
+    “Nek Odah,” katanya. Dari dapur terdengar bunyi air paip. Dia menunggu sehingga bunyi air itu menutup suaranya. “Kalau
+    saya cakap, jangan tulis dulu.”'
+  kapsul_sambungan:
+    id_detik_terakhir: NAMA
+    permulaan_segmen_seterusnya: Nek Odah dan Rozita berdua di ruang hadapan. Rozita mahu didengar sebelum ditulis.
+    kedudukan_dan_objek_aktif:
+    - Rozita di kerusi rotan
+    - buku terbuka atas meja
+    - Nazri membawa ikan dan mangkuk ke dapur
+    kesan_emosi_yang_berlarutan:
+    - Rozita curiga siapa yang menyampaikan namanya
+    tindakan_belum_selesai:
+    - Nyatakan tujuan kedatangan Rozita.
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+cadangan_penyuntingan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null

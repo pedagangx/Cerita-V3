@@ -1,0 +1,54 @@
+id_dokumen: KANON-FASA-LOKASI
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_NOVEL.yaml
+sumber_keputusan: 01_PROJEK/KEPUTUSAN_PENGARANG.yaml DISEMBER-MINDMAP-027
+keterangan: >-
+  Peta fasa cerita mengikut lokasi — mindmap pengarang 29 Nov 2026. Bab disusun
+  mengikut lokasi; tiada jumlah bab tetap (panjang ikut jalan cerita, banyak watak).
+  Watak wanita baharu akan muncul di setiap fasa lokasi — senarai daripada pengarang
+  (belum diberi). Arc dan jalan cerita bab akan datang daripada pengarang.
+fasa:
+- id: FASA-1
+  lokasi: Kampung / Felda Jitra / Sekolah Tingkatan 6 (SMK Rancangan Felda)
+  garis_masa: Mei 1996 - Ogos 1996
+  status_garis_masa: TETAP
+  nota: >-
+    Peristiwa pembuka cerita (28 Feb - Apr 1996) mendahului fasa ini dalam lokasi yang
+    sama; sempadan fasa mengikut penekanan lokasi, bukan pemotongan peristiwa.
+- id: FASA-2
+  lokasi: London (A-Level; kemudian Bachelor Perakaunan)
+  garis_masa: September 1996 - Jun 2000 (4 tahun)
+  status_garis_masa: TETAP
+  garis_masa_terperinci:
+  - A-Level intensif satu tahun — September 1996 hingga Jun 1997 (diluluskan pengarang 29 Nov 2026)
+  - UCAS tutup 15 Disember 1996 — permohonan ijazah untuk kemasukan Sept 1997
+  - Keputusan A-Level Ogos 1997; cuti panjang Jun-September 1997 — window pulang kampung pertama
+  - Ijazah Perakaunan King's College London — September 1997 hingga Jun 2000 (kanun-rekaan diluluskan pengarang — "fiksyen, tidak perlu tepat")
+  - Cuti musim panas setiap tahun degree (Jun-Sept) — window pulang kampung berulang
+  watak_wanita_fasa:
+  - Amirah (WATAK-018) — pelajar LLB Law King's College London; fakulti undang-undang King's sebenar, tiada flag fiksyen
+  nota: >-
+    Senarai watak wanita lain Fasa 2 menunggu pengarang. Kolej A-Level tidak dinamakan
+    dalam kanun (tidak menyekat cerita).
+- id: FASA-3
+  lokasi: Kampung / Felda Jitra (pulang selepas habis belajar)
+  garis_masa: GARIS_MASA_NANTI
+  status_garis_masa: MENUNGGU_PENGARANG
+- id: FASA-4
+  lokasi: Bandar Jitra (tinggal sementara mencari kerja / bekerja)
+  garis_masa: GARIS_MASA_NANTI
+  status_garis_masa: MENUNGGU_PENGARANG
+- id: FASA-5
+  lokasi: Kuala Lumpur (memulakan perniagaan)
+  garis_masa: GARIS_MASA_NANTI
+  status_garis_masa: MENUNGGU_PENGARANG
+- id: FASA-6
+  lokasi: Bandar Jitra (beli rumah untuk Halimah tinggal)
+  garis_masa: GARIS_MASA_NANTI
+  status_garis_masa: MENUNGGU_PENGARANG
+peraturan_bab:
+- Tiada jumlah bab tetap — panjang ikut jalan cerita (banyak watak).
+- Bab disusun mengikut fasa lokasi di atas.
+- Setiap bab yang memperkenalkan watak wanita baharu (belum diperkenalkan sebelum ini) wajib pengenalan show-don't-tell — pengenalan, bentuk tubuh, usia dan perwatakan masuk dalam naratif mengalir (06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-watak.md seksyen 11).
+- Arc dan jalan cerita bab datang daripada pengarang — maklumat Bab 1 dan Bab 2 sedia ada jangan bercampur dengan arc baharu kelak.

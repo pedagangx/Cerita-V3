@@ -1,0 +1,24 @@
+versi: '1.6'
+# Arahan kraf projek. Semua tajuk di bawah merujuk kepada seksyen sebenar.
+petikan:
+  kamera:
+    fail: PANDUAN_SUSUNAN_GERAK_DAN_RUANG_ADEGAN_INTIM.md
+    tajuk: [Kamera naratif]
+  posisi:
+    fail: RUJUKAN_KEDUDUKAN_TUBUH_UNTUK_KECERDASAN_BUATAN.md
+    tajuk: ["1. Prinsip pengelasan"]
+  peralihan:
+    fail: PANDUAN_SUSUNAN_GERAK_DAN_RUANG_ADEGAN_INTIM.md
+    tajuk: [Tatabahasa transisi, Kebolehlaksanaan]
+  cahaya:
+    fail: PANDUAN_PERSEKITARAN_PERMUKAAN_DAN_PENCAHAYAAN.md
+    tajuk: [Cahaya]
+  audio:
+    fail: SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+    tajuk: [Anti-mekanikal]
+  suhu:
+    fail: PANDUAN_PERSEKITARAN_PERMUKAAN_DAN_PENCAHAYAAN.md
+    tajuk: [Suhu dan udara]
+  sentuhan:
+    fail: PANDUAN_PERSEKITARAN_PERMUKAAN_DAN_PENCAHAYAAN.md
+    tajuk: [Permukaan dan tekstur (kesan terhadap tubuh dan prosa)]

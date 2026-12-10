@@ -1,0 +1,35 @@
+kes_umur:
+- id_kes: sebelum_hari_jadi
+  kelahiran_tarikh: '2000-10-01'
+  pada_tarikh: '2026-09-16'
+  dijangka_umur: 25
+- id_kes: pada_hari_jadi
+  kelahiran_tarikh: '2000-09-16'
+  pada_tarikh: '2026-09-16'
+  dijangka_umur: 26
+- id_kes: selepas_hari_jadi
+  kelahiran_tarikh: '1990-02-10'
+  pada_tarikh: '2026-09-16'
+  dijangka_umur: 36
+kes_ekonomi:
+- id_kes: kewajipan_tekanan
+  cecair_aset: 1200
+  boleh_diakses_kredit: 300
+  dimuktamadkan_obligasi: 900
+  segera_kos: 250
+  dijangka_tersedia: 350
+- id_kes: negatif_pilihan
+  cecair_aset: 100
+  boleh_diakses_kredit: 0
+  dimuktamadkan_obligasi: 250
+  segera_kos: 20
+  dijangka_tersedia: -170
+kes_penglihatan:
+- id_kes: berita_laten
+  peristiwa_pada: 10
+  laten_jam: 4
+  diketahui_pada: 14
+- id_kes: terus_saksi
+  peristiwa_pada: 22
+  laten_jam: 0
+  diketahui_pada: 22

@@ -1,0 +1,45 @@
+id_pengesah: VAL-MAKNA-TERSIRAT-KIASAN-PENGOLAHAN
+versi: 1.3.0
+tujuan: "Semak sebab di sebalik makna tersirat, pengetahuan yang mewujudkan ironi dramatik, keselarasan metafora, fungsi pemerian dan paksi pengolahan adegan."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Setiap contoh makna tersirat mempunyai ujaran nyata, tujuan peribadi, tekanan, isyarat, tafsiran dan perubahan."
+- "Watak yang menjadi pusat sudut pandangan dapat mengesan isyarat tersebut."
+- "Bezakan pengetahuan pembaca, pendengar dan watak yang menjadi pusat sudut pandangan."
+- "Jangan memberikan makna tetap kepada sikap diam tanpa bukti."
+- "Makna tersirat tidak diwajibkan pada setiap giliran."
+- "Perkara yang dibandingkan, imej pembanding dan persamaan antara keduanya selaras."
+- "Imejan sesuai dengan suara watak dan laras projek."
+- "Semak pengulangan metafora dan gerak isyarat yang baru digunakan."
+- "Kiasan mengekalkan kejelasan persetujuan, risiko, had dan pergerakan."
+- "Pemerian, penceritaan langsung atau gabungan kedua-duanya memenuhi fungsi serta rentak adegan."
+- "Semua paksi pengolahan mematuhi had."
+- "Perubahan keamatan mempunyai sebab dan peralihan yang dapat diikuti."
+- "Keamatan tidak wajib meningkat secara berterusan atau mencapai kemuncak."
+- "Arahan berhenti, kesakitan, keraguan dan penarikan persetujuan menghendaki tindakan dihentikan atau diredakan."
+- "Pengolahan utama menghasilkan perubahan dan kesan yang berkekalan."
+kegagalan_kod:
+- MAKNA_TERSIRAT_TANPA_KEKURANGAN
+- MAKNA_TERSIRAT_TANPA_ISYARAT
+- SUDUT_PANDANGAN_ISYARAT_BOCOR
+- PENGETAHUAN_LAPISAN_RUNTUH
+- DIAM_TETAP_MAKNA
+- MAKNA_TERSIRAT_PADA_SETIAP_GILIRAN
+- CAMPURAN_METAFORA
+- GENERIK_IMEJAN_KATALOG
+- SUARA_IMEJAN_TIDAK_SEPADAN
+- IMEJAN_PENGULANGAN
+- KIASAN_PERSETUJUAN_KEKABURAN
+- PERIKAN_CERITAKAN_FUNGSI_TIDAK_SEPADAN
+- PENGOLAHAN_HAD_MAKSIMUM_MELEBIHI
+- TIDAK_TERCAUSED_INTENSITI_MELOMPAT
+- AUTOMATIK_PENINGKATAN_BERTAHAP
+- BREK_TIDAK_ESKALASI
+- TAHAN_LAMA_PERUBAHAN_KEADAAN_TIADA
+- KESAN_SUSULAN_TIADA
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

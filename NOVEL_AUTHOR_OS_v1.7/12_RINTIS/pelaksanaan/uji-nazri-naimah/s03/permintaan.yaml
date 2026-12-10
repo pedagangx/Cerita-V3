@@ -1,0 +1,50 @@
+id_permintaan: RANGKA-1-Kuih ke Rumah Naimah
+id_laluan: LALUAN-ADEGAN-PROSA
+pencetus: /adegan.prosa
+tugas:
+  id_bab: BAB-1
+  tajuk_bab: Kuih ke Rumah Naimah
+  tujuan_adegan: Naimah mula bergantung pada Nazri; benih kebergantungan ditanam
+  bahasa: ms-MY
+pengaktifan_bendera:
+  watak_diperlukan: true
+  lokasi_diperlukan: true
+  bahasa_ms: true
+  dialog_hadir: true
+  kraf_prosa_diperlukan: true
+  kraf_umur_18_30_diperlukan: true
+pemilih_sumber:
+  02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.panggilan
+    - watak.stabil_rupa
+    - watak.fizikal_intim
+    - watak.psikologi_intim
+    - watak.perancangan_intim
+    - watak.suara_penanda
+    - watak.profil_dialek
+    - watak.status_hubungan
+    - watak.peranan
+  02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.panggilan
+    - watak.stabil_rupa
+    - watak.psikologi_intim
+    - watak.perancangan_intim
+    - watak.suara_penanda
+    - watak.profil_dialek
+    - watak.status_hubungan
+    - watak.peranan
+  02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml:
+    yaml_laluan:
+    - lokasi.nama_lokasi
+    - lokasi.penerangan_fizikal
+    - lokasi.ciri_sensori
+    - lokasi.pintu_keluar
+    - lokasi.ruang_bersebelahan
+    - lokasi.akses
+    - lokasi.risiko

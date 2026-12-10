@@ -1,0 +1,75 @@
+---MULA_RESPONS_SISTEM_PENGARANG---
+artifak:
+  id_dokumen: SL-B02-SEGMEN-03
+  tajuk: Ilmu yang Diangkat, bahagian 3
+  jenis_artifak: SEGMEN_PROSA
+  kandungan:
+    id_bab: BAB-02
+    urutan_bab: 2
+    id_adegan: B02-KUNJUNGAN
+    urutan_adegan: 1
+    id_kontrak_adegan_sumber: null
+    indeks_segmen: 3
+    senarai_id_detik:
+    - PILIHAN
+    segmen_terakhir: false
+    segmen_prosa: |-
+      “Kak Ita nak berita baik dulu ka berita buruk?”
+
+      “Yang baik.”
+
+      “Ikan selamat.”
+
+      Dari belakang badannya Nazri mengeluarkan tangkai mangkuk, sebatang dawai melengkung dengan kedua-dua hujungnya terbuka. Mangkuk itu sendiri tersemat di bawah lengannya. Sebaik sahaja Nek Odah nampak apa yang dipegang cucunya, dia tertawa sampai kena pegang lutut.
+
+      “Kalau hang di kedai, Rie, malam ni juga hang kena bayar ganti.”
+
+      “Dah lama longgar,” kata Rozita. “Bagi sini.”
+
+      Nazri meletakkan kedua-duanya di atas meja. Mangkuk itu sudah dicuci dan ditelangkupkan. Di bawah tapaknya ada secalit cat kuku merah, pudar tinggal sebesar biji lada. Dulu semasa kenduri, lima enam orang akan membawa mangkuk yang sama ke dapur orang kahwin. Dia mengenal yang miliknya melalui tanda kecil itu. Sudah berapa lama dia tidak melihat warna asalnya? Merah buah saga. Muda sungguh tangan yang menyapunya dahulu.
+
+      “Ada playar, Nek?” tanya Nazri.
+
+      “Dalam laci. Tapi kalau Kak Ita ada lagi yang nak diceritakan pada Nek, tinggalkan mangkuk tu dulu.”
+
+      Nazri memandang Rozita. Kedua-dua tapak tangannya yang basah diletakkan pada rusuk seluar. Dia sungguh-sungguh menunggu. Jarang benar orang menunggu begitu di hadapan Rozita. Pelanggan menunggu ikan siap disiang. Lokman menunggu pintu dibuka. Ini lain. Satu anggukan atau gelengan daripadanya akan membawa budak itu pergi atau mendekat.
+
+      “Ambil playar tu,” katanya. “Biar kak tunjuk. Kalau hang kepit kuat sangat, lagi sekali patah.”
+
+      Dahulu, setiap kali diberi kerja, budak ini akan menjawab, tahu dah, sambil berlari. Kali ini dia datang semula, menghulurkan alat itu dengan hulunya menghadap Rozita, kemudian duduk bersila di kaki meja. Rozita membetulkan satu telinga mangkuk sementara Nazri menahan tepinya. Dahinya berkerut. Dari dekat, Rozita nampak kesan luka halus yang membelah kening kirinya. Bekas bucu peti ikan, kalau dia ingat betul.
+
+      “Yang ni kerja peti kak dulu, kan?” Dia menunjuk pada keningnya sendiri.
+
+      “Lain tu. Peti Kak Ita kena sebelah sini.” Nazri menunjukkan siku. “Kening ni kerja Rie sendiri. Kayuh basikal sambil pandang belakang.”
+
+      “Apa yang elok sangat di belakang sampai parit di depan pun hang tak nampak?”
+
+      “Siapa kata ada yang elok? Anjing kejar.”
+
+      Ketawanya terlepas dahulu, nyaring betul dalam bilik kayu sekecil itu. Nek Odah bangun dan pergi ke dapur. Bunyi seliparnya menyeret di lantai berselang-seli dengan bunyi tangkai yang diketuk Nazri pada tepi mangkuk. Ting. Ting. Dia berhenti untuk menguji sambungannya.
+
+      “Cuba Kak Ita angkat.”
+
+      Rozita mengangkatnya. Tangkai itu menanggung berat mangkuk, dan apabila dia menghayunnya sedikit, mangkuk itu bergoyang lurus. Nazri mendongak. Seketika itu Rozita terlupa apa jawapan bagi orang yang telah selesai menolongnya. Matanya tertahan pada satu kedut kecil di sudut mata Nazri yang belum habis tertawa.
+
+      Kemudian Nazri menoleh ke arah dapur, dan yang mengejutkannya ialah betapa dia mahu muka itu berpaling semula. Ini rupanya perasaan yang tadi begitu susah hendak disebutnya. Datang juga. Di rumah orang. Kepada orang yang salah.
+
+      Dia menurunkan mangkuk. “Duduklah sat, Nazri. Kak belum habis cakap.”
+
+      Nazri kembali duduk. Kali ini Rozita tahu siapa yang telah memanggilnya.
+kapsul_sambungan:
+  id_detik_terakhir: PILIHAN
+  permulaan_segmen_seterusnya: Rozita meminta Nazri duduk. Bunyi dari lorong akan menguji keberaniannya.
+  kedudukan_dan_objek_aktif:
+  - mangkuk kosong yang telah dibaiki di meja
+  - buku dan pensel di sisi Rozita
+  - Nek Odah di dapur
+  - Nazri di lantai
+  kesan_emosi_yang_berlarutan:
+  - Rozita mahu Nazri memandangnya dan menyedari akibat perasaan itu
+  tindakan_belum_selesai:
+  - Rozita perlu menyelesaikan perkara namanya dalam buku.
+cadangan_perubahan: []
+ketidakpastian: []
+cadangan_penyuntingan: []
+---TAMAT_RESPONS_SISTEM_PENGARANG---

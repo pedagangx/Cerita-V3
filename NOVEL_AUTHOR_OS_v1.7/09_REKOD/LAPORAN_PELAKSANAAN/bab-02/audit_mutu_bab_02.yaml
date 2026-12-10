@@ -1,0 +1,28 @@
+id_audit: AUDIT-MELAYU_JAMINAN_MUTU-2026-11-28T05:57:41.084385+00:00
+versi_skema: 1.5.0
+id_proses: MELAYU_JAMINAN_MUTU
+keterangan: Bahasa pencerita diperiksa secara berasingan daripada dialog dan petikan dialek yang dilindungi.
+subjek_laluan_fail: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/BAB_02_ILMU_YANG_DIANGKAT.yaml
+subjek_sha256: 21a4663a0b7eb03d3f4a5009899310cb370d06c12995e7ce85d668dba9fa4917
+masa_dicipta: '2026-11-28T05:57:41.084385+00:00'
+status: DISEKAT
+ringkasan:
+  lulus: 1
+  amaran: 0
+  gagal: 0
+  disekat: 1
+semakan:
+- id_semak: laporan
+  status: LULUS
+  jenis: BUKTI_LAPORAN_LULUS
+  butiran: laporan status LULUS
+- id_semak: dbp_ketidakpastian_semakan
+  status: DISEKAT
+  jenis: MANUAL_PERAKUAN
+  butiran: Ujian manual diperlukan
+bukti:
+  laporan_melayu_jaminan_mutu:
+    laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/bab-02/bahasa_bab_02.yaml
+    sha256: d63691042a17ff071e3b5e94c625139e4de53780902308c78b26540c09754742
+perakuan: {}
+laporan_sha256: e048f0e332cf517d6e7429e57e403cba2ae1fcb426b5956c47bca10e6ba81d74

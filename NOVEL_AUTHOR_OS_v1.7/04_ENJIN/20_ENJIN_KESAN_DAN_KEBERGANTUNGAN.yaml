@@ -1,0 +1,31 @@
+id_enjin: ENJIN-KESAN-KEBERGANTUNGAN
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Jejaki kesan perubahan sumber terhadap laluan, artifak, keadaan dan rekod penguncian sebelum perubahan dimuktamadkan."
+senarai_masukan:
+- 00_KAWALAN/DAFTAR_FAIL.yaml
+- 00_KAWALAN/DAFTAR_LALUAN.yaml
+- 05_KEADAAN/KEADAAN_KEBERGANTUNGAN_LAPUK.yaml
+- 05_KEADAAN/KEADAAN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+rujukan: []
+syarat_wajib: []
+proses:
+- "Kenal pasti sumber yang berubah."
+- "Telusuri semua bahan dan proses yang menggunakan sumber itu."
+- "Kelaskan kesannya."
+- "Tandakan cadangan yang perlu disemak semula."
+- "Lindungi rekod penguncian."
+- "Nyatakan turutan pembinaan semula."
+senarai_keluaran:
+- laporan_kesan
+- lapuk_set
+- bina_semula_rancangan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

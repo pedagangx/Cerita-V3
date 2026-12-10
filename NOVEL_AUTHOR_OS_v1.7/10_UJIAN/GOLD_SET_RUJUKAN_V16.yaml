@@ -1,0 +1,17 @@
+kes:
+- id_dijangka: RUJ-9CC244BCC9FB1360
+  id_kes: G01
+  kueri: Hierarki keputusan
+- id_dijangka: RUJ-9B8B327D7B535C5C
+  id_kes: G02
+  kueri: Pemisahan narator–dialog
+- id_dijangka: RUJ-35B18347E5173D4E
+  id_kes: G03
+  kueri: Pemeriksaan baku minimum
+- id_dijangka: RUJ-669C02C896774A3C
+  id_kes: G04
+  kueri: Bentuk giliran
+- id_dijangka: RUJ-2F25379E3F9AAF46
+  id_kes: G05
+  kueri: Anti-mekanikal
+versi: 1.6.0

@@ -1,0 +1,6 @@
+id_keadaan: KEADAAN-KEBERGANTUNGAN
+versi_skema: 1.2.0
+kebergantungan: {}
+lapuk_artifak: {}
+bina_semula_beratur: []
+pemansuhan: "Perubahan huluan bergantung pada artifak yang basi; artifak yang dikunci memerlukan penggantian versi"

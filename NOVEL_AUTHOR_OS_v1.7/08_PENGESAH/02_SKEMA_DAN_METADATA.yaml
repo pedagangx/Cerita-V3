@@ -1,0 +1,21 @@
+id_pengesah: VAL-SKEMA-METADATA
+versi: 1.2.0
+tujuan: "Sahkan kontrak antara muka bagi artifak dan enjin."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Artifak mengandungi semua medan wajib."
+- "ID dokumen kekal sepanjang hayatnya."
+- "Enjin mengandungi semua medan wajib."
+- "Cadangan perubahan keadaan diasingkan daripada kandungan."
+- "Artifak yang diluluskan mempunyai medan penguncian."
+kegagalan_kod:
+- SKEMA_TIADA
+- ID_MUTASI
+- DIBUKA_KUNCI_DILULUSKAN
+- PERUBAHAN_KEADAAN_TERBENAM
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

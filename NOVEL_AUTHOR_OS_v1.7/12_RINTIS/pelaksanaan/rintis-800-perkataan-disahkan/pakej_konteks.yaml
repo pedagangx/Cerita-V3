@@ -1,0 +1,824 @@
+id_pakej: CTX-RINTIS-001
+versi_skema: 1.5.0
+masa_dicipta: '2026-11-28T05:59:06.201885+00:00'
+id_laluan: LALUAN-RINTIS-PERCUBAAN
+tugas:
+  id_tugas: RINTIS-ADEGAN-001-SEG-001
+  operasi: OLAH_PROSA_SEGMEN
+  bahasa: ms-MY
+  id_bab: CH01
+  urutan_bab: 1
+  id_adegan: SC01
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: RINTIS-ADEGAN-KONTRAK-001
+  arahan_kerja: Tulis satu segmen pembukaan ringkas dalam Bahasa Melayu baku dengan dialog semula jadi. Jangan tambah fakta
+    di luar konteks.
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+dasar_penyedia:
+  penyedia: SIMULASI_MANUAL_RUJUKAN
+  disemak_oleh: SISTEM_RINTIS
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+konteks_senarai:
+  wajib_senarai_sumber:
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  - 00_KAWALAN/DASAR_KONTEKS.yaml
+  - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+  - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+  - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+  - 03_GAYA/LARAS_BAHASA.yaml
+  - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+  dimuatkan_senarai_sumber:
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  - 00_KAWALAN/DASAR_KONTEKS.yaml
+  - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+  - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+  - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+  - 03_GAYA/LARAS_BAHASA.yaml
+  - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+  - 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+  - 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+  - KONTEKS_DALAM_PERMINTAAN
+  tidak_diketahui_senarai_sumber: []
+  penyekat: []
+  ukuran:
+    aksara: 25957
+    perkataan: 3374
+    ketat_token_bilangan_tersedia: false
+senarai_sumber:
+- laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: DIPILIH_LALUAN_UNJURAN
+  sha256: 694c6d70f5a7286679cdc0e4a659a0c7349dff6f897a5d63d343e9461b730275
+  pemilihan: YAML_LALUAN:LALUAN-RINTIS-PERCUBAAN
+  aksara: 2126
+  perkataan: 292
+  kandungan:
+    id_laluan: LALUAN-RINTIS-PERCUBAAN
+    laluan:
+      id_laluan: LALUAN-RINTIS-PERCUBAAN
+      keterangan: Sediakan tugas rintis dengan skop dan had yang jelas untuk model luaran. Hasil rintis berada di luar kanon
+        novel.
+      enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+      urutan_bacaan_wajib:
+      - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+      - 00_KAWALAN/DASAR_KONTEKS.yaml
+      - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+      - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+      - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+      - 03_GAYA/LARAS_BAHASA.yaml
+      - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+      masukan_bersyarat:
+      - apabila: bahasa_ms
+        laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+      - apabila: dialog_hadir
+        laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+      - apabila: dialog_dialek_kedah
+        laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+      syarat_wajib:
+      - Hasil rintis berada di luar kanon.
+      - Unit keluaran dinyatakan dengan jelas.
+      pengesah:
+      - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+      - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+      - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+      zon_keluaran: 12_RINTIS/pelaksanaan
+      mutasi: false
+      memerlukan_pengesahan_pengguna: false
+- laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: e09df39e698b7fd66d241f49e6bd9041b6282582e3acca922a1cd14d260ed461
+  pemilihan: PENUH_MARKDOWN
+  aksara: 9755
+  perkataan: 1289
+  kandungan: '# Panduan induk Sistem Pengarang Novel
+
+
+    Gunakan panduan ini untuk memilih laluan kerja, menyediakan bahan bagi model dan mengesahkan hasil. Spesifikasi penyediaan
+    versi 1.5 dalam `00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.5.md` menghuraikan binaan sistem. Spesifikasi versi 1.3 disimpan
+    untuk menelusuri perubahan.
+
+
+    ## 1. Keutamaan sumber
+
+
+    Ikut arahan semasa pengguna, kemudian kontrak projek yang diluluskan, kanon yang dikunci, keadaan yang diperoleh daripada
+    kanon dan peristiwa, panduan gaya, bahan rujukan dan akhirnya kaedah anggaran enjin. Jika sumber bercanggah, rekodkan
+    butir percanggahan dan minta keputusan pengarang. Tandakan status setiap fakta sama ada telah dimuktamadkan, diterbitkan
+    daripada rekod lain, dicadangkan atau masih belum diketahui.
+
+
+    ## 2. Urutan kerja
+
+
+    1. Cari pencetus dalam `INDEKS_PENCETUS.yaml` dan buka laluan yang sepadan dalam `DAFTAR_LALUAN.yaml`.
+
+    2. Semak semua syarat wajib sebelum memuatkan rujukan tambahan atau membina pilihan kreatif.
+
+    3. Baca fail wajib mengikut turutan yang ditetapkan. Sertakan fail bersyarat apabila syaratnya dipenuhi.
+
+    4. Sediakan pakej konteks. Rekodkan sumber, keadaan pada waktu cerita, unit ukuran dan had keluaran.
+
+    5. Jalankan enjin yang dinamakan. Hasilkan artifak mengikut skema dan catat cadangan perubahan keadaan secara berasingan.
+
+    6. Jalankan pengesah bagi laluan tersebut. Keputusan `GAGAL` menghalang kelulusan. Keputusan `AMARAN` memerlukan keputusan
+    pengarang yang direkodkan.
+
+    7. Simpan hasil baharu di `07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN` dan tunggu kelulusan manusia.
+
+    8. Selepas kelulusan, rekodkan peristiwa serta perubahan keadaan dalam satu urus niaga. Sediakan rekod penguncian dan
+    tandakan bahan bergantung yang perlu disemak semula.
+
+
+    ## 3. Pemilihan konteks
+
+
+    Hadkan bahan bacaan kepada tugas semasa. Fakta yang belum diketahui kekal terbuka sehingga ada bukti atau keputusan pengarang.
+    Bahan rujukan memperincikan latar dan meningkatkan ketepatan penceritaan. Apabila rujukan bercanggah dengan kanon atau
+    kontrak kandungan, ikut keutamaan sumber.
+
+
+    Simpanan khas pengguna dikecualikan daripada carian, pengindeksan dan ringkasan biasa. Akses memerlukan arahan `/arkib.buka`
+    bersama ID dokumen tertentu dalam permintaan semasa.
+
+
+    ## 4. Keadaan dan masa cerita
+
+
+    Hitung umur daripada tarikh lahir dan waktu adegan mengikut jam induk. Setiap adegan mempunyai waktu mula dan tamat, tempoh,
+    lokasi, sudut pandangan dan saluran yang membolehkan maklumat diketahui. Rekodkan peristiwa yang mengubah dunia cerita,
+    tindakan watak, hubungan, ekonomi, pengetahuan, pakaian, keadaan tubuh, motif atau jalinan cerita. Watak di luar sudut
+    pandangan turut mempunyai niat, kegiatan dan tempoh tindakan sendiri.
+
+
+    ## 5. Kemunasabahan tindakan watak
+
+
+    Pertimbangkan kepercayaan, hasrat dan niat watak bersama-sama sumber, tekanan, hubungan, keadaan ekonomi, tubuh serta
+    pengetahuannya. Gunakan skor kemunasabahan untuk mengenal pasti tindakan yang kurang meyakinkan. Tambah persediaan cerita
+    atau ubah tindakan apabila perlu. Tindakan yang bercanggah dengan kebiasaan watak masih boleh diterima jika ada pencetus,
+    pengorbanan dan akibat yang dapat diikuti oleh pembaca.
+
+
+    ## 6. Syarat adegan intim dewasa
+
+
+    Periksa umur setiap watak pada waktu adegan, keupayaan membuat keputusan, persetujuan aktif bagi kegiatan tertentu dan
+    kebebasan menarik balik persetujuan. Tolak paksaan, ugutan, eksploitasi kuasa dan kategori yang dilarang. Patuhi had mutlak.
+    Apabila brek mencapai 4 atau lebih, atau terdapat isyarat berhenti, hentikan tindakan, pastikan keadaan watak dan kurangkan
+    keamatan mengikut keperluan.
+
+
+    Panduan induk versi terdahulu menyebut sekurang-kurangnya **21 tahun**. Kontrak projek menyebut had umum **18 tahun**
+    dan menetapkan **21 tahun** untuk tema tertentu. Hentikan tugas yang bergantung pada tafsiran bercanggah dan rujuk pengarang.
+    Bezakan dorongan, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan persetujuan.
+
+
+    Bagi setiap detik, semak kedudukan tubuh, ruang dan kebolehlaksanaan peralihan. Selepas adegan, rekodkan kesan emosi,
+    perubahan hubungan, keadaan tubuh dan pakaian, risiko, pengetahuan baharu dan kesan jangka panjang.
+
+
+    ## 7. Penggunaan formula
+
+
+    Rujuk `DAFTAR_FORMULA.yaml` untuk julat skor, wajaran, tafsiran dan peraturan bagi setiap formula. Gunakan skor untuk
+    menyusun pilihan dan mengenal pasti kelemahan. Setiap adegan intim utama memerlukan fungsi dramatik, perubahan yang berkekalan,
+    kaitan dengan petunjuk terdahulu dan akibat yang dapat dijejaki. Semua syarat kelayakan dan kelulusan pengarang tetap
+    terpakai.
+
+
+    ## 8. Kitar hayat dan penguncian
+
+
+    Artifak bermula sebagai draf. Draf boleh diserahkan untuk semakan dan dipulangkan. Artifak dalam semakan boleh ditolak
+    atau diluluskan dan dikunci. Artifak yang ditolak boleh dibuka semula sebagai draf. Versi yang sudah diganti kekal tersedia
+    untuk audit. Rekodkan pelaku, sebab dan resit bernilai cincangan bagi setiap peralihan. Rekod penguncian mengandungi ID
+    dokumen, versi, nilai cincangan, penyemak, waktu dan senarai kebergantungan. Pembetulan pada versi terkunci memerlukan
+    versi baharu.
+
+
+    ## 9. Syarat menyelesaikan tugas
+
+
+    Sertakan metadata, asal usul, gambaran masukan, perkara yang belum pasti, laporan pengesah, cadangan perubahan keadaan,
+    keputusan tertangguh dan zon penyimpanan. Daftarkan setiap fail sistem statik bersama kegunaan atau fail yang membacanya.
+    Pastikan hasil yang dijana semasa pelaksanaan mempunyai pengenal tersendiri dan dapat ditelusuri melalui rekod sumber,
+    rekod pelaksanaan atau rekod kitar hayat.
+
+
+    ## 10. Bahasa dan dialog Malaysia
+
+
+    Pencerita menggunakan bahasa Melayu baku. Sebelum menulis dialog, tentukan penutur, pendengar, hubungan, tujuan ujaran,
+    latar daerah dan bahasa yang dikuasai. Bina susunan ayat dan irama percakapan sebelum memilih penanda dialek. Negeri digunakan
+    sebagai indeks. Biografi dan daerah sebenar watak membantu menentukan pertuturan. Pada kepekatan dialek 3 hingga 5, dapatkan
+    semakan penutur jati. Jalankan pengesah bahasa dan dialog sebelum mengemukakan prosa untuk kelulusan.
+
+
+    ## 11. Suara, ruang dan cuaca
+
+
+    Tentukan cap masa, zon waktu dan lokasi sebelum memilih musim, fasa cahaya matahari dan keadaan cuaca. Jejaki kesan hujan,
+    angin dan cahaya pada permukaan, pakaian, perjalanan, pergerakan dan bunyi. Rekodkan suara asal watak, perubahan suara,
+    jarak pendengar, bunyi latar dan kesan yang masih tinggal. Bezakan anggaran iklim daripada pemerhatian cuaca sebenar.
+    Tentukan ciri suara daripada sumber tentang watak tersebut.
+
+
+    ## 12. Makna tersirat dan bahasa kiasan
+
+
+    Kenal pasti ujaran luaran, tujuan awam dan peribadi, emosi yang dirasai dan diperlihatkan, pengetahuan setiap watak serta
+    tafsiran pembaca dan pendengar. Semak perubahan yang berlaku selepas setiap detik cerita. Pilih metafora dan kiasan yang
+    serasi dengan sudut pandangan, kemudian rekodkan imejan yang telah digunakan. Pilih pemerian atau penceritaan langsung
+    mengikut fungsi dan rentak adegan. Persetujuan yang diperlukan mesti dinyatakan dengan jelas.
+
+
+    ## 13. Pengolahan adegan
+
+
+    E0 hingga E5 menandakan had keterperincian. Tentukan sepuluh paksi pengolahan secara berasingan. Keamatan boleh meningkat,
+    bertahan, menurun, berhenti atau disambung semula. Pencerita juga boleh beralih daripada sesuatu detik atau meredakan
+    adegan. Jejaki keadaan suara, peralatan dan ruang. Penggunaan peralatan memerlukan maklumat asal usul, keadaan, kebersihan,
+    kebenaran, persetujuan khusus dan pergerakan di lokasi. Utamakan isyarat berhenti, kesakitan, keraguan atau penarikan
+    persetujuan.
+
+
+    ## 14. Medan yang belum diputuskan
+
+
+    Sertakan soalan, pihak berkuasa membuat keputusan, medan sasaran dan laluan yang terhalang bagi setiap perkara yang masih
+    wajib diselesaikan. Ikut kaedah dalam `PADANAN_MEDAN_BELUM_DIPUTUSKAN.yaml`. Tunggu keputusan bagi maklumat kanon yang
+    belum disahkan.
+
+
+    ## 15. Jenis artifak dan penyusunan manuskrip
+
+
+    Semak `DAFTAR_JENIS_ARTIFAK.yaml` sebelum menghasilkan plot, kontrak bab atau adegan, rancangan adegan intim, prosa, hasil
+    penyuntingan atau manuskrip. Penyusun manuskrip hanya menerima draf prosa dengan status diluluskan dan dikunci serta rekod
+    penguncian yang sah. Ia menetapkan urutan bab dan adegan secara tekal, memeriksa hubungan dalam graf naratif dan menjana
+    nilai cincangan bagi hasilnya. Semak kekurangan dan kemutakhiran bukti sebelum menyediakan versi keluaran.
+
+
+    ## 16. Model luaran dan had respons
+
+
+    Gunakan ID dan versi tepat untuk memilih sumber. Patuhi dasar penyedia model dan jangan simpan maklumat pengesahan akaun.
+    Respons luaran bermula sebagai draf yang belum disahkan. Jalankan penghurai, semakan skema, semakan syarat dan semakan
+    bahasa sebelum meminta kelulusan manusia. Had aktif ialah 800 patah perkataan bagi keseluruhan respons, termasuk metadata.
+    Gunakan kapsul sambungan untuk meneruskan adegan yang dipecahkan kepada beberapa segmen. Profil aksara dan token mempunyai
+    unit serta syaratnya sendiri.
+
+
+    ## 17. Rekod konteks dan lebihan muatan
+
+
+    Bagi setiap pelaksanaan, senaraikan fail, versi, nilai cincangan, bahagian yang dipilih, bahan yang diketepikan, halangan
+    dan ukuran konteks. Muatkan artifak mengikut ID serta versi. Jika bahan melebihi had, kurangkan lapisan pilihan mengikut
+    dasar yang ditetapkan. Hentikan tugasan apabila bahan wajib masih tidak muat. Elakkan pemotongan senyap.
+
+
+    ## 18. Pengesahan dan urus niaga
+
+
+    Periksa laluan laporan, nilai cincangan masukan, tandatangan laporan dan padanannya dengan subjek semasa. Pembetulan bahasa
+    mesti mengekalkan plot, kanon dan bahagian dialog terkawal. Sahkan nilai cincangan asas, jalankan simulasi, periksa token
+    kelulusan, catat urus niaga dan laksanakan perubahan yang diluluskan. Jika pelaksanaan terhenti, gunakan jurnal untuk
+    memulihkan keadaan setakat yang dapat disahkan. Model luaran mengemukakan cadangan melalui draf.
+
+    '
+- laluan_fail: 00_KAWALAN/DASAR_KONTEKS.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: 801591334ba5232f91f460c490c9f1d30b7497adef4cbab3eed433d554e1065d
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1721
+  perkataan: 222
+  kandungan:
+    id_dasar: KONTEKS-DASAR-1
+    versi: 1.5.0
+    prinsip:
+      tersedia_data_ialah_tidak_aktif_konteks: true
+      induk_ialah_penghala_tidak_gudang: true
+      tepat_artifak_penyelesaian: true
+      senyap_pemotongan: DILARANG
+      semantik_capaian_semula_peranan: SANDARAN_SAHAJA
+    lapisan:
+      L0_SYARAT_TETAP:
+        keutamaan: 0
+        boleh_digugurkan: false
+      L1_PROJEK:
+        keutamaan: 1
+        boleh_digugurkan: false
+      L2_CERITA_TETINGKAP:
+        keutamaan: 2
+        boleh_digugurkan: false
+      L3_ADEGAN_KAPSUL:
+        keutamaan: 3
+        boleh_digugurkan: false
+      L4_TUGAS_RUJUKAN:
+        keutamaan: 4
+        boleh_digugurkan: true
+      L5_CONTOH:
+        keutamaan: 5
+        boleh_digugurkan: true
+    medan_keutamaan:
+      WAJIB_P0:
+        boleh_digugurkan: false
+      P1_KEBERGANTUNGAN:
+        boleh_digugurkan: false
+      P2_KETONJOLAN:
+        boleh_digugurkan: true
+      P3_PADA_TUNTUTAN:
+        muat_sahaja_apabila_terang: true
+      P4_ARKIB_PENGGUNA_SAHAJA:
+        muat_sahaja_apabila_terang: true
+        semantik_cari: false
+    had:
+      maksimum_tidak_dipilih_markdown_aksara: 12000
+      maksimum_dipilih_rujukan_aksara: 8000
+      mutlak_pakej_aksara: 120000
+      wajib_keluaran_simpanan: true
+    melebihi_had_urutan:
+    - JATUH_L5_CONTOH
+    - JATUH_RENDAH_KETONJOLAN_P3
+    - JATUH_RENDAH_KETONJOLAN_P2
+    - KEHENDAKI_RUJUKAN_PEMILIH
+    - BERPECAH_OLEH_DETIK
+    - GAGAL_KONTEKS_MELEBIHI_HAD
+    jangan_sekali_kali_jatuh:
+    - peraturan keselamatan dan kelayakan dewasa yang sedang berkuat kuasa
+    - tugas semasa dan kontrak keluaran
+    - kontrak yang khusus bagi adegan tersebut
+    - keadaan semasa watak dan hubungannya
+    - kronologi penting dan pengetahuan watak yang menjadi pusat sudut pandangan
+    - dasar bahasa
+    - bahagian teks yang dilindungi
+    dasar_direktori:
+      artifak_direktori: VERSI_KEHENDAKI_TEPAT_DOKUMEN_ID_DAN
+      simpanan_khas: PENGGUNA_TERANG_SAHAJA
+- laluan_fail: 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: ed38ebd606d570761ac1fb11f19fb00dbd3fbe0233b50a8cae615d6ba5d496e3
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 2641
+  perkataan: 301
+  kandungan:
+    id_daftar: MODEL-KEUPAYAAN-PROFIL-1
+    versi: 1.5.0
+    dasar_tidak_diketahui_penyedia: PROFIL_KEHENDAKI_TERANG
+    profil:
+      LUARAN_MANUAL_800_PERKATAAN:
+        ketersediaan: AKTIF_PENGHASILAN
+        id_penyesuai: MANUAL_FAIL_PERTUKARAN
+        penyedia: ENJIN_PENGGUNA_DIPILIH_LUARAN
+        id_model: PENGGUNA_DIPILIH
+        sistem_peranan_disokong: TIDAK_DIKETAHUI
+        berstruktur_keluaran: YAML_DITANDAKAN_BLOK
+        fail_lampiran_disokong: TIDAK_DIKETAHUI
+        had_konteks:
+          unit: TOKEN
+          ketat: false
+        peruntukan_keluaran:
+          optimum_nilai: 800
+          nilai_had_mutlak: 800
+          unit: PERKATAAN
+          skop: KESELURUHAN_RESPONS
+          sasaran_prosa: 680
+          sambungan_sasaran: 120
+          melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+        pembahagian:
+          sempadan: DETIK
+          respons_mod: DIGABUNGKAN_YAML
+          bilangan_perenggan_bertindih: 2
+        dasar_peraturan: Dasar penyedia mesti membenarkan tugas yang diminta. Patuhi kawalan penyedia.
+      LUARAN_MANUAL_800_AKSARA:
+        ketersediaan: TIDAK_AKTIF_KEBOLEHALIHAN_SAHAJA
+        id_penyesuai: MANUAL_FAIL_PERTUKARAN
+        penyedia: ENJIN_PENGGUNA_DIPILIH_LUARAN
+        id_model: PENGGUNA_DIPILIH
+        sistem_peranan_disokong: TIDAK_DIKETAHUI
+        berstruktur_keluaran: TEKS_PADAT_BERPENANDA
+        fail_lampiran_disokong: TIDAK_DIKETAHUI
+        had_konteks:
+          unit: TOKEN
+          ketat: false
+        peruntukan_keluaran:
+          optimum_nilai: 800
+          nilai_had_mutlak: 800
+          unit: AKSARA
+          skop: KESELURUHAN_RESPONS
+          sasaran_prosa: 600
+          sambungan_sasaran: 200
+          melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+        pembahagian:
+          sempadan: DETIK
+          respons_mod: PADAT_PROSA_DAN_KAPSUL
+          bilangan_perenggan_bertindih: 2
+        dasar_peraturan: Dasar penyedia mesti membenarkan tugas yang diminta. Patuhi kawalan penyedia.
+      LUARAN_MANUAL_800_TOKEN:
+        ketersediaan: TIDAK_AKTIF_KEBOLEHALIHAN_SAHAJA
+        id_penyesuai: MANUAL_FAIL_PERTUKARAN
+        penyedia: ENJIN_PENGGUNA_DIPILIH_LUARAN
+        id_model: PENGGUNA_DIPILIH
+        sistem_peranan_disokong: TIDAK_DIKETAHUI
+        berstruktur_keluaran: YAML_DITANDAKAN_BLOK
+        fail_lampiran_disokong: TIDAK_DIKETAHUI
+        pembahagi_token: WAJIB_PENYEDIA_PADANAN
+        had_konteks:
+          unit: TOKEN
+          ketat: false
+        peruntukan_keluaran:
+          optimum_nilai: 800
+          nilai_had_mutlak: 800
+          unit: TOKEN
+          skop: KESELURUHAN_RESPONS
+          sasaran_prosa: 650
+          sambungan_sasaran: 150
+          melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+        pembahagian:
+          sempadan: DETIK
+          respons_mod: DIGABUNGKAN_YAML
+          bilangan_perenggan_bertindih: 2
+        dasar_peraturan: Penguatkuasaan had token yang tepat memerlukan pembahagi token penyedia.
+- laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: f5065bb581242d6a0df9b4ee9d210903eea931e040af3a88dcd74e52c5640aeb
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1065
+  perkataan: 132
+  kandungan:
+    id_antara_muka: PENYEDIA-PENYESUAI-1
+    versi: 1.5.0
+    wajib_keupayaan:
+    - id_penyesuai
+    - id_profil_keupayaan
+    - sediakan_permintaan
+    - terima_respons
+    - rekod_jejak
+    - menguatkuasakan_keluaran_peruntukan
+    - dasar_semakan_awal
+    permintaan_kontrak:
+      wajib:
+      - id_tugas
+      - konteks_pakej_laluan_fail
+      - arahan_laluan_fail
+      - id_profil_keupayaan
+    respons_kontrak:
+      percaya: DRAF_BELUM_DISAHKAN
+      wajib_pemprosesan:
+      - simpan_nilai_cincangan_respons_asal
+      - kuatkuasakan_had_mengikut_unit_yang_dinyatakan
+      - huraikan_respons_mengikut_format_yang_disokong
+      - sahkan_semua_medan_wajib
+      - simpan_hanya_dalam_zon_draf
+      - rekodkan_titik_semak
+    larangan:
+    - memintas_dasar_penyedia
+    - mengambil_maklumat_pengesahan_akaun
+    - memotong_konteks_tanpa_pemberitahuan
+    - menulis_terus_ke_dalam_kanon
+    - menerima_dakwaan_model_sebagai_bukti_pengesahan
+    dilaksanakan_penyesuai:
+      MANUAL_FAIL_PERTUKARAN:
+        boleh_dilaksanakan: 11_ALAT/penyesuai_luaran_manual.py
+        rangkaian_akses: false
+        keterangan: Sediakan fail arahan mudah alih dan import fail respons yang dibekalkan oleh pengguna.
+- laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+  lapisan: L1_PROJEK
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: 9312069778ef596573ace7ce37b92b006805d8bcd4f28f5a7d2dc787f43bb8e6
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1162
+  perkataan: 149
+  kandungan:
+    id_profil: PROJEK-MODEL-PELAKSANAAN-1
+    versi_skema: 1.5.0
+    profil_aktif: LUARAN_MANUAL_800_PERKATAAN
+    profil_kebolehalihan_tidak_aktif:
+    - LUARAN_MANUAL_800_AKSARA
+    - LUARAN_MANUAL_800_TOKEN
+    had_pengarang_dilaporkan:
+      nilai: 800
+      unit: PERKATAAN
+      keterangan_unit_asal: 800 patah perkataan
+      status_tafsiran: DISELESAIKAN_OLEH_PENGARANG
+    peraturan:
+    - Profil penghasilan aktif menetapkan had mutlak 800 patah perkataan bagi keseluruhan respons.
+    - LUARAN_MANUAL_800_AKSARA disediakan sebagai profil kebolehalihan yang tidak aktif.
+    - Peralihan kepada profil sandaran memerlukan pemilihan yang nyata.
+    - Jangan tukar unit perkataan kepada aksara tanpa menyatakannya.
+    - Profil TOKEN memerlukan pembahagi token yang sepadan dengan penyedia.
+    - Tamatkan setiap segmen pada penghujung sesuatu detik cerita apabila keadaan mengizinkan.
+    - Sertakan kapsul sambungan serta dua perenggan yang bertindih sebagai rujukan bagi segmen seterusnya.
+    pengendalian_respons:
+      respons_asal_disimpan: true
+      respons_asal_dianggap_kanon: false
+      destinasi_import: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+      melebihi_had: TOLAK_DAN_CUBA_SEMULA
+      dakwaan_pengesahan_oleh_model_mempunyai_kuasa: false
+- laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+  lapisan: L1_PROJEK
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1426
+  perkataan: 186
+  kandungan:
+    id_dokumen: GAYA-BAHASA
+    versi: 1.3.0
+    status: AKTIF_LALAI
+    kuasa_rujukan: PENGGUNA
+    asas_tempatan: ms-MY
+    normatif_senarai_sumber:
+    - Kamus Dewan Perdana/Kamus Dewan
+    - PRPM
+    - Tatabahasa Dewan
+    - Pedoman Umum Ejaan Bahasa Melayu
+    penceritaan:
+      baku: Bahasa Melayu baku Malaysia
+      dbp_kepatuhan: true
+      ejaan_bahasa_percakapan: HANYA_DALAM_WACANA_TIDAK_LANGSUNG_BEBAS_YANG_DIPERSETUJUI
+      tidak_diketahui_butiran: TIDAK_DISAHKAN_BAHASA_BUTIRAN
+      penggunaan_bentuk_bahasa_Indonesia: hanya_jika_sesuai_dengan_watak_atau_latar
+      dasar_inggeris_terjemahan_pinjaman: olah_semula_kecuali_jika_mencerminkan_suara_watak
+    dialog:
+      bahasa_percakapan_dibenarkan: true
+      indeks_profil_dialek: 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+      kepekatan_lalai: 1
+      fonetik_ejaan: gunakan_seperlunya_pada_peringkat_akhir
+      kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+      perkataan_penggantian_penjanaan: DILARANG
+    kod_pertukaran:
+      mod: secara_semula_jadi
+      memerlukan:
+      - Bahasa yang dikuasai oleh watak telah dikenal pasti.
+      - Watak mempunyai sebab untuk beralih bahasa.
+      - Ambil kira bahasa yang difahami oleh pendengar.
+      rawak_penyisipan: DILARANG
+    elakkan:
+    - Percampuran bahasa Melayu dan bahasa Inggeris yang menyamaratakan pertuturan sesuatu kaum
+    - Gaya percakapan yang seragam bagi semua watak
+    - penanda dialek dalam setiap baris
+    - perbendaharaan kata dialek yang tidak disahkan
+    - Pencampuran dialek negeri tanpa alasan dalam cerita
+- laluan_fail: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: WAJIB_LALUAN
+  sha256: d6c8991e2847c4c9ade35e60ac3f6edb84ea6a3b6761db2debcee4f4fcb67426
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1686
+  perkataan: 232
+  kandungan:
+    id_enjin: ENJIN-LUARAN-MASA-PELAKSANAAN
+    versi: 1.4.0
+    tugas_kelas: teras
+    tujuan: Sediakan tugas luaran dengan skop dan had jelas, import respons sebagai cadangan, dan pelihara kesinambungan antara
+      titik semak.
+    senarai_masukan:
+    - 00_KAWALAN/DASAR_KONTEKS.yaml
+    - 00_KAWALAN/SKEMA_PAKEJ_KONTEKS.yaml
+    - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    - 05_KEADAAN/KEADAAN_TITIK_SEMAK_PELAKSANAAN.yaml
+    syarat_wajib:
+    - Laluan dan tugas telah ditetapkan.
+    - Nyatakan unit bagi had keluaran.
+    - Pastikan status pakej konteks ialah SEDIA sebelum menyusun arahan.
+    - Dasar penyedia membenarkan tugas yang diminta.
+    proses:
+    - Cari artifak serta versi sumber yang tepat.
+    - Bina pakej konteks minimum berserta senarai sumbernya.
+    - Sediakan arahan yang boleh digunakan oleh penyedia berlainan dalam had yang ditetapkan.
+    - Tukar arahan dan respons melalui penyesuai yang dipilih.
+    - Huraikan respons dan kuatkuasakan had keluaran.
+    - Simpan segmen sebagai draf cadangan sahaja.
+    - Rekodkan titik semak dan pelaksanaan model.
+    - Ikat bukti mutu pada nilai cincangan subjek semasa.
+    - Pindahkan artifak hanya melalui peralihan status yang diaudit.
+    senarai_keluaran:
+    - pakej_konteks
+    - arahan_mudah_alih
+    - segmen_prosa
+    - rekod_pelaksanaan
+    menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    menghasilkan:
+    - artifak
+    - cadangan_perubahan
+    - asal_usul
+    - pengesah_permintaan
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:bahasa_ms
+  sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 1696
+  perkataan: 231
+  kandungan: '## Hierarki keputusan
+
+
+    1. Ikut arahan gaya pengarang dan kanon projek yang diluluskan.
+
+    2. Semak ejaan, makna, golongan kata dan penggunaan dalam *Kamus Dewan Perdana*, *Kamus Dewan* dan Pusat Rujukan Persuratan
+    Melayu.
+
+    3. Rujuk *Tatabahasa Dewan* bagi pembentukan kata, frasa, klausa dan ayat.
+
+    4. Rujuk pedoman ejaan DBP bagi ejaan, tanda baca dan bentuk kata.
+
+    5. Semak ujaran setempat dalam glosari dialek DBP.
+
+    6. Semak kewajaran penggunaan semasa melalui korpus yang berwibawa serta keterangan penutur jati.
+
+
+    Jika sesuatu bentuk belum dapat disahkan, tandakan `TIDAK_DISAHKAN_BAHASA_BUTIRAN` dan rekodkan persoalannya.
+
+
+    ## Pemisahan narator–dialog
+
+
+    - **Pencerita** menggunakan bahasa Melayu baku Malaysia.
+
+    - **Dialog langsung** boleh menggunakan laras percakapan, dialek atau peralihan bahasa berdasarkan profil suara watak.
+
+    - **Wacana tidak langsung bebas** boleh menyerap irama dan kosa kata watak secara terkawal. Nyatakan penggunaannya dalam
+    kontrak adegan.
+
+    - **Surat, mesej dan bahan lain dalam dunia cerita** mencerminkan penulis bahan tersebut.
+
+
+    Tentukan niat penutur, hubungan dengan pendengar, emosi dan tanggapannya terhadap ujaran terdahulu sebelum memilih penanda
+    dialek.
+
+
+    ## Pemeriksaan baku minimum
+
+
+    Bezakan kata sendi nama `di` dan `ke` yang ditulis terpisah daripada imbuhan `di-` dan `ke-` yang dirangkaikan. Semak
+    pengimbuhan, penggandaan, huruf besar, kata majmuk, kata pinjaman, tanda baca dan tanda petik dialog. Elakkan bentuk dari
+    luar Malaysia atau terjemahan harfiah yang tidak sesuai dengan watak dan zaman. Pilih istilah tubuh, emosi serta deria
+    mengikut sudut pandangan. Pastikan pembaca dapat mengenal pasti pelaku, rujukan kata ganti nama, lokasi dan urutan masa.
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:dialog_hadir
+  sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 1275
+  perkataan: 157
+  kandungan: '## Bentuk giliran
+
+
+    - **Pasangan ujaran.** Soalan mengundang jawapan, tawaran mengundang penerimaan atau penolakan, tuduhan mengundang pembelaan
+    dan pertanyaan tentang keadaan seseorang mengundang tanggapan.
+
+    - **Pengelakan.** Penutur menjawab bahagian yang dirasakannya selamat sambil mengelakkan pokok persoalan.
+
+    - **Pembetulan.** Watak boleh membetulkan perkara yang disalah dengar, mengungkapkan semula maksud atau menarik balik
+    kata-katanya.
+
+    - **Pertindihan dan gangguan.** Watak mungkin mencelah kerana desakan masa, kedudukan kuasa atau keakraban.
+
+    - **Elipsis.** Pendengar dapat memahami bahagian yang tidak disebut melalui konteks.
+
+    - **Diam atau gerak isyarat.** Kedua-duanya boleh menjadi satu giliran apabila tindakan itu mengubah pilihan pendengar.
+
+    - **Rujukan semula.** Watak mengulang kata atau imej terdahulu dengan makna baharu.
+
+
+    ## Anti-mekanikal
+
+
+    Pelbagaikan ayat lengkap dan ujaran terputus. Ada soalan yang dijawab terus dan ada yang dielak. Gunakan nama, kata ganti,
+    partikel dan ejaan dialek apabila diperlukan. Elakkan pengulangan fakta yang sudah diketahui kedua-dua watak. Bezakan
+    panjang ayat, metafora dan kebiasaan beralih bahasa bagi setiap penutur. Selepas dua atau tiga pertukaran, semak sama
+    ada kedudukan kuasa, emosi atau tujuan telah berubah.
+
+    '
+- laluan_fail: KONTEKS_DALAM_PERMINTAAN
+  lapisan: L3_ADEGAN_KAPSUL
+  keutamaan: WAJIB_P0
+  sebab: KONTEKS_YANG_DISERTAKAN_DALAM_PERMINTAAN
+  sha256: 776f3e64f716307e8d7e1b5e38443c3b0d30a9554a4b25f8b1f6ab9ec326fc00
+  pemilihan: SELURUH_KANDUNGAN_PERMINTAAN
+  aksara: 1404
+  perkataan: 183
+  kandungan:
+    projek:
+      tajuk: Projek Tidak Kanon
+      naratif_bahasa: Bahasa Melayu baku Malaysia
+      kala: lampau
+      sudut_pandangan: orang ketiga terbatas pada C01
+    senarai_watak:
+      C01:
+        nama: Maya
+        rekaan: true
+        umur_pada_adegan: 31
+        matlamat: Mendapatkan penjelasan tanpa menunjukkan kegelisahan.
+        suara: Ringkas, terkawal dan jarang menyebut perasaan secara langsung.
+        bahasa:
+        - ms
+      C02:
+        nama: Idris
+        rekaan: true
+        umur_pada_adegan: 34
+        matlamat: Menangguhkan jawapan sehingga dia memahami niat Maya.
+        suara: Tenang, menjawab dengan soalan apabila tertekan.
+        bahasa:
+        - ms
+        - en
+    dialog_bahasa:
+      peraturan: Melayu + Melayu = Melayu
+      dipilih: ms
+    kontrak_adegan:
+      lokasi: Kedai kopi hampir tutup
+      masa: 1300
+      cuaca: Hujan ringan di luar
+      keadaan_entri: Maya menunggu dengan resit lama di bawah tapak tangannya.
+      objektif: Maya mahu tahu mengapa Idris menyimpan resit tersebut.
+      pembangkang: Idris enggan menjawab secara terus.
+      giliran: Idris mengenal pasti tulisan di belakang resit sebelum Maya sempat bertanya.
+      keadaan_keluar: Maya sedar Idris sudah mengetahui tujuan pertemuan itu.
+      detik:
+      - id_detik: B01
+        tujuan: Tetapkan ruang
+        ketegangan dan objek resit.: null
+      - id_detik: B02
+        tujuan: Idris tiba dan menguji tujuan Maya melalui dialog.
+      - id_detik: B03
+        tujuan: Idris menyebut tulisan di belakang resit dan mengubah imbangan maklumat.
+peraturan_dilindungi:
+- Narator menggunakan Bahasa Melayu baku; kedua-dua watak menggunakan Bahasa Melayu.
+- Elakkan penceritaan katalog, penerangan latar panjang dan pengakuan emosi langsung.
+- Resit mesti kekal di bawah tangan Maya sehingga detik terakhir.
+- Jangan mereka-reka fakta kanon yang belum dimuktamadkan.
+- Rekodkan cadangan perubahan keadaan secara berasingan daripada prosa.
+- Patuhi had keluaran dan gunakan unit yang telah ditetapkan.
+- Patuhi dasar penyedia yang dipilih serta semua kawalan yang ditetapkannya.
+kontrak_keluaran:
+  jenis_artifak: SEGMEN_PROSA
+  peruntukan:
+    optimum_nilai: 800
+    nilai_had_mutlak: 800
+    unit: PERKATAAN
+    skop: KESELURUHAN_RESPONS
+    sasaran_prosa: 680
+    sambungan_sasaran: 120
+    melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+  pembahagian:
+    sempadan: DETIK
+    respons_mod: DIGABUNGKAN_YAML
+    bilangan_perenggan_bertindih: 2
+  segmen:
+    indeks: 1
+    senarai_id_detik:
+    - B01
+    - B02
+    - B03
+    segmen_terakhir: true
+status: SEDIA
+cincangan_skop: SEMUA_SENARAI_MEDAN_KECUALI_DICIPTA_PADA_DAN_PAKEJ_SHA256
+pakej_sha256: 5bc01e69f7222cde14527dadb74bf1c7fcbcdbc749b2908bace0ef6c7600b82b

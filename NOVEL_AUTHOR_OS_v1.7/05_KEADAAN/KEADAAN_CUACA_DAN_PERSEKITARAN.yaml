@@ -1,0 +1,38 @@
+id_keadaan: KEADAAN-CUACA-PERSEKITARAN
+versi_skema: 1.3.0
+sebagai_bagi: null
+lokasi: {}
+skema_gambaran_semasa:
+  id_cuaca_gambaran_semasa: null
+  cap_masa: null
+  zon_waktu: null
+  id_lokasi: null
+  id_musim: null
+  jenis_sumber_rujukan: WAJIB_BELUM_DIPUTUSKAN
+  keyakinan: null
+  suhu_c: null
+  jelas_suhu_c: null
+  kelembapan_peratus: null
+  keutamaan:
+    jenis: null
+    intensiti: null
+    bermula_pada: null
+    dijangka_atau_sebenar_tamat: null
+  awan_penutup: null
+  angin:
+    arah: null
+    kelajuan: null
+    gum: null
+  penglihatan: null
+  tekanan_kecenderungan: null
+  guruh_kilat: null
+  permukaan_kebasan: {}
+  banjir_jerebu_risiko: {}
+  suria_fasa: null
+  bunyi_kesan: []
+  ringan_kesan: []
+peraturan_peralihan:
+- "perubahan cuaca memerlukan peristiwa yang ditambat"
+- "Keadaan permukaan berterusan selepas tadahan"
+- "Angin dan hujan meningkat busana/tubuh/bunyi/perjalanan"
+- "ramalan, pemerhatian, kanon dan simulasi tidak pernah sesak"

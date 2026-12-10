@@ -1,0 +1,119 @@
+id_dokumen: LOK-007
+id_lokasi: LOK-007
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#rumahwahida'
+  nama_lain:
+  - '#rumah_wahidah'
+  - '#bilik_wahidah'
+  - '#bilik_najmuddin'
+  - '#rumahwahidah'
+  nama_lokasi: Rumah peneroka Felda Wahida, R151, Felda Jitra
+  jenis: Rumah (privat — keluarga)
+  penerangan_fizikal:
+  - Lot R151; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1 bilik, ubah
+    suai 4 bilik
+  - 'Ruang tamu: Kecil, kerusi, TV — ruang sempit, mudah'
+  - 'Dapur: dapur gas tabung, peti sejuk kecil — dapur Wahida, mudah'
+  - 'Halaman depan: Menghadap Lorong 2; akses kaki ke R132 melalui halaman belakang'
+  - 'Halaman belakang: Kain kering, pokok pisang'
+  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
+    bilik air — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk, angin masih masuk dari celah zink'
+  - 'Tandas**: Di dalam rumah selepas ubah suai (jamban duduk), bukan lagi cangkung di luar'
+  pemilik:
+  - Keluarga Wahida; pemilik berdaftar belum diputuskan dalam pemetaan ini.
+  akses:
+  - 'Akses penuh: Wahida dan ayahnya; pasangan hanya jika hadir mengikut fasa yang disahkan.'
+  - 'Akses terhad: Halimah, Nazri dengan keizinan penghuni.'
+  pintu_keluar:
+  - 1. Pintu hadapan di timur, menghadap Lorong 2.
+  - 2. Pintu belakang di barat ke halaman dan jurang 30 m menuju R132 (jalan kaki sahaja).
+  ruang_bersebelahan:
+  - 'Hadapan timur: Lorong 2 Blok 1'
+  - 'Belakang barat: jurang 30 m ke R132, rambutan, perigi, semak; laluan kaki sahaja'
+  ciri_sensori:
+    visual:
+    - Dinding papan, cat pudar — peneroka asal
+    - Kotak ubat di bilik belakang — penanda penjagaan
+    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen — bersambung dengan rumah'
+    auditori:
+    - Bunyi TV kecil — drama, berita — Wahida tonton
+    - Bunyi dari R132 di seberang jurang belakang bergantung pada keadaan
+    - Bunyi motorsikal di lorong
+    - Bunyi azan dari masjid Felda
+    - 'Bunyi bilik air: Air paip, mandi — bersambung dengan rumah'
+    olfaktori:
+    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya — konteks hubungan belum diputuskan dalam
+      peta'
+    - 'Bau Wahida: Sabun basuhan, badan muda — manis bila ghairah'
+    - 'Bau dapur: Masakan mudah Wahida — kampung ringkas'
+    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
+    sentuhan:
+    - Lantai papan berderak — peneroka asal
+    - 'Katil queen: Tilam biasa, spring bunyi'
+    - 'Suhu: Panas siang, sejuk malam'
+    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
+    gasting:
+    - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
+    - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
+    - 'TV kecil: Bunyi — penanda Wahida ada, penanda Wahida jaga'
+    - 'Faktor risiko:'
+    - 'Halimah di R132 seberang jurang belakang: Ibu — mungkin datang, mungkin sedar'
+    - 'Jarak R132: jurang 30 m; keboleh-dengaran bergantung pada bunyi dan keadaan'
+    - 'Mengandung: Wahida subur — risiko kehamilan'
+    - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
+    - 'jangan: Jangan lupa Halimah di R132 seberang jurang belakang - ibu mungkin datang bila-bila'
+    - 'Inspirasi: Rumah peneroka kecil - 4 bilik, hubungan keluarga bersyarat; ruang penjagaan, sunyi vs dahaga'
+  risiko: null
+  fungsi_naratif: null
+  nota: null
+  lapuk: false
+  id_lokasi: LOK-007
+  zon: kampung
+  tajuk: Rumah Wahida (R151)
+  pemetaan_lot:
+    blok: 1
+    lorong: 2
+    baris: ganjil
+    lot_ke: 6
+    sempadan_x_m:
+    - 273.36
+    - 323.65
+    sempadan_y_m:
+    - 381.8
+    - 401.92
+    pusat_m:
+    - 298.51
+    - 391.86
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 3
+    id_lot: R151
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Wahida; suami jika ada pada fasa itu
+    nota_kerja_london_belum_bermula: Wahida; suami bersyarat
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Identiti pasangan dalam pemetaan belum diputuskan
+  - ruang: B2
+    fasa_1_1996: Ayah Wahida
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Masih hidup menurut cadangan
+  - ruang: B3
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: null
+  - ruang: B4
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: null
+  jumlah_bilik: 4
+  status_pasangan_dalam_pemetaan: BELUM_DIPUTUSKAN; suami hanya apabila wujud dan tinggal bersama pada fasa berkenaan
+tajuk: Rumah Wahida (R151)

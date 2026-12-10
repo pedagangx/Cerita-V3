@@ -1,0 +1,23 @@
+kes:
+- id_kes: draf_ke_semakan
+  dari: DRAF
+  ke: DALAM_SEMAKAN
+  kelulusan: false
+  dijangka_dibenarkan: true
+- id_kes: semakan_ke_kunci
+  dari: DALAM_SEMAKAN
+  ke: DILULUSKAN_DAN_DIKUNCI
+  kelulusan: true
+  pengesah: LULUS
+  dijangka_dibenarkan: true
+- id_kes: draf_terus_kunci
+  dari: DRAF
+  ke: DILULUSKAN_DAN_DIKUNCI
+  kelulusan: true
+  pengesah: LULUS
+  dijangka_dibenarkan: false
+- id_kes: dikunci_sunting
+  dari: DILULUSKAN_DAN_DIKUNCI
+  ke: DILULUSKAN_DAN_DIKUNCI
+  kelulusan: true
+  dijangka_dibenarkan: false

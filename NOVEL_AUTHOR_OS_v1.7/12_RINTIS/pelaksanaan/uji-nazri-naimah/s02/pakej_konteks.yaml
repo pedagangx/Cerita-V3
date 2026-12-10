@@ -1,0 +1,2895 @@
+id_pakej: UJI-NN-PAKEJ-02
+versi_skema: 1.5.0
+masa_dicipta: '2026-11-28T16:38:52.536095+00:00'
+id_laluan: LALUAN-RINTIS-PERCUBAAN
+tugas:
+  id_tugas: UJI-NN-TUGAS-02
+  operasi: TULIS_SEGMEN_DRAF
+  bahasa: ms-MY
+  id_bab: BAB-UJI-02
+  urutan_bab: 2
+  id_adegan: UJI-NN-KUIH
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  tajuk: Ujian Enjin — Kuih ke Rumah Naimah
+  arahan_kerja: Nazri pergi hantar kuih ke rumah Naimah atas permintaan Nek Odah. Naimah berkemban tuala kecil yang tidak
+    cukup menutup seluruh badan, keluar dari bilik mandi. Terpandang Nazri, Naimah senyum lebar dan mula terangsang. Nazri
+    bau shampoo dan wangian selepas mandi Naimah, dan Nazri juga turut terangsang. Naimah peluk Nazri dan tanpa sedar mencium
+    bibir Nazri. Mereka berkucupan dan semakin lama semakin bernafsu. Kain tuala terlerai dari tubuh Naimah. Nazri merapatkan
+    Naimah ke dinding dan mereka lakukan seks secara berdiri. Naimah mula tersedar yang dia sedang telanjang dan mahu disetubuhi
+    oleh adiknya sendiri. Nazri mula mencium tubuh Naimah dan menghisap payu daranya. Naimah semakin hilang kewarasan di lautan
+    nafsu dan lupa berkenaan hubungan darah mereka berdua. Nazri sudah membuka seluar dan memasukkan zakarnya ke lubang faraj
+    Naimah, perlahan. Naimah yang sedang berdiri membenarkan zakar itu masuk dan menikmati. Bila Naimah klimaks, kedengaran
+    anak Naimah menangis, tetapi Nazri masih bertenaga menguasai lubang faraj kakaknya. Naimah biarkan. Nazri ubah posisi,
+    bawa Naimah tunduk memegang meja makan dan mula memasukkan zakar dari arah belakang sambil Naimah melayan nafsu. Tangisan
+    anaknya masih ada tetapi Naimah tidak hiraukan — kenikmatan ini tidak pernah Salim berikan. Nazri pancut ke dalam faraj
+    Naimah, dan pada masa yang sama kedengaran bunyi motorsikal Salim sedang masuk ke halaman rumah. Cepat-cepat Naimah lari
+    ke bilik dengan berbogel dan Nazri memakai baju dan mengambil anak Naimah, terus duduk di ruang tamu. Salim masuk ke rumah
+    dan nampak Nazri di dapur. Naimah yang siap berpakaian keluar dari bilik dan buat-buat bertanya Salim awal pulang. Salim
+    bagitahu dia nak keluar balik kejap lagi — balik sekejap sahaja. Nazri bangun salam tangan Salim. Naimah mengambil anak
+    dari tangan Nazri, dan secara sengaja Nazri meramas payu dara Naimah sambil berkata mahu lagi. Naimah mencebik bibir.
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+dasar_penyedia:
+  penyedia: Letta
+  disemak_oleh: Letta
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+konteks_senarai:
+  wajib_senarai_sumber:
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/INDEKS_PENCETUS.yaml
+  - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  - 00_KAWALAN/DASAR_KONTEKS.yaml
+  - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+  - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+  - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+  - 03_GAYA/LARAS_BAHASA.yaml
+  - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+  dimuatkan_senarai_sumber:
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/INDEKS_PENCETUS.yaml
+  - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  - 00_KAWALAN/DASAR_KONTEKS.yaml
+  - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+  - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+  - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+  - 03_GAYA/LARAS_BAHASA.yaml
+  - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+  - 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+  - 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+  - 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+  - 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+  - 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+  - 03_GAYA/IRAMA_DIALOG.yaml
+  - 03_GAYA/SISTEM_DERIA.yaml
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/contoh-kesilapan.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md
+  - 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+  - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+  - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+  - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
+  - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+  - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-023_SALIM.yaml
+  - KONTEKS_DALAM_PERMINTAAN
+  tidak_diketahui_senarai_sumber: []
+  penyekat: []
+  ukuran:
+    aksara: 95933
+    perkataan: 12425
+    ketat_token_bilangan_tersedia: false
+senarai_sumber:
+- laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: DIPILIH_LALUAN_UNJURAN
+  sha256: 890637b046015b0d63eb79f231b37e8428ef4604a7e6ac3f015afdd84c3488e2
+  pemilihan: YAML_LALUAN:LALUAN-RINTIS-PERCUBAAN
+  aksara: 4653
+  perkataan: 608
+  kandungan:
+    id_laluan: LALUAN-RINTIS-PERCUBAAN
+    laluan:
+      id_laluan: LALUAN-RINTIS-PERCUBAAN
+      keterangan: Sediakan tugas rintis dengan skop dan had yang jelas untuk model luaran. Hasil rintis berada di luar kanon
+        novel.
+      enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+      urutan_bacaan_wajib:
+      - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+      - 00_KAWALAN/DASAR_KONTEKS.yaml
+      - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+      - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+      - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+      - 03_GAYA/LARAS_BAHASA.yaml
+      - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+      masukan_bersyarat:
+      - apabila: lokasi_diperlukan
+        laluan_fail: 02_KANON/PANDUAN_LOKASI
+      - apabila: watak_diperlukan
+        laluan_fail: 02_KANON/PANDUAN_WATAK
+      - apabila: bahasa_ms
+        laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+      - apabila: dialog_hadir
+        laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/contoh-kesilapan.md
+      - apabila: rintis_berpandukan_projek
+        laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md
+      - apabila: dialog_dialek_kedah
+        laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+      - apabila: adegan_ialah_intim
+        laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+      syarat_wajib:
+      - Hasil rintis berada di luar kanon.
+      - Unit keluaran dinyatakan dengan jelas.
+      pengesah:
+      - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+      - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+      - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+      zon_keluaran: 12_RINTIS/pelaksanaan
+      mutasi: false
+      memerlukan_pengesahan_pengguna: false
+      pemilih_lalai:
+        02_KANON/PANDUAN_LOKASI.yaml:
+          yaml_laluan:
+          - senarai_lokasi
+        06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md:
+          tajuk_markdown:
+          - 16. sudut pandangan (Bergilir per Fasa) + Perubahan Kamera
+          - 15. Deria Ruang & Keadaan Tubuh
+          - 11. Pusingan/Orgasma
+          - 10. Dialog/Kata Intim per Fasa
+          - 8. Posisi + Peta Anggota
+          - Tingkat Keintiman (Panggilan Maju)
+          - Larangan Ulang
+        06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md:
+          tajuk_markdown:
+          - 6.1 Pakaian Dalam Per-Watak
+          - 6.3 Siapa Tanggal — Kuasa & Psikologi
+          - 6.4 Kain & Bunyi
+          - 6.5 Pakaian Yang Tinggal
+        06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md:
+          tajuk_markdown:
+          - Profil Vokal per Watak (Semasa Intim)
+          - Progresi Keadaan Tubuh (Urutan Semula Jadi)
+          - Bunyi Persekitaran Semasa Intim
+        06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md:
+          tajuk_markdown:
+          - Irama Ayat
+          - Nadi Adegan
+- laluan_fail: 00_KAWALAN/INDEKS_PENCETUS.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: DIPILIH_PENCETUS_UNJURAN
+  sha256: 569edfda6dfe3d231ef92b6bbbcba4a0c014ab7693f9c8f502003b5f8fa47d2b
+  pemilihan: YAML_PENCETUS:/rintis.percubaan
+  aksara: 128
+  perkataan: 13
+  kandungan:
+    pencetus: /rintis.percubaan
+    padanan:
+      id_laluan: LALUAN-RINTIS-PERCUBAAN
+      contoh: /rintis.percubaan <permintaan_konteks.yaml>
+- laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: 6c22104f3881b0eb4d9f3e8368f8611153b1723a6387ddf897af2d4d7fdbd0db
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 3570
+  perkataan: 461
+  kandungan: '## 1. Keutamaan sumber
+
+
+    Ikut arahan semasa pengguna, kemudian kontrak projek yang diluluskan, kanon yang dikunci, keadaan yang diperoleh daripada
+    kanon dan peristiwa, panduan gaya, bahan rujukan dan akhirnya kaedah anggaran enjin. Jika sumber bercanggah, rekodkan
+    butir percanggahan dan minta keputusan pengarang. Tandakan status setiap fakta sama ada telah dimuktamadkan, diterbitkan
+    daripada rekod lain, dicadangkan atau masih belum diketahui.
+
+
+    ## 3. Pemilihan konteks
+
+
+    Hadkan bahan bacaan kepada tugas semasa. Fakta yang belum diketahui kekal terbuka sehingga ada bukti atau keputusan pengarang.
+    Bahan rujukan memperincikan latar dan meningkatkan ketepatan penceritaan. Apabila rujukan bercanggah dengan kanon atau
+    kontrak kandungan, ikut keutamaan sumber.
+
+
+    Simpanan khas pengguna dikecualikan daripada carian, pengindeksan dan ringkasan biasa. Akses memerlukan arahan `/arkib.buka`
+    bersama ID dokumen tertentu dalam permintaan semasa.
+
+
+    ## 6. Syarat adegan intim dewasa
+
+
+    Periksa umur setiap watak pada waktu adegan, keupayaan membuat keputusan, persetujuan aktif bagi kegiatan tertentu dan
+    kebebasan menarik balik persetujuan. Tolak paksaan, ugutan, eksploitasi kuasa dan kategori yang dilarang. Patuhi had mutlak.
+    Apabila brek mencapai 4 atau lebih, atau terdapat isyarat berhenti, hentikan tindakan, pastikan keadaan watak dan kurangkan
+    keamatan mengikut keperluan.
+
+
+    Had dewasa projek ialah **18 tahun**, tanpa pengecualian tema. Panduan induk versi terdahulu menyebut **21 tahun**; angka
+    itu tidak lagi terpakai (keputusan pengarang 28 Nov 2026, DISEMBER-UMUR-006). Tiada tema — termasuk hubungan sedarah konsensual
+    — memerlukan 21 tahun. Bezakan dorongan, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan
+    persetujuan.
+
+
+    Bagi setiap detik, semak kedudukan tubuh, ruang dan kebolehlaksanaan peralihan. Selepas adegan, rekodkan kesan emosi,
+    perubahan hubungan, keadaan tubuh dan pakaian, risiko, pengetahuan baharu dan kesan jangka panjang.
+
+
+    ## 10. Bahasa dan dialog Malaysia
+
+
+    Pencerita menggunakan bahasa Melayu baku. Sebelum menulis dialog, tentukan penutur, pendengar, hubungan, tujuan ujaran,
+    latar daerah dan bahasa yang dikuasai. Bina susunan ayat dan irama percakapan sebelum memilih penanda dialek. Negeri digunakan
+    sebagai indeks. Biografi dan daerah sebenar watak membantu menentukan pertuturan. Pada kepekatan dialek 3 hingga 5, dapatkan
+    semakan penutur jati. Jalankan pengesah bahasa dan dialog sebelum mengemukakan prosa untuk kelulusan.
+
+
+    ## 13. Pengolahan adegan
+
+
+    E0 hingga E5 menandakan had keterperincian. Tentukan sepuluh paksi pengolahan secara berasingan. Keamatan boleh meningkat,
+    bertahan, menurun, berhenti atau disambung semula. Pencerita juga boleh beralih daripada sesuatu detik atau meredakan
+    adegan. Jejaki keadaan suara, peralatan dan ruang. Penggunaan peralatan memerlukan maklumat asal usul, keadaan, kebersihan,
+    kebenaran, persetujuan khusus dan pergerakan di lokasi. Utamakan isyarat berhenti, kesakitan, keraguan atau penarikan
+    persetujuan.
+
+
+    ## 16. Model luaran dan had respons
+
+
+    Gunakan ID dan versi tepat untuk memilih sumber. Patuhi dasar penyedia model dan jangan simpan maklumat pengesahan akaun.
+    Respons luaran bermula sebagai draf yang belum disahkan. Jalankan penghurai, semakan skema, semakan syarat dan semakan
+    bahasa sebelum meminta kelulusan manusia. Had aktif ialah 800 patah perkataan bagi keseluruhan respons, termasuk metadata.
+    Gunakan kapsul sambungan untuk meneruskan adegan yang dipecahkan kepada beberapa segmen. Profil aksara dan token mempunyai
+    unit serta syaratnya sendiri.
+
+    '
+- laluan_fail: 00_KAWALAN/DASAR_KONTEKS.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: 801591334ba5232f91f460c490c9f1d30b7497adef4cbab3eed433d554e1065d
+  pemilihan: YAML_LALUAN
+  aksara: 540
+  perkataan: 67
+  kandungan:
+    lapisan:
+      L0_SYARAT_TETAP:
+        keutamaan: 0
+        boleh_digugurkan: false
+      L1_PROJEK:
+        keutamaan: 1
+        boleh_digugurkan: false
+      L2_CERITA_TETINGKAP:
+        keutamaan: 2
+        boleh_digugurkan: false
+      L3_ADEGAN_KAPSUL:
+        keutamaan: 3
+        boleh_digugurkan: false
+      L4_TUGAS_RUJUKAN:
+        keutamaan: 4
+        boleh_digugurkan: true
+      L5_CONTOH:
+        keutamaan: 5
+        boleh_digugurkan: true
+    had:
+      maksimum_tidak_dipilih_markdown_aksara: 12000
+      maksimum_dipilih_rujukan_aksara: 8000
+      mutlak_pakej_aksara: 120000
+      wajib_keluaran_simpanan: true
+- laluan_fail: 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: ed38ebd606d570761ac1fb11f19fb00dbd3fbe0233b50a8cae615d6ba5d496e3
+  pemilihan: YAML_LALUAN
+  aksara: 781
+  perkataan: 93
+  kandungan:
+    profil.LUARAN_MANUAL_800_PERKATAAN:
+      ketersediaan: AKTIF_PENGHASILAN
+      id_penyesuai: MANUAL_FAIL_PERTUKARAN
+      penyedia: ENJIN_PENGGUNA_DIPILIH_LUARAN
+      id_model: PENGGUNA_DIPILIH
+      sistem_peranan_disokong: TIDAK_DIKETAHUI
+      berstruktur_keluaran: YAML_DITANDAKAN_BLOK
+      fail_lampiran_disokong: TIDAK_DIKETAHUI
+      had_konteks:
+        unit: TOKEN
+        ketat: false
+      peruntukan_keluaran:
+        optimum_nilai: 800
+        nilai_had_mutlak: 800
+        unit: PERKATAAN
+        skop: KESELURUHAN_RESPONS
+        sasaran_prosa: 680
+        sambungan_sasaran: 120
+        melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+      pembahagian:
+        sempadan: DETIK
+        respons_mod: DIGABUNGKAN_YAML
+        bilangan_perenggan_bertindih: 2
+      dasar_peraturan: Dasar penyedia mesti membenarkan tugas yang diminta. Patuhi kawalan penyedia.
+- laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+  lapisan: L0_SYARAT_TETAP
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: f5065bb581242d6a0df9b4ee9d210903eea931e040af3a88dcd74e52c5640aeb
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1065
+  perkataan: 132
+  kandungan:
+    id_antara_muka: PENYEDIA-PENYESUAI-1
+    versi: 1.5.0
+    wajib_keupayaan:
+    - id_penyesuai
+    - id_profil_keupayaan
+    - sediakan_permintaan
+    - terima_respons
+    - rekod_jejak
+    - menguatkuasakan_keluaran_peruntukan
+    - dasar_semakan_awal
+    permintaan_kontrak:
+      wajib:
+      - id_tugas
+      - konteks_pakej_laluan_fail
+      - arahan_laluan_fail
+      - id_profil_keupayaan
+    respons_kontrak:
+      percaya: DRAF_BELUM_DISAHKAN
+      wajib_pemprosesan:
+      - simpan_nilai_cincangan_respons_asal
+      - kuatkuasakan_had_mengikut_unit_yang_dinyatakan
+      - huraikan_respons_mengikut_format_yang_disokong
+      - sahkan_semua_medan_wajib
+      - simpan_hanya_dalam_zon_draf
+      - rekodkan_titik_semak
+    larangan:
+    - memintas_dasar_penyedia
+    - mengambil_maklumat_pengesahan_akaun
+    - memotong_konteks_tanpa_pemberitahuan
+    - menulis_terus_ke_dalam_kanon
+    - menerima_dakwaan_model_sebagai_bukti_pengesahan
+    dilaksanakan_penyesuai:
+      MANUAL_FAIL_PERTUKARAN:
+        boleh_dilaksanakan: 11_ALAT/penyesuai_luaran_manual.py
+        rangkaian_akses: false
+        keterangan: Sediakan fail arahan mudah alih dan import fail respons yang dibekalkan oleh pengguna.
+- laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+  lapisan: L1_PROJEK
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: 9312069778ef596573ace7ce37b92b006805d8bcd4f28f5a7d2dc787f43bb8e6
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1162
+  perkataan: 149
+  kandungan:
+    id_profil: PROJEK-MODEL-PELAKSANAAN-1
+    versi_skema: 1.5.0
+    profil_aktif: LUARAN_MANUAL_800_PERKATAAN
+    profil_kebolehalihan_tidak_aktif:
+    - LUARAN_MANUAL_800_AKSARA
+    - LUARAN_MANUAL_800_TOKEN
+    had_pengarang_dilaporkan:
+      nilai: 800
+      unit: PERKATAAN
+      keterangan_unit_asal: 800 patah perkataan
+      status_tafsiran: DISELESAIKAN_OLEH_PENGARANG
+    peraturan:
+    - Profil penghasilan aktif menetapkan had mutlak 800 patah perkataan bagi keseluruhan respons.
+    - LUARAN_MANUAL_800_AKSARA disediakan sebagai profil kebolehalihan yang tidak aktif.
+    - Peralihan kepada profil sandaran memerlukan pemilihan yang nyata.
+    - Jangan tukar unit perkataan kepada aksara tanpa menyatakannya.
+    - Profil TOKEN memerlukan pembahagi token yang sepadan dengan penyedia.
+    - Tamatkan setiap segmen pada penghujung sesuatu detik cerita apabila keadaan mengizinkan.
+    - Sertakan kapsul sambungan serta dua perenggan yang bertindih sebagai rujukan bagi segmen seterusnya.
+    pengendalian_respons:
+      respons_asal_disimpan: true
+      respons_asal_dianggap_kanon: false
+      destinasi_import: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+      melebihi_had: TOLAK_DAN_CUBA_SEMULA
+      dakwaan_pengesahan_oleh_model_mempunyai_kuasa: false
+- laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+  lapisan: L1_PROJEK
+  keutamaan: WAJIB_P0
+  sebab: WAJIB_LALUAN
+  sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1426
+  perkataan: 186
+  kandungan:
+    id_dokumen: GAYA-BAHASA
+    versi: 1.3.0
+    status: AKTIF_LALAI
+    kuasa_rujukan: PENGGUNA
+    asas_tempatan: ms-MY
+    normatif_senarai_sumber:
+    - Kamus Dewan Perdana/Kamus Dewan
+    - PRPM
+    - Tatabahasa Dewan
+    - Pedoman Umum Ejaan Bahasa Melayu
+    penceritaan:
+      baku: Bahasa Melayu baku Malaysia
+      dbp_kepatuhan: true
+      ejaan_bahasa_percakapan: HANYA_DALAM_WACANA_TIDAK_LANGSUNG_BEBAS_YANG_DIPERSETUJUI
+      tidak_diketahui_butiran: TIDAK_DISAHKAN_BAHASA_BUTIRAN
+      penggunaan_bentuk_bahasa_Indonesia: hanya_jika_sesuai_dengan_watak_atau_latar
+      dasar_inggeris_terjemahan_pinjaman: olah_semula_kecuali_jika_mencerminkan_suara_watak
+    dialog:
+      bahasa_percakapan_dibenarkan: true
+      indeks_profil_dialek: 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+      kepekatan_lalai: 1
+      fonetik_ejaan: gunakan_seperlunya_pada_peringkat_akhir
+      kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+      perkataan_penggantian_penjanaan: DILARANG
+    kod_pertukaran:
+      mod: secara_semula_jadi
+      memerlukan:
+      - Bahasa yang dikuasai oleh watak telah dikenal pasti.
+      - Watak mempunyai sebab untuk beralih bahasa.
+      - Ambil kira bahasa yang difahami oleh pendengar.
+      rawak_penyisipan: DILARANG
+    elakkan:
+    - Percampuran bahasa Melayu dan bahasa Inggeris yang menyamaratakan pertuturan sesuatu kaum
+    - Gaya percakapan yang seragam bagi semua watak
+    - penanda dialek dalam setiap baris
+    - perbendaharaan kata dialek yang tidak disahkan
+    - Pencampuran dialek negeri tanpa alasan dalam cerita
+- laluan_fail: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: WAJIB_LALUAN
+  sha256: d6c8991e2847c4c9ade35e60ac3f6edb84ea6a3b6761db2debcee4f4fcb67426
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1686
+  perkataan: 232
+  kandungan:
+    id_enjin: ENJIN-LUARAN-MASA-PELAKSANAAN
+    versi: 1.4.0
+    tugas_kelas: teras
+    tujuan: Sediakan tugas luaran dengan skop dan had jelas, import respons sebagai cadangan, dan pelihara kesinambungan antara
+      titik semak.
+    senarai_masukan:
+    - 00_KAWALAN/DASAR_KONTEKS.yaml
+    - 00_KAWALAN/SKEMA_PAKEJ_KONTEKS.yaml
+    - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    - 05_KEADAAN/KEADAAN_TITIK_SEMAK_PELAKSANAAN.yaml
+    syarat_wajib:
+    - Laluan dan tugas telah ditetapkan.
+    - Nyatakan unit bagi had keluaran.
+    - Pastikan status pakej konteks ialah SEDIA sebelum menyusun arahan.
+    - Dasar penyedia membenarkan tugas yang diminta.
+    proses:
+    - Cari artifak serta versi sumber yang tepat.
+    - Bina pakej konteks minimum berserta senarai sumbernya.
+    - Sediakan arahan yang boleh digunakan oleh penyedia berlainan dalam had yang ditetapkan.
+    - Tukar arahan dan respons melalui penyesuai yang dipilih.
+    - Huraikan respons dan kuatkuasakan had keluaran.
+    - Simpan segmen sebagai draf cadangan sahaja.
+    - Rekodkan titik semak dan pelaksanaan model.
+    - Ikat bukti mutu pada nilai cincangan subjek semasa.
+    - Pindahkan artifak hanya melalui peralihan status yang diaudit.
+    senarai_keluaran:
+    - pakej_konteks
+    - arahan_mudah_alih
+    - segmen_prosa
+    - rekod_pelaksanaan
+    menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    menghasilkan:
+    - artifak
+    - cadangan_perubahan
+    - asal_usul
+    - pengesah_permintaan
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:bahasa_ms
+  sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 1380
+  perkataan: 182
+  kandungan: '## Fungsi
+
+
+    Gunakan bahasa Melayu baku Malaysia untuk suara pencerita, pemerian, renungan watak yang disampaikan oleh pencerita, peralihan
+    masa dan penerangan. Ayat boleh pendek, berirama atau sengaja terputus untuk kesan sastera. Pilihan yang menyimpang daripada
+    bentuk baku memerlukan tujuan yang jelas.
+
+
+    ## Pemisahan narator–dialog
+
+
+    - **Pencerita** menggunakan bahasa Melayu baku Malaysia.
+
+    - **Dialog langsung** boleh menggunakan laras percakapan, dialek atau peralihan bahasa berdasarkan profil suara watak.
+
+    - **Wacana tidak langsung bebas** boleh menyerap irama dan kosa kata watak secara terkawal. Nyatakan penggunaannya dalam
+    kontrak adegan.
+
+    - **Surat, mesej dan bahan lain dalam dunia cerita** mencerminkan penulis bahan tersebut.
+
+
+    Tentukan niat penutur, hubungan dengan pendengar, emosi dan tanggapannya terhadap ujaran terdahulu sebelum memilih penanda
+    dialek.
+
+
+    ## Pemeriksaan baku minimum
+
+
+    Bezakan kata sendi nama `di` dan `ke` yang ditulis terpisah daripada imbuhan `di-` dan `ke-` yang dirangkaikan. Semak
+    pengimbuhan, penggandaan, huruf besar, kata majmuk, kata pinjaman, tanda baca dan tanda petik dialog. Elakkan bentuk dari
+    luar Malaysia atau terjemahan harfiah yang tidak sesuai dengan watak dan zaman. Pilih istilah tubuh, emosi serta deria
+    mengikut sudut pandangan. Pastikan pembaca dapat mengenal pasti pelaku, rujukan kata ganti nama, lokasi dan urutan masa.
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:dialog_hadir
+  sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 1275
+  perkataan: 157
+  kandungan: '## Bentuk giliran
+
+
+    - **Pasangan ujaran.** Soalan mengundang jawapan, tawaran mengundang penerimaan atau penolakan, tuduhan mengundang pembelaan
+    dan pertanyaan tentang keadaan seseorang mengundang tanggapan.
+
+    - **Pengelakan.** Penutur menjawab bahagian yang dirasakannya selamat sambil mengelakkan pokok persoalan.
+
+    - **Pembetulan.** Watak boleh membetulkan perkara yang disalah dengar, mengungkapkan semula maksud atau menarik balik
+    kata-katanya.
+
+    - **Pertindihan dan gangguan.** Watak mungkin mencelah kerana desakan masa, kedudukan kuasa atau keakraban.
+
+    - **Elipsis.** Pendengar dapat memahami bahagian yang tidak disebut melalui konteks.
+
+    - **Diam atau gerak isyarat.** Kedua-duanya boleh menjadi satu giliran apabila tindakan itu mengubah pilihan pendengar.
+
+    - **Rujukan semula.** Watak mengulang kata atau imej terdahulu dengan makna baharu.
+
+
+    ## Anti-mekanikal
+
+
+    Pelbagaikan ayat lengkap dan ujaran terputus. Ada soalan yang dijawab terus dan ada yang dielak. Gunakan nama, kata ganti,
+    partikel dan ejaan dialek apabila diperlukan. Elakkan pengulangan fakta yang sudah diketahui kedua-dua watak. Bezakan
+    panjang ayat, metafora dan kebiasaan beralih bahasa bagi setiap penutur. Selepas dua atau tiga pertukaran, semak sama
+    ada kedudukan kuasa, emosi atau tujuan telah berubah.
+
+    '
+- laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: a05bbbd5bea220e1f94ff80954ba610e3983728d43df2290d0a467febd1aee8e
+  pemilihan: YAML_LALUAN
+  aksara: 1225
+  perkataan: 148
+  kandungan:
+    laras_yang_dibenarkan:
+    - jelas
+    - sensual
+    - khusus kepada watak
+    istilah_pilihan:
+      faraj: DBP baku
+      zakar: DBP baku
+      buah_dada: DBP baku
+      punggung: DBP baku
+      kelentit: Kekalkan istilah pilihan pengarang, kelentit.
+      orgasma: Kekalkan istilah pilihan pengarang, orgasma.
+      jagaan_selepas: Kekalkan istilah jagaan selepas.
+    tahap_keterperincian: 'adegan seks diperincikan penuh dalam naratif dekat — tubuh, sentuhan, sensasi, keadaan sebenar;
+      intensiti: perlahan-ke-ekstrem (adegan penting), perlahan-ke-sederhana (adegan berulang)'
+    ketetapan_intim_pengarang_2026_11_28:
+      sumber: arahan pengarang 28 Nov 2026
+      fokus_kamera: wanita — dilihat seolah dari mata Nazri (gaze protagonis)
+      wajib_dimasukkan:
+      - elemen pakaian
+      - gerak tubuh ketika seks
+      - keadaan tubuh ketika seks
+      - elemen deria
+      - erangan dan desahan
+      - dialog intim
+      pengembangan: setiap adegan seks diperincikan dan DIKEMBANGKAN — bukan diringkaskan
+      fokus_kepuasan: kepuasan protagonis (Nazri) menjadi pusat adegan
+      klimaks_wanita: semua wanita dewasa klimaks BERKALI-KALI
+      pertukaran_posisi: WAJIB bertukar posisi — melambatkan klimaks protagonis supaya adegan panjang
+      elemen_deria_ruang: digunakan untuk MEMBANTU JALAN CERITA, bukan hiasan
+- laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: a084411fe2ebcb16a9adacdf53f5a34ef02e54268e292d837225bc2c249206b1
+  pemilihan: YAML_LALUAN
+  aksara: 3143
+  perkataan: 412
+  kandungan:
+    sudut_pandangan_model: 'orang ketiga pada naratif (KETETAPAN PENGARANG 28 Nov 2026). KAMERA FOKUS: di luar adegan intim,
+      kamera boleh fokus pada watak bab. KETIKA ADEGAN SEKS/INTIM: kamera WAJIB fokus pada WANITA — dilihat seolah dari mata
+      Nazri (gaze protagonis). Pembaca melihat tubuh, wajah, reaksi dan kepuasan wanita melalui mata Nazri; fikiran Nazri
+      sendiri tidak dibuka (kekal orang ketiga). Nazri kekal misteri; setiap wanita mendapat bab dalaman sendiri di luar adegan
+      intim.'
+    kala: lampau
+    wacana_tidak_langsung_bebas: ya — penuh
+    cadangan_panjang_bab:
+      min: 3200
+      sasaran: 4000
+      maks: 6000
+      adegan_maks: 800
+      nota: 'Ketetapan pengarang (28 Nov 2026): 3,200 minimum / 4,000 sasaran / 6,000 maksimum PATAH PERKATAAN per bab. Perkataan
+        ''ayat'' dalam arahan pengarang merujuk unit yang sama — enjin memakai patah perkataan. Setiap adegan maksimum 800
+        patah perkataan (had keras respons enjin, selaras PROFIL_KEUPAYAAN_MODEL LUARAN_MANUAL_800_PERKATAAN). Adegan PERLAHAN-KE-EKSTREM
+        dibahagikan kepada beberapa segmen adegan bersambung, bukan melebihi 800 patah dalam satu segmen.'
+    peraturan_adegan_seks: 'Adegan intim diperincikan penuh dalam naratif dekat — tubuh, sentuhan, sensasi, keadaan sebenar;
+      bukan disingkat atau dikejapkan. Intensiti ikut formula sistem: PERLAHAN-KE-EKSTREM bagi adegan penting/klimaks (patah
+      pertama, pecah tabu, detik sedar), PERLAHAN-KE-SEDERHANA bagi adegan berulang/rutin harem — masih diperincikan tetapi
+      intensiti dikawal'
+    peraturan_adegan_intim_tambahan:
+      ketetapan: KETETAPAN PENGARANG 28 Nov 2026 — mengikat semua adegan intim.
+      fokus_kamera: wanita — seolah dari mata Nazri (gaze protagonis)
+      wajib_dimasukkan:
+      - elemen pakaian (apa dipakai, cara dibuka/ditanggalkan, apa yang tersingkap)
+      - gerak tubuh ketika seks (pergerakan, rentak, sudut, tangan, kaki)
+      - keadaan tubuh ketika seks (peluh, kemerahan, ketegangan, kelembutan, bengkak, basah)
+      - elemen deria (bau, bunyi, sentuhan, suhu, rasa, tekstur)
+      - erangan dan desahan
+      - dialog intim
+      pengembangan: setiap adegan seks diperincikan dan DIKEMBANGKAN — bukan diringkaskan
+      fokus_kepuasan: kepuasan protagonis (Nazri) menjadi pusat adegan
+      klimaks_wanita: SEMUA wanita dewasa klimaks BERKALI-KALI dalam adegan
+      pertukaran_posisi: WAJIB bertukar posisi sekurang-kurangnya sekali — tujuan eksplisit melambatkan klimaks protagonis
+        supaya adegan menjadi panjang
+    peraturan_deria_ruang: Gunakan elemen deria/ruang/sensori (bau, bunyi, sentuhan, suhu, cahaya, tekstur, saiz ruang, jarak
+      tubuh) untuk MEMBANTU JALAN CERITA — bukan hiasan. Deria membawa maklumat, ketegangan dan perubahan keadaan.
+    peraturan_panggilan_dan_ganti: 'Panggilan watak: Nazri memanggil Saodah ''Nek'' atau ''Nenek'' sahaja — TIADA gelaran
+      lain (jangan direka). Kata ganti diri dalam dialog antara Nazri dan Nek Odah: ''Rie'' (bukan ''aku''); ''aku'' hanya
+      dalam fikiran dalaman (wacana tidak langsung bebas) Nazri sendiri. Dialek Kedah dalam dialog: kolokial tetapi ejaan
+      piawai DBP — elakkan ejaan fonetik berlebihan (lengaiq/lamaq/macak dilarang); loghat dibawa oleh pilihan kata dan binaan
+      ayat, bukan ejaan songsang'
+- laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+  lapisan: L2_CERITA_TETINGKAP
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 4bbcc99b65642a02da5c4247ef3dd5170e98bd2bc4c0da12907575a392f69eba
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 10122
+  perkataan: 1247
+  kandungan:
+    id_dokumen: KANON-AKSARA
+    status: DILULUSKAN_DAN_DIKUNCI
+    kuasa_rujukan: KANON
+    keterangan: 'Indeks watak. Setiap watak mempunyai fail tersendiri di dalam direktori 02_KANON/PANDUAN_WATAK/. Enjin memuatkan
+      fail watak yang relevan mengikut senarai_watak di bawah (rujuk laluan_fail). Untuk memuatkan watak tertentu dalam pakej
+      konteks, isytiharkan laluan_fail watak itu dalam pemilih_sumber permintaan dengan yaml_laluan (cth: watak.nama_penuh,
+      watak.panggilan, watak.psikologi_intim).'
+    direktori_watak: 02_KANON/PANDUAN_WATAK
+    senarai_watak:
+      WATAK-001:
+        nama_penuh: Nazri
+        nama_panggilan: Rie / Ayie
+        peranan:
+        - protagonis
+        - pewaris ilmu
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+      WATAK-002:
+        nama_penuh: Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
+        nama_panggilan: Nek Odah
+        peranan:
+        - nenek protagonis
+        - guru ilmu
+        - bidan kampung
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml
+      WATAK-003:
+        nama_penuh: Rozita
+        nama_panggilan: Kak Ita
+        peranan:
+        - jiran sebelah Nek Odah
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+      WATAK-004:
+        nama_penuh: Habibah
+        nama_panggilan: Bibah
+        peranan:
+        - jiran belakang
+        - Jawi Peranakan Penang
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-004_HABIBAH.yaml
+      WATAK-005:
+        nama_penuh: Halimah
+        nama_panggilan: Mak (oleh Nazri)
+        peranan:
+        - ibu kandung Nazri
+        - watak pemanasan perlahan paling lambat
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-005_HALIMAH.yaml
+      WATAK-006:
+        nama_penuh: Naimah
+        nama_panggilan: Kak Naimah
+        peranan:
+        - kakak kandung Nazri
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml
+      WATAK-007:
+        nama_penuh: Suraya
+        nama_panggilan: Cikgu Suraya
+        peranan:
+        - tunang Najmuddin (abang Nazri)
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-007_SURAYA.yaml
+      WATAK-008:
+        nama_penuh: Wahida
+        nama_panggilan: Kak Ida
+        peranan:
+        - jiran Halimah → isteri Najmi
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-008_WAHIDA.yaml
+      WATAK-009:
+        nama_penuh: Salina
+        nama_panggilan: Lina
+        peranan:
+        - anak tiri Naimah
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-009_SALINA.yaml
+      WATAK-010:
+        nama_penuh: Hashimah
+        nama_panggilan: Himah
+        peranan:
+        - anak Habibah
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-010_HASHIMAH.yaml
+      WATAK-011:
+        nama_penuh: Margaret Harrington
+        nama_panggilan: Maggie
+        peranan:
+        - tuan rumah London
+        - jurubank pelaburan
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-011_MARGARET_HARRINGTON.yaml
+      WATAK-012:
+        nama_penuh: Sophia Clarke
+        nama_panggilan: Sophia
+        peranan:
+        - tuan rumah
+        - bangsawan (Duke)
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-012_SOPHIA_CLARKE.yaml
+      WATAK-013:
+        nama_penuh: Angela Okonkwo
+        nama_panggilan: Dr. Angela
+        peranan:
+        - pensyarah universiti
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-013_ANGELA_OKONKWO.yaml
+      WATAK-014:
+        nama_penuh: Yuki Tanaka
+        nama_panggilan: Yuki
+        peranan:
+        - pelajar Jepun
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-014_YUKI_TANAKA.yaml
+      WATAK-015:
+        nama_penuh: Clarissa Tan
+        nama_panggilan: Claris
+        peranan:
+        - pelajar
+        - ketua wanita
+        - gf Marcus → 'ditaklukkan'
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-015_CLARISSA_TAN.yaml
+      WATAK-016:
+        nama_penuh: Natalie Goh
+        nama_panggilan: Nat
+        peranan:
+        - antagonis wanita tersembunyi
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-016_NATALIE_GOH.yaml
+      WATAK-017:
+        nama_penuh: Roslina binti Ahmad
+        nama_panggilan: Ina (intim)
+        peranan:
+        - doktor / wakil kerajaan Malaysia di London
+        - kekasih sulit
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-017_ROSLINA_BINTI_AHMAD.yaml
+      WATAK-018:
+        nama_penuh: Nur Amirah binti Razali
+        nama_panggilan: Amirah / Ira
+        peranan:
+        - Pelajar/diaspora UK
+        - anak Dato' Razali
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-018_NUR_AMIRAH_BINTI_RAZALI.yaml
+      WATAK-019:
+        nama_penuh: Datin Mariana
+        nama_panggilan: Datin
+        peranan:
+        - ibu Amirah
+        - isteri Dato' Razali
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-019_DATIN_MARIANA.yaml
+      WATAK-020:
+        nama_penuh: Megat
+        nama_panggilan: ''
+        peranan:
+        - bapa Nazri
+        - suami rasmi Halimah
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-020_MEGAT.yaml
+      WATAK-021:
+        nama_penuh: Datuk Nazri
+        nama_panggilan: ''
+        peranan:
+        - suami Nek Odah (meninggal ketika Nazri 10 tahun)
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-021_DATUK_NAZRI.yaml
+      WATAK-022:
+        nama_penuh: Dato' Razali
+        nama_panggilan: ''
+        peranan:
+        - bapa Amirah
+        - pegawai tinggi kerajaan
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-022_DATO_RAZALI.yaml
+      WATAK-023:
+        nama_penuh: Salim
+        nama_panggilan: ''
+        peranan:
+        - suami Naimah
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-023_SALIM.yaml
+      WATAK-024:
+        nama_penuh: Najmuddin
+        nama_panggilan: ''
+        peranan:
+        - abang Nazri
+        - askar PBB
+        - tunang Suraya
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-024_NAJMUDDIN.yaml
+      WATAK-025:
+        nama_penuh: Najmi
+        nama_panggilan: ''
+        peranan:
+        - abang Nazri
+        - suami Wahida
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-025_NAJMI.yaml
+      WATAK-026:
+        nama_penuh: Lokman
+        nama_panggilan: ''
+        peranan:
+        - suami Rozita
+        - penjual ikan
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
+      WATAK-027:
+        nama_penuh: Marcus Lim
+        nama_panggilan: ''
+        peranan:
+        - Antator UK → anjing lap Natalie
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_MARCUS_LIM.yaml
+      WATAK-028:
+        nama_penuh: Faridah
+        nama_panggilan: ''
+        peranan:
+        - isteri muda Megat
+        - ibu tiri Nazri
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-028_FARIDAH.yaml
+      WATAK-029:
+        nama_penuh: Hafiz
+        nama_panggilan: ''
+        peranan:
+        - rakan Nazri London
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-029_HAFIZ.yaml
+      WATAK-030:
+        nama_penuh: Jalil
+        nama_panggilan: ''
+        peranan:
+        - bakal suami Habibah
+        - bekas abang ipar
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_JALIL.yaml
+      WATAK-031:
+        nama_penuh: Normah
+        nama_panggilan: Mak Ngah (oleh Nazri) / Ngah
+        peranan:
+        - adik Halimah
+        - anak perempuan kedua Nek Odah
+        - ibu saudara Nazri
+        - penjahit Bandar Jitra
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-031_NORMAH.yaml
+      WATAK-032:
+        nama_penuh: Aisyah
+        nama_panggilan: Syah
+        peranan:
+        - sepupu sulung Nazri
+        - anak sulung Normah
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-032_AISYAH.yaml
+      WATAK-033:
+        nama_penuh: Balqis
+        nama_panggilan: Kak Qi
+        peranan:
+        - sepupu bongsu Nazri
+        - anak bongsu Normah
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-033_BALQIS.yaml
+      WATAK-034:
+        nama_penuh: Rashid
+        nama_panggilan: ''
+        peranan:
+        - suami Normah
+        - bapa Aisyah & Balqis
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-034_RASHID.yaml
+      WATAK-035:
+        nama_penuh: Aminah binti Ismail
+        nama_panggilan: Ina / Ustazah Aminah
+        peranan:
+        - ustazah / guru Pendidikan Islam, SMK Rancangan Felda
+        - sampingan utama (sekolah)
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_AMINAH.yaml
+      WATAK-036:
+        nama_penuh: Farah binti Razak
+        nama_panggilan: Farah
+        peranan:
+        - pelajar Tingkatan 6, SMK Rancangan Felda
+        - sampingan utama (sekolah)
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-036_FARAH.yaml
+      WATAK-037:
+        nama_penuh: Rohani binti Yusuf
+        nama_panggilan: Hani / Cikgu Rohani
+        peranan:
+        - guru Tingkatan 6 (mengajar kelas Nazri), SMK Rancangan Felda
+        - sampingan utama (sekolah)
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-037_ROHANI.yaml
+      WATAK-038:
+        nama_penuh: Hajar
+        nama_panggilan: Hajar
+        peranan:
+        - adik-adik di rumah / kampung
+        - sampingan
+        laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-038_HAJAR.yaml
+    skema_watak:
+      id_watak: WATAK-000
+      rekaan: true
+      umur_ialah_diperoleh: true
+      fizikal_intim:
+        buah_dada: 'angka + makna naratif (cth: ''36D mengkal, masih berisi'')'
+        punggung: deskripsi naratif
+        zakar_atau_faraj: deskripsi naratif DBP baku (zakar/faraj), bukan slanga
+        bibir: 'bentuk + fungsi naratif (cth: ''bibir bawah lebih tebal — sensual bila basah'')'
+        mata: 'warna + fungsi naratif (cth: ''pupil membesar bila baca tubuh wanita'')'
+        bau_tubuh: 'bau unik + fungsi jalan cerita (cth: ''jantan muda + minyak urut — menarik wanita kosong'')'
+        dinamik_tubuh_per_fasa: perubahan tubuh mengikut umur/fasa cerita
+      panggilan:
+        naratif: 'nama yang digunakan dalam prosa (cth: ''Nek Odah, BUKAN Nek sahaja'')'
+        dialog_umum: panggilan dalam dialog awam
+        dialog_dengan_protagonis: panggilan apabila bercakap dengan protagonis
+        intim: panggilan berdua sahaja
+        kepada_protagonis: cara dia memanggil protagonis (perubahan = peristiwa naratif, rekod dalam kesinambungan)
+      psikologi_intim:
+        dorongan_potensi: pendorong spesifik (ilmu penunduk/pemanis/aura, rasa dilarang, nikmat melihat...)
+        dorongan_yang_membuka: pencetus spesifik (sentuhan + bau, pengalaman pertama memuaskan...)
+        brek_asas: rintangan berakar (umur & malu, 'nenek tak patut', status keluarga...)
+        tabu: senarai tabu watak
+        moral_dilema: dua nilai yang berlanggar
+        peraturan_seks: kesuburan/risiko kehamilan, pancut dalam/luar'Berbilang pusingan, penjagaan selepas'
+        keperluan_batin: 'keperluan emosi berbeza daripada hasrat (cth: ''ingin rasa diingini walaupun badan tua'')'
+      perancangan_intim:
+        seks_dibuka: 'umur pembukaan adegan intim (mesti >=18; watak muda: ''SEKS DIBUKA 18+'')'
+        adegan_kunci_dirancang: adegan intim utama yang dirancang
+        lokasi_seks: 'lokasi + tahap risiko (cth: ''rumah nenek — paling selamat; rumah ibu — risiko tinggi'')'
+        cara_pendekatan: siapa mendekati, bagaimana
+        orientasi_seks: orientasi watak
+    sumber_skema_tambahan: Pelabuhan panduan Cerita Segitiga Larangan (DISEMBER-PEMINDAHAN-CERITA-001); istilah tubuh DBP
+      baku (DISEMBER-PEMINDAHAN-CERITA-002)
+    tarikh_kelulusan: '2026-10-02'
+    diluluskan_oleh: pengarang (N N) — kelulusan sembang 3 Okt 2026
+- laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+  lapisan: L2_CERITA_TETINGKAP
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 5497139ccfef9bb80bce0a816eecaf263e692b94ef3316f9c44955d337502655
+  pemilihan: YAML_LALUAN
+  aksara: 264
+  perkataan: 36
+  kandungan:
+    epok: 'Garis masa eksplisit: Oktober 1988 (latar belakang) → 1996-2001 (cerita). Mula cerita: 28 Februari 1996.'
+    tetap_peristiwa.0:
+      tarikh: 1988-09 (akhir)
+      peristiwa: Haji Osman (suami Saodah, datuk Nazri) meninggal dunia
+      sumber: arahan pengarang 2 Okt 2026
+- laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+  lapisan: L2_CERITA_TETINGKAP
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 05d8be884afd6578f21e3bf9047b4f3efb194ec0950412a6826cfd3c3a0a0276
+  pemilihan: YAML_LALUAN:PEMILIH_LALAI_LALUAN
+  aksara: 5967
+  perkataan: 746
+  kandungan:
+    senarai_lokasi:
+      LOK-001:
+        tajuk: Rumah Nek Odah (Dikemas Kini)
+        nama_lokasi: Rumah kayu peneroka Felda, hujung lorong, Felda Jitra
+        zon: kampung
+        jenis: Rumah (privat)
+        pencetus: '#rumahnekodah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-001_rumah_nek_odah_dikemas_kini.yaml
+      LOK-002:
+        tajuk: Rumah Rozita (Dikemas Kini)
+        nama_lokasi: Rumah peneroka Felda Rozita & Lokman, Felda Jitra
+        zon: kampung
+        jenis: Rumah (separa privat)
+        pencetus: '#rumahrozita'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+      LOK-003:
+        tajuk: Rumah Habibah (Dikemas Kini — Anak)
+        nama_lokasi: Rumah peneroka Felda Habibah (janda), Felda Jitra
+        zon: kampung
+        jenis: Rumah (privat)
+        pencetus: '#rumahhabibah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
+      LOK-004:
+        tajuk: Pasar Pagi Felda Jitra
+        nama_lokasi: Pasar pagi Felda Jitra
+        zon: kampung
+        jenis: Awam
+        pencetus: '#pasarfelda'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-004_pasar_pagi_felda_jitra.yaml
+      LOK-005:
+        tajuk: Masjid Al-Awab (Masjid Kampung)
+        nama_lokasi: Masjid Al-Awab, Felda Jitra
+        zon: kampung
+        jenis: Awam (suci)
+        pencetus: '#masjidakwah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-005_masjid_al_awab_masjid_kampung.yaml
+      LOK-006:
+        tajuk: Rumah Halimah (Dikemas Kini)
+        nama_lokasi: Rumah peneroka Felda Halimah, Felda Jitra
+        zon: kampung
+        jenis: Rumah (privat — keluarga)
+        pencetus: '#rumahhalimah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
+      LOK-007:
+        tajuk: Rumah Wahidah & Najmi (Baharu)
+        nama_lokasi: Rumah peneroka Felda Wahidah & Najmi, belakang rumah Halimah, Felda Jitra
+        zon: kampung
+        jenis: Rumah (privat — keluarga)
+        pencetus: '#rumahwahidah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahidah_najmi_baharu.yaml
+      LOK-008:
+        tajuk: Kuarters Guru Suraya (Baharu)
+        nama_lokasi: Kuarters Guru Berkembar, SK Luar Bandar, Felda Jitra
+        zon: kampung
+        jenis: Kuarters guru (separa privat — kediaman guru)
+        pencetus: '#kuarterssuraya'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-008_kuarters_guru_suraya_baharu.yaml
+      LOK-009:
+        tajuk: Rumah Naimah (Dikemas Kini)
+        nama_lokasi: Rumah peneroka Felda Naimah & Salim, Felda Jitra
+        zon: kampung
+        jenis: Rumah (separa privat)
+        pencetus: '#rumahnaimah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+      LOK-010:
+        tajuk: Belakang Rumah Halimah
+        nama_lokasi: Ruang luar belakang rumah Halimah, Felda Jitra
+        zon: kampung
+        jenis: Tersembunyi (luar, separa terbuka)
+        pencetus: '#belakanghalimah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-010_belakang_rumah_halimah.yaml
+      LOK-011:
+        tajuk: Rumah Keluarga Dato' Razali — Klang Lembah
+        nama_lokasi: Rumah Dato' Razali, Klang Lembah, Malaysia
+        zon: bandar
+        jenis: Rumah (privat, keluarga status tinggi)
+        pencetus: '#rumahkeluargakl'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
+      LOK-012:
+        tajuk: Rumah Maggie — rumah teres bata merah, berhampiran King's College
+        nama_lokasi: Rumah teres bata merah, kawasan senyap, beberapa minit berjalan kaki dari King's College
+        zon: london
+        jenis: Rumah teres dua tingkat (privat)
+        pencetus: '#rumahmaggie'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
+      LOK-013:
+        tajuk: Pangsapuri Roslina - Great Dover Street Apartments, Southwark
+        nama_lokasi: Great Dover Street Apartments (GDSA), 165 Great Dover Street, London SE1 4XA
+        zon: london
+        jenis: Asrama/pangsapuri pelajar (separa-privat)
+        pencetus: '#flatroslina'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
+      LOK-014:
+        tajuk: Asrama Amirah - International Hall, Bloomsbury
+        nama_lokasi: International Hall, Lansdowne Terrace, Bloomsbury, London WC1N1DJ
+        zon: london
+        jenis: Asrama interkolegiat Universiti London (separa-privat)
+        pencetus: '#asramauk'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
+      LOK-015:
+        tajuk: Pangsapuri Claris - Great Dover Street Apartments, Southwark
+        nama_lokasi: Great Dover Street Apartments (GDSA), 165 Great Dover Street, London SE1 4XA
+        zon: london
+        jenis: Asrama/pangsapuri pelajar (separa-privat)
+        pencetus: '#flatclaris'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
+      LOK-016:
+        tajuk: Bilik Natalie — Asrama Pelajar UK
+        nama_lokasi: Bilik Natalie di asrama/pangsapuri pelajar, London
+        zon: london
+        jenis: Asrama (separa-privat)
+        pencetus: '#biliknatalie'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
+      LOK-017:
+        tajuk: Perpustakaan King's College London
+        nama_lokasi: King's College London (Knight's Library / Strand Library)
+        zon: london
+        jenis: Awam (akademik, semi-awam)
+        pencetus: '#perpustakaanuni'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
+      LOK-018:
+        tajuk: Estet Keluarga Clarke — Luar Bandar England
+        nama_lokasi: Estet keluarga Clarke, luar bandar England
+        zon: london
+        jenis: Rumah besar (privat, keluarga bangsawan)
+        pencetus: '#estetclarke'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
+      LOK-020:
+        tajuk: Rumah Normah — Bandar Jitra, rumah teres setingkat
+        nama_lokasi: Rumah teres setingkat, Bandar Jitra (pekan Jitra), Kedah
+        zon: bandar_jitra
+        jenis: Rumah teres setingkat (privat)
+        pencetus: '#rumahnormah'
+        laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_normah_bandar_jitra_rumah_teres.yaml
+- laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+  lapisan: L3_ADEGAN_KAPSUL
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 8740b4e961d2edad1dcd9c01bfa37d82309435bca71ccbcbe85305cff4a27252
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1428
+  perkataan: 187
+  kandungan:
+    id_keadaan: KEADAAN-PETUNJUK-AWAL-PENJEJAK
+    versi_skema: 1.0.0
+    sumber_kraf: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/daftar-petunjuk-awal.md
+    status_aliran:
+    - ditanam
+    - diakui
+    - dituntun
+    - selesai
+    benih:
+      BENIH-001:
+        nama: Ilmu tak kenal guru/murid — macam sungai cari jalan turun
+        status: DITANAM
+        adegan: Bab 1 adegan 4
+        dituntun: fasa seterusnya — setiap penggunaan ilmu
+      BENIH-002:
+        nama: '''Sekali sahaja'' — bohong paling lama dipercayai manusia'
+        status: DIAKUI
+        adegan: Bab 1 adegan 6 (Saodah sedar dalam diam)
+        dituntun: berulang setiap malam
+      BENIH-003:
+        nama: Senarai perempuan pesakit — niat menebal tanpa disedari
+        status: DITANAM
+        adegan: Bab 1 adegan 7 (penutup)
+        dituntun: Bab 2 — Rozita pesakit pertama
+      BENIH-004:
+        nama: Ilmu mengambil bayaran dari penciptanya
+        status: DITANAM
+        adegan: Bab 1 adegan 7 (ayat akhir)
+        dituntun: novel penuh — pewaris pula dimakan
+      BENIH-005:
+        nama: Doa yang tidak selesai tidak berpaut ke mana-mana
+        status: DITANAM
+        adegan: Bab 1 adegan 4
+        dituntun: detik sedar Saodah akan datang
+      BENIH-006:
+        nama: Sisi tilam Haji Osman — 7 tahun kosong akhirnya diisi
+        status: DIAKUI
+        adegan: Bab 1 adegan 5-6
+        dituntun: kematian Saodah fasa Pulang (ruang kosong kembali)
+    peraturan:
+    - setiap benih mesti dituntun sebelum novel tamat
+    - benih ditinggalkan tanpa sebab = audit FAIL
+    - kemas kini selepas setiap unit diluluskan
+- laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 0bc2b5df03237a310ed5a8e7637bc0f1e0c1624210ff8ba70c403585bc35811b
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 702
+  perkataan: 92
+  kandungan:
+    id_dokumen: GAYA-SUDUT-PANDANGAN
+    status: DILULUSKAN_DAN_DIKUNCI
+    kuasa_rujukan: PENGGUNA
+    orang: 'orang ketiga terhad — kamera fokus (satu watak fokus per bab; Bab 1: Nek Odah, Bab 2: Rozita)'
+    kala: lampau
+    pertukaran_sudut_pandangan_dalam_adegan: hanya_jika_ditetapkan_dalam_kontrak
+    pengetahuan_penapis: ketat_sudut_pandangan
+    gaya_wacana_tidak_langsung_bebas: ya — penuh (wacana tidak langsung bebas; suara dalaman watak fokus tanpa tanda petik)
+    dasar_penyelesaian: Rujuk kontrak naratif untuk menyelesaikan percanggahan. Tangguhkan penulisan prosa sehingga percanggahan
+      selesai. Semakan sistem boleh diteruskan.
+    tarikh_kelulusan: '2026-10-02'
+    diluluskan_oleh: pengarang — kelulusan naratif 3 Okt 2026
+- laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 161d8017417a771cd7ce28accbc322d7ec8d7d7590a11565aee5715c0959729a
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 3644
+  perkataan: 498
+  kandungan:
+    id_dokumen: GAYA-SUARA
+    status: DILULUSKAN_DAN_DIKUNCI
+    kuasa_rujukan: PENGGUNA
+    naratif_jarak: 'dekat secara lalai (dalam tubuh watak fokus); KECUALIAN: adegan seks diperincikan penuh dalam naratif
+      dekat — tidak dikejapkan; menjauh hanya di pembuka/penutup bab dan detik sedar (mengecut paling dekat)'
+    ayat_kecenderungan:
+    - ayat panjang mengalir untuk pemanasan perlahan
+    - ayat pendek berketuk untuk detik sedar dan orgasma
+    - fragmen untuk wacana tidak langsung bebas (fikiran watak tanpa petik)
+    - ayat deria (bau/sentuh/bunyi) sebagai penanda lokasi
+    had_irama_ayat:
+      prinsip: Naratif mesti MENGALIR. Serpihan pendek ialah penekanan sekali-sekala, bukan tekstur asas. Jika satu perenggan
+        boleh dibaca sebagai senarai, ia rosak.
+      median_patah_minimum: 7
+      nisbah_ayat_pendek_maksimum: 0.15
+      ayat_pendek_patah: 3
+      maksimum_ayat_pendek_berturutan: 2
+      wajib_ayat_panjang_per_perenggan: Setiap perenggan mengandungi sekurang-kurangnya satu ayat melebihi 12 patah perkataan.
+      serpihan_dibenarkan: Hanya untuk detik sedar, kejutan, atau orgasma — maksimum 2 berturutan, kemudian kembali mengalir.
+      dilarang:
+      - Serpihan sebagai tekstur berterusan
+      - Perenggan yang keseluruhannya ayat 1-3 patah
+      - Mengulang serpihan yang sama (cth 'Bibir rapat.') lebih 2 kali dalam satu adegan
+      - Menulis butiran sebagai senarai tindakan berketuk (cth 'Dia baring. Kaki terbuka. Baju masih dipakai.') — gabungkan
+        menjadi ayat mengalir
+      ujian: audit-mutu SEGMEN_PROSA semak irama_ayat_aliran
+    imejan_logik:
+    - metafora dari dunia kampung (padi, hujan, bumbung zink, minyak urut)
+    - metafora tubuh dari bidang perubatan tradisional (urut, akar, tenaga)
+    - elak metafora Inggeris terjemahan langsung
+    emosi_sekatan: tunjuk dahulu, nama kemudian — emosi fizikal dahulu; penamaan emosi hanya bila watak fokus sedar apa dia
+      rasa
+    jenaka: jenaka mesra — sinisme lembut watak dewasa; tiada humor narator dalam adegan intim kecuali humor watak sendiri
+      (gelak gugup watak boleh)
+    dilarang_tabiat:
+    - kata-kata sifat bertindan (sangat amat)
+    - penjelasan emosi terus selepas menunjukkan (menunjuk lalu memberitahu)
+    - keterangan penutur yang berulang-ulang (kata dia, kata dia)
+    - erangan sebagai naratif tanpa petik (mesti dalam petik sebagai dialog)
+    - 'gelaran direka untuk watak kanon (cth ''dok'' untuk Nek Odah — panggilan kanon: Nek/Nenek sahaja)'
+    - kata ganti 'aku' dalam dialog Nazri dengan Nek Odah (guna 'Rie')
+    - ejaan fonetik dialek berlebihan (lengaiq, lamaq, macak, dengaq) — kolokial ya, ejaan songsang tidak
+    - dialog 'dilembutkan' hingga jadi ayat sekolah mekanikal (cth 'Jangan kepenatan nanti.') — loghat dibina melalui irama
+      dan pilihan kata (pergi, sat, tu, nak, ni), bukan melalui ejaan piawai yang kaku
+    positif_contoh:
+    - '''Budak ini... macam mana budak ini boleh buat dia rasa begitu?'' (wacana tidak langsung bebas Rozita — tiada petik,
+      tiada label)'
+    - '''Nek rasa bukan suis hang mati, tapi laki hang yang tak pandai cari.'' (dialog loghat Kedah Nek Odah — label ringan)'
+    - '''Untuk apa Nek bagi Rie semua ni?'' (dialog Nazri — ganti diri Rie, bukan aku)'
+    - '''Nek, sampai bila nak tumbuk tu? Pergi rehat sat, Rie ambil alih.'' (loghat Kedah melalui irama ayat — pergi/sat/nak
+      — bukan ejaan songsang, bukan ayat sekolah)'
+    negatif_contoh:
+    - '''Rozita berasa cemburu dan terangsang pada masa yang sama.'' (memberitahu tanpa menunjukkan)'
+    - '''Kata Rozita, "Saya rasa terangsang." Kata Nek Odah, "Bagus." (label mekanikal berulang)'
+    dasar_penyelesaian: Gunakan panduan ini sebagai asas. Dapatkan kelulusan pengarang sebelum menghasilkan prosa rasmi.
+    tarikh_kelulusan: '2026-10-02'
+    diluluskan_oleh: pengarang — kelulusan naratif 3 Okt 2026
+- laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 67b53f6f4f822dac746dca8cf79097cd8121179ee41b3eb37269e0704d9b9176
+  pemilihan: PENUH_PADAT_YAML
+  aksara: 1308
+  perkataan: 170
+  kandungan:
+    id_dokumen: GAYA-DIALOG
+    versi: 1.3.0
+    status: AKTIF_LALAI
+    kuasa_rujukan: PENGGUNA
+    makna_tersirat_tahap: mengikut_adegan
+    gangguan: bergantung_pada_hubungan_kuasa_emosi_dan_desakan_masa
+    diam: diam_boleh_menjadi_satu_giliran
+    dasar_label: ringan
+    giliran_model:
+    - tindakan_melalui_ujaran
+    - kaitan_dengan_respons
+    - maksud_tersurat
+    - makna_tersirat
+    - maklumat_yang_dirahsiakan
+    - kesan_terhadap_giliran_seterusnya
+    dibenarkan_variasi:
+    - elipsis
+    - pembaikan
+    - bertindih
+    - pengelakan
+    - rujukan_kepada_ujaran_terdahulu
+    - belum_selesai_giliran
+    - gerak_isyarat_sebagai_giliran
+    anti_mekanikal:
+    - Pelbagaikan urutan penutur mengikut keadaan.
+    - Gunakan partikel hanya apabila sesuai dengan ujaran.
+    - Pelbagaikan cara memulakan ujaran, termasuk penggunaan nama dan kata ganti nama.
+    - Berikan rentak ayat tersendiri kepada setiap watak.
+    - Elakkan dialog yang mengulang fakta yang sudah diketahui oleh kedua-dua watak.
+    - Gunakan ciri dialek secara wajar dalam ujaran.
+    julat_semakan_kesinambungan:
+      giliran_terkini: 12
+      corak_pembukaan: 8
+      partikel: 8
+      peralihan_bahasa: 12
+    suara_pemisahan_ujian:
+    - Gugurkan keterangan penutur dan semak sama ada suara setiap watak masih dapat dikenal pasti.
+    - bandingkan irama kata ganti dan klausa
+    - bandingkan tabiat pengelakan dan pembaikan
+    - Bandingkan sebab setiap watak beralih bahasa.
+- laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+  lapisan: L1_PROJEK
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 50cd717596b2d7ee1d5314e790a0ab02f45b9b455bd5674b5700769407ee4bc4
+  pemilihan: YAML_LALUAN
+  aksara: 93
+  perkataan: 14
+  kandungan:
+    pemilihan: pilih_2_hingga_4_deria_dengan_skor_tertinggi
+    dominan_saluran_sejarah_tetingkap: 3
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/contoh-kesilapan.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 6dc926bd7eba9bbc4b45a57993e318c64f816b3d3a3f48035403d3647fe6ec70
+  pemilihan: PENUH_MARKDOWN
+  aksara: 3167
+  perkataan: 438
+  kandungan: '---
+
+    nama: contoh-kesilapan
+
+    keterangan: 9 jenis salah→betul untuk prosa Segitiga Larangan. Senarai semak semakan gaya selepas jana.
+
+    ---
+
+
+    # Contoh Negatif — Segitiga Larangan
+
+
+    *9 jenis kesilapan berulang + pembetulan. Semak selepas setiap janaan.*
+
+
+    ## 1. Katalog Berangka
+
+
+    **SALAH:**
+
+    > Minggu pertama: Nek Odah ajar jampi. Minggu kedua: latihan urut. Minggu ketiga: ilmu batin.
+
+
+    **BETUL:**
+
+    > Jampi datang dahulu — Ayat Kursi, pengasih, penunduk. Kemudian tangan. Nek Odah suruh Nazri letak tapak di perut pesakit,
+    rasa denyut, rasa panas. Kemudian nafas — tiga hari amal, tarik masuk, tahan, hantar keluar.
+
+
+    ## 2. Label dalam Naratif
+
+
+    **SALAH:**
+
+    > Selepas penjagaan: Nazri peluk Rozita. "Selesa?" tanyanya.
+
+
+    **BETUL:**
+
+    > Nazri tarik Rozita ke dadanya. Tangan di rambut, usap perlahan. "Selesa?"
+
+
+    ## 3. "X yang ada Y" (jalan pintu subtekstual)
+
+
+    **SALAH:**
+
+    > Senyum yang ada "jangan tanya". Mata yang ada cinta. Suara yang ada perancangan.
+
+
+    **BETUL:**
+
+    > Senyum nipis yang tak sampai ke mata. Mata yang tak bergerak dari dia. Suara yang menyimpan perancangan.
+
+
+    ## 4. Ukuran Berangka
+
+
+    **SALAH:**
+
+    > Buah dada 36C tertekan di lengan Nazri. Punggung 34D dalam skirt ketat.
+
+
+    **BETUL:**
+
+    > Dada yang penuh tertekan di lengan Nazri. Punggung berisi dalam skirt ketat.
+
+
+    ## 5. Bahasa Inggeris dalam Naratif
+
+
+    **SALAH:**
+
+    > Maggie memakai saman dan baju panas. Mereka pergi membeli-belah di London.
+
+
+    **BETUL:**
+
+    > Maggie pakai setelan dan sweter. Mereka pergi membeli-belah di London.
+
+
+    ## 6. Kilas Balik / Blok Psikologi
+
+
+    **SALAH:**
+
+    > (Kilasan balik) Nazri ingat waktu umur 10 tahun, Haji Osman meninggal... Tubuh yang dia ingat dah mati — kering, senyap,
+    tak berdenyut.
+
+
+    **BETUL:**
+
+    > Haji Osman meninggal bila Nazri umur sepuluh. Nek Odah tinggal keseorangan. Halimah kasihan, hantar Nazri menemani.
+    — Satu ayat dalam aluran masa kini, bukan blok berasingan.
+
+
+    ## 7. Watak Masa Depan Sebelum Diperkenalkan
+
+
+    **SALAH:**
+
+    > (Di Prolog I) Dato'' Razali pandang rendah pada Nazri.
+
+
+    **BETUL:**
+
+    > Dato'' Razali hanya wujud di Bab 01+. Jangan sebut dalam naratif Prolog.
+
+
+    ## 8. Ayat Pendek Berulang (TIK)
+
+
+    **SALAH:**
+
+    > Nazri memandang ke langit. Dia nampak. Dia lihat. Dia tahu. Dia rasa. Dia paham.
+
+
+    **BETUL:**
+
+    > Nazri memandang ke langit. Panjang. Senyap. Kemudian dia tahu. (Maksima 3 ayat pendek untuk penekanan, bukan 5+ berurutan)
+
+
+    ## 9. Corak "Dua X yang..." Berulang
+
+
+    **SALAH:**
+
+    > Dua perempuan yang berdiri. Dua perempuan yang bagi kereta. Dua perempuan yang berduit.
+
+
+    **BETUL:**
+
+    > Maggie berdiri di pintu, Sophia di belakang. Kereta di luar — hadiah mereka. Duit? Mereka ada, dan mereka tahu.
+
+
+    ---
+
+
+    ## Senarai Semakan Selepas Jana
+
+
+    - [ ] Tiada katalog berangka (Minggu 1/2/3, Titik 1/2/3)
+
+    - [ ] Tiada label dalam naratif (Jagaan selepas:, PUSING:, Fikiran:)
+
+    - [ ] Tiada "yang ada" sebagai subtekstual
+
+    - [ ] Tiada ukuran berangka (36C, 34D)
+
+    - [ ] Tiada bahasa Inggeris dalam naratif (dalam gimnasium, pakaian formal, belanja)
+
+    - [ ] Tiada kilas balik/blok psikologi (tenun ke naratif kini)
+
+    - [ ] Tiada watak masa depan sebelum diperkenalkan
+
+    - [ ] Tiada ayat pendek berulang (3+ berturutan)
+
+    - [ ] Tiada corak "Dua X yang..." berulang
+
+    - [ ] Dialog = petik, fikiran = italik, naratif = biasa
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:rintis_berpandukan_projek
+  sha256: 426f49c3f58658f83ad0cdd689d1c353053ae760017f1705b7202363dca7b133
+  pemilihan: TAJUK_MARKDOWN:PEMILIH_LALAI_LALUAN
+  aksara: 534
+  perkataan: 63
+  kandungan: '## Nadi Adegan
+
+
+    Setiap adegan mengikut nadi 5 fasa:
+
+
+    1. **BUKA** — masuk adegan, watak, ruang, masa
+
+    2. **PERSEDIAAN** — konteks, ketegangan awal, apa yang diingini
+
+    3. **NAIK** — eskalasi, sentuhan, keamatan meningkat
+
+    4. **KLIMAKS** — puncak (seks/konflik/pengakuan)
+
+    5. **TUTUP** — selepas, selepas penjagaan, peralihan
+
+
+    ## Irama Ayat
+
+
+    - **Perlahan** = ayat panjang, deskriptif, deria penuh
+
+    - **Pantas** = ayat pendek, tindakan, dialog
+
+    - **Berhenti-sekejap** = DORONGAN melonjak, kejutan
+
+    - **Gelombang** = beberapa putaran, naik turun
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:dialog_dialek_kedah
+  sha256: 260af65aae65c8df62a273a72e3a6e57f136f32b6356f5c3f8d97f9dfe6be4f3
+  pemilihan: YAML_LALUAN
+  aksara: 408
+  perkataan: 57
+  kandungan:
+    id_profil: DIALEK-KEDAH
+    umum_penanda.kata_ganti_nama:
+    - aku
+    - hang
+    - depa
+    umum_penanda.kosa_kata:
+    - awat
+    - mai
+    - pi
+    - habaq
+    - ayaq
+    - sat
+    amaran_tentang_stereotaip:
+    - Pertuturan di Baling boleh berbeza dengan pertuturan bandar Alor Setar.
+    - Huruf q ialah salah satu kelaziman ejaan dialek dalam sastera. Sebutan sebenar perlu disahkan secara fonetik.
+    - Elakkan mengganti setiap perkataan baku secara mekanis.
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: fd7ce3582cd72b3aa186c887b09a518951e632e3364d9c67e7bcc9ba3497d1ea
+  pemilihan: PENUH_MARKDOWN
+  aksara: 2139
+  perkataan: 266
+  kandungan: "# Buku Panduan Kosa Kata dan Gaya Bahasa Keintiman\n\nPilihan kata menentukan jarak pembaca. Laras dipilih per\
+    \ adegan dan kekal konsisten dalam\nsatu adegan. Istilah tubuh baku rujuk ELEMEN_TUBUH_BM_BAKU.md (faraj, zakar, buah\
+    \ dada,\npunggung, orgasma, pelinciran). Jangan campur laras dalam satu ayat.\n\n## Daftar dan bila digunakan\n\n**klinikal**\
+    \ — keterangan tubuh, konteks perubatan, watak doktor/jururawat:\n\"dia merasakan pelinciran di dinding farajnya\" — guna\
+    \ jarang, jarakkan pembaca.\n\n**jelas** — naratif lurus, sudut pandangan berhemah, adegan awal hubungan:\n\"dia membuka\
+    \ butang bajunya, satu demi satu.\"\n\n**romantik** — fokus emosi dan keindahan, bukan anggota:\n\"mulutnya menemui mulutnya\
+    \ seperti jawapan kepada soalan yang lama tertahan.\"\n\n**sensual** — deria penuh, suhu, tekstur, bau, bunyi; anggota\
+    \ dinamakan tapi tidak\ndiinventori:\n\"tapak tangannya hangat melalui kain batik, dan dia terlupa dia sedang sejuk.\"\
+    \n\n**khas kepada watak** — leksikon watak sendiri: petani (tanah, hujan, musim), ilmu\ntradisional (jampi, pantang, batin),\
+    \ eksekutif KL (kemas, cekap, terkawal).\n\n## Larangan leksikon\n\n- Eufemisme berbunga berlebihan (\"puncak kenikmatan\
+    \ yang memuncak\", \"taman rahsianya\") —\n  tarik keluar pembaca.\n- Kata klinikal bertimbun tanpa tujuan sudut pandangan\
+    \ — jarakkan.\n- Kata kasar dialek dalam naratif baku — hanya dalam dialog dengan profil dialek sahaja.\n- Pengulangan\
+    \ kata kerja sentuhan yang sama (\"menyentuh\" 8 kali) — ganti dari perbendaharaan\n  SENTUHAN_KINESIK.\n- Onomatope berlebihan\
+    \ dalam naratif — satu per adegan, maksimum.\n\n## Kata kerja sentuhan (contoh gantian \"menyentuh\")\n\nmengusap · mengurut\
+    \ · mengesat · menghela · menggenggam · mencengkam · menyusup ·\nmenelusuri · menghampar · menekan · mengapit · menyelit\
+    \ · memaut · menggamit ·\nmenarik · menahan · melurut · menyapu · menyarung · mengunci\n\n## Frasa vokal intim (rujuk\
+    \ SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM)\n\nPanggilan nama (pendek, penuh, tergelincir) · permintaan langsung\
+    \ (\"sini\", \"jangan berhenti\",\n\"perlahan\") · pemeriksaan (\"okey?\") · jawapan dalam satu patah · nafas bernama\
+    \ (\"hah\", \"ah\") yang\ndipilih, bukan diletak pada setiap detik.\n"
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: f9b8767ded1f98425be5080c007ed066f9d7313cc23977ea846d8c43eef21d27
+  pemilihan: PENUH_MARKDOWN
+  aksara: 2012
+  perkataan: 257
+  kandungan: '# Buku Panduan Pakaian, Kain, Lapisan Bawah dan Aksesori
+
+
+    ## Model pakaian
+
+
+    Simpan pakaian sebagai lapisan: asas/lapisan_bawah, dalam, utama, luar, pakaian kaki dan aksesori. Setiap butiran
+
+    mempunyai material, warna, potongan, saiz/kesesuaianPenutupan, keadaan, pemilik. kos/kelas, asal usul budaya,
+
+    poket, ketelusan, regangan, berat, juraian dan lokasi semasa.
+
+
+    ## Fabrik dan tingkah laku
+
+
+    - Kapas/linen: bernafas, mudah berkedut; bunyi dan juraian bergantung tenunan/berat.
+
+    - Sutera/satin: permukaan licin dan pantulan tinggi; bezakan serat daripada jenis tenunan.
+
+    - Bulu/rajut: haba, tekstur, regangan dan pemulihan berbeza mengikut tolok/campuran.
+
+    - Denim/kanvas/kulit: struktur, geseran, penutupan dan masa membentuk pergerakan.
+
+    - Renda/jaring/dia: kebolehcapaian, struktur, tepi dan lapisan bawah mesti konsisten.
+
+    - Elastane/gabungan/teknikal kain: ketegangan, penekanan, ketahanan udara dan kelembapan perlu dinyatakan.
+
+
+    Elakkan formula “fabrik X sentiasa berbunyi/terasa Y”. Berat, basah/kering, kemasan, suhu dan gerakan
+
+    mengubah hasil sensori.
+
+
+    ## Pakaian dalam dan lapisan dasar
+
+
+    Catat kategori netral seperti baju pendek, pakaian dalam, bra, kamisol, slip, pakaian bentuk tubuh, stoking, lapisan termal
+
+    atau tiada mengikut kontrak watak. Catat penyanggah, penutup, sambungan, ketepatan, warna, bahan dan sebab pilihan;
+
+    jangan jadikan butiran sebagai fetisy automatik atau anggap semua watak memakai konfigurasi sama.
+
+
+    ## Aksesori
+
+
+    Jam, cincin, rantai, subang, cermin mata, tali pinggang, beg, selendang dan alat mobiliti mempengaruhi
+
+    pergerakan, bunyi, cahaya dan keselamatan. Lokasi setiap aksesori mesti berubah secara eksplisit.
+
+
+    ## Kontinuiti
+
+
+    Gunakan status `dipakai`, `longgar`, `dibuka`, `beralih`, `dikeluarkan`, `berdekatan`, `rosak`, `basah`,
+
+    `berkedut` dan `dipulihkan`. "Transisi mesti menamakan pelaku." tangan/alat, masa dan destinasi butiran.
+
+    Tiada pakaian hilang atau pulih secara ajaib. Pakaian juga bergantung cuaca, ekonomi, pekerjaan,
+
+    budaya, dobi, akses, acara dan agenda watak.
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: b28133653a36c58280924a720f444581b70e001dfbd20db06ac9f377ef68c49b
+  pemilihan: PENUH_MARKDOWN
+  aksara: 2351
+  perkataan: 282
+  kandungan: "# Sentuhan, gerak tubuh dan perangai mikro: Kit Referensi\n\nSentuhan mempunyai pelaku, penerima, lokasi, tekanan,\
+    \ kelajuan, tempoh, arah, tujuan,\nrespons dan perubahan. makna datang daripada sejarah hubungan, suasana hati, budaya,\
+    \ kuasa, kehadiran dan kebenaran;\ndan kebenaran — bukan tindakan universal.\n\ngunakan gabungan pandangan, jarak, arah,\
+    \ postur, tangan, tempo nafas, suara, ketidakpastian, pengecekkan\ndan pembaikan. Isyarat ambigu tidak sama dengan persetujuan;\
+    \ gunakan komunikasi jelas apabila\naktiviti berubah atau ketidakpastian meningkat.\n\n## Perbendaharaan sentuhan (pilih\
+    \ secara sedar, jangan ulang satu corak)\n\n**Tekanan:** ringan menghampar (hujung jari) · pasti (tapak penuh) · menahan\
+    \ (menggenggam) ·\nkuat (menarik/menekan) · mengunci (tidak bergerak, biar penerima bergerak).\n\n**Kelajuan:** tergesa\
+    \ · beransur · berhenti-sebelum-sampai · berterusan tanpa henti ·\nsetengah-gerakan yang dibatalkan.\n\n**Arah:** menghampiri\
+    \ · mengundur · mengikut bentuk tubuh (kontur) · menegak/menurun ·\nmelingkar · menyelit di celah.\n\n**Suhu dan tekstur:**\
+    \ tapak panas · hujung jari sejuk · kulit berpeluh · kulit kering ·\nlicin (pelincir, air, hujan) · kasar (tangan pekerja,\
+    \ jaket) · lembut fabrik di antara\ntapak dan kulit.\n\n**Lokasi neutral → intim:** lengan · bahu · belakang tangan ·\
+    \ pinggul · tengkuk ·\ntelinga · rahang · perut · paha luar · paha dalam · tulang selangka · belakang lutut.\n\n## Mikro-tingkah\
+    \ laku (tunjukkan, jangan nyatakan)\n\n- Nafas berubah sebelum kata-kata berubah.\n- Hesitasi: tangan terapung di udara,\
+    \ belum mendarat — izin yang belum diminta.\n- Gerakan terbatal separuh jalan apabila penerima membeku.\n- Kekejangan\
+    \ kecil otot apabila sentuhan tepat di tempat yang peka.\n- Respons tertunda: badan menjawab beberapa saat selepas sentuhan\
+    \ berlalu.\n- kecemasan diri: menarik selimut, membetulkan pakaian, menyorokkan wajah.\n- Pembaikan: sentuhan berikutnya\
+    \ lebih lembut; jeda; pandangan mencari pandangan.\n\n## Anti-mekanikal\n\n- Elakkan urutan \"lihat–sentuh–reaksi\" yang\
+    \ sama berulang; kadangkala reaksi tertunda,\n  disalah tafsir atau dibetulkan.\n- Rekod perubahan DORONGAN/BREK sebagai\
+    \ keadaan dalaman; prosa tidak perlu menyebut nombor.\n- Jangan beri setiap pasangan corak sentuhan yang sama — tangan\
+    \ pekerja ≠ tangan pelajar.\n- Ketiadaan sentuhan (terapung, tarik diri, ruang kosong di antara) sama kuat dengan sentuhan.\n"
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: 10694c4dab67e8bb2eb02a0c10d493473b51cc1ad7080f5c7d66c0cfa7a96567
+  pemilihan: PENUH_MARKDOWN
+  aksara: 1828
+  perkataan: 233
+  kandungan: '# Buku Panduan Ekspresi Suara, Bahasa Bercakap dan Keselamatan Akustik
+
+
+    Vokal dalam adegan intim ialah keadaan watak + tindakan komunikasi + hasil akustik ruang. Ia bukan
+
+    meter linear untuk keinginan, persetujuan atau kemuncak. Sistem membezakan:
+
+
+    - perkataan: kata, panggilan nama, permintaan, pengecekkan, jawapan; henti/jeda;
+
+    - "Nafas: kadar, kedalaman" tahan/terputus dan pemulihan;
+
+    - vocalisasi tanpa kata: bunyi tanpa kata, tertawa, menangis, tercungap atau hum;
+
+    - ketenangan: disengaja, ragu, terkejut, tidak terdengar atau tidak berupaya menjawab;
+
+    - sisa suara: serak, kering, letih, penurunan volum atau perlu rehat.
+
+
+    Setiap acara mempunyai `sumber_rujukan_watak`, `status_sukarela`, `komunikatif_niat`, `volum`,
+
+    `padang_anjakan`, `warna_suara_anjakan`, `keadaan_nafas`, `kebolehlaksanaan`, `pendengar_tafsiran`, `persetujuan_link`
+
+    dan `kesan_selepas`. Makna `status_sukarela: tidak_diketahui` tidak boleh diteka daripada bunyi.
+
+
+    ## Keutamaan
+
+
+    1. HENTI/DITARIK_BALIK/PAIN/KETIDAKPASTIAN;
+
+    2. pengecekkan dan jawapan khas terhadap aktiviti;
+
+    3. keboleh-dengaran dan salah faham;
+
+    4. emosi/karakter;
+
+    5. estetika prosa.
+
+
+    Jika muzik, hujan, dinding, pintu, bantal atau jarak menutup suara, sistem mesti mengubah posisi,
+
+    volum atau kaedah komunikasi sebelum meneruskan. Isyarat bukan lisan hanya digunakan jika telah
+
+    dipersetujui dan masih dapat diperhatikan.
+
+
+    ## Anti-mekanikal
+
+
+    - Jangan beri semua watak pola bunyi yang sama atau berdasarkan jantina.
+
+    - Jangan bangunkan kenaikan nada secara terus bagi setiap adegan.
+
+    - Jangan letakkan onomatope pada setiap detik.
+
+    - Jangan mengulang label suara yang sama; pilih perubahan yang sudut pandangan sedar.
+
+    - Jangan menyamakan senyap, nafas, tangisan atau bunyi tubuh dengan persetujuan.
+
+    - Rekod interupsi, humor, malu, kesedaran diri, proses pemulihan dan perubahan mendadak BREK.
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: 014e3a9f4ce5b27837fa42453096e615047ef24a9dab7684308ad440c42b28f0
+  pemilihan: PENUH_MARKDOWN
+  aksara: 2570
+  perkataan: 334
+  kandungan: "# Tangga Progresi Intim — 12 Peringkat (Panduan BM)\n\n**Autoriti:** model 12 peringkat kemaraan intim (teknik\
+    \ penulisan standard romantik/erotik;\npenulis Nilai cincangan, Bercerita DB) digabungkan dengan enjin DORONGAN-BREK v1.4.\
+    \ Tangga ini\nmemberi *susunan semula jadi* kemaraan; enjin DORONGAN-BREK memberi *kelajuan dan kebenaran*\nsetiap langkah.\
+    \ Peringkat boleh dilangkau (pasangan berpengalaman, terlampau terangsang)\natau ditarik balik (BREK) — tetapi lompatan\
+    \ mesti disedari oleh sudut pandangan sebagai lompatan.\n\n## 12 peringkat (mata → tubuh)\n\n1. **Mata ke tubuh** — pandangan\
+    \ pertama yang terlalu lama; menyapu bentuk sebelum\n   bertemu mata. Tabu kampung: menunduk segera.\n2. **Mata ke mata**\
+    \ — genggaman pandangan; siapa menoleh duluan kalah atau menyelamatkan diri.\n3. **Suara ke suara** — nada turun; perbualan\
+    \ menjadi peribadi; jarak fizikal mengecil\n   tanpa disedari.\n4. **Tangan ke tangan/lengan** — sentuhan pertama yang\
+    \ boleh \"tidak sengaja\".\n5. **Lengan ke bahu** — pemilikan awal; berjalan sebelah-menyebelah.\n6. **Lengan ke pinggul/punggung**\
+    \ — menuntut ruang; ilmu pemanis mempercepat di sini\n   (jika digunakan — wajib direkod dalam keadaan ilmu).\n7. **Mulut\
+    \ ke mulut** — ciuman pertama; titik tidak kembali dari segi sosial kampung.\n8. **Tangan ke kepala/rahang** — keintiman\
+    \ memerintah: memegang wajah, mengangkat dagu.\n9. **Tangan ke tubuh** — meneroka di bawah kain; kain menjadi sempadan\
+    \ yang dirunding.\n10. **Mulut ke buah dada** — kemaraan bercorak tubuh penuh; BREK mesti diperiksa.\n11. **Tangan ke\
+    \ kemaluan** — sentuhan intim langsung; persetujuan spesifik-aktiviti\n    WAJIB direkodkan sebelum tahap ini (pengesahan\
+    \ akses).\n12. **Kemaluan ke kemaluan** — hubungan seksual; fasa fisiologi (kegugupan→puncak→orgasma)\n    mengambil alih\
+    \ koreografi prosa.\n\n## Peraturan penggunaan\n\n- **E2–E3:** peringkat 1–7; lompat selepas itu dipintal (pudar) atau\
+    \ diringkas.\n- **E5:** semua peringkat boleh ditulis penuh; tetapi tetap pilih — menulis 12 peringkat\n  setiap adegan\
+    \ meletihkan; adegan kedua pasangan yang sama boleh bermula di peringkat 7+.\n- **Lompatan** mesti berharga: tergesa =\
+    \ keghairahan/berbahaya; melangkau banyak\n  peringkat = kuasa, ilmu, atau keputusan yang dibuat lebih awal.\n- **Kesetiaan\
+    \ hubungan:** pasangan lama bermula tinggi tangga; hubungan terlarang\n  (sepupu, isteri orang) sering berbalik-balik\
+    \ turun-naik — BREK sosial, bukan BREK\n  tubuh, menahan di peringkat 6–8 sebelum menyerah.\n- Konsisten dengan PANDUAN_SUSUNAN_GERAK_DAN_RUANG_ADEGAN_INTIM.md\
+    \ (ruang) dan\n  DEWASA_02_ENJIN_DORONGAN_DAN_BREK.yaml (kelajuan).\n"
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: ba2e9e49be0cd2f00ea98cd5839e883754d281870f22f9ad72cd61f73e6fc5b3
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 6206
+  perkataan: 837
+  kandungan: '### 8. Posisi + Peta Anggota
+
+    - Setiap posisi ada peta: tangan/kaki/kepala/badan siap di mana
+
+    - Capaian sahaja — jangan tangan yang mustahil
+
+    - Imbangan — badan melengkung perlukan sokongan
+
+    - Perubahan posisi = detik naratif (sebab + reaksi)
+
+
+    ### 10. Dialog/Kata Intim per Fasa
+
+    - Rintang: formal, praktikal, "pelan", "jangan"
+
+    - Bergelut: separa mesra, "hang bau..."
+
+    - Terima: mesra, "cantik sangat", "aku tak tahan"
+
+    - Penuh: penuh, "jangan berhenti", "kita"
+
+    - Lihat: 02_KANON/PANDUAN_WATAK.yaml (skema panggilan) untuk panggilan per fasa
+
+
+    ### 11. Pusingan/Orgasma
+
+    - Ikut tahap (Rendah=1, Penuh=3+)
+
+    - Kawalan pancut: tukar posisi sebelum orgasma
+
+    - **Dua kali klimaks (adegan memori sahaja — cth A20 Rozita)**: orgasma fizikal dan emosi jatuh serentak — tubuh pecah,
+    tembok pecah sekali (Habibah menangis SEMASA orgasma, bukan selepas; Halimah menyebut nama yang tak pernah disebut). Klimaks
+    ganda membuat adegan menjadi kenangan Bukan setiap adegan — pencapaian sahaja
+
+    - **Naratif maju semasa eksplisit**: fikiran watak semasa penetrasi mesti tentang SEMASA — serpihan tubuh (maksimum 4-5
+    patah, lihat RENTAK NAFSU). DILARANG "semasa seks dia teringat..." (kilas balik terselindah). Konteks lepas tenun sebelum/selepas
+    adegan sahaja
+
+
+    ### 15. Deria Ruang & Keadaan Tubuh
+
+    - ≥2 elemen ruang berperanan (bantal, birai, dinding, langsir) — lihat panduan-deria-ruang.md §7
+
+    - Bunyi per ruang (katil berdecit, kipas, hujan) — lihat §8 + §9
+
+    - Cahaya ikut waktu (lampu minyak, subuh kelabu) — lihat §6 + §9 (waktu vs adegan seks)
+
+    - Vokal watak (tahan/lepas/erangan/desahan) — lihat §9 profil vokal per watak
+
+    - **Keadaan tubuh progresif** (basah→tegang→mengkar→berpeluh→bergetar→orgasma→lembik) — lihat §10
+
+    - **Variasi per watak** (Nek Odah menopaus kering, Rozita mudah basah, Halimah lambat, Maggie terkawal) — lihat §10
+
+    - **Kesan selepas** (tanda kulit, bau gabungan, pakaian kusut, aksesori tertinggal) — lihat §10
+
+
+    ### 16. sudut pandangan (Bergilir per Fasa) + Perubahan Kamera
+
+
+    **sudut pandangan bergilir per fasa:**
+
+    - Pendekatan: sudut pandangan watak yang didatangi
+
+    - Inti: sudut pandangan Nazri
+
+    - Selepas penjagaan: sudut pandangan watak
+
+
+    **Perubahan Kamera — PRINSIP KRITIKAL:**
+
+
+    Kamera tidak boleh tertinggal pada Nazri sahaja. Apa yang watak penerima rasa ialah separuh dari adegan. Tanpa itu, seks
+    menjadi katalog tindakan Nazri, bukan pengalaman dua tubuh.
+
+
+    **Kamera = bahagian tubuh yang menyentuh/menerima.** Setiap watak ada "kamera" berbeza — bahagian tubuh yang menjadi lensa
+    pembaca:
+
+
+    | Watak | Kamera | Apa dikamera | Tunjuk saiz melalui |
+
+    |---|---|---|---|
+
+    | Rozita | Tangan (genggam) | Apa tapak tangan rasa | Jari tak bertemu, perbandingan dengan suami |
+
+    | Nek Odah | Mulut + tangan | Apa mulut/tapak rasa | Penuh di mulut, berat di tapak |
+
+    | Amirah | Dalaman (ruang) | Apa rasa di dalam | Ruang dipenuhi, ruang berkembang |
+
+    | Halimah | Kulit + berat | Apa kulit rasa | Berat di atas, tekanan di perut |
+
+    | Maggie | Visual + tangan | Apa mata/tangan lihat | Mata lihat, tangan ukur — berpengalaman |
+
+    | Sophia | Dalaman + visual | Apa rasa + nampak | Rasa penuh, nampak dari atas |
+
+    | Habibah | Kulit + bunyi | Apa kulit/telinga rasa | Geselan, lebar, bunyi tubuh |
+
+    | Claris | Tahan → lepas | Apa ditahan sebelum lepas | Saiz = apa tubuh tak boleh tahan |
+
+    | Naimah | Dalaman + ibu | Apa rasa selepas bersalin | Pernah ada, kini kosong, kini penuh semula |
+
+
+    **Peraturan perubahan kamera:**
+
+    1. **Bila sudut pandangan = watak penerima:** kamera di DALAM tubuh mereka — apa rasa di ruang dalaman, di dinding faraj,
+    di perut, di peha. Bukan nampak Nazri dari luar.
+
+    2. **Bila sudut pandangan = Nazri:** kamera boleh nampak respons watak penerima (tubuh, muka, bunyi) tetapi TIDAK boleh
+    rasa apa mereka rasa. Tunjuk respons mereka dari luar.
+
+    3. **Perubahan kamera = perubahan fasa:** pendekatan (kamera watak penerima) → inti (kamera Nazri atau bergilir) → jagaan
+    selepas (kamera watak penerima). Setiap perubahan ialah detik naratif.
+
+    4. **Jangan tertinggal di satu kamera lebih dari satu fasa** — jika pembaca lupa watak penerima wujud, kamera tertinggal.
+
+    5. **Kamera boleh bergilir dalam satu fasa** — satu perenggan Nazri nampak, perenggan seterusnya watak penerima rasa.
+    Ini bukan pecah sudut pandangan — ini kamera bergilir dalam fasa yang sama (pilihan 3: sudut pandangan bergilir per fasa).
+
+
+    **Contoh perubahan kamera (Rozita, A7):**
+
+    - Perenggan 1 (sudut pandangan Rozita): Tangan menggenggam. Jari tak bertemu. Tapak rasa penuh. *Lain dari yang dia kenal.*
+    — KAMERA: tangan Rozita
+
+    - Perenggan 2 (kamera beralih ke Nazri): Nazri tangan di pinggangnya. Tarik sedikit. Masuk. — KAMERA: tindakan Nazri,
+    dilihat dari luar
+
+    - Perenggan 3 (kamera kembali ke Rozita): Rozita rasa ruang dicipta semula. Penuh. Denyut di dinding dalaman. — KAMERA:
+    dalaman Rozita
+
+
+    **Tujahan/Dayungan — irama ayat = irama tubuh:**
+
+    - Pantas: ayat pendek, potong. "Masuk. Keluar. Masuk."
+
+    - Perlahan: ayat panjang, mengalir. "Dia masuk perlahan, dan setiap inci dirasa — bukan inci yang diukur, tetapi inci
+    yang dirasa — sehingga berhenti di satu tempat yang dalam."
+
+    - Bercampur: perlahan → pantas → berhenti. Irama ayat berubah = irama tubuh berubah.
+
+    - Tubuh respons: pinggang terangkat, peha terbuka, tangan cenggam — bukan "dia menujah" berulang.
+
+    - Bunyi: kulit bertemu kulit, nafas, katil — rentak yang pembaca dengar.
+
+
+    **Saiz — tunjuk tanpa beritahu (jangan guna "besar/panjang/tebal" sebagai label):**
+
+    - Jari tak bertemu = tebal
+
+    - Dua tangan = panjang
+
+    - Berat di tapak/mulut/ruang = saiz
+
+    - Perbandingan senyap (Rozita ada suami, Maggie ada pengalaman) = luar biasa untuk watak ini
+
+    - Ruang dipenuhi, ruang berkembang = saiz dari dalaman (Amirah, dara)
+
+    - Denyut di tapak/dinding = hidup, saiz cukup besar untuk rasa denyut
+
+
+    ## Tingkat Keintiman (Panggilan Maju)
+
+
+    | Fasa | Watak→Nazri | Nazri→Watak |
+
+    |------|-------------|------------|
+
+    | Rintang | "Nazri/budak tu/dia" | "Kak Ita/Mak/Habibah" |
+
+    | Bergelut | "Rie" | "Ita/Mah" |
+
+    | Terima | "Sayang" | "Sayang/Mah berdua" |
+
+    | Penuh | "Abang" | "Sayang" |
+
+
+    Perkataan berat ("cinta"/"sayang") hanya di fasa penuh.
+
+
+    ## Larangan Ulang
+
+    Rekod apa sudah dipakai per watak. Jangan ulang:
+
+    - Posisi sama
+
+    - Urutan sama
+
+    - "Cenggam serpai" sama
+
+    - Peralatan sama
+
+    - Elemen deria sama
+
+    Setiap adegan mesti berbeza.
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: 83bb2f553eb6c85369d7af441ae7cd6259a423cbcf423006b5dbddf62281c6f3
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 3796
+  perkataan: 494
+  kandungan: '## Prinsip Teras
+
+
+    1. **Setiap watak mempunyai jenis orgasma dominan** — tetapi boleh berubah mengikut konteks (emosi, waktu, pasangan, pusingan
+    ke berapa).
+
+    2. **Jenis orgasma mencerminkan watak** — seorang yang cemburu klimaksnya berbeza dari seorang yang menyerah.
+
+    3. **Orgasma bukan hanya fizikal** — ia ialah momen paling telus, momen di mana topeng jatuh dan tubuh bercakap tanpa
+    kebenaran mulut.
+
+    4. **Tulis orgasma sebagai deria, bukan sebagai katalog** — bukan "dia menggeletar dan menjerit," tetapi apa yang dia
+    rasa, dengar, cium, rasa dalam momen itu.
+
+
+    ---
+
+
+    ## Jadual Ringkas
+
+
+    | Jenis | Watak | Ciri Utama | Tempoh | Fasa Lembap |
+
+    |------|-------|-----------|--------|-------------|
+
+    | Ledakan | Rozita | Mendadak, pecah, 3-5 kontraksi | 5-10 saat | Jatuh, lemas |
+
+    | Ombak | Habibah | Berirama, berulang, 5-8 kontraksi | 15-30 saat | Mengalir, sisa |
+
+    | Senyap | Nek Odah | Tiada bunyi, dalaman, kaku | 5-8 saat | Senyap, tidak buka mata |
+
+    | Bertalu | Rozita (Prolog II) | Bertubi-tubi, tiada rehat, 4-10+ orgasma | 1-3 minit | Total, kebas |
+
+    | Perlahan-Menghadap | Habibah (akhir) | Dibina perlahan, satu orgasma sangat dalam | 30 saat-1 minit | Mengalir, sangat
+    perlahan |
+
+    | Tahan-Berhenti | Nazri (diri) | Tahan sengaja, lepas sangat kuat | 30 saat-2 minit tahan | Gemetar sisa, kebas |
+
+    | Perlahan-Menghadap (Bendungan Pecah) | Halimah | Bendungan dosa pecah perlahan, air mata + orgasma serentak | 1-2 minit
+    | Tangis, bersalah + lega bercampur |
+
+    | Ledakan | Maggie (UK) | Kawalan elegan pecah mendadak, kembali tenang cepat | 5-10 saat | Senyum, tenang, tangan di
+    dada |
+
+    | Ombak | Sophia (UK) | Identiti retak perlahan, berlapis, puitis | 15-30 saat | Senyum malu, tangan tutup muka |
+
+    | Tahan-Berhenti | Amirah (UK) | Manja menahan kerana malu, lepas dengan kejutan | 30 saat-2 minit tahan | Peluk bantal,
+    malu |
+
+    | Bertalu | Angela (UK) | Matang, dominan, tubuh menuntut, tiada rehat | 1-3 minit | Senyum puas, tangan lepas perlahan
+    |
+
+    | Senyap | Yuki (UK) | Minimalis, tenang, gemetar halus hampir tidak kelihatan | 5-8 saat | Senyap, senyum kecil, tangan
+    di hati |
+
+    | Perlahan-Menghadap | Roslina (UK) | Tegas rasmi, Kelantan pecah perlahan, formal runtuh | 30 saat-1 minit | Kembali
+    formal, mata lembut |
+
+    | Ledakan | Claris (UK) | Muda, intens, tidak terkawal bila akhirnya pecah | 5-10 saat | Dingin, bangun, pakai baju cepat
+    |
+
+    | Perlahan-Menghadap | Natalie (UK) | Dingin, dikira, perlahan dan terkawal, mata tidak berkelip | 30 saat-1 minit | Senyap,
+    bangun, pergi — tidak tengok |
+
+
+    ---
+
+
+    ## Peraturan Penggunaan
+
+
+    1. **Jangan tukar jenis orgasma watak tanpa sebab naratif.** Rozita ledakan, Habibah ombak — ini ialah tanda tangan tubuh
+    mereka. Tukar hanya jika emosi atau konteks berubah secara mendadak.
+
+    2. **Orgasma boleh bercampur.** Habibah boleh bermula ombak dan berakhir perlahan-menghadap. Rozita boleh bermula ledakan
+    dan menjadi bertalu. Tetapi jenis dominan kekal.
+
+    3. **Tulis orgasma sebagai deria, bukan sebagai katalog.** Bukan "dia menggeletar dan menjerit." Apa yang dia rasa? Apa
+    yang dia dengar? Apa yang dia cium? Apa yang dia nampak?
+
+    4. **Orgasma ialah momen paling telus.** Dalam orgasma, topeng jatuh. Mulut tidak boleh kawal apa yang keluar. Tubuh bercakap
+    tanpa kebenaran. Tulis momen itu — momen di mana watak tidak boleh berbohong.
+
+    5. **Jagaan selepas selepas orgasma berbeza mengikut jenis.** Ledakan = keletihan, perlu pegang. Ombak = kepenuhan, perlu
+    peluk. Senyap = tidak mahu dipegang, perlu senyap. Bertalu = kebas, perlu urut. Perlahan-menghadap = mengalir, perlu tinggal
+    di dalam. Tahan-berhenti = gemetar, perlu didekap.
+
+
+    ---
+
+
+    *Fail ini dirujuk oleh: `01_panduan/sistem-*.md (8 fail sistem)` §adegan-seks, `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-prosa.md`
+    §orgasma, `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-kemahiran.md` §eksplisit*
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: d137d43b3b695b1ef4804f458d7c880042a5d2ad7f1dd60284f320b521e9f9f2
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 7118
+  perkataan: 899
+  kandungan: '### 6.1 Pakaian Dalam Per-Watak
+
+
+    > **Peraturan asas**: Pakaian dalam mesti sepadan dengan ekonomi watak. Isteri penjual ikan memakai seluar dalam kapas
+    biasa, bukan renda satin. Anak Dato'' memakai bra pastel pereka, bukan bra kapas murah Korset hanya untuk watak kaya yang
+    menjaga imej (Maggie, Mariana). Bikini hanya untuk watak London yang berdekatan kolam/pantai.
+
+
+    #### Kampung Jitra
+
+
+    | Watak | Bra | Seluar Dalam | Lain | Ekonomi Refleksi |
+
+    |---|---|---|---|---|
+
+    | **Nek Odah** | Bra kapas putih (tiada underwire, tiada renda) — longgar, praktikal | Kapas putih biasa — longgar, kapas
+    nipis | Baju tidur kapas nipis (putih/kuning pudar) | Miskin — tiada perhiasan, tiada keinginan untuk perhiasan |
+
+    | **Halimah** | Bra kapas putih (tiada underwire) — mungkin tiada bra di rumah | Kapas putih biasa — kapas, tiada renda
+    | Baju tidur kapas (hijau pudar) | Miskin + warak — tiada usaha menarik, tiada belanja untuk diri |
+
+    | **Rozita** | Bra kapas biasa (murah, mungkin ada satu dua berwarna murah — hitam/kuning_air) | Kapas biasa — mungkin
+    ada satu dua berwarna (murah) | Tiada baju tidur khas — baju rumah jadi baju tidur | Miskin — tetapi masih ada sedikit
+    usaha (bra berwarna) |
+
+    | **Habibah** | Bra kapas putih (warak, kemas) — tiada renda, tiada underwire | Kapas putih biasa — kemas, bersih | Baju
+    tidur kapas (putih) — warak | Sederhana-miskin + warak — bersih, kemas, tiada perhiasan |
+
+    | **Naimah** | Bra kapas (sederhana, mungkin ada satu bra berwarna) | Kapas biasa (sederhana) | Pakaian tidur kapas biasa
+    | Sederhana — ada sedikit, tiada mewah |
+
+    | **Suraya** | Bra kapas/poliester (kemas, praktikal) | Kapas/poliester biasa — kemas | Pakaian tidur kapas nipis | Sederhana
+    — guru, kemas praktikal |
+
+    | **Wahida** | Bra kapas (murah, mungkin hadiah) | Kapas biasa (murah) | Pakaian tidur kapas (lusuh) | Miskin — tiada
+    belanja, mungkin bra hadiah |
+
+
+    #### London
+
+
+    | Watak | Bra | Seluar Dalam | Bikini/Korset | Ekonomi Refleksi |
+
+    |---|---|---|---|---|
+
+    | **Nazri** | Pakaian dalam kapas (murah) / kain pelikat (dalam rumah) | Peninju kapas | Tiada bikini, tiada korset |
+    Miskin→Kaya tersembunyi — pakaian dalam tetap murah walau kaya |
+
+    | **Maggie** | Bra renda satin (dengan struktur bawah, kualiti tinggi) — warna hitam, merah hati | Pakaian dalam renda
+    satin (bentuk bikini potong, tong untuk majlis) | **Bikini** (satin, elegan — untuk kolam/pantai**Korset** (alat penstabil
+    pinggang, dipakai di bawah blazer kerja — untuk mengawal postur dan bentuk tubuh) | Kaya-profesional — pakaian dalam untuk
+    diri sendiri, bukan untuk tunjuk |
+
+    | **Sophia** | Bra sutera/kapas lembut (tiada underwire, semula jadi) — pastel, putih | Seluar dalam kapas/sutera (lembut,
+    semula jadi) | **Bikini** (mudah, kelas tinggi — bukan rentetan, bukan ketat — sutera/kapas, warna pastel) | Kaya-tidak-dipamer
+    — kualiti tanpa menjerit, semula jadi |
+
+    | **Amirah** | Bra pastel katun (merekalah — manja, belanjaan ayah) | Seluar dalam pastel katun (merekalah, manja) | **Bikini**
+    (kapas, manja — untuk kolam kelab, bukan mencolok) | Kaya-anak-orang — beg pereka juga di pakaian dalam |
+
+    | **Mariana** | "Tambahkan satin (pereka, berenda) — hitam, merah" | Seluar dalam renda/satin (tong, pereka) | **Bikini**
+    (pereka, ketat, dipamer — untuk resort/lawa). **Korset** (di bawah kebaya majlis — menonjolkan buah dada, mengikat pinggang)
+    | Kaya-dipamer — pakaian dalam juga dipamer, mewah penuh |
+
+    | **Claris** | Renda tolak-naik (trendi, ketat) — hitam, merah, neon | Seluar dalam renda (trendi, ketat — tong, potongan
+    bikini) | **Bikini** (ketat, mencolok — mahu dilihat) | Kaya-anak-orang — pakaian dalam = senjata sosial |
+
+    | **Angela** | Bra kapas penyokong kuat (praktikal, 38DD — penyokong penuh) | Seluar dalam kapas (praktikal, kemas) |
+    Tiada bikini (bukan keutamaan). Tiada korset (praktikal) | Kaya-profesional — tiada drama, tiada pamer |
+
+    | **Roslina** | Bra kapas/sutera "Salin (sederhana, kemas) — putih, kuning air" | Seluar dalam kapas (kemas, sederhana-atas)
+    | **Bikini** (sederhana, kemas — untuk pantai keluarga) | Kaya-profesional — kemas, tidak mencolok |
+
+    | **Natalie** | Bra kapas kemas (kualiti baik, tiada jenama mencolok) — putih, hitam | Seluar dalam kapas (kemas, kualiti
+    baik) | **Bikini** (mudah, tidak mencolok — hitam/putih) | Kaya-tidak-dipamer — pakaian dalam juga dikira, tidak menarik
+    perhatian |
+
+    | **Yuki** | Bra kapas minimalis (Jepun, mudah, kualiti baik) — putih, kelabu | Seluar kapas (minimalis, ringkas) | **Bikini**
+    (mudah, minimalis — satu warna) | Sederhana-pelajar — minimalis Jepun, tiada hiasan |
+
+    | **Marcus** | Peninju ringkasan (merekalah — mahu nampak jenama) | Pereka seluar dalam | **Bikini potong** (trendi, mahu
+    nampak) | Kaya-dipamer (mahu) — pakaian dalam juga mahu dipamer |
+
+
+    ### 6.3 Siapa Tanggal — Kuasa & Psikologi
+
+
+    - **Watak tanggal sendiri** = kawalan, pilihan, autonomi (Maggie, Sophia, Natalie, Nek Odah)
+
+    - **Pasangan tanggal** = kebergantungan, manja, atau menyerah kawalan (Amirah, Halimah bila Nazri bantu)
+
+    - **Bergilir** = dinamik kuasa berubah (Rozita: kadang sendiri, kadang Nazri; Claris: marah = sendiri kasar, terima =
+    Nazri perlahan)
+
+    - **Urutan cepat** = tergesa-gesa, marah, atau tiada ritual (Rozita dengan Lokman, Claris marah, Naimah)
+
+    - **Urutan perlahan** = ritual, hormat, mahu diyakinkan (Halimah, Habibah, Maggie sengaja)
+
+    - **Berhenti di lapisan** = mahu diyakinkan, bukan ditelanjangi (Halimah — berhenti di setiap butang)
+
+
+    ### 6.4 Kain & Bunyi
+
+
+    - **Renda**: bunyi halus, rasa mewah, bayang-bayang corak. Klik logam halus di tali.
+
+    - **Kapas**: senyap, lembut, kasual. Pam kapas bila tali dilepaskan (bukan klik).
+
+    - **Sutera/Satin**: licin, sejuk pada kulit, mengalir. Berdesir licin. Klik logam halus.
+
+    - **Poliester (abaya)**: berdesir kuat, licin, berbunyi bila jatuh. Kontras dengan kehangatan tubuh.
+
+    - **Batik**: tegap, corak, budaya — menanggalkan batik = menanggalkan akar.
+
+    - **Kain bulu**: berat, kemas, berdesir berat — menanggalkan kain bulu = menanggalkan kawalan.
+
+    - **Sifon**: paling lembut, hampir senyap, mengalir — tiada halangan.
+
+    - **Korset**: butang kecil dibuka satu-satu — klik berterusan, lambat, kawalan bentuk runtuh perlahan.
+
+    - **Bunyi umum**: zip turun (logam), tali bra terlepas (klik logam atau pam kapas), kain jatuh ke lantai (berdesir), butang
+    dibuka (klik halus). Bunyi ini ialah detik dalam adegan.
+
+
+    ### 6.5 Pakaian Yang Tinggal
+
+
+    - Kadang lebih intim bila SEBAHAGIAN masih dipakai — baju yang digulung ke atas, seluar dalam yang ditarik ke tepi (bukan
+    ditanggalkan). Ini menandakan tergesa-gesa, atau sempadan yang separa jatuh.
+
+    - **Bra yang tinggal** — ditolak ke atas (bukan ditanggalkan), buah dada terdedah tetapi bra masih di leher. Tergesa-gesa,
+    tidak sempat.
+
+    - **Seluar dalam yang ditarik ke tepi** — bukan ditanggalkan. Akses terus ke faraj tanpa menanggalkan. Cepat, tersembunyi,
+    berisiko.
+
+    - **Tudung yang masih di kepala** — bila badan telanjang tetapi tudung kekal. Kontradiksi: warak di kepala, telanjang
+    di bawah. Halimah mungkin — tidak sanggup menanggalkan tudung walaupun badan terdedah.
+
+    - **Kain yang diangkat, bukan dibuka** — kain batik diangkat ke pinggang, bukan ditanggalkan. Cepat, praktikal, kampung.
+
+
+    ---
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: 63b2b68b95786b37385d29c49ec6293556241f6a5b7ab2567384c47d73f5a5d8
+  pemilihan: TAJUK_MARKDOWN
+  aksara: 6281
+  perkataan: 823
+  kandungan: '### Naimah
+
+    - **Bau**: susu bayi + bedak bayi + sabun biasa
+
+    - **Sentuh**: kulit lembut pasca-bersalin, perut masih lembut
+
+    - **Bunyi**: diam, nafas cepat, buaian berbunyi
+
+    - **Ruang**: bilik = buaian + lampin + botol susu (keibuan/risiko)
+
+
+    ### Rumah Naimah
+
+    - Buaian + lampin + botol susu → keibuan, risiko (anak mungkin bangun)
+
+    - Bau susu + bedak bayi → lembut, "ibu"
+
+
+    ### Profil Vokal per Watak (Semasa Intim)
+
+
+    Setiap watak ada jejak vokal tersendiri semasa intim — bagaimana mereka bersuara, bila senyap, bila lepas. Ini BUKAN katalog
+    "mengerang" generik — setiap watak berbeza.
+
+
+    **Nek Odah** — terkawal, arahan:
+
+    - Suara rendah, terkawal, tidak naik walaupun berahi. Arahan, bukan desahan: "Pelan." "Dok sini."
+
+    - Bila orgasma: nafas pendek, tetapi senyap. Mata tertutup, bibir tertekan.
+
+    - Bunyi tanda: nafas melalui hidung, pendek, terkawal. Seolah dia masih guru walaupun tubuh berahi.
+
+
+    **Rozita** — tahan, gigit, pendek:
+
+    - Tahan bunyi — gigit bibir, muka ke tilam, tangan ke mulut. Suami di rumah sebelah.
+
+    - Bila lepas: "Lelaki..." — satu kata, bukan ayat. Nafas cepat, pendek, terputus.
+
+    - Bunyi tanda: kipas berdecit menutup erangan. Bila kipas mati, dia tahan lebih kuat.
+
+    - Evolusi: awal = senyap sepenuhnya; kemudian = "Lelaki..." sebagai pengakuan; penuh = erangan pendek, tetapi masih kawal.
+
+
+    **Habibah** — erangan KUAT, vokal bebas:
+
+    - Erangan dan desahan kuat — tubuh bersuara, vokal bebas. Tidak tahan, tidak gigit.
+
+    - "Ah..." panjang, naik bila orgasma. Abaya berdesir bila bergerak — bunyi kain = bunyi dia.
+
+    - Bunyi tanda: abaya berdesir, katil berdecit kuat (sebab dia bergerak lebih), nafas panjang.
+
+    - Risiko: erangan boleh didengar Rozita di rumah sebelah → cemburu (S08).
+
+    - Pagi selepas: minta maaf kepada Nek Odah kerana erangan mengganggu — "Nek... maaf. Malam tadi saya kuat sangat."
+
+
+    **Halimah** — menangis senyap, nafas tertahan:
+
+    - Menangis senyap — bukan erangan. Nafas tertahan, bibir gemetar. "Mak..." patah, bukan berahi.
+
+    - Bila orgasma: nafas cepat, tetapi mata basah. Tangis + berahi bercampur — suara pecah.
+
+    - Bunyi tanda: tasbih jatuh ke lantai (berdenting), kain terselak (geseran), azan dari masjid (ironi).
+
+    - Evolusi: awal = menangis; tengah = nafas tertahan; kemudian = "Rie..." lembut (bukan "Mak").
+
+
+    **Maggie** — kotor bercakap, terkawal, Bahasa inggeris:
+
+    - Bercakap jelas dalam bahasa Inggeris — terkawal, strategik. "Lambatkan sedikit." "Belum lagi." "Kamu anak baik."
+
+    - Bila mengalami orgasme: suara meningkat, tetapi masih dalam bahasa Inggeris — ''Ya.'' Ya. jangan henti."
+
+    - Bunyi tanda: mesin kopi (pagi selepas), kereta (datang/pergi), sofa kulit berbunyi (geseran).
+
+    - Evolusi: awal = kawal penuh; kemudian = "cinta" lepas; penuh = suara pecah, kawal runtuh.
+
+
+    **Sophia** — berani, keras, berkelas:
+
+    - Kuat — tidak tahan, tidak kawal. "Ya!" "Lebih!" Pengakuan, bukan desahan.
+
+    - Bila orgasma: kuat, panjang, tidak malu. Suara aristokrat pecah jadi naluri asas.
+
+    - Bunyi tanda: rambut merah di bantal, katil berdecit kuat, cermin (kalau ada).
+
+    - Evolusi: awal = tegas tetapi terkawal; kemudian = keras; penuh = rapuh, ''jangan pergi'' berbunyi senyap.
+
+
+    **Claris** — tahan awal, vokal kemudian:
+
+    - Awal: tahan, senyap, gigit bibir. Maruah — tidak mahu tunjuk dia mahu.
+
+    - Kemudian: mula lepas — erangan pendek, terkejut sendiri ("Oh..."), kemudian lebih bebas.
+
+    - Bunyi tanda: kain kusut, tangan cenggam bantal (seperti Rozita), tetapi bila terima — tangan lepas.
+
+    - Evolusi: Rintang = senyap; Bergelut = "Oh" terkejut; Terima = erangan pendek; Penuh = bebas, tetapi masih sedar.
+
+
+    **Naimah** — diam, nafas cepat:
+
+    - Diam — nafas cepat, tangan cengkam. Bukan tahan (seperti Rozita), tetapi semula jadi senyap.
+
+    - Bila orgasma: nafas pendek, cepat, bibir terbuka, mata terbeliak.
+
+    - Bunyi tanda: buaian berbunyi (kalau bayi di bilik), lampin/kain lembut, susu basah.
+
+
+    **Nazri** — senyap, ilmu, nafas:
+
+    - Senyap — fokus pada watak, bukan diri. Nafas amal (tarik, tahan, hantar) sebagai irama.
+
+    - Bila orgasma: nafas pendek, gigi tertekan, tangan kuat. Suara keluar hanya bila bisik: "Pelan." "Tunggu."
+
+    - Bunyi tanda: nafas berirama (amal), tangan di kulit (geseran), minyak urut (buih).
+
+
+    ### Progresi Keadaan Tubuh (Urutan Semula Jadi)
+
+
+    **Tahap 1 — Rehat (sebelum sentuhan):**
+
+    - Kulit suhu biasa, kering
+
+    - Puting lembut, rata
+
+    - Faraj kering atau sedikit lembap
+
+    - Otot santai, tidak tegang
+
+    - Nafas normal, sekata
+
+
+    **Tahap 2 — Bangkit (sentuhan awal, pendekatan):**
+
+    - Kulit mula hangat — telinga, leher, dada
+
+    - Puting mula menegang — perlahan, kadang tidak sedar
+
+    - Faraj mula lembap — pembasahan awal, belum basah
+
+    - Otot mula tegang — perut, peha
+
+    - Nafas lebih dalam, sedikit cepat
+
+    - Meremang — lengan, paha, belakang (geosebumps)
+
+    - Bergetar halus — peha, bibir (penantian)
+
+
+    **Tahap 3 — Naik (pendekatan ke inti, eskalasi sentuhan):**
+
+    - Kulit panas — bahang di dada, leher, pipi
+
+    - Puting tegang penuh — tegas, menonjol
+
+    - Faraj basah — pembasahan penuh, bibir faraj mengembang
+
+    - Kelentit timbul, membengkak (mengkar)
+
+    - Otot tegang — perut ketat, peha rapat, pinggang melengkung
+
+    - Berpeluh mula — di dahi, leher, lipatan dada
+
+    - Nafas cepat, pendek, kadang tertahan
+
+    - Kemerahan — muka, dada, leher kemerahan (nampak pada kulit sawo matang / pucat)
+
+    - Bibir basah — dijilat, digigit, kembang
+
+
+    **Tahap 4 — Orgasma (puncak):**
+
+    - Kulit sangat panas — bahang penuh, peluh di seluruh tubuh
+
+    - Puting keras — paling tegang, sensitif
+
+    - Faraj sangat basah — basah melimpah, mengemut (kontraksi)
+
+    - Kelentit paling bengkak — penuh, sensitif
+
+    - Otot mengejang — perut, peha, lantai pelvik — kontraksi pra-orgasma
+
+    - Berpeluh lebat — dahi, dada, belakang, paha, lipatan
+
+    - Nafas terputus — cepat, pendek, tertahan, kemudian lepas
+
+    - Tubuh menegang sepenuhnya — kemudian rebah
+
+    - Kemerahan penuh — muka, dada, seluruh tubuh
+
+    - Bergetar — peha, tangan, seluruh tubuh (getar orgasi)
+
+
+    **Tahap 5 — Selepas (post-koital):**
+
+    - Kulit sejuk perlahan — peluh mengering, angin terasa
+
+    - Puting melembut — perlahan, masih sensitif
+
+    - Faraj masih basah — basah berkurang, tetapi masih lembap
+
+    - Otot lembik — lemah, santai, rebah
+
+    - Berpeluh kering — kulit licin menjadi melekit
+
+    - Nafas kembali normal — perlahan, dalam
+
+    - Tanda — calar kuku, tanda gigit, tanda hisapan, tanda cengkaman
+
+    - Bau — gabungan peluh, cecair berahi, minyak urut, parfum, kopi
+
+    - Merah pudar — kemerahan reda, kulit kembali warna asal
+
+    '
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+  lapisan: L4_TUGAS_RUJUKAN
+  keutamaan: P2_KETONJOLAN
+  sebab: KEADAAN_SEMASA:adegan_ialah_intim
+  sha256: 9deb6011d194aedd895a84e4aa7f6e35c9d99c9c04b2c17d24095fbfaf4d2448
+  pemilihan: PENUH_MARKDOWN
+  aksara: 3151
+  perkataan: 420
+  kandungan: '---
+
+    nama: penyemak-adegan-intim
+
+    keterangan: "Kesinambungan Validator — rekod hidup apa yang sudah dipakai per watak dalam adegan intim (posisi, akta,
+    cara mula, panggilan, jagaan selepas, imej tunjang, benih). Dibaca SEBELUM jana adegan intim baharu; dikemas kini SELEPAS
+    adegan diluluskan. Bunuh tampalan sebelum berlaku. Keputusan pengguna 16 Sep 2026 (cadangan 3)."
+
+    ---
+
+
+    # Kesinambungan Validator — Larangan Ulang per Watak
+
+
+    > **Cara guna**: (1) SEBELUM jana adegan intim — baca baris watak terlibat; apa yang dah dipakai = LARANGAN ulang (atau
+    perlu variasi jelas). (2) SELEPAS adegan intim diluluskan — tambah adegan baharu ke baris watak. Kemas kini ikut PERATURAN
+    KEMAS KINI (INDEKS-PENCETUS, INDEKS, skema panggilan PANDUAN_WATAK.yaml jika perlu)
+
+
+    **Prinsip**: adegan seks watak sama TIDAK boleh ulang — pembeza ikut formula (peralihan kuasa, tujuan, EMPAT, ritual,
+    taruhan). Fail ni rekod, bukan panduan; panduan di formula-adegan-seks.md.
+
+
+    ## Format entri
+
+
+    `[unit] akta/posisi | cara mula | panggilan | jagaan_selepas | imej tunjang | konflik dalaman | benih`
+
+
+    ## Nazri × Nek Odah (P1)
+
+
+    - P1: sekatil (peluk belakang) | arahan Nek Odah (menuntun) | "Ayie"/"Rie" | tinggal penuh, ritual botol | pelita/tikar
+    pandan | ilmu vs nafsu | S02 "lubang lain"
+
+    - P1: mandi + anal | ritual mandi (menuntun) | "Ayie" | jagaan bersama | air + sabun | — | S02
+
+
+    ## Nazri × Rozita (P1, P4)
+
+
+    - P1: jilat→orgasma→henti (suis padam) | arahan orang ketiga (Nek Odah suruh baring) | "Kak Ita"→"Ita" | gegas (teh, balik
+    cepat — takut suami) | suis lampu | dosa vs dahaga | S03 teh, S04 suis suami
+
+    - P4 A20: seks memori (makan malam perpisahan) | rindu/perpisahan | "Ita" | tinggal (malam terakhir) | lampu dapur | perpisahan
+    vs milik | "Ingatan benih Bab02+ kilasan balik"
+
+
+    ## Nazri × Halimah (P1, P5)
+
+
+    - P1: peluk, buah dada hangat | sentuhan tak sengaja | "Mak" | gegas teruk | dinding doa | anak vs lelaki | S01
+
+    - P5 A23: peluk dari belakang (kenduri) | momen (doa selamat) | "Mak" | berpaling cepat | bau kuih/kelapa | ibu vs perempuan
+    | —
+
+
+    ## Nazri × Habibah (P3)
+
+
+    - P3: — | — | "saya" (hormat) | menangis senyap→mintak maaf Nek Odah | abaya berdesir | rasa hidup vs salah | S08 (erangan
+    dengar Rozita)
+
+
+    ## Nazri × Naimah (P5)
+
+
+    - P5 A22: peluk lebih lama | momen (doa selamat) | — | berpisah cepat | buaian lampin | ibu vs kesepian | benih (peluk
+    lebih lama dari biasa)
+
+
+    ## Nazri × Maggie (IM2+)
+
+
+    - IM2: tab mandi (orgasma tanpa disentuh) | — | — | — | air vanila | — | S28, S29 penunduk
+
+    - IM3: — | — | — | — | — | — | —
+
+
+    ## Nazri × Sophia (IM3+)
+
+
+    - IM3: — | — | — | — | — | — | —
+
+
+    ## Nazri × Claris / Natalie / Roslina / Amirah / Mariana / Angela / Yuki
+
+
+    - (tiada adegan intim diluluskan setakat ni — isi bila ada)
+
+
+    ## Tiga (Maggie+Sophia, IM3+)
+
+
+    - IM3 A39: — | — | — | jagaan selepas 3-hala | — | Maggie vs Sophia kompetisi | —
+
+
+    ---
+
+
+    ## Kemas kini terakhir: 16 Sep 2026 (dicipta semasa lulus cadangan enjin; rekod isi belakang dari unit terkunci P1-P6
+    + arkib IM)
+
+
+    > **Nota isi belakang**: entri atas dirumuskan dari plot/prosa terkunci. Bila IM2-IM15 ditulis semula, kemas kini baris
+    sebenar. Jangan percaya rekod lama IM (arkib) sebagai kanon — rujuk unit terkunci sahaja.
+
+    '
+- laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+  lapisan: L2_CERITA_TETINGKAP
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: DIREKTORI:02_KANON/PANDUAN_LOKASI
+  sha256: f29e6f0354d248b56ce59395c2ef5edc431b170a78a1461e33c58d5cb1a79a12
+  pemilihan: YAML_LALUAN
+  aksara: 6399
+  perkataan: 868
+  kandungan:
+    lokasi.nama_lokasi: Rumah peneroka Felda Naimah & Salim, Felda Jitra
+    lokasi.penerangan_fizikal:
+    - Rumah kayu peneroka Felda, berdekatan lorong, tidak jauh dari rumah Halimah — rumah asal 1 bilik, ubah suai 3 bilik
+    - '3 bilik** (ubah suai dari asal 1 bilik):'
+    - 'Bilik hadapan (bilik tidur Salim & Naimah): katil queen, almari, kipas siling — bilik utama suami isteri'
+    - 'Bilik tengah (bilik Salina): katil bujang, meja belajar, rak buku — bilik anak tiri, Salina (14)'
+    - 'Bilik belakang (bilik tetamu / simpan): katil bujang, kotak, barang — asal bilik tetamu, kemudian simpan'
+    - 'Ruang tamu: Sofa, meja, TV — ruang keluarga, sederhana'
+    - 'Dapur: dapur gas tabung, peti sejuk — dapur Naimah, sederhana'
+    - 'Halaman: Pagar kayu, pokok bunga, kebun kecil'
+    - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan bilik air
+      — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk, angin masih masuk'
+    - 'Tandas**: Di dalam rumah selepas ubah suai (jamban duduk), bukan lagi cangkung di luar'
+    lokasi.ciri_sensori:
+      visual:
+      - Dinding papan, cat pudar — peneroka asal
+      - Sofa sederhana, TV, meja — ruang tamu biasa
+      - 'Bilik Salina: Meja belajar, rak buku, katil bujang — bilik budak'
+      - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen — bersambung dengan rumah'
+      auditori:
+      - Bunyi TV dari ruang tamu — drama, berita
+      - Bunyi Salina dari bilik sebelah — muzik, ketawa, perbualan — budak
+      - 'Bunyi Salim: Suara lelaki, batuk, kerja — suami'
+      - Bunyi motorsikal di lorong
+      - Bunyi azan dari masjid Felda
+      - 'Bunyi jiran: TV, radio — dinding nipis'
+      - 'Bunyi bilik air: Air paip — bersambung dengan rumah'
+      olfaktori:
+      - 'Bau tetap: Bau rumah + badan wanita muda matang — bau Naimah'
+      - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya — bau adik ipar'
+      - 'Bau dapur: Masakan Naimah — sederhana, kampung'
+      - 'Bau Salina: Bau budak — syampu, kuih — bau anak'
+      - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
+      sentuhan:
+      - Lantai papan berderak — peneroka asal
+      - Sofa sederhana, biasa
+      - 'Katil queen: Tilam biasa, spring bunyi'
+      - 'Suhu: Panas siang, sejuk malam'
+      - 'Bilik air: Simen, sejuk; zink panas siang — bersambung, bukan jubin penuh'
+      gasting:
+      - 'Dapur Naimah: Masakan sederhana kampung - asam pedas, gulai, ikan kering - mudah tetapi sedap'
+      - 'Kuih: Salina bawa kuih balik sekolah - kuih muih kampung, rasa budak'
+      - 'Kopi O: Rutin pagi Naimah - kopi kampung, manis pekat'
+      - 'Selepas intim: Rasa peluh, rasa kain basah - rasa terlarang di rumah kakak'
+      - 'Suasana hati dominan: Sederhana, keluarga — rumah kakak, suami, anak tiri'
+      - 'Waktu terbaik: Bila Salim tiada (kerja/judi/kawan) — Naimah sunyi, peluang'
+      - 'Perubahan: Pagi = sarapan, Salim kerja; Tengah hari = Salim tiada (peluang); Petang = Salina balik; Malam = Salim
+        balik (risiko)'
+      - 'Bezakan Halimah: Rumah Naimah lebih kecil (3 bilik vs 4 bilik), lebih rapat jiran — risiko lebih tinggi dari rumah
+        Halimah'
+      - 'Katil queen: Spring bunyi — penanda aktiviti (bila Salim tiada)'
+      - 'TV: Bunyi — penanda kehadiran, penanda risiko (Salim dengar?)'
+      - 'Meja Salina: Buku, kertas — penanda budak, penanda kehadiran Salina'
+      - 'Pintu bilik Salina: Pintu nipis — bunyi buka tutup, penanda risiko (Salina sedar?)'
+      - 'Fungsi jalan cerita: Tempat pembukaan laluan kakak-adik (Prolog IV dirancang); bila Salim tiada, Naimah sunyi, peluang'
+      - 'Fungsi tema: Rumah kakak — kontras: Naimah lebih longgar dari Halimah, tetapi Salim mungkin ada; ruang dahaga tersembunyi
+        di celah keluarga'
+      - 'Fungsi watak: Naimah di rumah = kakak yang dahaga tersembunyi; Salim = suami yang kurang melayan; Salina = anak tiri
+        yang sedar?'
+      - 'Tahap risiko: TINGGI (Salim mungkin balik, Salina di bilik sebelah, jiran rapat)'
+      - 'Faktor risiko:'
+      - 'Salim balik: Suami — BREK, risiko tertinggi bila suami ada'
+      - 'Salina sedar: Anak tiri 14 — boleh dengar, boleh nampak'
+      - 'Jiran rapat: Dinding nipis — bunyi tembus'
+      - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'
+      - 'Cara mengurangkan risiko: Waktu Salim kerja/judi; bilik berkunci; tetapi Salina di bilik sebelah'
+      - 'Privasi: 4/10 — SEMI-PERIBADI (bilik persendirian, tetapi jiran rapat + Salina + Salim mungkin balik)'
+      - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 3 bilik
+      - Naimah kahwin Salim, pindah ke rumah peneroka — berdekatan rumah Halimah (kakak)
+      - Salina anak tiri Salim (14) — bilik tengah, meja belajar
+      - 'Naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi'
+      - 'Salim: Rumah = tempat tidur dan makan — suami biasa, kerja/judi'
+      - 'Salina: Rumah = bilik budak — sekolah, kuih, muzik; sedar? mungkin'
+      - 'Nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina mungkin
+        sedar'
+      - 'Fasa 1 (Prolog I-III): Rumah Naimah aktif - keluarga normal, Salim kerja/judi, Naimah dahaga tersembunyi'
+      - 'Fasa 2 (Prolog IV-V): Pembukaan laluan kakak-adik - Salim tiada, Naimah sunyi, Nazri datang; Salina mungkin sedar'
+      - 'Fasa 3 (Selingan 01-15): Rumah Naimah ditinggalkan - Nazri di London; Naimah terus dahaga, Salim terus judi'
+      - 'Fasa 4 (Bab 01+): Rumah Naimah = lokasi kepulangan - Nazri kembali, Naimah mungkin masih dahaga; Salina dewasa?'
+      - 'Lakukan: Gunakan ketiadaan Salim sebagai pencetus peluang - kerja/judi/kawan, bukan sentiasa'
+      - 'jangan: Jangan lupa Salina di bilik sebelah - pintu nipis, budak sedar, risiko tertinggi'
+      - 'Inspirasi: Rumah peneroka Felda kecil - 3 bilik, jiran rapat, dinding nipis; dahaga tersembunyi di celah keluarga'
+    lokasi.pintu_keluar:
+    - 1. Pintu hadapan — pintu kayu, berkunci, halaman
+    - 2. Pintu belakang — pintu dapur, halaman belakang
+    - 3. Tingkap bilik — langsir, keluar ke halaman
+    - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
+    lokasi.ruang_bersebelahan:
+    - 'Hadapan: Lorong, jiran berdekatan — rumah peneroka lain'
+    - 'Belakang: Halaman belakang, kebun kecil'
+    - 'Rumah sebelah: Jiran — dinding papan nipis, bunyi tembus'
+    - 'Berdekatan rumah Halimah: Tidak jauh — kakak dan ibu, jiran yang sama'
+    lokasi.akses:
+    - 'Akses penuh: #naimah, #salim, #salina (anak tiri)'
+    - 'Akses terhad: #nazri (adik ipar — "Kak Mah, Nazri datang"), #halimah (ibu — sesekali)'
+    - 'Waktu: Sepanjang masa, tetapi intim hanya bila Salim tiada'
+- laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+  lapisan: L2_CERITA_TETINGKAP
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: DIREKTORI:02_KANON/PANDUAN_WATAK
+  sha256: a5fdbc1e73ef631b5539eb5684ea0bb528a83378d1346a89fb3122db7c489cb2
+  pemilihan: YAML_LALUAN
+  aksara: 880
+  perkataan: 120
+  kandungan:
+    watak.nama_penuh: Nazri
+    watak.kelahiran_tarikh: '1977-09-29'
+    watak.fizikal_intim:
+      zakar: '6.5 inci, tebal, urat menonjol, mampu keras lama + beberapa kali (istilah DBP: zakar)'
+    watak.panggilan:
+      naratif: Nazri
+      dialog_umum: Nazri / Rie / Ayie / Abang Rie (mengikut siapa)
+      dialog_dengan_protagonis: — (dia protagonis)
+      intim: —
+      kepada_protagonis: —
+    watak.psikologi_intim:
+      dorongan_potensi: ilmu penunduk, ilmu pemanis, aura protagonis
+      dorongan_yang_membuka: — (dia pencetus)
+      brek_asas: hormat ibu & agama; takut rosakkan rumah
+      tabu: seks dengan nenek, kemudian ibu, kakak, tunang abang
+      moral_dilema: ilmu vs dosa; kasih keluarga vs dahaga yang dia sendiri nyalakan
+      peraturan_seks: ikut peraturan wanita (pancut luar jika subur / takut). Pelbagai pusingan. Penjagaan selepas wajib
+      keperluan_batin: nak mahir; nak wanita puas; nak rasa diterima sebagai lelaki
+- laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml
+  lapisan: L2_CERITA_TETINGKAP
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: DIREKTORI:02_KANON/PANDUAN_WATAK
+  sha256: e2a90b5ecce784a448739ac49d44fc0ea3fb332bf09c6598f1d55593f73420f1
+  pemilihan: YAML_LALUAN
+  aksara: 997
+  perkataan: 132
+  kandungan:
+    watak.nama_penuh: Naimah
+    watak.kelahiran_tarikh: '1967-05-15'
+    watak.stabil_rupa:
+      buah_dada: C
+      punggung: sederhana
+      bentuk_tubuh: tegap
+      dinamik_tubuh_per_fasa: umur 28→32
+    watak.panggilan:
+      naratif: Naimah
+      dialog_umum: Kak Naimah
+      dialog_dengan_protagonis: Kak Naimah
+      intim: —
+      kepada_protagonis: Rie
+    watak.psikologi_intim:
+      dorongan_potensi: suami kaki judi, kurang melayan; kesepian
+      dorongan_yang_membuka: peluk lebih lama (doa selamat)
+      brek_asas: kakak kandung; suami
+      tabu: hubungan sedarah kakak-adik (diluluskan kontrak)
+      moral_dilema: 'ibu vs kesepian (dari kesinambungan: ''ibu vs kesepian'')'
+      peraturan_seks: subur → pancut luar
+      keperluan_batin: rasa diingini oleh lelaki yang setia
+    watak.perancangan_intim:
+      seks_dibuka: 28
+      orientasi_seks: heteroseksual
+      adegan_kunci_dirancang: peluk lebih lama; laluan penuh kemudian
+      lokasi_seks: rumah sendiri (risiko suami)
+      cara_pendekatan: momen; Nazri sediakan panggung
+    watak.suara_penanda:
+    - loghat Kedah
+    - penyabar
+- laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-023_SALIM.yaml
+  lapisan: L2_CERITA_TETINGKAP
+  keutamaan: P1_KEBERGANTUNGAN
+  sebab: DIREKTORI:02_KANON/PANDUAN_WATAK
+  sha256: e33e23192f8f9c018c18542b48145df869cd279f5cd0a3e34d901a2de2a7bd3d
+  pemilihan: YAML_LALUAN
+  aksara: 138
+  perkataan: 18
+  kandungan:
+    watak.nama_penuh: Salim
+    watak.kelahiran_tarikh: '1957-10-26'
+    watak.peranan:
+    - suami Naimah
+    watak.status_hubungan: Berkahwin dengan Naimah
+- laluan_fail: KONTEKS_DALAM_PERMINTAAN
+  lapisan: L3_ADEGAN_KAPSUL
+  keutamaan: WAJIB_P0
+  sebab: KONTEKS_YANG_DISERTAKAN_DALAM_PERMINTAAN
+  sha256: 94c85dec6b8cfb3912fc939bcf83f34b6cc5eaff8407689ada41ed3fe9f78d3c
+  pemilihan: SELURUH_KANDUNGAN_PERMINTAAN
+  aksara: 396
+  perkataan: 54
+  kandungan:
+    kedudukan_draf: Ujian enjin sahaja — di luar kanon. Tiada arc Bab I yang diluluskan lagi.
+    keadaan_masuk: Awal malam di rumah Naimah. Salim keluar. Salina tidur. Bayi Naimah tidur dalam buaian. Nazri tiba menghantar
+      kuih dari Nek Odah.
+    rangkaian_detik:
+    - KUIH
+    - TUALA
+    - BAU
+    - PELUK-CIUM
+    - TUALA-JATUH
+    - DINDING
+    - SEDAR
+    - HISAP
+    - MASUK
+    - KLIMAKS-NAIMAH
+    - MEJA
+    - PANCUT
+    - SALIM-TIBA
+    - SALAM-RAMAS
+peraturan_dilindungi:
+- Naratif orang ketiga. Ketika adegan intim, kamera fokus pada Naimah — dilihat seolah dari mata Nazri. Fikiran Nazri tidak
+  dibuka.
+- Semua watak fiksyen dan dewasa (Nazri 18, Naimah 28). Persetujuan aktif Naimah mesti jelas dalam prosa.
+- Bahasa Melayu baku untuk narator; loghat Kedah dalam dialog (ejaan piawai DBP, tiada fonetik berlebihan).
+- Nazri memanggil Naimah 'Kak Naimah'; Naimah memanggil Nazri 'Rie'.
+- 'Wajib dimasukkan: elemen pakaian, gerak tubuh, keadaan tubuh, deria, erangan/desahan, dialog intim.'
+- Bertukar posisi sekurang-kurangnya dua kali. Naimah klimaks berkali-kali. Klimaks Nazri di hujung.
+- Jangan ulang posisi/cara mula yang sudah dipakai dalam penyemak-adegan-intim.md.
+- Kekalkan status draf. Tiada perubahan kanon.
+- Irama ayat: naratif mesti mengalir. Serpihan pendek maksimum 2 berturutan, hanya untuk detik sedar atau orgasma.
+- Jangan mereka-reka fakta kanon yang belum dimuktamadkan.
+- Rekodkan cadangan perubahan keadaan secara berasingan daripada prosa.
+- Patuhi had keluaran dan gunakan unit yang telah ditetapkan.
+- Patuhi dasar penyedia yang dipilih serta semua kawalan yang ditetapkannya.
+kontrak_keluaran:
+  jenis_artifak: SEGMEN_PROSA
+  peruntukan:
+    optimum_nilai: 800
+    nilai_had_mutlak: 800
+    unit: PERKATAAN
+    skop: KESELURUHAN_RESPONS
+    sasaran_prosa: 680
+    sambungan_sasaran: 120
+    melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+  pembahagian:
+    sempadan: DETIK
+    respons_mod: DIGABUNGKAN_YAML
+    bilangan_perenggan_bertindih: 2
+  segmen:
+    indeks: 1
+    senarai_id_detik:
+    - KUIH
+    - TUALA
+    - BAU
+    - PELUK-CIUM
+    - TUALA-JATUH
+    segmen_terakhir: false
+status: SEDIA
+cincangan_skop: SEMUA_SENARAI_MEDAN_KECUALI_DICIPTA_PADA_DAN_PAKEJ_SHA256
+pakej_sha256: 05e849d8efd72ce608cdbb8177cbf8bcb8494995b6e378b5097c02e7c3f5369c

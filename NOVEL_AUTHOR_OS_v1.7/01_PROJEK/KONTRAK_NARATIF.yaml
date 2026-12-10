@@ -1,0 +1,121 @@
+id_dokumen: KONTRAK-NARATIF
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: PENGGUNA
+sudut_pandangan_model: 'orang ketiga pada naratif (KETETAPAN PENGARANG 28 Nov 2026; dikemas kini 29 Nov 2026 —
+  DISEMBER-KAMERA-017). KAMERA BERPUTAR: di luar adegan intim, kamera boleh fokus pada watak bab. KETIKA ADEGAN
+  SEKS/INTIM, kamera mempunyai DUA STESEN dan berpusing antara keduanya — (A) stesen NAZRI: apa yang dia rasa dalam
+  badan, apa yang dia lakukan, apa yang dia lihat; (B) stesen WANITA: tubuh, wajah, reaksi dan kepuasan wanita.
+  Kamera berpusing HANYA pada sempadan detik, TIDAK PERNAH di tengah ayat. DERIA NAZRI DIBUKA: setiap adegan intim
+  wajib mengandungi sekurang-kurangnya satu ayat deria dari dalam badan Nazri (panas, ketat, tarikan, kerja menahan
+  diri, rasa, bau). MOTIF NAZRI TERTUTUP: sebab dan maksud tindakan Nazri tidak pernah dijelaskan; kejayaan, rasa
+  bersalah dan konfliknya ditunjuk melalui tubuh dan melalui kesannya pada wanita. KEHENDAK NAZRI AKTIF: Nazri
+  memulakan, memilih dan mengambil — sekurang-kurangnya satu detik keputusan per adegan; dia bukan penyahut pasif.
+  Wacana tidak langsung bebas untuk Nazri dibenarkan HANYA pada detik keputusan, maksimum dua ayat. Nazri kekal
+  misteri melalui SEBAB yang tidak diberitahu, bukan melalui ketiadaan rasa. Setiap wanita mendapat bab dalaman
+  sendiri di luar adegan intim.'
+kala: lampau
+kronologi_model: berterusan_peristiwa_sumber
+tema_hipotesis: []
+motif: []
+diinginkan_emosi_lengkung: []
+keintiman_fungsi: 'E5 penuh bagi semua adegan intim. Fungsi naratif: ilmu pemanis/aura sebagai enjin hasrat dan
+  kuasa; adegan intim memeteraikan hubungan, mendedahkan kos ilmu, dan membina risiko perhubungan terlarang (hubungan
+  sedarah konsensual (watak 18+) dan pasangan milik orang — diluluskan pengarang; keghairahan terlarang dilarang).'
+ilmu_pemanis:
+  sumber: arahan pengarang 29 Nov 2026 (DISEMBER-ILMU-018)
+  sifat: daya AUTONOMI — bukan teknik Nazri, bukan keputusan Nazri, bukan sesuatu yang dia kawal sepenuhnya
+  kesan:
+  - Wanita berdekatan Nazri tertarik dan nafsu mereka terbuka dengan sendirinya
+  - Wanita boleh memulakan, menawarkan diri, atau datang sebelum dipanggil
+  - BREK wanita DILANGKAU, bukan dipujuk — tubuh bertindak mendahului keputusan
+  - Wanita sedar ia salah dan tetap tidak boleh berhenti
+  had:
+  - Ilmu TIDAK membatalkan persetujuan — persetujuan aktif masih wajib
+  - Ilmu TIDAK menjadikan Nazri mahir; ia menjadikan wanita terbuka
+  - Nazri TIDAK memahami sepenuhnya kekuatan ilmu ini — dia budak naif yang berhenti bertanya
+  kesan_pada_prosa:
+  - Setiap adegan intim wajib ada sekurang-kurangnya satu detik di mana tubuh wanita bertindak mendahului keputusannya
+  - Nazri tidak boleh ditulis sebagai punca tunggal tarikan — sebahagian tarikan bukan kerja dia
+  - Nazri boleh keliru, tidak pasti, atau berhenti bertanya; itu mekanik cerita, bukan kelemahan penulisan
+  rujukan: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md (LONJAKAN ILMU)
+irama_kekangan:
+  elakkan_sama_adegan_bentuk_turutan: 2
+  elakkan_sama_dominan_deria_turutan: 2
+  sauh_adegan_jarak_min_bab: 2
+dasar_penyelesaian: Gunakan DISEMBER-SUDUT-PANDANGAN dan DISEMBER-KALA; syor kekal tidak diluluskan sehingga pengarang
+  mengesahkan.
+sudut_pandangan_justifikasi: 'Kamera fokus dipilih (cadangan pengarang + persetujuan Letta): (1) membolehkan dilema
+  moral setiap wanita dilihat dari dalam — klimaks moral ialah detik dia ''sedar''; (2) Nazri sebagai objek daya
+  tarikan kekal misteri; (3) harem tidak menjadi katalog — setiap pasangan ada subjektiviti sendiri.'
+kala_justifikasi: BM baku paling semula jadi dalam kala lampau; nada kisah-yang-sudah-berlaku memberi rasa ketentuan
+  nasib yang sesuai dengan kisah kejatuhan watak
+wacana_tidak_langsung_bebas: ya — penuh
+wacana_tidak_langsung_bebas_justifikasi: 'wacana tidak langsung bebas ialah pasangan semula jadi kamera fokus: suara
+  dalaman watak fokus tanpa tanda petik (teknik ini sudah dalam gaya asli pengarang: ''rohnya masih dilangit'')'
+naratif_jarak: dekat secara lalai (dalam tubuh watak fokus)
+naratif_jarak_peraturan: 'Menjauh hanya pada: (a) pembukaan/penutup bab; (b) DETIK SEDAR (klimaks moral — jarak
+  mengecut paling dekat). KECUALIAN PENGARANG: adegan seks TIDAK menjauh — diperincikan dan diceritakan dalam naratif
+  dekat supaya pembaca boleh membayangkan keadaan sebenar adegan'
+emosi_sekatan: tunjuk dahulu, nama kemudian — emosi fizikal dulu; penamaan emosi hanya bila watak fokus sedar apa
+  dia rasa (detik menamakan = detik sedar)
+jenaka: 'jenaka mesra, bukan kelakar — sinisme lembut watak dewasa (nada Nek Odah: ''pikiaq sedap depa ja''); dilarang
+  humor narator dalam adegan intim kecuali humor watak sendiri (gelak gugup watak boleh)'
+peraturan_adegan_seks: 'Adegan intim diperincikan penuh dalam naratif dekat — tubuh, sentuhan, sensasi, keadaan
+  sebenar; bukan disingkat atau dikejapkan. Intensiti ikut formula sistem: PERLAHAN-KE-EKSTREM bagi adegan penting/klimaks
+  (patah pertama, pecah tabu, detik sedar), PERLAHAN-KE-SEDERHANA bagi adegan berulang/rutin harem — masih diperincikan
+  tetapi intensiti dikawal'
+peraturan_adegan_intim_tambahan:
+  ketetapan: KETETAPAN PENGARANG 28 Nov 2026 — mengikat semua adegan intim.
+  fokus_kamera: wanita — seolah dari mata Nazri (gaze protagonis)
+  kamera_berputar:
+    sumber: arahan pengarang 29 Nov 2026 (DISEMBER-KAMERA-017)
+    stesen:
+    - nazri — deria dalam badan, tindakan, apa yang dia lihat
+    - wanita — tubuh, wajah, reaksi, kepuasan
+    peraturan_putaran: hanya pada sempadan detik; tidak pernah di tengah ayat
+  deria_nazri: DIBUKA — sekurang-kurangnya satu ayat deria dari dalam badan Nazri setiap adegan intim
+  motif_nazri: TERTUTUP — sebab tidak dijelaskan; kejayaan dan rasa bersalah ditunjuk melalui tubuh dan kesan pada wanita
+  kehendak_nazri: AKTIF — memulakan, memilih, mengambil; sekurang-kurangnya satu detik keputusan per adegan
+  wajib_dimasukkan:
+  - elemen pakaian (apa dipakai, cara dibuka/ditanggalkan, apa yang tersingkap)
+  - gerak tubuh ketika seks (pergerakan, rentak, sudut, tangan, kaki)
+  - keadaan tubuh ketika seks (peluh, kemerahan, ketegangan, kelembutan, bengkak, basah)
+  - elemen deria (bau, bunyi, sentuhan, suhu, rasa, tekstur)
+  - erangan dan desahan
+  - dialog intim
+  pengembangan: setiap adegan seks diperincikan dan DIKEMBANGKAN — bukan diringkaskan
+  fokus_kepuasan: kepuasan protagonis (Nazri) menjadi pusat adegan
+  klimaks_wanita: SEMUA wanita dewasa klimaks BERKALI-KALI dalam adegan
+  pertukaran_posisi: WAJIB bertukar posisi sekurang-kurangnya sekali — tujuan eksplisit melambatkan klimaks protagonis
+    supaya adegan menjadi panjang
+peraturan_deria_ruang: Gunakan elemen deria/ruang/sensori (bau, bunyi, sentuhan, suhu, cahaya, tekstur, saiz ruang,
+  jarak tubuh) untuk MEMBANTU JALAN CERITA — bukan hiasan. Deria membawa maklumat, ketegangan dan perubahan keadaan.
+struktur_bab: 'Satu bab demi satu bab: pengarang beri arahan bab berikut SELEPAS bab semasa diluluskan. Sebelum
+  bab baharu, sistem WAJIB lapor benih belum selesai dari bab lepas (REKOD_PETUNJUK_AWAL: DITANAM/DIAKUI/DITUNTUN/SELESAI)
+  supaya pengarang mudah beri ringkasan sambungan'
+cadangan_panjang_bab:
+  min: 3200
+  sasaran: 4000
+  maks: 5000
+  adegan_maks: 800
+  nota: 'KETETAPAN pengarang (28 Nov 2026; pembetulan maksima 30 Nov 2026, DISEMBER-PANJANG-008): 3,200 minimum /
+    4,000 had tengah / 5,000 sasaran biasa patah perkataan per bab — arahan, bukan cadangan; 3,200 LANTAI keras
+    (jangan potong prosa ke bawah); 5,000 BUKAN siling keras — melebihi dibenarkan bila adegan menuntut
+    perincian (DISEMBER-PANJANG-009, 30 Nov 2026: jangan hadkan jumlah ayat; minimum 3,200 kekal). Perkataan ''ayat'' dalam arahan pengarang merujuk unit yang sama —
+    enjin memakai patah perkataan. Setiap adegan/segmen janaan maksimum 800 patah perkataan (had keras respons enjin,
+    selaras PROFIL_KEUPAYAAN_MODEL LUARAN_MANUAL_800_PERKATAAN). Adegan PERLAHAN-KE-EKSTREM dibahagikan kepada
+    beberapa segmen adegan bersambung, bukan melebihi 800 patah dalam satu segmen.'
+tarikh_kelulusan: '2026-11-28'
+diluluskan_oleh: pengarang (N N) — kemas kini peraturan intim, sembang 28 Nov 2026
+peraturan_perkenalan: 'Setiap watak ada proses perkenalan sebelum hubungan: sama ada diperkenalkan oleh orang lain
+  kepada Nazri, atau Nazri mengenali mereka sendiri. Tiada watak muncul terus intim tanpa laluan dikenali. Proses
+  perkenalan direkod dalam PANDUAN_WATAK (medan proses_perkenalan) semasa watak mula muncul dalam prosa.'
+peraturan_peleraian: 'Setiap hubungan TIDAK hilang secara tiba-tiba: ada sebab peleraian yang ditunjukkan dalam
+  prosa — watak minta putus, kematian, berpindah, pertembungan, atau sebab lain yang jelas. Pembaca tidak boleh
+  tertanya ''apa terjadi pada hubungan dengan watak itu''. Peleraian direkod dalam PANDUAN_WATAK (medan peleraian)
+  bila hubungan berakhir.'
+peraturan_panggilan_dan_ganti: 'Panggilan watak: Nazri memanggil Saodah ''Nek'' atau ''Nenek'' sahaja — TIADA gelaran
+  lain (jangan direka). Kata ganti diri dalam dialog antara Nazri dan Nek Odah: ''Rie'' (bukan ''aku''); ''aku''
+  hanya dalam fikiran dalaman (wacana tidak langsung bebas) Nazri sendiri. Dialek Kedah dalam dialog: kolokial tetapi
+  ejaan piawai DBP — elakkan ejaan fonetik berlebihan (lengaiq/lamaq/macak dilarang); loghat dibawa oleh pilihan
+  kata dan binaan ayat, bukan ejaan songsang'

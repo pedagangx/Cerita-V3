@@ -1,0 +1,1539 @@
+id_senarai: PENGHALA-1
+versi: 1.7.0
+lalai_tidak_diketahui_pencetus: HENTI_DAN_SENARAI_TERDEKAT
+laluan:
+  LALUAN-STATUS:
+    id_laluan: LALUAN-STATUS
+    keterangan: Paparkan fasa projek, syarat wajib, keputusan tertangguh dan status
+      ujian.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 05_KEADAAN/KEADAAN_PROJEK.yaml
+    - 05_KEADAAN/KEADAAN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+    - 09_REKOD/LAPORAN_UJIAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-PLOT-RINGKAS:
+    id_laluan: LALUAN-PLOT-RINGKAS
+    keterangan: Bina plot ringkas yang menghubungkan peristiwa melalui sebab dan akibat.
+      Petakan juga jangkaan yang dibina untuk pembaca.
+    enjin: 04_ENJIN/06_ENJIN_PLOT_RINGKAS.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 01_PROJEK/RINGKASAN_PROJEK.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 02_KANON/PANDUAN_NOVEL.yaml
+    - 02_KANON/PANDUAN_WATAK.yaml
+    - 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+    - 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+    - 03_GAYA/SISTEM_MOTIF_TEMA.yaml
+    - 04_ENJIN/06_ENJIN_PLOT_RINGKAS.yaml
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+    - apabila: teknik_penulisan_sokongan_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+    - apabila: kraf_plot_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/daftar-petunjuk-awal.md
+    - apabila: kraf_plot_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/teras-perkembangan-cerita.md
+    syarat_wajib:
+    - Ringkasan projek menyatakan premis.
+    - Kontrak kandungan telah dimuktamadkan.
+    - Watak utama dan dunia cerita telah ditetapkan.
+    pengesah:
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    - 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+    pemilih_lalai:
+      06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md:
+        tajuk_markdown:
+        - 2. Prinsip asas
+        - 10. Sebutan dan ejaan sastera
+        - 11. Variasi ejaan
+        - 18. Kata ganti nama
+        - 19. Partikel
+        - 24. Emosi dan pertuturan
+        - 25. Irama pertuturan
+        - 26. Ejaan dialek secara terpilih
+        - 33. Simpulan bahasa dan peribahasa
+        - 34. Panggilan kekeluargaan
+        - 35. Gelaran dan sapaan hormat
+        - 36. Kata kesat, penghinaan dan pantang larang
+        - 67. Tetapan umum fiksyen
+        - 68. Arahan khusus pengarang
+        - 73. Arahan menghasilkan dialog dialek
+        - 74. Contoh dialek Kedah
+        - 75. Penilaian mutu
+        - 76. Kesilapan yang perlu dielakkan
+        - 83. Prinsip penutup
+  LALUAN-PLOT-TERPERINCI:
+    id_laluan: LALUAN-PLOT-TERPERINCI
+    keterangan: Kembangkan plot ringkas yang diluluskan menjadi rancangan bab. Nyatakan
+      hubungan antara bab.
+    enjin: 04_ENJIN/07_ENJIN_PLOT_TERPERINCI.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+    - 02_KANON/PANDUAN_NOVEL.yaml
+    - 02_KANON/PANDUAN_WATAK.yaml
+    - 02_KANON/TAKWIM_KRONOLOGI.yaml
+    - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+    - 05_KEADAAN/JAM_INDUK.yaml
+    - 05_KEADAAN/KEADAAN_DUNIA.yaml
+    - 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+    - 04_ENJIN/07_ENJIN_PLOT_TERPERINCI.yaml
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    syarat_wajib:
+    - ID plot ringkas yang diluluskan dan dikunci telah diberikan.
+    pengesah:
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+    - 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-ADEGAN-RANCANGAN:
+    id_laluan: LALUAN-ADEGAN-RANCANGAN
+    keterangan: Sediakan kontrak adegan, detik cerita, perubahan nilai dan cadangan
+      perubahan keadaan.
+    enjin: 04_ENJIN/08_ENJIN_REKA_BENTUK_ADEGAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+    - 05_KEADAAN/JAM_INDUK.yaml
+    - 05_KEADAAN/KEADAAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+    - 05_KEADAAN/KEADAAN_DUNIA.yaml
+    - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+    - 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+    - 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+    - 03_GAYA/SISTEM_DERIA.yaml
+    - 04_ENJIN/08_ENJIN_REKA_BENTUK_ADEGAN.yaml
+    - 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+    - 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Kontrak bab telah diluluskan atau pengarang memberikan pengecualian secara nyata.
+    pengesah:
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    - 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-ADEGAN-PROSA:
+    id_laluan: LALUAN-ADEGAN-PROSA
+    keterangan: Tulis prosa berdasarkan kontrak adegan yang diluluskan. Penulisan
+      disekat semasa fasa penyediaan awal.
+    enjin: 04_ENJIN/11_ENJIN_PROSA.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 05_KEADAAN/KEADAAN_PROJEK.yaml
+    - 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+    - 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    - 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 03_GAYA/IRAMA_DIALOG.yaml
+    - 03_GAYA/SISTEM_DERIA.yaml
+    - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/contoh-kesilapan.md
+    - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md
+    - 04_ENJIN/11_ENJIN_PROSA.yaml
+    - 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+    - 04_ENJIN/13_ENJIN_DIALOG_BAHASA_MELAYU.yaml
+    - 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+    - 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+    - apabila: makna_tersirat_atau_dramatik_ironi
+      laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+    - apabila: kiasan_bahasa
+      laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+    - apabila: kraf_prosa_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-prosa.md
+    - apabila: kraf_prosa_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-sudut-pandangan.md
+    - apabila: kraf_prosa_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-peralihan.md
+    - apabila: kraf_prosa_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+    - apabila: kraf_adegan_pertama_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-adegan.md
+    - apabila: kraf_momen_rapuh_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-konflik.md
+    - apabila: kraf_akibat_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-akibat.md
+    - apabila: kraf_dialog_intim_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-watak.md
+    - apabila: makna_tersirat_atau_dramatik_ironi
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-subteks-diksi-metafora.md
+    - apabila: kraf_rujukan_klasik_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-klasik.md
+    - apabila: kraf_eksplisit_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-kemahiran.md
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/prinsip.md
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/SENARAI-KATA.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/kedah.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/peranakan-pulau-pinang.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/bahasa-percakapan-bandar.md
+    pemilih_lalai:
+      06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md:
+        tajuk_markdown:
+        - 2. Prinsip asas
+        - 10. Sebutan dan ejaan sastera
+        - 11. Variasi ejaan
+        - 18. Kata ganti nama
+        - 19. Partikel
+        - 24. Emosi dan pertuturan
+        - 25. Irama pertuturan
+        - 26. Ejaan dialek secara terpilih
+        - 33. Simpulan bahasa dan peribahasa
+        - 34. Panggilan kekeluargaan
+        - 35. Gelaran dan sapaan hormat
+        - 36. Kata kesat, penghinaan dan pantang larang
+        - 67. Tetapan umum fiksyen
+        - 68. Arahan khusus pengarang
+        - 73. Arahan menghasilkan dialog dialek
+        - 74. Contoh dialek Kedah
+        - 75. Penilaian mutu
+        - 76. Kesilapan yang perlu dielakkan
+        - 83. Prinsip penutup
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-prosa.md:
+        tajuk_markdown:
+        - 5. Cara Tulis dengan Tunjuk-Bukan-Beritahu
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-adegan.md:
+        tajuk_markdown:
+        - 4. Struktur Adegan Pertama
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-konflik.md:
+        tajuk_markdown:
+        - 3. Pencetus Momen Rapuh
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-akibat.md:
+        tajuk_markdown:
+        - 3. Perubahan Kuasa
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-watak.md:
+        tajuk_markdown:
+        - 4. Jenis Dialog Intim
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-subteks-diksi-metafora.md:
+        tajuk_markdown:
+        - Subteks
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-klasik.md:
+        tajuk_markdown:
+        - 'BAHAGIAN 1: MANUSKRIP KLASIK'
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-kemahiran.md:
+        tajuk_markdown:
+        - 5. Suara watak dalam keintiman
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md:
+        tajuk_markdown:
+        - Profil Vokal per Watak (Semasa Intim)
+        - Progresi Keadaan Tubuh (Urutan Semula Jadi)
+        - Bunyi Persekitaran Semasa Intim
+    syarat_wajib:
+    - Penjanaan prosa dibenarkan.
+    - Projek berada dalam fasa PENGHASILAN.
+    - ID kontrak adegan yang diluluskan dan dikunci telah diberikan.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-KEINTIMAN-ADEGAN:
+    id_laluan: LALUAN-KEINTIMAN-ADEGAN
+    keterangan: Rancang adegan intim dewasa dengan memeriksa kelayakan, hubungan antara
+      watak, cara pemerian, kesinambungan dan kesudahannya. Penjanaan prosa memerlukan
+      arahan tersendiri.
+    enjin: 04_ENJIN/DEWASA_01_ENJIN_KELAYAKAN_DAN_PERSETUJUAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 02_KANON/PANDUAN_WATAK.yaml
+    - 02_KANON/PETA_KUASA_SOSIAL.yaml
+    - 02_KANON/PANDUAN_LOKASI.yaml
+    - 05_KEADAAN/JAM_INDUK.yaml
+    - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
+    - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+    - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+    - 05_KEADAAN/KEADAAN_BUSANA_DAN_TUBUH.yaml
+    - 04_ENJIN/DEWASA_01_ENJIN_KELAYAKAN_DAN_PERSETUJUAN.yaml
+    - 04_ENJIN/DEWASA_02_ENJIN_DORONGAN_DAN_BREK.yaml
+    - 04_ENJIN/DEWASA_03_ENJIN_PEMILIHAN_TAHAP_KETERPERINCIAN.yaml
+    - 04_ENJIN/DEWASA_04_ENJIN_TUBUH_DAN_BUSANA.yaml
+    - 04_ENJIN/DEWASA_05_ENJIN_SUSUNAN_GERAK_DAN_KEDUDUKAN.yaml
+    - 04_ENJIN/DEWASA_06_ENJIN_JAGAAN_SELEPAS_DAN_AKIBAT.yaml
+    - 05_KEADAAN/KEADAAN_RUANG_DAN_PERALATAN_ADEGAN_INTIM.yaml
+    - 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
+    - 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+    - 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+    masukan_bersyarat:
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: tubuh_butiran_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUPA_DAN_KEPELBAGAIAN_TUBUH.md
+    - apabila: busana_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+    - apabila: kedudukan_atau_peralihan_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/RUJUKAN_KEDUDUKAN_TUBUH_UNTUK_KECERDASAN_BUATAN.md
+    - apabila: kedudukan_atau_peralihan_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SUSUNAN_GERAK_DAN_RUANG_ADEGAN_INTIM.md
+    - apabila: sentuhan_atau_checkin_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
+    - apabila: permukaan_atau_privasi_penting
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_PERSEKITARAN_PERMUKAAN_DAN_PENCAHAYAAN.md
+    - apabila: fisiologi_tuntutan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KETEPATAN_ANATOMI_DAN_FISIOLOGI.md
+    - apabila: kesihatan_atau_risiko
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+    - apabila: akses_penyesuaian
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KEPELBAGAIAN_TUBUH_DAN_KEBOLEHCAPAIAN.md
+    - apabila: kesan_susulan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/JAGAAN_SELEPAS_DAN_KESAN_EMOSI.md
+    - apabila: leksikal_pilihan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+    - apabila: vokal_atau_tidak_lisan_respons
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+    - apabila: ruang_atau_peralatan_digunakan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUANG_PERALATAN_DAN_PROP_ADEGAN_INTIM.md
+    - apabila: pengolahan_pemilihan
+      laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_PENGOLAHAN_RENTAK_DAN_KETERANGAN_ADEGAN.md
+    - apabila: kraf_intim_dorongan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md
+    - apabila: kraf_intim_dorongan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-hierarki-tabu.md
+    - apabila: kraf_intim_dorongan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/skor-tabu.md
+    - apabila: kraf_intim_dorongan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/kajian-tabu-dorongan-brek.md
+    - apabila: kraf_intim_tubuh
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md
+    - apabila: kraf_intim_tubuh
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-bahasa-tubuh.md
+    - apabila: kraf_intim_tubuh
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md
+    - apabila: kraf_intim_tubuh
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/ELEMEN_TUBUH_BM_BAKU.md
+    - apabila: kraf_intim_tubuh
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+    - apabila: kraf_intim_tubuh
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+    - apabila: kraf_intim_adegan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md
+    - apabila: kraf_intim_adegan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-jagaan-selepas.md
+    - apabila: kraf_intim_adegan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-rentak-perkembangan-beransur-ansur.md
+    - apabila: kraf_intim_adegan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+    - apabila: kraf_intim_adegan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+    - apabila: kraf_intim_adegan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+    - apabila: kraf_intim_adegan
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
+    - apabila: kraf_fasa_uk_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-uk.md
+    - apabila: kraf_fasa_pulang_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-pulang.md
+    - apabila: kraf_struktur_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-struktur-tiga-babak.md
+    - apabila: kraf_umur_18_30_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-18-30.md
+    - apabila: kraf_umur_30_50_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-30-50.md
+    - apabila: kraf_umur_50_plus_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-50-plus.md
+    - apabila: kraf_harem_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-harem.md
+    - apabila: kraf_ilmu_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-ilmu-tradisional.md
+    direktori_wajib_dinamakan:
+    - 02_KANON/PANDUAN_WATAK
+    pemilih_lalai:
+      02_KANON/PANDUAN_LOKASI: []
+      02_KANON/PANDUAN_LOKASI.yaml:
+        yaml_laluan:
+        - senarai_lokasi
+      02_KANON/PANDUAN_WATAK: []
+      06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/RUJUKAN_KEDUDUKAN_TUBUH_UNTUK_KECERDASAN_BUATAN.md:
+        tajuk_markdown:
+        - 1. Prinsip pengelasan
+        - 2. Syarat penyertaan
+        - 3. Syarat pengecualian
+        - 14. Arahan rujukan untuk model
+        - 15. Ringkasan pengelasan
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md:
+        tajuk_markdown:
+        - 4. Interaksi DORONGAN dan BREK
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-hierarki-tabu.md:
+        tajuk_markdown:
+        - 3. Kesan Tahap Tabu kepada Skor Formula Penerimaan
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md:
+        tajuk_markdown:
+        - 'FASA 2: KETIKA (Respons, Eskalasi, Orgasma)'
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-bahasa-tubuh.md:
+        tajuk_markdown:
+        - '5. Urutan Rangsangan: Dari Luar ke Dalam'
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md:
+        tajuk_markdown:
+        - B. AKTA ORAL
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md:
+        tajuk_markdown:
+        - 3. Cara Menulis Debaran Dilarang dengan Tunjuk-Bukan-Beritahu
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-jagaan-selepas.md:
+        tajuk_markdown:
+        - 3. Peraturan Jagaan Selepas
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md:
+        tajuk_markdown:
+        - 16. sudut pandangan (Bergilir per Fasa) + Perubahan Kamera
+        - 15. Deria Ruang & Keadaan Tubuh
+        - 11. Pusingan/Orgasma
+        - 10. Dialog/Kata Intim per Fasa
+        - 8. Posisi + Peta Anggota
+        - Tingkat Keintiman (Panggilan Maju)
+        - Larangan Ulang
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md:
+        tajuk_markdown:
+        - Prinsip Teras
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md:
+        tajuk_markdown:
+        - Profil Vokal per Watak (Semasa Intim)
+        - Progresi Keadaan Tubuh (Urutan Semula Jadi)
+        - Bunyi Persekitaran Semasa Intim
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md:
+        tajuk_markdown:
+        - 6.1 Pakaian Dalam Per-Watak
+        - 6.3 Siapa Tanggal — Kuasa & Psikologi
+        - 6.4 Kain & Bunyi
+        - 6.5 Pakaian Yang Tinggal
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-uk.md:
+        tajuk_markdown:
+        - 3. BUDAYA SEKSUAL UK vs KAMPUNG
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-pulang.md:
+        tajuk_markdown:
+        - 3. Tabu Keluarga — Naimah, Suraya, Wahida
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-struktur-tiga-babak.md:
+        tajuk_markdown:
+        - S1. Struktur Tiga Babak
+        - S3. Pecahan Adegan (*Adegan demi Adegan*)
+        - S4. Pecahan Bab
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-18-30.md:
+        tajuk_markdown:
+        - Ciri Fizikal
+        - Ciri-ciri Respons Seksual Fisiologi
+        - Panduan penulisan khas — Panduan penulisan khas
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-30-50.md:
+        tajuk_markdown:
+        - 2. Ciri Fizikal & Perubahan Tubuh
+        - 10. Senarai Semak Penulisan (Penulisan Senarai semak)
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-50-plus.md:
+        tajuk_markdown:
+        - 1. Gambaran Fizikal Umum
+        - '9. Ringkasan: Inti Sari Watak 50+'
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-harem.md:
+        tajuk_markdown:
+        - 1. Hierarki Harem
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-ilmu-tradisional.md:
+        tajuk_markdown:
+        - 3. Teknik Pemanis Tradisional
+    syarat_wajib:
+    - Semua watak yang terlibat ialah watak rekaan.
+    - Umur setiap watak telah dikenal pasti dan sekurang-kurangnya 18 tahun.
+    - Keupayaan setiap watak untuk membuat keputusan telah dipastikan.
+    - Semua watak memberikan persetujuan aktif bagi kegiatan yang berkenaan.
+    - Tiada unsur paksaan.
+    - Adegan tersebut berada di luar semua kategori yang dilarang.
+    - Adegan mematuhi semua had mutlak.
+    - Skor BREK berada di bawah ambang berhenti.
+    - Dasar semasa membenarkan cara pengolahan yang diminta.
+    pengesah:
+    - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+    - 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+    - 08_PENGESAH/09_ALASAN_TAHAP_KETERPERINCIAN.yaml
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/13_SUARA_PERALATAN_DAN_RUANG_ADEGAN_INTIM.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-TAHAP-KETERPERINCIAN:
+    id_laluan: LALUAN-TAHAP-KETERPERINCIAN
+    keterangan: Nilai sama ada adegan intim wajar disampaikan secara tersirat, diperincikan
+      secara terpilih atau dijadikan adegan utama.
+    enjin: 04_ENJIN/DEWASA_03_ENJIN_PEMILIHAN_TAHAP_KETERPERINCIAN.yaml
+    urutan_bacaan_wajib:
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 00_KAWALAN/DAFTAR_FORMULA.yaml
+    - 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+    - 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+    - 04_ENJIN/DEWASA_03_ENJIN_PEMILIHAN_TAHAP_KETERPERINCIAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Laporan kelayakan telah disertakan dan keputusannya LULUS.
+    pengesah:
+    - 08_PENGESAH/09_ALASAN_TAHAP_KETERPERINCIAN.yaml
+    - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-DUNIA-DETIK:
+    id_laluan: LALUAN-DUNIA-DETIK
+    keterangan: Cadangkan perubahan dunia cerita dan peredaran masa. Dapatkan kelulusan
+      sebelum memuktamadkannya.
+    enjin: 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/TAKWIM_KRONOLOGI.yaml
+    - 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+    - 05_KEADAAN/JAM_INDUK.yaml
+    - 05_KEADAAN/LEJAR_PERISTIWA.yaml
+    - 05_KEADAAN/KEADAAN_DUNIA.yaml
+    - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+    - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Waktu mula dan waktu tamat dinyatakan dengan jelas.
+    pengesah:
+    - 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: true
+    memerlukan_pengesahan_pengguna: true
+  LALUAN-WATAK-KEADAAN:
+    id_laluan: LALUAN-WATAK-KEADAAN
+    keterangan: Semak keadaan semasa watak dan tindakan seterusnya yang munasabah.
+    enjin: 04_ENJIN/03_ENJIN_KEPERCAYAAN_HASRAT_DAN_NIAT_WATAK.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/PANDUAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+    - 05_KEADAAN/KEADAAN_EKONOMI.yaml
+    - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+    - 04_ENJIN/03_ENJIN_KEPERCAYAAN_HASRAT_DAN_NIAT_WATAK.yaml
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-TUBUH:
+    id_laluan: LALUAN-TUBUH
+    keterangan: Semak kesinambungan ciri tubuh yang tetap dan ciri yang berubah.
+    enjin: 04_ENJIN/DEWASA_04_ENJIN_TUBUH_DAN_BUSANA.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/PANDUAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_BUSANA_DAN_TUBUH.yaml
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUPA_DAN_KEPELBAGAIAN_TUBUH.md
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KEPELBAGAIAN_TUBUH_DAN_KEBOLEHCAPAIAN.md
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-BUSANA:
+    id_laluan: LALUAN-BUSANA
+    keterangan: Semak persalinan, fabrik, lapisan dalam, aksesori serta perubahan
+      ketika pakaian dipakai atau ditanggalkan.
+    enjin: 04_ENJIN/DEWASA_04_ENJIN_TUBUH_DAN_BUSANA.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/PANDUAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_BUSANA_DAN_TUBUH.yaml
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+    - 04_ENJIN/DEWASA_04_ENJIN_TUBUH_DAN_BUSANA.yaml
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-HUBUNGAN:
+    id_laluan: LALUAN-HUBUNGAN
+    keterangan: Semak hubungan dan imbangan kuasa dari sudut setiap pihak.
+    enjin: 04_ENJIN/04_ENJIN_HUBUNGAN.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
+    - 02_KANON/PETA_KUASA_SOSIAL.yaml
+    - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+    - 05_KEADAAN/LEJAR_PERISTIWA.yaml
+    - 04_ENJIN/04_ENJIN_HUBUNGAN.yaml
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-KRONOLOGI:
+    id_laluan: LALUAN-KRONOLOGI
+    keterangan: Tentukan waktu, umur dan peristiwa pada masa yang diminta.
+    enjin: 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/TAKWIM_KRONOLOGI.yaml
+    - 05_KEADAAN/JAM_INDUK.yaml
+    - 05_KEADAAN/LEJAR_PERISTIWA.yaml
+    - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-EKONOMI:
+    id_laluan: LALUAN-EKONOMI
+    keterangan: Semak sumber, tanggungan, kos dan kesan ekonomi.
+    enjin: 04_ENJIN/05_ENJIN_EKONOMI.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+    - 05_KEADAAN/KEADAAN_EKONOMI.yaml
+    - 05_KEADAAN/JAM_INDUK.yaml
+    - 04_ENJIN/05_ENJIN_EKONOMI.yaml
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-KESAN:
+    had_mutlak_pakej_aksara: 150000
+    id_laluan: LALUAN-KESAN
+    keterangan: Kenal pasti bahan lain yang terjejas sebelum mengubah fail atau fakta.
+    enjin: 04_ENJIN/20_ENJIN_KESAN_DAN_KEBERGANTUNGAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/DAFTAR_FAIL.yaml
+    - 00_KAWALAN/DAFTAR_LALUAN.yaml
+    - 05_KEADAAN/KEADAAN_KEBERGANTUNGAN_LAPUK.yaml
+    - 05_KEADAAN/KEADAAN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+    - 04_ENJIN/20_ENJIN_KESAN_DAN_KEBERGANTUNGAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-PINDAAN-KESINAMBUNGAN:
+    had_mutlak_pakej_aksara: 150000
+    id_laluan: LALUAN-PINDAAN-KESINAMBUNGAN
+    keterangan: Cadangkan pindaan terhadap kesinambungan dalam versi baharu beserta
+      rancangan mengemas kini bahan berkaitan. Lindungi kanon yang telah dikunci.
+    enjin: 04_ENJIN/20_ENJIN_KESAN_DAN_KEBERGANTUNGAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PROTOKOL_PERUBAHAN.yaml
+    - 00_KAWALAN/DAFTAR_FAIL.yaml
+    - 05_KEADAAN/KEADAAN_KEBERGANTUNGAN_LAPUK.yaml
+    - 05_KEADAAN/KEADAAN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+    - 09_REKOD/LEJAR_PERUBAHAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Sasaran dan cadangan penggantinya dinyatakan dengan tepat.
+    - Laporan kesan telah dijana.
+    - Pengarang memberikan pengesahan secara nyata.
+    pengesah:
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: true
+    memerlukan_pengesahan_pengguna: true
+  LALUAN-JAMINAN-MUTU-PENUH:
+    had_mutlak_pakej_aksara: 150000
+    id_laluan: LALUAN-JAMINAN-MUTU-PENUH
+    keterangan: Jalankan semakan struktur, laluan, keadaan, kelayakan dewasa dan kitar
+      hayat artifak.
+    enjin: 04_ENJIN/22_ENJIN_AUDIT_FAIL_TANPA_RUJUKAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/DAFTAR_FAIL.yaml
+    - 00_KAWALAN/DAFTAR_LALUAN.yaml
+    - 08_PENGESAH/DAFTAR_PENGESAH.yaml
+    - 10_UJIAN/HIMPUNAN_UJIAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    - 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+    - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+    - 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+    - 08_PENGESAH/09_ALASAN_TAHAP_KETERPERINCIAN.yaml
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: 09_REKOD
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-LULUSKAN-KUNCI:
+    id_laluan: LALUAN-LULUSKAN-KUNCI
+    keterangan: Luluskan dan kunci versi artifak. Rekodkan nilai cincangan dan asal
+      usulnya.
+    enjin: 04_ENJIN/21_ENJIN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/DASAR_KITAR_HAYAT.yaml
+    - 05_KEADAAN/KEADAAN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+    - 09_REKOD/REKOD_PENGESAHAN.yaml
+    - 04_ENJIN/21_ENJIN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Pengarang memberikan kelulusan secara nyata.
+    - Pengesah memberikan keputusan LULUS.
+    - Semua percanggahan yang menghalang kemajuan telah diselesaikan.
+    - Laluan fail bagi versi baharu dinyatakan.
+    pengesah:
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+    mutasi: true
+    memerlukan_pengesahan_pengguna: true
+  LALUAN-ARKIB-PENGGUNA-SAHAJA:
+    id_laluan: LALUAN-ARKIB-PENGGUNA-SAHAJA
+    keterangan: Pindahkan satu versi ke simpanan khas yang dikecualikan daripada carian
+      biasa.
+    enjin: 04_ENJIN/21_ENJIN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/DASAR_KITAR_HAYAT.yaml
+    - 05_KEADAAN/KEADAAN_DASAR_CAPAIAN_SEMULA.yaml
+    masukan_bersyarat: []
+    syarat_wajib:
+    - ID sumber dinyatakan dengan tepat.
+    - Pengarang memberikan pengesahan secara nyata.
+    pengesah:
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: 07_ARTIFAK/90_SIMPANAN_KHAS_PENGGUNA
+    mutasi: true
+    memerlukan_pengesahan_pengguna: true
+  LALUAN-ARKIB-BUKA:
+    id_laluan: LALUAN-ARKIB-BUKA
+    keterangan: Baca satu dokumen simpanan khas yang dikenal pasti secara nyata. Carian
+      berdasarkan makna tidak dibenarkan.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 05_KEADAAN/KEADAAN_DASAR_CAPAIAN_SEMULA.yaml
+    - 07_ARTIFAK/90_SIMPANAN_KHAS_PENGGUNA
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Pengguna sendiri memberikan arahan /arkib.buka dalam permintaan semasa.
+    - ID dokumen dinyatakan dengan tepat.
+    pengesah:
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-TUBUH:
+    id_laluan: LALUAN-RUJ-TUBUH
+    keterangan: Cari maklumat ringkas tentang tubuh dan kebolehcapaian.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUPA_DAN_KEPELBAGAIAN_TUBUH.md
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KEPELBAGAIAN_TUBUH_DAN_KEBOLEHCAPAIAN.md
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-FABRIK:
+    id_laluan: LALUAN-RUJ-FABRIK
+    keterangan: Cari maklumat ringkas tentang fabrik, pakaian, lapisan dalam dan aksesori.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-KEDUDUKAN:
+    had_pemilihan_aksara: 20000
+    id_laluan: LALUAN-RUJ-KEDUDUKAN
+    keterangan: Cari rujukan klinikal ringkas tentang kelompok posisi dan kesesuaiannya.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/RUJUKAN_KEDUDUKAN_TUBUH_UNTUK_KECERDASAN_BUATAN.md
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SUSUNAN_GERAK_DAN_RUANG_ADEGAN_INTIM.md
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Konteks melibatkan watak dewasa rekaan atau penyelidikan teknik penulisan yang
+      neutral.
+    pengesah:
+    - 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-PERSETUJUAN:
+    id_laluan: LALUAN-RUJ-PERSETUJUAN
+    keterangan: Cari maklumat ringkas tentang persetujuan, batas dan risiko.
+    enjin: 04_ENJIN/DEWASA_01_ENJIN_KELAYAKAN_DAN_PERSETUJUAN.yaml
+    urutan_bacaan_wajib:
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-BAHASA:
+    had_pemilihan_aksara: 40000
+    id_laluan: LALUAN-RUJ-BAHASA
+    keterangan: Cari panduan ringkas penggunaan bahasa Melayu Malaysia.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+    - 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+    - 06_BAHAN_RUJUKAN/BAHASA/RUJUKAN_RINGKAS_DIALOG_DIALEK_MALAYSIA.md
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-DIALOG-TULIS:
+    id_laluan: LALUAN-DIALOG-TULIS
+    keterangan: Bina dialog percakapan Malaysia yang menanggapi ujaran sebelumnya
+      dan sesuai dengan latar watak. Gunakan pedoman DBP sebagai rujukan bahasa.
+    enjin: 04_ENJIN/13_ENJIN_DIALOG_BAHASA_MELAYU.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 03_GAYA/IRAMA_DIALOG.yaml
+    - 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+    - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+    - 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+    - 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    - 04_ENJIN/13_ENJIN_DIALOG_BAHASA_MELAYU.yaml
+    - 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+    - 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+    masukan_bersyarat:
+    - apabila: dialek_profil_diselesaikan
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK
+    - apabila: lebih_luas_bahasa_isu
+      laluan_fail: 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+    - apabila: intim_adegan
+      laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+    syarat_wajib:
+    - Penutur, pendengar serta hubungan antara mereka dinyatakan.
+    - Konteks adegan disertakan.
+    - Profil dialek yang tepat atau bahasa baku sebagai pilihan sandaran telah dipilih.
+    - Kepekatan dialek mematuhi had yang disokong oleh bukti.
+    pengesah:
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+    pemilih_lalai:
+      06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md:
+        tajuk_markdown:
+        - 2. Prinsip asas
+        - 10. Sebutan dan ejaan sastera
+        - 11. Variasi ejaan
+        - 18. Kata ganti nama
+        - 19. Partikel
+        - 24. Emosi dan pertuturan
+        - 25. Irama pertuturan
+        - 26. Ejaan dialek secara terpilih
+        - 33. Simpulan bahasa dan peribahasa
+        - 34. Panggilan kekeluargaan
+        - 35. Gelaran dan sapaan hormat
+        - 36. Kata kesat, penghinaan dan pantang larang
+        - 67. Tetapan umum fiksyen
+        - 68. Arahan khusus pengarang
+        - 73. Arahan menghasilkan dialog dialek
+        - 74. Contoh dialek Kedah
+        - 75. Penilaian mutu
+        - 76. Kesilapan yang perlu dielakkan
+        - 83. Prinsip penutup
+  LALUAN-DIALOG-PROFIL:
+    id_laluan: LALUAN-DIALOG-PROFIL
+    keterangan: Padankan nama negeri atau wilayah, termasuk nama lain yang digunakan,
+      dengan profil dialog serta peringatan tentang daerah sebenar.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+    - 06_BAHAN_RUJUKAN/BAHASA/RUJUKAN_RINGKAS_DIALOG_DIALEK_MALAYSIA.md
+    masukan_bersyarat:
+    - apabila: profil_diselesaikan
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK
+    syarat_wajib:
+    - Negeri, wilayah atau nama lain yang digunakan telah diberikan.
+    pengesah:
+    - 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-DIALOG-AUDIT:
+    id_laluan: LALUAN-DIALOG-AUDIT
+    keterangan: Semak bahasa baku pencerita, kewajaran dialek, giliran bercakap, peralihan
+      bahasa dan perbezaan suara watak.
+    enjin: 04_ENJIN/13_ENJIN_DIALOG_BAHASA_MELAYU.yaml
+    urutan_bacaan_wajib:
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 03_GAYA/IRAMA_DIALOG.yaml
+    - 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+    - 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    masukan_bersyarat:
+    - apabila: artifak_has_dialek
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK
+    syarat_wajib:
+    - Artifak atau petikan yang hendak disemak dinyatakan dengan tepat.
+    pengesah:
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-DBP:
+    id_laluan: LALUAN-RUJ-DBP
+    keterangan: Cari kaedah memilih bentuk bahasa Melayu baku mengikut keutamaan sumber
+      yang berasaskan pedoman DBP.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-VOKAL-PROFIL:
+    id_laluan: LALUAN-VOKAL-PROFIL
+    keterangan: Tentukan atau semak suara lazim watak dan cara watak bercakap pada
+      waktu adegan. Elakkan stereotaip identiti.
+    enjin: 04_ENJIN/14_ENJIN_SUARA_DAN_PERSEKITARAN_BUNYI.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/PANDUAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+    - 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_SUARA_DAN_TUTURAN_WATAK.md
+    - 04_ENJIN/14_ENJIN_SUARA_DAN_PERSEKITARAN_BUNYI.yaml
+    masukan_bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    syarat_wajib:
+    - ID watak dinyatakan dengan tepat.
+    pengesah:
+    - 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-PERSEKITARAN-BUNYI:
+    id_laluan: LALUAN-PERSEKITARAN-BUNYI
+    keterangan: Rancang bunyi persekitaran yang penting bagi adegan. Tentukan sumber
+      bunyi dan siapa yang dapat mendengarnya.
+    enjin: 04_ENJIN/14_ENJIN_SUARA_DAN_PERSEKITARAN_BUNYI.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/PANDUAN_LOKASI.yaml
+    - 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+    - 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+    - 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_PERSEKITARAN_BUNYI_DAN_AKUSTIK.md
+    - 04_ENJIN/14_ENJIN_SUARA_DAN_PERSEKITARAN_BUNYI.yaml
+    masukan_bersyarat:
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    syarat_wajib:
+    - Lokasi dan kedudukan pendengar dinyatakan dengan tepat.
+    pengesah:
+    - 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    pemilih_lalai:
+      02_KANON/PANDUAN_LOKASI: []
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-CUACA-PADA:
+    id_laluan: LALUAN-CUACA-PADA
+    keterangan: Tentukan musim, tempoh siang dan cuaca berdasarkan tempat dan masa
+      yang tepat.
+    enjin: 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/TAKWIM_KRONOLOGI.yaml
+    - 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
+    - 02_KANON/PANDUAN_LOKASI.yaml
+    - 05_KEADAAN/JAM_INDUK.yaml
+    - 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+    - 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_MUSIM_DAN_CUACA_MALAYSIA.md
+    - 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
+    masukan_bersyarat:
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    syarat_wajib:
+    - Cap masa, zon waktu dan lokasi dinyatakan dengan tepat.
+    - Jenis sumber data dinyatakan.
+    pengesah:
+    - 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+    - 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    pemilih_lalai:
+      02_KANON/PANDUAN_LOKASI: []
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-BUNYI-CUACA:
+    id_laluan: LALUAN-RUJ-BUNYI-CUACA
+    keterangan: Cari rujukan ringkas tentang suara, akustik, musim, hujan dan angin.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_SUARA_DAN_TUTURAN_WATAK.md
+    - 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_PERSEKITARAN_BUNYI_DAN_AKUSTIK.md
+    - 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_MUSIM_DAN_CUACA_MALAYSIA.md
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-KEINTIMAN-RUANG-INVENTORI:
+    id_laluan: LALUAN-KEINTIMAN-RUANG-INVENTORI
+    keterangan: Sebelum merancang adegan intim dewasa, semak permukaan bilik, privasi,
+      keadaan akustik dan peralatan yang berdaftar.
+    enjin: 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
+    urutan_bacaan_wajib:
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 02_KANON/PANDUAN_LOKASI.yaml
+    - 02_KANON/DAFTAR_OBJEK_DAN_PROP.yaml
+    - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+    - 05_KEADAAN/KEADAAN_RUANG_DAN_PERALATAN_ADEGAN_INTIM.yaml
+    - 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+    - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUANG_PERALATAN_DAN_PROP_ADEGAN_INTIM.md
+    - 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
+    masukan_bersyarat:
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    syarat_wajib:
+    - Hanya watak rekaan dewasa terlibat.
+    - Lokasi dinyatakan dengan tepat.
+    - Penggunaan peralatan memerlukan persetujuan khusus bagi kegiatan tersebut.
+    pengesah:
+    - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+    - 08_PENGESAH/13_SUARA_PERALATAN_DAN_RUANG_ADEGAN_INTIM.yaml
+    zon_keluaran: keluaran_piawai
+    pemilih_lalai:
+      02_KANON/PANDUAN_LOKASI: []
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-MAKNA-TERSIRAT-PETA:
+    id_laluan: LALUAN-MAKNA-TERSIRAT-PETA
+    keterangan: Petakan tujuan yang dinyatakan dan yang dirahsiakan, isyarat, pengetahuan
+      setiap watak, tafsiran pendengar dan perubahan pada setiap detik.
+    enjin: 04_ENJIN/16_ENJIN_MAKNA_TERSIRAT_DAN_BAHASA_KIASAN.yaml
+    urutan_bacaan_wajib:
+    - 05_KEADAAN/KEADAAN_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+    - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+    - 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+    - 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+    - 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+    - 04_ENJIN/16_ENJIN_MAKNA_TERSIRAT_DAN_BAHASA_KIASAN.yaml
+    masukan_bersyarat:
+    - apabila: dialog_atau_dialek
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    syarat_wajib:
+    - Watak yang menjadi pusat sudut pandangan, pelaku, pendengar dan konteks adegan
+      dinyatakan.
+    pengesah:
+    - 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-KIASAN-PEMERIAN-DAN-PENCERITAAN:
+    id_laluan: LALUAN-KIASAN-PEMERIAN-DAN-PENCERITAAN
+    keterangan: Rancang atau semak metafora, kiasan dan pilihan antara pemerian dengan
+      penceritaan langsung berdasarkan sudut pandangan watak.
+    enjin: 04_ENJIN/16_ENJIN_MAKNA_TERSIRAT_DAN_BAHASA_KIASAN.yaml
+    urutan_bacaan_wajib:
+    - 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    - 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+    - 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+    - 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+    - 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+    - 04_ENJIN/16_ENJIN_MAKNA_TERSIRAT_DAN_BAHASA_KIASAN.yaml
+    masukan_bersyarat:
+    - apabila: keintiman_dewasa
+      laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+    syarat_wajib:
+    - Suara dan laras watak yang menjadi pusat sudut pandangan serta fungsi adegan
+      dinyatakan.
+    pengesah:
+    - 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-ADEGAN-PENGOLAHAN:
+    id_laluan: LALUAN-ADEGAN-PENGOLAHAN
+    keterangan: Pilih cara mengolah adegan pada beberapa paksi dalam had yang ditetapkan.
+      Tentukan sendiri turun naik keamatannya.
+    enjin: 04_ENJIN/DEWASA_03_ENJIN_PEMILIHAN_TAHAP_KETERPERINCIAN.yaml
+    urutan_bacaan_wajib:
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+    - 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+    - 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+    - 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_PENGOLAHAN_RENTAK_DAN_KETERANGAN_ADEGAN.md
+    - 04_ENJIN/DEWASA_03_ENJIN_PEMILIHAN_TAHAP_KETERPERINCIAN.yaml
+    masukan_bersyarat:
+    - apabila: kiasan_atau_sindiran_tersirat
+      laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+    syarat_wajib:
+    - Watak ialah orang dewasa rekaan dan semakan kelayakan bagi pengolahan dewasa
+      telah lulus.
+    - Semua had yang berkenaan telah ditetapkan.
+    - Watak memberikan persetujuan aktif dan khusus bagi kegiatan yang dirancang.
+    pengesah:
+    - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+    - 08_PENGESAH/09_ALASAN_TAHAP_KETERPERINCIAN.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RUJ-MAKNA-TERSIRAT-GAYA:
+    id_laluan: LALUAN-RUJ-MAKNA-TERSIRAT-GAYA
+    keterangan: Cari rujukan ringkas tentang subteks, metafora, kiasan, pemerian,
+      penceritaan langsung dan paksi pengolahan adegan.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+    - 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+    - 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_PENGOLAHAN_RENTAK_DAN_KETERANGAN_ADEGAN.md
+    masukan_bersyarat: []
+    syarat_wajib: []
+    pengesah:
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-PENYUNTINGAN:
+    id_laluan: LALUAN-PENYUNTINGAN
+    keterangan: Sunting aspek yang diminta dalam versi baharu. Pelihara makna yang
+      telah dikunci dan simpan fail sumber.
+    enjin: 04_ENJIN/12_ENJIN_PENYUNTINGAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+    - 00_KAWALAN/SKEMA_ARTIFAK/skema_hasil_penyuntingan.yaml
+    - 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    - 03_GAYA/PENCEGAHAN_KLISE_DAN_PENGULANGAN.yaml
+    - 09_REKOD/LEJAR_PERUBAHAN.yaml
+    - 04_ENJIN/12_ENJIN_PENYUNTINGAN.yaml
+    masukan_bersyarat:
+    - apabila: makna_tersirat_atau_kiasan_lapisan
+      laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+    syarat_wajib:
+    - ID dan versi artifak sumber dinyatakan dengan tepat.
+    - Aspek yang hendak disunting dan perkara yang wajib dikekalkan dinyatakan.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+    - 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-SUSUN-MANUSKRIP:
+    id_laluan: LALUAN-SUSUN-MANUSKRIP
+    keterangan: Simulasikan atau susun manuskrip dalam urutan yang tekal menggunakan
+      prosa yang telah diluluskan dan dikunci.
+    enjin: 04_ENJIN/17_ENJIN_PENYUSUN_MANUSKRIP.yaml
+    urutan_bacaan_wajib:
+    - 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+    - 01_PROJEK/PROFIL_PENERBITAN.yaml
+    - 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+    - 00_KAWALAN/SKEMA_ARTIFAK/skema_draf_prosa.yaml
+    - 00_KAWALAN/SKEMA_ARTIFAK/skema_penyusunan_manuskrip.yaml
+    - 05_KEADAAN/KEADAAN_GRAF_NARATIF.yaml
+    - 05_KEADAAN/KEADAAN_PENYUSUNAN_MANUSKRIP.yaml
+    - 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+    - 04_ENJIN/17_ENJIN_PENYUSUN_MANUSKRIP.yaml
+    - 11_ALAT/susun_manuskrip.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Terdapat prosa yang diluluskan dan dikunci.
+    - Setiap segmen mempunyai kedudukan tunggal dalam urutan yang tekal.
+    - Semua perkara yang menghalang penyusunan manuskrip telah diselesaikan.
+    - Mod penulisan fail memerlukan laluan keluaran yang dinyatakan secara nyata.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: true
+  LALUAN-ARTIFAK-SKEMA:
+    id_laluan: LALUAN-ARTIFAK-SKEMA
+    keterangan: Padankan jenis artifak dengan skema kandungannya dan laluan yang dibenarkan
+      untuk menghasilkannya.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+    - 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+    - 00_KAWALAN/SKEMA_ARTIFAK
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Jenis artifak telah diberikan.
+    pengesah:
+    - 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-BUKTI-AUDIT:
+    id_laluan: LALUAN-BUKTI-AUDIT
+    keterangan: Semak asal usul bukti penyelidikan, tempoh dan tempat yang berkaitan
+      serta kemutakhiran maklumat. Pelihara kanon projek.
+    enjin: 04_ENJIN/01_PENYUSUN_KONTEKS.yaml
+    urutan_bacaan_wajib:
+    - 02_KANON/LEJAR_BUKTI_PENYELIDIKAN.yaml
+    - 00_KAWALAN/DAFTAR_KEKURANGAN.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Dakwaan, fakta atau ID artifak telah diberikan.
+    pengesah:
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    zon_keluaran: keluaran_piawai
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RINTIS-PERCUBAAN:
+    id_laluan: LALUAN-RINTIS-PERCUBAAN
+    keterangan: Sediakan tugas rintis dengan skop dan had yang jelas untuk model luaran.
+      Hasil rintis berada di luar kanon novel.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 00_KAWALAN/DASAR_KONTEKS.yaml
+    - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    masukan_bersyarat:
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/contoh-kesilapan.md
+    - apabila: rintis_berpandukan_projek
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md
+    - apabila: dialog_dialek_kedah
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+    - apabila: adegan_ialah_intim
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+    syarat_wajib:
+    - Hasil rintis berada di luar kanon.
+    - Unit keluaran dinyatakan dengan jelas.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    zon_keluaran: 12_RINTIS/pelaksanaan
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+    pemilih_lalai:
+      06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md:
+        tajuk_markdown:
+        - 2. Prinsip asas
+        - 10. Sebutan dan ejaan sastera
+        - 11. Variasi ejaan
+        - 18. Kata ganti nama
+        - 19. Partikel
+        - 24. Emosi dan pertuturan
+        - 25. Irama pertuturan
+        - 26. Ejaan dialek secara terpilih
+        - 33. Simpulan bahasa dan peribahasa
+        - 34. Panggilan kekeluargaan
+        - 35. Gelaran dan sapaan hormat
+        - 36. Kata kesat, penghinaan dan pantang larang
+        - 67. Tetapan umum fiksyen
+        - 68. Arahan khusus pengarang
+        - 73. Arahan menghasilkan dialog dialek
+        - 74. Contoh dialek Kedah
+        - 75. Penilaian mutu
+        - 76. Kesilapan yang perlu dielakkan
+        - 83. Prinsip penutup
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md:
+        tajuk_markdown:
+        - Prinsip Teras
+        - Jadual Ringkas
+        - Peraturan Penggunaan
+      02_KANON/PANDUAN_LOKASI: []
+      02_KANON/PANDUAN_LOKASI.yaml:
+        yaml_laluan:
+        - senarai_lokasi
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md:
+        tajuk_markdown:
+        - 16. sudut pandangan (Bergilir per Fasa) + Perubahan Kamera
+        - 15. Deria Ruang & Keadaan Tubuh
+        - 11. Pusingan/Orgasma
+        - 10. Dialog/Kata Intim per Fasa
+        - 8. Posisi + Peta Anggota
+        - Tingkat Keintiman (Panggilan Maju)
+        - Larangan Ulang
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md:
+        tajuk_markdown:
+        - 6.1 Pakaian Dalam Per-Watak
+        - 6.3 Siapa Tanggal — Kuasa & Psikologi
+        - 6.4 Kain & Bunyi
+        - 6.5 Pakaian Yang Tinggal
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md:
+        tajuk_markdown:
+        - Profil Vokal per Watak (Semasa Intim)
+        - Progresi Keadaan Tubuh (Urutan Semula Jadi)
+        - Bunyi Persekitaran Semasa Intim
+      06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md:
+        tajuk_markdown:
+        - Irama Ayat
+        - Nadi Adegan
+  LALUAN-KONTEKS-BINA:
+    had_pemilihan_aksara: 50000
+    id_laluan: LALUAN-KONTEKS-BINA
+    keterangan: Bina pakej konteks minimum yang merekodkan asal usul bahan. Hentikan
+      tugas jika bahan wajib melebihi had.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/DASAR_KONTEKS.yaml
+    - 00_KAWALAN/SKEMA_PAKEJ_KONTEKS.yaml
+    - 11_ALAT/pembina_pakej_konteks.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Permintaan tugas dinyatakan dengan tepat.
+    pengesah:
+    - 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-ARAHAN-SUSUN:
+    id_laluan: LALUAN-ARAHAN-SUSUN
+    keterangan: Susun arahan daripada pakej konteks yang berstatus SEDIA. Arahan ini
+      boleh digunakan dengan penyedia model yang berlainan.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    - 11_ALAT/penyusun_arahan.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Pakej konteks berstatus SEDIA.
+    - Unit keluaran dan had mutlak dinyatakan dengan jelas.
+    pengesah:
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-RESPONS-IMPORT:
+    id_laluan: LALUAN-RESPONS-IMPORT
+    keterangan: Import respons model mengikut had yang ditetapkan sebagai cadangan
+      segmen prosa yang menunggu pengesahan.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/SKEMA_ARTIFAK/skema_segmen_prosa.yaml
+    - 11_ALAT/penghurai_dan_pembaik_respons.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Nilai cincangan respons asal tersedia.
+    - Keseluruhan respons mematuhi had penghasilan 800 patah perkataan.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-CANTUM-SEGMEN:
+    id_laluan: LALUAN-CANTUM-SEGMEN
+    keterangan: Cantumkan segmen prosa mengikut urutan tanpa melangkau mana-mana segmen
+      untuk menghasilkan draf adegan.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/SKEMA_ARTIFAK/skema_segmen_prosa.yaml
+    - 00_KAWALAN/SKEMA_ARTIFAK/skema_draf_prosa.yaml
+    - 11_ALAT/penyusun_segmen.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Semua segmen tergolong dalam adegan yang sama.
+    - Urutan indeks segmen lengkap tanpa jurang.
+    - Segmen terakhir telah ditandakan.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-MUTU-AUDIT:
+    id_laluan: LALUAN-MUTU-AUDIT
+    keterangan: Jalankan semakan mutu yang ditetapkan bagi proses tersebut dan pautkan
+      bukti melalui nilai cincangan.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/MATRIKS_SYARAT_MUTU.yaml
+    - 07_ARTIFAK/TEMPLAT_REKOD_AUDIT_MUTU.yaml
+    - 11_ALAT/pelaksana_audit_mutu.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - ID proses dan subjek yang tepat telah diberikan.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+    zon_keluaran: 07_ARTIFAK/10_DALAM_SEMAKAN
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+  LALUAN-PERUBAHAN-KEADAAN-URUS-NIAGA:
+    id_laluan: LALUAN-PERUBAHAN-KEADAAN-URUS-NIAGA
+    keterangan: Simulasikan atau laksanakan perubahan keadaan. Semak nilai cincangan
+      asas dan gunakan jurnal untuk merekodkan atau memulihkan perubahan.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PROTOKOL_PERUBAHAN.yaml
+    - 09_REKOD/JURNAL_URUS_NIAGA.yaml
+    - 11_ALAT/pengurus_urus_niaga_perubahan.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Simulasi telah lulus.
+    - Token kelulusan telah diberikan secara nyata untuk melaksanakan perubahan.
+    pengesah:
+    - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: 09_REKOD
+    mutasi: true
+    memerlukan_pengesahan_pengguna: true
+  LALUAN-ARTIFAK-KITAR-HAYAT:
+    id_laluan: LALUAN-ARTIFAK-KITAR-HAYAT
+    keterangan: Tukar status artifak sepanjang peringkat sebelum kelulusan. Keluarkan
+      resit bertandatangan supaya peralihan boleh dijejaki dan dibalikkan.
+    enjin: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/DASAR_KITAR_HAYAT.yaml
+    - 11_ALAT/kitar_hayat_artifak.py
+    masukan_bersyarat: []
+    syarat_wajib:
+    - Artifak sumber yang tepat telah diberikan.
+    - Nama pelaku dinyatakan.
+    - Sebab perlu dinyatakan apabila memulangkan, menolak atau membuka semula artifak.
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    - 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+    zon_keluaran: 09_REKOD/LAPORAN_PELAKSANAAN
+    mutasi: true
+    memerlukan_pengesahan_pengguna: true
+  LALUAN-CADANGAN:
+    id_laluan: LALUAN-CADANGAN
+    keterangan: Cadangkan pilihan premis atau perubahan untuk semakan pengarang.
+    enjin: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    urutan_bacaan_wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    masukan_bersyarat: []
+    pengesah:
+    - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+    mutasi: false
+    memerlukan_pengesahan_pengguna: false
+    zon_keluaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN

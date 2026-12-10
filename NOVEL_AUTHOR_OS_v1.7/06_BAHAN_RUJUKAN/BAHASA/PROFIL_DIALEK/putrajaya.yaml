@@ -1,0 +1,50 @@
+id_profil: DIALEK-PUTRAJAYA
+versi: 1.3.0
+bidang_kuasa: Wilayah Persekutuan Putrajaya
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Baku/Semi-formal Melayu"
+- "kuliah rumah yang diwarisi"
+kelompok_daerah:
+- "rasmi/institusi latar"
+- "kediaman/keluarga latar"
+- "sekolah/belia rangkaian"
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - saya
+  - awak
+  - aku
+  - kau
+  kosa_kata:
+  - sudah/dah
+  - tidak/tak
+  partikel:
+  - "kan selektif"
+  irama:
+  - "syif daftar yang didorong konteks"
+  - "Dialek rumah berasal dari biografi dan bukannya wilayah."
+contoh_penggunaan:
+  baku: Mengapa awak tidak memaklumkan perkara itu lebih awal? Mereka sudah tiba.
+  ringan: Kenapa awak tak bagitahu awal? Mereka dah sampai.
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Penduduk Putrajaya membawa latar bahasa yang berbeza. Wilayah ini tidak mempunyai satu dialek tersendiri yang seragam."
+- "Penjawat awam boleh menggunakan laras yang berlainan di pejabat dan di rumah."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

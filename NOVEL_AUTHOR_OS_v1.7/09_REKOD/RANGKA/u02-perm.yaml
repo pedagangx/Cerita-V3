@@ -1,0 +1,75 @@
+id_permintaan: REQ-UJI-01
+id_laluan: LALUAN-ADEGAN-PROSA
+pencetus: /adegan.prosa
+tugas:
+  id_bab: BAB-11
+  tajuk_bab: Ujian Enjin
+  tujuan: Sahkan enjin boleh pulangkan fail kanun yang betul.
+  id_tugas: UJI-B11-S01
+  bahasa: ms-MY
+  masa: '1996-05-20T22:30:00+08:00'
+  id_adegan: null
+  pov: null
+  pov_asal: null
+  id_watak:
+  - WATAK-001
+  - WATAK-036
+  umur_pada_adegan:
+    WATAK-001: 18
+    WATAK-036: 19
+  id_cabang: UTAMA
+  id_snapshot: null
+  operasi: OLAH_PROSA_SEGMEN
+  urutan_bab: 11
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  arahan_kerja: Tulis segmen ringkas untuk ujian enjin.
+pengaktifan_bendera:
+  watak_diperlukan: true
+  lokasi_diperlukan: true
+  bahasa_ms: true
+  dialog_hadir: true
+pemilih_sumber:
+  02_KANON\PANDUAN_WATAK\WATAK-001_NAZRI.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.nama_panggilan
+    - watak.panggilan
+    - watak.suara_penanda
+    - watak.profil_dialek
+    - watak.status_hubungan
+    - watak.peranan
+  02_KANON\PANDUAN_WATAK\WATAK-036_FARAH.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.nama_panggilan
+    - watak.panggilan
+    - watak.suara_penanda
+    - watak.profil_dialek
+    - watak.status_hubungan
+    - watak.peranan
+  02_KANON\PANDUAN_LOKASI\KAMPUNG\LOK-025_rumah_farah_felda_jitra.yaml:
+    yaml_laluan: []
+id_pakej: CTX-UJI-01
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+dasar_penyedia:
+  penyedia: UJIAN_SETEMPAT
+  disemak_oleh: PENGARANG
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+artifak_rujukan:
+- id_dokumen: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  versi: 2
+  peranan: sumber_rujukan_adegan_kontrak
+segmen:
+  indeks: 1
+  senarai_id_detik:
+  - DET-SUBUH-01
+  - DET-SUBUH-02
+  segmen_terakhir: false

@@ -1,0 +1,55 @@
+id_profil: DIALEK-KEDAH
+versi: 1.3.0
+bidang_kuasa: Kedah
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Utara Melayu"
+kelompok_daerah:
+- Alor Setar/Kota Setar
+- Pendang/Yan
+- Sik/Baling
+- Langkawi
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - aku
+  - hang
+  - depa
+  kosa_kata:
+  - awat
+  - mai
+  - pi
+  - habaq
+  - ayaq
+  - sat
+  partikel:
+  - la
+  - "tidak (konteks-sikap)"
+  irama:
+  - "sintaks dan pengurangan utara"
+  - "Perwakilan akhir terpilih sebagai q dalam dialog sastera"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya mereka sudah datang?
+  ringan: Awat hang tak habaq kat aku depa dah mai?
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Pertuturan di Baling boleh berbeza dengan pertuturan bandar Alor Setar."
+- "Huruf q ialah salah satu kelaziman ejaan dialek dalam sastera. Sebutan sebenar perlu disahkan secara fonetik."
+- "Elakkan mengganti setiap perkataan baku secara mekanis."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

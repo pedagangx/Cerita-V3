@@ -1,0 +1,33 @@
+id_padanan: BELUM-DIPUTUSKAN-MEDAN-PADANAN-1
+versi: 1.3.0
+dikecualikan_meta_senarai_fail:
+- 00_KAWALAN/DASAR_MEDAN_BELUM_DIPUTUSKAN.yaml
+- 01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml
+- 00_KAWALAN/PADANAN_MEDAN_BELUM_DIPUTUSKAN.yaml
+peraturan: "Setiap nilai YAML operasi sama dengan WAJIB_BELUM_DIPUTUSKAN mesti mempunyai satu pengikatan langsung; pengikatan basi gagal semakan mutu."
+padanan:
+- laluan_sasaran: 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+  laluan_medan: skema_watak_vokal.garis_dasar.selesa_padang_julat
+  kaedah: MASA_PELAKSANAAN_LALUAN
+  id_keputusan: null
+  arahan_kerja: "Selesaikan perwatakan /suara.profil daripada kanon, sampel atau masukan pengarang; tidak pernah mengecualikan identiti."
+- laluan_sasaran: 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+  laluan_medan: kandungan_had_maksimum
+  kaedah: DIPEROLEH_DARI_DILULUSKAN
+  id_keputusan: null
+  arahan_kerja: "Kira minimum yang diluluskan pengguna/projek/adegan/watak/platform cap melalui /adegan.pengolahan."
+- laluan_sasaran: 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+  laluan_medan: skema_gambaran_semasa.jenis_sumber_rujukan
+  kaedah: MASA_PELAKSANAAN_LALUAN
+  id_keputusan: null
+  arahan_kerja: "Diperhatikan, diramalkan, kanon atau disimulasikan untuk setiap /cuaca.pada gambaran semasa."
+- laluan_sasaran: 07_ARTIFAK/TEMPLAT_ARTIFAK.yaml
+  laluan_medan: tajuk
+  kaedah: TEMPLAT_CIPTAAN
+  id_keputusan: null
+  arahan_kerja: "Pencipta artifak membekalkan tajuk sebelum semakan."
+- laluan_sasaran: 07_ARTIFAK/TEMPLAT_ARTIFAK.yaml
+  laluan_medan: jenis_artifak
+  kaedah: TEMPLAT_CIPTAAN
+  id_keputusan: null
+  arahan_kerja: "Pencipta artifak memilih jenis sebelum semakan."

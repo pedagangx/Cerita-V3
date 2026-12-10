@@ -1,0 +1,49 @@
+id_permintaan: UJI-BAB09-V16-04
+id_pakej: UJI-BAB09-PAKEJ-04
+pencetus: /adegan.prosa
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+dasar_penyedia:
+  penyedia: Letta
+  disemak_oleh: Letta
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+tugas:
+  id_tugas: UJI-BAB09-TUGAS-04
+  operasi: TULIS_SEGMEN_DRAF
+  bahasa: ms-MY
+  id_bab: BAB-09
+  urutan_bab: 9
+  id_adegan: BAB09-SUBUH-BERJEMAAH
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  tajuk: Ujian Enjin v1.6 — Bab 09 Subuh Berjemaah
+  arahan_kerja: Solat Subuh berjemaah berdua selepas malam pertama di rumah Aminah (LOK-024) — Nazri imam,
+    Ustazah Aminah makmum sejengkal di belakang. Fajar kelabu, rumah kosong berdua. Selepas salam, Aminah
+    salam tangan Nazri satu detik terlalu lama. Sarapan curi masa lima minit; keluar berdua ke kereta.
+    Tulis segmen ikut kontrak adegan dikunci sepenuhnya untuk perbandingan gaya enjin 1.5.1 lawan 1.6.
+  id_watak:
+  - WATAK-001
+  - WATAK-035
+  masa: '1996-05-28T05:48:00+08:00'
+  pov: WATAK-001 (Nazri; akses deria dalaman penuh; Aminah luaran + mikro-gestur sahaja — KAMERA-017)
+artifak_rujukan:
+- peranan: sumber_rujukan_adegan_kontrak
+  id_dokumen: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  versi: 1
+segmen:
+  indeks: 1
+  senarai_id_detik:
+  - DET-SUBUH-01
+  - DET-SUBUH-02
+  - DET-SUBUH-03
+  - DET-SUBUH-04
+  - DET-SUBUH-05
+  segmen_terakhir: true
+pemilih_sumber:
+  02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml: {}
+  02_KANON/PANDUAN_WATAK/WATAK-035_AMINAH.yaml: {}
+  02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml: {}

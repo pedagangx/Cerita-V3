@@ -1,0 +1,97 @@
+{
+  "versi": "1.7.0",
+  "masa": "2026-12-10T06:08:03.367470+00:00",
+  "status": "LULUS",
+  "lulus": 11,
+  "gagal": 0,
+  "ujian": [
+    {
+      "id_uji": "F22_sintaks_python",
+      "status": "LULUS",
+      "butiran": []
+    },
+    {
+      "id_uji": "F22_pautan_tempatan",
+      "status": "LULUS",
+      "butiran": {
+        "diperiksa": 71,
+        "rosak": []
+      }
+    },
+    {
+      "id_uji": "F22_versi_aktif",
+      "status": "LULUS",
+      "butiran": "1.7.0"
+    },
+    {
+      "id_uji": "F20_nota_tarikh",
+      "status": "LULUS",
+      "butiran": "Dua nota bercanggah diselaraskan; bukan audit semantik seluruh novel."
+    },
+    {
+      "id_uji": "F11_yaml_ketat",
+      "status": "LULUS",
+      "butiran": {
+        "ralat": [],
+        "spesifikasi_sejarah_tidak_boleh_dilaksanakan": [
+          "09_REKOD/URUS_NIAGA/TX_KELULUSAN_2026-09-29_SPESIFIKASI.yaml",
+          "09_REKOD/URUS_NIAGA/TX_TETAPAN_SEMULA_2026-09-30_SPESIFIKASI.yaml"
+        ]
+      }
+    },
+    {
+      "id_uji": "F23_G01",
+      "status": "LULUS",
+      "butiran": {
+        "kueri": "Hierarki keputusan",
+        "hit_at_5": true
+      }
+    },
+    {
+      "id_uji": "F23_G02",
+      "status": "LULUS",
+      "butiran": {
+        "kueri": "Pemisahan narator–dialog",
+        "hit_at_5": true
+      }
+    },
+    {
+      "id_uji": "F23_G03",
+      "status": "LULUS",
+      "butiran": {
+        "kueri": "Pemeriksaan baku minimum",
+        "hit_at_5": true
+      }
+    },
+    {
+      "id_uji": "F23_G04",
+      "status": "LULUS",
+      "butiran": {
+        "kueri": "Bentuk giliran",
+        "hit_at_5": true
+      }
+    },
+    {
+      "id_uji": "F23_G05",
+      "status": "LULUS",
+      "butiran": {
+        "kueri": "Anti-mekanikal",
+        "hit_at_5": true
+      }
+    },
+    {
+      "id_uji": "F23_provenans_katalog",
+      "status": "LULUS",
+      "butiran": {
+        "petikan": 2688,
+        "ralat": [],
+        "pengesahan_fakta": "BELUM_DILAKSANAKAN"
+      }
+    }
+  ],
+  "carian_gold_set": {
+    "hit_at_5": 1.0,
+    "bilangan": 5,
+    "skop": "Kueri tajuk/bahasa yang dipilih; bukan ketepatan semantik semua rujukan."
+  }
+}

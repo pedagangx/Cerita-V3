@@ -1,0 +1,22 @@
+id_keadaan: KEADAAN-BUSANA-TUBUH
+versi_skema: 1.2.0
+sebagai_bagi: null
+senarai_watak: {}
+skema_tubuh:
+  profil_stabil: {}
+  perlahan_perubahan: {}
+  semasa_keadaan_semasa: {}
+  kecederaan: []
+  keletihan: 0
+  dandanan: {}
+  markah: []
+  kebolehcapaian: {}
+  terakhir_disahkan_peristiwa: null
+skema_busana:
+  id_pakaian: null
+  lapisan: []
+  aksesori: []
+  butiran_lokasi: {}
+  keadaan_semasa: {}
+  tangan_diduduki: {}
+  terakhir_peralihan: null

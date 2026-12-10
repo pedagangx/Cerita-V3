@@ -1,0 +1,53 @@
+id_enjin: ENJIN-DEWASA-KEINTIMAN-VOKAL-RUANG
+versi: 1.3.0
+tugas_kelas: dewasa
+tujuan: "Selaraskan komunikasi suara, kebolehdengaran, privasi, peralatan bilik dan kesinambungan objek dengan syarat persetujuan dewasa."
+senarai_masukan:
+- 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+- 02_KANON/PANDUAN_LOKASI.yaml
+- 02_KANON/DAFTAR_OBJEK_DAN_PROP.yaml
+- 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+- 05_KEADAAN/KEADAAN_RUANG_DAN_PERALATAN_ADEGAN_INTIM.yaml
+- 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+- 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUANG_PERALATAN_DAN_PROP_ADEGAN_INTIM.md
+- 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_SUARA_DAN_TUTURAN_WATAK.md
+- 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_PERSEKITARAN_BUNYI_DAN_AKUSTIK.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+syarat_wajib:
+- "kelayakan dewasa lulus"
+- "aktiviti-khusus persetujuan aktif"
+- "henti/pain/ketidakpastian tidak hadir atau diselesaikan"
+- "Daftar masuk vokal boleh didengar"
+- "peralatan yang didaftarkan dan dibenarkan"
+- "Kebersihan peralatan dan risiko yang boleh diterima"
+- "laluan keluar tersedia"
+proses:
+- "Baca keadaan asas suara dan akustik."
+- "Bezakan penyampaian maksud daripada tindak balas suara tanpa kata."
+- "Utamakan maksud arahan berhenti, kesakitan, keraguan dan pertanyaan tentang keadaan pasangan."
+- "Semak kebolehdengaran serta privasi."
+- "Senaraikan setiap permukaan dan peralatan yang digunakan."
+- "Semak pemilikan, kebenaran, keadaan, kebersihan, bekalan kuasa, bunyi dan ruang yang tersedia."
+- "Jejaki pengambilan, penempatan, penggunaan, pembersihan dan penyimpanan peralatan."
+- "Bawa kesan bunyi, peralatan dan suara ke bahagian selepas adegan."
+senarai_keluaran:
+- keintiman_vokal_rancangan
+- laporan_kebolehlaksanaan_dan_privasi
+- peralatan_peralihan_peta
+- laporan_ruang_risiko
+- dicadangkan_keintiman_ruang_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+- 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+- 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+- 08_PENGESAH/13_SUARA_PERALATAN_DAN_RUANG_ADEGAN_INTIM.yaml
+dasar_kegagalan: "HENTI_ATAU_BUANG_TIDAK_SELAMAT_ELEMEN; JANGAN_SEKALI_KALI_LAYAN_PENYUARAAN_SEBAGAI_PERSETUJUAN"

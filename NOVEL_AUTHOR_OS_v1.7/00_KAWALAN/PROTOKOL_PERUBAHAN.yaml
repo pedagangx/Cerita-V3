@@ -1,0 +1,25 @@
+id_protokol: PERUBAHAN-KEADAAN-PROTOKOL-1
+operasi_urutan:
+- versi_sahkan_asas
+- sahkan_peristiwa
+- simulasi
+- manusia_kelulusan
+- atom_laksanakan
+- lapuk_pemansuhan
+- audit_rekod
+perubahan_keadaan_senarai_medan:
+- id_perubahan
+- id_peristiwa
+- laluan_sasaran
+- laluan_json
+- sebelum
+- selepas
+- sebab
+- artifak_sumber
+- keyakinan
+larangan:
+- senyap_tulis_ganti
+- terus_sunting_bagi_dikunci_artifak
+- keadaan_mutasi_tanpa_peristiwa
+- kanon_promosi_tanpa_pengguna_kelulusan
+dasar_konflik: HENTI_DAN_REKOD

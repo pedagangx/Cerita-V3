@@ -1,0 +1,149 @@
+id_bahan: KES_TAJUK_BAB-1
+keterangan: >
+  Tajuk bab datang daripada artifak KONTRAK_BAB (tajuk_bab + subtajuk_bab).
+  Tajuk adegan tidak pernah dicetak ke dalam manuskrip.
+kes:
+- id_kes: tajuk_bab_menang_atas_bab_arah
+  profil:
+    manuskrip_tajuk: Segitiga Larangan
+    manuskrip_subtajuk: Dilema dan Rasa
+    sertakan_bab_tajuk: true
+    sertakan_adegan_tajuk: false
+  peta_tajuk:
+    BAB-001: {tajuk_bab: Bibir Rapat, subtajuk_bab: null}
+  rekod:
+  - id_dokumen: DRAF-0001
+    kandungan:
+      id_bab: BAB-001
+      urutan_bab: 1
+      id_adegan: ADG-001
+      urutan_adegan: 1
+      bab_arah: ARAH LAMA TIDAK DICETAK
+      prosa: Dia duduk di tepi pintu dan menunggu.
+  mesti_ada:
+  - '# Segitiga Larangan'
+  - '*Dilema dan Rasa*'
+  - '## Bibir Rapat'
+  - Dia duduk di tepi pintu dan menunggu.
+  mesti_tiada:
+  - ARAH LAMA TIDAK DICETAK
+  - '### '
+- id_kes: subtajuk_bab_dicetak_condong
+  profil:
+    manuskrip_tajuk: Segitiga Larangan
+    sertakan_bab_tajuk: true
+    sertakan_adegan_tajuk: false
+  peta_tajuk:
+    BAB-002: {tajuk_bab: Kuih ke Rumah, subtajuk_bab: Malam Ketiga}
+  rekod:
+  - id_dokumen: DRAF-0002
+    kandungan:
+      id_bab: BAB-002
+      urutan_bab: 2
+      id_adegan: ADG-002
+      urutan_adegan: 1
+      prosa: Hujan turun sejak petang.
+  mesti_ada:
+  - '## Kuih ke Rumah'
+  - '*Malam Ketiga*'
+  mesti_tiada:
+  - '### '
+- id_kes: jatuh_ke_bab_arah
+  profil:
+    manuskrip_tajuk: Segitiga Larangan
+    sertakan_bab_tajuk: true
+    sertakan_adegan_tajuk: false
+  peta_tajuk: {}
+  rekod:
+  - id_dokumen: DRAF-0003
+    kandungan:
+      id_bab: BAB-003
+      urutan_bab: 3
+      id_adegan: ADG-003
+      urutan_adegan: 1
+      bab_arah: Bab Tiga Arah Kerja
+      prosa: Dia menutup pintu.
+  mesti_ada:
+  - '## Bab Tiga Arah Kerja'
+  mesti_tiada:
+  - '## BAB-003'
+- id_kes: jatuh_ke_id_bab
+  profil:
+    manuskrip_tajuk: Segitiga Larangan
+    sertakan_bab_tajuk: true
+    sertakan_adegan_tajuk: false
+  peta_tajuk: {}
+  rekod:
+  - id_dokumen: DRAF-0004
+    kandungan:
+      id_bab: BAB-004
+      urutan_bab: 4
+      id_adegan: ADG-004
+      urutan_adegan: 1
+      prosa: Dia menarik nafas.
+  mesti_ada:
+  - '## BAB-004'
+  mesti_tiada:
+  - '### '
+- id_kes: tajuk_adegan_tidak_masuk_prosa
+  profil:
+    manuskrip_tajuk: Segitiga Larangan
+    sertakan_bab_tajuk: true
+    sertakan_adegan_tajuk: false
+  peta_tajuk:
+    BAB-005: {tajuk_bab: Pintu Belakang, subtajuk_bab: null}
+  rekod:
+  - id_dokumen: DRAF-0005
+    kandungan:
+      id_bab: BAB-005
+      urutan_bab: 5
+      id_adegan: ADG-005
+      urutan_adegan: 1
+      adegan_arah: Adegan Sulit Di Bilik Air
+      prosa: Air paip menitis sepanjang malam.
+  mesti_ada:
+  - '## Pintu Belakang'
+  - Air paip menitis sepanjang malam.
+  mesti_tiada:
+  - Adegan Sulit Di Bilik Air
+  - '### '
+- id_kes: tajuk_adegan_dicetak_bila_diizinkan
+  profil:
+    manuskrip_tajuk: Segitiga Larangan
+    sertakan_bab_tajuk: true
+    sertakan_adegan_tajuk: true
+  peta_tajuk:
+    BAB-006: {tajuk_bab: Jalan Pulang, subtajuk_bab: null}
+  rekod:
+  - id_dokumen: DRAF-0006
+    kandungan:
+      id_bab: BAB-006
+      urutan_bab: 6
+      id_adegan: ADG-006
+      urutan_adegan: 1
+      adegan_arah: Adegan Arah Kerja
+      prosa: Dia berjalan tanpa menoleh.
+  mesti_ada:
+  - '## Jalan Pulang'
+  - '### Adegan Arah Kerja'
+  mesti_tiada: []
+- id_kes: tajuk_bab_dimatikan
+  profil:
+    manuskrip_tajuk: Segitiga Larangan
+    sertakan_bab_tajuk: false
+    sertakan_adegan_tajuk: false
+  peta_tajuk:
+    BAB-007: {tajuk_bab: Tidak Sepatutnya Muncul, subtajuk_bab: null}
+  rekod:
+  - id_dokumen: DRAF-0007
+    kandungan:
+      id_bab: BAB-007
+      urutan_bab: 7
+      id_adegan: ADG-007
+      urutan_adegan: 1
+      prosa: Dia memejamkan mata.
+  mesti_ada:
+  - Dia memejamkan mata.
+  mesti_tiada:
+  - Tidak Sepatutnya Muncul
+  - '## '

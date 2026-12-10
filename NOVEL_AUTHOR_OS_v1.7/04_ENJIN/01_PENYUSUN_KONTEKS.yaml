@@ -1,0 +1,32 @@
+id_enjin: ENJIN-KONTEKS-PENYUSUN
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Bina pakej konteks minimum yang merekodkan asal usul bahan bagi laluan yang dipilih."
+senarai_masukan:
+- 00_KAWALAN/DAFTAR_LALUAN.yaml
+- 00_KAWALAN/DAFTAR_FAIL.yaml
+- 05_KEADAAN/KEADAAN_DASAR_CAPAIAN_SEMULA.yaml
+rujukan: []
+syarat_wajib: []
+proses:
+- "Padankan pencetus dengan laluan."
+- "Gunakan dasar bacaan."
+- "Baca fail wajib mengikut turutan."
+- "Nilai masukan bersyarat."
+- "Buang pengulangan fakta."
+- "Tandakan fakta yang belum diketahui atau bercanggah."
+- "Rekodkan peruntukan token dan gambaran keadaan pada waktu tersebut."
+senarai_keluaran:
+- pakej_konteks
+- sumber_rujukan_peta
+- belum_diputuskan_konflik
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+- 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

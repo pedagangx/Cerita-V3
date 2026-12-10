@@ -1,0 +1,44 @@
+id_enjin: ENJIN-LUARAN-MASA-PELAKSANAAN
+versi: 1.4.0
+tugas_kelas: teras
+tujuan: "Sediakan tugas luaran dengan skop dan had jelas, import respons sebagai cadangan, dan pelihara kesinambungan antara titik semak."
+senarai_masukan:
+  - 00_KAWALAN/DASAR_KONTEKS.yaml
+  - 00_KAWALAN/SKEMA_PAKEJ_KONTEKS.yaml
+  - 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+  - 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+  - 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+  - 05_KEADAAN/KEADAAN_TITIK_SEMAK_PELAKSANAAN.yaml
+rujukan: []
+syarat_wajib:
+  - "Laluan dan tugas telah ditetapkan."
+  - "Nyatakan unit bagi had keluaran."
+  - "Pastikan status pakej konteks ialah SEDIA sebelum menyusun arahan."
+  - "Dasar penyedia membenarkan tugas yang diminta."
+proses:
+  - "Cari artifak serta versi sumber yang tepat."
+  - "Bina pakej konteks minimum berserta senarai sumbernya."
+  - "Sediakan arahan yang boleh digunakan oleh penyedia berlainan dalam had yang ditetapkan."
+  - "Tukar arahan dan respons melalui penyesuai yang dipilih."
+  - "Huraikan respons dan kuatkuasakan had keluaran."
+  - "Simpan segmen sebagai draf cadangan sahaja."
+  - "Rekodkan titik semak dan pelaksanaan model."
+  - "Ikat bukti mutu pada nilai cincangan subjek semasa."
+  - "Pindahkan artifak hanya melalui peralihan status yang diaudit."
+senarai_keluaran:
+  - pakej_konteks
+  - arahan_mudah_alih
+  - segmen_prosa
+  - rekod_pelaksanaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+  - artifak
+  - cadangan_perubahan
+  - asal_usul
+  - pengesah_permintaan
+pengesah:
+  - 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+  - 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+  - 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+  - 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

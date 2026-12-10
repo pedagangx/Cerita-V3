@@ -1,0 +1,21 @@
+id_keadaan: KEADAAN-MANUSKRIP-BINA
+versi_skema: 1.3.0
+terakhir_bina: null
+bina: {}
+skema_bina:
+  id_bina: null
+  id_profil: null
+  masa_dicipta: null
+  sumber_rujukan_artifak: []
+  sumber_rujukan_senarai_nilai_cincangan: {}
+  deterministik_urutan: []
+  dikecualikan: []
+  amaran: []
+  kandungan_sha256: null
+  keluaran_laluan: []
+  status: null
+syarat_tetap:
+- "senarai sumber ialah diluluskan dikunci"
+- "Pembinaan blok kekunci pemandangan berganda"
+- "Keluaran sedia ada tidak pernah ditulis semula"
+- "negeri bina tidak mutatekanon"

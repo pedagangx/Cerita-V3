@@ -1,0 +1,50 @@
+id_enjin: ENJIN-DEWASA-TAHAP-KETERPERINCIAN
+versi: 1.3.0
+tugas_kelas: dewasa
+tujuan: "Pilih cara mengolah adegan intim pada beberapa paksi dalam had yang ditetapkan. Tentukan lengkung keamatan tanpa mewajibkan peningkatan yang berterusan."
+senarai_masukan:
+- 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+- 01_PROJEK/KONTRAK_NARATIF.yaml
+- 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+- 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+- 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+- 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_PENGOLAHAN_RENTAK_DAN_KETERANGAN_ADEGAN.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+syarat_wajib:
+- "kelayakan dewasa lulus"
+- "polisi platform semasa meminta rawatan"
+- "pengarang kontrak permit pengolahan"
+- "hentikan ketidakpastian dan hentikan atau de-eskalasi"
+- "Bahasa kiasan tidak boleh mengaburkan persetujuan atau risiko."
+proses:
+- "Semak kelayakan, persetujuan dan semua had kandungan."
+- "Gunakan skor keintiman naratif (NIS), skor nilai adegan (SVS) dan keselarasan pemerian untuk membandingkan pilihan."
+- "Pilih had E0 hingga E5 tanpa menganggap semuanya perlu dilalui."
+- "Tentukan setiap paksi secara berasingan."
+- "Rancang sebab keamatan boleh meningkat, kekal, menurun, berhenti, disambung atau dialihkan daripada pemerian."
+- "Pilih pemerian, penceritaan langsung atau gabungannya mengikut fungsi sesuatu detik."
+- "Bandingkan bentuk adegan, imejan, cara memulakan tindakan dan kesan selepasnya dengan adegan terdahulu."
+- "Uji sama ada kesannya berkekalan."
+- "Dapatkan kelulusan pengarang bagi aras E4 atau E5."
+senarai_keluaran:
+- pengolahan_keputusan
+- pengolahan_vektor
+- detik_lengkung
+- perikan_ceritakan_rancangan
+- laporan_nis_tcs
+- tahap_keterperincian_had_maksimum
+- pengarang_keputusan_permintaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/09_ALASAN_TAHAP_KETERPERINCIAN.yaml
+- 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+- 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

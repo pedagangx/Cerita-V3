@@ -1,0 +1,28 @@
+id_dokumen: WATAK-024
+id_watak: WATAK-024
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Najmuddin
+  kelahiran_tarikh: '1969-11-04'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - abang Nazri
+  - pekerja ladang kelapa sawit
+  - suami Wahida
+  panggilan:
+    naratif: Najmuddin
+    umum: Abang Mudin
+    oleh_protagonis: Abang Mudin
+    kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
+    intim: '—'
+    nota_panggilan: 'Keputusan pengarang 29 Nov 2026: kekal. Abang sulung tidak berhenti jadi abang — hierarki adik-beradik tidak runtuh.'
+  nota: 'Pekerja ladang kelapa sawit. Lumpuh separuh badan selepas kemalangan ketika bekerja — berlaku KEMUDIAN, ketika Nazri belajar di London, bukan pada garis masa 1996.'
+  peranan_seks: tiada
+  status_hubungan: 'Berkahwin dengan Wahida — perkahwinan menutup malu selepas tangkapan khalwat palsu oleh bapa Wahida sendiri; tiada cinta di antara mereka'
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

@@ -1,0 +1,26 @@
+id_pengesah: VAL-ASAL-USUL-KEMUTAKHIRAN
+versi: 1.3.0
+tujuan: "Semak kesesuaian sumber, tarikh, keyakinan dan kemutakhiran peraturan bagi kanon berasaskan penyelidikan dan naskhah penerbitan."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Dakwaan yang memerlukan pengesahan luar mempunyai ID bukti."
+- "Tarikh sumber dan tarikh capaian direkodkan berasingan."
+- "Sumber sesuai dengan wilayah dan waktu adegan."
+- "Kesimpulan berdasarkan inferens ditandai."
+- "Fakta yang mudah berubah disahkan pada waktu penggunaannya."
+- "Dakwaan yang membawa akibat penting memerlukan bukti berwibawa dan semakan yang sesuai."
+- "Peraturan wadah penerbitan menyatakan tarikh pengesahan."
+kegagalan_kod:
+- BUKTI_TIADA
+- SUMBER_RUJUKAN_TARIKH_TIADA
+- KEBOLEHGUNAAN_TIDAK_SEPADAN
+- UNLABELLED_INFERENS
+- MUDAH_BERUBAH_FAKTA_LAPUK
+- TINGGI_TARUHAN_SUMBER_RUJUKAN_LEMAH
+- PENERBITAN_PERATURAN_TARIKH_TIADA
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

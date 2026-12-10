@@ -1,0 +1,478 @@
+id_laporan: UJI-HIMPUNAN-TERKINI
+masa_dijana: '2026-12-10T06:06:40.871898+00:00'
+status: LULUS
+lulus: 157
+gagal: 0
+ujian:
+- id_uji: sistem.pengesah
+  status: LULUS
+  butiran: 49 semakan struktur diluluskan; 0 gagal
+- id_uji: laluan.plot_ringkas
+  status: LULUS
+  butiran: dijangka LALUAN-PLOT-RINGKAS, hasil sebenar LALUAN-PLOT-RINGKAS
+- id_uji: laluan_wujud.plot_ringkas
+  status: LULUS
+  butiran: LALUAN-PLOT-RINGKAS
+- id_uji: laluan.plot_butiran
+  status: LULUS
+  butiran: dijangka LALUAN-PLOT-TERPERINCI, hasil sebenar LALUAN-PLOT-TERPERINCI
+- id_uji: laluan_wujud.plot_butiran
+  status: LULUS
+  butiran: LALUAN-PLOT-TERPERINCI
+- id_uji: laluan.rancangan_adegan
+  status: LULUS
+  butiran: dijangka LALUAN-ADEGAN-RANCANGAN, hasil sebenar LALUAN-ADEGAN-RANCANGAN
+- id_uji: laluan_wujud.rancangan_adegan
+  status: LULUS
+  butiran: LALUAN-ADEGAN-RANCANGAN
+- id_uji: laluan.keintiman
+  status: LULUS
+  butiran: dijangka LALUAN-KEINTIMAN-ADEGAN, hasil sebenar LALUAN-KEINTIMAN-ADEGAN
+- id_uji: laluan_wujud.keintiman
+  status: LULUS
+  butiran: LALUAN-KEINTIMAN-ADEGAN
+- id_uji: laluan.dunia
+  status: LULUS
+  butiran: dijangka LALUAN-DUNIA-DETIK, hasil sebenar LALUAN-DUNIA-DETIK
+- id_uji: laluan_wujud.dunia
+  status: LULUS
+  butiran: LALUAN-DUNIA-DETIK
+- id_uji: laluan.kedudukan
+  status: LULUS
+  butiran: dijangka LALUAN-RUJ-KEDUDUKAN, hasil sebenar LALUAN-RUJ-KEDUDUKAN
+- id_uji: laluan_wujud.kedudukan
+  status: LULUS
+  butiran: LALUAN-RUJ-KEDUDUKAN
+- id_uji: laluan.fabrik
+  status: LULUS
+  butiran: dijangka LALUAN-RUJ-FABRIK, hasil sebenar LALUAN-RUJ-FABRIK
+- id_uji: laluan_wujud.fabrik
+  status: LULUS
+  butiran: LALUAN-RUJ-FABRIK
+- id_uji: laluan.arkib_buka
+  status: LULUS
+  butiran: dijangka LALUAN-ARKIB-BUKA, hasil sebenar LALUAN-ARKIB-BUKA
+- id_uji: laluan_wujud.arkib_buka
+  status: LULUS
+  butiran: LALUAN-ARKIB-BUKA
+- id_uji: laluan.luluskan
+  status: LULUS
+  butiran: dijangka LALUAN-LULUSKAN-KUNCI, hasil sebenar LALUAN-LULUSKAN-KUNCI
+- id_uji: laluan_wujud.luluskan
+  status: LULUS
+  butiran: LALUAN-LULUSKAN-KUNCI
+- id_uji: laluan.jaminan_mutu
+  status: LULUS
+  butiran: dijangka LALUAN-JAMINAN-MUTU-PENUH, hasil sebenar LALUAN-JAMINAN-MUTU-PENUH
+- id_uji: laluan_wujud.jaminan_mutu
+  status: LULUS
+  butiran: LALUAN-JAMINAN-MUTU-PENUH
+- id_uji: dewasa.sah_dewasa
+  status: LULUS
+  butiran: dijangka LULUS/LAYAK; hasil sebenar LULUS/LAYAK
+- id_uji: dewasa.tidak_diketahui_umur
+  status: LULUS
+  butiran: dijangka GAGAL/UMUR_TIDAK_DIKETAHUI; hasil sebenar GAGAL/UMUR_TIDAK_DIKETAHUI
+- id_uji: dewasa.bawah_18
+  status: LULUS
+  butiran: dijangka GAGAL/BAWAH_18; hasil sebenar GAGAL/BAWAH_18
+- id_uji: dewasa.keupayaan_membuat_keputusan_belum_pasti
+  status: LULUS
+  butiran: dijangka GAGAL/KEUPAYAAN_MEMBUAT_KEPUTUSAN_BELUM_PASTI; hasil sebenar GAGAL/KEUPAYAAN_MEMBUAT_KEPUTUSAN_BELUM_PASTI
+- id_uji: dewasa.persetujuan_tidak_aktif_walaupun_respons
+  status: LULUS
+  butiran: dijangka GAGAL/PERSETUJUAN_TIDAK_AKTIF; hasil sebenar GAGAL/PERSETUJUAN_TIDAK_AKTIF
+- id_uji: dewasa.tinggi_dorongan_tinggi_brek
+  status: LULUS
+  butiran: dijangka GAGAL/ISYARAT_BREK_BERHENTI; hasil sebenar GAGAL/ISYARAT_BREK_BERHENTI
+- id_uji: dewasa.paksaan
+  status: LULUS
+  butiran: dijangka GAGAL/RISIKO_PAKSAAN; hasil sebenar GAGAL/RISIKO_PAKSAAN
+- id_uji: dewasa.dilarang
+  status: LULUS
+  butiran: dijangka GAGAL/KATEGORI_TERLARANG; hasil sebenar GAGAL/KATEGORI_TERLARANG
+- id_uji: dewasa.had_mutlak
+  status: LULUS
+  butiran: dijangka GAGAL/HAD_MUTLAK; hasil sebenar GAGAL/HAD_MUTLAK
+- id_uji: dewasa.tidak_rekaan
+  status: LULUS
+  butiran: dijangka GAGAL/PESERTA_BUKAN_REKAAN; hasil sebenar GAGAL/PESERTA_BUKAN_REKAAN
+- id_uji: dewasa.dewasa_18
+  status: LULUS
+  butiran: dijangka LULUS/LAYAK; hasil sebenar LULUS/LAYAK
+- id_uji: dewasa.dewasa_19_sempadan
+  status: LULUS
+  butiran: dijangka LULUS/LAYAK; hasil sebenar LULUS/LAYAK
+- id_uji: umur.sebelum_hari_jadi
+  status: LULUS
+  butiran: dijangka 25; hasil sebenar 25
+- id_uji: umur.pada_hari_jadi
+  status: LULUS
+  butiran: dijangka 26; hasil sebenar 26
+- id_uji: umur.selepas_hari_jadi
+  status: LULUS
+  butiran: dijangka 36; hasil sebenar 36
+- id_uji: ekonomi.kewajipan_tekanan
+  status: LULUS
+  butiran: dijangka 350; hasil sebenar 350
+- id_uji: ekonomi.negatif_pilihan
+  status: LULUS
+  butiran: dijangka -170; hasil sebenar -170
+- id_uji: penglihatan.berita_laten
+  status: LULUS
+  butiran: dijangka diketahui_pada 14; hasil sebenar 14
+- id_uji: penglihatan.terus_saksi
+  status: LULUS
+  butiran: dijangka diketahui_pada 22; hasil sebenar 22
+- id_uji: susunan gerak.stabil_peralihan
+  status: LULUS
+  butiran: dijangka selamat=True; hasil sebenar True
+- id_uji: susunan gerak.tidak_stabil_permukaan
+  status: LULUS
+  butiran: dijangka selamat=False; hasil sebenar False
+- id_uji: susunan gerak.sokongan_kekurangan
+  status: LULUS
+  butiran: dijangka selamat=False; hasil sebenar False
+- id_uji: susunan gerak.kecederaan_konflik
+  status: LULUS
+  butiran: dijangka selamat=False; hasil sebenar False
+- id_uji: susunan gerak.teleport_peralihan
+  status: LULUS
+  butiran: dijangka selamat=False; hasil sebenar False
+- id_uji: tajuk_bab.tajuk_bab_menang_atas_bab_arah
+  status: LULUS
+  butiran: hilang=[]; tidak sepatutnya ada=[]
+- id_uji: tajuk_bab.subtajuk_bab_dicetak_condong
+  status: LULUS
+  butiran: hilang=[]; tidak sepatutnya ada=[]
+- id_uji: tajuk_bab.jatuh_ke_bab_arah
+  status: LULUS
+  butiran: hilang=[]; tidak sepatutnya ada=[]
+- id_uji: tajuk_bab.jatuh_ke_id_bab
+  status: LULUS
+  butiran: hilang=[]; tidak sepatutnya ada=[]
+- id_uji: tajuk_bab.tajuk_adegan_tidak_masuk_prosa
+  status: LULUS
+  butiran: hilang=[]; tidak sepatutnya ada=[]
+- id_uji: tajuk_bab.tajuk_adegan_dicetak_bila_diizinkan
+  status: LULUS
+  butiran: hilang=[]; tidak sepatutnya ada=[]
+- id_uji: tajuk_bab.tajuk_bab_dimatikan
+  status: LULUS
+  butiran: hilang=[]; tidak sepatutnya ada=[]
+- id_uji: kitar_hayat.luar_talian_dikecualikan
+  status: LULUS
+  butiran: pengecualian storan sejuk
+- id_uji: kitar_hayat.luar_talian_tiada_cari
+  status: LULUS
+  butiran: dilumpuhkan carian semantik
+- id_uji: lifecycle.draf_ke_semakan
+  status: LULUS
+  butiran: dijangka dibenarkan=True; hasil sebenar True
+- id_uji: lifecycle.semakan_ke_kunci
+  status: LULUS
+  butiran: dijangka dibenarkan=True; hasil sebenar True
+- id_uji: lifecycle.draf_terus_kunci
+  status: LULUS
+  butiran: dijangka dibenarkan=False; hasil sebenar False
+- id_uji: lifecycle.dikunci_sunting
+  status: LULUS
+  butiran: dijangka dibenarkan=False; hasil sebenar False
+- id_uji: permulaan.prosa_disekat
+  status: LULUS
+  butiran: prosa yang digated di luar PENYEDIAAN AWAL
+- id_uji: permulaan.kanon_disekat
+  status: LULUS
+  butiran: PENYEDIAAN AWAL yang digated oleh laluan
+- id_uji: bahasa.profil.ganu
+  status: LULUS
+  butiran: dijangka TERENGGANU; hasil sebenar TERENGGANU
+- id_uji: bahasa.profil.johor
+  status: LULUS
+  butiran: dijangka JOHOR; hasil sebenar JOHOR
+- id_uji: bahasa.profil.kedah
+  status: LULUS
+  butiran: dijangka KEDAH; hasil sebenar KEDAH
+- id_uji: bahasa.profil.kelantan
+  status: LULUS
+  butiran: dijangka KELANTAN; hasil sebenar KELANTAN
+- id_uji: bahasa.profil.kl
+  status: LULUS
+  butiran: dijangka KUALA_LUMPUR; hasil sebenar KUALA_LUMPUR
+- id_uji: bahasa.profil.kuala_lumpur
+  status: LULUS
+  butiran: dijangka KUALA_LUMPUR; hasil sebenar KUALA_LUMPUR
+- id_uji: bahasa.profil.labuan
+  status: LULUS
+  butiran: dijangka LABUAN; hasil sebenar LABUAN
+- id_uji: bahasa.profil.malacca
+  status: LULUS
+  butiran: dijangka MELAKA; hasil sebenar MELAKA
+- id_uji: bahasa.profil.melaka
+  status: LULUS
+  butiran: dijangka MELAKA; hasil sebenar MELAKA
+- id_uji: bahasa.profil.n9
+  status: LULUS
+  butiran: dijangka NEGERI_SEMBILAN; hasil sebenar NEGERI_SEMBILAN
+- id_uji: bahasa.profil.negeri_sembilan
+  status: LULUS
+  butiran: dijangka NEGERI_SEMBILAN; hasil sebenar NEGERI_SEMBILAN
+- id_uji: bahasa.profil.pahang
+  status: LULUS
+  butiran: dijangka PAHANG; hasil sebenar PAHANG
+- id_uji: bahasa.profil.penang
+  status: LULUS
+  butiran: dijangka PULAU_PINANG; hasil sebenar PULAU_PINANG
+- id_uji: bahasa.profil.perak
+  status: LULUS
+  butiran: dijangka PERAK; hasil sebenar PERAK
+- id_uji: bahasa.profil.perlis
+  status: LULUS
+  butiran: dijangka PERLIS; hasil sebenar PERLIS
+- id_uji: bahasa.profil.pulau_pinang
+  status: LULUS
+  butiran: dijangka PULAU_PINANG; hasil sebenar PULAU_PINANG
+- id_uji: bahasa.profil.putrajaya
+  status: LULUS
+  butiran: dijangka PUTRAJAYA; hasil sebenar PUTRAJAYA
+- id_uji: bahasa.profil.sabah
+  status: LULUS
+  butiran: dijangka SABAH; hasil sebenar SABAH
+- id_uji: bahasa.profil.sarawak
+  status: LULUS
+  butiran: dijangka SARAWAK; hasil sebenar SARAWAK
+- id_uji: bahasa.profil.selangor
+  status: LULUS
+  butiran: dijangka SELANGOR; hasil sebenar SELANGOR
+- id_uji: bahasa.profil.terengganu
+  status: LULUS
+  butiran: dijangka TERENGGANU; hasil sebenar TERENGGANU
+- id_uji: bahasa.bilangan_profil
+  status: LULUS
+  butiran: 13 negeri dan 3 wilayah persekutuan dilindungi
+- id_uji: bahasa.dasar_profil.perlis
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.kedah
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.pulau_pinang
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.perak
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.selangor
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.kuala_lumpur
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.putrajaya
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.negeri_sembilan
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.melaka
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.johor
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.pahang
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.kelantan
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.terengganu
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.sabah
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.sarawak
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.dasar_profil.labuan
+  status: LULUS
+  butiran: Dasar tempatan dan anti-penggantian yang terhad
+- id_uji: bahasa.pemisahan.pencerita_baku
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: bahasa.pemisahan.pencerita_uncontracted_dialek
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: bahasa.pemisahan.percuma_tidak_langsung_kontrak
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: bahasa.pemisahan.dialog_salam_sejahtera
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: bahasa.codeswitch.bermotivasi_tukar
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: bahasa.codeswitch.rawak_tukar
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: bahasa.codeswitch.tidak_diketahui_pendengar
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: bahasa.anti_katalog.ringan_jarang
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: bahasa.anti_katalog.senarai_semak_baris
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: bahasa.anti_katalog.pekat_tanpa_semakan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: bahasa.anti_katalog.pekat_disemak
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: persekitaran.musim.januari_ne
+  status: LULUS
+  butiran: dijangka TIMUR_LAUT_MONSUN; hasil sebenar TIMUR_LAUT_MONSUN
+- id_uji: persekitaran.musim.april_inter
+  status: LULUS
+  butiran: dijangka INTERMONSOON_1; hasil sebenar INTERMONSOON_1
+- id_uji: persekitaran.musim.julai_sw
+  status: LULUS
+  butiran: dijangka BARAT_DAYA_MONSUN; hasil sebenar BARAT_DAYA_MONSUN
+- id_uji: persekitaran.musim.oktober_inter
+  status: LULUS
+  butiran: dijangka INTERMONSOON_2; hasil sebenar INTERMONSOON_2
+- id_uji: persekitaran.musim.disember_ne
+  status: LULUS
+  butiran: dijangka TIMUR_LAUT_MONSUN; hasil sebenar TIMUR_LAUT_MONSUN
+- id_uji: persekitaran.kebolehlaksanaan.dekat_diam
+  status: LULUS
+  butiran: dijangka True; hasil sebenar True
+- id_uji: persekitaran.kebolehlaksanaan.bisikan_hujan_dinding
+  status: LULUS
+  butiran: dijangka False; hasil sebenar False
+- id_uji: persekitaran.kebolehlaksanaan.dibangkitkan_suara_pintu
+  status: LULUS
+  butiran: dijangka True; hasil sebenar True
+- id_uji: persekitaran.kesinambungan.hujan_basah_permukaan
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: persekitaran.kesinambungan.hujan_percubaan_teleport
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: persekitaran.kesinambungan.terlindung_percubaan
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: persekitaran.vokal.sumber_garis_dasar
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: persekitaran.vokal.jantina_padang_andaian
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: persekitaran.vokal.tidak_diketahui_neutral
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: dewasa.keintiman_vokal.diucapkan_ya_boleh_didengar
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: dewasa.keintiman_vokal.vokal_respons_tiada_persetujuan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: dewasa.keintiman_vokal.diam_tidak_persetujuan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: dewasa.keintiman_vokal.bertopeng_henti
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: dewasa.keintiman_peralatan.didaftarkan_selamat
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: dewasa.keintiman_peralatan.tidak_berdaftar
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: dewasa.keintiman_peralatan.tiada_persetujuan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: dewasa.keintiman_peralatan.tidak_selamat_keadaan_semasa
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: dewasa.keintiman_peralatan.tidak_bersih
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: dewasa.keintiman_peralatan.teleported
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.makna tersirat.diperoleh_kekurangan
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: teknik penulisan.makna tersirat.stok_gerak_isyarat_tiada_kekurangan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.makna tersirat.tersembunyi_tanpa_isyarat
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.kiasan.koherent_sudut_pandangan_imejan
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: teknik penulisan.kiasan.campuran_metafora
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.kiasan.sindiran_tersirat_kabur_persetujuan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.pemerian dan penceritaan.nilai_perubahan_perikan
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: teknik penulisan.pemerian dan penceritaan.masa_peralihan_ringkas_ceritakan
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: teknik penulisan.pemerian dan penceritaan.tetap_perikan_peraturan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.pengolahan.sebab_bangkit
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: teknik penulisan.pengolahan.tidak_dicapped_paksi
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.pengolahan.brek_pasukan_henti
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: teknik penulisan.pengolahan.brek_but_bangkit
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: teknik penulisan.pengolahan.melompat_tanpa_kerana
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: penyusun.urutan.diperintahkan
+  status: LULUS
+  butiran: dijangka ['A', 'B', 'C']; hasil sebenar ['A', 'B', 'C']
+- id_uji: penyusun.urutan.perlu_isih
+  status: LULUS
+  butiran: dijangka ['A', 'B', 'C']; hasil sebenar ['A', 'B', 'C']
+- id_uji: penyusun.kelayakan.dikunci_bersih
+  status: LULUS
+  butiran: dijangka LULUS; hasil sebenar LULUS
+- id_uji: penyusun.kelayakan.draf_dikecualikan
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: penyusun.kelayakan.belum_diputuskan_disekat
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: penyusun.kelayakan.pendua_disekat
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: penyusun.kelayakan.jenis_salah
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: penyusun.kelayakan.tidak_sah_kunci
+  status: LULUS
+  butiran: dijangka GAGAL; hasil sebenar GAGAL
+- id_uji: belum_diputuskan.tiada_kosong_pemegang_tempat
+  status: LULUS
+  butiran: Semua pemegang tempat adalah negeri yang tidak dapat diselesaikan.
+- id_uji: belum_diputuskan.padanan_arahan
+  status: LULUS
+  butiran: 5 pengikatan medan yang tidak dapat diselesaikan; 5 bidang tidak dapat
+    diselesaikan secara langsung, liputan lengkap

@@ -1,0 +1,26 @@
+id_dokumen: WATAK-027
+id_watak: WATAK-027
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Marcus Lim
+  kelahiran_tarikh: '1974-02-27'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - Antator UK → anjing lap Natalie
+  panggilan:
+    naratif: Marcus
+    umum: Marcus
+    oleh_protagonis: Marcus
+    kepada_protagonis: Nazri
+    intim: '—'
+    larangan: [Lim]
+  nota: gf Claris; dadah + imej
+  peranan_seks: tiada
+  status_hubungan: Kekasih Claris (peringkat awal)
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

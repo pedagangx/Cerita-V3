@@ -1,0 +1,23 @@
+id_dokumen: PROFIL-PENERBITAN
+versi: 1.3.0
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: PENGGUNA
+sasaran_pasaran: DITANGGUHKAN — draf sahaja; tiada pasaran sasaran ditetapkan setakat
+  ini
+sasaran_pembaca_umur_julat: DEWASA_SAHAJA
+pengedaran_saluran: DITANGGUHKAN — draf sahaja; tiada platform edaran ditetapkan
+  setakat ini
+penerbitan_bidang_kuasa: []
+kandungan_penarafan_sasaran: Dewasa (18+)
+platform_atau_penerbit_peraturan_sebagai_bagi: null
+profil_penyuntingan_untuk_penerbitan: {}
+status_perundangan_semakan: WAJIB_TIDAK_PERUNDANGAN_NASIHAT_SEMAKAN_JIKA
+peraturan:
+- "Had bagi draf kreatif dan had bagi penerbitan hendaklah ditetapkan secara berasingan."
+- "Sahkan peraturan bidang kuasa dan wadah penerbitan serta catat tarikh semakan."
+- "Profil eksport yang lebih ketat tidak boleh mengubah prosa induk dalam kanon secara senyap."
+nama_pen: NNx
+nota_peringkat: 'Peringkat kerja: DRAF. Keputusan pasaran/saluran ditangguhkan sehingga
+  draf siap.'
+tarikh_kelulusan: '2026-10-02'
+diluluskan_oleh: "pengarang (N N) — kelulusan sembang 3 Okt 2026"

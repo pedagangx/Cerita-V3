@@ -1,0 +1,56 @@
+id_profil: DIALEK-SABAH
+versi: 1.3.0
+bidang_kuasa: Sabah
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Sabah Melayu"
+- "Repertoir berbilang bahasa komuniti"
+kelompok_daerah:
+- "Bandar Kota Kinabalu"
+- "barat pantai"
+- "timur pantai"
+- dalaman
+- "pulau/pantai komuniti"
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - "saya/sia (speaker-bergantung)"
+  - kau
+  - dorang
+  - "Kita (maksudnya perlu diprofilkan)"
+  kosa_kata:
+  - nda
+  - sudah
+  - kasi
+  - bikin
+  partikel:
+  - bah
+  - kan
+  irama:
+  - "predikat dan zarah corak daripada Sabah Melayu"
+  - "Pengubahan kod mengikut himpunan komuniti"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya lebih awal? Mereka sudah sampai tadi.
+  ringan: Kenapa kau nda bagitau awal bah? Dorang sudah sampai tadi.
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Gunakan “bah” mengikut fungsi ujaran. Satu “bah” pada setiap baris pun sering berlebihan."
+- "Sabah mempunyai banyak bahasa. Pemilihan bahasa Kadazandusun, Bajau, Murut atau bahasa lain memerlukan bukti selain lokasi."
+- "Pastikan maksud kata ganti “kita” dalam komuniti dan situasi watak."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

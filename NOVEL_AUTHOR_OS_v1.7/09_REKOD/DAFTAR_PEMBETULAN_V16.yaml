@@ -1,0 +1,291 @@
+dakwaan_semua_masalah_AI_selesai: false
+dapatan:
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Semakan syarat tidak dikuatkuasakan pada laluan penjanaan
+  fail_utama: 11_ALAT/penyemak_syarat_pelaksanaan.py
+  id: F01
+  keutamaan_asal: P0
+  pembetulan: Syarat dijalankan sebelum bina/arah/import; sumber dan kawalan disemak semula.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F01_prosa_disabled_no_output
+  - test_F01_provider_gate
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Laluan tidak dikenali lulus dan pencetus boleh bercanggah
+  fail_utama: 00_KAWALAN/KELAS_LALUAN_V16.yaml
+  id: F02
+  keutamaan_asal: P1
+  pembetulan: Laluan berdaftar, kelas risiko dan pencetus mesti sepadan; enam laluan penjanaan disokong.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F02_trigger_mismatch
+  - test_F02_unknown_route
+  - test_F02_unknown_trigger
+- batas_atau_tindakan_pemasangan:
+  - Pengasingan akaun/proses dan perlindungan kod serta kunci awam diperlukan semasa pemasangan; belum dipasang pada komputer
+    pengguna.
+  dapatan_asal: Bukti kelulusan tidak membuktikan keputusan manusia
+  fail_utama: 11_ALAT/autoriti_kelulusan.py
+  id: F03
+  keutamaan_asal: P0
+  pembetulan: Kelulusan Ed25519 beridentiti, skop, projek, tempoh dan sekali guna; laporan dikira semula.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F03_expired_signature
+  - test_F03_fake_report_rejected
+  - test_F03_forged_signature
+  - test_F03_lock_valid_and_read
+  - test_F03_locked_content_tamper
+  - test_F03_replay
+  - test_F03_unsigned_legacy_lock
+  - test_F03_valid_signature
+  - test_F03_wrong_project
+  - test_F03_wrong_reviewer
+  - test_F03_wrong_scope
+- batas_atau_tindakan_pemasangan:
+  - Pengasingan akaun/proses dan perlindungan kod serta kunci awam diperlukan semasa pemasangan; belum dipasang pada komputer
+    pengguna.
+  dapatan_asal: Transaksi keadaan boleh mengubah enjin
+  fail_utama: 00_KAWALAN/SASARAN_TRANSAKSI_V16.yaml
+  id: F04
+  keutamaan_asal: P0
+  pembetulan: Senarai sasaran/medan keadaan; kod, enjin, kawalan dan kanun mentah tidak dibenarkan dalam transaksi.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F04_allowlist_field_rejected
+  - test_F04_engine_write_rejected
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Import draf menerima destinasi zon terkunci
+  fail_utama: 11_ALAT/kontrak_v16.py
+  id: F05
+  keutamaan_asal: P1
+  pembetulan: Import hanya ke zon draf langsung dan tiada tulis ganti.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F05_locked_import_destination
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Sempadan arkib pengguna boleh dilangkaui
+  fail_utama: 11_ALAT/pencari_artifak.py
+  id: F06
+  keutamaan_asal: P1
+  pembetulan: Normalisasi laluan dan zon dibenarkan; permintaan tidak boleh membuka arkib/zon lain.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F06_traversal
+  - test_F06_zone_override
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Bacaan direktori memintas pengesahan kunci
+  fail_utama: 11_ALAT/pembina_pakej_konteks.py
+  id: F07
+  keutamaan_asal: P1
+  pembetulan: Tiada muatan direktori pukal; artifak dibaca melalui ID, versi dan kunci sah.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F07_artifact_direct_path
+  - test_F07_no_bulk_character_read
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Hash pakej dan kesegaran sumber tidak disahkan semula
+  fail_utama: 11_ALAT/kontrak_v16.py
+  id: F08
+  keutamaan_asal: P1
+  pembetulan: Hash pakej, sumber, kawalan dan permintaan; bina semula pakej untuk mengesan hash palsu.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F08_packet_changed
+  - test_F08_packet_rehashed
+  - test_F08_stale_control
+  - test_F08_stale_source
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Keutamaan sumber wajib boleh diturunkan oleh peminta
+  fail_utama: 11_ALAT/pembina_pakej_konteks.py
+  id: F09
+  keutamaan_asal: P1
+  pembetulan: Sumber wajib dan pemilih teras dilindungi daripada penurunan atau penggantian.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F09_mandatory_priority
+  - test_F09_mandatory_selector
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Bajet konteks tidak meliputi arahan penuh
+  fail_utama: 11_ALAT/penyusun_arahan.py
+  id: F10
+  keutamaan_asal: P1
+  pembetulan: Bajet arahan akhir termasuk tugas, sumber, templat dan simpanan respons.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F10_final_budget_measured
+  - test_F10_task_budget
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Skema respons terlalu longgar
+  fail_utama: 11_ALAT/penghurai_dan_pembaik_respons.py
+  id: F11
+  keutamaan_asal: P1
+  pembetulan: Penghuraian ketat, jenis data, identiti, urutan, medan dan penanda respons.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F11_incomplete_stream
+  - test_F11_prompt_no_yaml_alias
+  - test_F11_provider_null
+  - test_F11_reference_list_item
+  - test_F11_response_root_list
+  - test_F11_type_id_adegan
+  - test_F11_type_id_bab
+  - test_F11_type_indeks_segmen
+  - test_F11_type_segmen_prosa
+  - test_F11_type_segmen_terakhir
+  - test_F11_type_senarai_id_detik
+  - test_F11_type_urutan_adegan
+  - test_F11_type_urutan_bab
+  - test_F11_yaml_alias
+  - test_F11_yaml_duplicate
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Jenis hasil diminta tidak sepadan dengan kontrak respons
+  fail_utama: 00_KAWALAN/KONTRAK_KELUARAN_V16.yaml
+  id: F12
+  keutamaan_asal: P1
+  pembetulan: Lima kontrak bertip bagi lima jenis keluaran; peranan artifak sumber diperiksa.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F12_all_five_output_types
+  - test_F12_wrong_response_type
+  - test_F12_wrong_source_role_kind
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Keputusan belum selesai boleh hilang ketika penormalan
+  fail_utama: 11_ALAT/penguncian_v16.py
+  id: F13
+  keutamaan_asal: P1
+  pembetulan: Keputusan belum selesai dan ketidakpastian dikekalkan; tidak boleh dikunci jika belum selesai.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F13_unresolved_preserved
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Transaksi berbilang fail tidak tahan proses terhenti
+  fail_utama: 11_ALAT/storan_berjurnal.py
+  id: F14
+  keutamaan_asal: P0
+  pembetulan: Kunci proses, jurnal tulis dahulu, rollback/rollforward, semakan asas dan penggunaan sekali.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F14_concurrent_commit_one_wins
+  - test_F14_crash_boundary_1
+  - test_F14_crash_boundary_2
+  - test_F14_crash_boundary_3
+  - test_F14_crash_boundary_4
+  - test_F14_crash_boundary_5
+  - test_F14_crash_boundary_6
+  - test_F14_crash_boundary_7
+  - test_F14_crash_boundary_8
+  - test_F14_event_time_bound_to_approval
+  - test_F14_stale_transaction
+  - test_F14_transaction_success_replay
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Titik semak boleh ditulis ganti dengan pelaksanaan lain
+  fail_utama: 11_ALAT/adapter_v16.py
+  id: F15
+  keutamaan_asal: P1
+  pembetulan: Identiti pakej/tugas/cabang/hash tidak boleh digunakan semula; peralihan dan semakan monotonik.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F15_adapter_positive_and_duplicate
+  - test_F15_checkpoint_backwards
+  - test_F15_checkpoint_rebind
+  - test_F15_checkpoint_stale_revision
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Penyatuan segmen tidak mengesahkan asal usul bersama
+  fail_utama: 11_ALAT/penyusun_segmen.py
+  id: F16
+  keutamaan_asal: P1
+  pembetulan: Semak provenance, indeks, detik, penamat, sumber dan rantai kapsul; gabungan penuh diperiksa.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F16_missing_previous
+  - test_F16_reject_id_bab
+  - test_F16_reject_id_kontrak_adegan_sumber
+  - test_F16_reject_segmen_terakhir
+  - test_F16_reject_senarai_id_detik
+  - test_F16_valid_assembly
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Penterjemah rangka kehilangan masa dan penanda adegan
+  fail_utama: 11_ALAT/penterjemah_rangka.py
+  id: F17
+  keutamaan_asal: P1
+  pembetulan: Masa adegan sebenar, umur relatif, POV dan identiti dipelihara; medan rangka tidak dikenali ditolak.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - test_F17_ages_birthday_and_flashback
+  - test_F17_preserve_pov_time_scene
+  - test_F17_unknown_outline_field
+- batas_atau_tindakan_pemasangan:
+  - Bukan pengesahan DBP penuh; semakan manusia/dialek belum dilaksanakan.
+  dapatan_asal: LULUS bahasa bukan pengesahan Bahasa Melayu baku
+  fail_utama: 11_ALAT/penyemak_bahasa_melayu.py
+  id: F18
+  keutamaan_asal: P1
+  pembetulan: Saringan pola baku bersumber; dialog dilindungi; semakan manusia kekal wajib.
+  status: PEMBETULAN_SARINGAN_TERHAD
+  ujian:
+  - test_F18_dialogue_preserved
+  - test_F18_language_heuristics
+- batas_atau_tindakan_pemasangan:
+  - Keadaan asas dan kunci sebenar sengaja belum diaktifkan.
+  dapatan_asal: Memori naratif masih banyak berupa skema kosong
+  fail_utama: 11_ALAT/memori_naratif.py
+  id: F19
+  keutamaan_asal: P1
+  pembetulan: SEDIA_DRAF sehingga asas/masa/kunci disahkan; pengetahuan POV dan keadaan sejarah daripada peristiwa.
+  status: PENGAKTIFAN_DIHALANG_SEHINGGA_DISAHKAN
+  ujian:
+  - test_F19_historical_state
+  - test_F19_initial_not_production
+  - test_F19_initial_tamper
+  - test_F19_invalid_knowledge
+  - test_F19_knowledge_pov_time
+  - test_F19_signed_initialisation
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Catatan aktif tidak seragam dengan keputusan terkini
+  fail_utama: 09_REKOD/MIGRASI_V16.yaml
+  id: F20
+  keutamaan_asal: P1
+  pembetulan: Dua nota tarikh bercanggah diselaraskan dengan kanon semasa; perubahan direkodkan.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - F20_nota_tarikh
+- batas_atau_tindakan_pemasangan:
+  - 60 peristiwa deterministik bukan 60 adegan LLM; rintis model perlu dijalankan sebelum dakwaan konsistensi novel panjang.
+  dapatan_asal: Liputan ujian belum mengukur kestabilan penulisan panjang
+  fail_utama: 10_UJIAN/PENILAIAN_MODEL_V16.md
+  id: F21
+  keutamaan_asal: P1
+  pembetulan: Regresi neutral, 60 peristiwa, gangguan proses dan rintis model yang boleh diikuti; tiada LLM langsung.
+  status: SEBAHAGIAN_MODEL_LANGSUNG_BELUM_DIUJI
+  ujian:
+  - test_F21_event_history_tamper
+  - test_F21_sixty_scenes_replay
+- batas_atau_tindakan_pemasangan: []
+  dapatan_asal: Pautan dan penanda keluaran tidak konsisten
+  fail_utama: 10_UJIAN/semak_keluaran_v16.py
+  id: F22
+  keutamaan_asal: P2
+  pembetulan: Versi aktif, pautan relatif, daftar fail, sintaks dan bukti keluaran diperiksa.
+  status: PEMBETULAN_KOD_DIUJI
+  ujian:
+  - F22_sintaks_python
+  - F22_pautan_tempatan
+  - F22_versi_aktif
+- batas_atau_tindakan_pemasangan:
+  - Gold set lima tajuk tidak mewakili semua rujukan; kandungan dan lesen sumber tidak disahkan semula.
+  dapatan_asal: Pemilihan rujukan belum mempunyai ukuran kerelevanan
+  fail_utama: 11_ALAT/katalog_rujukan.py
+  id: F23
+  keutamaan_asal: P2
+  pembetulan: Katalog petikan ber-ID/hash/provenans dan lima kueri gold set; muatan dipilih tepat.
+  status: KATALOG_DAN_PILOT_CARIAN_DIUJI
+  ujian:
+  - test_F23_catalog_exact_selection
+  - test_F23_catalog_pipeline
+  - test_F23_dialect_exact
+  - test_F23_unknown_id
+dapatan_asal: 23
+semua_dapatan_ditriag: true
+tarikh: '2026-12-06'
+versi: 1.6.0

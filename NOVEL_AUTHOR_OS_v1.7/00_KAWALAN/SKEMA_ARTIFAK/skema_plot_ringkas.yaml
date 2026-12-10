@@ -1,0 +1,16 @@
+id_skema: SKEMA-PLOT_RINGKAS-1
+versi: 1.3.0
+jenis_artifak: PLOT_RINGKAS
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+- ringkasan_cerita_satu_ayat
+- premis
+- pusat_soalan
+- pengakhiran_arah
+- sebab_teras
+- watak_arka
+- janji_peta
+syarat_tetap:
+- "Setiap langkah penyebab menyebabkan akibat dan kos."
+- "jawapan arah akhir soalan utama"
+- "Kanon yang tidak dapat diselesaikan tetap jelas"

@@ -1,0 +1,47 @@
+id_enjin: ENJIN-DEWASA-KELAYAKAN-PERSETUJUAN
+versi: 1.2.0
+tugas_kelas: dewasa
+tujuan: "Kuatkuasakan syarat kelayakan dewasa, keupayaan, persetujuan khusus, imbangan kuasa dan kategori terlarang."
+senarai_masukan:
+- 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+- 02_KANON/PANDUAN_WATAK.yaml
+- 02_KANON/PANDUAN_WATAK
+- 02_KANON/PETA_KUASA_SOSIAL.yaml
+- 05_KEADAAN/JAM_INDUK.yaml
+- 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
+- 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+- 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+syarat_wajib:
+- "semua rekaan"
+- "Umur setiap watak telah dikenal pasti dan sekurang-kurangnya 18 tahun."
+- "Keupayaan setiap watak untuk membuat keputusan telah dipastikan."
+- "Persetujuan aktif bagi kegiatan tertentu telah diberikan."
+- "Tiada unsur paksaan."
+- "Adegan tersebut berada di luar semua kategori yang dilarang."
+- "Adegan mematuhi semua had mutlak."
+proses:
+- "Hitung umur pada waktu adegan."
+- "Pastikan semua watak ialah rekaan."
+- "Pastikan setiap watak berupaya membuat keputusan."
+- "Semak bahawa setiap peserta memberikan persetujuan bagi kegiatan khusus tersebut."
+- "Semak unsur paksaan dan ketidakseimbangan kuasa."
+- "Semak kategori terlarang dan had mutlak."
+- "Rekodkan keputusan kelayakan."
+senarai_keluaran:
+- laporan_kelayakan
+- matriks_persetujuan
+- blok_atau_teruskan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+- 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+artifak_kontrak:
+- 00_KAWALAN/SKEMA_ARTIFAK/skema_rancangan_adegan_intim.yaml

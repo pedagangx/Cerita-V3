@@ -1,0 +1,31 @@
+id_dokumen: ART-RINTIS-MANUSKRIP-GABUNGAN
+tajuk: "Hujan pagi di Kedai Kopi — manuskrip gabungan (12 detik)"
+jenis_artifak: MANUSKRIP_DRAF
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: null
+dicipta_oleh: KECERDASAN_BUATAN_ATAU_PENGGUNA
+gambaran_masukan:
+  id_laluan: null
+  jam_induk: null
+  versi_sumber: []
+asal_usul:
+- "Dilabuhkan daripada PENGARANG_SISTEM_RINTIS/09_MANUSKRIP/MANUSKRIP_RINTIS_GABUNGAN.md"
+- "12 rentak; setiap 500-800 patah perkataan; semakan mutu LULUS Melayu"
+kandungan:
+  prosa_laluan_fail: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/prosa/MANUSKRIP_RINTIS_GABUNGAN.md
+  detik: 12
+  adegan: 3
+  perkataan: kira-kira 6300
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null
+medan_arahan_kerja: null
+kandungan_sha256: 49c6505c43206fded452a6dda625feb1571996c73478fcd0619e2f5d0f3801e2

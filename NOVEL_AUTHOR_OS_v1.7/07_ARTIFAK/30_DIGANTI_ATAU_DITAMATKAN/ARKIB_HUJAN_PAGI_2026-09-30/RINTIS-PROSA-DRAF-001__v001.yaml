@@ -1,0 +1,62 @@
+id_dokumen: RINTIS-PROSA-DRAF-001
+tajuk: "Rintis 800 Perkataan"
+jenis_artifak: DRAF_PROSA
+versi_skema: 1.4.0
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: '2026-09-19T17:59:49.508896+00:00'
+dicipta_oleh: PENYUSUN_SEGMEN
+gambaran_masukan:
+  id_laluan: LALUAN-CANTUM-SEGMEN
+  jam_induk: null
+  versi_sumber:
+  - laluan_fail: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/RINTIS-SC01-SEG01__v001.yaml
+    id_dokumen: RINTIS-SC01-SEG01
+    sha256: 0202d9d0367e8776798b7612921aa6f96fe9e657dd9404cc9e289637bcd54a24
+asal_usul:
+- sumber_rujukan_segmen: RINTIS-SC01-SEG01
+kandungan:
+  id_bab: CH01
+  urutan_bab: 1
+  id_adegan: SC01
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: RINTIS-ADEGAN-KONTRAK-001
+  prosa: 'Hujan menggaris kaca kedai kopi yang hampir gelap. Maya menekan resit lama itu dengan tapak tangannya, seolah-olah
+    kertas nipis tersebut mungkin terlepas jika dia mengendurkan jari.
+
+
+    Idris tiba tanpa payung. Dia menarik kerusi di hadapannya, memandang cawan yang sudah sejuk, kemudian memandang tangan
+    Maya.
+
+
+    “Awak tunggu lama?”
+
+
+    “Cukup lama untuk fikir semula.”
+
+
+    Idris tidak bertanya tentang apa. Pandangannya kembali kepada bucu resit yang terjulur. “Tulisan di belakang itu bukan
+    tulisan awak.”
+
+
+    Maya belum sempat mengeluarkan soalannya. Jarinya berhenti menekan kertas, tetapi Idris sudah melihat jawapan pada wajahnya.'
+  laporan_olah:
+    bilangan_segmen: 1
+    senarai_id_segmen:
+    - RINTIS-SC01-SEG01
+    wajib_peralihan_semakan: true
+    wajib_melayu_jaminan_mutu: true
+ketidakpastian: []
+belum_diputuskan_keputusan:
+- PERALIHAN_KESEPADUAN_SEMAKAN
+- MELAYU_JAMINAN_MUTU_TIDAK_JALANKAN
+cadangan_perubahan:
+- sasaran: hubungan.C01_ke_C02.pengetahuan
+  perubahan: Idris mengetahui tujuan pertemuan
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null

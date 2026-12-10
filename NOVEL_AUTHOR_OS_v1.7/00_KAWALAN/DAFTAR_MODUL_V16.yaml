@@ -1,0 +1,111 @@
+pengguna_fail:
+  00_KAWALAN/DAFTAR_MODUL_V16.yaml:
+  - 11_ALAT/bina_semula_daftar.py
+  00_KAWALAN/KATALOG_RUJUKAN_V16.yaml:
+  - 11_ALAT/katalog_rujukan.py
+  00_KAWALAN/KELAS_LALUAN_V16.yaml:
+  - 11_ALAT/penyemak_syarat_pelaksanaan.py
+  00_KAWALAN/KONTRAK_KELUARAN_V16.yaml:
+  - 11_ALAT/kontrak_v16.py
+  - 11_ALAT/penyusun_arahan.py
+  00_KAWALAN/KUNCI_KELULUSAN.yaml:
+  - 11_ALAT/autoriti_kelulusan.py
+  00_KAWALAN/PROFIL_BACAAN_TUGAS_V16.yaml:
+  - 11_ALAT/pembina_pakej_konteks.py
+  00_KAWALAN/SASARAN_TRANSAKSI_V16.yaml:
+  - 11_ALAT/transaksi_v16.py
+  - 11_ALAT/keadaan_asas.py
+  00_KAWALAN/SKEMA_ARTIFAK/skema_cadangan.yaml:
+  - 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+  04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml:
+  - 00_KAWALAN/PROFIL_BACAAN_TUGAS_V16.yaml
+  05_KEADAAN/ASAS_KEADAAN.yaml:
+  - 11_ALAT/keadaan_asas.py
+  - 11_ALAT/memori_naratif.py
+  05_KEADAAN/DAFTAR_PERISTIWA_DICADANGKAN.yaml:
+  - 11_ALAT/transaksi_v16.py
+  - 11_ALAT/pelaksanaan_v16.py
+  05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml:
+  - 11_ALAT/memori_naratif.py
+  06_BAHAN_RUJUKAN/BAHASA/PERATURAN_BAKU_V16.yaml:
+  - 11_ALAT/penyemak_bahasa_melayu.py
+  09_REKOD/BENCHMARK_KONTEKS_V16.json:
+  - NOTA_KELUARAN_v1.6.md
+  09_REKOD/DAFTAR_PEMBETULAN_V16.yaml:
+  - MULA_DI_SINI_v1.6.md
+  09_REKOD/LAPORAN_KELUARAN_V16.json:
+  - 10_UJIAN/jalankan_ujian.py
+  - NOTA_KELUARAN_v1.6.md
+  09_REKOD/LAPORAN_REGRESI_V16.json:
+  - 10_UJIAN/jalankan_ujian.py
+  - NOTA_KELUARAN_v1.6.md
+  09_REKOD/LAPORAN_STRUKTUR_WARISAN.yaml:
+  - 10_UJIAN/jalankan_ujian.py
+  - NOTA_KELUARAN_v1.6.md
+  09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml:
+  - 11_ALAT/autoriti_kelulusan.py
+  09_REKOD/MIGRASI_V16.yaml:
+  - PANDUAN_PENGGUNAAN_v1.6.md
+  10_UJIAN/GOLD_SET_RUJUKAN_V16.yaml:
+  - 10_UJIAN/semak_keluaran_v16.py
+  10_UJIAN/PENILAIAN_MODEL_V16.md:
+  - NOTA_KELUARAN_v1.6.md
+  10_UJIAN/semak_keluaran_v16.py:
+  - 10_UJIAN/jalankan_ujian.py
+  10_UJIAN/uji_regresi_v16.py:
+  - 10_UJIAN/jalankan_ujian.py
+  10_UJIAN/uji_struktur_warisan.py:
+  - 10_UJIAN/jalankan_ujian.py
+  11_ALAT/adapter_v16.py:
+  - 11_ALAT/penyesuai_luaran_manual.py
+  11_ALAT/alat_pengarang.py:
+  - PANDUAN_PENGGUNAAN_v1.6.md
+  11_ALAT/autoriti_kelulusan.py:
+  - 11_ALAT/penguncian_v16.py
+  - 11_ALAT/transaksi_v16.py
+  11_ALAT/katalog_rujukan.py:
+  - 11_ALAT/pelaksanaan_v16.py
+  - 11_ALAT/pembina_pakej_konteks.py
+  11_ALAT/keadaan_asas.py:
+  - 11_ALAT/pelaksanaan_v16.py
+  11_ALAT/kontrak_v16.py:
+  - 11_ALAT/penghurai_dan_pembaik_respons.py
+  - 11_ALAT/pembina_pakej_konteks.py
+  11_ALAT/memori_naratif.py:
+  - 11_ALAT/pembina_pakej_konteks.py
+  - 11_ALAT/transaksi_v16.py
+  11_ALAT/pelaksanaan_v16.py:
+  - sistem_pengarang.py
+  11_ALAT/penguncian_v16.py:
+  - 11_ALAT/luluskan_artifak.py
+  11_ALAT/storan_berjurnal.py:
+  - 11_ALAT/asas_pelaksanaan.py
+  - 11_ALAT/transaksi_v16.py
+  11_ALAT/transaksi_v16.py:
+  - 11_ALAT/pengurus_urus_niaga_perubahan.py
+  ARAHAN_AI_v1.6.md:
+  - MULA_DI_SINI_v1.6.md
+  MANIFEST_SHA256.json:
+  - MULA_DI_SINI_v1.6.md
+  MULA_DI_SINI_v1.6.md:
+  - BACA_DAHULU.md
+  - STATUS_PELAKSANAAN.md
+  NOTA_KELUARAN_v1.6.md:
+  - MULA_DI_SINI_v1.6.md
+  PANDUAN_PENGGUNAAN_v1.6.md:
+  - MULA_DI_SINI_v1.6.md
+  00_KAWALAN/KATALOG_PETIKAN_ADEGAN.yaml:
+  - 11_ALAT/pembina_pakej_konteks.py
+  03_GAYA/FOKUS_DAN_KESINAMBUNGAN.md:
+  - 00_KAWALAN/PROFIL_BACAAN_TUGAS_V16.yaml
+  11_ALAT/memori_adegan.py:
+  - 11_ALAT/memori_naratif.py
+  11_ALAT/kraf_rc2.py:
+  - 11_ALAT/penyusun_arahan.py
+  05_KEADAAN/MEMORI_EPISOD.yaml:
+  - 11_ALAT/memori_naratif.py
+  MULA_RC2.md:
+  - BACA_DAHULU.md
+  12_RINTIS/PROJEK_RINTIS_MINIMUM/rancangan_dua_fokus_rc2.yaml:
+  - MULA_RC2.md
+versi: 1.6.0

@@ -1,0 +1,23 @@
+id_pengesah: VAL-STRUKTUR-PENGHALAAN
+versi: 1.2.0
+tujuan: "Sahkan direktori, sintaks YAML, laluan, pencetus, daftar fail dan kewujudan sasaran setiap rujukan."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Semua direktori wajib wujud."
+- "Semua fail YAML dapat dibaca."
+- "Setiap pencetus dipadankan dengan satu laluan."
+- "Semua fail yang dirujuk oleh laluan wujud."
+- "Pencetus yang tidak dikenali tidak mengubah data."
+- "Simpanan khas hanya boleh diakses melalui laluan pembukaan arkib."
+kegagalan_kod:
+- TIADA_LALUAN_FAIL
+- YAML_PENGURAIAN_RALAT
+- ROSAK_LALUAN
+- PENDUA_PENCETUS
+- LUAR_TALIAN_SIMPANAN_BOCOR
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

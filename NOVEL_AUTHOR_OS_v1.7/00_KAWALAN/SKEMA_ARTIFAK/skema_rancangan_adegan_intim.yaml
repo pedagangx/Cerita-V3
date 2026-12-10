@@ -1,0 +1,21 @@
+id_skema: SKEMA-RANCANGAN_ADEGAN_INTIM-1
+versi: 1.3.0
+jenis_artifak: RANCANGAN_ADEGAN_INTIM
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+- id_adegan
+- laporan_kelayakan
+- persetujuan_gambaran_semasa
+- keadaan_dorongan_brek
+- pengolahan_vektor
+- detik_lengkung
+- ruang_susunan_gerak
+- vokal_akustik_rancangan
+- peralatan_rancangan
+- kesan_susulan_rancangan
+- cadangan_perubahan
+syarat_tetap:
+- "semua peserta fiksyen adalah dewasa berumur sekurang-kurangnya 18 tahun"
+- "persetujuan adalah spesifik dan boleh dibatalkan"
+- "hentikan ketidakpastian atau penarikan diri atau de-eskalasi"
+- "peralatan didaftar dengan kebenaran dan persetujuan yang selamat"

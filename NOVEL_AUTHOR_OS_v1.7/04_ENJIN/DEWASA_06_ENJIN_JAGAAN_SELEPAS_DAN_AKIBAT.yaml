@@ -1,0 +1,35 @@
+id_enjin: ENJIN-DEWASA-JAGAAN-SELEPAS
+versi: 1.2.0
+tugas_kelas: dewasa
+tujuan: "Rancang jagaan segera dan susulan, kesan emosi yang berlarutan serta akibat kepada cerita."
+senarai_masukan:
+- 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+- 05_KEADAAN/KEADAAN_WATAK.yaml
+- 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+- 05_KEADAAN/KEADAAN_BUSANA_DAN_TUBUH.yaml
+- 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/JAGAAN_SELEPAS_DAN_KESAN_EMOSI.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+syarat_wajib: []
+proses:
+- "Kenal pasti keperluan yang dinyatakan dan yang disimpulkan sambil memelihara pilihan watak."
+- "Rancang jagaan segera."
+- "Jadualkan tindakan susulan."
+- "Jejaki kesan pada hubungan dan tubuh."
+- "Rekodkan risiko yang belum diselesaikan."
+- "Cadangkan perubahan yang berkekalan."
+senarai_keluaran:
+- jagaan_selepas_rancangan
+- segera_perubahan_keadaan
+- ditangguhkan_peristiwa_calon
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+- 08_PENGESAH/09_ALASAN_TAHAP_KETERPERINCIAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

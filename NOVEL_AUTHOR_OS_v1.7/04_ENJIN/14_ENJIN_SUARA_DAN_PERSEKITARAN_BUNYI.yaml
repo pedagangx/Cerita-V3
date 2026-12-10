@@ -1,0 +1,42 @@
+id_enjin: ENJIN-VOKAL-PERSEKITARAN-BUNYI
+versi: 1.3.0
+tugas_kelas: deria
+tujuan: "Tentukan cara watak bersuara, kebolehdengaran dan bunyi persekitaran mengikut perubahan keadaan."
+senarai_masukan:
+- 02_KANON/PANDUAN_WATAK.yaml
+- 02_KANON/PANDUAN_WATAK
+- 02_KANON/PANDUAN_LOKASI.yaml
+- 05_KEADAAN/KEADAAN_WATAK.yaml
+- 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+- 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+- 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_SUARA_DAN_TUTURAN_WATAK.md
+- 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_PERSEKITARAN_BUNYI_DAN_AKUSTIK.md
+syarat_wajib:
+- "speaker/pendengar/lokasi diketahui"
+- "Ciri-ciri vokal asas yang tidak diketahui tidak dibezakan daripada identiti."
+- "kedudukan sumber dan pendengar adalah mungkin"
+proses:
+- "Baca sumber suara lazim watak dan elakkan stereotaip."
+- "Ambil kira kesihatan, emosi, keletihan dan kegiatan."
+- "Tentukan ciri akustik ruang dan bunyi latar."
+- "Jejaki bunyi mengikut jarak, arah, penghalang dan bahan permukaan."
+- "Anggarkan apa yang dapat didengar."
+- "Pilih perubahan bunyi yang penting kepada cerita."
+- "Catat kesan suara dan bunyi yang masih berlarutan."
+senarai_keluaran:
+- vokal_penghantaran_rancangan
+- persekitaran_bunyi_rancangan
+- kebolehlaksanaan_bendera
+- akustik_vokal_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+- 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+dasar_kegagalan: "GUNAKAN_NEUTRAL_TIDAK_BERTANDA_PENGHANTARAN_ATAU_HENTI; JANGAN_SEKALI_KALI_SIMPULKAN_DARI_JANTINA_ETNIK_ATAU_TUBUH"

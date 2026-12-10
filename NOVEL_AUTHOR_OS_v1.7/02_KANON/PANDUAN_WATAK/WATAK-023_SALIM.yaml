@@ -1,0 +1,26 @@
+id_dokumen: WATAK-023
+id_watak: WATAK-023
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Salim
+  kelahiran_tarikh: '1957-10-26'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - suami Naimah
+  panggilan:
+    naratif: Salim
+    umum: Salim
+    oleh_protagonis: Abang Salim
+    kepada_protagonis: Rie
+    intim: '—'
+    larangan: [Lim]
+  nota: kurang melayan / kaki judi
+  peranan_seks: tiada
+  status_hubungan: Berkahwin dengan Naimah
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

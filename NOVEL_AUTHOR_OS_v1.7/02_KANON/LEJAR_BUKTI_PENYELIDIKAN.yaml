@@ -1,0 +1,30 @@
+id_dokumen: KANON-PENYELIDIKAN-BUKTI
+versi: 1.3.0
+kuasa_rujukan: KANON
+entri: {}
+skema_entri:
+  id_bukti: null
+  id_tuntutan_atau_fakta: null
+  sumber_rujukan_tajuk: null
+  sumber_rujukan_url_atau_arkib: null
+  jenis_sumber_rujukan: null
+  penerbit_atau_pengarang: null
+  diterbitkan_pada: null
+  diakses_pada: null
+  terpakai_ke_tempat: null
+  sah_dari: null
+  sah_ke: null
+  keyakinan: null
+  petikan_atau_nota: null
+  had_lesen_atau_petikan: null
+  menggantikan: null
+kemutakhiran_kelas:
+  stabil: "Semak apabila kanon berubah."
+  berkala: "Semak pada peringkat penting projek."
+  mudah_berubah: "Sahkan semasa maklumat hendak digunakan."
+  tinggi_taruhan: "Sahkan melalui sumber berwibawa dan dapatkan semakan pihak yang berkelayakan apabila sesuai."
+peraturan:
+- "Tandakan setiap kesimpulan yang dibuat berdasarkan inferens."
+- "Catat tarikh sumber dan keadaan yang membolehkan maklumatnya digunakan secara berasingan."
+- "Rekodkan perubahan yang berpunca daripada bukti baharu. Fakta adegan terdahulu hanya boleh diubah melalui proses yang diluluskan."
+- "Gunakan bukti untuk dakwaan perubatan, undang-undang, kewangan dan keselamatan produk. Jangan mereka-reka dakwaan."

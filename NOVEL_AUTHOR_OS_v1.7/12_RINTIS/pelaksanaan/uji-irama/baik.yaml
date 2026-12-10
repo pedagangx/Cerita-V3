@@ -1,0 +1,21 @@
+id_dokumen: UJI-IRAMA-01
+tajuk: Ujian Irama
+jenis_artifak: SEGMEN_PROSA
+status: DRAF
+kandungan:
+  id_bab: CH01
+  urutan_bab: 1
+  id_adegan: SC01
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: X
+  indeks_segmen: 1
+  senarai_id_detik:
+  - B01
+  segmen_terakhir: true
+  segmen_prosa: 'Nek Odah bangkit lalu berbaring, kakinya terbuka perlahan sementara
+    kain sarung yang basah di hujung tersorong ke sisi — baju masih dipakai, belum
+    dibuka. Nazri naik di atasnya dan menatap wajah neneknya: mata tertutup, bibir
+    rapat menahan suara, dagu terangkat sedikit seperti orang menahan sesuatu di kerongkong.
+    Tangan tuanya mencari pinggang Nazri dan berhenti di sana, tidak mengarah, hanya
+    memastikan dia ada. Di luar, hujan mengetuk atap zink dengan irama yang tidak
+    tergesa, dan bau minyak kelapa masih melekat di udara bilik itu.'

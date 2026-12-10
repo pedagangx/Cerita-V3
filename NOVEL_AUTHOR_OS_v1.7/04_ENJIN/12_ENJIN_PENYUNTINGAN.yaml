@@ -1,0 +1,35 @@
+id_enjin: ENJIN-PENYUNTINGAN
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Sunting aspek yang diminta sambil memelihara makna yang dikunci dan teks milik pengguna."
+senarai_masukan:
+- 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+- 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+- 03_GAYA/PENCEGAHAN_KLISE_DAN_PENGULANGAN.yaml
+- 09_REKOD/LEJAR_PERUBAHAN.yaml
+- 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+rujukan: []
+syarat_wajib: []
+proses:
+- "Tentukan aspek suntingan."
+- "Bandingkan perubahan yang dicadangkan dengan sumber."
+- "Kekalkan kandungan yang tidak terjejas."
+- "Jalankan pengesah yang berkaitan."
+- "Hasilkan versi baharu pada laluan fail yang berbeza."
+senarai_keluaran:
+- disunting_draf
+- perubahan_ringkasan
+- laporan_regresi
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+- 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+- 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+artifak_kontrak:
+- 00_KAWALAN/SKEMA_ARTIFAK/skema_hasil_penyuntingan.yaml

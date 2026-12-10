@@ -1,0 +1,32 @@
+id_keadaan: KEADAAN-WATAK-SUARA
+sebagai_bagi: null
+senarai_watak: {}
+skema_suara:
+  bahasa_repertoir: {}
+  daerah: null
+  dialek_kepekatan_oleh_pendengar: {}
+  dielakkan_terma: []
+  id_watak: null
+  idiolek: {}
+  kata_nama_matriks_oleh_pendengar: {}
+  keintiman_laras: {}
+  kod_tukar_pencetus: []
+  laras_oleh_konteks: {}
+  lebih_disukai_pengisi: []
+  mobiliti_sejarah: []
+  pengguna_pembetulan: []
+  penjanaan: null
+  perasaan_pengubahsuai: {}
+  profil_dialek: null
+  ragam_bahasa_di_rumah: []
+  ragam_bahasa_semasa: []
+  terakhir_disahkan_peristiwa: null
+  terkini_bukaan: []
+  terkini_kod_suis: []
+  terkini_partikel: []
+syarat_tetap:
+- Negeri tempat tinggal sahaja tidak menentukan ragam bahasa di rumah.
+- Watak dari negeri yang sama boleh mempunyai idiolek yang berbeza.
+- Dialek dialog tidak mengubah laras baku pencerita.
+- Maksud persetujuan mesti sentiasa jelas.
+versi_skema: 1.3.0

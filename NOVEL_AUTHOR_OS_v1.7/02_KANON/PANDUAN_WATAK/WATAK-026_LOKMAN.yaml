@@ -1,0 +1,28 @@
+id_dokumen: WATAK-026
+id_watak: WATAK-026
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Lokman
+  kelahiran_tarikh: '1954-01-31'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - suami Rozita
+  - penjual ikan
+  panggilan:
+    naratif: Lokman
+    umum: Pak Man
+    oleh_protagonis: Pak Man
+    kepada_protagonis: Rie
+    intim: '—'
+  nota: suis rumah menyala dengan Nazri, mati dengan dia
+  peranan_seks: tiada
+  status_hubungan: Berkahwin dengan Rozita
+  rutin_mingguan: 'Isnin–Sabtu: tidur petang, keluar ke jeti selepas Maghrib (~andaikan jam 8 malam; bot naik ~1 pagi), balik ~3 pagi; AHAD malam TIDAK keluar membeli ikan baru — di rumah (DISEMBER-JENDELA-034/036); AHAD siang = cuti mingguan, gerai TUTUP — Lokman+Rozita ke rumah ibu Lokman (teman mentua, ambil anak-anak pulang) (KEPUTUSAN-048)'
+  proses_perkenalan: suami Rozita — dikenali melalui Rozita (jiran sebelah)
+  peleraian: BELUM DIISI
+  kenderaan: 'lori (kerja ikan, jeti Isnin-Sabtu malam); kereta keluarga PROTON ISWARA HIJAU (1996; KEPUTUSAN-056)'

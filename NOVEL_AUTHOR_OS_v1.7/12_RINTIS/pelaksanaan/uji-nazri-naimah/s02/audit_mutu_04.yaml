@@ -1,0 +1,59 @@
+id_audit: AUDIT-SEGMEN_PROSA-2026-11-28T16:46:03.327581+00:00
+versi_skema: 1.5.0
+id_proses: SEGMEN_PROSA
+keterangan: Segmen mempunyai pertalian yang jelas, mematuhi had dan disertai kapsul sambungan apabila diperlukan.
+subjek_laluan_fail: 12_RINTIS/pelaksanaan/uji-nazri-naimah/s02/segmen_04.yaml
+subjek_sha256: 29012a68fdea0e0a6d5a2206bb5356ad8bd0b9b329bfd2fc8f0c5bfaca4b186e
+masa_dicipta: '2026-11-28T16:46:03.327675+00:00'
+status: DISEKAT
+ringkasan:
+  lulus: 4
+  amaran: 0
+  gagal: 0
+  disekat: 1
+semakan:
+- id_semak: prosa_hadir
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: sebenar='Bunyi motorsikal itu masuk ke halaman, dan Naimah berdiri tegak dalam satu gerakan yang tidak melalui
+    fikirannya langsung. Dia tidak memikirkan tuala, tidak memikirkan pakaian, tidak memikirkan apa-apa selain pintu bilik
+    utama di hujung ruang tamu. Dia berlari telanjang melintasi lantai papan, dan papan itu berderak di bawah kakinya seperti
+    ia sengaja mahu memberitahu seluruh rumah apa yang baru berlaku di situ.\n\nNazri bergerak lebih perlahan tetapi lebih
+    tepat. Dia mengelap dirinya dengan kain yang tergantung di belakang pintu, memakai seluar dan kemejanya semula, dan berjalan
+    ke bilik belakang untuk mengangkat bayi yang masih menangis dari buaian. Dia duduk di ruang tamu dengan bayi itu di pangkuannya,
+    dan dia tidak perlu berpura-pura apa-apa kerana memang itu yang akan dia nampak — seorang adik ipar yang datang menghantar
+    kuih dan mengangkat anak saudaranya yang menangis.\n\nPintu hadapan terbuka, dan Salim masuk membawa bau minyak, peluh
+    dan asap rokok yang melekat pada bajunya.\n\n"Eh, Rie ada sini?" katanya, dan dia tidak berhenti berjalan.\n\n"Hantar
+    kuih. Nek suruh."\n\nSalim melangkah ke dapur, membuka peti sejuk sendiri, mengambil botol air dan minum terus dari mulut
+    botol. Dia tidak duduk. Dia tidak membuka kasut. Dia berdiri di situ seperti orang yang memang tidak berniat tinggal lama.\n\nPintu
+    bilik utama terbuka, dan Naimah keluar dengan baju kelawar kapas dan kain batik yang dililit kemas di pinggang, rambutnya
+    masih basah tetapi sudah disikat ke belakang. Dia berjalan dengan tenang, dan suaranya keluar dengan nada yang dia sendiri
+    tidak sangka dia boleh buat.\n\n"Eh, hang balik awal?"\n\n"Balik kejap ja. Nak keluar balik ni," kata Salim sambil meletakkan
+    botol di meja. Dia memandang Naimah sekali, kemudian memandang Nazri yang duduk dengan bayi di pangkuannya, dan Naimah
+    merasakan jantungnya berhenti sekejap.\n\nSalim hanya mengangguk dan berjalan ke pintu.\n\nNazri bangun dan menyalam tangan
+    Salim sebelum Salim sempat keluar, dan Salim menerima salam itu sambil tersenyum sedikit, dan kemudian dia sudah berada
+    di luar, dan bunyi motorsikal itu hidup semula dan bergerak menjauh ke lorong.\n\nNaimah menghulurkan tangan untuk mengambil
+    anaknya dari Nazri. Ketika tangannya sampai ke dada Nazri, tangan Nazri yang sebelah lagi turun ke dadanya dan meramasnya
+    sekali — kuat, cepat, sengaja, cukup lama untuk dia rasa.\n\n"Nak lagi," kata Nazri, senyap, hanya untuk telinga Naimah.\n\nNaimah
+    mencebik bibir dan tidak menjawab. Dia memeluk anaknya lebih rapat ke dadanya, dan dia berdiri di situ sementara Nazri
+    mengambil bekas kuih yang kosong dari meja makan dan berjalan ke pintu seperti orang yang baru sahaja selesai menghantar
+    kuih.'
+- id_semak: senarai_id_detik
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: sebenar=['SALIM-TIBA', 'SALAM-RAMAS']
+- id_semak: indeks_segmen
+  status: LULUS
+  jenis: MEDAN_GTE
+  butiran: sebenar=4
+- id_semak: irama_ayat_aliran
+  status: LULUS
+  jenis: IRAMA_AYAT
+  butiran: ayat=23 median=17 nisbah_pendek=4.3% larian_pendek=1 terpanjang=37
+- id_semak: naratif_aliran_semakan
+  status: DISEKAT
+  jenis: MANUAL_PERAKUAN
+  butiran: Ujian manual diperlukan
+bukti: {}
+perakuan: {}
+laporan_sha256: 945bd6bf37fc7e7ac582e1328019295bf2a60582a0e9fe6539594dc9d83fc5bd

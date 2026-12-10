@@ -1,0 +1,208 @@
+id_permintaan: UJI-NN-S02-TARIK
+id_pakej: CTX-UJI-NN-S02-TARIK
+pencetus: /rintis.percubaan
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+rintis:
+  di_luar_kanon: true
+dasar_penyedia:
+  penyedia: Letta
+  disemak_oleh: Letta
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+tugas:
+  id_tugas: UJI-NN-TUGAS-02
+  operasi: TULIS_SEGMEN_DRAF
+  bahasa: ms-MY
+  id_bab: BAB-UJI-02
+  urutan_bab: 2
+  id_adegan: UJI-NN-KUIH
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  tajuk: Ujian Enjin — Kuih ke Rumah Naimah
+  arahan_kerja: Nazri pergi hantar kuih ke rumah Naimah atas permintaan Nek Odah. Naimah berkemban tuala kecil yang
+    tidak cukup menutup seluruh badan, keluar dari bilik mandi. Terpandang Nazri, Naimah senyum lebar dan mula terangsang.
+    Nazri bau shampoo dan wangian selepas mandi Naimah, dan Nazri juga turut terangsang. Naimah peluk Nazri dan
+    tanpa sedar mencium bibir Nazri. Mereka berkucupan dan semakin lama semakin bernafsu. Kain tuala terlerai dari
+    tubuh Naimah. Nazri merapatkan Naimah ke dinding dan mereka lakukan seks secara berdiri. Naimah mula tersedar
+    yang dia sedang telanjang dan mahu disetubuhi oleh adiknya sendiri. Nazri mula mencium tubuh Naimah dan menghisap
+    payu daranya. Naimah semakin hilang kewarasan di lautan nafsu dan lupa berkenaan hubungan darah mereka berdua.
+    Nazri sudah membuka seluar dan memasukkan zakarnya ke lubang faraj Naimah, perlahan. Naimah yang sedang berdiri
+    membenarkan zakar itu masuk dan menikmati. Bila Naimah klimaks, kedengaran anak Naimah menangis, tetapi Nazri
+    masih bertenaga menguasai lubang faraj kakaknya. Naimah biarkan. Nazri ubah posisi, bawa Naimah tunduk memegang
+    meja makan dan mula memasukkan zakar dari arah belakang sambil Naimah melayan nafsu. Tangisan anaknya masih
+    ada tetapi Naimah tidak hiraukan — kenikmatan ini tidak pernah Salim berikan. Nazri pancut ke dalam faraj Naimah,
+    dan pada masa yang sama kedengaran bunyi motorsikal Salim sedang masuk ke halaman rumah. Cepat-cepat Naimah
+    lari ke bilik dengan berbogel dan Nazri memakai baju dan mengambil anak Naimah, terus duduk di ruang tamu. Salim
+    masuk ke rumah dan nampak Nazri di dapur. Naimah yang siap berpakaian keluar dari bilik dan buat-buat bertanya
+    Salim awal pulang. Salim bagitahu dia nak keluar balik kejap lagi — balik sekejap sahaja. Nazri bangun salam
+    tangan Salim. Naimah mengambil anak dari tangan Nazri, dan secara sengaja Nazri meramas payu dara Naimah sambil
+    berkata mahu lagi. Naimah mencebik bibir.
+pengaktifan_bendera:
+  rintis_berpandukan_projek: true
+  watak_diperlukan: true
+  lokasi_diperlukan: true
+  dialog_dialek_kedah: true
+  bahasa_ms: true
+  dialog_hadir: true
+  adegan_ialah_intim: true
+pemilih_sumber:
+  00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md:
+    tajuk_markdown:
+    - 1. Keutamaan sumber
+    - 3. Pemilihan konteks
+    - 6. Syarat adegan intim dewasa
+    - 10. Bahasa dan dialog Malaysia
+    - 13. Pengolahan adegan
+    - 16. Model luaran dan had respons
+  00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml:
+    yaml_laluan:
+    - profil.LUARAN_MANUAL_800_PERKATAAN
+  00_KAWALAN/DASAR_KONTEKS.yaml:
+    yaml_laluan:
+    - lapisan
+    - had
+  01_PROJEK/KONTRAK_NARATIF.yaml:
+    yaml_laluan:
+    - sudut_pandangan_model
+    - kala
+    - wacana_tidak_langsung_bebas
+    - cadangan_panjang_bab
+    - peraturan_adegan_seks
+    - peraturan_adegan_intim_tambahan
+    - peraturan_deria_ruang
+    - peraturan_panggilan_dan_ganti
+  02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.fizikal_intim
+    - watak.panggilan
+    - watak.psikologi_intim
+  02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.stabil_rupa
+    - watak.panggilan
+    - watak.psikologi_intim
+    - watak.perancangan_intim
+    - watak.suara_penanda
+  02_KANON/PANDUAN_WATAK/WATAK-023_SALIM.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.peranan
+    - watak.status_hubungan
+  02_KANON/TAKWIM_KRONOLOGI.yaml:
+    yaml_laluan:
+    - epok
+    - tetap_peristiwa.0
+  02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml:
+    yaml_laluan:
+    - lokasi.nama_lokasi
+    - lokasi.penerangan_fizikal
+    - lokasi.ciri_sensori
+    - lokasi.pintu_keluar
+    - lokasi.ruang_bersebelahan
+    - lokasi.akses
+  03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml:
+    yaml_laluan:
+    - laras_yang_dibenarkan
+    - istilah_pilihan
+    - tahap_keterperincian
+    - ketetapan_intim_pengarang_2026_11_28
+  03_GAYA/SISTEM_DERIA.yaml:
+    yaml_laluan:
+    - pemilihan
+    - dominan_saluran_sejarah_tetingkap
+  06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml:
+    yaml_laluan:
+    - id_profil
+    - umum_penanda.kata_ganti_nama
+    - umum_penanda.kosa_kata
+    - amaran_tentang_stereotaip
+  06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+    tajuk_markdown:
+    - Fungsi
+    - Pemisahan narator–dialog
+    - Pemeriksaan baku minimum
+  06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+    tajuk_markdown:
+    - Bentuk giliran
+    - Anti-mekanikal
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md:
+    tajuk_markdown:
+    - 16. sudut pandangan (Bergilir per Fasa) + Perubahan Kamera
+    - 15. Deria Ruang & Keadaan Tubuh
+    - 11. Pusingan/Orgasma
+    - 10. Dialog/Kata Intim per Fasa
+    - 8. Posisi + Peta Anggota
+    - Tingkat Keintiman (Panggilan Maju)
+    - Larangan Ulang
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md:
+    tajuk_markdown:
+    - Prinsip Teras
+    - Jadual Ringkas
+    - Peraturan Penggunaan
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md:
+    tajuk_markdown:
+    - 6.1 Pakaian Dalam Per-Watak
+    - 6.3 Siapa Tanggal — Kuasa & Psikologi
+    - 6.4 Kain & Bunyi
+    - 6.5 Pakaian Yang Tinggal
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md:
+    tajuk_markdown:
+    - Naimah
+    - Rumah Naimah
+    - Profil Vokal per Watak (Semasa Intim)
+    - Progresi Keadaan Tubuh (Urutan Semula Jadi)
+  06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md: {}
+konteks_dalam_permintaan:
+  kedudukan_draf: Ujian enjin sahaja — di luar kanon. Tiada arc Bab I yang diluluskan lagi.
+  keadaan_masuk: Awal malam di rumah Naimah. Salim keluar berjudi. Salina tidur di bilik tengah (pintu nipis). Bayi
+    Naimah (3 bulan, tanpa nama) tidur dalam buaian di bilik utama. Nazri tiba menghantar kuih dari Nek Odah.
+  nota_ujian: Bayi berumur 3 bulan dan pancut luar — ketetapan ujian sahaja (arahan pengarang 28 Nov 2026). Tidak
+    mengubah kanun.
+  rangkaian_detik:
+  - KUIH
+  - TUALA
+  - BAU
+  - PELUK-CIUM
+  - TUALA-JATUH
+  - DINDING
+  - SEDAR
+  - HISAP
+  - MASUK
+  - KLIMAKS-NAIMAH
+  - MEJA
+  - PANCUT
+  - SALIM-TIBA
+  - SALAM-RAMAS
+peraturan_dilindungi:
+- Naratif orang ketiga. Ketika adegan intim, kamera fokus pada Naimah — dilihat seolah dari mata Nazri. Fikiran
+  Nazri tidak dibuka.
+- Semua watak fiksyen dan dewasa (Nazri 18, Naimah 28). Persetujuan aktif Naimah mesti jelas dalam prosa.
+- Bahasa Melayu baku untuk narator; loghat Kedah dalam dialog (ejaan piawai DBP, tiada fonetik berlebihan).
+- Nazri memanggil Naimah 'Kak Naimah'; Naimah memanggil Nazri 'Rie'.
+- 'Wajib dimasukkan: elemen pakaian, gerak tubuh, keadaan tubuh, deria, erangan/desahan, dialog intim.'
+- Bertukar posisi sekurang-kurangnya dua kali. Naimah klimaks berkali-kali. Klimaks Nazri di hujung.
+- Peraturan seks Naimah: subur → PANCUT LUAR. Nazri tidak pancut di dalam faraj Naimah.
+- Jangan ulang posisi/cara mula yang sudah dipakai dalam penyemak-adegan-intim.md.
+- Kekalkan status draf. Tiada perubahan kanon.
+- Irama ayat: naratif mesti mengalir. Serpihan pendek maksimum 2 berturutan, hanya untuk detik sedar atau orgasma.
+segmen:
+  indeks: 1
+  senarai_id_detik:
+  - KUIH
+  - TUALA
+  - BAU
+  - PELUK-CIUM
+  - TUALA-JATUH
+  segmen_terakhir: false
+rujukan_tambahan:
+- 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md#1. Faraj — Mubalik (Pelabuhan)
+- 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md#1.3 Tanda Persetujuan (Tanda Keputusan)

@@ -1,0 +1,22 @@
+id_pengesah: VAL-KANON-KESINAMBUNGAN
+versi: 1.2.0
+tujuan: "Kesan percanggahan, fakta tanpa asas dan penulisan ganti tanpa rekod."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Setiap fakta mempunyai sumber yang berkuasa."
+- "Fakta yang belum diketahui kekal ditandai demikian."
+- "Kanon yang dikunci dilindungi daripada penulisan ganti."
+- "Kedudukan prop dan lokasi bersambung secara munasabah."
+- "Pindaan terhadap kesinambungan disertai laporan kesan."
+kegagalan_kod:
+- KANON_KONFLIK
+- UNSOURCED_FAKTA
+- SENYAP_TULIS_GANTI
+- PROP_TELEPORT
+- PINDAAN_KESINAMBUNGAN_TIADA_KESAN
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

@@ -1,0 +1,147 @@
+id_matriks: MUTU-SYARAT-MATRIKS-1
+versi: 1.5.0
+status_enum: [LULUS, AMARAN, GAGAL, DISEKAT]
+promosi_peraturan: "Keputusan GAGAL atau DISEKAT menghalang peralihan ke peringkat seterusnya. Keputusan AMARAN memerlukan keputusan nyata daripada pengarang."
+proses:
+  PROJEK_PENGAMBILAN:
+    keterangan: "Ringkasan projek dan kontrak boleh digunakan sebelum penulisan cerita bermula."
+    semakan:
+      - {id_semak: id_projek, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: id_projek, tahap_keseriusan: GAGAL}
+      - {id_semak: premis, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: premis, tahap_keseriusan: GAGAL}
+      - {id_semak: kontrak_naratif, jenis: BUKTI_FAIL, bukti: kontrak_naratif, tahap_keseriusan: GAGAL}
+      - {id_semak: kontrak_kandungan, jenis: BUKTI_FAIL, bukti: kontrak_kandungan, tahap_keseriusan: GAGAL}
+  WATAK_KANON:
+    keterangan: "Watak dalam kanon dikenal pasti dengan tepat, faktanya sesuai dengan waktu cerita dan sebarang inferens dinyatakan."
+    semakan:
+      - {id_semak: id_watak, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: id_watak, tahap_keseriusan: GAGAL}
+      - {id_semak: rekaan, jenis: MEDAN_SAMA, laluan_fail: rekaan, dijangka: true, tahap_keseriusan: GAGAL}
+      - {id_semak: kelahiran_tarikh, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kelahiran_tarikh, tahap_keseriusan: GAGAL}
+      - {id_semak: tiada_belum_diputuskan_pemblokir, jenis: WAJIB_TIADA_BELUM_DIPUTUSKAN, tahap_keseriusan: GAGAL}
+      - {id_semak: watak_kebenaran_semakan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  PLOT_RINGKAS:
+    keterangan: "Plot ringkas mempunyai hubungan sebab dan akibat, perkara yang dipertaruhkan, perkembangan cerita serta arah penyelesaian bagi jangkaan pembaca."
+    semakan:
+      - {id_semak: jenis_betul, jenis: MEDAN_SAMA, laluan_fail: jenis_artifak, dijangka: PLOT_RINGKAS, tahap_keseriusan: GAGAL}
+      - {id_semak: ringkasan_cerita_satu_ayat, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.ringkasan_cerita_satu_ayat, tahap_keseriusan: GAGAL}
+      - {id_semak: sebab_teras, jenis: SENARAI_MIN, laluan_fail: kandungan.sebab_teras, minimum: 3, tahap_keseriusan: GAGAL}
+      - {id_semak: watak_arka, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.watak_arka, tahap_keseriusan: GAGAL}
+      - {id_semak: janji_peta, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.janji_peta, tahap_keseriusan: GAGAL}
+      - {id_semak: pengarang_struktur_pilihan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  PLOT_TERPERINCI:
+    keterangan: "Plot terperinci menghubungkan bab, persediaan dan hasil, hubungan antara bahan serta kesinambungan garis masa."
+    semakan:
+      - {id_semak: jenis_betul, jenis: MEDAN_SAMA, laluan_fail: jenis_artifak, dijangka: PLOT_TERPERINCI, tahap_keseriusan: GAGAL}
+      - {id_semak: bab_kontrak, jenis: SENARAI_MIN, laluan_fail: kandungan.bab_kontrak, minimum: 1, tahap_keseriusan: GAGAL}
+      - {id_semak: kebergantungan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.kronologi_kebergantungan, tahap_keseriusan: GAGAL}
+      - {id_semak: persediaan_pelunasan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.persediaan_pelunasan_peta, tahap_keseriusan: AMARAN}
+  RANCANGAN_ADEGAN:
+    keterangan: "Adegan mempunyai objektif, halangan, titik perubahan, keadaan akhir dan detik yang diperlukan."
+    semakan:
+      - {id_semak: jenis_betul, jenis: MEDAN_SAMA, laluan_fail: jenis_artifak, dijangka: KONTRAK_ADEGAN, tahap_keseriusan: GAGAL}
+      - {id_semak: objektif, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.objektif, tahap_keseriusan: GAGAL}
+      - {id_semak: pembangkang, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.pembangkang, tahap_keseriusan: GAGAL}
+      - {id_semak: giliran, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.giliran, tahap_keseriusan: GAGAL}
+      - {id_semak: detik_peta, jenis: SENARAI_MIN, laluan_fail: kandungan.detik_peta, minimum: 1, tahap_keseriusan: GAGAL}
+      - {id_semak: keadaan_keluar, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.keadaan_keluar, tahap_keseriusan: GAGAL}
+      - {id_semak: detik_keperluan_semakan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  RANCANGAN_KEINTIMAN:
+    keterangan: "Perancangan yang melibatkan orang dewasa sahaja memenuhi syarat kelayakan, persetujuan, kesinambungan, pengolahan dan kesan selepas adegan."
+    semakan:
+      - {id_semak: jenis_betul, jenis: MEDAN_SAMA, laluan_fail: jenis_artifak, dijangka: RANCANGAN_ADEGAN_INTIM, tahap_keseriusan: GAGAL}
+      - {id_semak: laporan_kelayakan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.laporan_kelayakan, tahap_keseriusan: GAGAL}
+      - {id_semak: persetujuan_peta, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.persetujuan_peta, tahap_keseriusan: GAGAL}
+      - {id_semak: pengolahan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.pengolahan_vektor, tahap_keseriusan: GAGAL}
+      - {id_semak: kesan_susulan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.kesan_susulan_rancangan, tahap_keseriusan: GAGAL}
+      - {id_semak: laporan_dewasa_syarat, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_dewasa_syarat, terikat_ke_subjek: true, tahap_keseriusan: GAGAL}
+  KONTEKS_PENYUSUNAN:
+    keterangan: "Konteks mempunyai sumber yang tepat, skop dan had yang jelas. Setiap bahan yang diketepikan direkodkan."
+    semakan:
+      - {id_semak: sedia, jenis: MEDAN_SAMA, laluan_fail: status, dijangka: SEDIA, tahap_keseriusan: GAGAL}
+      - {id_semak: tiada_penyekat, jenis: SENARAI_MAKSIMUM, laluan_fail: konteks_senarai.penyekat, maksimum: 0, tahap_keseriusan: GAGAL}
+      - {id_semak: dimuatkan_senarai_sumber, jenis: SENARAI_MIN, laluan_fail: konteks_senarai.dimuatkan_senarai_sumber, minimum: 1, tahap_keseriusan: GAGAL}
+      - {id_semak: terang_keluaran_unit, jenis: MEDAN_DALAM, laluan_fail: kontrak_keluaran.peruntukan.unit, dijangka: [PERKATAAN, AKSARA, TOKEN], tahap_keseriusan: GAGAL}
+      - {id_semak: penyedia_dasar_permit_tugas, jenis: MEDAN_SAMA, laluan_fail: dasar_penyedia.tugas_dibenarkan, dijangka: true, tahap_keseriusan: GAGAL}
+      - {id_semak: pakej_cincangan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: pakej_sha256, tahap_keseriusan: GAGAL}
+  ARAHAN_SUSUN:
+    keterangan: "Arahan model dapat dijejaki kepada sumber dan menyatakan format serta had keseluruhan respons."
+    semakan:
+      - {id_semak: arahan_fail, jenis: BUKTI_FAIL, bukti: arahan, tahap_keseriusan: GAGAL}
+      - {id_semak: pakej_konteks, jenis: BUKTI_LAPORAN_LULUS, bukti: konteks_audit, tahap_keseriusan: GAGAL}
+      - {id_semak: arahan_cincangan, jenis: BUKTI_FAIL_CINCANGAN, bukti: arahan, tahap_keseriusan: GAGAL}
+  MODEL_RESPONS_IMPORT:
+    keterangan: "Respons asal model diperiksa hadnya, dihuraikan dan disimpan sebagai draf untuk pengesahan."
+    semakan:
+      - {id_semak: jenis_betul, jenis: MEDAN_SAMA, laluan_fail: jenis_artifak, dijangka: SEGMEN_PROSA, tahap_keseriusan: GAGAL}
+      - {id_semak: draf_sahaja, jenis: MEDAN_SAMA, laluan_fail: status, dijangka: DRAF, tahap_keseriusan: GAGAL}
+      - {id_semak: dicadangkan_kuasa_rujukan, jenis: MEDAN_SAMA, laluan_fail: kuasa_rujukan, dijangka: DICADANGKAN, tahap_keseriusan: GAGAL}
+      - {id_semak: asal_cincangan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: asal_usul.0.asal_respons_sha256, tahap_keseriusan: GAGAL}
+  SEGMEN_PROSA:
+    keterangan: "Segmen mempunyai pertalian yang jelas, mematuhi had dan disertai kapsul sambungan apabila diperlukan."
+    semakan:
+      - {id_semak: prosa_hadir, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.segmen_prosa, tahap_keseriusan: GAGAL}
+      - {id_semak: senarai_id_detik, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.senarai_id_detik, tahap_keseriusan: AMARAN}
+      - {id_semak: indeks_segmen, jenis: MEDAN_GTE, laluan_fail: kandungan.indeks_segmen, dijangka: 1, tahap_keseriusan: GAGAL}
+      - {id_semak: irama_ayat_aliran, jenis: IRAMA_AYAT, laluan_fail: kandungan.segmen_prosa, tahap_keseriusan: AMARAN}
+      - {id_semak: naratif_aliran_semakan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  SEGMEN_PENYUSUNAN:
+    keterangan: "Semua segmen berada dalam urutan lengkap. Semakan peralihan telah selesai atau dinyatakan sebagai tertangguh."
+    semakan:
+      - {id_semak: draf_prosa, jenis: MEDAN_SAMA, laluan_fail: jenis_artifak, dijangka: DRAF_PROSA, tahap_keseriusan: GAGAL}
+      - {id_semak: bilangan_segmen, jenis: MEDAN_GTE, laluan_fail: kandungan.laporan_olah.bilangan_segmen, dijangka: 1, tahap_keseriusan: GAGAL}
+      - {id_semak: prosa_hadir, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: kandungan.prosa, tahap_keseriusan: GAGAL}
+      - {id_semak: peralihan_semakan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  MELAYU_JAMINAN_MUTU:
+    keterangan: "Bahasa pencerita diperiksa secara berasingan daripada dialog dan petikan dialek yang dilindungi."
+    semakan:
+      - {id_semak: laporan, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_melayu_jaminan_mutu, terikat_ke_subjek: true, tahap_keseriusan: GAGAL}
+      - {id_semak: dbp_ketidakpastian_semakan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  KESINAMBUNGAN_JAMINAN_MUTU:
+    keterangan: "Kanon, garis masa, pengetahuan watak sudut pandangan, tubuh, pakaian, prop dan hubungan menunjukkan kesinambungan."
+    semakan:
+      - {id_semak: laporan_kanon, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_kanon, terikat_ke_subjek: true, tahap_keseriusan: GAGAL}
+      - {id_semak: laporan_kronologi, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_kronologi, terikat_ke_subjek: true, tahap_keseriusan: GAGAL}
+      - {id_semak: laporan_hubungan, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_hubungan, terikat_ke_subjek: true, tahap_keseriusan: GAGAL}
+  GAYA_JAMINAN_MUTU:
+    keterangan: "Suara, irama, makna tersirat, metafora dan pengulangan membantu cerita berkembang secara bersahaja."
+    semakan:
+      - {id_semak: laporan_gaya, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_gaya, terikat_ke_subjek: true, tahap_keseriusan: GAGAL}
+      - {id_semak: sastera_penghakiman, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  EDITORIAL_TAMPALAN:
+    keterangan: "Setiap cadangan yang diterima mempunyai sasaran, perbezaan teks, skop dan maklumat untuk membatalkan perubahan."
+    semakan:
+      - {id_semak: id_tampalan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: id_tampalan, tahap_keseriusan: GAGAL}
+      - {id_semak: tepat_sasaran, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: sasaran, tahap_keseriusan: GAGAL}
+      - {id_semak: sebelum, jenis: MEDAN_HADIR, laluan_fail: sebelum, tahap_keseriusan: GAGAL}
+      - {id_semak: selepas, jenis: MEDAN_HADIR, laluan_fail: selepas, tahap_keseriusan: GAGAL}
+      - {id_semak: batalkan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: batalkan, tahap_keseriusan: GAGAL}
+  KELULUSAN_KUNCI:
+    keterangan: "Kelulusan dibuat oleh manusia terhadap versi yang telah disahkan. Nilai cincangan mengenal pasti versi yang dikunci."
+    semakan:
+      - {id_semak: laporan_pengesah, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_pengesah, terikat_ke_subjek: true, tahap_keseriusan: GAGAL}
+      - {id_semak: rekod_kelulusan, jenis: BUKTI_FAIL, bukti: rekod_kelulusan, tahap_keseriusan: GAGAL}
+      - {id_semak: manusia_pengesahan_pengguna, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  KITAR_HAYAT_ARTIFAK:
+    keterangan: "Peralihan sebelum kelulusan dibenarkan, mempunyai pelaku yang dikenal pasti, boleh dibalikkan dan disertai resit."
+    semakan:
+      - {id_semak: kitar_hayat_resit, jenis: BUKTI_LAPORAN_LULUS, bukti: kitar_hayat_resit, tahap_keseriusan: GAGAL}
+      - {id_semak: pelaku, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: pelaku, tahap_keseriusan: GAGAL}
+      - {id_semak: laluan_sasaran, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: laluan_sasaran, tahap_keseriusan: GAGAL}
+      - {id_semak: sasaran_cincangan, jenis: MEDAN_TIDAK_KOSONG, laluan_fail: sasaran_sha256, tahap_keseriusan: GAGAL}
+  PERUBAHAN_KEADAAN_LAKSANAKAN:
+    keterangan: "Perubahan keadaan memerlukan nilai cincangan asas, simulasi, kelulusan, jurnal serta rekod pemulihan."
+    semakan:
+      - {id_semak: laporan_urus_niaga, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_urus_niaga, tahap_keseriusan: GAGAL}
+      - {id_semak: token_kelulusan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+  MANUSKRIP_SUSUN:
+    keterangan: "Penyusun menggunakan versi tepat prosa yang dikunci, urutan yang tekal dan senarai sumber binaan."
+    semakan:
+      - {id_semak: bina_fail, jenis: BUKTI_FAIL, bukti: manuskrip, tahap_keseriusan: GAGAL}
+      - {id_semak: bina_senarai, jenis: BUKTI_FAIL, bukti: bina_senarai, tahap_keseriusan: GAGAL}
+      - {id_semak: laporan_bina, jenis: BUKTI_LAPORAN_LULUS, bukti: laporan_bina, tahap_keseriusan: GAGAL}
+  KELUARAN_VERSI:
+    keterangan: "Pengeluaran manuskrip penuh memerlukan kelulusan mutu, kesinambungan, bahasa dan penerbitan."
+    semakan:
+      - {id_semak: manuskrip_audit, jenis: BUKTI_LAPORAN_LULUS, bukti: manuskrip_audit, tahap_keseriusan: GAGAL}
+      - {id_semak: bahasa_audit, jenis: BUKTI_LAPORAN_LULUS, bukti: bahasa_audit, tahap_keseriusan: GAGAL}
+      - {id_semak: penerbitan_semakan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}
+      - {id_semak: pengarang_akhir_kelulusan, jenis: MANUAL_PERAKUAN, tahap_keseriusan: DISEKAT}

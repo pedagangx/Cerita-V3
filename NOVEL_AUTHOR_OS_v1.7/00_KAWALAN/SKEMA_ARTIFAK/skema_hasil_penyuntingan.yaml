@@ -1,0 +1,16 @@
+id_skema: SKEMA-HASIL_PENYUNTINGAN-1
+versi: 1.3.0
+jenis_artifak: HASIL_PENYUNTINGAN
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+- id_artifak_sumber
+- versi_sumber_rujukan
+- penyuntingan_lapisan
+- dipelihara_kekangan
+- disunting_kandungan
+- perubahan_ringkasan
+- laporan_regresi
+syarat_tetap:
+- "sumber tidak pernah ditulis dengan tepat"
+- "lapisan yang tidak diminta kekal tidak berubah"
+- "Tujuan perubahan memerlukan pengesahan pengarang."

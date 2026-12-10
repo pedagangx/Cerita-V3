@@ -1,0 +1,39 @@
+id_audit: "AUDIT-MELAYU_JAMINAN_MUTU-2026-09-19T17:59:49.215275+00:00"
+versi_skema: 1.4.0
+id_proses: MELAYU_JAMINAN_MUTU
+keterangan: "Naratif diperiksa berasingan daripada dialog dan dialek yang dilindungi."
+subjek_laluan_fail: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/RINTIS-SC01-SEG01__v001.yaml
+subjek_sha256: 0202d9d0367e8776798b7612921aa6f96fe9e657dd9404cc9e289637bcd54a24
+masa_dicipta: '2026-09-19T17:59:49.215405+00:00'
+status: LULUS
+ringkasan:
+  lulus: 2
+  amaran: 0
+  fail: 0
+  disekat: 0
+semakan:
+- id_semak: laporan
+  status: LULUS
+  jenis: BUKTI_LAPORAN_LULUS
+  butiran: "Laporkan status LULUS"
+- id_semak: dbp_ketidakpastian_semakan
+  status: LULUS
+  jenis: MANUAL_PERAKUAN
+  butiran: terbukti
+bukti:
+  laporan_melayu_jaminan_mutu:
+    laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/RINTIS-SC01-SEG01__melayu-jaminan_mutu.yaml
+    sha256: c84161a6c24b91c3c301d9f613a9848e4b2a233a75b1cfb426463d88a50115b7
+perakuan:
+  naratif_aliran_semakan: true
+  peralihan_semakan: true
+  dbp_ketidakpastian_semakan: true
+  sastera_penghakiman: true
+  watak_kebenaran_semakan: true
+  pengarang_struktur_pilihan: true
+  detik_keperluan_semakan: true
+  manusia_pengesahan_pengguna: true
+  token_kelulusan: true
+  penerbitan_semakan: true
+  pengarang_akhir_kelulusan: true
+laporan_sha256: 1ae20543dc73df9e3ae2be84c52c4190dee273a86527c414d44a65ccad15dd86

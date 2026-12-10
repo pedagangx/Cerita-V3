@@ -1,0 +1,28 @@
+id_dokumen: ART-ADEGAN-003-B01
+tajuk: "ADEGAN_003 B01 — Hujan Pagi di Kedai Kopi Ia"
+jenis_artifak: SEGMEN_PROSA
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: null
+dicipta_oleh: KECERDASAN_BUATAN_ATAU_PENGGUNA
+gambaran_masukan:
+  id_laluan: null
+  jam_induk: null
+  versi_sumber: []
+asal_usul:
+- "Dilabuhkan daripada PENGARANG_SISTEM_RINTIS/08_ADEGAN/ADEGAN_003/B01_PROSA.md"
+- "semakan mutu Bahasa Melayu: LULUS (2 pusingan pembetulan; PENGARANG_SISTEM_RINTIS/10_JAMINAN_MUTU)"
+kandungan:
+  prosa_laluan_fail: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/prosa/ADEGAN_003_B01_PROSA.md
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null
+medan_arahan_kerja: null
+kandungan_sha256: 0e3a3277a8ae1f1695c93a0ed21c8710c29b446ad5703db514372d59964ac850

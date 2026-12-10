@@ -1,0 +1,12 @@
+id_laporan: KITAR_HAYAT-KONTRAK-BAB09-SUBUH-BERJEMAAH-001-V2-SERAHKAN
+laluan_sasaran: 07_ARTIFAK/10_DALAM_SEMAKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+laluan_sumber: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+laporan_sha256: 92371c50ef3c5bb6c2b9dc506b9ae00f9c360ff5dcf9eb29e37f16cb96f2e250
+masa_dicipta: '2026-12-06T01:04:57.595545+00:00'
+pelaku: Letta
+sasaran_sha256: 2c5dcb13bb4730d8aa364c6b433fb324150e2e6b9ec0415818331cdaad2209a5
+sebab: 'v002: POV dibersihkan kepada ID WATAK-001 — pembetulan teknikal rantaian mesin'
+status: LULUS
+sumber_rujukan_sha256: 157432117c8c7defe110af6b2d089893747c26d1cf3ea07e29ef720b2756a0cd
+tindakan: SERAHKAN
+versi_skema: 1.5.0

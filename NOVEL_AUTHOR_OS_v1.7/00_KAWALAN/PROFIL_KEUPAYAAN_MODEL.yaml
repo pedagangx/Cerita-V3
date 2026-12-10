@@ -1,0 +1,80 @@
+id_daftar: MODEL-KEUPAYAAN-PROFIL-1
+versi: 1.5.0
+dasar_tidak_diketahui_penyedia: PROFIL_KEHENDAKI_TERANG
+profil:
+  LUARAN_MANUAL_800_PERKATAAN:
+    ketersediaan: AKTIF_PENGHASILAN
+    id_penyesuai: MANUAL_FAIL_PERTUKARAN
+    penyedia: ENJIN_PENGGUNA_DIPILIH_LUARAN
+    id_model: PENGGUNA_DIPILIH
+    sistem_peranan_disokong: TIDAK_DIKETAHUI
+    berstruktur_keluaran: YAML_DITANDAKAN_BLOK
+    fail_lampiran_disokong: TIDAK_DIKETAHUI
+    had_konteks:
+      nilai: null
+      unit: TOKEN
+      ketat: false
+    peruntukan_keluaran:
+      optimum_nilai: 800
+      nilai_had_mutlak: 800
+      unit: PERKATAAN
+      skop: KESELURUHAN_RESPONS
+      sasaran_prosa: 680
+      sambungan_sasaran: 120
+      melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+    pembahagian:
+      sempadan: DETIK
+      respons_mod: DIGABUNGKAN_YAML
+      bilangan_perenggan_bertindih: 2
+    dasar_peraturan: "Dasar penyedia mesti membenarkan tugas yang diminta. Patuhi kawalan penyedia."
+  LUARAN_MANUAL_800_AKSARA:
+    ketersediaan: TIDAK_AKTIF_KEBOLEHALIHAN_SAHAJA
+    id_penyesuai: MANUAL_FAIL_PERTUKARAN
+    penyedia: ENJIN_PENGGUNA_DIPILIH_LUARAN
+    id_model: PENGGUNA_DIPILIH
+    sistem_peranan_disokong: TIDAK_DIKETAHUI
+    berstruktur_keluaran: TEKS_PADAT_BERPENANDA
+    fail_lampiran_disokong: TIDAK_DIKETAHUI
+    had_konteks:
+      nilai: null
+      unit: TOKEN
+      ketat: false
+    peruntukan_keluaran:
+      optimum_nilai: 800
+      nilai_had_mutlak: 800
+      unit: AKSARA
+      skop: KESELURUHAN_RESPONS
+      sasaran_prosa: 600
+      sambungan_sasaran: 200
+      melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+    pembahagian:
+      sempadan: DETIK
+      respons_mod: PADAT_PROSA_DAN_KAPSUL
+      bilangan_perenggan_bertindih: 2
+    dasar_peraturan: "Dasar penyedia mesti membenarkan tugas yang diminta. Patuhi kawalan penyedia."
+  LUARAN_MANUAL_800_TOKEN:
+    ketersediaan: TIDAK_AKTIF_KEBOLEHALIHAN_SAHAJA
+    id_penyesuai: MANUAL_FAIL_PERTUKARAN
+    penyedia: ENJIN_PENGGUNA_DIPILIH_LUARAN
+    id_model: PENGGUNA_DIPILIH
+    sistem_peranan_disokong: TIDAK_DIKETAHUI
+    berstruktur_keluaran: YAML_DITANDAKAN_BLOK
+    fail_lampiran_disokong: TIDAK_DIKETAHUI
+    pembahagi_token: WAJIB_PENYEDIA_PADANAN
+    had_konteks:
+      nilai: null
+      unit: TOKEN
+      ketat: false
+    peruntukan_keluaran:
+      optimum_nilai: 800
+      nilai_had_mutlak: 800
+      unit: TOKEN
+      skop: KESELURUHAN_RESPONS
+      sasaran_prosa: 650
+      sambungan_sasaran: 150
+      melebihi_had_tindakan: TOLAK_DAN_CUBA_SEMULA
+    pembahagian:
+      sempadan: DETIK
+      respons_mod: DIGABUNGKAN_YAML
+      bilangan_perenggan_bertindih: 2
+    dasar_peraturan: "Penguatkuasaan had token yang tepat memerlukan pembahagi token penyedia."

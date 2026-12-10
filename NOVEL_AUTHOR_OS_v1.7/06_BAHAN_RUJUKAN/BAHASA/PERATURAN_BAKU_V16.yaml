@@ -1,0 +1,18 @@
+versi: 1.6.0
+tarikh_semakan: '2026-12-05'
+peraturan:
+- id: IMBUHAN_DI_TERPISAH
+  corak: \bdi\s+(beri|bawa|tulis|baca|ambil|buka|tutup|lihat|dengar|simpan)\b
+  sebab: Awalan pasif di- dirangkaikan dengan kata kerja dalam naratif baku.
+  cadangan: Cantumkan di- dengan kata kerja; semak konteks.
+  sumber: https://eseminar.dbp.gov.my/dokumen/ejaan.pdf
+- id: KATA_SENDI_DI_BERCANTUM
+  corak: \bdi(sekolah|rumah|pejabat|kedai|jalan|atas|bawah|dalam|luar)\b
+  sebab: Kata sendi di yang menunjukkan tempat ditulis terpisah.
+  cadangan: 'Contohnya: di sekolah, di rumah.'
+  sumber: https://eseminar.dbp.gov.my/dokumen/ejaan.pdf
+- id: MEMPER_ADJEKTIF_KAN
+  corak: \bmemper(besar|kecil|luas|indah|cantik)kan\b
+  sebab: Semak bentuk memper- dengan kata adjektif.
+  cadangan: 'Contohnya: memperbesar, memperkecil, memperluas.'
+  sumber: https://prpm.dbp.gov.my/Cari1?d=175768&keyword=memperbesar

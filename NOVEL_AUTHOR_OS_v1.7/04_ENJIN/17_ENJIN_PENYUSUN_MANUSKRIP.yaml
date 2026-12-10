@@ -1,0 +1,45 @@
+id_enjin: ENJIN-MANUSKRIP-PENYUSUN
+versi: 1.3.0
+tugas_kelas: penyusun
+tujuan: "Susun artifak prosa yang diluluskan dan dikunci menjadi manuskrip dalam urutan yang tekal sambil memelihara fail sumber serta kanon."
+senarai_masukan:
+- 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+- 01_PROJEK/PROFIL_PENERBITAN.yaml
+- 05_KEADAAN/KEADAAN_GRAF_NARATIF.yaml
+- 05_KEADAAN/KEADAAN_PENYUSUNAN_MANUSKRIP.yaml
+- 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+- 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+rujukan: []
+syarat_wajib:
+- "sekurang-kurangnya satu yang diluluskan DRAF_PROSA"
+- "kunci bab dan adegan yang unik"
+- "Semua artifak termasuk skema dan pengesahan lulus."
+- "Tiada keputusan yang tidak dapat diselesaikan."
+- "sasaran keluaran tidak wujud"
+proses:
+- "Baca profil penyusunan."
+- "Cari prosa yang dikunci."
+- "Sahkan metadata artifak dan skema DRAF_PROSA."
+- "Semak graf naratif berserta kontrak adegan sumber."
+- "Ketepikan artifak yang tidak sepadan dan rekodkan sebabnya."
+- "Susun mengikut jilid, bab, adegan dan ID dokumen."
+- "Hasilkan format yang diminta dan disokong."
+- "Hitung nilai cincangan kandungan."
+- "Hasilkan senarai sumber dan laporan penyusunan sambil melindungi fail asal."
+senarai_keluaran:
+- manuskrip_berkas
+- bina_senarai
+- laporan_penyusun
+- dicadangkan_bina_keadaan_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+- 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+- 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+- 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+dasar_kegagalan: "HENTI_DENGAN_TEPAT_ARTIFAK_DAN_MEDAN; JANGAN_SEKALI_KALI_LANGKAU_ATAU_SUSUN_SEMULA_DIAM_DIAM; JANGAN_SEKALI_KALI_TULIS_GANTI"

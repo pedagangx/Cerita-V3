@@ -1,0 +1,14 @@
+id_dokumen: GAYA-TEMA-MOTIF
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: PENGGUNA
+tema: {}
+motif: {}
+motif_peringkat:
+- petunjuk_awal
+- gema
+- terbalik
+- patah
+- azam
+peraturan: "Rekursi motif mesti mengubah makna atau konteks."
+tarikh_kelulusan: '2026-10-02'
+diluluskan_oleh: pengarang

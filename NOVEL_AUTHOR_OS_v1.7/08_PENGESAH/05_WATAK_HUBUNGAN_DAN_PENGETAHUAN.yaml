@@ -1,0 +1,22 @@
+id_pengesah: VAL-WATAK-HUBUNGAN-PENGETAHUAN
+versi: 1.2.0
+tujuan: "Semak sebab tindakan berdasarkan kepercayaan, hasrat dan niat. Semak juga arah hubungan, kuasa dan batas pengetahuan."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Tindakan berpunca daripada kepercayaan atau matlamat watak."
+- "Tindakan yang bercanggah dengan kebiasaan mempunyai persediaan dan akibat."
+- "Perubahan hubungan menyatakan sudut setiap pihak."
+- "Tekanan akibat ketidakseimbangan kuasa telah dinilai."
+- "Watak hanya menggunakan fakta yang diketahuinya."
+kegagalan_kod:
+- KEPERCAYAAN_BASIS_RALAT
+- RENDAH_APS_TIADA_PERSEDIAAN
+- PANGSAPURI_HUBUNGAN
+- KUASA_RISIKO_UNASSESSED
+- PENGETAHUAN_SERBA_TAHU_BOCOR
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

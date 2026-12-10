@@ -1,0 +1,62 @@
+entri:
+- id_urus_niaga: TX-KELULUSAN-2026-09-29
+  kelulusan_token_cincangan: 4dbb65ac3f64c860dc5af17a87c1534fb99b934e18f2eccd5e3f80ef92b1ba2d
+  masa_dicipta: '2026-09-29T15:52:30.204234+00:00'
+  ralat: null
+  sasaran_senarai_nilai_cincangan_sebelum:
+    01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml: 048e0ed694d6a17fe5fd53b654950c6198ddf8b15479a260d17262439ed93b25
+    01_PROJEK/RINGKASAN_PROJEK.yaml: 884aa0938ba07ae69b4579b4d978500b871436465069dfdf6644d11059f8687f
+    05_KEADAAN/KEADAAN_PROJEK.yaml: 85b269815af652bc4e069defa31ef43438f0fd6e93cd73f7c45a5db4ffcd2eb6
+  sasaran_senarai_nilai_cincangan_selepas:
+    01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml: be8dc21a9a0dc59158a1f4ea8a0dbfbba68f5d663fbed6400c8ce9387929b126
+    01_PROJEK/RINGKASAN_PROJEK.yaml: 1cab1f6ce31678dad338c24fcd360f9022d40f9929aa96e9bf170481e17d096e
+    05_KEADAAN/KEADAAN_PROJEK.yaml: e9c63448d74291dba4aba0828606818306093991d98b59c318b1761003625580
+  status: LULUS
+  status_gulung_balik: WAJIB_TIDAK
+- id_urus_niaga: TX-TETAPAN-SEMULA-2026-09-30
+  kelulusan_token_cincangan: 2114bc1bdb9e86cb52fa979399604fc4319d3802f071a26df3842d0ca822d138
+  masa_dicipta: '2026-09-30T04:13:19.302958+00:00'
+  ralat: null
+  sasaran_senarai_nilai_cincangan_sebelum:
+    01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml: be8dc21a9a0dc59158a1f4ea8a0dbfbba68f5d663fbed6400c8ce9387929b126
+    01_PROJEK/RINGKASAN_PROJEK.yaml: 1cab1f6ce31678dad338c24fcd360f9022d40f9929aa96e9bf170481e17d096e
+    05_KEADAAN/KEADAAN_PROJEK.yaml: e9c63448d74291dba4aba0828606818306093991d98b59c318b1761003625580
+  sasaran_senarai_nilai_cincangan_selepas:
+    01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml: 8bc3cfd5b8411d5805d27a58903a48712d162bd178291eb39f262a270f1bef99
+    01_PROJEK/RINGKASAN_PROJEK.yaml: a16480a7eb543844391294029253c2322c9b7b79d7270b4fd5408f74ae6883de
+    05_KEADAAN/KEADAAN_PROJEK.yaml: 85b269815af652bc4e069defa31ef43438f0fd6e93cd73f7c45a5db4ffcd2eb6
+  status: LULUS
+  status_gulung_balik: WAJIB_TIDAK
+- id_kelulusan: 6c8b1a60c3ea4e9c8da2cf887df41a79
+  id_laporan: TX-LAKSANAKAN-BACKFILL-BAB01-08
+  id_urus_niaga: BACKFILL-BAB01-08
+  laporan_sha256: 9de68ccedb0e7a7c737043a15299381d3d4b13039eedbdcb7ba13a23a25bff60
+  masa_dicipta: '2026-12-06T00:51:20.882260+00:00'
+  mod: LAKSANAKAN
+  sasaran_senarai_nilai_cincangan_sebelum:
+    05_KEADAAN/JAM_INDUK.yaml: 1f83ec041323480ffe995143d1ef7406340f1083e3dd7d4850cde8fb671b50e5
+    05_KEADAAN/KEADAAN_HUBUNGAN.yaml: 0ea2cd07923d5ae9ee3858deaa62badd45d0e03adaf7ee7af9abc22d10cd0969
+    05_KEADAAN/KEADAAN_WATAK.yaml: 4ff60596fc720c3f30f10a2ee4c3715c6d478918781be75d19b296441f1998b8
+    05_KEADAAN/MATRIKS_PENGETAHUAN.yaml: 202130ed9975f155ed6319f53958a168e5eee6c804bffabefe9de6c2255843ac
+    05_KEADAAN/MEMORI_EPISOD.yaml: 56b4d4ec00febc88447c33cc7993bdec7bc0f2e0edaa303100754b97cd81f366
+  sasaran_senarai_nilai_cincangan_selepas:
+    05_KEADAAN/JAM_INDUK.yaml: 9a35f371e6eac90c19d2c0daaa87301b99bab724580c82a08015ea904086d0f9
+    05_KEADAAN/KEADAAN_HUBUNGAN.yaml: 3502e92fc46a3a278aa3d12538d8ffa9697d6e9e3c928e6beaa9d48ee34f2492
+    05_KEADAAN/KEADAAN_WATAK.yaml: 0491f71d49fc2042574de543f9f57b3c7aab6a8bd085d52b79fdc43b1ebe8119
+    05_KEADAAN/MATRIKS_PENGETAHUAN.yaml: 8f0370a3366d35802d2611b2e891eccb9363442663c1ec15ce4f8dd2d703c0bd
+    05_KEADAAN/MEMORI_EPISOD.yaml: 1fd80c91d0aaecd3ff4fac033cd452dd6e572668fb802352d1d11dcee36ea895
+  status: LULUS
+  status_gulung_balik: JURNAL_TAHAN_GANGGUAN
+  versi_skema: 1.6.0
+id_rekod: REKOD-URUS-NIAGA
+skema_entri:
+  id_urus_niaga: null
+  kelulusan_token_cincangan: null
+  masa_dicipta: null
+  ralat: null
+  sasaran_senarai_nilai_cincangan_sebelum: {}
+  sasaran_senarai_nilai_cincangan_selepas: {}
+  status: null
+  status_gulung_balik: null
+tambah_sahaja: true
+versi_skema: 1.4.0

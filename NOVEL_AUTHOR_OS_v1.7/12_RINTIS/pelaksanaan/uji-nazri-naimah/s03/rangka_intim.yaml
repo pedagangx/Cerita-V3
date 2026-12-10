@@ -1,0 +1,8 @@
+bab: 1
+tajuk: Malam Pertama
+watak: [Nazri, Naimah]
+lokasi: Rumah Naimah
+tujuan: Naimah menyerah buat pertama kali; kuasa berpindah kepada Nazri
+skop: intim
+dialog: true
+fokus: [pakaian, posisi, suara, persetujuan]

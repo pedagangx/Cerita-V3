@@ -1,0 +1,35 @@
+id_keadaan: KEADAAN-ADEGAN-PENGOLAHAN
+versi_skema: 1.3.0
+id_adegan: null
+kandungan_had_maksimum: WAJIB_BELUM_DIPUTUSKAN
+dipilih_pengolahan: null
+paksi:
+  pelanjutan_masa_penceritaan: 0
+  kamera_berdekatan: 0
+  tindakan_kekhususan: 0
+  anatomi_kekhususan: 0
+  leksikal_kearahan: 0
+  deria_kepadatan: 0
+  suara_batin_mendalam: 0
+  vokal_butiran: 0
+  persekitaran_integrasi: 0
+  kesan_susulan_penyelesaian: 0
+detik_lengkung: []
+skema_lengkung_peristiwa:
+  id_detik: null
+  pergerakan: tahan
+  kerana: null
+  paksi_yang_berubah: {}
+  keadaan_syarat: null
+  peralihan: null
+perikan_ceritakan_rancangan: []
+kiasan_rancangan: []
+tahan_lama_perubahan_keadaan: null
+variasi_menentang_terkini_adegan: null
+pengarang_kelulusan: null
+syarat_tetap:
+- E0 hingga E5 menetapkan had. Urutan tahap ditentukan oleh keperluan cerita.
+- Setiap paksi boleh berubah secara bebas.
+- Tiada peningkatan secara automatik.
+- Skor tidak boleh mengatasi persetujuan atau had yang telah ditetapkan.
+- Arahan berhenti, kesakitan atau keraguan, serta penarikan persetujuan, mewajibkan tindakan dihentikan atau dikurangkan mengikut keadaan.

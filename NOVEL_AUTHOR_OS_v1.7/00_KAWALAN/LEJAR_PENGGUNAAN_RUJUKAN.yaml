@@ -1,0 +1,888 @@
+id_lejar: RUJUKAN-PENGGUNAAN-1
+versi: 1.3.0
+peraturan: Rujukan tanpa enjin dan laluan adalah anak yatim dan gagal dalam semakan
+  mutu.
+rujukan:
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/JAGAAN_SELEPAS_DAN_KESAN_EMOSI.md
+  label:
+  - keintiman.jagaan_selepas
+  memakan_enjin:
+  - ENJIN-DEWASA-JAGAAN-SELEPAS
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KETEPATAN_ANATOMI_DAN_FISIOLOGI.md
+  label:
+  - keintiman.anatomi
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUPA_DAN_KEPELBAGAIAN_TUBUH.md
+  label:
+  - tubuh.rupa
+  memakan_enjin:
+  - ENJIN-DEWASA-TUBUH-BUSANA
+  laluan:
+  - LALUAN-TUBUH
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-RUJ-TUBUH
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KEPELBAGAIAN_TUBUH_DAN_KEBOLEHCAPAIAN.md
+  label:
+  - tubuh.kebolehcapaian
+  memakan_enjin:
+  - ENJIN-DEWASA-TUBUH-BUSANA
+  - ENJIN-DEWASA-SUSUNAN-GERAK
+  laluan:
+  - LALUAN-TUBUH
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-RUJ-TUBUH
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_PERSEKITARAN_PERMUKAAN_DAN_PENCAHAYAAN.md
+  label:
+  - keintiman.persekitaran
+  memakan_enjin:
+  - ENJIN-DEWASA-SUSUNAN-GERAK
+  - ENJIN-DERIA-MOTIF
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/ELEMEN_TUBUH_BM_BAKU.md
+  label:
+  - keintiman.anatomi
+  - bahasa.baku
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SUSUNAN_GERAK_DAN_RUANG_ADEGAN_INTIM.md
+  label:
+  - keintiman.susunan_gerak
+  memakan_enjin:
+  - ENJIN-DEWASA-SUSUNAN-GERAK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-RUJ-KEDUDUKAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KOSA_KATA_DAN_LARAS_ADEGAN_INTIM.md
+  label:
+  - keintiman.kosa_kata
+  memakan_enjin:
+  - ENJIN-PROSA
+  - ENJIN-DEWASA-SUSUNAN-GERAK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUANG_PERALATAN_DAN_PROP_ADEGAN_INTIM.md
+  label:
+  - keintiman.peralatan
+  - keintiman.ruang
+  memakan_enjin:
+  - ENJIN-DEWASA-KEINTIMAN-VOKAL-RUANG
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-KEINTIMAN-RUANG-INVENTORI
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/SUARA_DAN_KESELAMATAN_BUNYI_DALAM_ADEGAN_INTIM.md
+  label:
+  - keintiman.vokal
+  memakan_enjin:
+  - ENJIN-DEWASA-KEINTIMAN-VOKAL-RUANG
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-KEINTIMAN-RUANG-INVENTORI
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/RUJUKAN_KEDUDUKAN_TUBUH_UNTUK_KECERDASAN_BUATAN.md
+  label:
+  - keintiman.kedudukan
+  memakan_enjin:
+  - ENJIN-DEWASA-SUSUNAN-GERAK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-RUJ-KEDUDUKAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+  label:
+  - keintiman.kesihatan
+  memakan_enjin:
+  - ENJIN-DEWASA-JAGAAN-SELEPAS
+  - ENJIN-DEWASA-KELAYAKAN-PERSETUJUAN
+  - ENJIN-DEWASA-KEINTIMAN-VOKAL-RUANG
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-RUJ-PERSETUJUAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
+  label:
+  - keintiman.sentuhan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+  label:
+  - busana.fabrik
+  memakan_enjin:
+  - ENJIN-DEWASA-TUBUH-BUSANA
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-RUJ-FABRIK
+  - LALUAN-BUSANA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+  label:
+  - teknik_penulisan.sindiran_tersirat
+  - teknik_penulisan.metafora
+  - teknik_penulisan.perikan_ceritakan
+  memakan_enjin:
+  - ENJIN-DEWASA-TAHAP-KETERPERINCIAN
+  - ENJIN-MELAYU-DIALOG
+  - ENJIN-PROSA
+  - ENJIN-ADEGAN-REKA-BENTUK
+  - ENJIN-DERIA-MOTIF
+  - ENJIN-MAKNA-TERSIRAT-KIASAN
+  laluan:
+  - LALUAN-KIASAN-PEMERIAN-DAN-PENCERITAAN
+  - LALUAN-RUJ-MAKNA-TERSIRAT-GAYA
+  - LALUAN-PENYUNTINGAN
+  - LALUAN-ADEGAN-PROSA
+  - LALUAN-ADEGAN-PENGOLAHAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_PENGOLAHAN_RENTAK_DAN_KETERANGAN_ADEGAN.md
+  label:
+  - adegan.rentak
+  - adegan.pengolahan
+  memakan_enjin:
+  - ENJIN-DEWASA-TAHAP-KETERPERINCIAN
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-RUJ-MAKNA-TERSIRAT-GAYA
+  - LALUAN-ADEGAN-PENGOLAHAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+  label:
+  - teknik_penulisan.dramatik_ironi
+  - teknik_penulisan.makna_tersirat
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  - ENJIN-PROSA
+  - ENJIN-ADEGAN-REKA-BENTUK
+  - ENJIN-DERIA-MOTIF
+  - ENJIN-MAKNA-TERSIRAT-KIASAN
+  laluan:
+  - LALUAN-RUJ-MAKNA-TERSIRAT-GAYA
+  - LALUAN-ADEGAN-PROSA
+  - LALUAN-MAKNA-TERSIRAT-PETA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_SUARA_DAN_TUTURAN_WATAK.md
+  label:
+  - suara.vokal
+  memakan_enjin:
+  - ENJIN-DEWASA-KEINTIMAN-VOKAL-RUANG
+  - ENJIN-PROSA
+  - ENJIN-VOKAL-PERSEKITARAN-BUNYI
+  laluan:
+  - LALUAN-RUJ-BUNYI-CUACA
+  - LALUAN-VOKAL-PROFIL
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_MUSIM_DAN_CUACA_MALAYSIA.md
+  label:
+  - persekitaran.hujan
+  - persekitaran.cuaca
+  - persekitaran.angin
+  memakan_enjin:
+  - ENJIN-MASA-DUNIA
+  - ENJIN-CUACA-MUSIM
+  laluan:
+  - LALUAN-RUJ-BUNYI-CUACA
+  - LALUAN-CUACA-PADA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_PERSEKITARAN_BUNYI_DAN_AKUSTIK.md
+  label:
+  - persekitaran.hujan
+  - persekitaran.persekitaran_bunyi
+  - persekitaran.angin
+  memakan_enjin:
+  - ENJIN-DEWASA-KEINTIMAN-VOKAL-RUANG
+  - ENJIN-PROSA
+  - ENJIN-ADEGAN-REKA-BENTUK
+  - ENJIN-DERIA-MOTIF
+  - ENJIN-VOKAL-PERSEKITARAN-BUNYI
+  laluan:
+  - LALUAN-RUJ-BUNYI-CUACA
+  - LALUAN-PERSEKITARAN-BUNYI
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+  label:
+  - bahasa.ms
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  - ENJIN-PLOT-RINGKAS
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-DIALOG-TULIS
+  - LALUAN-PLOT-RINGKAS
+  - LALUAN-RUJ-BAHASA
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+  label:
+  - naratif.teknik_penulisan
+  memakan_enjin:
+  - ENJIN-WATAK-KEPERCAYAAN-HASRAT-NIAT
+  - ENJIN-KREATIF-CALON
+  - ENJIN-PLOT-TERPERINCI
+  - ENJIN-PLOT-RINGKAS
+  - ENJIN-ADEGAN-REKA-BENTUK
+  - ENJIN-MAKNA-TERSIRAT-KIASAN
+  - ENJIN-MASA-DUNIA
+  laluan:
+  - LALUAN-PLOT-RINGKAS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+  label:
+  - bahasa.dbp
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-TULIS
+  - LALUAN-RUJ-DBP
+  - LALUAN-RUJ-BAHASA
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/johor.yaml
+  label:
+  - dialek.johor
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+  label:
+  - dialek.kedah
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kelantan.yaml
+  label:
+  - dialek.kelantan
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kuala_lumpur.yaml
+  label:
+  - dialek.kuala_lumpur
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/labuan.yaml
+  label:
+  - dialek.labuan
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/melaka.yaml
+  label:
+  - dialek.melaka
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/negeri_sembilan.yaml
+  label:
+  - dialek.negeri_sembilan
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/pahang.yaml
+  label:
+  - dialek.pahang
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/perak.yaml
+  label:
+  - dialek.perak
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/perlis.yaml
+  label:
+  - dialek.perlis
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/pulau_pinang.yaml
+  label:
+  - dialek.pulau_pinang
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/putrajaya.yaml
+  label:
+  - dialek.putrajaya
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/sabah.yaml
+  label:
+  - dialek.sabah
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/sarawak.yaml
+  label:
+  - dialek.sarawak
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/selangor.yaml
+  label:
+  - dialek.selangor
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/terengganu.yaml
+  label:
+  - dialek.terengganu
+  memakan_enjin: []
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+  label:
+  - dialek.indeks
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-DIALOG-AUDIT
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-DIALOG-TULIS
+  - LALUAN-RUJ-BAHASA
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+  label:
+  - bahasa.dialog
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-DIALOG-TULIS
+  - LALUAN-MAKNA-TERSIRAT-PETA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/RUJUKAN_RINGKAS_DIALOG_DIALEK_MALAYSIA.md
+  label:
+  - bahasa.dialog
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-DIALOG-PROFIL
+  - LALUAN-RUJ-BAHASA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
+  label:
+  - keintiman.perkembangan
+  - keintiman.persetujuan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-SUSUNAN-GERAK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-SUSUNAN-GERAK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DERIA-MOTIF
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-rentak-perkembangan-beransur-ansur.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-peralihan.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/contoh-kesilapan.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-TUBUH-BUSANA
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-18-30.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-UMUR-KEHIDUPAN-PERINGKAT
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-30-50.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-UMUR-KEHIDUPAN-PERINGKAT
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-50-plus.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-UMUR-KEHIDUPAN-PERINGKAT
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-klasik.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-prosa.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-adegan.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-akibat.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-konflik.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-watak.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-sudut-pandangan.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-subteks-diksi-metafora.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-kemahiran.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/SENARAI-KATA.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/kedah.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/bahasa-percakapan-bandar.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/peranakan-pulau-pinang.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/prinsip.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-MELAYU-DIALOG
+  laluan:
+  - LALUAN-ADEGAN-PROSA
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/skor-tabu.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/daftar-petunjuk-awal.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-PLOT-RINGKAS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/teras-perkembangan-cerita.md
+  label:
+  - seni_penceritaan
+  memakan_enjin:
+  - ENJIN-PROSA
+  laluan:
+  - LALUAN-PLOT-RINGKAS
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/kajian-tabu-dorongan-brek.md
+  label:
+  - seni_penceritaan
+  - kajian
+  memakan_enjin:
+  - ENJIN-DEWASA-DORONGAN-BREK
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-ilmu-tradisional.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-harem.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-jagaan-selepas.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-hierarki-tabu.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-bahasa-tubuh.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-struktur-tiga-babak.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-pulang.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-uk.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  - LALUAN-PLOT
+  memakan_enjin:
+  - ENJIN-DEWASA-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PERATURAN_BAKU_V16.yaml
+  memakan_enjin:
+  - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+  laluan: []

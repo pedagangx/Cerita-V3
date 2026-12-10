@@ -1,0 +1,157 @@
+id_daftar: FORMULA-DAFTAR-1
+peraturan_global:
+- "Periksa semua syarat wajib sebelum mengira skor."
+- "Gunakan skor untuk menyusun pilihan atau mengenal pasti masalah. Skor tidak memberikan persetujuan dan tidak menghasilkan prosa."
+- "Nyatakan julat dan sebab penilaian. Elakkan gambaran seolah-olah anggaran itu tepat."
+- "Rekodkan masukan dan versi formula supaya pengiraan dapat diulangi."
+- "Jika pertimbangan penulisan bercanggah dengan skor, rekodkan percanggahan itu dan jelaskan alasan keputusan."
+formula:
+  APS:
+    nama: "Skor Kebolehlaksanaan Tindakan"
+    skala:
+    - 0
+    - 100
+    berat:
+      matlamat_kesesuaian: 0.18
+      kepercayaan_kesesuaian: 0.16
+      sifat_sejarah_kesesuaian: 0.12
+      hubungan_kesesuaian: 0.12
+      sumber_kesesuaian: 0.1
+      dunia_tekanan_kesesuaian: 0.1
+      emosi_momentum: 0.1
+      kos_penerimaan: 0.06
+      persediaan_untuk_kebaharuan: 0.06
+    gunakan: "diagnosis tindakan watak; markah rendah memerlukan persediaan atau reka bentuk semula"
+  SVS:
+    nama: "Skor Nilai Adegan"
+    skala:
+    - 0
+    - 100
+    berat:
+      perubahan_plot: 0.2
+      perubahan_watak: 0.18
+      hubungan_perubahan_keadaan: 0.16
+      dunia_perubahan_keadaan: 0.1
+      tema_tekanan: 0.12
+      persediaan_pelunasan: 0.1
+      deria_kekhususan: 0.06
+      kesan_susulan_keupayaan_membuat_keputusan: 0.08
+    gunakan: "potong, gabungkan, reka bentuk semula atau kekalkan adegan"
+  CFS:
+    nama: "Skor Kecergasan Kreatif"
+    skala:
+    - 0
+    - 100
+    berat:
+      sebab_kesesuaian: 0.25
+      suara_watak: 0.2
+      tema_kesesuaian: 0.15
+      bermakna_kebaharuan: 0.12
+      akibat: 0.13
+      persediaan_pelunasan: 0.1
+      kebolehlaksanaan: 0.05
+    gunakan: "calon yang pelbagai mengikut kekangan"
+  NIS:
+    nama: "Skor Intimasi Naratif"
+    skala:
+    - 0
+    - 100
+    berat:
+      plot_giliran: 0.18
+      watak_perubahan: 0.18
+      hubungan_anjakan: 0.16
+      tema_penjelmaan: 0.12
+      tahan_lama_akibat: 0.12
+      persediaan_pelunasan: 0.1
+      bermakna_kebaharuan: 0.08
+      kesan_susulan_keupayaan_membuat_keputusan: 0.06
+    band:
+      0-39: "tersirat, gabungkan, potong atau reka bentuk"
+      40-69: "Perincian terpilih jika dikontrak"
+      70-84: "major adegan calon"
+      85-100: "calon sauh, tidak pernah automatik"
+    gunakan: "Pilih rawatan naratif hanya selepas pintu gerbang dewasa"
+  SPS:
+    nama: "Skor Keutamaan"
+    skala:
+    - 0
+    - 100
+    berat:
+      sudut_pandangan_ketonjolan: 0.25
+      emosi_ketonjolan: 0.25
+      alam_sekitar_keunikan: 0.15
+      motif_utiliti: 0.15
+      tubuh_akibat: 0.1
+      kontras_nilai: 0.1
+    gunakan: "pilih dua hingga empat saluran sementara daripada huraian senarai semak"
+  PFS:
+    nama: "Skor Kebolehlihatan Fizikal"
+    skala:
+    - 0
+    - 100
+    berat:
+      kestabilan: 0.25
+      kepekatan_usaha: 0.15
+      mobiliti: 0.15
+      kecederaan_keselamatan: 0.2
+      permukaan_kesesuaian: 0.1
+      peralihan_kejelasan: 0.1
+      privasi_keluar: 0.05
+    mutlak_fail:
+    - bernafas_risiko
+    - tidak_stabil_sokongan
+    - aktif_kecederaan_konflik
+    - tanpa_persetujuan_peralihan
+    gunakan: "pilih atau koreografi; bukan sasaran prestasi"
+  SDS:
+    nama: "Tanda Dramatik Subteks"
+    skala:
+    - 0
+    - 100
+    berat:
+      bermakna_kekurangan: 0.2
+      tekanan_taruhan: 0.14
+      isyarat_kebolehlaksanaan: 0.16
+      watak_suara_kesesuaian: 0.13
+      hubungan_kuasa_kesesuaian: 0.12
+      pembaca_inferens_nilai: 0.1
+      detik_perubahan_keadaan: 0.08
+      pelunasan_keupayaan_membuat_keputusan: 0.07
+    gunakan: "diagnosis sama ada lapisan subteks diperoleh; skor rendah bermaksud menulis dengan jelas atau mereka bentuk semula, jangan tambah isyarat saham"
+  FMS:
+    nama: "Maksud Faksinatif"
+    skala:
+    - 0
+    - 100
+    berat:
+      semantik_kesepaduan: 0.2
+      sudut_pandangan_suara_kesesuaian: 0.18
+      tema_motif_kesesuaian: 0.14
+      deria_ketepatan: 0.1
+      kemutakhiran: 0.1
+      laras_kesesuaian: 0.08
+      kejelasan_pemeliharaan: 0.12
+      kepadatan_kawalan: 0.08
+    gunakan: "pangkat atau buang calon imej; ia tidak pernah melesenkan kesamaran tentang persetujuan, risiko atau tindakan fizikal"
+  TCS:
+    nama: "Tanda Kesepaduan Rawatan"
+    skala:
+    - 0
+    - 100
+    berat:
+      naratif_tujuan: 0.18
+      watak_kesesuaian: 0.14
+      hubungan_kesesuaian: 0.13
+      emosi_kesinambungan: 0.13
+      kadar_kesesuaian: 0.1
+      deria_selektif: 0.09
+      tahan_lama_akibat: 0.13
+      variasi: 0.1
+    gunakan: "bandingkan vektor rawatan dalam had keras; ia tidak pernah menyebabkan peningkatan atau pengecualian BREK/persetujuan"
+dinamik_persamaan:
+  dorongan: "hadkan(0,5, minat_asas + percaya_kesesuaian + konteks_keselesaan + kebaharuan_minat + jagaan_selepas_keyakinan - Tekanan - keletihan - tekanan)"
+  brek: "hadkan(0,5, mutlak_had_pengaktifan + ketakutan + kesakitan + ketidakpastian paksaan_tekanan + konteks_risiko)"
+  tahap_keterperincian_had_maksimum: "min(pengguna_had_maksimum, projek_had_maksimum, adegan_kontrak_had_maksimum, watak_had_maksimum, semasa_platform_dasar_had_maksimum)"
+  umur: "selesai_tahun(kelahiran_tarikh, adegan_mula_pada)"
+  tersedia_dana: "cecair_aset + boleh_diakses_kredit - dimuktamadkan_obligasi - segera_kos"
+  pengolahan_vektor_had_maksimum: "setiap_paksi <= min(pengguna_had_maksimum, projek_had_maksimum, adegan_kontrak_had_maksimum, watak_had_maksimum, semasa_platform_dasar_had_maksimum); pintu keras dilaksanakan dahulu"

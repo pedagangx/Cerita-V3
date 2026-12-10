@@ -1,0 +1,64 @@
+id_dokumen: WATAK-040
+id_watak: WATAK-040
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Nur Alia binti Razali
+  nama_panggilan: Alia / Kak Alia
+  kelahiran_tarikh: '1971-08-15'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - kakak Amirah (WATAK-018)
+  - anak sulung keluarga Dato' Razali (WATAK-022) dan Datin Mariana (WATAK-019)
+  - SUDAH BERTUNANG dengan pilihan keluarga (diluluskan pengarang 29 Nov 2026; nama tunang belum ditetapkan)
+  - potensi kekasih Nazri — dirancang kemudian
+  profil_dialek: kuala_lumpur + inggeris
+  pendidikan: graduan universiti; membantu urusan perniagaan keluarga Dato' Razali
+  stabil_rupa:
+    tinggi: ~168 cm
+    rambut: hitam panjang berkilat, hujung diwarna perang lembut — gaya bandar 1996
+    warna_kulit: cerah terjaga
+    bentuk_tubuh: langsing matang berisi di tempat betul — kurva lebih penuh daripada adiknya
+    buah_dada: penuh besar mewah, berat sedikit; puting sederhana gelap
+    punggung: bulat besar lembut, bergerak mahir di bawah kain berjenama
+    bibir: penuh berkat, berkilat glos
+    mata: coklat gelap tenang — pandangan kakak yang menilai sebelum bercakap
+    bau_tubuh: parfum berjenama mahal (era 1996) + kulit terjaga
+  fizikal_intim:
+    aurat: berpakaian berjenama sopan di khalayak; rumah tangga kaya
+    status_rehat_tubuh: BELUM DIISI — menunggu butiran pengarang
+  panggilan:
+    naratif: Alia
+    umum: Kak Alia / Nur Alia
+    oleh_protagonis: Kak Alia → Alia (bila rapat)
+    kepada_protagonis: Nazri → Rie
+    intim: Alia
+    intim_daripada: Alia
+  kepercayaan:
+  - keluarga berada mengajar nilai wang dan maruah keluarga — tetapi keseronokan tidak boleh dibeli
+  hasrat:
+  - BELUM DIISI — menunggu butiran pengarang
+  psikologi_intim:
+    dorongan_potensi: ilmu Nazri + tarikan yang tidak dijelaskan
+    dorongan_yang_membuka: BELUM DIISI — menunggu butiran pengarang
+    brek_asas: maruah keluarga Dato' Razali; takut skandal; tunang pilihan keluarga; adiknya dahulu
+    tabu: BELUM DIISI — menunggu butiran pengarang
+    moral_dilema: BELUM DIISI — menunggu butiran pengarang
+    peraturan_seks: BELUM DIISI — menunggu butiran pengarang
+    keperluan_batin: BELUM DIISI — menunggu butiran pengarang
+  perancangan_intim:
+    seks_dibuka: 24
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: pertemuan pertama lapangan terbang Sept 1996 (berangkat bersama keluarga); perkembangan seterusnya dirancang kemudian
+    lokasi_seks: BELUM DIISI — dirancang kemudian
+    cara_pendekatan: BELUM DIISI — menunggu butiran pengarang
+  suara_penanda:
+  - KL + Bahasa Inggeris lancar
+  - tenang, menilai, sedikit memerintah — suara kakak yang biasa ditaati
+  status_hubungan: Bertunang — pilihan keluarga (lelaki pilihan Dato' Razali; nama belum ditetapkan)
+  proses_perkenalan: pertemuan pertama lapangan terbang Sept 1996 (plot) — diisi semasa prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

@@ -1,0 +1,26 @@
+id_profil: PROJEK-MODEL-PELAKSANAAN-1
+versi_skema: 1.5.0
+profil_aktif: LUARAN_MANUAL_800_PERKATAAN
+profil_sandaran: null
+profil_kebolehalihan_tidak_aktif:
+  - LUARAN_MANUAL_800_AKSARA
+  - LUARAN_MANUAL_800_TOKEN
+had_pengarang_dilaporkan:
+  nilai: 800
+  unit: PERKATAAN
+  keterangan_unit_asal: 800 patah perkataan
+  status_tafsiran: DISELESAIKAN_OLEH_PENGARANG
+peraturan:
+  - "Profil penghasilan aktif menetapkan had mutlak 800 patah perkataan bagi keseluruhan respons."
+  - "LUARAN_MANUAL_800_AKSARA disediakan sebagai profil kebolehalihan yang tidak aktif."
+  - "Peralihan kepada profil sandaran memerlukan pemilihan yang nyata."
+  - "Jangan tukar unit perkataan kepada aksara tanpa menyatakannya."
+  - "Profil TOKEN memerlukan pembahagi token yang sepadan dengan penyedia."
+  - "Tamatkan setiap segmen pada penghujung sesuatu detik cerita apabila keadaan mengizinkan."
+  - "Sertakan kapsul sambungan serta dua perenggan yang bertindih sebagai rujukan bagi segmen seterusnya."
+pengendalian_respons:
+  respons_asal_disimpan: true
+  respons_asal_dianggap_kanon: false
+  destinasi_import: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+  melebihi_had: TOLAK_DAN_CUBA_SEMULA
+  dakwaan_pengesahan_oleh_model_mempunyai_kuasa: false

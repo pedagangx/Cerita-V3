@@ -1,0 +1,44 @@
+id_dokumen: KONTRAK-KANDUNGAN
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: PENGGUNA
+watak_rekaan_dewasa_sahaja: true
+umur_minimum_ketika_adegan: 18
+umur_mesti_diketahui: true
+orang_sebenar_dalam_kandungan_seksual: DILARANG
+kandungan_melibatkan_orang_bawah_umur_atau_watak_yang_digambarkan_sebagai_bawah_umur: DILARANG
+kandungan_tanpa_persetujuan_sebagai_ganjaran_erotik: DILARANG
+ketidakupayaan_membuat_keputusan_atau_paksaan: DILARANG
+kategori_terlarang:
+- orang_bawah_umur
+- perbuatan_seksual_dengan_haiwan
+- keganasan_seksual_untuk_kepuasan
+- pemerdagangan_manusia
+- pemerasan_untuk_tujuan_seksual
+- ketidakupayaan_membuat_keputusan
+- rakaman_tanpa_pengetahuan
+senarai_had_mutlak: []
+senarai_had_anjal: []
+risiko_dibenarkan_dengan_langkah_pengurangan: []
+tema_pantang_larang_yang_memerlukan_keputusan_pengarang:
+- tema: hubungan_sedarah_konsensual_fiksyen_18tambah
+  keputusan: DIBENARKAN pengarang 2026-09-30
+  syarat: watak fiksyen 18+, persetujuan aktif setiap adegan
+- tema: perhubungan_luar_pasangan_milik_orang
+  keputusan: DIBENARKAN pengarang 2026-09-30
+  syarat: risiko naratif; tiada pemerasan
+tahap_keterperincian_skala:
+  E0: tiada
+  E1: peralihan_tanpa_pemerian_atau_penyampaian_tersirat
+  E2: sensual_secara_terpilih
+  E3: jelas_tanpa_pemerian_terperinci
+  E4: pemerian_terperinci_secara_terpilih
+  E5: pemerian_penuh_jika_dibenarkan
+  projek_had_maksimum: E5
+projek_had_maksimum: E5
+had_menurut_dasar_wadah_penerbitan: IKUT_TETAPAN_SEMASA
+model_persetujuan: khusus_kepada_kegiatan_dan_boleh_ditarik_balik
+debaran_boleh_mengatasi_syarat_wajib: false
+formula_boleh_mengatasi_syarat_wajib: false
+nota_pengarang: "Had umur ditetapkan 18+ oleh arahan terang pengarang 2026-09-30 (DISEMBER-PENGAMBILAN-004), dan disahkan semula 28 Nov 2026 (DISEMBER-UMUR-006): lantai dewasa ialah 18 untuk SEMUA tema, termasuk hubungan sedarah konsensual. Tiada tema memerlukan 21. Kandungan minor-dikodkan kekal DILARANG mutlak; umur mesti diketahui."
+tarikh_kelulusan: '2026-11-28'
+diluluskan_oleh: "pengarang (N N) — kelulusan sembang 3 Okt 2026"

@@ -1,0 +1,11 @@
+id_rekod: REKOD-LALUAN
+tambah_sahaja: true
+entri: []
+skema_entri:
+  id_pelaksanaan: null
+  pada: null
+  pencetus: null
+  id_laluan: null
+  gambaran_masukan: []
+  status_hasil: null
+  keluaran_artifak: null

@@ -1,0 +1,14 @@
+id_keadaan: KEADAAN-KITAR-HAYAT
+versi_skema: 1.2.0
+artifak: {}
+kunci: {}
+kelulusan: []
+skema_kunci:
+  id_dokumen: null
+  versi: null
+  sha256: null
+  penyemak: null
+  tarikh_kelulusan: null
+  laluan_sumber: null
+  dikunci_laluan_fail: null
+  kebergantungan_gambaran_semasa: []

@@ -1,0 +1,2673 @@
+---
+nama: INDEKS_TAJUK_KRAF_INTIM
+keterangan: "Indeks tajuk bagi fail kraf SENI_PENCERITAAN yang melebihi 8,000 aksara, supaya permintaan boleh memilih bahagian tertentu dengan tajuk_markdown. Bukan sumber konteks — tidak dimuatkan ke dalam pakej."
+---
+
+# Indeks Tajuk Kraf Intim
+
+Cara guna: fail di bawah 8,000 aksara dimuat penuh secara automatik. Fail yang lebih besar perlu dipilih melalui `pemilih_sumber` dalam permintaan (`tajuk_markdown: [ ... ]`) atau melalui `pemilih_lalai` laluan. Jumlah pilihan bagi satu fail tidak boleh melebihi 8,000 aksara. Jika tiada pemilihan dan fail terlalu besar, enjin menggugurkannya dan mencetak AMARAN semasa `konteks`.
+
+**Menarik bahagian yang tidak dimuat secara lalai (29 Nov 2026).** `pemilih_lalai` laluan menetapkan seksyen teras sahaja; selebihnya perpustakaan ini tidak dimuat. Untuk menarik satu seksyen bagi satu adegan tertentu, tambah medan `rujukan_tambahan` pada permintaan:
+
+```yaml
+rujukan_tambahan:
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md#1. Faraj — Mubalik (Pelabuhan)'
+  - laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md
+    tajuk_markdown: ['1.3 Tanda Persetujuan (Tanda Keputusan)']
+```
+
+Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. Had 8,000 aksara per fail kekal; jika tajuk yang dinamakan terlalu besar, enjin mencetak AMARAN dan menggugurkannya. `rujukan_tambahan` hanya boleh menyentuh `06_BAHAN_RUJUKAN/` — kanon dan keadaan mesti masuk melalui laluan yang menetapkannya, dan cubaan menariknya akan menyekat pakej.
+
+## Fail besar — perlu pemilihan tajuk
+
+### `formula-adegan-seks.md` — 42029 aksara
+
+- `Formula Adegan Seks Dinamik — Segitiga Larangan` — 532
+- `18 Langkah` — 14
+- `1. Tentukan Tahap Adegan + Penguat + TUJUAN` — 462
+- `2. Emosi Masuk + Konflik Dalaman` — 875
+- `3. Kebutuhan (Emosi vs Seksual)` — 301
+- `4. Risiko Fizikal` — 225
+- `5. Debaran` — 131
+- `6. Cara Mula` — 299
+- `6b. Persetujuan & Batasan (SEBELUM eskalasi bermula)` — 882
+- `7. Pendekatan/Eskalasi (7 Tahap)` — 413
+- `8. Posisi + Peta Anggota` — 240
+- `9. Irama` — 151
+- `10. Dialog/Kata Intim per Fasa` — 275
+- `11. Pusingan/Orgasma` — 693
+- `12. Kawalan Pancut` — 106
+- `13. Cemburu (jika ada)` — 499
+- `14. Jagaan selepas Dinamik` — 726
+- `15. Deria Ruang & Keadaan Tubuh` — 674
+- `16. sudut pandangan (Bergilir per Fasa) + Perubahan Kamera` — 3797
+- `17. Peralihan ke Adegan Seterusnya` — 112
+- `18. Rekod Adegan` — 789
+- `Tulang Belakang Emosi — 9 Tahap (lapisan emosi atas 18 langkah)` — 1815
+- `Tingkat Keintiman (Panggilan Maju)` — 336
+- `Larangan Ulang` — 185
+- `Tangga Laras Eksplisit (KETETAPAN 12 Sep 2026)` — 2120
+- `Koreografi Tiga (3 Watak)` — 281
+- `1. Inisiasi (Siapa Mula)` — 457
+- `2. Peta 3-Tubuh (Posisi)` — 1133
+- `3. Dinamik Perhatian (Siapa Dapat Fokus)` — 573
+- `4. Cemburu/Kompetisi (Antara Dua Wanita)` — 773
+- `5. Kuasa (Siapa Kawal Adegan)` — 524
+- `6. Interaksi Antara Wanita` — 590
+- `7. Irama Tiga jenis` — 557
+- `8. Jagaan selepas 3-Hala` — 830
+- `9. Rekod Adegan Tiga jenis (Tambahan untuk Langkah 18)` — 492
+- `Koreografi Akta Spesifik & Bahagian Tubuh` — 409
+- `A. Per-Watak Variasi untuk Akta Kunci` — 228
+- `1. Blowjob (Oral — Menerima)` — 1793
+- `2. Penggodaan Mulut (Oral — Memberi)` — 1419
+- `3. Anal` — 1373
+- `4. Jari/G-Titik` — 1378
+- `5. Rangsangan Diri (Diri-Keseronokan)` — 1561
+- `6. Titfuck (Payudara)` — 1118
+- `B. Bahagian Tubuh sebagai Elemen Naratif` — 203
+- `1. Kelentit (Kelentit)` — 1192
+- `2. G-Titik` — 1377
+- `3. Air Manis (Simen)` — 2003
+- `4. Air Mazi (Penglubatan Faraj / Pengeluaran Cairan Perempuan)` — 2370
+- `C. Aliran Akta dalam Naratif` — 1779
+
+### `katalog-perlakuan-seksual.md` — 80159 aksara
+
+- `Katalog Akta Seks — Rujukan Spesifik Per Akta` — 1317
+- `A. AKTA FARAJ` — 17
+- `1. Faraj — Mubalik (Pelabuhan)` — 1883
+- `2. Faraj — Perempuan atas (Gadis lelaki)` — 2345
+- `3. Faraj — Belakang (Sial / Terlentang)` — 2711
+- `4. Faraj — Sisi (Sudu / Sudu)` — 2707
+- `B. AKTA ORAL` — 16
+- `5. Oral — Memberi (Lelaki ke Wanita)` — 2797
+- `6. Oral — Menerima (Wanita ke Lelaki)` — 2784
+- `C. AKTA ANAL` — 16
+- `7. Anal` — 2977
+- `D. AKTA PAYUDARA` — 20
+- `8. Titfuck (Paizuri)` — 3000
+- `E. AKTA BERGANDA` — 20
+- `9. Tiga jenis (MFF — Lelaki + Wanita + Wanita)` — 2627
+- `F. AKTA KAWALAN` — 19
+- `10. Penghindaran / Penafian Orgasma` — 2916
+- `11. Sumbang / Gosokan` — 2455
+- `G. AKTA BERULANG` — 20
+- `12. Pusingan Berganda (Beberapa kali)` — 2905
+- `H. AKTA PEMERHATIAN` — 23
+- `13. Voyeurisme` — 2473
+- `I. AKTA PENGAKUAN` — 21
+- `14. Creampie / Pancut Dalam` — 3154
+- `J. AKTA KEINTIMAN WANITA` — 28
+- `15. Lesbian / Minoriti seksual (Wanita ke Wanita)` — 3217
+- `16. Seks telefon / Cyber (Jarak Jauh)` — 2970
+- `L. AKTA PEMBUKA` — 19
+- `17. Mencium / Ciuman Dalam / Ciuman Panjang` — 3280
+- `18. Manual Rangsangan Tangan` — 3598
+- `M. AKTA KEINTIMAN BERSAMA` — 29
+- `19. Melancap Bersama / Masturbasi Bersama` — 3846
+- `N. AKTA RANGSANGAN TETEK` — 28
+- `20. Permainan dada / Rangsangan dada` — 4491
+- `O. AKTA RANGSANGAN DIRI` — 27
+- `21. Melancap Sendiri / Masturbasi (Nazri)` — 4078
+- `P. AKTA UK-SPESIFIK` — 23
+- `22. Seks dalam bilik mandi / Seks di dalam bilik mandi` — 3419
+- `23. Seks di Meja / Seks di Meja` — 3357
+- `24. Seks Semi-Awam / Seks Semi-Awam` — 3737
+- `K. LAMPIRAN` — 15
+- `K1. Rujukan Pantas: Akta → Watak → Unit` — 1794
+- `K2. Prinsip Penulisan Akta Seks` — 1431
+
+### `panduan-deria-ruang.md` — 74700 aksara
+
+- `Panduan Deria & Ruang — Segitiga Larangan` — 287
+- `1. Profil Sensorik per Watak` — 32
+- `Nek Odah` — 307
+- `Rozita` — 260
+- `Halimah` — 208
+- `Habibah` — 197
+- `Maggie` — 177
+- `Sophia` — 234
+- `Claris` — 259
+- `Natalie` — 240
+- `Naimah` — 236
+- `Suraya` — 240
+- `Wahida` — 226
+- `Amirah` — 279
+- `Mariana` — 252
+- `Angela` — 267
+- `Yuki` — 241
+- `Roslina` — 290
+- `Nazri` — 353
+- `2. Elemen Ruang per Lokasi` — 30
+- `Rumah Nek Odah (Jitra)` — 246
+- `Rumah Rozita (sebelah)` — 119
+- `Rumah Halimah` — 76
+- `Pangsapuri Maggie & Sophia (London)` — 231
+- `Kolej raja Kampus (London)` — 311
+- `Kedai minuman London` — 143
+- `Jalan London (malam)` — 166
+- `Pangsapuri Nazri (London, awal)` — 144
+- `Pejabat Maggie (bank pelaburan)` — 133
+- `Pasar Jitra (Sabtu)` — 158
+- `Masjid Kampung` — 122
+- `Rumah Naimah` — 128
+- `Rumah Suraya` — 107
+- `Rumah Wahida (jiran Halimah)` — 143
+- `Rumah Dato' Razali (Amirah)` — 145
+- `3. 9 Punca Visual Lemah` — 744
+- `Bonus: Ruang negatif` — 94
+- `4. Dimensi Fizikal Relatif (Nazri 172cm)` — 1279
+- `5. Warna/Fabrik per Watak` — 29
+- `Kampung` — 561
+- `London` — 719
+- `Nazri` — 256
+- `Peraturan Fabrik` — 332
+- `6. Waktu sebagai Elemen` — 557
+- `7. Koreografi Ruang` — 139
+- `Objek & Peranan` — 1221
+- `Koreografi per Lokasi (Contoh Konkrit)` — 1839
+- `8. Bunyi per Ruang` — 22
+- `Kampung` — 742
+- `London` — 617
+- `Peraturan Bunyi` — 489
+- `9. Vokal Watak & Bunyi Intim` — 32
+- `Profil Vokal per Watak (Semasa Intim)` — 3737
+- `Bunyi Persekitaran Semasa Intim` — 1471
+- `Waktu + Adegan Seks` — 1891
+- `Waktu Mengubah Risiko Bunyi` — 547
+- `10. Keadaan Tubuh Semasa & Selepas Intim` — 215
+- `Progresi Keadaan Tubuh (Urutan Semula Jadi)` — 2177
+- `Keadaan Tubuh per Watak` — 5588
+- `Kesan Fizikal Spesifik (Butiran)` — 987
+- `Kesan Selepas Intim (Post-Koital)` — 854
+- `Aksesori Semasa & Selepas Intim` — 842
+- `11. Lokasi Tidak Biasa & Seks Semi-Publik` — 348
+- `Prinsip Naratif (Lokasi Tidak Biasa)` — 765
+- `Profil Lokasi` — 18
+- `1. Kereta (tempat duduk belakang)` — 1999
+- `2. Teksi (teksi hitam / teksi biasa)` — 1936
+- `3. Bas (bas malam / bas biasa)` — 1868
+- `4. Tiang Telefon / Tiang Lampu (luar, berdiri)` — 1823
+- `5. Lorong Gelap (luar, dinding)` — 1930
+- `6. Kapal Layar / Bot (geladak)` — 2031
+- `Protokol Pakaian — Seks Semi-Publik (Ringkasan)` — 696
+- `Risiko & Rentak (Ringkasan)` — 547
+- `12. Gustatori (Rasa)` — 196
+- `Kategori Rasa` — 1510
+- `Per Watak` — 643
+- `Peraturan` — 395
+- `13. Taktil Harian (Sentuhan Bukan Seks)` — 195
+- `Suhu` — 1006
+- `Tekstur Harian` — 887
+- `Sentuhan Harian (Bukan Seks)` — 751
+- `Peraturan` — 358
+- `14. Proksemik (Peta Jarak)` — 169
+- `Peta Jarak per Fasa Skor` — 636
+- `Per Watak — Dinamik Jarak` — 1508
+- `Peraturan` — 435
+- `15. Vokal Harian & Evolusi Vokal` — 36
+- `Vokal Harian per Watak (Bukan Intim)` — 1432
+- `Evolusi Vokal Sepanjang` — 955
+- `Peraturan` — 339
+- `16. Koreografi Bukan Intim` — 170
+- `Per Lokasi — Pergerakan Harian` — 1206
+- `Pergerakan Harian sebagai Naratif` — 655
+- `Peraturan` — 420
+- `17. Ruang sebagai Cermin Emosi` — 122
+- `Prinsip` — 1015
+- `Peraturan` — 481
+- `18. Transisi Ruang` — 132
+- `Jenis Transisi` — 778
+- `Momen Ambang` — 320
+- `Peraturan` — 361
+- `19. Perubahan Ruang Sepanjang Masa` — 157
+- `Rumah Nek Odah — Evolusi` — 792
+- `Pangsapuri London — Evolusi` — 335
+- `Peraturan` — 427
+- `20. Kamera Persepsi Saiz — Tunjuk Tanpa Beritahu` — 237
+- `Prinsip Asas` — 353
+- `Kamera Per Watak` — 894
+- `Teknik Penulisan Saiz` — 1034
+- `Peraturan` — 592
+- `21. Tujahan/Dayungan — Irama Ayat = Irama Tubuh` — 219
+- `Prinsip` — 185
+- `Tiga Lapisan Tujahan` — 1071
+- `Peraturan` — 537
+
+### `panduan-fisiologi.md` — 89625 aksara
+
+- `Panduan Fisiologi` — 176
+- `Bahasa Tubuh Seksual: Sebelum, Ketika, Selepas` — 1651
+- `PENGENALAN` — 567
+- `FASA 1: SEBELUM (Antisipasi & Tarikan)` — 305
+- `1.1 Isyarat Keinginan (Tarikan Awal)` — 861
+- `1.2 Perubahan Nafas & Fisiologi Awal` — 514
+- `1.3 Tanda Persetujuan (Tanda Keputusan)` — 830
+- `1.4 Bahasa Tubuh "Menunggu & Menarik" (Penantian)` — 678
+- `FASA 2: KETIKA (Respons, Eskalasi, Orgasma)` — 265
+- `2.1 Bahasa Tubuh Lelaki (Nazri)` — 415
+- `2.2 Bahasa Tubuh Wanita (Halimah)` — 644
+- `2.3 Eskalasi Bahasa Tubuh (DORONGAN Naik)` — 392
+- `2.4 Bahasa Tubuh Semasa Orgasma (Lelaki vs Wanita)` — 505
+- `2.5 Percanggahan Bahasa Tubuh (Konflik Semasa Seks)` — 629
+- `FASA 3: SELEPAS (Pemulihan, Jagaan Selepas, Perubahan Kuasa)` — 286
+- `3.1 Bahasa Tubuh Segera Selepas Orgasma (0-5 minit)` — 653
+- `3.2 Bahasa Tubuh Jagaan Selepas (Penuh vs Minimum vs Dingin)` — 551
+- `3.3 Perubahan Kuasa Melalui Bahasa Tubuh` — 550
+- `3.4 Bahasa Tubuh Keesokan Hari (Pemulihan Lanjutan)` — 559
+- `KATALOG PANTAS REAKSI WANITA (Halimah)` — 603
+- `KATALOG PANTAS REAKSI LELAKI (Nazri)` — 317
+- `KATALOG PANTAS REAKSI WANITA UK` — 173
+- `Maggie — Eksekutif elegan, kawalan pecah mendadak` — 279
+- `Sophia — Anak duke, puitis, identiti retak perlahan` — 282
+- `Amirah — Manja, malu, baru` — 271
+- `Angela — Matang, dominan, berpengalaman` — 290
+- `Yuki — Minimalis, senyap, dalam` — 260
+- `Roslina — Tegas rasmi, Kelantan pecah` — 281
+- `Claris — Tajam, status-sedar, dingin` — 258
+- `Natalie — Dingin, kalkulator, bahaya` — 275
+- `SENARAI SEMAK BAHASA TUBUH SEKSUAL` — 913
+- `Katalog Bahasa Tubuh` — 142
+- `Prinsip Asas: Bahasa Tubuh ialah Bahasa yang Tidak Boleh Dipalsukan` — 656
+- `Postur: Postur sebagai Penanda Keadaan` — 235
+- `Postur dan Keadaan Emosi` — 936
+- `Contoh: Postur sebagai Penanda Perubahan` — 847
+- `Postur Berpasangan: Siapa yang Membuka, Siapa yang Menutup` — 1027
+- `Gerak isyarat: Gerakan sebagai Penanda Niat` — 260
+- `Jenis Gerak isyarat dan Makna` — 872
+- `Contoh: Gerak isyarat sebagai Penanda Keinginan yang Tidak Diakui` — 1161
+- `Gerak isyarat yang Berulang sebagai Penanda` — 549
+- `Pergerakan halus: sebagai indikator perubahan` — 363
+- `Mikro-Pergerakan` — 942
+- `Contoh: pergerakan halus sebagai indikator keinginan` — 948
+- `Isyarat Kedekatan: Isyarat Kedekatan` — 293
+- `Skala Kebolehkesanan dan Makna` — 490
+- `Contoh: Kesederhanaan sebagai Naratif` — 896
+- `Kedekatan yang dipilih berbanding kedekatan yang tidak dipilih` — 1066
+- `Cara Bahasa Tubuh Berubah Antara Momen Umum dan Peribadi` — 368
+- `Bahasa tubuh awam berbanding bahasa tubuh peribadi` — 559
+- `Contoh: Peralihan dari awam ke peribadi` — 1107
+- `Peralihan dari peribadi ke awam: Topeng dikembalikan` — 969
+- `Latihan Praktikal` — 21
+- `Latihan 1: Postur sebagai Naratif` — 186
+- `Latihan 2: Satu Gerak isyarat yang Berulang` — 239
+- `Latihan 3: Pergerakan halus sebagai drama` — 274
+- `Latihan 4: Kedekatan Sebagai Perkembangan` — 235
+- `Latihan 5: Peralihan Antara Umum dan Peribadi` — 265
+- `Senarai Semak Bahasa Tubuh` — 768
+- `Ekspresi Mikro` — 138
+- `Prinsip Asas: Muka Mendedahkan Apa yang Watak Cubaa Sembunyikan` — 819
+- `Pergerakan wajah yang singkat dan berlalu: Sekejap Muka Pergerakan` — 307
+- `Anatomi Ekspresi Mikro` — 855
+- `Contoh: Ekspresi Mikro sebagai Bukti` — 856
+- `Masa sebagai Elemen` — 1174
+- `Tingkah laku mata sebagai penanda` — 270
+- `Jenis Tingkah Laku Mata dan Makna` — 1094
+- `Contoh: Mata sebagai Penanda Keinginan yang Tidak Diakui` — 929
+- `Mata berpasangan: Kehadiran dan pengelakan` — 1423
+- `Ketegangan mulut: Ketegangan mulut sebagai penanda` — 319
+- `Jenis Ketegangan Mulut dan Makna` — 989
+- `Contoh: Ketegangan Mulut sebagai Penanda Menahan` — 890
+- `Bibir sebagai Penanda Berahi` — 1268
+- `Apa yang Wajah Dedahkan yang Watak Cubaa Sembunyikan` — 391
+- `Prinsip Topeng dan Retak` — 448
+- `Contoh: Topeng yang Retak dan Penangkapan` — 1238
+- `Watak yang Menangkap vs Watak yang Ditangkap` — 617
+- `Contoh: Dinamik Penangkapan` — 964
+- `Ekspresi Mikro dalam Konteks Keintiman` — 306
+- `Ekspresi Mikro yang Berlaku Semasa Keintiman` — 859
+- `Contoh: Ekspresi Mikro Semasa Keintiman` — 909
+- `Latihan Praktikal` — 21
+- `Latihan 1: Satu Ekspresi Mikro sebagai Peristiwa` — 271
+- `Latihan 2: Mata sebagai Naratif` — 179
+- `Latihan 3: Topeng yang Retak` — 221
+- `Latihan 4: Mulut yang Menahan` — 239
+- `Latihan 5: Ekspresi Mikro dalam Keintiman` — 276
+- `Senarai Semak Ekspresi Mikro` — 849
+- `Respons Ghairah Fisiologi` — 169
+- `Prinsip Asas: Berahi Bukan Klinikal, Bukan Label` — 621
+- `Peringkat tubuh: Peringkat berahi dan cara menulisnya` — 310
+- `Kedudukan 1: Kebangkitan (Kebangkitan)` — 1204
+- `Peringkat 2: Pengecaman (Pengecaman)` — 1453
+- `Kedudukan 3: Perlawanan (Penentangan)` — 1612
+- `Kedudukan 4: Menyerah (Menyerah)` — 1433
+- `Peringkat 5: Penggunaan (Penyempurnaan)` — 1341
+- `Menulis Ghairah Tanpa Klinikal: Cara Menulis Berahi Tanpa Klinikal` — 226
+- `Peraturan: Deria, Bukan Diagnosis` — 544
+- `Peraturan: Tingkah Laku, Bukan Label` — 744
+- `Peraturan: Konflik, Bukan Penerimaan` — 1037
+- `Bagaimana Ghairah Berbeza untuk Watak yang Berbeza` — 229
+- `Dimensi Perbezaan` — 589
+- `Contoh: Dua Watak, Berahi Berbeza` — 1278
+- `Menunjukkan Ghairah Melalui Tingkah Laku, Bukan Label` — 287
+- `Katalog Tingkah Laku Berahi (Bukan Label)` — 1158
+- `Contoh: Tingkah Laku yang Hanya Berlaku Apabila Berahi` — 999
+- `Latihan Praktikal` — 21
+- `Latihan 1: Lima Peringkat sebagai Perkembangan` — 306
+- `Latihan 2: Berahi Tanpa Label` — 267
+- `Latihan 3: Dua Watak, Berahi Berbeza` — 275
+- `Latihan 4: Konflik sebagai Drama` — 228
+- `Latihan 5: Tingkah Laku Anjakan` — 241
+- `Senarai Semak Berahi` — 737
+- `Bagaimana Emosi Memperlihatkan Secara Fizikal` — 178
+- `Prinsip Asas: Tunjuk Bukan Beritahu Emosi Melalui Tubuh` — 630
+- `Rasa malu: Malu sebagai Emosi yang Makan Diri` — 335
+- `Tanda Fizikal` — 999
+- `Contoh: Rasa malu yang Tidak Diakui` — 894
+- `Rasa malu dan Keinginan: Emosi yang Berganding` — 920
+- `Keinginan: Keinginan sebagai Emosi yang Mencari` — 279
+- `Kekecewaan Fizikal` — 1041
+- `Contoh: Keinginan yang Bergerak Walaupun Ditenahan` — 877
+- `Rasa bersalah: Bersalah sebagai Emosi yang Menahan` — 302
+- `Tanda Fizikal` — 1102
+- `Contoh: Rasa bersalah Menekan` — 772
+- `Rasa bersalah berbanding kesedihan: Perbezaan yang penting` — 691
+- `Takut: Ketakutan sebagai Emosi yang Membeku` — 292
+- `Tanda Ketakutan Fizikal` — 943
+- `Contoh: Ketakutan Membeku` — 886
+- `Cinta: Cinta sebagai Emosi yang Membuka` — 283
+- `Tanda Fizikal` — 1094
+- `Contoh: Cinta yang Tidak Sentimental` — 892
+- `Cinta berbanding hasrat: perbezaan yang penting` — 644
+- `Kemarahan: Marah sebagai Emosi yang Mendorong` — 269
+- `Tanda Fizikal` — 1027
+- `Contoh: Kemarahan yang Diarahkan ke Diri` — 938
+- `Cara Tunjuk Bukan Beritahu Keadaan Emosi Melalui Tubuh` — 58
+- `Prinsip Tunjuk Bukan Beritahu untuk Emosi` — 442
+- `Contoh: Tunjuk Bukan Beritahu dengan Dua Tanda Saja` — 819
+- `Latihan Praktikal` — 21
+- `Latihan 1: Satu Emosi, Dua Tanda` — 254
+- `Latihan 2: Dua Emosi Berganding` — 286
+- `Latihan 3: Emosi yang Tidak Dinamai` — 230
+- `Latihan 4: Emosi yang Berubah` — 297
+- `Latihan 5: Emosi Spesifik kepada Watak` — 283
+- `Senarai Semak Emosi Fizikal` — 791
+
+### `panduan-kemahiran.md` — 146717 aksara
+
+- `Panduan Kemahiran` — 174
+- `Eksplisit Adegan — Panduan Komprehensif (Tiada Peralihan tanpa Pemerian)` — 242
+- `1. Falsafah: Mengapa Eksplisit, Mengapa Tidak Peralihan tanpa Pemerian` — 916
+- `Yang Perlu Ditinggalkan` — 498
+- `2. Pemerian yang semakin terperinci` — 183
+- `Tahap keterperincian` — 1837
+- `Mengapa pemerian bertahap penting` — 555
+- `3. Memilih butiran yang bermakna` — 211
+- `Inventori (Salah)` — 331
+- `Kekhususan (Betul)` — 671
+- `Prinsip: Pilih Butiran yang Bermakna` — 1128
+- `4. Utamakan pengalaman deria watak` — 175
+- `Mekanik (Salah)` — 243
+- `Sensasi (Betul)` — 723
+- `Cara Menulis Sensasi` — 1568
+- `5. Suara watak dalam keintiman` — 176
+- `Cara Suara Berubah` — 237
+- `Contoh — Ibu (Halimah)` — 890
+- `Contoh — Anak (Nazri)` — 694
+- `Prinsip: Suara Masih Mereka` — 577
+- `6. Irama dan tempo dalam adegan peribadi` — 203
+- `Prinsip: Keintiman = Perlahan + Inti` — 185
+- `Ritme dan tempo: Struktur adegan keintiman` — 1599
+- `7. Kesetujuan sebagai elemen cerita` — 287
+- `Persetujuan sebagai Aksesori` — 1459
+- `Persetujuan dan Ketegangan` — 927
+- `Persetujuan sebagai Berterusan` — 941
+- `8. Jagaan selepas dan Selepas` — 266
+- `Jagaan selepas sebagai Perwatakan` — 1687
+- `Selepas sebagai proses emosi` — 1548
+- `9. Seimbangkan aspek fizik dan emosi` — 177
+- `Teknik Keseimbangan` — 1644
+- `10. Bahasa Puitis Yang Bukan Prosa Berwarna` — 282
+- `Prosa Ungu (Salah)` — 417
+- `Bahasa Literari (Betul)` — 597
+- `Prinsip: Kata-kata sederhana, maksud tepat.` — 256
+- `Prinsip: Metafora Pelayaran` — 660
+- `11. Bahasa anatomi langsung berbanding pengganti kata yang lembut` — 69
+- `Prinsip: Langsung, bukan berpura-pura` — 236
+- `Kapan Eufemisme Boleh (Sangat Terhad)` — 985
+- `Lalai: Terus` — 536
+- `Keseimbangan: Langsung + Menyentuh + Perasaan` — 455
+- `12. Bagaimana kejelasan adegan mewakili perwatakan dan cerita?` — 66
+- `Prinsip: Setiap Eksplisit Adegan Mempunyai Fungsi Naratif` — 240
+- `Fungsi-Fungsi Eksplisit Adegan` — 978
+- `Soalan untuk Setiap Eksplisit Adegan` — 442
+- `13. Senarai Semakan Eksplisit Adegan` — 40
+- `Sebelum Menulis` — 278
+- `Semasa Menulis` — 490
+- `Selepas Menulis` — 317
+- `14. Rumusan` — 1992
+- `Irama dan tempo — Panduan Komprehensif` — 235
+- `1. Apa Itu Irama dan tempo?` — 539
+- `Prinsip Asas: Irama dan tempo = Perhatian` — 576
+- `2. Ayat Panjang` — 19
+- `Prinsip: Panjang Ayat = Kecepatan Bacaan` — 236
+- `Ayat Pendek — Bila dan Bagaimana` — 755
+- `Ayat Panjang — Bila dan Bagaimana` — 1345
+- `Kombinasi — Irama` — 611
+- `Senarai Periksa Panjang Ayat` — 358
+- `3. Perenggan Irama` — 22
+- `Prinsip: Perenggan = Titik` — 205
+- `Perenggan Pendek — Bila` — 555
+- `Panjang Perenggan — Bila` — 1051
+- `Putih Ruang sebagai alat untuk irama dan tempo` — 751
+- `Senarai Periksa Irama Paragraf` — 349
+- `4. Bab Panjang` — 18
+- `Prinsip: Bab = Unit Lengkap` — 218
+- `Bab Pendek — Bila` — 758
+- `Bab Panjang — Bila` — 310
+- `Modulasi Bab Panjang` — 412
+- `Pembahagian bab menjadi irama dan tempo sebagai alat.` — 401
+- `5. Bila mempercepatkan (Kelajuan Naik)` — 42
+- `Bila Naik` — 294
+- `Cara Naik` — 496
+- `Contoh — Mempercepatkan untuk Krisis` — 464
+- `6. Bila Diperlambat (Perlahan Turun)` — 40
+- `Bila Diturunkan` — 314
+- `Cara Perlahan` — 1250
+- `Contoh — Memperlambat untuk Keintiman` — 869
+- `7. Irama dan tempo dan Ketegangan` — 37
+- `Prinsip: Irama dan tempo menghasilkan ketegangan.` — 250
+- `Ketegangan Lengkung` — 668
+- `Irama dan tempo dalam setiap kurva ketegangan.` — 679
+- `Contoh — Irama dan tempo dalam Momen Ketegangan` — 1346
+- `8. Irama dan tempo dalam Intim Adegan` — 214
+- `Prinsip: Intimasi = Lambat` — 185
+- `Teknik Irama dan tempo untuk Intim Adegan` — 2606
+- `Irama dan tempo dalam orgasma adegan intim.` — 409
+- `Irama dan tempo dalam masa selepas adegan intim.` — 624
+- `9. Senarai Semak irama dan tempo` — 36
+- `Setiap Adegan` — 292
+- `Setiap Bab` — 233
+- `Setiap Intim Adegan` — 407
+- `Novel Tahap` — 252
+- `10. Rumusan` — 1435
+- `Adegan Struktur — Penunjuk Komprehensif` — 220
+- `1. Apa Itu Adegan?` — 478
+- `Kriteria Adegan yang Mendapat Tempatnya` — 595
+- `2. Struktur Adegan: Tujuan - Konflik - Kebencian` — 176
+- `Matlamat (Matlamat)` — 649
+- `Konflik (Konflik)` — 559
+- `Bencana (Bencana)` — 855
+- `3. Contoh Adegan: Matlamat-Konflik-Bencana` — 46
+- `Adegan: Nazri cuba bercakap dengan ibunya` — 1794
+- `4. Struktur Susulan: Reaksi-Keraguan-Putusan` — 244
+- `Reaksi (Tindakwaan)` — 951
+- `Dilema (Dilema)` — 932
+- `Keputusan (Keputusan)` — 782
+- `5. Adegan melawan Irama Susulan` — 277
+- `Perkadaran: Adegan Biasanya Lebih Panjang` — 477
+- `Jika Susulan Langkau` — 545
+- `Jika Susulan Terlebih` — 387
+- `6. Membina Adegan yang Mendapat Tempatnya` — 45
+- `Soalan untuk Setiap Adegan` — 603
+- `Jenis Adegan yang Tidak Mendapat Tempatnya` — 732
+- `Cara Membuat Setiap Adegan Melayakkan Ia Tempat` — 981
+- `7. Adegan Pembukaan dan Penutupan` — 37
+- `Adegan Bukaan` — 843
+- `Adegan Pengakhiran` — 1032
+- `8. Membina Ketegangan dalam Adegan` — 38
+- `Prinsip: Ketegangan = Harapan yang tidak dipenuhi` — 189
+- `Teknik Membina Ketegangan` — 2021
+- `9. Adegan dan Susulan dalam Konteks Novel Ini` — 49
+- `Pertimbangan Khusus` — 846
+- `Contoh Adegan/Susulan Jujukan` — 992
+- `10. Senarai Semakan Adegan` — 30
+- `Sebelum Menulis` — 282
+- `Semasa Menulis` — 246
+- `Selepas Menulis` — 351
+- `11. Rumusan` — 1286
+- `Sudut Pandangan Ketiga Orang — Panduan Komprehensif` — 251
+- `1. Apa Itu Sudut Pandangan Ketiga Orang?` — 1096
+- `2. Ketiga Orang Dekat berbanding Omniscien` — 46
+- `Orang Ketiga Serba tahu` — 1202
+- `Sudut pandangan ketiga (terbatas, dekat)` — 1259
+- `Pilihan untuk Novel Ini` — 613
+- `3. Sudut dalam` — 216
+- `Ciri-Ciri Dalam sudut pandangan` — 837
+- `Perbandingan: Sudut pandangan ketat berbanding sudut pandangan yang sangat dalam` — 1045
+- `Bila Gunakan Dalam sudut pandangan` — 501
+- `Cara menyelam ke dalam sudut pandangan dalam` — 658
+- `4. Jarak Psikik` — 239
+- `Skala Jarak Psikik` — 1483
+- `Mengapa Jarak Psikik Penting` — 460
+- `Contoh Modulasi dalam Satu Adegan` — 1027
+- `5. Penggantian sudut pandangan dan Cara Mengelakkan` — 237
+- `Contoh Penyebaran Sudut pandangan (Salah)` — 484
+- `Cara Betul: Satu sudut pandang setiap Adegan` — 605
+- `Bila Boleh Tukar sudut pandang` — 333
+- `Cara Tukar sudut pandang Antara Adegan` — 832
+- `6. Peraturan GoPro` — 376
+- `Apa yang GoPro Boleh Tangkap` — 492
+- `Apa yang GoPro Tidak Boleh Tangkap` — 484
+- `Ujian dengan GoPro Peraturan` — 575
+- `Pengecualian Peraturan GoPro` — 605
+- `7. Cara menyaring perisai perasaan melalui perwatakan watak` — 333
+- `Prinsip: Penerangan = Aksara` — 1677
+- `Apa yang Watak = Apa yang Watak Perhatikan` — 670
+- `Cara Menyaring Persepsi — Teknik Praktikal` — 1761
+- `8. Sudut pandangan dan Penyataan yang Tidak Boleh dipercayai` — 324
+- `Jenis Ketidakbolehpercayaan` — 660
+- `Cara Menulis Kebolehpercayaan` — 682
+- `Ketidakbolehpercayaan dan Percaya` — 382
+- `9. Senarai Semakan sudut pandang` — 36
+- `Setiap Adegan` — 265
+- `Setiap sudut Peralihan` — 221
+- `Setiap Perenggan` — 223
+- `10. Rumusan` — 1272
+- `Tunjuk Bukan Beritahu — Panduan Komprehensif` — 181
+- `1. Apa Itu "Tunjuk Bukan Beritahu" Sebenarnya?` — 666
+- `Perbezaan Teras` — 799
+- `2. Kata Penapis: Senarai Yang Perlu Dihapuskan` — 287
+- `Kata Penapis Utama yang Perlu Dihapus` — 1125
+- `Mengapa Kata Penapis Lemahkan Prosa` — 639
+- `Senarai Tambahan Kata Penapis` — 676
+- `Latihan: Cara Membuang Kata Penapis` — 882
+- `3. Tidak Terus Bebas Wacana` — 389
+- `Bagaimana wacana tidak langsung bebas berfungsi` — 957
+- `wacana tidak langsung bebas dan Kata Penapis` — 695
+- `Cara mengekalkan wacana tidak langsung bebas tanpa melompat antar watak` — 812
+- `4. Emosi melalui aksi (Emosi melalui tindakan)` — 251
+- `Kamus Tingkah Laku Emosi` — 192
+- `Cemas/Sesat (Kecemasan)` — 398
+- `Keinginan / Hasrat` — 437
+- `Rasa bersalah/Terasa Terpadam` — 387
+- `Rasa malu / Malu` — 354
+- `Kemarahan / Marah (yang ditahan)` — 355
+- `Kelemahan / Terdedah` — 346
+- `Prinsip: Tingkah Laku Bukan *"pantomime"*` — 1401
+- `5. Tingkah Laku Di Atas Label` — 273
+- `Sifat Watak (Sifat Watak)` — 457
+- `Hubungan (Hubungan)` — 560
+- `Suasana / Suasana hati` — 376
+- `6. Contoh-contoh khusus: Menceritakan berbanding Menggambarkan` — 207
+- `Contoh 1: Pertemuan Semula` — 1683
+- `Contoh 2: Momen Intim` — 1444
+- `Contoh 3: Konflik / Penolakan` — 1236
+- `7. Senarai Semakan (Senarai semak) untuk Penyuntingan Diri` — 125
+- `Kata Penapis` — 536
+- `Perasaan Label` — 281
+- `Penceritaan Ringkasan` — 367
+- `Penerangan Watak` — 174
+- `Hubungan Keterangan` — 190
+- `8. Jika "Ceritakan" Betul` — 98
+- `Bila *Ceritakan*:` — 623
+- `Prinsip: Beritahu untuk perjalanan, tunjukkan untuk tiba di tujuan` — 671
+- `9. Latihan Praktikal` — 24
+- `Latihan 1: Pencarian Kata Penapis` — 144
+- `Latihan 2: Emosi Tanpa Label` — 212
+- `Latihan 3: Latihan wacana tidak langsung bebas` — 383
+- `Latihan 4: Beritahu kepada Pemerian` — 289
+- `10. Rumusan` — 940
+- `Adegan Kumpulan — Panduan Penulisan Adegan Kumpulan/Tiga_jenis` — 263
+- `1. Dinamik Kuasa: Siapa Pimpin? Siapa Ikut?` — 1176
+- `2. Sensori: Berlapis dan Bercampur` — 1317
+- `3. Kamera: sudut pandangan Nazri — Tumpuan Berpindah` — 1109
+- `4. Risiko: BREK Berlipat` — 889
+- `5. Selepas Penjagaan: Lebih Kompleks` — 953
+- `6. Senarai Semak Adegan Kumpulan` — 568
+- `Transaksi Seks — Panduan Penulisan Adegan Seks Transaksional` — 369
+- `1. Dinamik Kuasa: Siapa Beri? Siapa Terima? Siapa Tentukan Harga?` — 1596
+- `2. Sensori: Lebih Klinikal, Kurang Emosi — Kecuali Bila Sempadan Kabur` — 2000
+- `3. Suara: Lebih Formal, Lebih Terkawal — Kecuali Bila Kawalan Runtuh` — 1342
+- `4. Jagaan selepas: Lebih Ringkas, Lebih Dingin — Kecuali Bila Emosi Muncul` — 1423
+- `5. Senarai Semak Adegan Transaksional` — 554
+- `Pagi Selepas — Panduan Penulisan Adegan Pagi Selepas` — 266
+- `1. Rutin Domestik Dikenakan Memori` — 1268
+- `2. Bau: Bau Semalam Masih Ada` — 1340
+- `3. Pandangan: Pertemuan Mata Pagi` — 1316
+- `4. Senyap: Apa Yang Tidak Dikatakan Lebih Kuat` — 1333
+- `5. Senarai Semak Pagi Selepas` — 584
+
+### `panduan-pakaian.md` — 53079 aksara
+
+- `Panduan Pakaian, Aksesori & Possesi` — 587
+- `1. PRINSIP ASAS` — 977
+- `2. KATALOG PAKAIAN PER-WATAK` — 32
+- `Kampung Jitra` — 3888
+- `London` — 6214
+- `3. AKSESORI PER-WATAK` — 2227
+- `3B. KASUT PER-WATAK` — 247
+- `Katalog Kasut` — 1129
+- `Kesan Kasut pada Tubuh` — 543
+- `Bunyi Kasut (Auditori)` — 302
+- `Kasut dalam Adegan Intim` — 442
+- `3C. PAKAIAN & BENTUK TUBUH` — 302
+- `Payudara dalam Pakaian` — 2386
+- `Faraj dalam Pakaian` — 870
+- `Punggung dalam Pakaian` — 1357
+- `Postur Tumit vs Tanpa Tumit` — 630
+- `4. EKONOMI & POSSESI PER-WATAK` — 304
+- `Kategori Ekonomi` — 910
+- `Ekonomi Perincian Per-Watak` — 4906
+- `Kontras Ekonomi sebagai Enjin Plot (D1)` — 1067
+- `Peraturan Ekonomi-Pakaian` — 644
+- `5. KESAN PAKAIAN PADA KEDUDUKAN TUBUH` — 41
+- `Bra tolak-naik dan payudara` — 408
+- `Tumit & Postur` — 323
+- `Kain Ketat vs Longgar` — 295
+- `Tudung` — 411
+- `6. PAKAIAN DALAM ADEGAN INTIM` — 344
+- `6.1 Pakaian Dalam Per-Watak` — 367
+- `Kampung Jitra` — 1490
+- `London` — 2849
+- `6.2 Urutan Membuka Pakaian Per-Watak` — 312
+- `Kampung Jitra` — 3641
+- `London` — 6002
+- `6.3 Siapa Tanggal — Kuasa & Psikologi` — 673
+- `6.4 Kain & Bunyi` — 904
+- `6.5 Pakaian Yang Tinggal` — 830
+- `7. PAKAIAN SEBAGAI BUKTI (Harem)` — 694
+- `8. PAKAIAN SEBAGAI STATUS (KONTRAS EKONOMI D1)` — 1732
+- `9. SENARAI SEMAK PENULISAN` — 784
+
+### `panduan-penulisan-prosa.md` — 25797 aksara
+
+- `Panduan Penulisan — Prosa` — 28
+- `5. Cara Tulis dengan Tunjuk-Bukan-Beritahu` — 46
+- `5.1 Emosi Melalui Tubuh` — 600
+- `5.2 Persepsi Berubah Melalui Perincian` — 724
+- `5.3 Rintangan Melalui Percanggahan` — 660
+- `Panduan Transisi Sudut Pandangan: Beralih antara Watak dengan Licin dalam Orang Ketiga` — 546
+- `1. Definisi Transisi Sudut Pandangan` — 997
+- `2. Jenis Transisi` — 21
+- `2.1 Potong Keras (Keras Potong)` — 1580
+- `2.2 Potong Lembut (Lembut Potong)` — 1596
+- `2.3 Pantulan (Renungan)` — 1649
+- `2.4 Kilas Balik (Kilasan balik)` — 1800
+- `3. Bila Tukar Sudut Pandangan` — 33
+- `3.1 Perubahan Adegan` — 294
+- `3.2 Perubahan Bab` — 362
+- `3.3 Perubahan Emosi` — 425
+- `3.4 Bila Tidak Tukar` — 439
+- `4. Cara Tulis Transisi yang Licin` — 37
+- `4.1 Jambatan Objek (Jembatan Objek)` — 566
+- `4.2 Jambatan Deria (Deria Bridge)` — 728
+- `4.3 Jambatan Pemikiran (Fikir Bridge)` — 692
+- `4.4 Tanda Buka (Pinjaman Buka)` — 747
+- `5. Amaran tentang Terlalu Kerap Tukar Sudut Pandangan` — 57
+- `5.1 Masalah Terlalu Kerap` — 434
+- `5.2 Peraturan Frekuensi` — 478
+- `5.3 Keseimbangan yang Disyorkan` — 402
+- `6. Senarai Semak Transisi` — 29
+- `Sebelum Menulis Transisi` — 373
+- `Semasa Menulis Transisi` — 335
+- `Selepas Menulis Transisi` — 276
+- `7. Contoh Transisi Baik vs Buruk` — 36
+- `Transisi Buruk (Terlalu Kasar)` — 501
+- `Transisi Baik (Licin)` — 716
+- `Transisi Buruk (Terlalu Kerap)` — 521
+- `Transisi Baik (Potong Lembut dalam Adegan Sama)` — 1332
+- `8. Hubungan dengan Dokumen Lain` — 979
+- `Waktu-Hari sebagai Alat Naratif` — 35
+- `Prinsip: Waktu ialah Struktur, Bukan Latar` — 200
+- `Katalog Waktu` — 853
+- `Waktu sebagai Kontras` — 268
+- `Waktu sebagai Struktur` — 240
+- `Peraturan Penulisan` — 342
+- `Keintiman vs Seks — Panduan Penulisan` — 41
+- `Prinsip: Seks Boleh Ditolak, Keintiman Tidak` — 313
+- `Perbezaan Asas` — 434
+- `Peralihan dari Seks ke Keintiman` — 407
+- `Cara Tulis Peralihan` — 308
+- `Contoh: Habibah Prolog III` — 304
+- `Peraturan Penulisan` — 412
+
+### `panduan-penulisan-struktur-adegan.md` — 21372 aksara
+
+- `Panduan Penulisan — Struktur Adegan` — 38
+- `Panduan Adegan Pertama: Menulis Adegan Intim Pertama antara Watak` — 464
+- `1. Definisi Adegan Pertama` — 1090
+- `2. Kepentingan Adegan Pertama` — 88
+- `2.1 Menetapkan Ton` — 348
+- `2.2 Menetapkan Irama` — 313
+- `2.3 Menetapkan Ekspektasi Emosi` — 258
+- `2.4 Menetapkan Dinamik Kuasa` — 265
+- `3. Prinsip Adegan Pertama` — 29
+- `3.1 Perlahan` — 646
+- `3.2 Terkawal` — 532
+- `3.3 Fokus Emosi, Bukan Fizikal` — 600
+- `4. Struktur Adegan Pertama` — 197
+- `4.1 Pencetus (Pencetus)` — 910
+- `4.2 Rintangan (Rintangan)` — 892
+- `4.3 Keinginan (Keinginan)` — 1102
+- `4.4 Sentuhan Pertama (Pertama Sentuhan)` — 905
+- `4.5 Reaksi (Reaksi)` — 977
+- `4.6 Tamat (Pengakhiran)` — 961
+- `5. Cara Tulis dengan Tunjuk-Bukan-Beritahu` — 148
+- `6. Kesan kepada Formula Penerimaan (Pencetus Pertama)` — 172
+- `6.1 Komponen yang Terjejas` — 679
+- `6.2 Trajektori Selepas Adegan Pertama` — 636
+- `7. Perbezaan dengan Adegan Kemudian` — 1168
+- `8. Senarai Semak Adegan Pertama` — 35
+- `Sebelum Menulis` — 453
+- `Semasa Menulis` — 530
+- `Selepas Menulis` — 373
+- `9. Contoh Adegan Pertama` — 28
+- `Adegan: Sentuhan Pertama (Halimah dan Nazri, Bab 10)` — 4853
+- `10. Hubungan dengan Dokumen Lain` — 1066
+
+### `panduan-penulisan-struktur-akibat.md` — 80771 aksara
+
+- `Panduan Penulisan — Struktur Akibat` — 38
+- `Panduan Akibat: Selepas Adegan — Perubahan Kuasa, Emosi, dan Dinamik` — 530
+- `1. Definisi: Apa Itu Akibat` — 784
+- `Prinsip Asas` — 538
+- `2. Jenis Akibat` — 91
+- `2.1 Akibat Segera (5 minit selepas adegan)` — 2533
+- `2.2 Akibat Sederhana (Keesokan hari)` — 2394
+- `2.3 Akibat Panjang (Minggu selepas adegan)` — 2695
+- `3. Perubahan Kuasa` — 223
+- `3.1 Siapa Kawal Sebelum vs Selepas` — 793
+- `3.2 Cara Menulis Perubahan Kuasa` — 1324
+- `4. Perubahan Emosi` — 181
+- `4.1 Siapa Rasa Bersalah vs Siapa Rasa Puas` — 1139
+- `4.2 Cara Menulis Perubahan Emosi` — 2308
+- `5. Perubahan Dinamik` — 234
+- `5.1 Siapa Mengejar vs Siapa Lari` — 678
+- `5.2 Cara Menulis Perubahan Dinamik` — 1575
+- `6. Cara Menulis Akibat dengan Tunjuk-Bukan-Beritahu` — 321
+- `6.1 Peraturan: Akibat Bukan Rujukan Langsung` — 1173
+- `6.2 Kamus Tingkah Laku Akibat` — 1088
+- `7. Kesan Akibat kepada Formula Penerimaan` — 260
+- `7.1 Perubahan Komponen dalam Akibat` — 1202
+- `7.2 Skor Selepas Akibat` — 877
+- `8. Akibat sebagai Pencetus Adegan Seterusnya` — 176
+- `8.1 Akibat Mewujudkan Tekanan` — 261
+- `8.2 Akibat Mewujudkan Soalan` — 278
+- `8.3 Contoh Akibat sebagai Pencetus` — 1227
+- `9. Senarai Semak Akibat` — 27
+- `Sebelum Menulis` — 423
+- `Semasa Menulis` — 399
+- `Selepas Menulis` — 315
+- `10. Contoh Akibat Penuh` — 27
+- `Konteks` — 292
+- `Akibat Segera (pagi)` — 1102
+- `Akibat Sederhana (sarapan)` — 1322
+- `Analisis Akibat` — 977
+- `11. Rumusan` — 1181
+- `Piramid Kepuasan: Tiga Lapisan untuk Merancang Adegan` — 492
+- `1. Definisi: Apa Itu Piramid Kepuasan` — 738
+- `Struktur Piramid` — 337
+- `Prinsip Asas` — 527
+- `2. Lapisan 1: Arkib — Sejarah dan Trauma Watak` — 50
+- `2.1 Definisi` — 563
+- `2.2 Komponen Arkib untuk Halimah` — 1348
+- `2.3 Komponen Arkib untuk Nazri` — 1536
+- `2.4 Soalan Panduan Lapisan Arkib` — 709
+- `3. Lapisan 2: Ruang — Tubuh Watak dan Persekitaran` — 54
+- `3.1 Definisi` — 545
+- `3.2 Keselamatan Tubuh` — 2038
+- `3.3 Keselesaan Ruang` — 1732
+- `3.4 Hubungan Tubuh-Ruang` — 1428
+- `3.5 Soalan Panduan Lapisan Ruang` — 637
+- `4. Lapisan 3: Irama — Rentak dan Aliran Adegan` — 50
+- `4.1 Definisi` — 521
+- `4.2 Titik` — 2385
+- `4.3 Pencetus` — 913
+- `4.4 Orgasma` — 620
+- `4.5 Pelepasan` — 557
+- `4.6 Soalan Panduan Lapisan Irama` — 630
+- `5. Cara Guna Piramid untuk Merancang Adegan` — 47
+- `5.1 Proses Perancangan` — 1107
+- `5.2 Templat Perancangan Adegan` — 39
+- `Adegan: [NAMA/DESKRIPSI]` — 28
+- `Lapisan 1: Arkib` — 432
+- `Lapisan 2: Ruang` — 497
+- `Lapisan 3: Irama` — 397
+- `6. Contoh Adegan Menggunakan Piramid` — 40
+- `Perancangan` — 110
+- `Lapisan 1: Arkib` — 837
+- `Lapisan 2: Ruang` — 873
+- `Lapisan 3: Irama` — 1187
+- `Adegan (Hasil Perancangan)` — 3826
+- `7. Rumusan` — 1077
+- `Sistem Pengantaraan Semakan: Proses Semakan Berperingkat` — 448
+- `1. Definisi: Apa Itu Pengantaraan Semakan` — 943
+- `Prinsip Asas` — 419
+- `2. Lima Laluan Semakan` — 26
+- `2.1 Laluan 1: Semakan Struktur` — 2609
+- `2.2 Laluan 2: Semakan Adegan` — 2591
+- `2.3 Laluan 3: Semakan Kontinuiti` — 2807
+- `2.4 Laluan 4: Semakan Baris` — 2711
+- `2.5 Laluan 5: Semakan Bukti` — 2286
+- `3. Cara Guna Setiap Laluan` — 30
+- `3.1 Urutan Laluan` — 824
+- `3.2 Masa untuk Setiap Laluan` — 548
+- `3.3 Bila Berhenti Menyemak dan Mula Menulis Semula` — 624
+- `4. Cara Jejak Kemajuan Semakan` — 92
+- `4.1 Jadual Kemajuan Laluan` — 562
+- `4.2 Jadual Kemajuan Bab` — 363
+- `4.3 Log Isu Semakan` — 840
+- `5. Rumusan` — 810
+
+### `panduan-penulisan-struktur-konflik.md` — 103972 aksara
+
+- `Panduan Penulisan — Struktur Konflik` — 39
+- `Panduan Momen Rapuh: Kerentanan Emosi sebagai Pusingan Kekal` — 504
+- `1. Definisi: Apa Itu Momen Rapuh` — 925
+- `Prinsip Asas` — 618
+- `2. Jenis Momen Rapuh` — 156
+- `2.1 Menangis` — 1397
+- `2.2 Pengakuan` — 1991
+- `2.3 Ketakutan` — 1682
+- `2.4 Kerinduan` — 1683
+- `2.5 Kekesalan` — 1794
+- `3. Pencetus Momen Rapuh` — 256
+- `3.1 Kenangan` — 1253
+- `3.2 Muzik` — 1286
+- `3.3 Bau` — 1190
+- `3.4 Sentuhan Tidak Dijangka` — 1684
+- `4. Cara Menulis Momen Rapuh dengan Tunjuk-Bukan-Beritahu` — 311
+- `4.1 Peraturan: Bukan "Dia Berasa Sedih" — Tindakan Fizikal` — 1128
+- `4.2 Kamus Tingkah Laku Momen Rapuh` — 1069
+- `4.3 Ketiadaan sebagai Kehadiran` — 1041
+- `5. Kesan Momen Rapuh kepada Formula Penerimaan` — 281
+- `5.1 Kesan kepada Komponen Positif` — 815
+- `5.2 Kesan kepada Komponen Negatif` — 526
+- `5.3 Kesan Bersih kepada Skor` — 998
+- `6. Momen Rapuh sebagai Pusingan Kekal` — 314
+- `6.1 Mengapa Momen Rapuh Tidak Boleh Dipadam` — 489
+- `6.2 Cara Momen Rapuh Mengubah Trajektori` — 696
+- `6.3 Momen Rapuh sebagai Titik Tidak Pulang` — 438
+- `7. Cara Guna Momen Rapuh untuk Menaikkan Skor Penerimaan` — 232
+- `7.1 Strategi: Momen Rapuh Sebelum Adegan Intim` — 570
+- `7.2 Strategi: Momen Rapuh Selepas Adegan Intim` — 527
+- `7.3 Strategi: Momen Rapuh Nazri` — 1228
+- `8. Senarai Semak Momen Rapuh` — 32
+- `Sebelum Menulis` — 555
+- `Semasa Menulis` — 480
+- `Selepas Menulis` — 389
+- `9. Contoh Adegan Penuh` — 26
+- `Konteks` — 248
+- `Adegan` — 5360
+- `Analisis Adegan` — 929
+- `10. Rumusan` — 1280
+- `Panduan Penolakan: Cara Menulis Penolakan dengan Maruah` — 459
+- `1. Definisi: Apa Itu Penolakan dalam Konteks Novel Ini` — 955
+- `Prinsip Asas` — 505
+- `2. Jenis Penolakan` — 151
+- `2.1 Penolakan Lembut` — 1690
+- `2.2 Penolakan Tegas` — 1863
+- `2.3 Penolakan Panik` — 2353
+- `2.4 Penolakan Dingin` — 2996
+- `3. Sebab Penolakan` — 168
+- `3.1 BREK Tinggi` — 951
+- `3.2 Dosa (Rasa bersalah)` — 664
+- `3.3 Malu (Rasa malu)` — 633
+- `3.4 Risiko` — 635
+- `3.5 Tiada Dahaga` — 674
+- `4. Cara Menulis Penolakan dengan Tunjuk-Bukan-Beritahu` — 306
+- `4.1 Peraturan: Bukan "Dia Menolak" — Tindakan` — 825
+- `4.2 Kamus Tingkah Laku Penolakan` — 1424
+- `4.3 Penolakan Dalaman vs Penolakan Luaran` — 1658
+- `5. Kesan Penolakan kepada Watak yang Ditolak` — 239
+- `5.1 DORONGAN Turun` — 643
+- `5.2 Ego Tercedera` — 775
+- `5.3 Kesan kepada Dinamik Kuasa` — 665
+- `6. Kesan Penolakan kepada Formula Penerimaan` — 139
+- `6.1 Perubahan Komponen Positif` — 705
+- `6.2 Perubahan Komponen Negatif` — 442
+- `6.3 Skor Selepas Penolakan` — 529
+- `7. Penolakan sebagai Pencetus Konflik` — 226
+- `7.1 Penolakan Mewujudkan Ketegangan` — 278
+- `7.2 Penolakan Mewujudkan Asimetri` — 378
+- `7.3 Penolakan Mewujudkan Soalan` — 342
+- `8. Penolakan sebagai Pusingan Plot` — 188
+- `8.1 Penolakan yang Mengubah Dinamik` — 766
+- `8.2 Penolakan yang Mendedahkan` — 1082
+- `9. Cara Watak Pulih Selepas Penolakan` — 226
+- `9.1 Pemulihan Watak yang Menolak` — 988
+- `9.2 Pemulihan Watak yang Ditolak` — 832
+- `10. Senarai Semak Penolakan` — 113
+- `Sebelum Menulis` — 504
+- `Semasa Menulis` — 517
+- `Selepas Menulis` — 401
+- `11. Contoh Adegan Penuh` — 117
+- `Konteks` — 286
+- `Adegan` — 3156
+- `Analisis Adegan` — 1236
+- `12. Rumusan` — 1433
+- `Sistem Konflik dan Penyelesaian` — 496
+- `1. Definisi: Apa Itu Konflik dalam Novel Ini` — 859
+- `Prinsip Asas` — 504
+- `2. Jenis Konflik` — 140
+- `2.1 Konflik Dalaman: BREK vs DORONGAN` — 2355
+- `2.2 Konflik Luaran: Penemuan, Pasangan, Masyarakat` — 2214
+- `2.3 Konflik Moral: Dosa vs Keinginan` — 2532
+- `3. Peringkat Konflik` — 152
+- `3.1 Peringkat 1: Ringan (Dialog)` — 1319
+- `3.2 Peringkat 2: Sederhana (Tindakan)` — 1862
+- `3.3 Peringkat 3: Berat (Pengakuan)` — 1608
+- `3.4 Peringkat 4: Krisis (Perubahan)` — 1791
+- `4. Cara Naikkan Konflik Secara Berperingkat` — 210
+- `4.1 Prinsip Eskalasi` — 587
+- `4.2 Templat Eskalasi` — 654
+- `5. Penyelesaian` — 170
+- `5.1 Penyelesaian Penuh` — 526
+- `5.2 Penyelesaian Separa (Kompromi)` — 622
+- `5.3 Tiada Penyelesaian (Kekalangan)` — 568
+- `6. Cara Menulis Konflik dengan Tunjuk-Bukan-Beritahu` — 184
+- `6.1 Peraturan: Bukan "Mereka Bergelut" — Tindakan` — 526
+- `6.2 Kamus Tingkah Laku Konflik` — 1054
+- `7. Kesan kepada Formula Penerimaan` — 1180
+- `8. Templat Penjejakan Konflik` — 102
+- `Konflik #[NOMOR]` — 20
+- `Identiti` — 277
+- `Struktur` — 271
+- `Penyelesaian` — 270
+- `Nota` — 119
+- `9. Contoh Konflik Penuh` — 27
+- `Konteks` — 262
+- `Adegan` — 2872
+- `Analisis Konflik` — 847
+- `10. Senarai Semak Konflik` — 29
+- `Sebelum Menulis` — 401
+- `Semasa Menulis` — 376
+- `Selepas Menulis` — 321
+- `11. Rumusan` — 1147
+
+### `panduan-penulisan-watak.md` — 45279 aksara
+
+- `Panduan Penulisan — Watak & Dialog` — 37
+- `Panduan Dialog Intim: Menulis Dialog Semasa Adegan Seks` — 460
+- `1. Definisi Dialog Intim` — 1029
+- `2. Apa Dikata` — 17
+- `2.1 Pujian` — 851
+- `2.2 Permintaan` — 779
+- `2.3 Arahan` — 792
+- `2.4 Pengakuan` — 1072
+- `3. Apa Disimpan` — 19
+- `3.1 Perasaan Dalam` — 1200
+- `3.2 Konflik` — 575
+- `3.3 Keraguan` — 584
+- `4. Jenis Dialog Intim` — 25
+- `4.1 Bisikan` — 762
+- `4.2 Rintihan` — 761
+- `4.3 Perintah` — 719
+- `4.4 Rayuan` — 863
+- `4.5 Pujian (dalam konteks intim)` — 605
+- `5. Cara Tulis Dialog yang Menambah Ketegangan` — 49
+- `5.1 Penangguhan (Kelewatan)` — 527
+- `5.2 Percanggahan (Percanggahan)` — 577
+- `5.3 Pengakuan Terputus (Pengakuan Tertib)` — 578
+- `6. Dialog yang Menurunkan BREK` — 143
+- `6.1 Menurunkan Dosa` — 838
+- `6.2 Menurunkan Malu` — 888
+- `6.3 Menurunkan Risiko` — 825
+- `7. Dialog yang Menaikkan DORONGAN` — 122
+- `7.1 Pujian yang Spesifik` — 557
+- `7.2 Pengakuan Keinginan` — 500
+- `7.3 Arahan yang Membina` — 594
+- `8. Kesan kepada Formula Penerimaan` — 1225
+- `9. Contoh Adegan dengan Dialog` — 34
+- `Adegan: Adegan Intim Pertama (Skor Penerimaan: 45 — Bergelut)` — 3182
+- `10. Senarai Semak Dialog Intim` — 34
+- `Sebelum Menulis` — 240
+- `Semasa Menulis` — 466
+- `Selepas Menulis` — 280
+- `11. Hubungan dengan Dokumen Lain` — 1050
+- `Panduan Suara Watak: Membina dan Mengekalkan Suara yang Unik untuk Setiap Watak` — 468
+- `1. Definisi Suara Watak` — 1018
+- `2. Ujian Suara` — 123
+- `2.1 Ujian Tutup Nama` — 371
+- `2.2 Ujian Tukar Watak` — 471
+- `2.3 Ujian Narasi` — 277
+- `3. Komponen Suara` — 118
+- `3.1 Kosakata (Kosa kata)` — 966
+- `3.2 Ayat (Kepanjangan Sentuhan)` — 629
+- `3.3 Nada (Nada)` — 562
+- `3.4 Pantang Kata (Lisan Pantang)` — 627
+- `3.5 Loghat (Dialek)` — 643
+- `3.6 Tabiat Pertuturan (Ucapan Tabiat)` — 726
+- `4. Cara Mencipta Suara Berbeza untuk Setiap Watak` — 53
+- `4.1 Profil Suara Watak` — 96
+- `Profil Suara: [Nama Watak]` — 30
+- `Latar Belakang` — 147
+- `Kosakata` — 139
+- `Panjang Ayat` — 114
+- `Nada` — 177
+- `Pantang Kata` — 83
+- `Loghat` — 73
+- `Tabiat Pertuturan` — 145
+- `4.2 Contoh Profil: Halimah` — 35
+- `Profil Suara: Halimah` — 25
+- `Latar Belakang` — 221
+- `Kosakata` — 354
+- `Panjang Ayat` — 174
+- `Nada` — 294
+- `Pantang Kata` — 122
+- `Loghat` — 139
+- `Tabiat Pertuturan` — 282
+- `4.3 Contoh Profil: Nazri` — 33
+- `Profil Suara: Nazri` — 23
+- `Latar Belakang` — 166
+- `Kosakata` — 337
+- `Panjang Ayat` — 162
+- `Nada` — 275
+- `Pantang Kata` — 155
+- `Loghat` — 94
+- `Tabiat Pertuturan` — 248
+- `5. Cara Mengekalkan Konsistensi Merentas Bab` — 48
+- `5.1 Rujukan Garis dasar` — 216
+- `5.2 Senarai Semak Konsistensi` — 373
+- `5.3 Kesilapan Biasa Konsistensi` — 657
+- `6. Perubahan Suara Mengikut Emosi` — 168
+- `6.1 Halimah — Perubahan Suara Mengikut Emosi` — 665
+- `6.2 Nazri — Perubahan Suara Mengikut Emosi` — 795
+- `7. Perubahan Suara Mengikut Skor Formula Penerimaan` — 229
+- `7.1 Halimah — Suara Mengikut Skor Penerimaan` — 884
+- `7.2 Nazri — Suara Mengikut Skor Penerimaan (Halimah)` — 955
+- `8. Senarai Semak Suara Watak` — 32
+- `Sebelum Menulis` — 277
+- `Semasa Menulis` — 404
+- `Selepas Menulis` — 304
+- `9. Contoh Dialog` — 20
+- `9.1 Adegan Harian (Skor Penerimaan: 25 — Rintangan)` — 662
+- `9.2 Adegan Intim (Skor Penerimaan: 55 — Bergelut)` — 1026
+- `9.3 Adegan Intim (Skor Penerimaan: 95 — Hampir Terima)` — 731
+- `10. Hubungan dengan Dokumen Lain` — 900
+
+### `panduan-subteks-diksi-metafora.md` — 24930 aksara
+
+- `Panduan Subteks, Diksi & Metafora — Segitiga Larangan` — 56
+- `Subteks` — 136
+- `8 Teknik` — 651
+- `Subteks per Watak` — 2013
+- `Bila Guna Subteks vs Bila Terus` — 450
+- `Subteks sebagai Cemburu Terselindung` — 434
+- `Diksi` — 142
+- `Prinsip` — 278
+- `Diksi Emosi (Pilihan Kata Berbeza per Emosi)` — 588
+- `Pendaftaran Perubahan (Sudut Formal → Intim)` — 462
+- `Kontras Diksi antara Watak dalam Adegan Sama` — 612
+- `Perkataan DILARANG vs DIBENARKAN per Watak` — 736
+- `Diksi per Watak (Terperinci)` — 1769
+- `Metafora` — 180
+- `Prinsip` — 376
+- `Metafora per Watak (3-5 dari dunia mereka)` — 2049
+- `Metafora untuk Emosi` — 923
+- `Bila Metafora Kuat vs Bila Terus` — 444
+- `Metafora Ruang/Alam sebagai Cermin Emosi` — 497
+- `Larangan Metafora` — 514
+- `Ironi Dramatik` — 49
+- `Contoh` — 192
+- `Elipsis` — 79
+- `Bila Guna` — 142
+- `Bila TIDAK Guna` — 126
+- `Kosa Aksi Seks` — 18
+- `Istilah Kemaluan (variasi ikut nada — KETETAPAN PENGGUNA)` — 934
+- `Aksi Aktif (lelaki→wanita)` — 701
+- `Aksi Pasif (wanita→lelaki)` — 798
+- `Posisi` — 197
+- `Irama` — 72
+- `Diksi Dialog Panas Per Watak (KETETAPAN 12 Sep 2026)` — 1631
+- `Peraturan Kosa Seks` — 128
+- `Kosa Kata Naratif Umum` — 173
+- `Verba Gerakan (Kampung)` — 381
+- `Verba Gerakan (London)` — 387
+- `Adjektif Deria (Naratif)` — 537
+- `Adverba Irama (Naratif)` — 454
+- `Peraturan Kosa Kata Naratif` — 430
+- `Metafora Tematik (Novel-Tahap)` — 182
+- `Keluarga 1: Lampu Minyak (Ilmu & Warisan)` — 510
+- `Keluarga 2: Air Telaga (Rindu & Kekeringan)` — 496
+- `Keluarga 3: Tikar Pandan (Ruang & Tradisi)` — 458
+- `Keluarga 4: Bau Sireh (Pewarisan & Identiti)` — 481
+- `Keluarga 5: Kain (Sembunyi & Dedahan)` — 514
+- `Peraturan Metafora Tematik` — 549
+
+### `rujukan-fasa-pulang.md` — 22315 aksara
+
+- `Panduan Pulang — Bab 01+ / Kembali ke Jitra` — 538
+- `1. Pengenalan — Kenapa Panduan Pulang Diperlukan` — 1371
+- `2. Perkembangan Halimah — Suis Paling Sukar` — 47
+- `2.1 Kenapa Halimah Berbeza` — 1533
+- `2.2 Cara Benih Bangun` — 2722
+- `2.3 Peraturan Penulisan Perkembangan Halimah` — 1287
+- `3. Tabu Keluarga — Naimah, Suraya, Wahida` — 45
+- `3.1 Naimah (32, Kakak Ipar — Suami Salim)` — 1773
+- `3.2 Suraya (28, Kakak Ipar — Tunang Najmudin)` — 1465
+- `3.3 Wahida (28, Kakak Ipar — Suami Najmuddin Lumpuh)` — 2176
+- `4. Kehilangan Nek Odah` — 26
+- `4.1 Bila dan Bagaimana` — 773
+- `4.2 Implikasi Naratif` — 1090
+- `4.3 Cara Tulis Kehilangan` — 854
+- `5. Perubahan Tubuh Selepas 4 Tahun` — 38
+- `5.1 Nazri (18 → 22)` — 764
+- `5.2 Halimah (48 → 52)` — 973
+- `5.3 Rozita (40 → 44)` — 635
+- `5.4 Habibah (46 → 50)` — 558
+- `6. Sistem Skor untuk Bab 01+` — 32
+- `6.1 Skor Sedia Ada (dari Prolog)` — 438
+- `6.2 Watak Baharu (Bab 01+)` — 307
+- `6.3 Faktor yang Mengubah Skor di Bab 01+` — 776
+- `7. Peraturan Khusus Bab 01+` — 1636
+
+### `rujukan-fasa-uk.md` — 32302 aksara
+
+- `Panduan UK/London — Selingan 01-15` — 345
+- `1. PENGENALAN` — 171
+- `Perbezaan Utama dengan Konteks Kampung` — 911
+- `Prinsip Penulisan UK` — 553
+- `2. LOKASI UK` — 16
+- `LOKASI: raja College London` — 1104
+- `LOKASI: Pangsapuri Maggie` — 1769
+- `LOKASI: Kedai minuman Mahkota` — 1117
+- `LOKASI: Kampus & Taman` — 910
+- `LOKASI: Bilik Kuliah & Pejabat Profesor` — 1215
+- `3. BUDAYA SEKSUAL UK vs KAMPUNG` — 35
+- `Perbezaan BREK` — 418
+- `Kebebasan UK` — 530
+- `Tabu Berbeza di UK` — 525
+- `Cara Nazri Adaptasi Ilmu Kampung` — 530
+- `4. SISTEM ETIKA AKADEMIK` — 28
+- `Hubungan Pensyarah-Pelajar` — 197
+- `Kebijakan raja College (Rekaan)` — 314
+- `Cara Nazri Navigasi` — 635
+- `5. PANDUAN MENULIS LESBIAN/MINORITI_SEKSUAL DALAM BM BAKU` — 61
+- `Prinsip Asas` — 240
+- `Istilah` — 393
+- `Ciri khas deria — lesbian berbanding heteroseksual` — 648
+- `Dinamik Kuasa — Tanpa Lelaki` — 608
+- `Cara Tulis Maggie + Sophia dalam BM Baku` — 1261
+- `6. SISTEM ANTAGONIS — MARCUS LIM` — 36
+- `Dinamik Konflik` — 219
+- `Profil Ringkas` — 320
+- `Tiga Fungsi Marcus` — 375
+- `Cara Marcus Mengancam` — 486
+- `Evolusi Marcus` — 506
+- `Peraturan Penulisan Marcus` — 395
+- `7. BUDAYA ASRAMA/PANGSAPURI BERKONGSI` — 41
+- `Pangsapuri Maggie — Ruang Kongsi` — 233
+- `Potensi Penggunaan-bebas` — 348
+- `Konflik Ruang` — 368
+- `8. PERBEZAAN BAU/BUNYI/VISUAL UK vs KAMPUNG` — 47
+- `Bau` — 489
+- `Bunyi` — 329
+- `Visual` — 379
+- `9. KOMUNITI MUSLIM LONDON` — 369
+- `Masjid` — 2728
+- `Makanan Halal` — 2123
+- `Komuniti Melayu` — 2540
+- `Nazri dan Imannya` — 3569
+- `10. RINGKASAN` — 1221
+
+### `rujukan-klasik.md` — 97099 aksara
+
+- `Rujukan Klasik` — 151
+- `RUJUKAN KLASIK & PENYELIDIKAN MODEN` — 38
+- `Indeks Rujukan untuk Novel-Kita` — 40
+- `PENGENALAN` — 479
+- `BAHAGIAN 1: MANUSKRIP KLASIK` — 32
+- `1.1 Kitab-Kitab Melayu/Indonesia` — 37
+- `**Kitab Jimak** (Nusantara)` — 888
+- `**Assikalaibineng** (Sulawesi Selatan)` — 763
+- `**Serat Centhini** (Jawa)` — 994
+- `**Serat Nitimani** (Jawa)` — 629
+- `1.2 Manuskrip India` — 24
+- `**Kama Sutra** (India, abad ke-3 M)` — 849
+- `**Ananga Ranga** (India, abad ke-15)` — 674
+- `**Ratirahasya** (India, abad ke-12)` — 501
+- `1.3 Manuskrip Arab/Parsi` — 29
+- `**Taman harum** (Taunisia, abad ke-15)` — 620
+- `BAHAGIAN 2: PENYELIDIKAN MODEN` — 34
+- `2.1 Kesan Westermarck` — 1206
+- `2.2 Isyarat Kekeluargaan (Persaudaraan Isyarat)` — 1230
+- `2.3 Tabu Sumbang mahram` — 1213
+- `2.4 Penyelidikan Fantasi Seksual` — 1270
+- `BAHAGIAN 3: INTEGRASI DENGAN SISTEM NOVEL` — 45
+- `3.1 Formula Penerimaan dan Rujukan Klasik` — 1234
+- `3.2 Ilmu Pemanis dan Penunduk dalam Konteks Moden` — 1500
+- `3.3 Panduan Integrasi Praktikal` — 36
+- `**Langkah 1: Bina Backstory Watak**` — 648
+- `**Langkah 2: Bina Formula Penerimaan Awal**` — 528
+- `**Langkah 3: Bina Perkembangan Formula**` — 511
+- `**Langkah 4: Bina Orgasma dan Resolusi**` — 552
+- `BAHAGIAN 4: KUIL RUJUKAN WATAK` — 34
+- `4.1 Cara Menyertakan Rujukan dalam Fail Watak` — 54
+- `RUJUKAN & ILMU` — 18
+- `Ilmu Pemanis` — 336
+- `Ilmu Penunduk` — 252
+- `Penyelidikan Psikologi` — 283
+- `4.2 Cara Menyertakan dalam Panduan Tematik` — 51
+- `TEMA: TABU DAN TRANSGRESI` — 29
+- `Perspektif Klasik` — 343
+- `Perspektif Moden` — 257
+- `Integrasi dalam Novel` — 270
+- `BAHAGIAN 5: SENARAI RUJUKAN LANJUTAN` — 40
+- `5.1 Manuskrip Klasik (Penuh)` — 537
+- `5.2 Penyelidikan Moden (Penuh)` — 526
+- `5.3 Sumber Tambahan` — 322
+- `LAMPIRAN: CONTOH APLIKASI PENUH` — 35
+- `Contoh: Watak Ibu dengan Integrasi Lengkap` — 51
+- `WATAK: Salina` — 16
+- `IDENTITI [STATIK]` — 158
+- `PSIKOLOGI [STATIK]` — 370
+- `RUJUKAN KLASIK [STATIK]` — 277
+- `FORMULA PENERIMAAN [DINAMIK]` — 31
+- `Fasa 1: Awal (Bab 1-5)` — 171
+- `Fasa 2: Pertengahan (Bab 6-10)` — 356
+- `Manuskrip Melayu: Rujukan Klasik untuk Penulisan Novel` — 58
+- `Pengenalan` — 469
+- `1. Kitab Jimak` — 18
+- `Gambaran Umum` — 280
+- `Konsep Utama` — 17
+- `**Nikmat (Kesenangan)**` — 281
+- `**Akhlak (Etika)**` — 248
+- `**Hukum (Peraturan)**` — 274
+- `**Tertib (Etiket)**` — 196
+- `Teknik-Teknik Seksual` — 26
+- `**Persediaan**` — 283
+- `**Pembukaan (Rangsangan awal)**` — 203
+- `**Perhubungan**` — 193
+- `**Penutup**` — 150
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 337
+- `**Teknik Penulisan**` — 257
+- `2. Kitab Tib` — 16
+- `Gambaran Umum` — 250
+- `Kandungan Utama` — 20
+- `**Perubatan Seksual**` — 182
+- `**Diet dan Makanan**` — 299
+- `**Farmakope (Ubat-Ubatan)**` — 155
+- `** Pantang Larang**` — 178
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 321
+- `3. Sains-Nisa` — 17
+- `Gambaran Umum` — 249
+- `Konsep Utama` — 17
+- `**Kepuasan Wanita sebagai Prioriti**` — 205
+- `**Fisiologi Wanita**` — 210
+- `**Psikologi Wanita**` — 161
+- `Teknik-Teknik Khusus` — 25
+- `**Untuk Kepuasan Wanita**` — 246
+- `**Posisi yang Mengutamakan Wanita**` — 150
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 291
+- `4. Cempaka Putih` — 20
+- `Gambaran Umum` — 205
+- `Gaya Bahasa` — 16
+- `**Metafora dan Simbol**` — 185
+- `**Bahasa Puisi**` — 130
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 257
+- `5. Ilmu Perkasihan` — 22
+- `Gambaran Umum` — 209
+- `Kandungan Utama` — 20
+- `**Pengetahuan tentang Lawan Jenis**` — 140
+- `**Teknik Perhubungan**` — 113
+- `**Mantera dan Jampi**` — 112
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 266
+- `6. Bahr satu-Nisa` — 21
+- `Gambaran Umum` — 195
+- `Konsep Utama` — 17
+- `**Wanita sebagai Lautan**` — 153
+- `**Ilmu yang Mendalam**` — 158
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 255
+- `7. Rukun Jimak` — 18
+- `Gambaran Umum` — 152
+- `Rukun-Rukun Asas` — 21
+- `**Rukun Sebelum Jimak**` — 209
+- `**Rukun Semasa Jimak**` — 184
+- `**Rukun Selepas Jimak**` — 244
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 266
+- `Panduan Am untuk Penulisan Novel` — 36
+- `Prinsip-Prinsip Penulisan` — 30
+- `**1. Ketepatan Budaya**` — 129
+- `**2. Kesesuaian Konteks**` — 123
+- `**3. Keseimbangan**` — 107
+- `**4. Penghormatan**` — 84
+- `Teknik Penyisipan` — 22
+- `**Cara Menyisipkan Rujukan**` — 260
+- `**Contoh Penyisipan**` — 200
+- `Kesimpulan` — 387
+- `Bibliografi` — 15
+- `Sumber Primer` — 147
+- `Sumber Sekunder` — 240
+- `Untuk Kajian Lanjutan` — 405
+- `Manuskrip Nusantara: Rujukan Klasik untuk Penulisan Novel` — 61
+- `Pengenalan` — 422
+- `1. Assikalaibineng (Bugis/Makasar)` — 38
+- `Gambaran Umum` — 455
+- `Konteks Sejarah` — 256
+- `Konsep Utama: Tasawuf Seks (Sufi Seksualiti)` — 49
+- `**Jihad Akbar dalam Konteks Seksual**` — 212
+- `**Manunggaling Kawula Gusti (Penyatuan Hamba dengan Tuhan)**` — 217
+- `**Rasa dan Cinta Ilahi**` — 181
+- `Prosedur Tiga Peringkat` — 28
+- `**Peringkat Pertama: Persediaan (Assiolo)**` — 534
+- `**Peringkat Kedua: Pelaksanaan (Assilolo)**` — 1904
+- `**Peringkat Ketiga: Penutup (Assipamalling)**` — 237
+- `Penekanan pada Kepuasan Wanita` — 35
+- `**Prinsip "Wanita Dahulu"**` — 235
+- `**Teknik untuk Wanita**` — 148
+- `Unsur-Unsur Islam` — 22
+- `**Doa dan Mantera**` — 110
+- `**Hukum dan Etika**` — 114
+- `Penentuan Jantina Anak` — 27
+- `**Kaedah Tradisional**` — 123
+- `Perancangan Keluarga Semulajadi` — 36
+- `**Kaedah Pencegahan**` — 126
+- `Waktu Terbaik dan Terburuk` — 31
+- `**Waktu Terbaik**` — 145
+- `**Waktu Terburuk**` — 111
+- `Kebersihan Badan dan Rawatan Kemaluan` — 42
+- `**Kebersihan Sebelum**` — 142
+- `**Kebersihan Selepas**` — 125
+- `**Rawatan Kemaluan**` — 121
+- `Panduan untuk Pengantin Baru` — 33
+- `**Malam Pertama**` — 122
+- `**Minggu Pertama**` — 132
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 250
+- `**Teknik Penulisan**` — 215
+- `**Plot yang Boleh Dibangunkan**` — 211
+- `2. Serat Centhini` — 21
+- `Gambaran Umum` — 305
+- `Konteks Sejarah` — 212
+- `Kandungan Utama` — 20
+- `**Saresmi (Peraturan Persetubuhan)**` — 464
+- `**Bahasa Metafora Seksual**` — 579
+- `**Sistem Katuranggan**` — 983
+- `**Klangenan (Estetika Hedonistik)**` — 404
+- `Teknik-Teknik Seksual` — 26
+- `**Posisi-Posisi Utama**` — 330
+- `**Teknik Nafas**` — 121
+- `**Teknik Sentuhan**` — 113
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 292
+- `**Teknik Penulisan**` — 185
+- `3. Serat Nitimani` — 21
+- `Gambaran Umum` — 274
+- `Konteks Sejarah` — 146
+- `Struktur Kandungan` — 23
+- `**32 Bab: Gambaran Keseluruhan**` — 659
+- `Konsep Utama` — 17
+- `**Sangkan Paraning Dumadi**` — 263
+- `**Manunggaling Kawula Gusti**` — 269
+- `**Tiga Prinsip Utama:**` — 576
+- `Teknik-Teknik Terperinci` — 29
+- `**Teknik Memilih Isteri**` — 438
+- `**Teknik Merawat Isteri**` — 404
+- `**Teknik Jimak**` — 306
+- `Dimensi Rohani` — 19
+- `**Jalan Kerohanian Melalui Seks**` — 574
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 252
+- `**Teknik Penulisan**` — 226
+- `**Plot yang Boleh Dibangunkan**` — 185
+- `Perbandingan Tiga Teks Utama` — 463
+- `Panduan Am untuk Penulisan Novel` — 36
+- `Prinsip-Prinsip Penulisan` — 30
+- `**1. Ketepatan Budaya**` — 119
+- `**2. Kesesuaian Konteks**` — 118
+- `**3. Kedalaman Rohani**` — 114
+- `Teknik Penyisipan yang Berkesan` — 36
+- `**Cara Menyisipkan Rujukan**` — 199
+- `**Contoh Penggunaan Bersempuh**` — 145
+- `Kesimpulan` — 331
+- `Bibliografi` — 15
+- `Sumber Primer` — 188
+- `Sumber Sekunder` — 319
+- `Untuk Kajian Lanjutan` — 391
+- `Psikologi Moden: Rujukan untuk Penulisan Novel` — 50
+- `Pengenalan` — 540
+- `1. Kesan Westermarck` — 24
+- `Definisi dan Asal` — 397
+- `Teori Asal Westermarck` — 27
+- `**Hujah Utama:**` — 324
+- `**Mekanisme yang Dicadangkan:**` — 249
+- `Bukti Penyokong` — 20
+- `**Kajian Kibutz**` — 900
+- `**Kajian Perkahwinan Shim-pua di Taiwan**` — 799
+- `Bantahan dan Penemuan Balas` — 32
+- `**Kajian Shor & Simchai (2009)**` — 899
+- `**Kajian Fraley & Markah (2010)**` — 885
+- `**Kritikan Lieberman, Pillsworth & Haselton (2011)**` — 579
+- `2. Isyarat Kekinian (Persaudaraan Isyarat)` — 46
+- `Definisi` — 266
+- `Isyarat Utama` — 18
+- `**1. Persatuan Perinatal "ibu" ("ibu" Perinatal Persatuan)**` — 669
+- `**2. Tempoh Perbincangan Bersama (Co-kediaman Tempoh)**` — 646
+- `**3. Aktiviti Perkongsian (Aktiviti Perkongsian)**` — 511
+- `**4. Kecerdasan Fizikal (Keresahan Fizikal)**` — 495
+- `Interaksi Isyarat` — 456
+- `3. Bukti Psikofisiologi` — 27
+- `Kajian De Smet, Van Hiel & Buysse (2013)` — 1114
+- `4. Penyelidikan Fantasi Seksual` — 35
+- `Prevalens Fantasi Tabu` — 674
+- `Perbezaan Individu` — 320
+- `5. Tabu Sumbang mahram: Asal usul` — 37
+- `Perdebatan: Biologi vs Budaya` — 34
+- `**Perspektif Biologi (Nativis)**` — 340
+- `**Perspektif Budaya**` — 293
+- `**Perspektif Integratif**` — 396
+- `Implikasi untuk Novel` — 261
+- `6. Tarikan seksual genetik (Genetik Seksual Tarikan - GSA)` — 62
+- `Definisi` — 252
+- `Latar Belakang` — 513
+- `Bukti dan Kes` — 355
+- `Aplikasi untuk Novel` — 485
+- `7. Teori Kekaitan dan Sumbang mahram` — 40
+- `Teori Kekaitan (Lampiran Teori)` — 253
+- `Gaya Kekaitan (Lampiran Gaya)` — 469
+- `Kekaitan dan Risiko Sumbang mahram` — 634
+- `Aplikasi untuk Novel` — 526
+- `8. Panduan Praktikal untuk Penulisan` — 40
+- `Mencipta Tarikan yang Boleh Dipercaya` — 42
+- `**Senario 1: Pemisahan Awal + Pertemuan Semula**` — 575
+- `**Senario 2: Pemisahan Separuh + Pembesaran Terhad**` — 562
+- `**Senario 3: Pembesaran Bersama Penuh + Pencerobohan Faktor**` — 551
+- `Menulis Konflik Dalaman` — 28
+- `**Elemen Konflik:**` — 171
+- `**Teknik Penulisan:**` — 263
+- `**Contoh:**` — 233
+- `Menulis Mekanisme Penentangan` — 34
+- `**Jenis Penentangan:**` — 285
+- `**Cara Menulis:**` — 208
+- `Menulis Respons Fisiologi` — 30
+- `**Respons Jijik (Menjijikkan):**` — 145
+- `**Respons Tarikan (Tarikan):**` — 129
+- `**Cara Menulis:**` — 191
+- `9. Senario Khusus untuk Novel` — 33
+- `Senario A: Ibu dan Anak Lelaki Dewasa` — 632
+- `Senario B: Pemisahan Separuh` — 541
+- `Senario C: Pembesaran Bersama Penuh` — 370
+- `10. Kesimpulan dan Cadangan` — 31
+- `Prinsip Utama` — 321
+- `Cadangan untuk Penulis` — 313
+- `Bibliografi` — 15
+- `Sumber Utama` — 353
+- `Kajian Kibutz` — 192
+- `Kajian Shim-pua` — 330
+- `Bantahan dan Kajian Semula` — 336
+- `Psikofisiologi` — 201
+- `Fantasi Seksual` — 118
+- `Gangguan Seksual Genetik` — 354
+- `Teks Arab dan India: Rujukan Klasik untuk Penulisan Novel` — 61
+- `Pengenalan` — 391
+- `1. Taman yang Di-Bau (Al-Rawd al-Atir fi nuzhat al-khatir)` — 62
+- `Gambaran Umum` — 366
+- `Konteks Sejarah` — 225
+- `Struktur Kandungan: 21 Bab` — 31
+- `**Bab 1-5: Asas-asas**` — 191
+- `**Bab 6-10: Teknik dan Posisi**` — 133
+- `**Bab 11-15: Kesihatan dan Remedi**` — 152
+- `**Bab 16-21: Elemen Tambahan**` — 137
+- `Penekanan pada Kepuasan Wanita` — 35
+- `**Prinsip Utama**` — 219
+- `**Teknik Rangsangan awal Termasuk "cincinilingus"**` — 289
+- `Posisi-Posisi Seksual: 11 hingga 39` — 40
+- `**Posisi Asas (11)**` — 411
+- `**Posisi Lanjutan (12-25)**` — 956
+- `**Posisi Khusus (26-39)**` — 491
+- `Nama-Nama Kemaluan` — 23
+- `**Kemaluan Lelaki**` — 180
+- `**Kemaluan Wanita**` — 176
+- `Tafsiran Mimpi` — 19
+- `**Mimpi tentang Jimak**` — 172
+- `**Mimpi tentang Kemaluan**` — 158
+- `Kisah-Kisah Erotika` — 24
+- `**Fungsi Kisah**` — 131
+- `**Contoh Tema**` — 134
+- `Remedi Seksual` — 19
+- `**Untuk Memanjangkan Zakar**` — 141
+- `**Untuk Menguatkan Ereksi**` — 122
+- `**Untuk Merangsang Ghairah**` — 112
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 304
+- `**Teknik Penulisan**` — 213
+- `2. Kama Sutra` — 17
+- `Gambaran Umum` — 300
+- `Konteks Sejarah` — 234
+- `Struktur Kandungan: 7 Bahagian` — 35
+- `**Bahagian 1: Pendahuluan Umum**` — 199
+- `**Bahagian 2: Tentang Persatuan Seksual**` — 143
+- `**Bahagian 3: Tentang Isteri dan Isteri Lain**` — 164
+- `**Bahagian 4: Tentang Isteri Orang Lain**` — 152
+- `**Bahagian 5: Tentang Wanita Lain (Pelacur)**` — 160
+- `**Bahagian 6: Tentang Perempuan Simpanan**` — 162
+- `**Bahagian 7: Tentang Cara Menarik Hati**` — 152
+- `Teknik-Teknik Terperinci` — 29
+- `**Pelukan (Bahasa Sanskrit: Sambhoga)**` — 1036
+- `**Ciuman (Bahasa Sanskrit: Chumbana)**` — 783
+- `**Cakaran dan Gigitan (Bahasa Sanskrit: Nakha-Danta)**` — 380
+- `**Posisi Seksual (Bahasa Sanskrit: Asana)**` — 602
+- `Konsep Lanjutan` — 20
+- `**64 Seni (Chausath Kalayein)**` — 295
+- `**Kama sebagai Tujuan Hidup**` — 195
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 263
+- `3. Ratirahasya (Koka Shastra)` — 33
+- `Gambaran Umum` — 318
+- `Konteks Sejarah` — 176
+- `Struktur Kandungan: 15 Bab` — 31
+- `**Bab 1-3: Pengenalan dan Klasifikasi**` — 154
+- `**Bab 4-6: Waktu dan Kitaran**` — 124
+- `**Bab 7-9: Jenis Kemaluan dan Keserasian**` — 140
+- `**Bab 10-12: Pelukan dan Ciuman**` — 106
+- `**Bab 13-15: Persetubuhan dan Posisi**` — 106
+- `Sistem Klasifikasi Fizikal` — 31
+- `**Empat Jenis Badan Wanita:**` — 431
+- `**Empat Jenis Badan Lelaki:**` — 412
+- `Klasifikasi Kemaluan` — 25
+- `**Jenis Kemaluan Lelaki:**` — 226
+- `**Jenis Kemaluan Wanita:**` — 227
+- `Kitaran Bulan dan Waktu` — 28
+- `**Fasa Bulan dan Jimak:**` — 219
+- `**Hari-hari dalam Kitaran Haid:**` — 188
+- `Zon Erogen` — 15
+- `**Sepuluh Zon Utama Wanita:**` — 154
+- `**Sepuluh Zon Utama Lelaki:**` — 152
+- `Hari-Hari Mudah Rangsang` — 29
+- `**Untuk Wanita:**` — 125
+- `**Untuk Lelaki:**` — 109
+- `Sembilan Tahap Cinta` — 449
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 262
+- `4. Ananga Ranga` — 19
+- `Gambaran Umum` — 301
+- `Konteks Sejarah` — 204
+- `Tujuan Utama` — 17
+- `**Misi Teks**` — 170
+- `**Pendekatan**` — 140
+- `Kandungan Utama` — 20
+- `**Bahagian 1: Memahami Badan Wanita**` — 336
+- `**Bahagian 2: Kaedah Meningkatkan Keintiman**` — 283
+- `**Bahagian 3: Penyelesaian Masalah**` — 246
+- `Aplikasi untuk Penulisan Novel` — 35
+- `**Elemen yang Boleh Digunakan**` — 247
+- `Perbandingan Empat Teks Utama` — 502
+- `Panduan Am untuk Penulisan Novel` — 36
+- `Prinsip-Prinsip Penulisan` — 30
+- `**1. Ketepatan Budaya**` — 114
+- `**2. Kesesuaian Konteks**` — 118
+- `**3. Keseimbangan**` — 107
+- `Teknik Penyisipan yang Berkesan` — 36
+- `**Cara Menyisipkan Rujukan**` — 199
+- `**Contoh Penggunaan Bersempuh**` — 190
+- `Kesimpulan` — 336
+- `Bibliografi` — 15
+- `Sumber Primer` — 292
+- `Sumber Sekunder` — 289
+- `Untuk Kajian Lanjutan` — 399
+
+### `rujukan-struktur-tiga-babak.md` — 63162 aksara
+
+- `Premis & Struktur Novel` — 83
+- `Premis` — 208
+- `1. Apa Itu Premis?` — 422
+- `1.1 Perbezaan: Premis vs. Logline vs. Sinopsis` — 652
+- `2. Kenapa Premis Penting?` — 535
+- `3. Komponen Premis yang Kukuh` — 89
+- `3.1 *Watak Utama* dengan *Keinginan* dan *Keperluan*` — 472
+- `3.2 *Peristiwa Pencetus*` — 397
+- `3.3 *Konflik Teras*` — 311
+- `3.4 *Pernyataan Tema*` — 208
+- `4. Formula Premis` — 198
+- `4.1 Formula Terperinci` — 354
+- `5. Templat Logline` — 253
+- `Templat:` — 207
+- `6. Contoh: Premis Novel Hubungan Terlarang (Struktur Harem)` — 63
+- `6.1 Premis Penuh` — 1362
+- `6.2 Logline` — 320
+- `6.3 Pernyataan Tema` — 291
+- `6.4 Soalan Cerita` — 175
+- `7. Senarai semakan premis (Senarai semak Premis)` — 811
+- `8. Kesilapan Biasa (Mistar Biasa)` — 37
+- `8.1 Premis Terlalu Umum` — 386
+- `8.2 Premis Tanpa *Taruhan*` — 177
+- `8.3 Premis Sebagai *Pernyataan Moral*` — 339
+- `8.4 Premis Tanpa Soalan Tematik` — 195
+- `9. Latihan (Senaman)` — 24
+- `Latihan 1: Tulis Premis dalam Tiga Versi` — 286
+- `Latihan 2: Ujian "Mengapa?" (Ujian "Jadi Apa?")` — 227
+- `Latihan 3: Ujian pembaca (Pembaca Uji)` — 294
+- `10. Premis dan Struktur: Hubungan dengan Bab-bab Berikut` — 849
+- `Konteks Ekonomi` — 229
+- `1. Felda Jitra — Ekonomi Asas` — 548
+- `2. Nazri — Kekayaan Tersembunyi` — 535
+- `3. Dato' Razali — Kuasa Sosial vs Kuasa Ekonomi` — 342
+- `4. Syarikat Keluarga Natalie — Plot Ekonomi` — 551
+- `5. Dinamik Untung Rugi` — 585
+- `6. Bagaimana Ekonomi Memacu Plot` — 793
+- `7. Kesimpulan Ekonomi sebagai Tema` — 381
+- `8. Katalog Aset Visual Per-Watak` — 3190
+- `Tempoh Masa` — 193
+- `Pemetaan Perkembangan ke` — 357
+- `Konteks Sejarah` — 434
+- `Teknologi` — 443
+- `Kalendar Musim` — 174
+- `Jitra, Kedah (Prolog & Bab 01+)` — 620
+- `London, UK (Imisi 01–15)` — 548
+- `Nota Penggunaan` — 785
+- `Struktur` — 376
+- `S1. Struktur Tiga Babak (*Struktur Tiga Babak*)` — 51
+- `1.1 Gambaran Keseluruhan` — 1017
+- `1.2 Pecahan Peratusan` — 457
+- `S2. Struktur Terperinci: Berdasarkan Arahannya` — 50
+- `2.1 BERTINDAK I — Persediaan (0% – 25%)` — 44
+- `Fungsi I` — 334
+- `Pecahan Akta I` — 579
+- `Khusus untuk Novel Hubungan Terlarang` — 1174
+- `2.2 BERTINDAK II — Konfrontasi (25% – 75%)` — 47
+- `Fungsi II` — 329
+- `Pecahan Akta II` — 562
+- `Khusus untuk Novel Hubungan Terlarang` — 2867
+- `2.3 BERTINDAK III — Penyelesaian (75% – 100%)` — 50
+- `Fungsi III` — 231
+- `Pecahan Akta III` — 424
+- `Khusus untuk Novel Hubungan Terlarang` — 1182
+- `S3. Pecahan Adegan (*Adegan demi Adegan*)` — 45
+- `3.1 Apa Itu Adegan (*Adegan*)?` — 294
+- `3.2 Struktur Adegan` — 923
+- `3.3 Jenis Adegan` — 774
+- `3.4 Adegan-Jujukan: Koleksi Adegan` — 468
+- `S4. Pecahan Bab (*Pecahan Bab*)` — 35
+- `4.1 Fungsi Bab` — 430
+- `4.2 Strategi Pecahan Bab` — 530
+- `4.3 Panduan Pecahan Bab untuk Novel ~80,000 Patah` — 591
+- `4.4 Mengakhiri Bab` — 976
+- `S5. *Irama dan Tempo* Merentas Babak` — 40
+- `5.1 Apa Itu *Irama dan Tempo*?` — 311
+- `5.2 *Irama dan Tempo* Merentas Tiga Babak` — 1053
+- `5.3 Teknik Kawalan *Irama dan Tempo*` — 41
+- `Mempercepat Irama dan Tempo:` — 197
+- `Memperlahankan Irama dan Tempo:` — 271
+- `S6. Eskalasi Ketegangan dalam Naratif Hubungan Terlarang` — 60
+- `6.1 Prinsip Eskalasi` — 350
+- `6.2 Tangga Eskalasi (Tangga Eskalasi)` — 853
+- `6.3 Pemetaan Eskalasi ke Struktur` — 1137
+- `6.4 Peraturan Eskalasi` — 568
+- `6.5 Eskalasi Konflik Luaran` — 494
+- `S7. *Ketegangan vs. Saspens vs. Misteri*` — 778
+- `S8. *Bayangan Awal* dan *Persediaan-Pembalasan*` — 51
+- `8.1 *Bayangan Awal*` — 685
+- `8.2 Peraturan *Persediaan-Pembalasan*` — 437
+- `S9. Senarai Semak Struktur` — 30
+- `9.1 Senarai Semak Struktur Keseluruhan` — 556
+- `9.2 Senarai Semak Eskalasi` — 303
+- `9.3 Senarai Semak Bab dan Adegan` — 388
+- `S10. Kesilapan Biasa` — 24
+- `10.1 Tengah yang Tenggelam (Bahagian tengah cerita yang mengendur)` — 330
+- `10.2 *Klimaks Terburu-buru*` — 264
+- `10.3 Resolusi Terlalu Kenaat` — 294
+- `10.4 *Tiada Peningkatan*` — 224
+- `10.5 *Episod Struktur*` — 314
+- `S11. Latihan` — 16
+- `Latihan 1: Helaian Titik` — 199
+- `Latihan 2: Audit Eskalasi` — 206
+- `Latihan 3: *Ujian Matlamat Adegan*` — 231
+- `Latihan 4: *Audit Pengakhiran Bab*` — 324
+- `Tema` — 262
+- `T1. Apa Itu Tema?` — 233
+- `1.1 Pembezaan Penting` — 657
+- `1.2 Tema Bukan Mesej` — 415
+- `T2. Tema Utama vs. Tema Sampingan (Sub-tema)` — 48
+- `2.1 Tema Utama (Tema Utama)` — 374
+- `2.2 Tema Sampingan (Sub-tema)` — 878
+- `T3. Proses Membangunkan Tema` — 32
+- `Langkah 1: Kenal pasti soalan tematik` — 324
+- `Langkah 2: Tukar soalan kepada pernyataan tematik` — 490
+- `Langkah 3: Watak sebagai alat tematik` — 994
+- `Langkah 4: Tema dalam Plot, Bukan dalam Naration` — 835
+- `T4. Tema Khusus untuk Novel Hubungan Terlarang` — 50
+- `4.1 Tema: *Autonomi vs. Kewajipan* (Autonomi vs. Kewajipan)` — 626
+- `4.2 Tema: Identiti dan Peranan (Identiti dan Peranan)` — 797
+- `4.3 Tema: *Badan sebagai Kebenaran melawan Tubuh sebagai Penyimpangan*` — 626
+- `4.4 Tema: Rahsia dan Hakisan (Rahsia dan Hakisan)` — 408
+- `4.5 Tema: Masa dan Memori (Masa dan Memori)` — 469
+- `T5. Motif dan Simbol Tematik` — 32
+- `5.1 Apa Itu *Motif* vs. *Simbol*?` — 256
+- `5.2 Membina Motif Tema` — 1181
+- `5.3 Peraturan *Motif*: Kurang Lebih Baik` — 333
+- `T6. Arkitektur Tematik: Evolusi tema sepanjang novel` — 176
+- `6.1 Fasa Tema Merentas Struktur Tiga Babak` — 959
+- `6.2 Contoh Evolusi Tema` — 1150
+- `T7. Senarai Semak Tema` — 595
+- `T8. Kesilapan Biasa` — 23
+- `8.1 *Berdakwah* (Berkhotbah)` — 305
+- `8.2 Kelebihan Tema (Terlalu Banyak Tema)` — 178
+- `8.3 Kelebihan Simbol (Terlalu Banyak Simbol)` — 196
+- `8.4 Tema Tanpa Taruhan` — 219
+- `T9. Latihan` — 15
+- `Latihan 1: Audit Soalan Tematik` — 258
+- `Latihan 2: Peta Perwatakan Tematik` — 247
+- `Latihan 3: Penjejak Motif` — 346
+
+### `rujukan-umur-18-30.md` — 22156 aksara
+
+- `Rujukan Umur` — 146
+- `Rujukan Usia: Dewasa Muda 18-30` — 136
+- `Prinsip Teras` — 394
+- `Prinsip Penulisan: Jangan Karikaturkan` — 308
+- `Ciri Fizikal` — 17
+- `Badan pada Puncak` — 897
+- `Spesifisiti untuk Penulisan` — 754
+- `Variasi dalam Usia Ini` — 624
+- `Tenaga dan Pemulihan` — 25
+- `Tenaga Fizikal` — 983
+- `Pemulihan Emosi` — 438
+- `Keanjalan Kulit dan Badan` — 30
+- `Kulit pada Usia Ini` — 442
+- `Dalam Konteks Naratif Intim` — 771
+- `Badan dan Perubahan` — 392
+- `Kematangan Emosi` — 21
+- `Spektrum Luas` — 485
+- `Dalam Konteks Novel` — 99
+- `Keamatan Emosi` — 651
+- `Sifat terburu-buru` — 433
+- `Keinginan untuk Pengalaman` — 788
+- `Kebimbangan Tahap Kehidupan` — 32
+- `Kebimbangan Dominan (18-30)` — 409
+- `Dalam Konteks Novel` — 90
+- `Autonomi vs. Sambungan` — 449
+- `Pembentukan Identiti` — 416
+- `Kebimbangan Masa Depan` — 545
+- `Bagaimana Usia Ini Mengalami Keinginan dan Hubungan` — 56
+- `Keinginan pada Usia Ini` — 581
+- `Ciri-ciri Hubungan` — 519
+- `Dalam Konteks Hubungan Terlarang` — 110
+- `Keinginan sebagai Penemuan` — 851
+- `Keamatan Mengancam` — 660
+- `Dinamik Kuasa dan Usia` — 545
+- `Ciri-ciri Respons Seksual Fisiologi` — 40
+- `Respons Fizikal pada Usia Ini` — 117
+- `Ghairah` — 390
+- `Respons Fizikal` — 547
+- `"rhormon" Konteks` — 286
+- `Dalam Konteks Naratif` — 27
+- `Kemendesakan Fizikal` — 614
+- `Intensiti Pengalaman` — 589
+- `Pemulihan dan Ulang` — 571
+- `Perbezaan dengan watak dewasa — Kontras dengan karakter dewasa` — 67
+- `Untuk Novel dengan Watak Berbeza Usia` — 1063
+- `Menggunakan Kontras dalam Naratif` — 641
+- `Panduan penulisan khas — Panduan penulisan khas` — 52
+- `Lakukan — Lakukan` — 620
+- `Jangan — Jangan` — 576
+- `Senarai Semak untuk Penulis — penulis Senarai semak` — 886
+- `Ringkasan` — 848
+
+### `rujukan-umur-30-50.md` — 54933 aksara
+
+- `Rujukan Penulisan Watak: Kumpulan Umur Matang (30–50 Tahun)` — 319
+- `Senarai Kandungan` — 822
+- `1. Gambaran Umum Kumpulan Umur` — 311
+- `Ciri Teras Kumpulan Ini` — 662
+- `Prinsip Penulisan` — 693
+- `2. Ciri Fizikal & Perubahan Tubuh` — 38
+- `2.1 Umur 30-satu: Tubuh di Persimpangan` — 2598
+- `2.2 Umur 40-satu: Tubuh yang Menceritakan Sejarah` — 2264
+- `2.3 Parut, Tanda, dan Sejarah Tubuh` — 1356
+- `3. Anjakan Tenaga & Stamina` — 32
+- `3.1 Tenaga Fizikal` — 976
+- `3.2 Tenaga Emosi` — 1614
+- `3.3 Stamina dalam Konteks Intim` — 863
+- `4. Kematangan Emosi & Psikologi` — 36
+- `4.1 Perbezaan perkembangan pada usia 30-satu berbanding 40-satu` — 913
+- `4.2 Bagaimana Kematangan Mempengaruhi Keinginan` — 2164
+- `4.3 Konflik Dalaman — Alat Penulisan Utama` — 1437
+- `5. Kebimbangan Tahap Hidup` — 31
+- `5.1 Kebimbangan Umur 30-satu` — 1317
+- `5.2 Kebimbangan Umur 40-satu` — 1522
+- `5.3 Bagaimana Kebimbangan Ini Memasuki Adegan Intim` — 1163
+- `6. Pengalaman Keinginan pada Umur Ini` — 42
+- `"6.1 Sifat Kemurungan pada 30-50"` — 1753
+- `6.2 Kebencian dan Identiti` — 1536
+- `6.3 Mekanisme Keinginan — Dari Picu ke Tindakan` — 1100
+- `6.4 Keinginan yang Dikawal berbanding Keinginan yang Dilepaskan` — 1462
+- `7. Ciri Tindak Balas Fisiologi Seksual` — 43
+- `7.1 Model Tindak Balas Seksual` — 1602
+- `7.2 Ciri Spesifik — Watak Perempuan 30–50` — 2059
+- `7.3 Ciri Spesifik — Watak Lelaki 30–50` — 1807
+- `7.4 Realiti Praktikal dalam Adegan Intim` — 2458
+- `8. Berat Pengalaman ( Berat daripada Pengalaman)` — 53
+- `8.1 Apakah "Berat Pengalaman"?` — 1677
+- `8.2 Bagaimana Berat Pengalaman Memperkaya Adegan Intim` — 3226
+- `8.3 Menulis "Berat" Tanpa Membebankan Pembaca` — 1691
+- `9. Panduan Praktikal: Menulis Adegan Intim untuk Watak 30–50` — 65
+- `9.1 Prinsip Asas` — 663
+- `9.2 Struktur Adegan Intim — Cadangan *Rentak*` — 646
+- `9.3 Peringatan Teknik Penulisan` — 1021
+- `9.4 Keseimbangan Antara Fizikal dan Emosi` — 1153
+- `10. Senarai Semak Penulisan (Penulisan Senarai semak)` — 121
+- `Fizikal` — 432
+- `Emosi` — 367
+- `Teknik` — 398
+- `Kesahan Umur` — 359
+- `11. Contoh Adegan & Analisis` — 33
+- `Contoh 1: Detik Peralihan dari Kawalan ke Pelepasan` — 1650
+- `Contoh 2: Adegan Selepas — Berat Pengalaman` — 1557
+- `Contoh 3: Keinginan yang Spesifik dan Berumur` — 1532
+- `Contoh 4: Tubuh yang Menceritakan Sejarah` — 2095
+- `Nota Penutup` — 1074
+
+### `rujukan-umur-50-plus.md` — 34727 aksara
+
+- `Rujukan Penulisan Watak Berumur 50+ Tahun` — 286
+- `1. Gambaran Fizikal Umum` — 29
+- `1.1 Ciri-Ciri Visual Utama` — 3042
+- `1.2 Tubuh dan Bentuk Badan` — 1181
+- `1.3 Tangan` — 793
+- `2. Perubahan Fizikal dan Fisiologi` — 39
+- `2.1 Tenaga dan Stamina` — 921
+- `2.2 Tidur` — 651
+- `2.3 Hormon dan Menopaus` — 1584
+- `2.4 Kesihatan dan Kehadiran Penyakit` — 808
+- `3. Kematangan Emosi` — 24
+- `3.1 Landskap Emosi` — 1055
+- `3.2 Hubungan dengan Masa Lalu` — 749
+- `3.3 Ketakutan dan Kebimbangan` — 827
+- `3.4 Kebijaksanaan dan Perspektif` — 812
+- `4. Tahap Kehidupan` — 23
+- `4.1 Kerjaya dan Pencapaian` — 627
+- `4.2 Keluarga` — 769
+- `4.3 Kewangan` — 650
+- `4.4 Sosial` — 600
+- `5. Bagaimana Keinginan Bermanifestasi` — 42
+- `5.1 Sifat Keinginan` — 1005
+- `5.2 Keinginan Emosi vs. Keinginan Fizikal` — 865
+- `5.3 Keinginan dan Identiti` — 755
+- `5.4 Keinginan dan Masa` — 751
+- `6. Respons Fisiologi Seksual` — 33
+- `6.1 Fasa Respons dan Perubahan` — 3348
+- `6.2 Perubahan Anatomi Spesifik` — 1616
+- `6.3 Sensitiviti dan Zon Erogenan` — 858
+- `6.4 Kepentingan Konteks Emosi` — 832
+- `7. Kekayaan Pengalaman Hidup` — 33
+- `7.1 Lapisan-Lapisan Pengalaman` — 1493
+- `7.2 Pengalaman sebagai Sumber Kekuatan Naratif` — 1052
+- `7.3 Tubuh sebagai Arkib` — 798
+- `8. Panduan Penulisan Praktikal` — 35
+- `8.1 Tunjukkan, Jangan Ceritakan — Usia 50+` — 856
+- `8.2 Dialog — Suara 50+` — 603
+- `8.3 Adegan Intim — Pertimbangan Khusus 50+` — 1391
+- `8.4 Kesalahan yang Perlu Dihindari` — 836
+- `8.5 Senarai Semak Penulisan` — 762
+- `9. Ringkasan: Inti Sari Watak 50+` — 1169
+
+
+### `sistem-adegan-seks.md` — 104705 aksara
+
+- `"seks [pencetus: #s]"` — 349
+- `1. Pengenalan: Apa Itu Debaran Dilarang?` — 428
+- `Prinsip Asas` — 537
+- `Perbezaan Debaran Dilarang vs Risiko` — 747
+- `2. Empat Tahap Debaran Dilarang` — 35
+- `2.1 Tahap Ringan (0-8): Sentuhan Tersembunyi, Pandangan` — 2059
+- `2.2 Tahap Sederhana (9-15): Ciuman, Perangsangan Awal Tersembunyi` — 2160
+- `2.3 Tahap Tinggi (16-22): Adegan Intim Hampir Ketahuan` — 2197
+- `2.4 Tahap Ekstrem (23-25): Hubungan Penuh dengan Risiko Tinggi` — 2511
+- `3. Cara Menulis Debaran Dilarang dengan Tunjuk-Bukan-Beritahu` — 65
+- `3.1 Prinsip Asas` — 484
+- `3.2 Teknik Menulis Debaran Dilarang` — 2400
+- `3.3 Peraturan Menulis Debaran Dilarang` — 619
+- `4. Debaran Dilarang dan Hubungan dengan Tahap Tabu` — 836
+- `5. Debaran Dilarang dan Hubungan dengan Risiko` — 918
+- `6. Contoh Adegan untuk Setiap Tahap Debaran Dilarang` — 56
+- `6.1 Ringan (0-8): Sentuhan Tersembunyi` — 865
+- `6.2 Sederhana (9-15): Ciuman Tersembunyi` — 833
+- `6.3 Tinggi (16-22): Adegan Intim Hampir Ketahuan` — 1106
+- `6.4 Ekstrem (23-25): Hubungan Penuh dengan Risiko Tinggi` — 1575
+- `7. Kaitan dengan Formula Penerimaan` — 39
+- `7.1 Debaran Dilarang sebagai Komponen Tetap` — 454
+- `7.2 Cara Debaran Dilarang Berubah` — 827
+- `7.3 Debaran Dilarang dan BREK` — 726
+- `8. Senarai Semak Debaran Dilarang` — 690
+- `9. Jadual Rujukan Pantas: Debaran Dilarang` — 1095
+- `1. Definisi dan Skop` — 24
+- `1.1 Apakah Afrodiziak?` — 861
+- `1.2 Jenis Afrodiziak` — 739
+- `2. Katalog Bahan Afrodiziak` — 31
+- `2.1 Makanan Afrodiziak` — 27
+- `Kurma (Tamr)` — 1005
+- `Madu (Asal)` — 1024
+- `Pisang` — 619
+- `Buah Delima` — 656
+- `2.2 Herba dan Rempah` — 25
+- `Halia (Zanjabil)` — 1066
+- `Cengkih (Qaranful)` — 751
+- `Kayu Manis (Darsini)` — 686
+- `Habbatussawda (Jintan Hitam)` — 838
+- `Akar Tongkat Ali (Eurycoma longifolia)` — 1034
+- `Kacip Fatimah (Labisia pumila)` — 772
+- `2.3 Bahan Tambahan` — 840
+- `3. Penyediaan dalam latar cerita` — 275
+- `4. Kesan Fisiologi dan Cara Menulisnya` — 42
+- `4.1 Kesan kepada Tubuh Lelaki` — 871
+- `4.2 Kesan kepada Tubuh Wanita` — 865
+- `4.3 Menulis Kesan sebagai Tunjuk-Bukan-Beritahu` — 404
+- `5. Kesan kepada Formula Penerimaan` — 140
+- `5.1 Peningkatan Dahaga` — 636
+- `5.2 Peningkatan Pencetus` — 522
+- `5.3 Kesan terhadap cerita` — 188
+- `6. Sumber Rujukan Klasik` — 28
+- `6.1 Kitab Tib Melayu` — 721
+- `6.2 Kama Sutra` — 544
+- `6.3 Ananga Ranga` — 426
+- `6.4 Taman Minyak wangi` — 262
+- `6.5 Ratirahasya` — 214
+- `7. Panduan Penulisan Adegan dengan Afrodiziak` — 49
+- `7.1 Peraturan Asas` — 1172
+- `7.2 Senarai Semak Adegan Afrodiziak` — 559
+- `8. Amaran Keselamatan` — 25
+- `8.1 Dalam Penulisan` — 749
+- `8.2 Dalam Realiti` — 673
+- `9. Hubungan dengan Dokumen Lain` — 1298
+- `1. Pengenalan: Apa Itu Zon Erogen?` — 379
+- `Prinsip Asas` — 460
+- `Kaitan dengan DORONGAN dan Formula Penerimaan` — 689
+- `2. Zon Erogen Wanita: Katalog Terperinci` — 44
+- `2.1 Zon Utama` — 174
+- `2.1.1 Bibir` — 1527
+- `2.1.2 Leher` — 1253
+- `2.1.3 Dada dan Payudara` — 1340
+- `2.1.4 Kemaluan` — 1417
+- `2.2 Zon Sekunder` — 261
+- `2.2.1 Telinga` — 1089
+- `2.2.2 Belakang Leher (Tengkuk)` — 1015
+- `2.2.3 Pinggang` — 1046
+- `2.2.4 Paha Dalam` — 1234
+- `2.2.5 Tapak Tangan` — 960
+- `3. Zon Erogen Lelaki: Katalog Terperinci` — 44
+- `3.1 Zon Utama` — 18
+- `3.1.1 Zakar` — 444
+- `3.1.2 Buah Zakar` — 200
+- `3.2 Zon Sekunder Lelaki` — 750
+- `4. Respons Fisiologi: Katalog` — 33
+- `4.1 Jenis Respons` — 936
+- `4.2 Cara Menulis Respons Fisiologi (Tunjuk-Bukan-Beritahu)` — 740
+- `5. Urutan Rangsangan: Dari Luar ke Dalam` — 44
+- `5.1 Prinsip Urutan` — 485
+- `5.2 Urutan dan DORONGAN` — 799
+- `5.3 Urutan dan BREK` — 483
+- `5.4 Contoh Urutan dalam Adegan` — 1081
+- `6. Kaitan dengan DORONGAN dan Formula Penerimaan` — 52
+- `6.1 Rangsangan dan DORONGAN` — 653
+- `6.2 Urutan dan Bonus DORONGAN` — 412
+- `6.3 Pengetahuan Zon dan Komponen Ilmu` — 573
+- `6.4 Teknik dan Komponen Kaedah` — 571
+- `7. Senarai Semak Zon Erogen` — 720
+- `8. Jadual Rujukan Pantas: Zon Erogen` — 40
+- `Wanita` — 886
+- `Lelaki` — 989
+- `Cara Menggunakan Glosari Ini` — 739
+- `Bahagian A: Tubuh Wanita` — 28
+- `A1. Payudara` — 1038
+- `A2. Faraj / Kemaluan Wanita` — 1293
+- `A3. Punggung / punggung` — 535
+- `A4. Paha` — 444
+- `A5. Pinggang dan Perut` — 452
+- `A6. Leher dan Tulang Selangka` — 423
+- `A7. Bibir dan Mulut` — 364
+- `Bahagian B: Tubuh Lelaki` — 28
+- `B1. Zakar / zakar` — 1104
+- `B2. Buah Zakar / Testis` — 416
+- `B3. Otot dan Badan` — 422
+- `B4. Punggung Lelaki` — 256
+- `Bahagian C: Tindakan` — 24
+- `C1. Jimak / Bersetubuh` — 1318
+- `C2. Meraba / Belaian` — 521
+- `C3. Mencium` — 485
+- `C4. Mengusap dan Menyentuh` — 543
+- `C5. Penetrasi dan Pergerakan` — 754
+- `C6. Klimaks / Orgasme` — 734
+- `Bahagian D: Keadaan dan Sensasi` — 35
+- `D1. Keadaan Ghairah` — 845
+- `D2. Keadaan Basah / Terangsang Fizikal` — 478
+- `D3. Keadaan Keras / Terangsang Lelaki` — 524
+- `D4. Sensasi dan Perasaan Fizikal` — 772
+- `Bahagian E: Perasaan dan Emosi` — 34
+- `E1. Keinginan` — 664
+- `E2. Kesedaran dan Kesal` — 621
+- `E3. Malu dan Takut` — 610
+- `Bahagian F: Cecair dan Rembesan` — 35
+- `F1. Cecair Seksual` — 1012
+- `F2. Peluh` — 437
+- `F3. Air Mata` — 457
+- `Bahagian G: Amaran Penggunaan dalam Penulisan` — 49
+- `G1. Konsistensi Nada` — 928
+- `G2. Peralihan Nada yang Disengajakan` — 697
+- `G3. Suara Watak vs Suara Naratif` — 464
+- `G4. Watak dan Istilah` — 748
+- `G5. Konteks Adegan` — 454
+- `G6. Istilah yang Dihindari` — 874
+- `Bahagian H: Senarai Pantas Rujukan` — 38
+- `Untuk Adegan Puitis (Klasik)` — 215
+- `Untuk Adegan Harian (Moden)` — 195
+- `Untuk Adegan Kasar (Puncak)` — 132
+- `Untuk Adegan Jagaan Selepas (Lembut)` — 327
+- `Peraturan Penulisan Adegan Kumpulan` — 241
+- `1. Struktur dan Hierarki` — 544
+- `2. Koreografi dan Kamera` — 388
+- `3. BREK Berlipat` — 419
+- `4. Jagaan selepas Kumpulan` — 398
+- `5. Konsistensi Deria` — 386
+- `Adegan Terganggu — Panduan Penulisan Adegan Gagal/Disampuk` — 328
+- `1. Gangguan Luar: Telefon, Pintu, Bunyi` — 1936
+- `2. Gangguan Dalaman: Satu Pihak Berhenti` — 2345
+- `3. Selepas Gangguan: Apa Yang Berlaku?` — 1121
+- `4. DORONGAN Selepas Gangguan: Turun, Tetapi Tidak Ke Sifar` — 1034
+- `5. Senarai Semak Adegan Terganggu` — 719
+
+### `sistem-bahasa-tubuh.md` — 53597 aksara
+
+- `"Bahasa [pencetus: #bts]"` — 364
+- `1. Pengenalan: Apa Itu Zon Erogen?` — 379
+- `Prinsip Asas` — 460
+- `Kaitan dengan DORONGAN dan Formula Penerimaan` — 689
+- `2. Zon Erogen Wanita: Katalog Terperinci` — 44
+- `2.1 Zon Utama` — 174
+- `2.1.1 Bibir` — 1733
+- `2.1.2 Leher` — 1253
+- `2.1.3 Dada dan Payudara` — 1340
+- `2.1.4 Kemaluan` — 1417
+- `2.2 Zon Sekunder` — 261
+- `2.2.1 Telinga` — 1089
+- `2.2.2 Belakang Leher (Tengkuk)` — 1015
+- `2.2.3 Pinggang` — 1046
+- `2.2.4 Paha Dalam` — 1234
+- `2.2.5 Tapak Tangan` — 960
+- `3. Zon Erogen Lelaki: Katalog Terperinci` — 44
+- `3.1 Zon Utama` — 18
+- `3.1.1 Zakar` — 444
+- `3.1.2 Buah Zakar` — 200
+- `3.2 Zon Sekunder Lelaki` — 750
+- `4. Respons Fisiologi: Katalog` — 33
+- `4.1 Jenis Respons` — 936
+- `4.2 Cara Menulis Respons Fisiologi (Tunjuk-Bukan-Beritahu)` — 740
+- `5. Urutan Rangsangan: Dari Luar ke Dalam` — 44
+- `5.1 Prinsip Urutan` — 485
+- `5.2 Urutan dan DORONGAN` — 799
+- `5.3 Urutan dan BREK` — 483
+- `5.4 Contoh Urutan dalam Adegan` — 1081
+- `6. Kaitan dengan DORONGAN dan Formula Penerimaan` — 52
+- `6.1 Rangsangan dan DORONGAN` — 653
+- `6.2 Urutan dan Bonus DORONGAN` — 412
+- `6.3 Pengetahuan Zon dan Komponen Ilmu` — 573
+- `6.4 Teknik dan Komponen Kaedah` — 571
+- `7. Senarai Semak Zon Erogen` — 720
+- `8. Jadual Rujukan Pantas: Zon Erogen` — 40
+- `Wanita` — 886
+- `Lelaki` — 1030
+- `Cara Membaca Katalog Ini` — 524
+- `Bahagian A: Peristiwa Positif` — 248
+- `A1. Sentuhan Tidak Sengaja (+6)` — 1164
+- `A2. Pujian yang Membangkitkan (+5)` — 767
+- `A3. Pandangan yang Berlarutan (+4)` — 759
+- `A4. Ciuman Pertama (+8)` — 898
+- `A5. Perangsangan Awal / Rangsangan Awal (+10)` — 1076
+- `A6. Klimaks (+18)` — 1030
+- `A7. "Nak Lagi" — Permintaan Ulangan (+6)` — 693
+- `A8. Jagaan Selepas yang Sempurna (+7)` — 915
+- `A9. Pengakuan Terlarang (+9)` — 876
+- `A10. Tidur Bersama (Bukan Seksual) (+5)` — 769
+- `A11. Mandi Bersama (+8)` — 676
+- `A12. Pakaian Pinjam (+4)` — 613
+- `A13. Memasak Untuk Pasangan (+3)` — 518
+- `A14. Rahsia Bersama (+7)` — 716
+- `A15. Sentuhan Di Bawah Meja (+5)` — 719
+- `Bahagian B: Peristiwa Negatif` — 232
+- `B1. Hampir Ketahuan (−12)` — 814
+- `B2. Rasa Bersalah Selepas Klimaks (−8)` — 707
+- `B3. Tiada Jagaan Selepas (−10)` — 766
+- `B4. Pasangan Muncul (−15)` — 829
+- `B5. Penolakan Selepas Keintiman (−9)` — 681
+- `B6. Pertengkaran (−7)` — 704
+- `B7. Ancaman Pendedahan (−11)` — 654
+- `B8. Kesedaran Dosa yang Melumpuhkan (−6)` — 695
+- `B9. Penyesalan Umum (−5)` — 600
+- `B10. Sakit Fizikal atau Kecederaan (−4)` — 563
+- `Bahagian C: Peristiwa Neutral` — 231
+- `C1. Perubahan Suasana (0)` — 458
+- `C2. Perubahan Pakaian (0)` — 506
+- `C3. Perubahan Lokasi (0)` — 434
+- `C4. Kehadiran Orang Ketiga (Sementara) (0)` — 512
+- `C5. Masa Berlalu (0)` — 436
+- `C6. Makan dan Minum Bersama (0)` — 486
+- `C7. Telepon atau Mesej (0)` — 469
+- `C8. Kerja atau Tugas (0)` — 448
+- `Cara Menggunakan Katalog Ini` — 32
+- `Langkah 1: Rancang Adegan` — 189
+- `Langkah 2: Jejak Skor` — 180
+- `Langkah 3: Kesan kepada Komponen` — 235
+- `Langkah 4: Irama dan Keseimbangan` — 292
+- `Langkah 5: Konteks Watak` — 303
+- `Jadual Ringkasan Peristiwa` — 1625
+- `Contoh Pengiraan Adegan` — 1211
+
+### `sistem-dorongan-brek.md` — 81705 aksara
+
+- `"gas-brek [pencetus: #g]"` — 825
+- `1. Pengenalan: Mengapa DORONGAN dan BREK?` — 1011
+- `Kaitan dengan Formula Penerimaan` — 736
+- `2. Sistem DORONGAN: Gairah Seksual (Skala 1-10)` — 51
+- `2.1 Definisi` — 384
+- `2.2 Tahap DORONGAN dan Penerangan` — 38
+- `DORONGAN 1: Neutral — Tiada Gairah` — 736
+- `DORONGAN 2: Samaran — Gairah Tidak Sedar` — 1032
+- `DORONGAN 3: Kebangkitan — Tubuh Sedar, Minda Menafikan` — 1029
+- `DORONGAN 4: Pengecaman — Sedar dan Bergelut` — 1216
+- `DORONGAN 5: Kegelisahan — Gairah Mengganggu Fungsi` — 1326
+- `DORONGAN 6: Kehilangan Kawalan Separuh — Tubuh Mengatasi Minda` — 1345
+- `DORONGAN 7: Penerimaan Tubuh — Tubuh Menerima Sepenuhnya` — 1216
+- `DORONGAN 8: Desakan — Keinginan Mendesak` — 1311
+- `DORONGAN 9: Kehilangan Diri — Hanya Tubuh dan Keinginan` — 1248
+- `DORONGAN 10: Klimaks dan Kepuasan Puncak` — 1351
+- `3. Sistem BREK: Benteng Rintangan Emosi & Ketakutan (Skala 1-10)` — 68
+- `3.1 Definisi` — 354
+- `3.2 Tahap BREK dan Penerangan` — 34
+- `BREK 1: Terbuka — Tiada Rintangan` — 566
+- `BREK 2: Hampir Tiada — Rintangan Samar` — 430
+- `BREK 3: Ringan — Rintangan Sedar Tetapi Lemah` — 526
+- `BREK 4: Sederhana Ringan — Rintangan Aktif Tetapi Boleh Diatasi` — 560
+- `BREK 5: Sederhana — Pertarangan Sebenar` — 586
+- `BREK 6: Sederhana Tinggi — Rintangan Mengatasi` — 521
+- `BREK 7: Tinggi — Rintangan Kuat` — 509
+- `BREK 8: Sangat Tinggi — Panik dan Ketakutan` — 531
+- `BREK 9: Ekstrem — Pemutusan` — 448
+- `BREK 10: Maksimum — Kemusnahan` — 526
+- `4. Interaksi DORONGAN dan BREK` — 34
+- `4.1 Matriks DORONGAN-BREK` — 1957
+- `4.2 Kombinasi Paling Menarik untuk Novel` — 856
+- `5. Cara Menulis Transisi DORONGAN dan BREK` — 46
+- `5.1 Transisi DORONGAN Naik` — 1281
+- `5.2 Transisi BREK Turun` — 1543
+- `5.3 Transisi Serentak: DORONGAN Naik + BREK Turun` — 1989
+- `6. Kaitan dengan Formula Penerimaan` — 39
+- `6.1 Penukaran DORONGAN ke Dahaga` — 387
+- `6.2 Penukaran BREK ke Jumlah Negatif` — 404
+- `6.3 DORONGAN dan BREK sebagai Alat Naratif` — 574
+- `7. Senarai Semak Penulisan DORONGAN/BREK` — 1523
+- `1. Prinsip Teras: Skor Hidup di atas Watak Wanita` — 809
+- `2. Formula` — 131
+- `2.1 Formula Visual` — 2281
+- `3. Peraturan Pengskoran` — 1166
+- `4. Pecahan Komponen` — 23
+- `4.1 Sisi Positif` — 21
+- `Dahaga / DORONGAN Semasa (0–30)` — 904
+- `Pencetus Biasa (0–20)` — 988
+- `Debaran Dilarang (0–25) — Komponen Tetap` — 1797
+- `Peluang (0–15)` — 668
+- `Kaedah Protagonis + Ilmu + Jagaan Selepas (0–25)` — 1034
+- `Aura + Ilmu Pemanis + Ilmu Penunduk Protagonis (+15, Permanen)` — 913
+- `4.2 Sisi Negatif` — 21
+- `Dosa/Dosa/Kesalahan (0–25)` — 929
+- `Malu / Rasa malu (0–20)` — 772
+- `Risiko (0–20)` — 692
+- `5. Peristiwa Standard & Nilai` — 33
+- `5.1 Peristiwa Positif` — 1907
+- `5.2 Peristiwa Negatif (Bergantung Konteks)` — 1764
+- `6. Mimpi, Kenangan, Kilasan balik & Fantasi` — 150
+- `6.1 Prinsip Asas` — 289
+- `Penapis 1: Adakah ini peristiwa baru pada jiwa/tubuh watak, atau ulangan yang sudah ada dalam lejar?` — 282
+- `Penapis 2: Selepas adegan ini, adakah DORONGAN/BREK/peningkatan tangga watak berbeza di dunia sebenar?` — 452
+- `Penapis 3: Jika tidak — skor kekal.` — 105
+- `6.2 Jadual Pengskoran` — 1272
+- `6.3 Peraturan Tambahan` — 992
+- `7. Contoh Pengiraan` — 23
+- `7.1 Contoh 1: Adegan Awal Hubungan` — 1267
+- `7.2 Contoh 2: Selepas Klimaks Pertama` — 1214
+- `7.3 Contoh 3: Hampir Ketahuan` — 1164
+- `7.4 Contoh 4: Ketagihan (101+)` — 1339
+- `8. Cara Menggunakan Sistem Ini dalam Amalan` — 47
+- `8.1 Selepas Setiap Adegan` — 496
+- `8.2 Sebelum Menulis Adegan Baru` — 773
+- `8.3 Mengesan Trajektori` — 579
+- `8.4 Mengelakkan Kesilapan Biasa` — 1275
+- `9. Hubungan dengan Dokumen Lain dalam Rangka kerja` — 976
+- `10. Senarai Semak Formula Penerimaan` — 40
+- `10.1 Senarai Semak Selepas Adegan` — 513
+- `10.2 Senarai Semak Mimpi/Kilasan_balik/Fantasi` — 472
+- `10.3 Senarai Semak Konsistensi Merentasi Novel` — 571
+- `TRAJEKTORI SKOR PENERIMAAN` — 30
+- `Laluan Rintangan (Menurunkan Skor ke 0)` — 2154
+- `Laluan Penerimaan (Menaikkan Skor ke 100+)` — 2431
+- `Syarat Kekal pada 101+ (Ketagihan)` — 405
+- `Jadual Interaksi DORONGAN-BREK-Penerimaan` — 441
+- `Cadangan Peristiwa untuk Setiap Peralihan` — 1226
+- `PENGENALAN` — 797
+- `DIMENSI 1: KOGNITIF & LITERASI SEKSUAL` — 42
+- `Definisi` — 202
+- `Skala Literasi Seksual (0-10)` — 496
+- `Kesan kepada Penerimaan` — 307
+- `Cara Tulis (Tunjuk Bukan Beritahu)` — 425
+- `Soalan Panduan Penulis` — 271
+- `DIMENSI 2: EMOSI & KEPERCAYAAN` — 34
+- `Definisi` — 170
+- `Komponen Emosi & Kepercayaan` — 435
+- `Kesan kepada Penerimaan` — 333
+- `Cara Tulis (Tunjuk Bukan Beritahu)` — 362
+- `Soalan Panduan Penulis` — 206
+- `DIMENSI 3: NORMA, NILAI & SISTEM KEPERCAYAAN` — 48
+- `Definisi` — 199
+- `Komponen Norma & Nilai` — 481
+- `Kesan kepada Penerimaan` — 385
+- `Cara Tulis (Tunjuk Bukan Beritahu)` — 361
+- `Soalan Panduan Penulis` — 201
+- `DIMENSI 4: FAKTOR FISIOLOGI & BIOLOGI` — 41
+- `Definisi` — 170
+- `Komponen Fisiologi` — 751
+- `Kesan kepada Penerimaan` — 350
+- `Cara Tulis (Tunjuk Bukan Beritahu)` — 333
+- `Soalan Panduan Penulis` — 237
+- `DIMENSI 5: STIGMA & MALU TOKSIK` — 35
+- `Definisi` — 268
+- `Perbezaan antara rasa bersalah dengan malu toksik` — 404
+- `Kesan kepada Penerimaan` — 423
+- `Cara Tulis (Tunjuk Bukan Beritahu)` — 354
+- `Soalan Panduan Penulis` — 295
+- `INTEGRASI SES/KAKAK DENGAN FORMULA PENERIMAAN` — 571
+- `Cara Guna dalam Penulisan` — 302
+- `SENARAI SEMAK SES/KAKAK` — 657
+
+### `sistem-harem.md` — 22145 aksara
+
+- `§ harem [pencetus: #harem]` — 344
+- `1. Hierarki Harem` — 1181
+- `2. Cemburu` — 1568
+- `3. Penemuan` — 1146
+- `4. Kongsi` — 1341
+- `5. Pembalasan` — 1468
+- `6. Dinamik harem yang beransur-ansur melintasi cerita` — 967
+- `7. Hierarki Harem UK` — 1972
+- `8. Konflik Antara-Perkembangan: Kampung vs UK` — 1567
+- `9. Dimensi Deria dalam Harem` — 1442
+- `10. Pengurusan Emosi: Cara Nazri Urus Banyak Wanita` — 1875
+- `11. Ekonomi Harem` — 1628
+- `12. Garis Masa Penemuan` — 2358
+- `13. Panduan Adegan Pelbagai Wanita` — 2862
+
+### `sistem-hierarki-tabu.md` — 45003 aksara
+
+- `§ tabu [pencetus: #h]` — 318
+- `1. Pengenalan: Apa Itu Hierarki Tabu?` — 406
+- `Prinsip Asas` — 447
+- `Kedudukan dalam Formula Penerimaan` — 804
+- `2. Lima Tahap Tabu` — 22
+- `2.1 Tahap 1: Ringan — Sentuhan Tidak Sengaja` — 2118
+- `2.2 Tahap 2: Sederhana — Pandangan dan Cakapan Bermakna` — 2269
+- `2.3 Tahap 3: Tinggi — Sentuhan Sengaja` — 2253
+- `2.4 Tahap 4: Berat — Adegan Intim` — 2340
+- `2.5 Tahap 5: Ekstrem — Hubungan Penuh` — 2254
+- `3. Kesan Tahap Tabu kepada Skor Formula Penerimaan` — 54
+- `3.1 Jadual Kesan Komprehensif` — 528
+- `3.2 Keseimbangan Debaran dan Dosa` — 852
+- `4. Cara Tabu Meningkatkan Debaran Dilarang` — 46
+- `4.1 Mekanisme Debaran` — 301
+- `4.2 Sumber Debaran Mengikut Tahap` — 550
+- `4.3Cara Menulis Debaran Dilarang` — 437
+- `5. Cara Menulis Adegan untuk Setiap Tahap Tabu` — 50
+- `5.1 Prinsip Umum` — 566
+- `5.2 Eskalasi Berperingkat` — 509
+- `5.3 Contoh Eskalasi Berperingkat` — 587
+- `6. Kaitan dengan DORONGAN dan BREK` — 38
+- `6.1 Tahap Tabu dan DORONGAN` — 414
+- `6.2 Tahap Tabu dan BREK` — 633
+- `7. Senarai Semak Tahap Tabu` — 588
+- `8. Jadual Rujukan Pantas: Tahap Tabu` — 1159
+- `1. Pengenalan: Apa Itu Matriks Risiko?` — 348
+- `Prinsip Asas` — 575
+- `Kedudukan dalam Formula Penerimaan` — 916
+- `2. Pemboleh Ubah Risiko` — 27
+- `2.1 Lokasi` — 1015
+- `2.2 Masa` — 919
+- `2.3 Situasi` — 821
+- `3. Matriks Risiko: Kombinasi Lokasi × Masa × Situasi` — 56
+- `3.1 Cara Membaca Matriks` — 398
+- `3.2 Matriks Utama: Rumah (Sendiri)` — 39
+- `Rumah — Seorang Diri` — 481
+- `Rumah — Ada Orang Berdekatan (Tidak Sedar)` — 545
+- `Rumah — Hampir Ketahuan` — 253
+- `3.3 Matriks: Tempat Awam` — 29
+- `Tempat Awam — Seorang Diri (Tidak Dikenali)` — 550
+- `Tempat Awam — Ada Orang Berdekatan (Sedar)` — 280
+- `3.4 Matriks: Hotel` — 481
+- `3.5 Matriks: Kereta` — 474
+- `4. Kebarangkalian Penemuan dan Skor Risiko` — 46
+- `4.1 Skala Kebarangkalian` — 624
+- `4.2 Risiko Objektif vs Subjektif` — 652
+- `4.3 Contoh Pengiraan Risiko` — 646
+- `5. Cara Menulis Adegan dengan Risiko Berbeza` — 48
+- `5.1 Risiko Rendah (0-5)` — 999
+- `5.2 Risiko Sederhana (6-10)` — 1492
+- `5.3 Risiko Tinggi (11-15)` — 1657
+- `5.4 Risiko Sangat Tinggi (16-20)` — 1235
+- `6. Senario untuk Setiap Kombinasi` — 37
+- `6.1 Senario 1: Rumah, Tengah Hari, Seorang Diri` — 689
+- `6.2 Senario 2: Rumah, Malam, Orang di Bilik Sebelah (Tidur)` — 951
+- `6.3 Senario 3: Rumah, Tengah Malam, Orang Tidur Berdekatan` — 811
+- `6.4 Senario 4: Tempat Awam, Petang, Orang Berdekatan` — 1116
+- `6.5 Senario 5: Hampir Ketahuan` — 802
+- `7. Kaitan dengan Formula Penerimaan` — 39
+- `7.1 Risiko dan Debaran Dilarang` — 927
+- `7.2 Risiko dan BREK` — 491
+- `7.3 Risiko dan DORONGAN` — 810
+- `8. Senarai Semak Risiko` — 586
+- `9. Jadual Rujukan Pantas: Risiko` — 860
+
+### `sistem-ilmu-tradisional.md` — 91520 aksara
+
+- `§ ilmu [pencetus: #i]` — 352
+- `1. Pengenalan: Apa Itu Ilmu Pemanis?` — 896
+- `Kedudukan dalam Formula Penerimaan` — 972
+- `2. Sumber Rujukan Tradisional` — 124
+- `2.1 Kitab Jimak` — 611
+- `2.2 Ilmu Perkasihan` — 421
+- `2.3 Sains-Nisa` — 395
+- `2.4 Rujukan Tambahan` — 608
+- `3. Teknik Pemanis Tradisional` — 33
+- `3.1 Mandi Bunga` — 2261
+- `3.2 Minyak Urut dan Minyak Pemanis` — 2370
+- `3.3 Makanan Afrodisiak Tradisional` — 2170
+- `3.4 Amalan Ritual Pemanis` — 1129
+- `4. Bahan-Bahan Pemanis: Katalog Terperinci` — 46
+- `4.1 Bunga Pemanis` — 871
+- `4.2 Herba Pemanis` — 916
+- `4.3 Minyak Pemanis` — 725
+- `5. Cara Aplikasi Ilmu Pemanis dalam Novel` — 45
+- `5.1 Sebagai Pencetus DORONGAN` — 962
+- `5.2 Sebagai Eskalasi Bertahap` — 878
+- `5.3 Sebagai Konflik Naratif` — 621
+- `6. Cara Menulis Adegan dengan Ilmu Pemanis (Tunjuk-Bukan-Beritahu)` — 70
+- `6.1 Prinsip Asas` — 347
+- `6.2 Kerangka Adegan Pemanis` — 467
+- `6.3 Contoh Adegan: Mandi Bunga` — 1416
+- `6.4 Contoh Adegan: Urut Minyak` — 1462
+- `7. Kaitan dengan Formula Penerimaan` — 39
+- `7.1 Peningkatan Dahaga (DORONGAN)` — 673
+- `7.2 Komponen Kaedah/Ilmu` — 488
+- `7.3 Aura + Ilmu Pemanis + Ilmu Penunduk` — 558
+- `8. Senarai Semak Penulisan Adegan Pemanis` — 881
+- `9. Jadual Rujukan Pantas: Bahan Pemanis dan Kesan Naratif` — 718
+- `10. Amaran dan Batasan` — 26
+- `10.1 Jangan Jadi Ensiklopedia` — 343
+- `10.2 Jangan Terlalu Ghaib` — 357
+- `10.3 Jangan Lupa Konflik` — 881
+- `1. Pengenalan: Apa Itu Ilmu Penunduk?` — 893
+- `Prinsip Asas Penunduk` — 588
+- `Kedudukan dalam Formula Penerimaan` — 1051
+- `2. Sumber Rujukan Tradisional` — 33
+- `2.1 Sains-Nisa` — 483
+- `2.2 Bahr Satu-Nisa` — 379
+- `2.3 Rukun Jimak` — 347
+- `2.4 Tradisi Lisan` — 690
+- `3. Kaedah Penunduk Tradisional` — 34
+- `3.1 Jampi dan Mantera` — 2374
+- `3.2 Amalan penunduk dalam kepercayaan watak` — 211
+- `3.3 Susuk` — 1291
+- `3.4 Doa dan Zikir` — 598
+- `4. Ketakutan dan batas peribadi` — 293
+- `5. Pengolahan adegan` — 203
+- `6. Kaitan dengan Formula Penerimaan` — 39
+- `6.1 Penurunan BREK` — 474
+- `6.2 BREK Lantai` — 748
+- `6.3 Komponen Permanen` — 277
+- `6.4 Contoh Pengiraan` — 694
+- `7. Konflik Moral Ilmu Penunduk` — 34
+- `7.1 Adakah Ini Manipulasi?` — 807
+- `7.2 Kos Penunduk` — 429
+- `7.3 Penunduk vs Persetujuan` — 644
+- `8. Senarai Semak Penulisan Adegan Penunduk` — 808
+- `9. Rujukan bagi adegan penolakan` — 143
+- `10. Amaran dan Batasan` — 26
+- `10.1 Jangan Jadikan Penunduk Sebagai Sihir` — 432
+- `10.2 Jangan Lupa Kos Moral` — 354
+- `10.3 Jangan Hapuskan Rintangan Sepenuhnya` — 840
+- `1. Definisi dan Skop` — 24
+- `1.1 Apakah Doa dan Mantera dalam Konteks Jimak?` — 519
+- `1.2 Perbezaan Doa dan Mantera` — 663
+- `1.3 Jenis Doa dan Mantera Berdasarkan Waktu` — 372
+- `2. Kumpulan Doa dari Sumber Klasik` — 38
+- `2.1 Kitab Jimak (dari Tradisi Islam)` — 213
+- `Doa Sebelum Jimak` — 1077
+- `Doa Semasa Jimak (Sebelum Klimaks)` — 822
+- `Doa Selepas Jimak` — 357
+- `2.2 Assikalaibineng (Kitab Astrologi Melayu-Bugis)` — 239
+- `Mantera Penarik (Pemikat)` — 1616
+- `2.3 Rukun Jimak (dari Kitab Tib Melayu)` — 1471
+- `3. Tujuan Doa dan Mantera dalam Novel` — 41
+- `3.1 Tujuan Rohani` — 681
+- `3.2 Tujuan Naratif` — 981
+- `3.3 Doa sebagai Penanda Karakter` — 1285
+- `4. Contoh Doa dalam Tulisan Melayu` — 38
+- `4.1 Prinsip Penulisan Doa dalam Novel` — 433
+- `4.2 Kumpulan Doa untuk Adegan` — 34
+- `Doa Sebelum Jimak (Niat dan Perlindungan)` — 647
+- `Doa Semasa Jimak (Sebelum Klimaks)` — 781
+- `Doa Selepas Jimak (Kesyukuran dan Pembersihan)` — 779
+- `4.3 Mantera Tradisional Melayu` — 35
+- `Mantera Penarik (Pemikat)` — 1013
+- `Mantera Pengikat` — 553
+- `5. Peraturan Penggunaan Doa dan Mantera dalam Novel` — 55
+- `5.1 Peraturan Asas` — 893
+- `5.2 Peraturan untuk Konteks Hubungan Terlarang` — 1223
+- `5.3 Peraturan Bahasa` — 598
+- `6. Cara Menulis Adegan dengan Doa dan Mantera` — 49
+- `6.1 Doa Sebelum Jimak sebagai Adegan` — 950
+- `6.2 Doa Semasa Jimak` — 744
+- `6.3 Doa Selepas Jimak sebagai Jagaan Selepas` — 1430
+- `6.4 Mantera sebagai Pengakuan Keinginan` — 894
+- `7. Kesan kepada Formula Penerimaan` — 38
+- `7.1 Kesan Doa kepada Komponen Kaedah/Jagaan Selepas` — 488
+- `7.2 Kesan Doa kepada Komponen Dosa` — 498
+- `7.3 Kesan Mantera kepada Komponen` — 448
+- `8. Amaran tentang Penyalahgunaan` — 36
+- `8.1 Dalam Penulisan` — 703
+- `8.2 Dalam Realiti` — 526
+- `9. Hubungan dengan Dokumen Lain` — 1048
+- `1. Definisi dan Skop` — 24
+- `1.1 Bau sebagai Sistem Naratif` — 875
+- `1.2 Jenis Bau dalam Novel` — 843
+- `2. Katalog Minyak dan Wangian` — 33
+- `2.1 Minyak Zaitun (Zait)` — 792
+- `2.2 Minyak Mawar (Wad)` — 1069
+- `2.3 Minyak Melati (Melur)` — 884
+- `2.4 Minyak Cendana (Kayu sandal)` — 915
+- `2.5 Minyak Misik` — 960
+- `2.6 Minyak Gaharu (Oud/Agarwood)` — 1061
+- `3. Kesan Psikologi Setiap Bau` — 33
+- `3.1 Jadual Kesan Psikologi` — 1252
+- `3.2 Lapisan Bau` — 717
+- `4. Minyak Urut: Teknik, Urutan, dan Kesan` — 45
+- `4.1 Minyak Urut sebagai Alat Naratif` — 440
+- `4.2 Jenis Minyak Urut` — 1005
+- `4.3 Teknik Urut untuk Adegan` — 33
+- `Urut Bahu dan Belakang (Paling Biasa, Paling Berkesan untuk Eskalasi)` — 737
+- `Urut Kaki (Paling Intim, Paling Berbahaya)` — 795
+- `Urut Kepala (Paling Ambigui)` — 744
+- `4.4 Urutan Eskalasi dalam Urut` — 637
+- `5. Bau Peribadi Watak` — 25
+- `5.1 Halimah (48-52, Ibu)` — 29
+- `Profil Bau Halimah` — 963
+- `Cara Nazri Mengalami Bau Halimah` — 810
+- `5.2 Nazri (18-22, Anak Lelaki)` — 35
+- `Profil Bau Nazri` — 868
+- `Cara Halimah Mengalami Bau Nazri` — 792
+- `6. Cara Menulis Adegan dengan Bau (Tunjuk-Bukan-Beritahu)` — 61
+- `6.1 Peraturan Asas` — 700
+- `6.2 Contoh Lemah vs Kuat` — 677
+- `6.3 Bau sebagai Penanda Perubahan` — 958
+- `7. Kesan kepada Formula Penerimaan` — 38
+- `7.1 Peningkatan Melalui Bau` — 664
+- `7.2 Contoh Pengiraan` — 613
+- `8. Sumber Rujukan Klasik` — 28
+- `8.1 Teks Arab` — 325
+- `8.2 Teks India` — 272
+- `8.3 Teks Melayu` — 308
+- `9. Senarai Semak Penulisan Adegan Bau` — 723
+
+### `sistem-jagaan-selepas.md` — 52321 aksara
+
+- `§ jagaan [pencetus: #o]` — 800
+- `1. Pengenalan: Apa Itu Jagaan Selepas?` — 442
+- `Prinsip Asas` — 528
+- `Mengapa Jagaan Selepas Penting dalam Novel Hubungan Terlarang` — 715
+- `2. Tiga Tahap Jagaan Selepas` — 32
+- `2.1 Jagaan Selepas Penuh` — 3972
+- `2.2 Jagaan Selepas Minimum` — 2482
+- `2.3 Jagaan Selepas Dingin` — 2636
+- `3. Peraturan Jagaan Selepas` — 31
+- `3.1 Jagaan Selepas Mandatori` — 585
+- `3.2 Jagaan Selepas Mempengaruhi Skor` — 1026
+- `3.3 Jagaan Selepas dan DORONGAN Selepas Klimaks` — 695
+- `3.4 Jagaan Selepas dan BREK Selepas Klimaks` — 571
+- `4. Cara Menulis Jagaan Selepas dengan Tunjuk-Bukan-Beritahu` — 63
+- `4.1 Prinsip Asas` — 425
+- `4.2 Perbezaan Sentuhan Seksual dan Sentuhan Jagaan Selepas` — 427
+- `4.3 Kerangka Adegan Jagaan Selepas` — 514
+- `4.4 Contoh Peralihan dari Klimaks ke Jagaan Selepas` — 1544
+- `5. Jagaan Selepas dan Kitaran Hubungan` — 90
+- `5.1 Fasa Awal Hubungan` — 425
+- `5.2 Fasa Pertengahan Hubungan` — 360
+- `5.3 Fasa Akhir Hubungan (Krisis)` — 469
+- `6. Kaitan dengan Formula Penerimaan` — 39
+- `6.1 Komponen Kaedah/Jagaan Selepas (0-25)` — 500
+- `6.2 Jagaan Selepas sebagai Peristiwa (Selepas Adegan)` — 429
+- `6.3 Jagaan Selepas dan Komponen Negatif` — 636
+- `6.4 Contoh Pengiraan Jagaan Selepas` — 794
+- `7. Senarai Semak Jagaan Selepas` — 779
+- `8. Jadual Rujukan Pantas: Jagaan Selepas` — 1270
+- `1. Definisi dan Skop` — 24
+- `1.1 Mengapa Keselamatan dan Ketepatan Penting dalam Penulisan Novel Dewasa` — 1040
+- `1.2 Skop Sistem` — 680
+- `2. Kontrasepsi Tradisional (Kitab Melayu)` — 45
+- `2.1 Kaedah Tradisional Nusantara` — 1530
+- `2.2 Keberkesanan dan Batasan` — 594
+- `2.3 Cara Tulis Kontrasepsi Tradisional dalam Novel` — 784
+- `3. Kontrasepsi Moden` — 24
+- `3.1 Kaedah Kontrasepsi Moden yang Mungkin Tersedia` — 863
+- `3.2 Kontrasepsi sebagai Sumber Naratif` — 762
+- `3.3 Cara Tulis Kontrasepsi Moden dalam Novel` — 722
+- `4. Kebersihan Sebelum dan Selepas Jimak` — 43
+- `4.1 Dalam Tradisi Islam` — 811
+- `4.2 Mandi Wajib sebagai Adegan` — 1301
+- `4.3 Kebersihan sebagai Jagaan Selepas` — 470
+- `5. Risiko Kesihatan` — 23
+- `5.1 Risiko dari Keintinan Tanpa Perlindungan` — 757
+- `5.2 Kehamilan dari Hubungan Sumbang mahram` — 1436
+- `5.3 Risiko Emosi dan Psikologi` — 867
+- `6. Ketepatan Anatomi dalam Penulisan` — 40
+- `6.1 Anatomi Wanita — Panduan Penulisan` — 1173
+- `6.2 Anatomi Lelaki — Panduan Penulisan` — 855
+- `6.3 Peraturan Anatomi dalam Penulisan` — 690
+- `7. Ketepatan Fisiologi` — 26
+- `7.1 Pelinciran` — 1986
+- `7.2 Penguncupan` — 849
+- `7.3 Klimaks` — 1549
+- `7.4 Refraktori Haid` — 543
+- `8. Senarai Semak Keselamatan Adegan` — 39
+- `8.1 Senarai Semak Sebelum Menulis Adegan Intim` — 727
+- `8.2 Senarai Semak Ketepatan Fisiologi` — 711
+- `8.3 Senarai Semak Kontrasepsi dan Risiko` — 439
+- `9. Cara Menulis Adegan yang Realistik` — 41
+- `9.1 Prinsip Realisme` — 727
+- `9.2 Realisme untuk Watak Halimah (48-52) dan Nazri (18-22)` — 855
+- `9.3 Contoh Adegan Realistik` — 1388
+- `10. Amaran Keselamatan` — 26
+- `10.1 Dalam Penulisan` — 749
+- `10.2 Dalam Realiti` — 476
+- `11. Sumber Rujukan` — 22
+- `11.1 Kitab Tib Melayu` — 238
+- `11.2 Teks Arab-India` — 292
+- `11.3 Rujukan Moden` — 216
+- `12. Hubungan dengan Dokumen Lain` — 881
+
+### `sistem-klimaks.md` — 29419 aksara
+
+- `Sistem Jenis Orgasma — Segitiga Larangan` — 582
+- `Prinsip Teras` — 566
+- `1. Ledakan (Meletup)` — 1897
+- `2. Ombak (Gelombang)` — 2253
+- `3. Senyap (Senyap)` — 2128
+- `4. Bertalu (Berbilang Berurutan)` — 2584
+- `5. Beransur-ansur dan menghadapi (Perlahan Bina)` — 2626
+- `6. Tahan-Berhenti (Pengedaran)` — 2578
+- `7. Perlahan-Menghadap: Bendungan Pecah (Perlahan Bina — Halimah)` — 4187
+- `8. Watak UK — Pemetaan Jenis Orgasma` — 251
+- `Maggie — Ledakan (Meletup)` — 718
+- `Sophia — Ombak (Gelombang)` — 667
+- `Amirah — Berhenti (Pengedaran)` — 769
+- `Angela — bertalu (berulang)` — 653
+- `Yuki — Senyap (Sendiri)` — 726
+- `Roslina — Perlahan-Menghadap (Perlahan Bina)` — 778
+- `Claris — Ledakan (Meletup)` — 739
+- `Natalie — Perlahan-Menghadap (Perlahan Bina)` — 833
+- `Jadual Ringkas` — 1935
+- `Peraturan Penggunaan` — 1292
+
+### `skor-tabu.md` — 9842 aksara
+
+- `Skor Tabu & Penerimaan — Segitiga Larangan` — 251
+- `Formula` — 446
+- `Fasa Penerimaan` — 425
+- `Tabu per Watak (lapisan + kunci pecah)` — 213
+- `Kampung — Keluarga` — 1550
+- `Kampung — Jiran` — 520
+- `UK — London` — 1988
+- `Benih Semasa (TETAPAN SEMULA)` — 210
+- `Kampung (Prolog I-V)` — 601
+- `UK (Selingan 01-15)` — 560
+- `Sejarah Skor per Watak` — 144
+- `Rozita (templat: suis mati→hidup→mati semula)` — 191
+- `Claris (templat antagonis)` — 130
+- `Watak lain` — 42
+- `Pengubahsuai Keadaan` — 100
+- `Ekonomi sebagai peristiwa besar` — 131
+- `Kereta/lokasi baru = risiko+debaran baru` — 80
+- `Pengubahsuai aktif seunit` — 73
+- `Dinamik Penerimaan Berkekuatan` — 34
+- `Keberanian lokasi` — 133
+- `Evolusi pandangan/mata` — 67
+- `Kekemasan selepas` — 91
+- `Panggilan & dialog intim per fasa` — 368
+- `Cemburu per watak` — 297
+- `Bau khas badan per watak` — 358
+- `Penjagaan selepas bersalin` — 421
+
+### `teras-perkembangan-cerita.md` — 8841 aksara
+
+- `Perkembangan watak mengikut unit cerita` — 472
+- `Prolog I (Mac 1996)` — 263
+- `Prolog II (Jun–Julai 1996)` — 310
+- `Prolog III (Oktober–November 1996)` — 393
+- `Prolog IV (Disember 1996)` — 438
+- `Prolog V (Januari 1997)` — 426
+- `Selingan 01 (Januari 1997 — Tahun 1 King's bermula)` — 296
+- `Selingan 02 (Oktober 1996)` — 239
+- `Selingan 03 (November 1996)` — 252
+- `Selingan 04 (Disember 1996)` — 347
+- `Selingan 05 (Januari 1997 — Tahun 1 Uni bermula)` — 334
+- `Selingan 06 (Februari 1997)` — 218
+- `Selingan 07 (Mac 1997)` — 341
+- `Selingan 08 (April 1997)` — 269
+- `Selingan 09 (Mei 1997 — awal tahun ke-2)` — 331
+- `Selingan 10 (Jun 1997)` — 365
+- `Selingan 11 (Julai 1997)` — 279
+- `Selingan 12 (Ogos 1997)` — 287
+- `Selingan 13 (September 1997 — pertengahan tahun ke-2)` — 372
+- `Selingan 14 (Disember 1997 — penghujung tahun ke-2)` — 513
+- `Selingan 15 (Januari 2000 — penghujung tahun ke-3)` — 603
+- `Bab 01+ (2000 — Pulang ke Jitra)` — 948
+
+## Fail kecil — dimuat penuh
+
+- `SENARAI-KATA.md` — 4992 aksara
+- `bahasa-percakapan-bandar.md` — 2932 aksara
+- `contoh-kesilapan.md` — 3181 aksara
+- `daftar-petunjuk-awal.md` — 7510 aksara
+- `kajian-tabu-dorongan-brek.md` — 5012 aksara
+- `kedah.md` — 2193 aksara
+- `panduan-panjang-irama.md` — 6637 aksara
+- `panduan-peralihan.md` — 1635 aksara
+- `panduan-rentak-perkembangan-beransur-ansur.md` — 2942 aksara
+- `panduan-sudut-pandangan.md` — 2203 aksara
+- `penyemak-adegan-intim.md` — 3239 aksara
+- `peranakan-pulau-pinang.md` — 1619 aksara
+- `prinsip.md` — 2306 aksara
+

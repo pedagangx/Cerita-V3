@@ -1,0 +1,188 @@
+id_permintaan: SL-B02-02
+id_pakej: SL-B02-PAKEJ-02
+pencetus: /rintis.percubaan
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+rintis:
+  di_luar_kanon: true
+dasar_penyedia:
+  penyedia: Codex
+  disemak_oleh: Codex
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+tugas:
+  id_tugas: SL-B02-TUGAS-02
+  operasi: TULIS_SEGMEN_DRAF
+  bahasa: ms-MY
+  id_bab: BAB-02
+  urutan_bab: 2
+  id_adegan: B02-KUNJUNGAN
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  tajuk: Ilmu yang Diangkat
+  arahan_kerja: Apabila mereka berdua diberi ruang, Rozita mencuba satu demi satu cara untuk menceritakan keretakan
+    hubungannya dengan Lokman. Sebuah kenangan di gerai memperlihatkan apa yang dirinduinya dan sebab dia takut
+    bercakap benar.
+pengaktifan_bendera:
+  rintis_berpandukan_projek: true
+  watak_diperlukan: true
+  dialog_dialek_kedah: true
+  bahasa_ms: true
+  dialog_hadir: true
+  adegan_ialah_intim: false
+pemilih_sumber:
+  00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md:
+    tajuk_markdown:
+    - 1. Keutamaan sumber
+    - 3. Pemilihan konteks
+    - 6. Syarat adegan intim dewasa
+    - 10. Bahasa dan dialog Malaysia
+    - 12. Makna tersirat dan bahasa kiasan
+    - 13. Pengolahan adegan
+    - 16. Model luaran dan had respons
+  00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml:
+    yaml_laluan:
+    - profil.LUARAN_MANUAL_800_PERKATAAN
+  00_KAWALAN/DASAR_KONTEKS.yaml:
+    yaml_laluan:
+    - lapisan
+    - had
+    - jangan_sekali_kali_jatuh
+  01_PROJEK/KONTRAK_NARATIF.yaml:
+    yaml_laluan:
+    - sudut_pandangan_model
+    - kala
+    - wacana_tidak_langsung_bebas
+    - jenaka
+    - cadangan_panjang_bab
+    - peraturan_perkenalan
+    - peraturan_panggilan_dan_ganti
+  02_KANON/PANDUAN_WATAK.yaml:
+    yaml_laluan:
+    - senarai_watak.WATAK-001
+    - senarai_watak.WATAK-002
+    - senarai_watak.WATAK-003
+    - senarai_watak.WATAK-026
+  02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.peranan
+  02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.panggilan.naratif
+  02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.panggilan
+    - watak.pekerjaan
+    - watak.suara_penanda
+    - watak.proses_perkenalan
+  02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml:
+    yaml_laluan:
+    - watak.peranan
+  02_KANON/TAKWIM_KRONOLOGI.yaml:
+    yaml_laluan:
+    - tetap_peristiwa.8.tarikh
+    - tetap_peristiwa.9
+    - hari_jadi.WATAK-003
+  02_KANON/PANDUAN_LOKASI.yaml:
+    yaml_laluan:
+    - lokasi.LOK-001.nama_lokasi
+    - lokasi.LOK-001.penerangan_fizikal.0
+    - lokasi.LOK-001.penerangan_fizikal.1
+    - lokasi.LOK-001.penerangan_fizikal.3
+    - lokasi.LOK-002.nama_lokasi
+    - lokasi.LOK-002.penerangan_fizikal.0
+  05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml:
+    yaml_laluan:
+    - benih.BENIH-001.nama
+    - benih.BENIH-001.status
+    - benih.BENIH-002.nama
+    - benih.BENIH-002.status
+    - benih.BENIH-003.nama
+    - benih.BENIH-003.status
+    - benih.BENIH-004.nama
+    - benih.BENIH-004.status
+    - benih.BENIH-005.nama
+    - benih.BENIH-005.status
+    - benih.BENIH-006.nama
+    - benih.BENIH-006.status
+    - benih.BENIH-003.dituntun
+    - benih.BENIH-004.dituntun
+  03_GAYA/CIRI_SUARA_PENCERITA.yaml:
+    yaml_laluan:
+    - imejan_logik
+    - emosi_sekatan
+    - jenaka
+  03_GAYA/SISTEM_DERIA.yaml:
+    yaml_laluan:
+    - pemilihan
+    - dasar_sinestesia
+    - dominan_saluran_sejarah_tetingkap
+  06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml:
+    yaml_laluan:
+    - id_profil
+    - kepekatan_lalai
+    - umum_penanda.kata_ganti_nama
+    - umum_penanda.kosa_kata
+    - amaran_tentang_stereotaip
+  06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+    tajuk_markdown:
+    - Fungsi
+    - Hierarki keputusan
+    - Pemisahan narator–dialog
+    - Pemeriksaan baku minimum
+  06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+    tajuk_markdown:
+    - Bentuk giliran
+    - Anti-mekanikal
+konteks_dalam_permintaan:
+  kedudukan_draf: Bab 2 untuk semakan pengarang. Bab 1 masih draf. Tiada kontrak adegan Bab 2 yang diluluskan
+    dan dikunci.
+  keadaan_masuk: Selepas maghrib pada hari yang mengakhiri Bab 1. Nek Odah sudah memikirkan senarai pesakit.
+    Rozita, jirannya dan isteri Lokman, datang untuk mendapatkan pertolongan.
+  rangkaian_detik:
+  - NAMA
+  - SUARA
+  - PILIHAN
+  - HARGA
+  - ANGKAT
+  kapsul_terdahulu:
+    id_detik_terakhir: NAMA
+    permulaan_segmen_seterusnya: Nek Odah dan Rozita berdua di ruang hadapan. Rozita mahu didengar sebelum
+      ditulis.
+    kedudukan_dan_objek_aktif:
+    - Rozita di kerusi rotan
+    - buku terbuka atas meja
+    - Nazri membawa ikan dan mangkuk ke dapur
+    kesan_emosi_yang_berlarutan:
+    - Rozita curiga siapa yang menyampaikan namanya
+    tindakan_belum_selesai:
+    - Nyatakan tujuan kedatangan Rozita.
+  dua_perenggan_terdahulu:
+  - Kalau begitu, siapa yang menyangka dia perlu datang? Sebelah pagi tadi dia sendiri pun belum berani mengakuinya.
+    Rozita mengusap bekas tangkai mangkuk pada telapak tangannya. Dua jalur merah makin pudar, sedangkan pada
+    meja itu namanya tertulis dengan dakwat.
+  - “Nek Odah,” katanya. Dari dapur terdengar bunyi air paip. Dia menunggu sehingga bunyi air itu menutup suaranya.
+    “Kalau saya cakap, jangan tulis dulu.”
+  cincangan_segmen_terdahulu: dc37b6b3cd8031fd6577bf7ea4121f5d2a8c57e2505d8f80ccb4219ba6c0c51f
+peraturan_dilindungi:
+- Kekalkan sudut pandangan orang ketiga terhad pada Rozita. Fikiran Nazri, Nek Odah dan Lokman hanya boleh
+  diagak melalui perkara yang dilihat atau didengar oleh Rozita.
+- Gunakan bahasa Melayu baku untuk pencerita. Gunakan loghat Kedah secara ringan dalam dialog. Nazri memanggil
+  neneknya Nek dan menyebut dirinya Rie apabila bercakap dengannya.
+- Gambarkan hasrat yang kembali, kerahsiaan pesakit dan dilema rumah tangga melalui pilihan Rozita sendiri.
+  Tumpukan pada makna tersirat dan akibat.
+- Jangan ulang dua perenggan daripada segmen terdahulu. Perenggan tersebut diberikan untuk menjaga kesinambungan.
+- Kekalkan status draf. Tiada perubahan kanon atau kelulusan pengarang.
+segmen:
+  indeks: 2
+  senarai_id_detik:
+  - SUARA
+  segmen_terakhir: false

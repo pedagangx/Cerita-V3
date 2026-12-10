@@ -1,0 +1,32 @@
+id_permintaan: CONTOH-RC2
+id_pakej: RC2-DUA-FOKUS
+id_laluan: LALUAN-KEINTIMAN-ADEGAN
+jenis_sasaran_artifak: RANCANGAN_ADEGAN_INTIM
+tugas:
+  id_tugas: RC2-RINTIS
+  id_adegan: SC01
+  id_cabang: RINTIS
+  masa: '2000-03-02T21:00:00+08:00'
+  id_watak:
+  - MAYA
+  - IDRIS
+  pov: MAYA
+  tujuan: Rancang detik Maya menyatakan batasnya dan Idris mendengar. Gunakan cawan
+    yang berdenting sebagai sauh deria. Semak kesannya pada tindakan mereka esok.
+kelayakan:
+  semua_rekaan: true
+  minimum_umur: 34
+  keupayaan_membuat_keputusan_jelas: true
+  aktif_khusus_persetujuan: true
+  paksaan_tidak_hadir: true
+  dilarang_tidak_hadir: true
+  mutlak_had_tidak_hadir: true
+  brek: 0
+dasar_penyedia:
+  penyedia: RINTIS_MANUAL_SETEMPAT
+  disemak_oleh: PENYEDIA_CONTOH
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+fokus_deria:
+- kamera
+- audio

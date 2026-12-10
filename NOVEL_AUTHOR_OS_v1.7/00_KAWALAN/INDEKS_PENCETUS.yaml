@@ -1,0 +1,208 @@
+id_indeks: PENCETUS-1
+versi: 1.7.0
+sintaks: <pencetus> [id_dokumen|id_watak|cap_masa|label] [medan=nilai...]
+peraturan:
+- Gunakan laluan bagi pencetus yang sepadan dengan tepat.
+- Pencetus yang tidak dikenali tidak mengubah sebarang data.
+- Laluan yang mengubah data memerlukan pengesahan.
+- Untuk membuka simpanan khas, pengguna sendiri mesti memberikan pencetus /arkib.buka
+  berserta ID dokumen yang tepat dalam permintaan semasa.
+pencetus:
+  /sistem.status:
+    id_laluan: LALUAN-STATUS
+    contoh: /sistem.status <id_atau_pertanyaan>
+  /plot.ringkas:
+    id_laluan: LALUAN-PLOT-RINGKAS
+    contoh: /plot.ringkas <id_atau_pertanyaan>
+  /plot.butiran:
+    id_laluan: LALUAN-PLOT-TERPERINCI
+    contoh: /plot.butiran <id_atau_pertanyaan>
+  /bab.rancangan:
+    id_laluan: LALUAN-PLOT-TERPERINCI
+    contoh: /bab.rancangan <id_atau_pertanyaan>
+  /adegan.rancangan:
+    id_laluan: LALUAN-ADEGAN-RANCANGAN
+    contoh: /adegan.rancangan <id_atau_pertanyaan>
+  /adegan.prosa:
+    id_laluan: LALUAN-ADEGAN-PROSA
+    contoh: /adegan.prosa <id_atau_pertanyaan>
+  /adegan.keintiman:
+    id_laluan: LALUAN-KEINTIMAN-ADEGAN
+    contoh: /adegan.keintiman <id_atau_pertanyaan>
+  /adegan.tahap_keterperincian:
+    id_laluan: LALUAN-TAHAP-KETERPERINCIAN
+    contoh: /adegan.tahap_keterperincian <id_atau_pertanyaan>
+  /dunia.detik:
+    id_laluan: LALUAN-DUNIA-DETIK
+    contoh: /dunia.detik <id_atau_pertanyaan>
+  /watak.keadaan:
+    id_laluan: LALUAN-WATAK-KEADAAN
+    contoh: /watak.keadaan <id_atau_pertanyaan>
+  /watak.tubuh:
+    id_laluan: LALUAN-TUBUH
+    contoh: /watak.tubuh <id_atau_pertanyaan>
+  /watak.busana:
+    id_laluan: LALUAN-BUSANA
+    contoh: /watak.busana <id_atau_pertanyaan>
+  /hubungan:
+    id_laluan: LALUAN-HUBUNGAN
+    contoh: /hubungan <id_atau_pertanyaan>
+  /kronologi.pada:
+    id_laluan: LALUAN-KRONOLOGI
+    contoh: /kronologi.pada <id_atau_pertanyaan>
+  /ekonomi:
+    id_laluan: LALUAN-EKONOMI
+    contoh: /ekonomi <id_atau_pertanyaan>
+  /kesan:
+    id_laluan: LALUAN-KESAN
+    contoh: /kesan <id_atau_pertanyaan>
+  /pindaan_kesinambungan:
+    id_laluan: LALUAN-PINDAAN-KESINAMBUNGAN
+    contoh: /pindaan_kesinambungan <id_atau_pertanyaan>
+  /jaminan_mutu.penuh:
+    id_laluan: LALUAN-JAMINAN-MUTU-PENUH
+    contoh: /jaminan_mutu.penuh <id_atau_pertanyaan>
+  /luluskan:
+    id_laluan: LALUAN-LULUSKAN-KUNCI
+    contoh: /luluskan <id_atau_pertanyaan>
+  /kunci:
+    id_laluan: LALUAN-LULUSKAN-KUNCI
+    contoh: /kunci <id_atau_pertanyaan>
+  /arkib.pengguna_sahaja:
+    id_laluan: LALUAN-ARKIB-PENGGUNA-SAHAJA
+    contoh: /arkib.pengguna_sahaja <id_atau_pertanyaan>
+  /arkib.buka:
+    id_laluan: LALUAN-ARKIB-BUKA
+    contoh: /arkib.buka <id_dokumen>
+  /rujukan.tubuh:
+    id_laluan: LALUAN-RUJ-TUBUH
+    contoh: /rujukan.tubuh <id_atau_pertanyaan>
+  /rujukan.fabrik:
+    id_laluan: LALUAN-RUJ-FABRIK
+    contoh: /rujukan.fabrik <id_atau_pertanyaan>
+  /rujukan.kedudukan:
+    id_laluan: LALUAN-RUJ-KEDUDUKAN
+    contoh: /rujukan.kedudukan <id_atau_pertanyaan>
+  /rujukan.susunan_gerak:
+    id_laluan: LALUAN-RUJ-KEDUDUKAN
+    contoh: /rujukan.susunan_gerak <id_atau_pertanyaan>
+  /rujukan.persetujuan:
+    id_laluan: LALUAN-RUJ-PERSETUJUAN
+    contoh: /rujukan.persetujuan <id_atau_pertanyaan>
+  /rujukan.bahasa:
+    id_laluan: LALUAN-RUJ-BAHASA
+    contoh: /rujukan.bahasa <id_atau_pertanyaan>
+  /dialog.tulis:
+    id_laluan: LALUAN-DIALOG-TULIS
+    contoh: /dialog.tulis <id_adegan> penutur=<id> pendengar=<id>
+  /dialog.profil:
+    id_laluan: LALUAN-DIALOG-PROFIL
+    contoh: /dialog.profil <negeri|wilayah|nama_lain>
+  /dialog.audit:
+    id_laluan: LALUAN-DIALOG-AUDIT
+    contoh: /dialog.audit <id_artifak>
+  /rujukan.dialek:
+    id_laluan: LALUAN-DIALOG-PROFIL
+    contoh: /rujukan.dialek <negeri|wilayah|nama_lain>
+  /rujukan.dbp:
+    id_laluan: LALUAN-RUJ-DBP
+    contoh: /rujukan.dbp <kata|frasa|isu>
+  /suara.profil:
+    id_laluan: LALUAN-VOKAL-PROFIL
+    contoh: /suara.profil <id_watak>
+  /persekitaran_bunyi:
+    id_laluan: LALUAN-PERSEKITARAN-BUNYI
+    contoh: /persekitaran_bunyi <id_adegan|id_lokasi>
+  /cuaca.pada:
+    id_laluan: LALUAN-CUACA-PADA
+    contoh: /cuaca.pada <cap_masa> <id_lokasi>
+  /musim.pada:
+    id_laluan: LALUAN-CUACA-PADA
+    contoh: /musim.pada <cap_masa> <id_lokasi>
+  /rujukan.cuaca:
+    id_laluan: LALUAN-RUJ-BUNYI-CUACA
+    contoh: /rujukan.cuaca <hujan|angin|monsun|ringan>
+  /rujukan.bunyi:
+    id_laluan: LALUAN-RUJ-BUNYI-CUACA
+    contoh: /rujukan.bunyi <suara|bilik|persekitaran>
+  /ruang.inventori:
+    id_laluan: LALUAN-KEINTIMAN-RUANG-INVENTORI
+    contoh: /ruang.inventori <id_lokasi>
+  /rujukan.keintiman.suara:
+    id_laluan: LALUAN-KEINTIMAN-RUANG-INVENTORI
+    contoh: /rujukan.keintiman.suara <topik>
+  /rujukan.keintiman.ruang:
+    id_laluan: LALUAN-KEINTIMAN-RUANG-INVENTORI
+    contoh: /rujukan.keintiman.ruang <permukaan|peralatan|privasi>
+  /makna_tersirat.peta:
+    id_laluan: LALUAN-MAKNA-TERSIRAT-PETA
+    contoh: /makna_tersirat.peta <id_adegan>
+  /makna_tersirat.audit:
+    id_laluan: LALUAN-MAKNA-TERSIRAT-PETA
+    contoh: /makna_tersirat.audit <id_artifak>
+  /gaya.metafora:
+    id_laluan: LALUAN-KIASAN-PEMERIAN-DAN-PENCERITAAN
+    contoh: /gaya.metafora <id_adegan|petikan>
+  /gaya.pemerian_dan_penceritaan:
+    id_laluan: LALUAN-KIASAN-PEMERIAN-DAN-PENCERITAAN
+    contoh: /gaya.pemerian_dan_penceritaan <id_adegan|petikan>
+  /adegan.pengolahan:
+    id_laluan: LALUAN-ADEGAN-PENGOLAHAN
+    contoh: /adegan.pengolahan <id_adegan>
+  /adegan.rentak:
+    id_laluan: LALUAN-ADEGAN-PENGOLAHAN
+    contoh: /adegan.rentak <id_adegan>
+  /rujukan.makna_tersirat:
+    id_laluan: LALUAN-RUJ-MAKNA-TERSIRAT-GAYA
+    contoh: /rujukan.makna_tersirat <topik>
+  /rujukan.metafora:
+    id_laluan: LALUAN-RUJ-MAKNA-TERSIRAT-GAYA
+    contoh: /rujukan.metafora <topik>
+  /rujukan.pengolahan:
+    id_laluan: LALUAN-RUJ-MAKNA-TERSIRAT-GAYA
+    contoh: /rujukan.pengolahan <topik>
+  /penyuntingan:
+    id_laluan: LALUAN-PENYUNTINGAN
+    contoh: /penyuntingan <id_artifak> lapisan=<lapisan>
+  /susun.novel:
+    id_laluan: LALUAN-SUSUN-MANUSKRIP
+    contoh: /susun.novel [simulasi=true]
+  /susun.pratonton:
+    id_laluan: LALUAN-SUSUN-MANUSKRIP
+    contoh: /susun.pratonton
+  /artifak.skema:
+    id_laluan: LALUAN-ARTIFAK-SKEMA
+    contoh: /artifak.skema <jenis_artifak>
+  /bukti.audit:
+    id_laluan: LALUAN-BUKTI-AUDIT
+    contoh: /bukti.audit <id_fakta|id_artifak>
+  /sistem.kekurangan:
+    id_laluan: LALUAN-STATUS
+    contoh: /sistem.kekurangan
+  /rintis.percubaan:
+    id_laluan: LALUAN-RINTIS-PERCUBAAN
+    contoh: /rintis.percubaan <permintaan_konteks.yaml>
+  /konteks.bina:
+    id_laluan: LALUAN-KONTEKS-BINA
+    contoh: /konteks.bina <permintaan.yaml>
+  /arahan.susun:
+    id_laluan: LALUAN-ARAHAN-SUSUN
+    contoh: /arahan.susun <pakej_konteks.yaml>
+  /respons.import:
+    id_laluan: LALUAN-RESPONS-IMPORT
+    contoh: /respons.import <respons.txt> konteks=<pakej_konteks.yaml>
+  /segmen.cantum:
+    id_laluan: LALUAN-CANTUM-SEGMEN
+    contoh: /segmen.cantum <senarai_id_segmen>
+  /mutu.audit:
+    id_laluan: LALUAN-MUTU-AUDIT
+    contoh: /mutu.audit <id_proses> <subjek>
+  /perubahan_keadaan.urus_niaga:
+    id_laluan: LALUAN-PERUBAHAN-KEADAAN-URUS-NIAGA
+    contoh: /perubahan_keadaan.urus_niaga <spesifikasi.yaml> simulasi=true
+  /artifak.peralihan:
+    id_laluan: LALUAN-ARTIFAK-KITAR-HAYAT
+    contoh: /artifak.peralihan <serahkan|pulangkan|tolak|buka_semula> <artifak_laluan_fail>
+  /cadangan:
+    id_laluan: LALUAN-CADANGAN
+    keterangan: Cadangan untuk semakan pengarang.

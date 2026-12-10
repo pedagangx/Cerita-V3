@@ -1,0 +1,50 @@
+id_profil: DIALEK-NEGERI-SEMBILAN
+versi: 1.3.0
+bidang_kuasa: Negeri Sembilan
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Negeri Sembilan"
+- "Jenis berkaitan Minangkabau"
+kelompok_daerah:
+- "Seremban bandar"
+- "Kuala Pilah/luak komuniti"
+- Rembau
+- Jelebu
+- "Pemindahan Dickson"
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - "den (penyandang suara terpilih)"
+  - "ekau (penyandang dipilih)"
+  kosa_kata:
+  - apo
+  - mano
+  partikel: []
+  irama:
+  - "pola vokal dan irama tempatan"
+  - "Pembesar suara bandar hanya boleh menggunakan sauh yang jarang"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya lebih awal? Mereka sudah sampai tadi.
+  ringan: Kenapo ekau tak bagitahu den awal? Diorang dah sampai tadi.
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Pertimbangkan luak, keluarga dan generasi penutur."
+- "Gunakan “den” dan “ekau” apabila wajar."
+- "Bezakan pertuturan Negeri Sembilan daripada bahasa Minangkabau yang dituturkan di Indonesia."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

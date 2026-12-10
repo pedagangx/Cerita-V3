@@ -1,0 +1,15 @@
+tindakan: KUNCI_ARTIFAK
+skop:
+  sumber: 07_ARTIFAK/10_DALAM_SEMAKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+  sumber_sha256: 3f0b58534bcffbb4eeee6cfa6ea96e88503190dd0eec2cd0533f81a5db6223c9
+  id_dokumen: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  versi: 1
+  sasaran: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/KONTRAK-BAB09-SUBUH-BERJEMAAH-001__v001.yaml
+  penyemak: N N
+  laporan:
+    id_laporan: SEMAK-3f0b58534bcffbb4
+    laporan_laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/laporan_semak_kontrak_subuh_v3.yaml
+    laporan_sha256: 66ebcda71986bc1d2fee7bf97a5e66025c82fb5af71bd3572cfa37347d19c9f4
+    id_proses: SEMAKAN_STRUKTUR_V16
+    subjek_sha256: 3f0b58534bcffbb4eeee6cfa6ea96e88503190dd0eec2cd0533f81a5db6223c9
+    status: LULUS

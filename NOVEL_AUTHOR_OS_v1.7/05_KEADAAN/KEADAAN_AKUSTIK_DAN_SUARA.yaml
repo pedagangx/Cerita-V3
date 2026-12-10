@@ -1,0 +1,44 @@
+id_keadaan: KEADAAN-AKUSTIK-VOKAL
+versi_skema: 1.3.0
+sebagai_bagi: null
+senarai_watak: {}
+lokasi: {}
+skema_watak_vokal:
+  garis_dasar:
+    selesa_padang_julat: WAJIB_BELUM_DIPUTUSKAN
+    warna_suara: []
+    resonans: []
+    kebiasaan_volum: null
+    ucapan_kadar: null
+    artikulasi: null
+    nafas_sokongan: null
+  semasa_pengubahsuai:
+    perasaan: null
+    keletihan: 0
+    penghidratan: null
+    penyakit: []
+    terkini_menjerit_atau_menangis: null
+    keadaan_nafas: null
+  penghantaran:
+    volum: null
+    kadar: null
+    padang_anjakan: null
+    getaran: null
+    bisikan: false
+    kebolehlaksanaan: null
+  terakhir_peristiwa: null
+skema_persekitaran_bunyi:
+  bunyi_lantai: null
+  senarai_sumber: []
+  pendengar_kedudukan: {}
+  kkclusion: {}
+  gema_berulang: null
+  dominan_bunyi: []
+  bertopeng_bunyi: []
+  terkini_perubahan: []
+  terakhir_peristiwa: null
+syarat_tetap:
+- "ciri-ciri vokal tidak dibezakan daripada jantina, etnik atau bentuk badan"
+- "Kebolehlaksanaan bergantung pada persekitaran dan pendengar"
+- "Respons vokal tidak pernah menyiratkan persetujuan."
+- "Bunyi latar belakang yang stabil tidak berulang"

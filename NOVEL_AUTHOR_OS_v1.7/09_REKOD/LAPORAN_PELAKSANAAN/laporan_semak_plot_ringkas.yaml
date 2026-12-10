@@ -1,0 +1,13 @@
+id_laporan: SEMAK-414ca84e86fa8faf
+id_proses: SEMAKAN_STRUKTUR_V16
+subjek_laluan_fail: 07_ARTIFAK/10_DALAM_SEMAKAN/PLOT-RINGKAS-SEGITIGA-LARANGAN-001.yaml
+subjek_sha256: 414ca84e86fa8faf42a67a11ddd8496f066ef3a3465eda9577aa6bd05c4173c1
+status: LULUS
+semakan:
+- id_semak: STRUKTUR_IDENTITI_KEPUTUSAN_SUMBER
+  status: LULUS
+  butiran: []
+semakan_pengarang_masih_diperlukan: true
+batas: Lulus struktur tidak mengesahkan mutu sastera atau semua fakta. Kelulusan bertandatangan mengesahkan versi dan skop
+  keputusan manusia.
+laporan_sha256: 877f5dd35df8ec2134e72dc219c4f2c35977096a4ec6b5c6885d27088c5a7185

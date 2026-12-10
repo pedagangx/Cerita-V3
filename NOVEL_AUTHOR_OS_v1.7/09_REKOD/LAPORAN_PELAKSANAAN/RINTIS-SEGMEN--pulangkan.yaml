@@ -1,0 +1,12 @@
+id_laporan: KITAR-HAYAT-RINTIS-SC01-SEG01-V1-PULANGKAN
+versi_skema: 1.4.0
+masa_dicipta: '2026-09-19T17:59:48.167970+00:00'
+status: LULUS
+tindakan: PULANGKAN
+pelaku: SISTEM_RINTIS
+sebab: "Pengesahan perjalanan balik kitaran hayat"
+laluan_sumber: 07_ARTIFAK/10_DALAM_SEMAKAN/RINTIS-SC01-SEG01__v001.yaml
+sumber_rujukan_sha256: cbb5d23188467e585b6a593e42b3533b0503281fff2be2a093c1668a186cc193
+laluan_sasaran: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/RINTIS-SC01-SEG01__v001.yaml
+sasaran_sha256: 0202d9d0367e8776798b7612921aa6f96fe9e657dd9404cc9e289637bcd54a24
+laporan_sha256: 631e0b83bad651d4f2dc6ec77bcbb807e1f864b9ee769e18db1a975f55334031

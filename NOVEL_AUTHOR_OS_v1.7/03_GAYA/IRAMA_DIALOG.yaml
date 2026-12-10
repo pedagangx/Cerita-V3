@@ -1,0 +1,55 @@
+id_dokumen: GAYA-DIALOG
+versi: 1.3.0
+status: AKTIF_LALAI
+kuasa_rujukan: PENGGUNA
+makna_tersirat_tahap: mengikut_adegan
+gangguan: bergantung_pada_hubungan_kuasa_emosi_dan_desakan_masa
+diam: diam_boleh_menjadi_satu_giliran
+dasar_label: ringan
+giliran_model:
+- tindakan_melalui_ujaran
+- kaitan_dengan_respons
+- maksud_tersurat
+- makna_tersirat
+- maklumat_yang_dirahsiakan
+- kesan_terhadap_giliran_seterusnya
+dibenarkan_variasi:
+- elipsis
+- pembaikan
+- bertindih
+- pengelakan
+- rujukan_kepada_ujaran_terdahulu
+- belum_selesai_giliran
+- gerak_isyarat_sebagai_giliran
+anti_mekanikal:
+- "Pelbagaikan urutan penutur mengikut keadaan."
+- "Gunakan partikel hanya apabila sesuai dengan ujaran."
+- "Pelbagaikan cara memulakan ujaran, termasuk penggunaan nama dan kata ganti nama."
+- "Berikan rentak ayat tersendiri kepada setiap watak."
+- "Elakkan dialog yang mengulang fakta yang sudah diketahui oleh kedua-dua watak."
+- "Gunakan ciri dialek secara wajar dalam ujaran."
+julat_semakan_kesinambungan:
+  giliran_terkini: 12
+  corak_pembukaan: 8
+  partikel: 8
+  peralihan_bahasa: 12
+suara_pemisahan_ujian:
+- "Gugurkan keterangan penutur dan semak sama ada suara setiap watak masih dapat dikenal pasti."
+- "bandingkan irama kata ganti dan klausa"
+- "bandingkan tabiat pengelakan dan pembaikan"
+- "Bandingkan sebab setiap watak beralih bahasa."
+panggilan_dialog:
+  prinsip: "Setiap watak memanggil watak lain mengikut blok `panggilan` failnya. Perubahan panggilan
+    ialah peristiwa naratif, bukan hiasan."
+  medan:
+    oleh_protagonis: apa Nazri panggil dia
+    kepada_protagonis: apa dia panggil Nazri
+    umum: panggilan dalam dialog awam
+    intim: panggilan berdua sahaja
+  peraturan:
+  - "Nazri menyebut dirinya 'Rie' dengan semua orang. 'Aku' hanya dalam fikiran, bukan dalam dialog."
+  - "Adik-adik memanggil Nazri 'Abang Rie'."
+  - "Jangan tukar panggilan dalam satu adegan tanpa sebab naratif yang jelas."
+  larangan:
+  - "Mencipta panggilan yang tiada dalam blok `panggilan` watak."
+  - "Menggunakan nama intim di hadapan orang ketiga."

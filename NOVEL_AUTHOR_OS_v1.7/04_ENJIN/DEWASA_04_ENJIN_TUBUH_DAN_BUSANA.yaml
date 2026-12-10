@@ -1,0 +1,35 @@
+id_enjin: ENJIN-DEWASA-TUBUH-BUSANA
+versi: 1.2.0
+tugas_kelas: dewasa
+tujuan: "Pelihara kesinambungan tubuh, penjagaan diri, persalinan, lapisan pakaian, kancing dan aksesori."
+senarai_masukan:
+- 02_KANON/PANDUAN_WATAK.yaml
+- 02_KANON/PANDUAN_WATAK
+- 05_KEADAAN/KEADAAN_BUSANA_DAN_TUBUH.yaml
+- 05_KEADAAN/JAM_INDUK.yaml
+- 02_KANON/PANDUAN_LOKASI.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_RUPA_DAN_KEPELBAGAIAN_TUBUH.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_BUSANA_FABRIK_DAN_AKSESORI.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KEPELBAGAIAN_TUBUH_DAN_KEBOLEHCAPAIAN.md
+syarat_wajib: []
+proses:
+- "Baca ciri tubuh tetap dan keadaan semasanya."
+- "Baca susunan lapisan pakaian."
+- "Semak kesesuaian setiap peralihan."
+- "Ambil kira sifat fabrik dan keadaan persekitaran."
+- "Jejaki lokasi serta keadaan setiap barang."
+- "Rekodkan keadaan semasa untuk semakan kesinambungan."
+senarai_keluaran:
+- tubuh_busana_gambaran_semasa
+- peralihan_rekod
+- kesinambungan_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

@@ -1,0 +1,41 @@
+id_enjin: ENJIN-DERIA-MOTIF
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Pilih deria yang penting kepada watak yang menjadi pusat sudut pandangan dan kembangkan motif secara bersahaja."
+senarai_masukan:
+- 03_GAYA/SISTEM_DERIA.yaml
+- 03_GAYA/SISTEM_MOTIF_TEMA.yaml
+- 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+- 02_KANON/PANDUAN_LOKASI.yaml
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+- 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+- 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+- 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+- 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_PERSEKITARAN_PERMUKAAN_DAN_PENCAHAYAAN.md
+- 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_PERSEKITARAN_BUNYI_DAN_AKUSTIK.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+syarat_wajib: []
+proses:
+- "Hitung skor keutamaan deria (SPS)."
+- "Pilih dua hingga empat saluran deria."
+- "Semak pengulangan dalam adegan terdahulu yang berkaitan."
+- "Pilih tahap perkembangan motif."
+- "Kaitkan pengalaman deria dengan emosi, tindakan dan akibat."
+senarai_keluaran:
+- deria_rancangan
+- motif_perubahan_keadaan
+- pengulangan_bendera
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+- 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+- 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

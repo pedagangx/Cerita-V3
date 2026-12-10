@@ -1,0 +1,36 @@
+id_pengesah: VAL-MELAYU-BAHASA-DIALOG
+versi: 1.3.0
+tujuan: "Semak bahasa baku pencerita menurut DBP, sumber dialek, kelancaran pertuturan, perbezaan suara watak dan kebolehbacaan dialog."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Pencerita menggunakan bahasa Melayu baku Malaysia kecuali ketika kontrak adegan membenarkan wacana tidak langsung bebas."
+- "Bentuk baku yang diragui disemak melalui PRPM atau sumber DBP."
+- "Satu profil dialek yang tepat dipilih sebelum menulis."
+- "Bagi kepekatan sekurang-kurangnya 3, pilihan penanda dialek disokong oleh latar tempat dan riwayat watak."
+- "Kata ganti nama sesuai dengan pendengar dan hubungan."
+- "Peralihan bahasa mengambil kira penguasaan bahasa penutur dan tujuan ujaran."
+- "Ejaan yang menggambarkan sebutan digunakan secara terpilih."
+- "Penanda dialek digunakan secara bersahaja dan berpada-pada."
+- "Setiap giliran bertutur menanggapi giliran sebelumnya."
+- "Suara setiap penutur dapat dibezakan."
+- "Dialog mengelakkan penerangan panjang tentang fakta yang sudah diketahui oleh watak."
+- "Persetujuan dan arahan supaya berhenti dapat difahami dengan jelas."
+kegagalan_kod:
+- PENCERITA_TIDAK_STANDARD
+- TIDAK_DISAHKAN_BAHASA_BUTIRAN
+- DIALEK_PROFIL_BELUM_DIPUTUSKAN
+- DAERAH_BUKTI_TIADA
+- KATA_NAMA_HUBUNGAN_TIDAK_SEPADAN
+- RAWAK_KOD_TUKAR
+- BERAKHIR_PHONETICIZATION
+- DIALEK_KATALOG
+- GILIRAN_KONTEKS_PECAH
+- SUARA_RUNTUH
+- SEBAGAI_KAMU_TAHU_EKSPOSISI
+- PERSETUJUAN_KABUR_OLEH_DIALEK
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

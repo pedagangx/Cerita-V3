@@ -1,0 +1,382 @@
+versi: 1.7.0
+dasar: Profil ini berkuasa untuk laluan penjanaan v1.6; tiada muatan direktori pukal. ID artifak, fail entiti, profil dialek
+  dan petikan rujukan dipilih tepat.
+profil:
+  LALUAN-CADANGAN:
+    jenis_artifak: CADANGAN
+    enjin: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    - 01_PROJEK/RINGKASAN_PROJEK.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml
+    bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    pemilih:
+      01_PROJEK/RINGKASAN_PROJEK.yaml:
+        yaml_laluan:
+        - id_projek
+        - premis
+        - pusat_soalan
+        - pengakhiran_niat
+        - bukan_negotiables
+        - buka_keputusan
+      01_PROJEK/KONTRAK_NARATIF.yaml:
+        yaml_laluan:
+        - sudut_pandangan_model
+        - kala
+        - kronologi_model
+        - tema_hipotesis
+        - irama_kekangan
+        - struktur_bab
+      02_KANON/PANDUAN_NOVEL.yaml:
+        yaml_laluan:
+        - premis
+        - teras_konflik
+        - fakta
+        - dasar_pindaan_kesinambungan
+      06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+        tajuk_markdown:
+        - Hierarki keputusan
+        - Pemisahan narator–dialog
+        - Pemeriksaan baku minimum
+      06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+        tajuk_markdown:
+        - Bentuk giliran
+        - Anti-mekanikal
+    had_arahan_aksara: 60000
+    simpanan_respons_aksara: 6400
+  LALUAN-PLOT-RINGKAS:
+    jenis_artifak: PLOT_RINGKAS
+    enjin: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    - 01_PROJEK/RINGKASAN_PROJEK.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml
+    - 02_KANON/PANDUAN_NOVEL.yaml
+    - 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+    bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    pemilih:
+      01_PROJEK/RINGKASAN_PROJEK.yaml:
+        yaml_laluan:
+        - id_projek
+        - premis
+        - pusat_soalan
+        - pengakhiran_niat
+        - bukan_negotiables
+        - buka_keputusan
+      01_PROJEK/KONTRAK_NARATIF.yaml:
+        yaml_laluan:
+        - sudut_pandangan_model
+        - kala
+        - kronologi_model
+        - tema_hipotesis
+        - irama_kekangan
+        - struktur_bab
+      02_KANON/PANDUAN_NOVEL.yaml:
+        yaml_laluan:
+        - premis
+        - teras_konflik
+        - fakta
+        - dasar_pindaan_kesinambungan
+      06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+        tajuk_markdown:
+        - Hierarki keputusan
+        - Pemisahan narator–dialog
+        - Pemeriksaan baku minimum
+      06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+        tajuk_markdown:
+        - Bentuk giliran
+        - Anti-mekanikal
+    had_arahan_aksara: 60000
+    simpanan_respons_aksara: 6400
+  LALUAN-PLOT-TERPERINCI:
+    jenis_artifak: PLOT_TERPERINCI
+    enjin: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    - 01_PROJEK/RINGKASAN_PROJEK.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml
+    - 02_KANON/PANDUAN_NOVEL.yaml
+    - 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+    bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    pemilih:
+      01_PROJEK/RINGKASAN_PROJEK.yaml:
+        yaml_laluan:
+        - id_projek
+        - premis
+        - pusat_soalan
+        - pengakhiran_niat
+        - bukan_negotiables
+        - buka_keputusan
+      01_PROJEK/KONTRAK_NARATIF.yaml:
+        yaml_laluan:
+        - sudut_pandangan_model
+        - kala
+        - kronologi_model
+        - tema_hipotesis
+        - irama_kekangan
+        - struktur_bab
+      02_KANON/PANDUAN_NOVEL.yaml:
+        yaml_laluan:
+        - premis
+        - teras_konflik
+        - fakta
+        - dasar_pindaan_kesinambungan
+      06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+        tajuk_markdown:
+        - Hierarki keputusan
+        - Pemisahan narator–dialog
+        - Pemeriksaan baku minimum
+      06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+        tajuk_markdown:
+        - Bentuk giliran
+        - Anti-mekanikal
+    had_arahan_aksara: 60000
+    simpanan_respons_aksara: 6400
+  LALUAN-ADEGAN-RANCANGAN:
+    jenis_artifak: KONTRAK_ADEGAN
+    enjin: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    - 01_PROJEK/RINGKASAN_PROJEK.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml
+    bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    pemilih:
+      01_PROJEK/RINGKASAN_PROJEK.yaml:
+        yaml_laluan:
+        - id_projek
+        - premis
+        - pusat_soalan
+        - pengakhiran_niat
+        - bukan_negotiables
+        - buka_keputusan
+      01_PROJEK/KONTRAK_NARATIF.yaml:
+        yaml_laluan:
+        - sudut_pandangan_model
+        - kala
+        - kronologi_model
+        - tema_hipotesis
+        - irama_kekangan
+        - struktur_bab
+      02_KANON/PANDUAN_NOVEL.yaml:
+        yaml_laluan:
+        - premis
+        - teras_konflik
+        - fakta
+        - dasar_pindaan_kesinambungan
+      06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+        tajuk_markdown:
+        - Hierarki keputusan
+        - Pemisahan narator–dialog
+        - Pemeriksaan baku minimum
+      06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+        tajuk_markdown:
+        - Bentuk giliran
+        - Anti-mekanikal
+    had_arahan_aksara: 60000
+    simpanan_respons_aksara: 6400
+  LALUAN-ADEGAN-PROSA:
+    jenis_artifak: SEGMEN_PROSA
+    enjin: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    - 01_PROJEK/RINGKASAN_PROJEK.yaml
+    - 01_PROJEK/KONTRAK_NARATIF.yaml
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml
+    - 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    - 03_GAYA/PANDUAN_PROSA_V170.md
+    - 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    pemilih:
+      01_PROJEK/RINGKASAN_PROJEK.yaml:
+        yaml_laluan:
+        - id_projek
+        - premis
+        - pusat_soalan
+        - pengakhiran_niat
+        - bukan_negotiables
+        - buka_keputusan
+      01_PROJEK/KONTRAK_NARATIF.yaml:
+        yaml_laluan:
+        - sudut_pandangan_model
+        - kala
+        - kronologi_model
+        - tema_hipotesis
+        - irama_kekangan
+        - struktur_bab
+      02_KANON/PANDUAN_NOVEL.yaml:
+        yaml_laluan:
+        - premis
+        - teras_konflik
+        - fakta
+        - dasar_pindaan_kesinambungan
+      06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+        tajuk_markdown:
+        - Hierarki keputusan
+        - Pemisahan narator–dialog
+        - Pemeriksaan baku minimum
+      06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+        tajuk_markdown:
+        - Bentuk giliran
+        - Anti-mekanikal
+    had_arahan_aksara: 60000
+    simpanan_respons_aksara: 6400
+  LALUAN-RINTIS-PERCUBAAN:
+    jenis_artifak: SEGMEN_PROSA
+    enjin: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    wajib:
+    - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    - 03_GAYA/LARAS_BAHASA.yaml
+    - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    pemilih:
+      01_PROJEK/RINGKASAN_PROJEK.yaml:
+        yaml_laluan:
+        - id_projek
+        - premis
+        - pusat_soalan
+        - pengakhiran_niat
+        - bukan_negotiables
+        - buka_keputusan
+      01_PROJEK/KONTRAK_NARATIF.yaml:
+        yaml_laluan:
+        - sudut_pandangan_model
+        - kala
+        - kronologi_model
+        - tema_hipotesis
+        - irama_kekangan
+        - struktur_bab
+      02_KANON/PANDUAN_NOVEL.yaml:
+        yaml_laluan:
+        - premis
+        - teras_konflik
+        - fakta
+        - dasar_pindaan_kesinambungan
+      06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+        tajuk_markdown:
+        - Hierarki keputusan
+        - Pemisahan narator–dialog
+        - Pemeriksaan baku minimum
+      06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+        tajuk_markdown:
+        - Bentuk giliran
+        - Anti-mekanikal
+    had_arahan_aksara: 60000
+    simpanan_respons_aksara: 6400
+  LALUAN-KEINTIMAN-ADEGAN:
+    jenis_artifak: RANCANGAN_ADEGAN_INTIM
+    enjin: 04_ENJIN/DEWASA_06_ENJIN_JAGAAN_SELEPAS_DAN_AKIBAT.yaml
+    wajib:
+    - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+    - 03_GAYA/FOKUS_DAN_KESINAMBUNGAN.md
+    - 03_GAYA/PANDUAN_PROSA_V170.md
+    - 04_ENJIN/DEWASA_05_ENJIN_SUSUNAN_GERAK_DAN_KEDUDUKAN.yaml
+    bersyarat:
+    - apabila: watak_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_WATAK
+    - apabila: lokasi_diperlukan
+      laluan_fail: 02_KANON/PANDUAN_LOKASI
+    - apabila: bahasa_ms
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    - apabila: dialog_hadir
+      laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    pemilih:
+      01_PROJEK/RINGKASAN_PROJEK.yaml:
+        yaml_laluan:
+        - id_projek
+        - premis
+        - pusat_soalan
+        - pengakhiran_niat
+        - bukan_negotiables
+        - buka_keputusan
+      01_PROJEK/KONTRAK_NARATIF.yaml:
+        yaml_laluan:
+        - sudut_pandangan_model
+        - kala
+        - kronologi_model
+        - tema_hipotesis
+        - irama_kekangan
+        - struktur_bab
+      02_KANON/PANDUAN_NOVEL.yaml:
+        yaml_laluan:
+        - premis
+        - teras_konflik
+        - fakta
+        - dasar_pindaan_kesinambungan
+      06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+        tajuk_markdown:
+        - Hierarki keputusan
+        - Pemisahan narator–dialog
+        - Pemeriksaan baku minimum
+      06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+        tajuk_markdown:
+        - Bentuk giliran
+        - Anti-mekanikal
+    had_arahan_aksara: 60000
+    simpanan_respons_aksara: 6400

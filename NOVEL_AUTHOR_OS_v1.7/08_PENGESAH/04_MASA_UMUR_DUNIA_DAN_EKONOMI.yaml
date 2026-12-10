@@ -1,0 +1,26 @@
+id_pengesah: VAL-MASA-UMUR-DUNIA-EKONOMI
+versi: 1.2.0
+tujuan: "Semak waktu, umur yang dihitung, perjalanan, tindakan di luar adegan, kos serta sela masa antara sebab dengan akibat."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Waktu tamat tidak mendahului waktu mula."
+- "Umur dihitung mengikut waktu adegan."
+- "Tempoh perjalanan munasabah."
+- "Peristiwa yang tiba waktunya telah ditangani."
+- "Watak di luar adegan terus bertindak mengikut niat dan keadaan masing-masing."
+- "Dana dan tanggungan dapat diselaraskan."
+- "Maklumat mengambil masa yang munasabah untuk sampai kepada watak."
+kegagalan_kod:
+- MASA_PEMBALIKAN
+- UMUR_TIDAK_DIKETAHUI
+- UMUR_DERIVASI_RALAT
+- PERJALANAN_MUSTAHIL
+- DI_LUAR_PENTAS_BEKU
+- EKONOMI_TIDAK_SEPADAN
+- PENGLIHATAN_LATEN_RALAT
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

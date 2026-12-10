@@ -1,0 +1,131 @@
+id_keadaan: KEADAAN-TABU-SKOR
+versi_skema: 1.0.0
+sumber_kraf: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/skor-tabu.md
+formula: "Skor = f(DORONGAN terkumpul - BREK aktif) x (1 - %tabu aktif)"
+prinsip: Protagonis TIDAK pecahkan tabu untuk watak — watak sendiri MESTI pilih melanggar;
+  protagonis sediakan panggung sahaja
+fasa_penerimaan:
+  rintang:
+    dorongan: 10
+    tabu_pecah: 0%
+    skor: 5
+    perilaku: jaga jarak, elak mata
+  bergelut:
+    dorongan: 40
+    tabu_pecah: 20%
+    skor: 25
+    perilaku: sentuh tak sengaja, pujian tersipu
+  terima_awal:
+    dorongan: 60
+    tabu_pecah: 50%
+    skor: 45
+    perilaku: cari dia, cemburu, pujian penuh
+  penuh:
+    dorongan: 85-100
+    tabu_pecah: 80-100%
+    skor: 75-100
+    perilaku: milik, kita, gurau intim
+  suis_terbuka:
+    dorongan: 100
+    tabu_pecah: 100%
+    skor: 100
+    perilaku: penuh terbuka
+watak:
+  Halimah:
+    lapisan:
+    - lapisan: anak kandung
+      kekuatan: 100
+      kunci_pecah: 'transformasi nilai: ''anak aku, dosa'' → ''lelaki yang buat aku
+        rasa hidup'''
+    - lapisan: ibu + agama
+      kekuatan: 90
+      kunci_pecah: warak → cair; paling lambat pecah
+    fasa_semasa: rintang
+    skor: 0
+  Nek Odah:
+    lapisan:
+    - lapisan: nenek
+      kekuatan: 100
+      kunci_pecah: '''ilmu mesti hidup'' — pecah awal (P1)'
+    fasa_semasa: rintang
+    skor: 0
+  Naimah:
+    lapisan:
+    - lapisan: kakak kandung
+      kekuatan: 90
+      kunci_pecah: kesepian (suami kaki judi)
+    fasa_semasa: rintang
+    skor: 0
+  Rozita:
+    lapisan:
+    - lapisan: zina (isteri orang)
+      kekuatan: 70
+      kunci_pecah: dahaga yang bukan teh
+    fasa_semasa: rintang
+    skor: 0
+  Habibah:
+    lapisan:
+    - lapisan: zina janda
+      kekuatan: 60
+      kunci_pecah: bayar 'rawatan' dengan tubuh
+    fasa_semasa: rintang
+    skor: 0
+  Amirah:
+    lapisan:
+    - lapisan: zina + imej anak Dato'
+      kekuatan: 75
+      kunci_pecah: pengalaman pertama memuaskan
+    fasa_semasa: rintang
+    skor: 0
+  Suraya:
+    lapisan:
+    - lapisan: tunang abang
+      kekuatan: 80
+      kunci_pecah: —
+    fasa_semasa: rintang
+    skor: 0
+  Wahida:
+    lapisan:
+    - lapisan: isteri abang
+      kekuatan: 80
+      kunci_pecah: suami lumpuh
+    fasa_semasa: rintang
+    skor: 0
+  Hashimah:
+    lapisan:
+    - lapisan: ibu saudara
+      kekuatan: 85
+      kunci_pecah: pembalikan kuasa — dia jadi murah kepada cucu yang diajar ilmu
+    - lapisan: adik Halimah (maruah keluarga)
+      kekuatan: 70
+      kunci_pecah: rasa terpinggir dari warisan > malu
+    fasa_semasa: rintang
+    skor: 0
+  Aisyah:
+    lapisan:
+    - lapisan: sepupu + 'kakak tak patut'
+      kekuatan: 80
+      kunci_pecah: dahaga — suami jauh di Sabah, jarang balik
+    fasa_semasa: rintang
+    skor: 0
+  Balqis:
+    lapisan:
+    - lapisan: sepupu + takut Mak Ngah tahu
+      kekuatan: 75
+      kunci_pecah: sifat berani keterlaluan
+    fasa_semasa: rintang
+    skor: 0
+  SAODAH:
+    dorongan: 8
+    brek: 3
+    tabu: hubungan sedarah nenek-cucu (dilintasi Bab 1)
+    nota: BREK jatuh dari rintang penuh ke 3 melalui alasan berlapis + ilmu penunduk;
+      sedar dosa (diam dalam sujud)
+pengubahsuai_keadaan:
+- umur
+- agama/warak
+- tekanan sosial
+- alkohol
+- "ilmu (pemanis menaikkan DORONGAN)"
+- ancaman (menaikkan BREK)
+status: "TETAPAN SEMULA — cerita bermula 28 Februari 1996; semua skor di 0/rintang"

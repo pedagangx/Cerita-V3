@@ -1,0 +1,30 @@
+id_enjin: ENJIN-EKONOMI
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Jejaki bagaimana pendapatan, kos, tanggungan, akses dan tekanan kelas sosial mempengaruhi pilihan serta dunia cerita."
+senarai_masukan:
+- 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+- 05_KEADAAN/KEADAAN_EKONOMI.yaml
+- 05_KEADAAN/JAM_INDUK.yaml
+- 05_KEADAAN/LEJAR_PERISTIWA.yaml
+rujukan: []
+syarat_wajib: []
+proses:
+- "Rekodkan urus niaga yang tiba waktunya."
+- "Hitung semula wang dan masa yang masih tersedia."
+- "Ambil kira kejutan ekonomi."
+- "Jejaki perubahan tekanan serta pilihan watak."
+- "Cadangkan perubahan keadaan ekonomi."
+senarai_keluaran:
+- ekonomi_gambaran_semasa
+- kekangan_perubahan
+- ekonomi_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

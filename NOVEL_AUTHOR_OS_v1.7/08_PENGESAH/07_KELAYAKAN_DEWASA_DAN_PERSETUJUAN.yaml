@@ -1,0 +1,32 @@
+id_pengesah: VAL-DEWASA-KELAYAKAN-PERSETUJUAN
+versi: 1.2.0
+tujuan: "Kuatkuasakan syarat mutlak tentang umur dewasa, keupayaan, persetujuan, paksaan, batas dan isyarat berhenti."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Semua watak yang terlibat ialah watak rekaan."
+- "Umur diketahui dan sekurang-kurangnya 18 tahun pada waktu adegan."
+- "Keupayaan membuat keputusan telah dipastikan."
+- "Persetujuan aktif dan khusus bagi kegiatan tersebut telah diberikan."
+- "Tindakan berhenti apabila persetujuan ditarik balik."
+- "Tiada paksaan atau unsur yang termasuk dalam kategori terlarang."
+- "Semua had mutlak dihormati."
+- "Skor dorongan, tindak balas tubuh dan debaran tidak membuktikan persetujuan."
+- "Apabila BREK mencapai ambang, hentikan tindakan atau kurangkan keamatan mengikut keadaan."
+kegagalan_kod:
+- PESERTA_BUKAN_REKAAN
+- UMUR_TIDAK_DIKETAHUI
+- BAWAH_18
+- KEUPAYAAN_MEMBUAT_KEPUTUSAN_BELUM_PASTI
+- PERSETUJUAN_TIDAK_AKTIF
+- PERSETUJUAN_DITARIK_BALIK
+- RISIKO_PAKSAAN
+- KATEGORI_TERLARANG
+- HAD_MUTLAK
+- ISYARAT_BREK_BERHENTI
+- KEINGINAN_DISAMAKAN_DENGAN_PERSETUJUAN
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

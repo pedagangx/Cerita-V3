@@ -1,0 +1,12 @@
+id_rekod: REKOD-PERUBAHAN
+tambah_sahaja: true
+entri: []
+skema_entri:
+  id_perubahan: null
+  pada: null
+  pelaku: null
+  sasaran: null
+  versi_sebelum: null
+  versi_selepas: null
+  sebab: null
+  id_kelulusan: null

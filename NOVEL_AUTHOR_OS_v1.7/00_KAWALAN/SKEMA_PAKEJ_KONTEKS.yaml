@@ -1,0 +1,40 @@
+id_skema: KONTEKS-HIMPUNAN-1
+versi: 1.5.0
+wajib:
+  - id_pakej
+  - masa_dicipta
+  - id_laluan
+  - tugas
+  - profil_model
+  - dasar_penyedia
+  - konteks_senarai
+  - senarai_sumber
+  - peraturan_dilindungi
+  - kontrak_keluaran
+  - status
+  - cincangan_skop
+  - pakej_sha256
+status_enum:
+  - SEDIA
+  - DISEKAT
+  - KONTEKS_MELEBIHI_HAD
+wajib_sumber_rujukan:
+  - laluan_fail
+  - keutamaan
+  - sha256
+  - pemilihan
+  - kandungan
+wajib_senarai:
+  - wajib_senarai_sumber
+  - dimuatkan_senarai_sumber
+  - tidak_diketahui_senarai_sumber
+  - penyekat
+  - ukuran
+peraturan:
+  - "Setiap sumber mempunyai cincangan"
+  - "Direktori artifak leraikan kepada fail yang tepat"
+  - "WAJIB_P0 Sumber tidak dapat ditolak"
+  - "Peket SEDIA tiada penyekat"
+  - "had keluaran sentiasa mempunyai unit yang jelas"
+  - "pakej_sha256 adalah penentu untuk masukan semantik yang sama dan hanya mengecualikan masa_dicipta dan itu sendiri"
+  - "Pembekal manual memerlukan permintaan ujian dasar yang positif dan meminta tolong meminta tolong"

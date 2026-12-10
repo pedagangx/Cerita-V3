@@ -1,0 +1,326 @@
+id_dokumen: LOK-001-PETA
+versi_peta: '6.0'
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+jenis: peta_penempatan_dan_akses
+skop: Geografi penempatan Felda Jitra dan enam rumah bernama; bukan tapak FELDA sebenar.
+punca: Penambaikan.md yang dibekalkan pengarang pada 9 Disember 2026
+sistem_koordinat:
+  unit: meter
+  paksi_x: barat ke timur
+  paksi_y: utara ke selatan
+  lot_m:
+  - 50.29
+  - 20.12
+  ruang_lorong_dalam_blok_m: 6.1
+  blok_x:
+    blok_3:
+    - 0
+    - 106.68
+    blok_2:
+    - 136.68
+    - 243.36
+    blok_1:
+    - 273.36
+    - 380.04
+  jurang_antara_blok_m: 30.0
+  jalur_y:
+    lorong_1:
+    - 0
+    - 201.2
+    kemudahan:
+    - 201.2
+    - 281.2
+    lorong_2:
+    - 281.2
+    - 482.4
+  jalan_pengumpul_y: 241
+  jalan_raya_x: 386
+penomboran:
+  jumlah_lot: 120
+  julat_terpakai:
+  - R001–R060
+  - R101–R160
+  julat_tidak_diperuntukkan: R061–R100
+  susunan_blok_barat_ke_timur:
+  - 3
+  - 2
+  - 1
+  kelompok_20_lot:
+  - blok: 3
+    lorong: 1
+    julat: R001–R020
+    asas_ganjil: 1
+  - blok: 2
+    lorong: 1
+    julat: R021–R040
+    asas_ganjil: 21
+  - blok: 1
+    lorong: 1
+    julat: R041–R060
+    asas_ganjil: 41
+  - blok: 3
+    lorong: 2
+    julat: R101–R120
+    asas_ganjil: 101
+  - blok: 2
+    lorong: 2
+    julat: R121–R140
+    asas_ganjil: 121
+  - blok: 1
+    lorong: 2
+    julat: R141–R160
+    asas_ganjil: 141
+  rumus_lot: 'Lot ke-n: ganjil = asas_ganjil + 2(n-1); genap = ganjil + 1, n=1..10.'
+  pintu:
+    ganjil: timur, dari barat lorong
+    genap: barat, dari timur lorong
+  belakang:
+    ganjil: barat
+    genap: timur
+laluan:
+  lorong_dalam_blok: utara–selatan; satu akses hadapan bagi setiap lot
+  lorong_belakang:
+    sisi: barat x≈-5 dan utara y≈-5, bersambung di penjuru barat laut
+    lebar_m: 2.5
+    permukaan: laterit tidak berturap
+    sambungan: Jalan Raya di penjuru timur laut; Jalan Pengumpul di hujung selatan sisi barat
+    akses: pintu belakang R001–R019 yang ganjil di Blok 3 Lorong 1; R001 juga pintu sisi utara
+    status: laluan belakang setempat, bukan jalan awam; tiada nama dan tiada lampu
+  jurang_antara_blok: batas lot; tiada laluan pintas
+  pengecualian: jurang R132–R151 boleh dilalui kaki melalui rambutan, perigi dan semak; tiada jalan kenderaan
+tempat_ibadat:
+  id_lokasi: LOK-005
+  nama: Masjid Al-Awab (surau pada peta)
+  koordinat_pusat:
+  - 190
+  - 221
+  kedudukan: zon kemudahan, berhampiran hujung selatan Blok 2 Lorong 1
+  azan_R001: jelas didengar; bukan sayup
+rumah_bernama:
+  R001:
+    id_lokasi: LOK-001
+    nama: Nek Odah
+    blok: 3
+    lorong: 1
+    baris: ganjil
+    lot_ke: 1
+    sempadan_x_m:
+    - 0
+    - 50.29
+    sempadan_y_m:
+    - 0.0
+    - 20.12
+    pusat_m:
+    - 25.15
+    - 10.06
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 1
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-001_rumah_nek_odah_dikemas_kini.yaml
+    akses_khusus:
+      depan: Lorong 1 → Jalan Pengumpul
+      belakang: pintu belakang barat dan utara → lorong belakang
+    ciri_khusus: lot penjuru; dua sisi pada lorong belakang; tiada jiran di barat dan utara
+  R003:
+    id_lokasi: LOK-002
+    nama: Rozita
+    blok: 3
+    lorong: 1
+    baris: ganjil
+    lot_ke: 2
+    sempadan_x_m:
+    - 0
+    - 50.29
+    sempadan_y_m:
+    - 20.12
+    - 40.24
+    pusat_m:
+    - 25.15
+    - 30.18
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 3
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+    akses_khusus:
+      depan: Lorong 1
+      belakang: pintu belakang barat → lorong belakang
+    ciri_khusus: berkongsi lorong belakang dengan R001; 5 m antara dua pintu belakang
+  R024:
+    id_lokasi: LOK-009
+    nama: Naimah
+    blok: 2
+    lorong: 1
+    baris: genap
+    lot_ke: 2
+    sempadan_x_m:
+    - 193.07
+    - 243.36
+    sempadan_y_m:
+    - 20.12
+    - 40.24
+    pusat_m:
+    - 218.22
+    - 30.18
+    pintu_hadapan: barat
+    belakang: timur
+    varian_rumah: 3
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+    akses_khusus: null
+    ciri_khusus: null
+  R042:
+    id_lokasi: LOK-003
+    nama: Habibah
+    blok: 1
+    lorong: 1
+    baris: genap
+    lot_ke: 1
+    sempadan_x_m:
+    - 329.75
+    - 380.04
+    sempadan_y_m:
+    - 0.0
+    - 20.12
+    pusat_m:
+    - 354.9
+    - 10.06
+    pintu_hadapan: barat
+    belakang: timur
+    varian_rumah: 3
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
+    akses_khusus: null
+    ciri_khusus: null
+  R132:
+    id_lokasi: LOK-006
+    nama: Halimah
+    blok: 2
+    lorong: 2
+    baris: genap
+    lot_ke: 6
+    sempadan_x_m:
+    - 193.07
+    - 243.36
+    sempadan_y_m:
+    - 381.8
+    - 401.92
+    pusat_m:
+    - 218.22
+    - 391.86
+    pintu_hadapan: barat
+    belakang: timur
+    varian_rumah: 2
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
+    akses_khusus: null
+    ciri_khusus: null
+  R151:
+    id_lokasi: LOK-007
+    nama: Wahida
+    blok: 1
+    lorong: 2
+    baris: ganjil
+    lot_ke: 6
+    sempadan_x_m:
+    - 273.36
+    - 323.65
+    sempadan_y_m:
+    - 381.8
+    - 401.92
+    pusat_m:
+    - 298.51
+    - 391.86
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 3
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml
+    akses_khusus: null
+    ciri_khusus: null
+jarak_anggaran_dari_R001:
+  R003:
+    lurus_m: 20
+    jalan_m: 20
+    kaki: 15 s
+    motor: 4 s
+  R024:
+    lurus_m: 194
+    jalan_m: 635
+    kaki: 7m37s
+    motor: 1m54s
+  R042:
+    lurus_m: 330
+    jalan_m: 792
+    kaki: 9m30s
+    motor: 2m22s
+  R132:
+    lurus_m: 428
+    jalan_m: 575
+    kaki: 6m54s
+    motor: 1m43s
+  R151:
+    lurus_m: 470
+    jalan_m: 712
+    kaki: 8m32s
+    motor: 2m08s
+  surau:
+    lurus_m: 268
+    jalan_m: 376
+    kaki: 4m30s
+    motor: 1m08s
+jarak_lorong_belakang:
+  R001_ke_Jalan_Raya: 401
+  R001_ke_pintu_belakang_R003: 5
+  R001_ke_surau: 401
+jarak_R132_R151:
+  jenis: belakang ke belakang
+  jurang_m: 30
+  kaki: 22 s
+laju_rujukan_mps:
+  kaki_mps: 1.389
+  motor_mps: 5.556
+status_jarak: Jarak jalan disalin daripada cadangan pengarang. Koordinat pintu individu belum ditentukan; jarak
+  5 m antara pintu belakang R001/R003 memerlukan ukuran pintu sebelum dinyatakan sebagai ukuran tepat.
+garis_pandang:
+  GP-01:
+    id: GP-01
+    dari: Pintu dan tingkap depan R003
+    ke: Pintu depan R001 — 20 m utara di lorong sama
+    nampak:
+    - siapa datang ke R001 melalui lorong depan
+    - waktu datang dan pulang
+    tidak_nampak:
+    - tingkap dan isi bilik B2 Nazri di R001
+    - isi rumah R001
+  GP-01B:
+    id: GP-01B
+    dari: Pintu belakang R003
+    ke: Pintu belakang R001 melalui lorong belakang; jarak pintu tepat belum diukur
+    nampak:
+    - sesiapa masuk atau keluar dari belakang R001
+    fungsi: Rozita boleh melihat pergerakan di pintu belakang R001 dari akses belakang R003; jarak 5 m dalam cadangan
+      masih anggaran yang memerlukan koordinat pintu.
+    status_jarak: ANGGARAN_BELUM_DISAHKAN
+  GP-02:
+    id: GP-02
+    dari: Tingkap B2 R001 (Nazri), barat
+    ke: Lorong belakang, kebun, pokok mangga
+    nampak:
+    - sesiapa melalui lorong belakang
+    - hujan
+    - gelap
+    fungsi: Nazri nampak sesiapa yang datang dari belakang — tetapi hanya dari belakang
+  GP-03:
+    id: GP-03
+    dari: Jurang 30 m antara R151 dan R132
+    ke: Pintu dapur kedua-dua rumah
+    nampak:
+    - siapa ambil air di perigi
+    - siapa masuk keluar
+    fungsi: saksi tanpa sengaja
+peraturan_penghuni:
+- Bezakan pemilik rumah, penghuni tetap, tetamu bermalam, dan penghuni bersyarat mengikut fasa.
+- Megat tetap suami Halimah; dia bermalam di B1 R132 apabila pulang. Kehadiran pada malam tertentu mesti disahkan
+  oleh adegan.
+- 'R151: nama pasangan dan kehadiran dalam pemetaan ditandakan BELUM_DIPUTUSKAN; jangan tebak.'
+- Status R001 selepas Nazri kembali dari London BELUM_DIPUTUSKAN. Peristiwa kematian Saodah bukan fakta berlaku
+  dalam peta ini.
+- Bahagian 2 belum bermula; rujukan masa depan hanya nota kerja, bukan fakta adegan yang sudah berlaku.

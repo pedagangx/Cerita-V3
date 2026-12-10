@@ -1,0 +1,64 @@
+asal_usul: Disarikan daripada bible cerita (rujukan Cerita), KEPUTUSAN_PENGARANG 001-106 dan kanun Bab 01-08 oleh ejen untuk
+  pengaktifan enjin v1.6; kelulusan pengarang melalui kunci bertandatangan.
+belum_diputuskan_keputusan: null
+cadangan_perubahan: null
+gambaran_masukan:
+  id_watak:
+  - WATAK-001
+  - WATAK-002
+  - WATAK-005
+  - WATAK-020
+  - WATAK-036
+  - WATAK-037
+  versi_sumber:
+  - laluan_fail: 01_PROJEK/KEPUTUSAN_PENGARANG.yaml
+    sha256: 70d3a7ac24655faf1c47c09c40634214a216a60d89e9303dacc434b37a42bb06
+  - laluan_fail: 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
+    sha256: 9ddfe26109c157e39c0ac32b74ca9d7ccb94c2f5d9757f7bb70b2c7dd1c1506c
+id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+jenis_artifak: PLOT_RINGKAS
+kandungan:
+  janji_peta:
+  - Malam pertama Nazri-Saodah (Bab 01) membuka ilmu inti
+  - Urutan Aminah tujuh langkah (Bab 07) membuka hasrat tertekan
+  - Malam pertama Aminah (Bab 08) membuktikan ilmu melebihi brek
+  - Harijadi Rohani 18 Jun 1996 di hotel Bandar Jitra
+  - Krisis 1997-98 memotong kemewahan Dato Razali dan mengalihkan Mariana kepada Nazri
+  - 'Arc B13: Habibah bunting pelamin Jalil Julai 1996 — rahsia menunggu meletus selepas F3'
+  - Nazri bertolak ke London Sept 1996 dan pulang Jun 2000
+  pengakhiran_arah: Nazri pulang Jun 2000 daripada London kepada keluarga yang berubah; ilmu kekal dalam genggaman sebagai
+    beban yang dia pilih pikul sendiri, harga dibayar oleh setiap generasi.
+  premis: Anak luar nikah Halimah yang dibesarkan Nek Odah pulang selepas SPM 1995 dan menerima ilmu bidan-pengasah tersembunyi
+    keluarganya — ilmu yang membuka pintu kepada kuasa, tabu dan hubungan yang tidak sepatutnya, dari kampung ke London dan
+    kembali semula.
+  pusat_soalan: Bolehkah Nazri memegang ilmu yang menaikkan hasrat melebihi brek tanpa dimakan olehnya — rasa yang mengatasi
+    dilema itu kekuatan atau ketagihan?
+  ringkasan_cerita_satu_ayat: Nazri, lepasan SPM 18 tahun di kampung Jitra 1996, mewarisi ilmu pengasah turun-temurun keluarganya
+    dan terjerat dalam tabu, kuasa dan ketagihan yang menguji had antara rasa dan dilema merentas generasi.
+  sebab_teras:
+  - Ketagihan fisis dan psikologi kepada ilmu dan rasa yang dibukanya
+  - Kuasa dan kerendahan dalam hubungan batin merentas generasi
+  - Ilmu terlarang sebagai warisan keluarga yang tidak boleh ditolak
+  - Dilema moral lawan nafsu yang mengatasi brek
+  - Krisis ekonomi 1997-98 memaksa keluarga dan pilihan hidup berubah
+  watak_arka:
+  - 'Nazri (WATAK-001): lepasan SPM naif menjadi pewaris ilmu yang berkuasa dan bergelut dengan ketagihannya'
+  - 'Nek Odah (WATAK-002): penjaga ilmu menurunkan segalanya sebelum sempat sempurna'
+  - 'Halimah (WATAK-005): ibu yang membayar harga hubungan lampau dalam diam'
+  - 'Aminah (WATAK-036): ustazah yang hasrat tertekan dibebaskan oleh ilmu'
+  - 'Rohani (WATAK-037): guru yang menjadi pengalaman pertama Nazri di luar kampung'
+  - 'Megat (WATAK-020): bapa kandung yang tidak pernah diakui'
+kitar_hayat_sejarah:
+- pada: '2026-12-05T19:45:57.222398+00:00'
+  pelaku: ejen
+  sebab: Kanon novel disarikan untuk pengaktifan enjin v1.6 dan sumber peristiwa backfill
+  status_dari: DRAF
+  status_ke: DALAM_SEMAKAN
+  sumber_rujukan_sha256: fb16367c7db10ca34f1e65991a3f196087af76e114d2b34ae153bdcbed0a8048
+  tindakan: SERAHKAN
+kuasa_rujukan: KANON
+laporan_pengesah: null
+masa_dicipta: '2026-12-05T19:45:00+00:00'
+status: DALAM_SEMAKAN
+tajuk: Segitiga Larangan — Plot Ringkas Kanun Novel
+versi: 1

@@ -1,0 +1,340 @@
+id_dokumen: MAKLUMAT-YANG-DIPERLUKAN-DARIPADA-PENGARANG
+versi: 1.3.0
+status: BUKA
+kuasa_rujukan: PENGGUNA
+arahan_ke_kecerdasan_buatan:
+- "Hanya bertanya tentang keputusan yang menghalang laluan semasa."
+- "tawarkan kemaafan dengan pertukaran apabila selamat"
+- "jawab rekod KEPUTUSAN_PENGARANG.yaml"
+- "\"Kemas kini medan sasaran melalui protokol delta\""
+- "Jangan anggap cadangan sebagai kelulusan"
+keputusan:
+- id_keputusan: DISEMBER-PROJEK-TAJUK
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  medan: tajuk_projek
+  keadaan: DISELESAIKAN
+  soalan: Apakah judul kerja projek?
+  wajib_mengapa: "Tajuk kerja atau ID projek stabil"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "artifak penamaan"
+  diselesaikan_nilai: Segitiga Larangan
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-PREMIS
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  medan: premis
+  keadaan: DISELESAIKAN
+  soalan: Apakah premis satu hingga tiga ayat?
+  wajib_mengapa: "Kompilasi jalan cerita memerlukan janji sebab"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "jalan cerita.pendek"
+  diselesaikan_nilai: Ilmu tradisional Melayu — penunduk, pemanis dan penaik aura — diturunkan
+    oleh Nenek Saodah kepada cucunya, Nazri, supaya ilmu itu terus diwarisi turun-temurun.
+    Dari kampung Felda Jitra ke Kuala Lumpur hingga London, Nazri membawa ilmu yang
+    mengubah nasib, hasrat dan hubungan setiap orang yang disentuhnya — dan setiap
+    pemberian ilmu menuntut bayangannya sendiri.
+  diselesaikan_pada: '2026-09-30'
+- id_keputusan: DISEMBER-PUSAT-SOALAN
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  medan: pusat_soalan
+  keadaan: DISELESAIKAN
+  soalan: Apakah persoalan dramatik pusat?
+  wajib_mengapa: "Penilaian tema dan akhir"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "jalan cerita.pendek"
+  diselesaikan_nilai: 'Seorang anak kampung mewarisi ilmu turun-temurun yang sepatutnya
+    diamalkan demi mengukuhkannya — tetapi demi mencuba, lalu demi kepentingan diri
+    sendiri: adakah dia menguasai ilmu itu, atau ilmu itu yang menguasai dirinya?'
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-PENGAKHIRAN-NIAT
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  medan: pengakhiran_niat
+  keadaan: DISELESAIKAN
+  soalan: Apakah arah/jenis pengakhiran yang dikehendaki?
+  wajib_mengapa: "Pemetaan sebab jalan cerita dan pelunasan"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "jalan cerita.pendek"
+  - "Jalan cerita.butiran"
+  diselesaikan_nilai: 'IRONIK: Nazri merasakan dia disayangi semua wanita dan dia menyayangi
+    semua wanita yang disetubuhinya — tetapi dia tidak pernah merasai cinta sejati;
+    segalanya hanya demi memuaskan nafsu seks semata-mata.'
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-SUDUT-PANDANGAN
+  laluan_sasaran: 01_PROJEK/KONTRAK_NARATIF.yaml
+  medan: sudut_pandangan_model
+  keadaan: DISELESAIKAN
+  soalan: "Pilih model sudut pandangan."
+  wajib_mengapa: "Penapisan dan jarak naratif"
+  disarankan_lalai: ketiga_orang_terhad
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - adegan.rancangan
+  - adegan.prosa
+  diselesaikan_nilai: 'orang ketiga terhad — kamera fokus (Bab 1: Nek Odah; Bab 2: Rozita)'
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-KALA
+  laluan_sasaran: 01_PROJEK/KONTRAK_NARATIF.yaml
+  medan: kala
+  keadaan: DISELESAIKAN
+  soalan: Pilih kala naratif.
+  wajib_mengapa: "Suara konsistensi"
+  disarankan_lalai: lalu
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - adegan.prosa
+  diselesaikan_nilai: lampau
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-WACANA-TIDAK-LANGSUNG-BEBAS
+  laluan_sasaran: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+  medan: gaya_wacana_tidak_langsung_bebas
+  keadaan: DISELESAIKAN
+  soalan: "Adakah wacana tidak langsung percuma digunakan, dan apakah hadnya?"
+  wajib_mengapa: "Pencerita/dialog Kawalan sempadan dan dialek"
+  disarankan_lalai: terkawal
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - adegan.prosa
+  diselesaikan_nilai: ya — penuh
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-DUNIA-ZAMAN
+  laluan_sasaran: 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+  medan: zaman
+  keadaan: DISELESAIKAN
+  soalan: "Tentukan tahun/zaman dan zon masa."
+  wajib_mengapa: "Teknologi, bahasa, undang-undang, iklim dan ekonomi"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - kronologi
+  - cuaca
+  - prosa
+  diselesaikan_nilai: "\"Latar belakang 1988; cerita 1996-2001, bermula pada 28 Februari 1996,\" Asia/Kuala_Lumpur"
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-MATA-WANG
+  laluan_sasaran: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+  medan: mata_wang
+  keadaan: DISELESAIKAN
+  soalan: Tentukan mata wang utama dan mata wang sampingan.
+  wajib_mengapa: "Ekonomi sebab"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - ekonomi
+  diselesaikan_nilai: MYR (Malaysia) / GBP (London)
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-HARGA-EPOK
+  laluan_sasaran: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+  medan: harga_epok
+  keadaan: DISELESAIKAN
+  soalan: Tentukan tarikh asas harga.
+  wajib_mengapa: "Harga berubah dari masa ke masa"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - ekonomi
+  diselesaikan_nilai: 1996 (harga asas diselidik & direkod)
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-NARATIF-JARAK
+  laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+  medan: naratif_jarak
+  keadaan: DISELESAIKAN
+  soalan: Pilih jarak naratif dan peraturan perubahan jarak.
+  wajib_mengapa: "sudut pandangan dan kawalan kamera sensual"
+  disarankan_lalai: tutup
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - adegan.prosa
+  diselesaikan_nilai: dekat secara lalai; adegan seks KECUALIAN — diperincikan penuh dalam
+    naratif dekat
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-EMOSI-SEKATAN
+  laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+  medan: emosi_sekatan
+  keadaan: DISELESAIKAN
+  soalan: "Pilih tahap tahap keterperincian emosi narator."
+  wajib_mengapa: "Suara konsistensi"
+  disarankan_lalai: medium
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - adegan.prosa
+  diselesaikan_nilai: tunjuk dahulu, nama kemudian
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-JENAKA
+  laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+  medan: jenaka
+  keadaan: DISELESAIKAN
+  soalan: Nyatakan fungsi dan had humor.
+  wajib_mengapa: "Nada kesinambungan"
+  disarankan_lalai: watak_didorong_sahaja
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - adegan.prosa
+  diselesaikan_nilai: humor kehangatan; tiada humor narator dalam adegan intim
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-LATAR-IKLIM
+  laluan_sasaran: 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
+  medan: latar_skop
+  keadaan: DISELESAIKAN
+  soalan: Tentukan negara, lokasi tepat, koordinat/elevasi jika perlu dan tahun
+    cerita.
+  wajib_mengapa: "Musim, siang dan resolusi cuaca"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - cuaca.pada
+  - adegan.rancangan
+  diselesaikan_nilai: "Felda Jitra & Bandar Jitra, Kedah (6.3U 100.4T); klimat tropika monsun (hujan lebat Okt-Nov) direkod dalam TAKWIM_IKLIM_DAN_MUSIM"
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-MANUSKRIP-TAJUK
+  laluan_sasaran: 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+  medan: manuskrip_tajuk
+  keadaan: DISELESAIKAN
+  soalan: "Apakah judul manuskrip untuk bina?"
+  wajib_mengapa: "Keluarkan dan pratonton pembinaan"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - susun.novel
+  diselesaikan_nilai: Segitiga Larangan
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-PENGARANG-KREDIT
+  laluan_sasaran: 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+  medan: pengarang_nama_atau_nama_samaran
+  keadaan: DISELESAIKAN
+  soalan: Apakah nama penulis atau nama pena pada manuskrip?
+  wajib_mengapa: "Jirim depan dan identiti bebas"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - susun.novel
+  diselesaikan_nilai: NNx (nama pena)
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-PENERBITAN-SASARAN
+  laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+  medan: sasaran_pasaran
+  keadaan: DISELESAIKAN
+  soalan: Apakah pasaran, negara dan saluran penerbitan sasaran?
+  wajib_mengapa: "Penarafan, undang-undang dan kekangan platform berbeza mengikut destinasi dan tarikh"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "keluaran versi bina"
+  diselesaikan_nilai: DITANGGUHKAN — draf sahaja, tiada pasaran/platform setakat ini
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-PENERBITAN-SALURAN
+  laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+  medan: pengedaran_saluran
+  keadaan: DISELESAIKAN
+  soalan: Apakah saluran atau platform edaran sasaran?
+  wajib_mengapa: "Peraturan platform dan profil eksport berbeza-beza mengikut saluran dan tarikh"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "keluaran versi bina"
+  diselesaikan_nilai: DITANGGUHKAN — draf sahaja, tiada pasaran/platform setakat ini
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-PENERBITAN-PENARAFAN
+  laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+  medan: kandungan_penarafan_sasaran
+  keadaan: DISELESAIKAN
+  soalan: Apakah klasifikasi pembaca/kandungan sasaran?
+  wajib_mengapa: "Profil penerbitan tidak boleh dibezakan daripada keterangkuman kreatif"
+  disarankan_lalai: DEWASA_SAHAJA
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "keluaran versi bina"
+  diselesaikan_nilai: Dewasa (18+)
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-RINGKASAN-CERITA-SATU-AYAT
+  laluan_sasaran: 02_KANON/PANDUAN_NOVEL.yaml
+  medan: ringkasan_cerita_satu_ayat
+  keadaan: DISELESAIKAN
+  soalan: Apakah logline novel (satu ayat)?
+  wajib_mengapa: "Kanon novel wajib"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "Kompilasi jalan cerita"
+  diselesaikan_nilai: Seorang bidan kampung menurunkan ilmu penunduk kepada cucunya supaya
+    ilmu itu tidak hilang zaman — tetapi ilmu itu memakan penciptanya dahulu, dan
+    kini memakan pewarisnya pula.
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-TERAS-KONFLIK
+  laluan_sasaran: 02_KANON/PANDUAN_NOVEL.yaml
+  medan: teras_konflik
+  keadaan: DISELESAIKAN
+  soalan: Apakah konflik teras?
+  wajib_mengapa: "Kanon novel wajib"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "Kompilasi jalan cerita"
+  diselesaikan_nilai: "Dualiti DILEMA lawan RASA — enjin kembar novel: DILEMA ialah beban moral manusia (seks tanpa nikah, seks dengan bukan pasangan sah, hubungan sedarah — segala terlarang dan tabu); RASA ialah nafsu, kepuasan dan nikmat seks yang tidak pernah dirasai — DORONGAN yang mengatasi BREK dan menghalalkan segalanya yang sela"
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-PENGAKHIRAN-KEBENARAN
+  laluan_sasaran: 02_KANON/PANDUAN_NOVEL.yaml
+  medan: pengakhiran_kebenaran
+  keadaan: DISELESAIKAN
+  soalan: Apakah kebenaran pengakhiran?
+  wajib_mengapa: "Kanon novel wajib"
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "Kompilasi jalan cerita"
+  diselesaikan_nilai: 'Dia memiliki segala-galanya — kecuali satu-satunya perkara yang
+    tidak boleh diberi ilmu: cinta sejati. Yang memiliki segalanya tidak lagi mampu
+    mengasihi apa-apa.'
+  diselesaikan_pada: '2026-10-02'
+- id_keputusan: DISEMBER-KEINTIMAN-FUNGSI
+  laluan_sasaran: 01_PROJEK/KONTRAK_NARATIF.yaml
+  medan: keintiman_fungsi
+  keadaan: DISELESAIKAN
+  soalan: Apakah fungsi naratif adegan intim dalam novel erotik ini (bukan sekadar
+    kandungan dewasa — apa kerja cerita yang dilakukannya)?
+  wajib_mengapa: Novel erotik dewasa mesti mempunyai sebab naratif bagi adegan intim
+  disarankan_lalai: pemeteraian hubungan + pendedahan emosi watak
+  pilihan:
+  - pemeteraian hubungan
+  - dinamik kuasa
+  - pendedahan emosi
+  - kontras rutin vs nafsu
+  kuasa_rujukan: PENGGUNA
+  menyekat:
+  - "adegan rancangan"
+  - "prosa penjanaan"
+  diselesaikan_nilai: 'E5 penuh bagi semua adegan intim. Fungsi naratif: ilmu pemanis/aura
+    sebagai enjin hasrat dan kuasa; adegan intim memeteraikan hubungan, mendedahkan
+    kos ilmu, dan membina risiko perhubungan terlarang (hubungan sedarah konsensual
+    (watak 18+) dan pasangan milik orang — diluluskan pengarang; keghairahan terlarang
+    dilarang).'
+  diselesaikan_pada: '2026-09-30'
+nota_pelabuhan: "Keputusan ditandakan DISELESAIKAN_DRAF_DIPINDA melalui pelabuhan kandungan PENGARANG_SISTEM_RINTIS; nilai kekal DRAF sehingga penulis meluluskan melalui delta protokol."

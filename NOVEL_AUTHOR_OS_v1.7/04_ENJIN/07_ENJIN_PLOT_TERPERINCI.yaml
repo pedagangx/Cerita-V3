@@ -1,0 +1,45 @@
+id_enjin: ENJIN-PLOT-TERPERINCI
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Kembangkan plot ringkas yang diluluskan menjadi bab, jalinan cerita, persediaan, hasil dan perubahan keadaan utama."
+senarai_masukan:
+- 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+- 02_KANON/PANDUAN_NOVEL.yaml
+- 02_KANON/PANDUAN_WATAK.yaml
+- 02_KANON/PANDUAN_WATAK
+- 02_KANON/TAKWIM_KRONOLOGI.yaml
+- 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+- 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+- 05_KEADAAN/JAM_INDUK.yaml
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+- 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+syarat_wajib:
+- "plot pendek yang diluluskan wujud dan dikunci"
+proses:
+- "Cari plot ringkas yang diluluskan berdasarkan ID dokumen."
+- "Tetapkan perubahan nilai pada setiap bab."
+- "Jadualkan peristiwa serta tindakan di luar adegan."
+- "Padankan setiap persediaan dengan hasilnya."
+- "Uji irama cerita dan peningkatan ketegangan."
+- "Hasilkan kontrak bab."
+senarai_keluaran:
+- terperinci_plot
+- bab_kontrak
+- kebergantungan_graf
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+- 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+- 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+- 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+artifak_kontrak:
+- 00_KAWALAN/SKEMA_ARTIFAK/skema_plot_terperinci.yaml
+- 00_KAWALAN/SKEMA_ARTIFAK/skema_kontrak_bab.yaml

@@ -1,0 +1,54 @@
+id_dokumen: KANON-EKONOMI
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+mata_wang:
+  utama_malaysia: Ringgit Malaysia (MYR, RM)
+  utama_london: "Paun Sterling (GBP, £)"
+harga_epok: '1996'
+gaji: {}
+perumahan: {}
+pengangkutan: {}
+penjagaan_kesihatan: {}
+kelas_penanda: []
+kewangan_institusi: {}
+peraturan:
+- "Kos mengambil masa atau sumber"
+- "Kelas mempengaruhi pilihan tetapi tidak bernilai moral."
+dasar_penyelesaian: "Tanya pengarang atau dapatkan daripada tetapan yang diluluskan; sumber rekod dan tarikh."
+nota_harga_1996: "Sumber: rekod harga runcit Malaysia (Wikipedia 'Harga minyak Malaysia';
+  PRIMAS; kenangan era 1990-an). Harga RON97 kekal RM1.10/L dari 1990 hingga Okt 2000 —
+  tiada kejutan harga minyak dalam tempoh cerita (Feb-Mac 1996). Krisis Kewangan Asia
+  hanya bermula Jul 1997, selepas tempoh Bab 1-2; ekonomi 1996 = zaman gemilang,
+  ringgit ~RM2.50/USD, KLCI mencanak."
+harga_asas_1996:
+  petrol_ron97: RM1.10 seliter
+  diesel: RM0.65 seliter
+  teh_tarik: 50-70 sen (gelas kecil) / 80 sen (besar)
+  teh_o: 50-60 sen
+  nasi_lemak_bungkus: 50 sen
+  nasi_lemak_berlauk: RM1.00-1.50 sepinggan
+  roti_canai: 50-60 sen sekeping
+  mee_goreng_mamak: RM1.50-2.00
+  ayam: RM4.50-5.50 sekg
+  telur_gred_A: RM4.50-5.00 / 30 biji
+  ikan_bawal: RM7.00-9.00 sekg
+  sardin_tin: RM1.20-1.50
+  beras_tempatan: RM1.20-1.50 sekg
+  gula: RM1.20-1.40 sekg
+  minyak_masak_1kg: RM2.50-3.00
+  akhbar: 50 sen
+  tiket_wayang: RM6.00-7.00
+  astro_bulanan: RM48 (Astro dilancarkan 1996)
+  inflasi_1996: ~3.5%
+gaji_asas_1996:
+  kerajaan_srp: RM400 sebulan
+  kerajaan_spm: RM600 sebulan
+  kerajaan_diploma: RM900 sebulan
+  kerajaan_ijazah: RM1,200 sebulan
+  guru_sekolah: RM900-1,400 sebulan
+  bidan_kampung: RM300-600 sebulan + bayaran ikut kes
+  pekerja_ladang: RM8-12 sehari
+  proton_saga_baharu: RM30,000
+  rumah_teres_kl: RM100,000-200,000
+tarikh_kelulusan: '2026-11-28'
+diluluskan_oleh: "pengarang (N N) — garis masa 1996, sembang 28 Nov 2026"

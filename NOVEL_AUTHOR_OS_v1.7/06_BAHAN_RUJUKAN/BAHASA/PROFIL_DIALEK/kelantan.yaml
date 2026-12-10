@@ -1,0 +1,53 @@
+id_profil: DIALEK-KELANTAN
+versi: 1.3.0
+bidang_kuasa: Kelantan
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Kelantan Melayu"
+kelompok_daerah:
+- Kota Bharu
+- Pasir Mas/Tumpat
+- Bachok/Pasir Puteh
+- Kuala Krai/Gua Musang
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - kawe/ambo
+  - demo/mung
+  - dio
+  kosa_kata:
+  - bakpo
+  - royak
+  - nok
+  - doh
+  - sapa
+  partikel:
+  - "la selektif"
+  irama:
+  - "Sistem tatabahasa dan vokal tempatan yang berbeza"
+  - "ortografi mesti boleh dibaca"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya lebih awal? Mereka sudah sampai tadi.
+  ringan: "Bakpo demo tak royak awal? Mereka telah melakukannya sehingga sekarang."
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Pilih ejaan bunyi secara terpilih. Tidak semua vokal perlu ditulis mengikut sebutan."
+- "Penutur boleh menukar laras atau bahasa mengikut tahap keformalan dan siapa yang hadir."
+- "Bagi Gua Musang dan masyarakat sempadan, semak latar setempat dengan lebih khusus."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

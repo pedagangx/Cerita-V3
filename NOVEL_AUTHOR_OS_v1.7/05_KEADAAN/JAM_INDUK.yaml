@@ -1,0 +1,13 @@
+adegan_jam: {}
+bab_jam: {}
+cerita_hari: 81
+dasar_jam: maju_oleh_diluluskan_peristiwa_sahaja
+id_cuaca_gambaran_semasa: null
+id_keadaan: KEADAAN-JAM
+id_musim: null
+id_terakhir_peristiwa: BACKFILL-BAB01-08
+kanonik_datetime: '1996-05-20T22:30:00+08:00'
+persekitaran_penyelesaian_peraturan: tarikh lerai + zon masa + lokasi sebelum musim, siang atau cuaca
+suria_fasa: null
+versi_skema: 1.3.0
+zon_waktu: Asia/Kuala_Lumpur

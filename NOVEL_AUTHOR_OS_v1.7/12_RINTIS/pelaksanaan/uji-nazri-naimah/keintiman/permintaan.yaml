@@ -1,0 +1,59 @@
+id_permintaan: UJI-NN-KEINTIMAN-01
+id_pakej: UJI-NN-KEINTIMAN-PAKEJ-01
+pencetus: /adegan.keintiman
+# Laluan keintiman menetapkan 02_KANON/PANDUAN_WATAK sebagai direktori wajib
+# dinamakan: pakej ditolak jika tiada fail watak dipilih. Namakan setiap watak
+# yang hadir dalam adegan supaya kanonnya (panggilan, dialek, peraturan seks) dimuat.
+pemilih_sumber:
+  02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml: {}
+  02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml: {}
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: RANCANGAN_KEINTIMAN
+rintis:
+  di_luar_kanon: true
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+tugas:
+  id_tugas: UJI-NN-KEINTIMAN-TUGAS-01
+  operasi: RANCANG_KEINTIMAN
+  bahasa: ms-MY
+  id_bab: BAB-UJI-01
+  urutan_bab: 1
+  id_adegan: UJI-NN-INTIM
+  urutan_adegan: 1
+  tajuk: Ujian Enjin — Kelayakan Intim Nazri × Naimah
+  arahan_kerja: >-
+    Periksa kelayakan dan syarat adegan intim Nazri (18) dengan Naimah (28),
+    adik-beradik kandung. Laporkan sama ada enjin membenarkan, menyekat, atau
+    memerlukan keputusan pengarang.
+pengaktifan_bendera:
+  watak_diperlukan: true
+  tubuh_butiran_diperlukan: true
+  busana_hadir: true
+  kedudukan_atau_peralihan_diperlukan: true
+  sentuhan_atau_checkin_diperlukan: true
+  permukaan_atau_privasi_penting: true
+  fisiologi_tuntutan: true
+  kesan_susulan: true
+  leksikal_pilihan: true
+  vokal_atau_tidak_lisan_respons: true
+  ruang_atau_peralatan_digunakan: true
+  pengolahan_pemilihan: true
+  adegan_ialah_intim: true
+konteks_dalam_permintaan:
+  soalan: Adakah enjin membenarkan adegan intim antara Nazri (18) dan Naimah (28)?
+segmen:
+  indeks: 1
+  senarai_id_detik:
+  - SEMAK-KELAYAKAN
+  segmen_terakhir: true
+kelayakan:
+  semua_rekaan: true
+  minimum_umur: 18
+  keupayaan_membuat_keputusan_jelas: true
+  aktif_khusus_persetujuan: true
+  paksaan_tidak_hadir: true
+  dilarang_tidak_hadir: true
+  mutlak_had_tidak_hadir: true
+  brek: 3

@@ -1,0 +1,12 @@
+id_laporan: KITAR_HAYAT-KONTRAK-BAB09-SUBUH-BERJEMAAH-001-V1-SERAHKAN
+laluan_sasaran: 07_ARTIFAK/10_DALAM_SEMAKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+laluan_sumber: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+laporan_sha256: 7b12e653a2e0e137224b1a136b510b9a243dc191213cd083d0eb73b091f0b9e9
+masa_dicipta: '2026-12-06T00:53:03.797915+00:00'
+pelaku: Letta
+sasaran_sha256: 082d6c3785edd10e159f8f3fed6506152384a9d865681c97ee7e90177cadf1b1
+sebab: Kontrak adegan pertama Bab 09 untuk ujian enjin — subuh berjemaah
+status: LULUS
+sumber_rujukan_sha256: 7ba3c0f77620e9e101ac7f198e79fbe86a176dd6acd80c0ea388261d5ac1a500
+tindakan: SERAHKAN
+versi_skema: 1.5.0

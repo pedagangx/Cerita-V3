@@ -1,0 +1,39 @@
+id_enjin: ENJIN-DEWASA-SUSUNAN-GERAK
+versi: 1.2.0
+tugas_kelas: dewasa
+tujuan: "Pilih kelompok posisi yang praktikal dan pastikan setiap peralihan dapat berlaku dalam ruang sebenar adegan."
+senarai_masukan:
+- 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+- 05_KEADAAN/KEADAAN_BUSANA_DAN_TUBUH.yaml
+- 02_KANON/PANDUAN_LOKASI.yaml
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/RUJUKAN_KEDUDUKAN_TUBUH_UNTUK_KECERDASAN_BUATAN.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SUSUNAN_GERAK_DAN_RUANG_ADEGAN_INTIM.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_PERSEKITARAN_PERMUKAAN_DAN_PENCAHAYAAN.md
+- 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KEPELBAGAIAN_TUBUH_DAN_KEBOLEHCAPAIAN.md
+syarat_wajib:
+- "kelayakan dan persetujuan aktiviti diluluskan"
+- "Tiada fail PFS yang sukar"
+- "keluar selamat"
+proses:
+- "Baca kegiatan yang telah dipersetujui sahaja."
+- "Pilih kelompok posisi mengikut keperluan emosi dan praktikal."
+- "Hitung skor kebolehlaksanaan posisi (PFS)."
+- "Petakan titik sokongan dan tangan yang sedang digunakan."
+- "Semak tindakan yang membolehkan peralihan antara posisi."
+- "Kemas kini kedudukan tubuh dan objek pada setiap detik."
+senarai_keluaran:
+- susunan_gerak_peta
+- kedudukan_pemilihan_rasional
+- ruang_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+- 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

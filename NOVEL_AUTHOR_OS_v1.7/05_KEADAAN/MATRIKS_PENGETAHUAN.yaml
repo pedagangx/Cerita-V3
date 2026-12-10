@@ -1,0 +1,97 @@
+dasar_pengetahuan_serba_tahu_bocor: RALAT
+fakta:
+  FAKTA-001:
+    fakta: Nek Odah mengetahui semua hubungan intim Nazri — Nazri jujur dan tidak menipu dia
+    knowers:
+      WATAK-001:
+        diperoleh_pada: '1996-03-12'
+        kepercayaan: pasti
+        saluran: pengetahuan sendiri + kata Nek
+      WATAK-002:
+        diperoleh_pada: '1996-03-12'
+        kepercayaan: pasti
+        saluran: pemerhatian langsung + kejujuran Nazri
+  FAKTA-002:
+    fakta: Nazri dan Habibah berkongsi malam pertama semasa rawatan di rumah Nek Odah (5 Mei 1996) — rahsia antara mereka
+    knowers:
+      WATAK-001:
+        diperoleh_pada: '1996-05-05'
+        kepercayaan: pasti
+        saluran: pelaku sendiri
+      WATAK-002:
+        diperoleh_pada: '1996-05-06'
+        kepercayaan: pasti
+        saluran: tuan rumah — dia hadir dalam rumah
+      WATAK-004:
+        diperoleh_pada: '1996-05-05'
+        kepercayaan: pasti
+        saluran: pelaku sendiri
+  FAKTA-003:
+    fakta: Rozita tahu Habibah tidur di rumah Nek Odah untuk rawatan dan dia cemburu
+    knowers:
+      WATAK-001:
+        diperoleh_pada: '1996-04-15'
+        kepercayaan: sederhana
+        saluran: memerhati muka Rozita semasa cadangan itu
+      WATAK-003:
+        diperoleh_pada: '1996-04-15'
+        kepercayaan: tinggi
+        saluran: perbualan halaman + pemerhatian jiran (Bab 04)
+  FAKTA-004:
+    fakta: Lokman tidak tahu hubungan Nazri–Rozita; Nek Odah tahu (lampu serambi dinyalakan untuk dia)
+    knowers:
+      WATAK-001:
+        diperoleh_pada: '1996-05-08'
+        kepercayaan: pasti
+        saluran: pengetahuan sendiri
+      WATAK-002:
+        diperoleh_pada: '1996-05-09'
+        kepercayaan: pasti
+        saluran: lampu serambi + pintu dapur
+      WATAK-003:
+        diperoleh_pada: '1996-05-08'
+        kepercayaan: pasti
+        saluran: pengetahuan sendiri
+  FAKTA-005:
+    fakta: Farah dan Nazri berkongsi rahsia panggung wayang (18 Mei) — wayang tidak dibincang antara mereka
+    knowers:
+      WATAK-001:
+        diperoleh_pada: '1996-05-18'
+        kepercayaan: pasti
+        saluran: pelaku sendiri
+      WATAK-036:
+        diperoleh_pada: '1996-05-18'
+        kepercayaan: pasti
+        saluran: pelaku sendiri
+  FAKTA-006:
+    fakta: Suami Aminah (ustaz, watak bayangan) tidak tahu malam pertama 20 Mei — dia percaya isteri sepenuhnya
+    knowers:
+      WATAK-001:
+        diperoleh_pada: '1996-05-20'
+        kepercayaan: pasti
+        saluran: janji rahsia dua hala
+      WATAK-035:
+        diperoleh_pada: '1996-05-20'
+        kepercayaan: pasti
+        saluran: pengetahuan sendiri + janji rahsia
+  FAKTA-007:
+    fakta: Aminah sedar suaminya tidak pernah memuaskan dia — satu posisi berulang bertahun; hasrat tertekan keluar melalui
+      nota tadabbur
+    knowers:
+      WATAK-001:
+        diperoleh_pada: '1996-05-12'
+        kepercayaan: pasti
+        saluran: membaca nota tertinggal dalam buku tadabbur
+      WATAK-035:
+        diperoleh_pada: '1996-05-13'
+        kepercayaan: pasti
+        saluran: dalaman sendiri + nota sewaktu kahwin
+id_keadaan: KEADAAN-PENGETAHUAN
+skema_entri:
+  diperoleh_pada: null
+  id_fakta: FAKTA-000
+  keyakinan: null
+  knowers: {}
+  salah_percaya: false
+  sumber_rujukan_saluran: null
+versi_skema: 1.2.0

@@ -1,0 +1,197 @@
+id_keadaan: MEMORI-EPISOD
+peristiwa:
+- cabang: UTAMA
+  id: EP-BACKFILL-001
+  ingatan: 'Helah yang bunyinya pelajaran: "Mai sini. Nek nak tengok apa hang belajar malam ni." Bau kemenyan dan minyak urut;
+    tangan tua yang lebih yakin daripada tangannya sendiri; dia belajar bahawa ilmu diajar turun-temurun, malam, tanpa nama.'
+  pada: '1996-03-12T22:00:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    ilmu: inti diturunkan sepenuhnya
+    keintiman: bermula
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Malam pertama dengan Nek Odah
+  urutan: 1
+- cabang: UTAMA
+  id: EP-BACKFILL-002
+  ingatan: Dia makan dengan tenang, senyum dalam hati. Zakar itu mula di farajnya dan dia yakin ia pasti berulang mencari
+    jalan pulang walaupun berapa ramai faraj lain menunggu. Guru jaga maruah dengan bahasa kelas.
+  pada: '1996-03-12T22:00:00+08:00'
+  pemilik: WATAK-002
+  perubahan:
+    kedudukan: pemegang rahsia keluarga
+    keintiman: bermula
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Malam pertama dengan cucu
+  urutan: 2
+- cabang: UTAMA
+  id: EP-BACKFILL-003
+  ingatan: Tiga sesi urut yang berubah menjadi malam; "mengulum"; kedua tapak tangannya menongkat lantai atas bahu Habibah;
+    dia pancut dalam tanpa sedar — kali pertama kawalan ilmunya kalah kepada tubuh.
+  pada: '1996-05-05T23:00:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    kawalan: kehilangan pertama
+    keintiman: Habibah bermula
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Malam pertama Habibah semasa rawatan
+  urutan: 3
+- cabang: UTAMA
+  id: EP-BACKFILL-004
+  ingatan: Rawatan yang dia tunggu sejak sampai; kemban yang longgar tanpa segan; bilik tetamu yang bukan bilik dia; dia memanggil
+    dirinya "Bibah" malam itu — kelegaan dan rindu datang serentak seperti demam.
+  pada: '1996-05-05T23:00:00+08:00'
+  pemilik: WATAK-004
+  perubahan:
+    keintiman: bermula
+    kerinduan: berakar
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Malam pertama dengan Nazri
+  urutan: 4
+- cabang: UTAMA
+  id: EP-BACKFILL-005
+  ingatan: Bau kretek dan tuala basah; dia menyelinap masuk dahulu dan menunggu dalam gelap penuh; pelukan dari belakang sebelum
+    pintu sempat dikunci; tangisan Adlina memaksa satu detik keputusan — dia pilih teruskan; keluarga palsu dalam gelap dodoi.
+  pada: '1996-05-08T22:00:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    dilema: anak tidur sebelah
+    keintiman: Rozita bermula
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Malam pertama Rozita — bilik gelap
+  urutan: 5
+- cabang: UTAMA
+  id: EP-BACKFILL-006
+  ingatan: Pintu dapur tidak pernah dikunci untuk dia; TV kartun dan lullaby jadi topeng bunyi; dia yang memilih teruskan
+    ketika tangisan Adlina; "Sabtu malam nanti, Ita nak lagi, boleh?" — dia yang minta dahulu, dan dia tidak menyesal.
+  pada: '1996-05-08T22:00:00+08:00'
+  pemilik: WATAK-003
+  perubahan:
+    keintiman: bermula
+    kuasa: dia yang memilih
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Malam pertama dengan Ayie
+  urutan: 6
+- cabang: UTAMA
+  id: EP-BACKFILL-007
+  ingatan: Kain batik basah di pinggang; lima pusingan dari sinki ke kerusi; Milo panas dibancuh semasa bogel; perbualan seperti
+    pasangan lama; lampu serambi Nek menyala menunggu dia pulang.
+  pada: '1996-05-11T21:30:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    keintiman: Rozita mendalam
+    ritual: Milo berbogel
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Dapur Rozita — gaya bebas penuh
+  urutan: 7
+- cabang: UTAMA
+  id: EP-BACKFILL-008
+  ingatan: Bayang mereka di dinding dapur; dia rasa muda semula, seperti sebelum dua anak dan jeti Lokman; dia bancuh Milo
+    sambil bogel dan ketawa itu jujur.
+  pada: '1996-05-11T21:30:00+08:00'
+  pemilik: WATAK-003
+  perubahan:
+    keintiman: mendalam
+    keyakinan: muda semula
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Dapur sendiri, Milo berbogel
+  urutan: 8
+- cabang: UTAMA
+  id: EP-BACKFILL-009
+  ingatan: Bau attar; tangan ustazah atas tangan murid tanpa sedar; dia minta upah dan mencium bibir, kemudian melepaskan
+    tepat ketika mula lupa nama — hasrat bergantung sengaja tidak ditunaikan.
+  pada: '1996-05-13T17:00:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    keintinan: Aminah bermula
+    taktik: tunaikan bila waktunya
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Ciuman pertama Aminah — kelas tadabbur
+  urutan: 9
+- cabang: UTAMA
+  id: EP-BACKFILL-010
+  ingatan: 'Buku tadabbur yang dia hulurkan membawa nota zaman muda: cium sampai lupa nama; dari belakang. Dia tersentak membaca
+    sendiri ayatnya; tangan kanan murid itu terasa lagi walaupun kelas sudah bersurai.'
+  pada: '1996-05-13T17:00:00+08:00'
+  pemilik: WATAK-035
+  perubahan:
+    hasrat: tertekan terbuka
+    rahsia: terbocor kepada satu orang
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Nota lama tertinggal
+  urutan: 10
+- cabang: UTAMA
+  id: EP-BACKFILL-011
+  ingatan: Upah dua ciuman yang dia tawarkan sendiri "dekat sikit pun tak apa"; singgah sudut bibir, tangan singgah bahu;
+    tangga pipi ke tubuh bermula; dia simpan, tidak ambil.
+  pada: '1996-05-15T17:00:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    keintinan: Rohani eskalasi
+    taktik: tangga
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Rohani — sudut bibir
+  urutan: 11
+- cabang: UTAMA
+  id: EP-BACKFILL-012
+  ingatan: Dia kalah lagi dan makin terikat; tanda nama dan cermin mata tetap kemas tapi tawarannya sendiri longgar; "Cikgu
+    nak rematch minggu depan" — dia yang menunggu.
+  pada: '1996-05-15T17:00:00+08:00'
+  pemilik: WATAK-037
+  perubahan:
+    dinamik: kalah makin terikat
+    keintinan: eskalasi
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Rematch minggu depan
+  urutan: 12
+- cabang: UTAMA
+  id: EP-BACKFILL-013
+  ingatan: Kasut Power putih saiz sebelas dibayar cepat sebelum sempat ditolak; Sembilu II baris belakang; tangan Farah sendiri
+    letak tangannya antara celah paha; subang emas memantul skrin; "kejap" di bilik air lampu kuning.
+  pada: '1996-05-18T18:00:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    ekonomi: kasut Power — hadiah
+    keintinan: Farah bermula
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Farah — kasut Power dan panggung
+  urutan: 13
+- cabang: UTAMA
+  id: EP-BACKFILL-014
+  ingatan: Dia bayar dua-dua kasut cepat supaya tidak sempat ditolak; klimaksnya tersorok dalam ciuman tanpa bunyi, bertopeng
+    muzik tema; kepala dia atas bahu Nazri dalam bas malam, dan dia tidak peduli nama jadi bahan cakap.
+  pada: '1996-05-18T18:00:00+08:00'
+  pemilik: WATAK-036
+  perubahan:
+    keberanian: dia yang beri cepat
+    keintinan: bermula
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Panggung dengan Rie
+  urutan: 14
+- cabang: UTAMA
+  id: EP-BACKFILL-015
+  ingatan: Pintu dikunci oleh dia sendiri; meja guru empat posisi empat klimaks; satu peniti golek hilang bawah meja; azan
+    Maghrib tenggelam sayup di bawah erangan; "Astaghfirullah, sedapnya Nazri"; azan Isyak menutup; confront dan janji rahsia;
+    buku tadabbur dia ambil balik.
+  pada: '1996-05-20T17:15:00+08:00'
+  pemilik: WATAK-001
+  perubahan:
+    keintinan: Aminah malam pertama
+    rahsia: janji dua hala
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Malam pertama Aminah — bilik PI
+  urutan: 15
+- cabang: UTAMA
+  id: EP-BACKFILL-016
+  ingatan: Dia duduk di kerusi sendiri bila disuruh; istighfarnya pecah penuh di klimaks keempat; dua puluh tahun ladang dibajak
+    dengan cara yang salah oleh suami sendiri; buku tadabbur dia ambil balik kerana rahsia itu terlalu berat untuk ditinggalkan
+    di tangan murid.
+  pada: '1996-05-20T17:15:00+08:00'
+  pemilik: WATAK-035
+  perubahan:
+    keintinan: malam pertama
+    kesedaran: ladang dibajak salah
+  sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+  tentang: Duduk, Ustazah
+  urutan: 16
+versi_skema: '1.6'

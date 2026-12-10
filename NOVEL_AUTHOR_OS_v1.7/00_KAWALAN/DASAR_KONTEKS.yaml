@@ -1,0 +1,62 @@
+id_dasar: KONTEKS-DASAR-1
+versi: 1.5.0
+prinsip:
+  tersedia_data_ialah_tidak_aktif_konteks: true
+  induk_ialah_penghala_tidak_gudang: true
+  tepat_artifak_penyelesaian: true
+  senyap_pemotongan: DILARANG
+  semantik_capaian_semula_peranan: SANDARAN_SAHAJA
+lapisan:
+  L0_SYARAT_TETAP:
+    keutamaan: 0
+    boleh_digugurkan: false
+  L1_PROJEK:
+    keutamaan: 1
+    boleh_digugurkan: false
+  L2_CERITA_TETINGKAP:
+    keutamaan: 2
+    boleh_digugurkan: false
+  L3_ADEGAN_KAPSUL:
+    keutamaan: 3
+    boleh_digugurkan: false
+  L4_TUGAS_RUJUKAN:
+    keutamaan: 4
+    boleh_digugurkan: true
+  L5_CONTOH:
+    keutamaan: 5
+    boleh_digugurkan: true
+medan_keutamaan:
+  WAJIB_P0:
+    boleh_digugurkan: false
+  P1_KEBERGANTUNGAN:
+    boleh_digugurkan: false
+  P2_KETONJOLAN:
+    boleh_digugurkan: true
+  P3_PADA_TUNTUTAN:
+    muat_sahaja_apabila_terang: true
+  P4_ARKIB_PENGGUNA_SAHAJA:
+    muat_sahaja_apabila_terang: true
+    semantik_cari: false
+had:
+  maksimum_tidak_dipilih_markdown_aksara: 12000
+  maksimum_dipilih_rujukan_aksara: 8000
+  mutlak_pakej_aksara: 120000
+  wajib_keluaran_simpanan: true
+melebihi_had_urutan:
+  - JATUH_L5_CONTOH
+  - JATUH_RENDAH_KETONJOLAN_P3
+  - JATUH_RENDAH_KETONJOLAN_P2
+  - KEHENDAKI_RUJUKAN_PEMILIH
+  - BERPECAH_OLEH_DETIK
+  - GAGAL_KONTEKS_MELEBIHI_HAD
+jangan_sekali_kali_jatuh:
+  - "peraturan keselamatan dan kelayakan dewasa yang sedang berkuat kuasa"
+  - "tugas semasa dan kontrak keluaran"
+  - "kontrak yang khusus bagi adegan tersebut"
+  - "keadaan semasa watak dan hubungannya"
+  - "kronologi penting dan pengetahuan watak yang menjadi pusat sudut pandangan"
+  - "dasar bahasa"
+  - "bahagian teks yang dilindungi"
+dasar_direktori:
+  artifak_direktori: VERSI_KEHENDAKI_TEPAT_DOKUMEN_ID_DAN
+  simpanan_khas: PENGGUNA_TERANG_SAHAJA

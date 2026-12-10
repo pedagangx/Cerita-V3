@@ -1,0 +1,165 @@
+id_dokumen: SL-B02-SEGMEN-02
+tajuk: Ilmu yang Diangkat, bahagian 2
+jenis_artifak: SEGMEN_PROSA
+versi_skema: 1.5.0
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: '2026-11-28T05:57:07.188648+00:00'
+dicipta_oleh: LUARAN_MODEL_BELUM_DIPERCAYAI_IMPORT
+gambaran_masukan:
+  id_laluan: LALUAN-RINTIS-PERCUBAAN
+  id_pakej_konteks: SL-B02-PAKEJ-02
+  konteks_pakej_sha256: c016e1e5f55f262fdf4b71bfff579f18685d8dda8ec7b56e58505639abafdd40
+  versi_sumber:
+  - laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+    sha256: 694c6d70f5a7286679cdc0e4a659a0c7349dff6f897a5d63d343e9461b730275
+  - laluan_fail: 00_KAWALAN/INDEKS_PENCETUS.yaml
+    sha256: 569edfda6dfe3d231ef92b6bbbcba4a0c014ab7693f9c8f502003b5f8fa47d2b
+  - laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    sha256: e09df39e698b7fd66d241f49e6bd9041b6282582e3acca922a1cd14d260ed461
+  - laluan_fail: 00_KAWALAN/DASAR_KONTEKS.yaml
+    sha256: 801591334ba5232f91f460c490c9f1d30b7497adef4cbab3eed433d554e1065d
+  - laluan_fail: 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    sha256: ed38ebd606d570761ac1fb11f19fb00dbd3fbe0233b50a8cae615d6ba5d496e3
+  - laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    sha256: f5065bb581242d6a0df9b4ee9d210903eea931e040af3a88dcd74e52c5640aeb
+  - laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    sha256: 9312069778ef596573ace7ce37b92b006805d8bcd4f28f5a7d2dc787f43bb8e6
+  - laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+    sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  - laluan_fail: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    sha256: d6c8991e2847c4c9ade35e60ac3f6edb84ea6a3b6761db2debcee4f4fcb67426
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+  - laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+    sha256: f8e5ebea2da758c519090da41ce0f7dc6fb82e3265c638c8dfdb1536414206af
+  - laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+    sha256: 84387ed96bc1e09fe1568c6e9868af82b91f2163caf9c073b9fcafd1032c5ca7
+  - laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+    sha256: 1a8aceda189cd83516ce7abc79bddf680f6729848e1f2308f0217ec7ce7a2491
+  - laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+    sha256: a5951ba26baf9af672739bf42c3da47429dc18d246ada73cd4019e1efb59b21c
+  - laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+    sha256: 8740b4e961d2edad1dcd9c01bfa37d82309435bca71ccbcbe85305cff4a27252
+  - laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    sha256: 0bc2b5df03237a310ed5a8e7637bc0f1e0c1624210ff8ba70c403585bc35811b
+  - laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    sha256: 3144c8aac537fccc0528b24478624a491e8d000c6c8a09f4e12f74b752579598
+  - laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+    sha256: 67b53f6f4f822dac746dca8cf79097cd8121179ee41b3eb37269e0704d9b9176
+  - laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+    sha256: 50cd717596b2d7ee1d5314e790a0ab02f45b9b455bd5674b5700769407ee4bc4
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+    sha256: 260af65aae65c8df62a273a72e3a6e57f136f32b6356f5c3f8d97f9dfe6be4f3
+  - laluan_fail: KONTEKS_DALAM_PERMINTAAN
+    sha256: d5c4091a46df109244fc1b59c1ddfb9317641d0083c3434e4ab8689041b2c773
+asal_usul:
+- asal_respons_laluan_fail: 12_RINTIS/pelaksanaan/bab-02/s02/respons.txt
+  asal_respons_sha256: fb7ebeeaf86336104ecb7ed776a2de6f5cbbf9a24619b182af7603bd123cb1ce
+kandungan:
+  id_bab: BAB-02
+  urutan_bab: 2
+  id_adegan: B02-KUNJUNGAN
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  indeks_segmen: 2
+  senarai_id_detik:
+  - SUARA
+  segmen_terakhir: false
+  segmen_prosa: 'Nek Odah memasukkan pensel di celah sanggulnya. Perkara sekecil itu melegakan Rozita. Setidak-tidaknya dia
+    akan nampak kalau perempuan itu hendak menulis lagi.
+
+
+    “Bukan sakit badan,” katanya. “Makan saya habis. Tidur pun elok.”
+
+
+    “Kalau macam tu, kurang satu kerja aku.”
+
+
+    Rozita memicit bibir supaya jangan ketawa. Begini pula rupanya menyebut perkara yang telah berbulan-bulan membebani dada.
+    Ada sela untuk ketawa, ada dengung nyamuk di bawah kerusi dan ada juga keinginan yang cukup kuat untuk bercakap tentang
+    berapa mahal harga ais pagi tadi.
+
+
+    “Di gerai kami tu, kalau saya hulur tangan ke belakang, Lokman tahu apa yang saya nak. Pisau, tali, kain, semua dia tahu.
+    Tak payah pandang. Sampai rumah, saya boleh duduk sebelah dia sepanjang malam. Dia tak nampak pun.”
+
+
+    “Hang nak dia nampak apa?”
+
+
+    Kalau di gerai, sudah tentu dia ada jawapan. Berapa kati pun orang tunjuk dengan jari, dia tahu berapa ekor hendak disauk.
+    Bagaimana hendak menyukat yang ini?
+
+
+    Dia teringat suatu pagi pada awal perkahwinan mereka. Wang baki seorang pelanggan tidak cukup sepuluh sen. Lokman telah
+    menyelongkar saku, laci, kemudian kasut getahnya sendiri, membuatkan pelanggan itu tergelak sampai terlupa menuntut baki.
+    Tengah hari itu Rozita terjumpa duit tersebut di bawah tapak dacing. Lokman menggerudi lubang kecil di tepinya, mengikatnya
+    pada palang gerai dan berpesan, kalau dia perlukan suaminya di tengah sesak orang membeli, ketuklah syiling itu dua kali
+    pada besi. Bunyinya nyaring dan lucu. Sebulan juga mereka menggunakannya untuk memanggil satu sama lain tanpa apa-apa
+    hajat. Sedap rasanya apabila wajah yang dicari itu segera berpaling.
+
+
+    Syiling itu masih ada. Sekarang, kalau dia mengetuknya, Lokman akan membongkok mengambil sebungkus lagi beg plastik. Selalunya
+    memang itu yang diperlukannya. Itulah yang susah hendak diterangkan. Suaminya boleh berbuat segala yang sepatutnya dan
+    masih membuat dia rasa begitu sepi.
+
+
+    “Semalam dia belah buah limau untuk saya. Sampai dibuang bijinya. Saya pandang tangan dia dan saya cuba ingat bila kali
+    terakhir saya teringin nak pegang tangan tu.”
+
+
+    Nek Odah menunggu.
+
+
+    “Saya tak ingat,” kata Rozita. “Yang saya takut, saya pun dah tak teringin nak ingat.”
+
+
+    Dari dapur, air berhenti mengalir. Rozita mendengar tutup periuk diletakkan perlahan-lahan di atas simen. Berapa banyak
+    yang sempat didengar budak itu? Alangkah senangnya kalau Nek Odah sekadar mengangguk, membungkus sesuatu dengan kertas
+    dan menyuruhnya pulang. Selama ini dia sangka itulah tujuan dia datang. Sebaliknya dia duduk di sini untuk memberitahu
+    seorang lain bahawa suaminya membuangkan biji limau untuknya. Terasa hendak menangis pula mengenangkan biji limau itu.
+
+
+    “Hang mahu dia berubah,” kata Nek Odah, “atau hang mahu rasa yang dulu tu balik?”
+
+
+    “Saya nak tahu sama ada saya masih boleh rasa begitu. Walaupun dia tak berubah.”
+
+
+    Kali ini dia dapat mendengar suaranya sendiri sampai ke hujung ayat. Nek Odah mengambil pensel dari sanggul. Apabila Rozita
+    memandang tangannya, dia meletakkan pensel itu di atas meja, di sebelah Rozita.
+
+
+    “Buku ni pun hang jaga sat,” katanya. “Aku nak pi tengok apa yang jadi pada ikan hang. Dari tadi dok senyap sangat di
+    dapur tu.”
+
+
+    Belum sempat dia bangun, kepala Nazri telah terjulur dari balik pintu. Sebelah tangannya menyembunyikan sesuatu di belakang
+    badan.'
+  kapsul_sambungan:
+    id_detik_terakhir: SUARA
+    permulaan_segmen_seterusnya: Nazri muncul di pintu dapur sambil menyembunyikan sesuatu. Buku dan pensel dalam jangkauan
+      Rozita.
+    kedudukan_dan_objek_aktif:
+    - Rozita di kerusi
+    - Nek Odah masih di sisi
+    - Nazri di ambang
+    - mangkuk di dapur
+    kesan_emosi_yang_berlarutan:
+    - Rozita merindui rasa ingin memandang dan dipandang
+    tindakan_belum_selesai:
+    - Ketahui apa yang dilakukan Nazri di dapur.
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+cadangan_penyuntingan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null

@@ -1,0 +1,132 @@
+id_keadaan: KEADAAN-EKONOMI
+versi_skema: 1.2.0
+sebagai_bagi: '1996-02-28'
+mata_wang: MYR (RM) — harga epok dalam 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+nota_pengisian: "SEPARA. Hanya rumah yang Bab I-II sentuh disemai. Rumah lain ditambah
+  apabila bab memerlukannya. Angka tepat hanya jika plot memerlukan; selain itu julat
+  yang konsisten. Sumber gaji: PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml (gaji_asas_1996).
+  Konteks: 1996 = zaman gemilang, ringgit ~RM2.50/USD, Krisis Kewangan Asia (Jul 1997)
+  belum berlaku."
+pasaran:
+  rujukan_penuh: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+  nota: "Jadual harga epok TIDAK diduplikasi di sini. Rujuk kanun itu."
+  tekanan_harga_1996: rendah (inflasi ~3.5%; RON97 kekal RM1.10/L sejak 1990)
+genap_tempoh_urus_niaga: []
+senarai_watak:
+  RUMAH-NEK-ODAH:
+    penghuni:
+    - WATAK-002 (Saodah / Nek Odah)
+    - WATAK-001 (Nazri — menumpang, lepasan SPM menunggu keputusan)
+    pekerjaan_atau_perniagaan:
+      WATAK-002: bidan kampung Felda Jitra — dihormati, bayaran ikut kes
+    tunai_julat: KETAT
+    berulang_pendapatan:
+    - 'WATAK-002: RM400-500 sebulan — dibayar ikhlas oleh pesakit, tidak menentu (arahan pengarang 29 Nov 2026)'
+    berulang_kos:
+    - 'Makan dua orang; bil elektrik/air rumah kayu Felda; basikal'
+    - 'Nazri: tiada yuran sekolah semasa menunggu keputusan; yuran Tingkatan 6 mulai Mei 1996 —
+      ditanggung Halimah atau Nek Odah'
+    hutang: []
+    aset:
+    - 'Rumah kayu Felda (milik sendiri)'
+    - 'Peralatan urut/bersalin (kain, minyak)'
+    perumahan_keselamatan: 'Kukuh — rumah sendiri, tiada sewa'
+    pekerjaan_atau_perniagaan_ringkas: 'Bidan kampung — pendapatan tidak tetap, bermusim ikut kes'
+    bergantung:
+    - WATAK-001
+    obligasi: []
+    masa_peruntukan:
+      urut: 'Okt 1995 — bermula; beberapa jam sehari, ikut panggilan'
+    akses_dan_keistimewaan:
+    - 'Dihormati kampung — akses sosial tinggi, akses wang rendah'
+    sosial_modal: 4
+    ekonomi_kebergantungan_pada_yang_lain:
+    - 'Nazri bergantung pada Saodah untuk tempat tinggal'
+    seterusnya_genap_tempoh_peristiwa: []
+    ekonomi_tekanan: 2
+  RUMAH-HALIMAH:
+    penghuni:
+    - WATAK-005 (Halimah)
+    pekerjaan_atau_perniagaan:
+      WATAK-005: ibu rumah; berasingan dari suami Megat
+    tunai_julat: KETAT
+    berulang_pendapatan:
+    - 'Nafkah/belanja tetap RM400 sebulan — Megat RM200 + Najmi RM100 + Najmuddin RM100 (arahan pengarang 29 Nov 2026)'
+    berulang_kos:
+    - 'Rumah kayu Felda 4 bilik (ada telefon — kos bulanan)'
+    hutang: []
+    aset:
+    - 'Rumah kayu Felda (4 bilik)'
+    perumahan_keselamatan: 'Kukuh — rumah sendiri, nafkah tetap RM400 sebulan'
+    pekerjaan_atau_perniagaan_ringkas: 'Ibu rumah; nafkah tetap RM400 sebulan (Megat + dua anak)'
+    bergantung: []
+    obligasi:
+    - 'Nazri (anak) — sokongan tidak formal'
+    masa_peruntukan: {}
+    akses_dan_keistimewaan:
+    - 'Ada telefon rumah — jarang di kampung; akses komunikasi lebih baik'
+    sosial_modal: 3
+    ekonomi_kebergantungan_pada_yang_lain:
+    - 'Bergantung nafkah tetap — Megat RM200 + Najmi RM100 + Najmuddin RM100'
+    seterusnya_genap_tempoh_peristiwa: []
+    ekonomi_tekanan: 2
+  RUMAH-NAIMAH:
+    penghuni:
+    - WATAK-006 (Naimah)
+    - 'Salim (suami — kaki judi)'
+    pekerjaan_atau_perniagaan:
+      WATAK-006: mengambil upah menjahit — sekitar RM500 sebulan (arahan pengarang 29 Nov 2026)
+      Salim: 'kaki judi — pendapatan tidak menentu, berisiko'
+    tunai_julat: SEDERHANA
+    berulang_pendapatan:
+    - 'WATAK-006: upah menjahit — sekitar RM500 sebulan (tetap); Salim: tidak menentu — judi'
+    berulang_kos:
+    - 'Rumah tangga; anak (Salina, 14 — anak tiri)'
+    hutang:
+    - 'Kemungkinan hutang judi Salim — belum diputuskan'
+    aset: []
+    perumahan_keselamatan: 'Rapuh — pendapatan jahit Naimah boleh habis oleh judi Salim'
+    pekerjaan_atau_perniagaan_ringkas: 'Penjahit upah (RM500 sebulan); risiko judi Salim kekal'
+    bergantung:
+    - 'Salina (anak tiri, 14)'
+    obligasi: []
+    masa_peruntukan: {}
+    akses_dan_keistimewaan: []
+    sosial_modal: 2
+    ekonomi_kebergantungan_pada_yang_lain:
+    - 'Naimah ada pendapatan sendiri (jahit); Salim kekal risiko'
+    seterusnya_genap_tempoh_peristiwa: []
+    ekonomi_tekanan: 3
+  RUMAH-ROZITA:
+    penghuni:
+    - WATAK-003 (Rozita)
+    - WATAK-026 (Lokman / Pak Man — suami, penjual ikan)
+    pekerjaan_atau_perniagaan:
+      WATAK-003: penjual ikan bersama suami
+      WATAK-026: penjual ikan
+    tunai_julat: SEDERHANA
+    berulang_pendapatan:
+    - 'Jualan ikan berpasangan — sekitar RM500-600 sebulan, mungkin sedikit lebih (arahan pengarang 29 Nov 2026)'
+    berulang_kos:
+    - 'Rumah tangga kampung; peralatan jualan ikan'
+    hutang: []
+    aset: []
+    perumahan_keselamatan: 'Sederhana — pendapatan harian pasangan, tiada gaji tetap'
+    pekerjaan_atau_perniagaan_ringkas: 'Penjual ikan berpasangan — pendapatan harian, sedikit lebih daripada upah jahit'
+    bergantung: []
+    obligasi: []
+    masa_peruntukan: {}
+    akses_dan_keistimewaan: []
+    sosial_modal: 2
+    ekonomi_kebergantungan_pada_yang_lain: []
+    seterusnya_genap_tempoh_peristiwa: []
+    ekonomi_tekanan: 3
+skema_watak:
+  cecair_aset: 0
+  boleh_diakses_kredit: 0
+  pendapatan_jadual: []
+  dimuktamadkan_obligasi: []
+  segera_kos: 0
+  tersedia_dana: 0
+  kerja_jam: []
+  ekonomi_tekanan: 0

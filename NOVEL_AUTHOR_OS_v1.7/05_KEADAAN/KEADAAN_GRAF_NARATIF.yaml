@@ -1,0 +1,42 @@
+id_keadaan: KEADAAN-NARATIF-GRAF
+versi_skema: 1.3.0
+sebagai_bagi: null
+jilid: {}
+bab: {}
+adegan: {}
+sisi: []
+skema_bab:
+  id_bab: null
+  urutan: null
+  id_kontrak_artifak: null
+  senarai_id_adegan: []
+  entri_keadaan_cincangan: null
+  keluar_keadaan_cincangan: null
+  status: null
+skema_adegan:
+  id_adegan: null
+  id_bab: null
+  urutan: null
+  id_kontrak_artifak: null
+  id_prosa_artifak: null
+  mula_pada: null
+  tamat_pada: null
+  sudut_pandangan: null
+  id_lokasi: null
+  pendahulu: []
+  pengganti: []
+  status: null
+tepi_senarai_jenis:
+- sebab
+- masa
+- pengetahuan
+- persediaan_pelunasan
+- watak_perkembangan
+- hubungan
+- sumber
+- penyuntingan_kebergantungan
+syarat_tetap:
+- "kunci bab dan urutan adegan adalah unik"
+- "\"Aplikasi sebab dan temporal\""
+- "kontrak tempat kejadian yang diluluskan rujukan prosa"
+- "kitaran memerlukan sebab berulang yang jelas"

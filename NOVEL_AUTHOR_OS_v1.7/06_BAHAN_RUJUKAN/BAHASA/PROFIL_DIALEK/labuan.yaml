@@ -1,0 +1,50 @@
+id_profil: DIALEK-LABUAN
+versi: 1.3.0
+bidang_kuasa: Wilayah Persekutuan Labuan
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Sabah Melayu"
+- "Jenis hubungan Brunei"
+kelompok_daerah:
+- "bandar Labuan"
+- "Rangkaian keluarga berkaitan Brunei"
+- "Rangkaian kerja dan sekolah berkaitan Sabah"
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - saya
+  - kau
+  - dorang
+  - "Kita (bersensitif repertoir)"
+  kosa_kata:
+  - inda/nda
+  - sudah
+  partikel:
+  - "bah selektif"
+  irama:
+  - "speaker-khusus Sabah/Brunei kenalan corak"
+  - "Pemilihan kawalan repertoir rumah"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya lebih awal? Mereka sudah sampai tadi.
+  ringan: Kenapa kau inda bagitahu awal? Dorang sudah sampai tadi.
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Pilih “inda” atau “nda” berdasarkan sejarah pertuturan watak."
+- "Bezakan penggunaan Labuan daripada penggunaan Kota Kinabalu atau Bandar Seri Begawan."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

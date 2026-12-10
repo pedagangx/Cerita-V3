@@ -1,0 +1,33 @@
+id_dasar: BELUM-DIPUTUSKAN-MEDAN-DASAR-1
+versi: 1.3.0
+dibenarkan_keadaan:
+- DISELESAIKAN
+- WAJIB_BELUM_DIPUTUSKAN
+- TIDAK_DIKETAHUI_MASA_PELAKSANAAN
+- TIDAK_BERKENAAN
+- DISEKAT_OLEH_KEBERGANTUNGAN
+penyelesaian_kaedah:
+- PENGARANG_KEPUTUSAN
+- DIPEROLEH_DARI_DILULUSKAN
+- MASA_PELAKSANAAN_LALUAN
+- TEMPLAT_CIPTAAN
+dilarang_pemegang_tempat: WARISAN_KOSONG_PEMEGANG_TEMPAT
+peraturan:
+- "Jangan cipta kanon untuk mengisi medan yang tidak dapat diselesaikan"
+- "setiap WAJIB_BELUM_DIPUTUSKAN medan mempunyai sasaran, soalan, pilihan atau format yang dijangka, kuasa dan kesan sekatan"
+- "kecerdasan buatan mungkin mengesyorkan lalai tetapi tidak dapat mengesahkannya tanpa kebenaran"
+- "Masa pelaksanaan tidak diketahui berbeza daripada keputusan penulis yang hilang."
+- "Laluan generasi mungkin melintasi medan yang tidak dapat diselesaikan."
+skema_penyelesaian_rekod:
+  id_keputusan: null
+  laluan_sasaran: null
+  medan: null
+  keadaan: WAJIB_BELUM_DIPUTUSKAN
+  soalan: null
+  wajib_mengapa: null
+  disarankan_lalai: null
+  pilihan: []
+  kuasa_rujukan: PENGGUNA
+  menyekat: []
+  diselesaikan_nilai: null
+  diselesaikan_pada: null

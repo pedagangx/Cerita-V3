@@ -1,0 +1,103 @@
+dikunci_laluan_fail: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/KONTRAK-BAB09-SUBUH-BERJEMAAH-001__v002.yaml
+diluluskan_pada: '2026-12-06T01:07:32.090075+00:00'
+id_dokumen: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+id_kunci: KUNCI-KONTRAK-BAB09-SUBUH-BERJEMAAH-001-V2
+kelulusan_bertandatangan:
+  id_kunci: PENGARANG-435fae9e8eb94647be8e093b1f0d7bf5
+  muatan:
+    dikeluarkan_pada: '2026-12-06T01:05:46.499256+00:00'
+    id_kelulusan: 5e0cf8fc0252480e9bde6411d6595d0b
+    id_projek: NOVEL-SEGITIGA-LARANGAN-001
+    luput_pada: '2026-12-06T02:05:46.499256+00:00'
+    penyemak: N N
+    skop_sha256: 059f1fe79d5eef97c03972cca39f3133f5e5b19010e1c038e761a4092831f3dc
+    tindakan: KUNCI_ARTIFAK
+    versi: 1
+  tandatangan: 424ad8ef3fa6e03c3359505c512c5e9db63ed58bd9709d7a675d264f65fa7e4778b782f83c3bb7596570737da2aaa6e21c18692a5c33d9341d234cf801aa480a
+metadata_penguncian:
+  diluluskan_oleh: N N
+  kuasa_rujukan: KANON
+  laporan_pengesah:
+    id_laporan: SEMAK-2c5dcb13bb4730d8
+    id_proses: SEMAKAN_STRUKTUR_V16
+    laporan_laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/laporan_semak_kontrak_subuh_v4.yaml
+    laporan_sha256: 5813693e7cc9b6684909ddcebb8801620f300b947362e0363f42281a29e4578f
+    status: LULUS
+    subjek_sha256: 2c5dcb13bb4730d8aa364c6b433fb324150e2e6b9ec0415818331cdaad2209a5
+  rekod_kelulusan:
+    id_kelulusan: 5e0cf8fc0252480e9bde6411d6595d0b
+    penyemak: N N
+    skop_sha256: 059f1fe79d5eef97c03972cca39f3133f5e5b19010e1c038e761a4092831f3dc
+  rekod_penguncian: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/KONTRAK-BAB09-SUBUH-BERJEMAAH-001__v002.lock.yaml
+  status: DILULUSKAN_DAN_DIKUNCI
+  tarikh_kelulusan: '2026-12-06T01:07:32.090075+00:00'
+rekod_kelulusan:
+  id_kelulusan: 5e0cf8fc0252480e9bde6411d6595d0b
+  penyemak: N N
+  skop_sha256: 059f1fe79d5eef97c03972cca39f3133f5e5b19010e1c038e761a4092831f3dc
+sha256_bagi_sebelum_penguncian_muatan: 7f7184ddfa6c4c1d436c1bec189f98375235bffde77f5da9f4bdf066a66f6bc7
+skop:
+  id_dokumen: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  laporan:
+    id_laporan: SEMAK-2c5dcb13bb4730d8
+    id_proses: SEMAKAN_STRUKTUR_V16
+    laporan_laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/laporan_semak_kontrak_subuh_v4.yaml
+    laporan_sha256: 5813693e7cc9b6684909ddcebb8801620f300b947362e0363f42281a29e4578f
+    status: LULUS
+    subjek_sha256: 2c5dcb13bb4730d8aa364c6b433fb324150e2e6b9ec0415818331cdaad2209a5
+  penyemak: N N
+  sasaran: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/KONTRAK-BAB09-SUBUH-BERJEMAAH-001__v002.yaml
+  sumber: 07_ARTIFAK/10_DALAM_SEMAKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+  sumber_sha256: 2c5dcb13bb4730d8aa364c6b433fb324150e2e6b9ec0415818331cdaad2209a5
+  versi: 2
+sumber_asal_teks: "asal_usul: 'Daripada plot Bab 09 D5 (Cerita/review/Bab_09_Plot.md, Pembetulan-100: subuh berjemaah selepas\
+  \ malam pertama)\n  dan kanun intim Bab 08 (KEPUTUSAN-099, 081-088) oleh ejen; keadaan entri disokong peristiwa BACKFILL-BAB01-08.\
+  \ | v002: sudut_pandangan_watak\n  dibersihkan kepada ID bersih WATAK-001 (keperluan mesin LALUAN-ADEGAN-PROSA; anotasi\
+  \ akses kamera kekal dalam deria_rancangan).'\nbelum_diputuskan_keputusan: null\ncadangan_perubahan: null\ndiluluskan_oleh:\
+  \ N N\ngambaran_masukan:\n  id_watak:\n  - WATAK-001\n  - WATAK-035\n  versi_sumber:\n  - laluan_fail: 01_PROJEK/KEPUTUSAN_PENGARANG.yaml\n\
+  \    sha256: c84ff4af80ef16cb2579f7e695e140c144a6bb53f801383e0f30f495695dc77a\n  - laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_AMINAH.yaml\n\
+  \    sha256: b5aba81ffa9af244f5de6da7f3840e539bb8a84007c03f949f622d2b7c1cd546\n  - laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml\n\
+  \    sha256: 5391d0de3e51b74536497738c59b772c3fbf5c98cc5ab555905c91d96c49a07a\nid_dokumen: KONTRAK-BAB09-SUBUH-BERJEMAAH-001\n\
+  jenis_artifak: KONTRAK_ADEGAN\nkandungan:\n  cadangan_perubahan: []\n  deria_rancangan:\n  - 'Deria dalaman Nazri: nafas\
+  \ Aminah di belakang lebih jelas dari bacaan sendiri; kesejukan subuh pada kulit yang baru mandi\n    malam tadi'\n  - Bau\
+  \ attar Aminah dari jarak sejengkal — bau yang sama dari bilik PI semalam\n  - 'Cahaya: lampu kecil ruang solat + fajar\
+  \ kelabu tingkap; sejadah rumah dia (telekung signature BUKAN bab ini — Bab 10)'\n  - 'Bunyi luar: azan sayup, ayam jantan,\
+  \ kereta pertama — dunia mula bangun'\n  - 'Salam tangan: kehangatan tapak tangan + denyut halus — deria paling kuat adegan\
+  \ ini'\n  detik_peta:\n  - detik: 'Takbir: Nazri imam, Aminah berdiri sejengkal di belakang — hierarki guru-murid terbalik\
+  \ seketika dalam gelap'\n    id_detik: DET-SUBUH-01\n    perubahan: hierarki guru-murid terbalik seketika; tiada kata\n\
+  \  - detik: 'Bacaan surah pendek: tenang penuh; Aminah dengar setiap huruf dari belakang; nafas dia perlahan ikut bacaan'\n\
+  \    id_detik: DET-SUBUH-02\n    perubahan: nafas Aminah jadi perlahan ikut bacaan — tubuh mendahului (ILMU-018)\n  - detik:\
+  \ 'Salam akhir: senyap penuh; fajar kelabu; dunia luar mula bangun (ayam, kereta pertama)'\n    id_detik: DET-SUBUH-03\n\
+  \    perubahan: senyap penuh selepas salam; dunia luar mula bangun\n  - detik: 'Aminah salam tangan Nazri: tahan satu detik\
+  \ terlalu lama; tiada kata — permohonan maaf yang tak boleh jadi kata'\n    id_detik: DET-SUBUH-04\n    perubahan: salam\
+  \ tangan terlalu lama — jabatan intim kecil dalam ritual suci\n  - detik: Nasi sejuk dipanaskan + telur dadar; dia suap\
+  \ satu suapan ke mulut Nazri sebelum pinggan habis — kehangatan dapur\n      yang mencuri masa lima minit sebelum kereta\n\
+  \    id_detik: DET-SUBUH-05\n    perubahan: kehangatan curi masa pagi Selasa (hari sekolah, bukan santai); keluar berdua\
+  \ ke kereta — benih D6\n  giliran: Azan subuh → bangun → wuduk → takbir Nazri dalam gelap fajar → bacaan surah pendek →\
+  \ salam → senyap → Aminah salam\n    tangan (satu detik terlalu lama) → sarapan ringkas → keluar sama-sama ke sekolah.\n\
+  \  id_adegan: BAB09-SUBUH-BERJEMAAH\n  id_bab: BAB-09\n  id_lokasi: LOK-024\n  keadaan_entri: Bangun dari tidur ~3 pagi\
+  \ (rehat sebelah menyebelah selepas P6 sofa doggy); rumah kosong berdua — suami Aminah\n    penceramah politik keluar kawasan;\
+  \ pakaian malam diganti pakaian subuh; wuduk bilik air; azan Subuh dari surau berdekatan\n    menembus tingkap; keletihan\
+  \ dua-dua; kasut Power Nazri di rak pintu.\n  keadaan_keluar: Berdua ke sekolah sama-sama (kereta Aminah); dalam kereta\
+  \ pagi Selasa Aminah sadar dia ketagihan seks dengan\n    Nazri dan mahu hari-hari — benih D6 tarik brek (bukan taubat —\
+  \ Bab 11).\n  makna_tersirat_rancangan:\n  - 'Ustazah di belakang murid: bacaan yang dulu diajar kini dipinjam semula oleh\
+  \ murid — lingkaran ilmu tertutup antara dua\n    orang'\n  - 'Salam tangan terlalu lama: bukan adab — permohonan yang tak\
+  \ boleh jadi kata'\n  - 'Rumah kosong berdua: kekosongan rumah orang ketiga jadi kebenaran yang tak diminta'\n  - 'Fajar:\
+  \ malam dosa bertukar pagi ibadah — tiada taubat lagi (Bab 11), ritual berjalan macam biasa'\n  mula_pada: '1996-05-28T05:48:00+08:00'\n\
+  \  objektif: Nazri imam solat Subuh berjemaah berdua — ustazah di belakang muridnya selepas satu malam dosa; bacaan Nazri\
+  \ tenang\n    penuh, Aminah mendengar setiap huruf; selepas salam, Aminah salam tangan Nazri — jabatan kecil yang memohon\
+  \ maaf tanpa\n    kata.\n  pembangkang: Beban rahsia (suami, sekolah, janji dua hala 085); keletihan tidur ~3 pagi; risiko\
+  \ nama jadi bahan cakap kalau\n    ketahuan dia bermalam di rumah orang ketiga.\n  sudut_pandangan_watak: WATAK-001\n  urutan_adegan:\
+  \ 1\nkitar_hayat_sejarah:\n- pada: '2026-12-06T00:53:03.797783+00:00'\n  pelaku: Letta\n  sebab: Kontrak adegan pertama\
+  \ Bab 09 untuk ujian enjin — subuh berjemaah\n  status_dari: DRAF\n  status_ke: DALAM_SEMAKAN\n  sumber_rujukan_sha256:\
+  \ 7ba3c0f77620e9e101ac7f198e79fbe86a176dd6acd80c0ea388261d5ac1a500\n  tindakan: SERAHKAN\n- pada: '2026-12-06T01:04:57.595457+00:00'\n\
+  \  pelaku: Letta\n  sebab: 'v002: POV dibersihkan kepada ID WATAK-001 — pembetulan teknikal rantaian mesin'\n  status_dari:\
+  \ DRAF\n  status_ke: DALAM_SEMAKAN\n  sumber_rujukan_sha256: 157432117c8c7defe110af6b2d089893747c26d1cf3ea07e29ef720b2756a0cd\n\
+  \  tindakan: SERAHKAN\nkuasa_rujukan: KANON\nlaporan_pengesah:\n  id_laporan: SEMAK-3f0b58534bcffbb4\n  id_proses: SEMAKAN_STRUKTUR_V16\n\
+  \  laporan_laluan_fail: 09_REKOD/LAPORAN_PELAKSANAAN/laporan_semak_kontrak_subuh_v3.yaml\n  laporan_sha256: 66ebcda71986bc1d2fee7bf97a5e66025c82fb5af71bd3572cfa37347d19c9f4\n\
+  \  status: LULUS\n  subjek_sha256: 3f0b58534bcffbb4eeee6cfa6ea96e88503190dd0eec2cd0533f81a5db6223c9\nmasa_dicipta: '2026-12-06T09:04:42+08:00'\n\
+  rekod_kelulusan:\n  id_kelulusan: bed9ecf8c26c4d8da360909824040644\n  penyemak: N N\n  skop_sha256: 808db010b0b1af584a7da5f5b9a79042e477e59e7dd779b40be1adb5e3351978\n\
+  rekod_penguncian: 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/KONTRAK-BAB09-SUBUH-BERJEMAAH-001__v001.lock.yaml\nsha256: 7318821f548ade5002bd27f37a9e0cb0a54fd0e294fe1ac9a3886e6518c46d12\n\
+  status: DALAM_SEMAKAN\ntajuk: Kontrak Adegan Bab 09 — Subuh Berjemaah (Nazri imam, Aminah makmum)\ntarikh_kelulusan: '2026-12-06T01:02:31.627590+00:00'\n\
+  versi: 2\n"
+versi: 2

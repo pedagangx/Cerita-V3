@@ -1,0 +1,11 @@
+id_rekod: REKOD-KONFLIK
+tambah_sahaja: true
+entri: []
+skema_entri:
+  id_konflik: null
+  pada: null
+  senarai_sumber: []
+  keterangan: null
+  status: BUKA
+  penyelesaian: null
+  id_keputusan: null

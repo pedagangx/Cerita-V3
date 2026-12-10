@@ -1,0 +1,169 @@
+id_keadaan: KEADAAN-AKSARA
+sebagai_bagi: null
+senarai_watak:
+  WATAK-001:
+    aktif_tarikh_akhir: []
+    hasrat:
+      Aminah: nota dua belum tertunai penuh
+      Farah: hadiah belum ditebus
+      Rohani: jaga air muka cikgu
+      Rozita: rutin Isnin-Sabtu
+    keletihan: 0
+    kepercayaan: {}
+    kesihatan: {}
+    lokasi: LOK-001
+    niat: sedia bertanding catur daerah 12 Jun; tunaikan nota tadabbur bila waktunya
+    obligasi:
+    - wakil sekolah catur
+    - pembantu bidan Nek Odah
+    perasaan:
+      Nazri: tenang, mula faham harga
+      umum: yakin
+    rahsia_digenggam:
+    - semua hubungan intim — rahsia dari dunia
+    - Nek tahu segalanya
+    sumber_daya:
+      baju_sekolah_t6: baju putih + seluar hijau zaitun — Mak beli, Ita gosok, Nek berkat (5 Mei 1996)
+      kasut_power: kasut Power putih ~RM50 — hadiah Farah (18 Mei 1996)
+      pakaian_asal: apa yang ada dalam prosa sejak Bab 01
+    tekanan: 2
+    terakhir_peristiwa: BACKFILL-BAB01-08
+  WATAK-002:
+    aktif_tarikh_akhir: []
+    hasrat:
+      Nazri: keinginan rutin (070)
+    keletihan: 0
+    kepercayaan: {}
+    kesihatan: {}
+    lokasi: LOK-001
+    niat: menunggu cucu pulang setiap malam; merawat pesakit
+    obligasi:
+    - bidan kampung
+    - pemegang ilmu keluarga
+    perasaan:
+      Nek Odah: tenang, senyum dalam hati
+    rahsia_digenggam:
+    - dia tahu segalanya dan membiarkan
+    sumber_daya:
+      ilmu: turun-temurun lengkap
+      rumah: LOK-001 rumah sendiri
+    tekanan: 0
+    terakhir_peristiwa: BACKFILL-BAB01-08
+  WATAK-003:
+    aktif_tarikh_akhir: []
+    hasrat:
+      Nazri: rindu berulang
+    keletihan: 0
+    kepercayaan: {}
+    kesihatan: {}
+    lokasi: LOK-002
+    niat: Sabtu malam nanti, Ita nak lagi
+    obligasi:
+    - anak-anak ke nenek Jumaat-Ahad
+    - Lokman jeti malam
+    perasaan:
+      Rozita: muda semula
+      cemburu: Habibah di rumah Nek
+    rahsia_digenggam:
+    - hubungan dengan Ayie dari Lokman
+    sumber_daya:
+      pintu_dapur: tidak dikunci untuk Ayie
+    tekanan: 0
+    terakhir_peristiwa: BACKFILL-BAB01-08
+  WATAK-004:
+    aktif_tarikh_akhir: []
+    hasrat:
+      Nazri: rindu berakar
+    keletihan: 0
+    kepercayaan: {}
+    kesihatan: {}
+    lokasi: LOK-001
+    niat: rawatan berlanjutan; pulang ke suami Jalil
+    obligasi:
+    - rawatan Nek Odah
+    - suami Jalil (Bandar)
+    perasaan:
+      Habibah: kelegaan bercampur rindu
+    rahsia_digenggam:
+    - malam pertama dengan Nazri
+    sumber_daya: {}
+    tekanan: 3
+    terakhir_peristiwa: BACKFILL-BAB01-08
+  WATAK-035:
+    aktif_tarikh_akhir: []
+    hasrat:
+      Nazri: ketagihan yang menakutkan diri sendiri
+      suami: rasa bersalah
+    keletihan: 2
+    kepercayaan: {}
+    kesihatan: {}
+    lokasi: LOK-021
+    niat: elak Nazri minggu ini — tapi kerongsang tetap tersamat
+    obligasi:
+    - guru PI sekolah
+    - isteri ustaz
+    perasaan:
+      Aminah: berat, berhati-hati
+      dalaman: takut hanyut
+    rahsia_digenggam:
+    - malam pertama bilik PI
+    sumber_daya:
+      buku_tadabbur: diambil balik
+      kerongsang: hadiah Nazri kotak "I Love You" — dijaga
+    tekanan: 6
+    terakhir_peristiwa: BACKFILL-BAB01-08
+  WATAK-036:
+    aktif_tarikh_akhir: []
+    hasrat:
+      Nazri: rindu yang tak tahu macam mana nak mahu lagi
+    keletihan: 0
+    kepercayaan: {}
+    kesihatan: {}
+    lokasi: LOK-025
+    niat: study sama-sama lagi; tengok tape sekali lagi
+    obligasi:
+    - pelajar T6 kohort 6A
+    perasaan:
+      Farah: senyum senyuman baru — rumah dia dah dilawati
+    rahsia_digenggam:
+    - salah tape — video lucah (siapa punya? tidak ditanya)
+    - panggung 18 Mei
+    sumber_daya:
+      kasut_power_dibeli: RM50 untuk Nazri
+    tekanan: 1
+    terakhir_peristiwa: BACKFILL-BAB01-08
+  WATAK-037:
+    aktif_tarikh_akhir: []
+    hasrat:
+      Nazri: kalah makin terikat
+    keletihan: 0
+    kepercayaan: {}
+    kesihatan: {}
+    lokasi: LOK-021
+    niat: rematch minggu depan; pengiring ke daerah 12 Jun
+    obligasi:
+    - guru catur
+    - pengiring wakil sekolah
+    perasaan:
+      Rohani: bangga pada bakat, resah pada diri
+    rahsia_digenggam:
+    - ciuman sudut bibir — upah eskalasi
+    sumber_daya:
+      cermin_mata: signature kekal semasa intim
+    tekanan: 1
+    terakhir_peristiwa: BACKFILL-BAB01-08
+skema_keadaan_watak:
+  aktif_tarikh_akhir: []
+  hasrat: {}
+  keletihan: 0
+  kepercayaan: {}
+  kesihatan: {}
+  lokasi: null
+  niat: null
+  obligasi: []
+  perasaan: {}
+  rahsia_digenggam: []
+  sumber_daya: {}
+  tekanan: 0
+  terakhir_peristiwa: null
+versi_skema: 1.2.0

@@ -1,0 +1,91 @@
+id_dokumen: LOK-004
+id_lokasi: LOK-004
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#pasarfelda'
+  nama_lain:
+  - '#pasar'
+  - '#gerai_ikan'
+  - '#pasar_pagi'
+  nama_lokasi: Pasar pagi Felda Jitra
+  jenis: Awam
+  penerangan_fizikal:
+  - Pasar pagi di kawasan Felda, gerai kayu/simen, kanopi terpal
+  - 'Gerai ikan: Rozita & Lokman, tong ikan, timbang, pisau, ais'
+  - Gerai sayur, gerai kain, gerai kuih
+  - 'Tempat duduk: bangku kayu, meja lipat'
+  - Lorong sempit antara gerai
+  pemilik:
+  - '- Status: Sewa gerai'
+  akses:
+  - 'Akses penuh: Awam'
+  - 'Waktu: 5 pagi – 10 pagi (paling sibuk 6-8 pagi)'
+  pintu_keluar:
+  - 1. Pintu hadapan — dari jalan utama, masuk ke lorong gerai
+  - 2. Pintu belakang — ke kawasan parkir, lori ikan
+  - 3. Lorong sisi — antara gerai, sempit
+  ruang_bersebelahan: []
+  ciri_sensori:
+    visual:
+    - Kanopi terpal biru, cahaya matahari tembus di tepi
+    - 'Ikan di atas ais: kilat, basah, sisik terbang'
+    - 'Warna: merah ikan, putih ais, hijau sayur, pelangi kain'
+    - Habuk, basah, lantai simen berlumut
+    auditori:
+    - Bunyi pisau membelah ikan — berulang, irama
+    - Bunyi ais di tong — berderak, mencair
+    - 'Suara tawar: "Ikan kembung tiga ringgit! Tiga ringgit!"'
+    - Bunyi motorsikal, lori, orang lalu
+    - Radio Kedah FM dari gerai sebelah
+    olfaktori:
+    - 'Bau tetap: Ikan basah, ais, sayur segar'
+    - 'Bau kontekstual: Bau kuih pagi, kopi O, rokok'
+    - 'Bau selepas hujan: Tanah basah, ikan lebih hanyir'
+    sentuhan:
+    - 'Lantai simen: basah, licin, berlumut'
+    - 'Permukaan gerai: papan basah, sisik ikan'
+    - 'Suhu: Panas lembap (pagi tropika)'
+    gasting:
+    - 'Kuih pagi: Kuih muih gerai kuih - kuih talam, kuih lapis, kuih seri muka - rasa sarapan kampung'
+    - 'Kopi O: Kopi kampung di gerai kopi - manis pekat, rasa pagi pasar'
+    - 'Ikan: Ikan kembung, ikan pari, ikan tenggiri - rasa laut, rasa segar'
+    - 'Buah: Buah tempatan di gerai buah - rambutan, langsat, durian (musim) - rasa kampung'
+    - 'Suasana hati dominan: Sibuk, riuh, mesra'
+    - 'Waktu terbaik: 6-8 pagi (paling sibuk, paling mesra)'
+    - 'Perubahan: Awal pagi = lori ikan, sepi; 6-8 = sibuk, mesra; 9-10 = reda, baki'
+    - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
+    - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
+    - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'
+    - 'Fungsi jalan cerita: Tempat watak wanita bertemu — Halimah, Rozita, Habibah bersembang, berbisik'
+    - 'Fungsi tema: Pasar sebagai ruang awam di mana rahsia tersembunyi di sebalik senyum'
+    - 'Fungsi watak: Rozita di pasar = isteri penjual ikan yang cerah; Halimah = ibu yang bangga; Habibah
+      = janda warak yang mencari ubat'
+    - 'Tahap risiko: RENDAH untuk intim (awam), TINGGI untuk penemuan (jiran nampak, dengar)'
+    - 'Privasi: 1/10 — AWAM'
+    - 'Rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat
+      dengar berita, tempat bisik rahsia'
+    - 'Halimah: Pasar = tempat beli ikan, tempat jumpa kawan - ibu yang bangga; tetapi juga tempat berbisik
+      tentang Nazri'
+    - 'Habibah: Pasar = tempat cari ubat, tempat jumpa Rozita - janda warak; tetapi juga tempat dengar
+      berita kampung'
+    - 'Fasa 1 (Prolog I-III): Pasar aktif - watak wanita bertemu, bersembang, berbisik; ruang awam di
+      mana rahsia tersembunyi'
+    - 'Fasa 2 (Prolog IV-V): Pasar = tempat berita - Nazri pergi London, jiran mula bisik; Halimah bangga
+      tetapi rindu'
+    - 'Fasa 3 (Selingan 01-15): Pasar berjalan - Rozita terus jual ikan, Habibah terus cari ubat; Halimah
+      beli ikan seorang'
+    - 'Fasa 4 (Bab 01+): Pasar = tempat kepulangan - Nazri kembali, jiran mula gosip; pasar sebagai ruang
+      saksi kampung'
+    - 'Lakukan: Gunakan pasar sebagai ruang awam di mana rahsia tersembunyi di sebalik senyum - bukan
+      tempat intim'
+    - 'jangan: Jangan lupa risiko penemuan - jiran nampak, jiran dengar, gosip bermula'
+    - 'Inspirasi: Pasar pagi Felda - kanopi terpal, gerai kayu, lorong sempit; ikan, sayur, kuih, kain'
+  risiko: null
+  fungsi_naratif: null
+  nota: null
+  lapuk: false
+  id_lokasi: LOK-004
+  zon: kampung
+  tajuk: Pasar Pagi Felda Jitra

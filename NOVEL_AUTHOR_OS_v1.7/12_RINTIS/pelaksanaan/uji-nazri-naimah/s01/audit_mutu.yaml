@@ -1,0 +1,64 @@
+id_audit: AUDIT-SEGMEN_PROSA-2026-11-28T15:48:25.355068+00:00
+versi_skema: 1.5.0
+id_proses: SEGMEN_PROSA
+keterangan: Segmen mempunyai pertalian yang jelas, mematuhi had dan disertai kapsul sambungan apabila diperlukan.
+subjek_laluan_fail: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/SEGMEN-PROSA-UJI-NN-S01__v001.yaml
+subjek_sha256: d12d5ece79a6ab02e4dcda34f756ad0820c426998ad562f3c899c28e07eace88
+masa_dicipta: '2026-11-28T15:48:25.355144+00:00'
+status: LULUS
+ringkasan:
+  lulus: 4
+  amaran: 0
+  gagal: 0
+  disekat: 0
+semakan:
+- id_semak: prosa_hadir
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: sebenar='Hujan berhenti sebaik Nazri sampai ke halaman. Air masih menitis dari cucur atap ke dalam tempayan yang
+    penuh separuh. Dia ketuk pintu dua kali, perlahan, kerana tahu Salina sudah tidur.\n\nPintu terbuka. Naimah berdiri di
+    sebaliknya, kain lampin baru dilipat di pinggang. Rambutnya lepas, basah di hujung kerana baru mandi. Baju kurung kapas
+    putihnya sudah kusut di bahagian dada, dua tompok gelap yang belum kering.\n\n"Rie." Dia tersenyum, tetapi matanya letih.
+    "Malam-malam ni?"\n\n"Nek suruh hantar kuih." Nazri mengangkat bungkusan daun pisang. "Dia kata akak tak datang petang
+    tadi."\n\n"Salim tak balik." Naimah mengambilnya, membelek, lalu meletakkannya di atas meja tanpa membuka. "Duduk kejap."\n\nNazri
+    duduk di kerusi rotan. Buaian di sudut berdecit perlahan; bayi di dalamnya menggerakkan tangan dalam tidur. Bilik itu
+    berbau susu dan bedak bayi dan sesuatu yang lebih tua, kapur dinding yang lembap.\n\nNaimah tidak duduk di kerusi. Dia
+    duduk di lantai, bersandar pada kaki kerusi, lututnya hampir menyentuh kaki Nazri.\n\n"Kak Naimah penat ke?"\n\n"Penat."
+    Dia menyandarkan kepalanya pada lutut Nazri. "Bukan penat buat kerja."\n\nNazri tidak bertanya apa. Dia tahu.\n\nSelepas
+    itu Naimah bangun, mematikan lampu besar, meninggalkan pelita di meja. Dia berdiri di hadapan Nazri, dan kemudian — tanpa
+    kata — dia memeluknya.\n\nBukan peluk adik. Bukan peluk singkat yang biasa dia beri di pintu dapur Nek Odah. Tangannya
+    masuk ke belakang leher Nazri dan tinggal. Badannya menekan, hangat, dan Nazri dapat merasai nafasnya di tepi telinganya,
+    satu-satu, lambat.\n\nNazri tidak bergerak. Dia menunggu; kalau dia bergerak, peluk itu akan berakhir.\n\nNaimah tidak
+    melepaskan. Kain bajunya lembut di pipi Nazri. Di bawahnya, badan yang pernah dia lihat dari jauh sepanjang hidupnya menekan;
+    Nazri merasai denyut di bawah tulang rusuknya.\n\nHujan menitis. Buaian berdecit. Bayi tidak bangun.\n\nAkhirnya Naimah
+    berundur sedikit. Bukan jauh. Cukup untuk melihat muka Nazri.\n\nDia memandang lama. Nazri melihat sesuatu di matanya
+    — bukan nafsu, belum; lebih kepada keputusan yang sudah dibuat sebelum dia sampai.\n\n"Rie tahu apa akak buat ni?"\n\n"Tahu."\n\n"Salim—"\n\n"Akak
+    yang buat."\n\nNaimah mengangguk, perlahan, seperti mengesahkan sesuatu kepada dirinya sendiri. Kemudian tangannya naik
+    ke butang pertama baju kurungnya.\n\nButang itu kecil. Kapas. Bunyinya hampir tiada — cuma geseran kain dan kuku. Satu.
+    Dua. Dia membukanya seperti orang membuka baju selepas kerja, cuma kali ini matanya tidak lepas dari mata Nazri.\n\nBaju
+    itu terbuka sampai ke pinggang. Di bawahnya, bra kapas putih, dan di atas kain bra itu, dua tompok susu yang lebih gelap.
+    Naimah tidak menutupnya.\n\nNazri menelan.\n\n"Jangan tengok macam tu." Suara Naimah rendah, tetapi tidak marah.\n\n"Akak
+    yang buka."\n\nNaimah ketawa kecil — nafas sahaja. Dia memegang tangan Nazri dan meletakkannya di pinggangnya, di atas
+    kain batik yang masih terikat. Kain itu tebal, kemas, ikatan di kiri.\n\n"Buka," katanya.\n\nJari Nazri mencari simpulan
+    itu. Dia tidak biasa. Simpulannya ketat, dan tangannya berpeluh. Naimah menunggu, tidak membantu; menunggu itu sebahagian
+    daripada apa yang dia mahu.\n\nBuaian berdecit lebih kuat. Bayi mengerakkan badan.\n\nNaimah membeku. Tangannya naik ke
+    dada, menutup bra dengan baju yang terbuka. Dia memandang ke arah buaian, dan untuk tiga saat bilik itu hanya bunyi hujan.\n\nKemudian
+    bayi diam semula.\n\nNaimah mengeluarkan nafas yang panjang. Dia berpaling kepada Nazri, dan kali ini dia tersenyum —
+    senyum yang berbeza, senyum orang yang baru terlepas.\n\n"Cepat," katanya. Dan dia sendiri yang menarik simpulan kain
+    itu.\n\nKain batik jatuh ke lantai dengan bunyi berat.'
+- id_semak: senarai_id_detik
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: sebenar=['PELUK', 'BUKA']
+- id_semak: indeks_segmen
+  status: LULUS
+  jenis: MEDAN_GTE
+  butiran: sebenar=1
+- id_semak: naratif_aliran_semakan
+  status: LULUS
+  jenis: MANUAL_PERAKUAN
+  butiran: terbukti
+bukti: {}
+perakuan:
+  naratif_aliran_semakan: true
+laporan_sha256: 0c2efef7b117ca94b0cf8fa04b9aa18da313357b6e2c094b39c488163f690358

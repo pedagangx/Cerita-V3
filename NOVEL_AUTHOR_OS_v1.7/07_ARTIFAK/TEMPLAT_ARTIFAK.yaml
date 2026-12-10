@@ -1,0 +1,24 @@
+id_dokumen: ART-JENIS-000
+tajuk: WAJIB_BELUM_DIPUTUSKAN
+jenis_artifak: WAJIB_BELUM_DIPUTUSKAN
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: null
+dicipta_oleh: KECERDASAN_BUATAN_ATAU_PENGGUNA
+gambaran_masukan:
+  id_laluan: null
+  jam_induk: null
+  versi_sumber: []
+asal_usul: []
+kandungan: {}
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null
+medan_arahan_kerja: "Pencipta mesti menggantikan setiap WAJIB_BELUM_DIPUTUSKAN medan templat sebelum semakan; kandungan tidak dapat diselesaikan kekal DRAF."

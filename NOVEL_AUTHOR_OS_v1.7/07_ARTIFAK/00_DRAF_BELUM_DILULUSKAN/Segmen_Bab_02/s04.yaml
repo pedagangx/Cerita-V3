@@ -1,0 +1,175 @@
+id_dokumen: SL-B02-SEGMEN-04
+tajuk: Ilmu yang Diangkat, bahagian 4
+jenis_artifak: SEGMEN_PROSA
+versi_skema: 1.5.0
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: '2026-11-28T05:57:11.087451+00:00'
+dicipta_oleh: LUARAN_MODEL_BELUM_DIPERCAYAI_IMPORT
+gambaran_masukan:
+  id_laluan: LALUAN-RINTIS-PERCUBAAN
+  id_pakej_konteks: SL-B02-PAKEJ-04
+  konteks_pakej_sha256: 1567f5f730865af063a5ca92a44f64233ed86b21c6da63bfc33c9e7b4ececb1e
+  versi_sumber:
+  - laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+    sha256: 694c6d70f5a7286679cdc0e4a659a0c7349dff6f897a5d63d343e9461b730275
+  - laluan_fail: 00_KAWALAN/INDEKS_PENCETUS.yaml
+    sha256: 569edfda6dfe3d231ef92b6bbbcba4a0c014ab7693f9c8f502003b5f8fa47d2b
+  - laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    sha256: e09df39e698b7fd66d241f49e6bd9041b6282582e3acca922a1cd14d260ed461
+  - laluan_fail: 00_KAWALAN/DASAR_KONTEKS.yaml
+    sha256: 801591334ba5232f91f460c490c9f1d30b7497adef4cbab3eed433d554e1065d
+  - laluan_fail: 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    sha256: ed38ebd606d570761ac1fb11f19fb00dbd3fbe0233b50a8cae615d6ba5d496e3
+  - laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    sha256: f5065bb581242d6a0df9b4ee9d210903eea931e040af3a88dcd74e52c5640aeb
+  - laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    sha256: 9312069778ef596573ace7ce37b92b006805d8bcd4f28f5a7d2dc787f43bb8e6
+  - laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+    sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  - laluan_fail: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    sha256: d6c8991e2847c4c9ade35e60ac3f6edb84ea6a3b6761db2debcee4f4fcb67426
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+  - laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+    sha256: f8e5ebea2da758c519090da41ce0f7dc6fb82e3265c638c8dfdb1536414206af
+  - laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+    sha256: 84387ed96bc1e09fe1568c6e9868af82b91f2163caf9c073b9fcafd1032c5ca7
+  - laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+    sha256: 1a8aceda189cd83516ce7abc79bddf680f6729848e1f2308f0217ec7ce7a2491
+  - laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+    sha256: a5951ba26baf9af672739bf42c3da47429dc18d246ada73cd4019e1efb59b21c
+  - laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+    sha256: 8740b4e961d2edad1dcd9c01bfa37d82309435bca71ccbcbe85305cff4a27252
+  - laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    sha256: 0bc2b5df03237a310ed5a8e7637bc0f1e0c1624210ff8ba70c403585bc35811b
+  - laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    sha256: 3144c8aac537fccc0528b24478624a491e8d000c6c8a09f4e12f74b752579598
+  - laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+    sha256: 67b53f6f4f822dac746dca8cf79097cd8121179ee41b3eb37269e0704d9b9176
+  - laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+    sha256: 50cd717596b2d7ee1d5314e790a0ab02f45b9b455bd5674b5700769407ee4bc4
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+    sha256: 260af65aae65c8df62a273a72e3a6e57f136f32b6356f5c3f8d97f9dfe6be4f3
+  - laluan_fail: KONTEKS_DALAM_PERMINTAAN
+    sha256: c7a2c7b429589c10d26f13f5ddb06a50ac50c1d7521ac92af5eb41d073f7661b
+asal_usul:
+- asal_respons_laluan_fail: 12_RINTIS/pelaksanaan/bab-02/s04/respons.txt
+  asal_respons_sha256: fcab551bff46c6ce183f01558e0d83163653496e1c0890bae716bc34a2f814db
+kandungan:
+  id_bab: BAB-02
+  urutan_bab: 2
+  id_adegan: B02-KUNJUNGAN
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  indeks_segmen: 4
+  senarai_id_detik:
+  - HARGA
+  segmen_terakhir: false
+  segmen_prosa: 'Tetapi duduk berhadapan begitu, dengan muka yang tadi diingininya betul-betul di depan mata, Rozita tidak
+    teringat sepatah pun yang hendak dikatakan. Nazri mencapai pensel Nek Odah. Dia memutarkannya sekali di atas meja. Sebelum
+    sempat pensel itu jatuh, dia menahannya dengan jari. Gerak yang serupa pernah dibuatnya dengan sebatang sudu semasa kecil,
+    waktu orang dewasa berbual dan dia terpaksa menunggu. Rozita malu melihat betapa cepatnya dia mengubah seorang yang sedang
+    menunggu menjadi seorang yang kononnya mahu tinggal.
+
+
+    Dari lorong terdengar suara Lokman memanggil namanya. Serentak dengan itu pensel bergolek, jatuh ke lantai dan hilang
+    di bawah tilam.
+
+
+    “Ita! Kunci gerai ada dengan hang?”
+
+
+    Serta-merta tangannya meraba saku di pinggang. Kunci itu di situ, bersimpul pada hujung sapu tangannya. Lokman tentu hendak
+    menyimpan pisau yang telah diasah. Berapa kali dia berpesan supaya suaminya menggantungkan kunci pendua pada paku dekat
+    suis lampu dapur, berapa kali juga dia sendiri yang terbawa kedua-duanya keluar.
+
+
+    Rozita ke tingkap. Lokman berdiri di seberang pagar dengan batu asah di tangan kiri. Seluarnya dilipat sampai ke betis.
+    Bajunya bertompok-tompok basah sampai ke pinggang. Rupanya dia telah mencuci lantai gerai sekali.
+
+
+    “Kejap lagi Ita balik. Selak dulu dari luar.”
+
+
+    “Boleh. Aku ingat kunci tercampak dalam perut ikan. Setengah tong dah aku selongkar.”
+
+
+    Dia tersengih dan berlalu. Rozita belum sempat memberitahu bahawa kunci itu ada dalam sakunya. Lokman sudah berpuas hati
+    sebaik sahaja mendengar suaranya. Sebegitu besar percayanya. Rozita mencengkam bingkai tingkap hingga secebis cat tertanggal
+    di bawah kukunya.
+
+
+    Di belakangnya Nazri sedang berlutut mencari pensel di bawah tilam. Adakah bayangnya tadi kelihatan dari pagar? Patutnya
+    kelihatan pun tidak mengapa. Dia dan Nazri sekadar membaiki sebuah mangkuk disaksikan seorang bidan yang boleh mengesahkan
+    setiap patah yang disebut. Cuma ada sekejap tadi, semasa Nazri menoleh ke dapur, yang tidak akan dapat diceritakan oleh
+    mana-mana saksi. Dia ingin menyimpan yang sekejap itu. Itu yang memberatkannya.
+
+
+    “Nazri, kak nak bercakap dengan Nek Odah berdua pula.”
+
+
+    Nazri bangun. Ada habuk pada lutut seluarnya dan pensel di tangannya. Dia meletakkannya dekat Rozita, mengambil mangkuk
+    yang kosong lalu membawanya ke dapur. Dari dapur Nek Odah muncul dengan tangan masih basah. Kedua-duanya berselisih di
+    pintu. Nek Odah memandang cucunya, kemudian memandang Rozita.
+
+
+    “Dia ada buat apa-apa yang hang tak suka?”
+
+
+    “Tak ada. Itu yang susah tu.” Rozita menarik buku ke riba. Nek Odah menyentuh halaman itu. Setitik air tertinggal di sebelah
+    nama Rozita. Dia memerhatikan titik itu merebak sehingga tepinya menyentuh dakwat. “Yang Nek Odah nak tulis sebelah nama
+    saya ni, apa dia?”
+
+
+    “Belum tau lagi.”
+
+
+    “Tapi nama dah ada.”
+
+
+    Lama juga Nek Odah berdiri. Kemudian dia duduk di birai tilam, cukup rendah sehingga Rozita terpaksa menunduk untuk melihat
+    wajahnya.
+
+
+    “Tiga kali minggu ni aku nampak hang sampai di pagar, patah balik. Tengah hari tadi aku tulis nama hang. Aku ingat kalau
+    hang mai, ada kerja yang boleh kuberi pada si Rie.”
+
+
+    “Kerja apa?”
+
+
+    Kali ini belum habis dia bertanya, Nek Odah sudah menggeleng. “Hendak bagi kerja apa pun, aku patut tanya hang dulu.”
+
+
+    Rozita memegang buku itu supaya tidak diambil kembali. Kalau cuma mahu namanya dipadam, dia boleh menyerahkan pensel dan
+    menyediakan tapak tangan untuk menerima kertas yang sudah dicabut. Dia tidak berbuat begitu.
+
+
+    “Kalau orang tanya saya mai pasai apa,” katanya, “Nek Odah nak jawab apa?”'
+  kapsul_sambungan:
+    id_detik_terakhir: HARGA
+    permulaan_segmen_seterusnya: Nek Odah perlu menjawab soalan Rozita tentang kerahsiaan. Buku di riba Rozita.
+    kedudukan_dan_objek_aktif:
+    - pensel di sisi Rozita
+    - kunci gerai bersimpul pada sapu tangan
+    - Lokman kembali ke gerai
+    - Nazri berundur ke dapur
+    kesan_emosi_yang_berlarutan:
+    - Rozita malu akan saat yang mahu disimpannya
+    - Nek Odah mengakui sudah mendahului keputusan Rozita
+    tindakan_belum_selesai:
+    - Tentukan apa yang dicatat dan bagaimana Rozita pulang.
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+cadangan_penyuntingan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null

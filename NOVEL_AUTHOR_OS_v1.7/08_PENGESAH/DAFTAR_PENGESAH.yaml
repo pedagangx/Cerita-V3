@@ -1,0 +1,52 @@
+id_daftar: PENGESAH-1
+versi: 1.3.0
+pengesah:
+- id_pengesah: VAL-STRUKTUR-PENGHALAAN
+  laluan_fail: 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
+  menghalang: true
+- id_pengesah: VAL-SKEMA-METADATA
+  laluan_fail: 08_PENGESAH/02_SKEMA_DAN_METADATA.yaml
+  menghalang: true
+- id_pengesah: VAL-KANON-KESINAMBUNGAN
+  laluan_fail: 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+  menghalang: true
+- id_pengesah: VAL-MASA-UMUR-DUNIA-EKONOMI
+  laluan_fail: 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
+  menghalang: true
+- id_pengesah: VAL-WATAK-HUBUNGAN-PENGETAHUAN
+  laluan_fail: 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+  menghalang: true
+- id_pengesah: VAL-TEMA-IRAMA-PENGULANGAN
+  laluan_fail: 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+  menghalang: false
+- id_pengesah: VAL-DEWASA-KELAYAKAN-PERSETUJUAN
+  laluan_fail: 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+  menghalang: true
+- id_pengesah: VAL-TUBUH-BUSANA-SUSUNAN-GERAK
+  laluan_fail: 08_PENGESAH/08_TUBUH_BUSANA_DAN_SUSUNAN_GERAK.yaml
+  menghalang: true
+- id_pengesah: VAL-TAHAP-KETERPERINCIAN-JUSTIFIKASI
+  laluan_fail: 08_PENGESAH/09_ALASAN_TAHAP_KETERPERINCIAN.yaml
+  menghalang: true
+- id_pengesah: VAL-KITAR-HAYAT-KUNCI-TANPA-RUJUKAN
+  laluan_fail: 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+  menghalang: true
+- id_pengesah: VAL-MELAYU-BAHASA-DIALOG
+  laluan_fail: 08_PENGESAH/11_BAHASA_MELAYU_DAN_DIALOG.yaml
+  menghalang: true
+- id_pengesah: VAL-VOKAL-CUACA-MASA
+  laluan_fail: 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+  menghalang: true
+- id_pengesah: VAL-KEINTIMAN-VOKAL-PERALATAN-RUANG
+  laluan_fail: 08_PENGESAH/13_SUARA_PERALATAN_DAN_RUANG_ADEGAN_INTIM.yaml
+  menghalang: true
+- id_pengesah: VAL-MAKNA-TERSIRAT-KIASAN-PENGOLAHAN
+  laluan_fail: 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+  menghalang: true
+- id_pengesah: VAL-ARTIFAK-PENYUSUN
+  laluan_fail: 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+  menghalang: true
+- id_pengesah: VAL-ASAL-USUL-KEMUTAKHIRAN
+  laluan_fail: 08_PENGESAH/16_ASAL_USUL_DAN_KEMUTAKHIRAN.yaml
+  menghalang: true
+dasar_promosi: "Semua pengesahan LULUS dan setiap AMARAN mempunyai kecenderungan"

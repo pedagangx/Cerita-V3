@@ -1,0 +1,32 @@
+id_enjin: ENJIN-KREATIF-CALON
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Bina pilihan yang berbeza dan mempunyai sebab yang munasabah. Kurangkan pengulangan rumus penceritaan."
+senarai_masukan:
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+- 03_GAYA/PENCEGAHAN_KLISE_DAN_PENGULANGAN.yaml
+- 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+- 05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+syarat_wajib: []
+proses:
+- "Sediakan tiga hingga lima pilihan yang bergerak melalui cara berbeza."
+- "Singkirkan pilihan yang melanggar kekangan."
+- "Kurangkan penggunaan pola yang baru digunakan."
+- "Hitung skor kesesuaian kreatif (CFS)."
+- "Nilai semula pilihan selepas pertimbangan awal."
+- "Kemukakan pilihan terpilih dan alasan menolak pilihan lain."
+senarai_keluaran:
+- calon_set
+- pemilihan_rasional
+- kebaharuan_audit
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

@@ -1,0 +1,24 @@
+id_skema: SKEMA-KONTRAK_BAB-1
+versi: 1.3.0
+jenis_artifak: KONTRAK_BAB
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+- id_bab
+- urutan_bab
+- tajuk_bab
+- tujuan
+- keadaan_entri
+- keadaan_keluar
+- senarai_id_kontrak_adegan
+- janji_maju
+- kronologi_tetingkap
+medan_kandungan_pilihan:
+- subtajuk_bab
+- bab_arah
+syarat_tetap:
+- "pesanan adalah integer"
+- "masuk dan keluar dengan bermakna"
+- "Ketergantungan pemandangan adalah asikliklik atau berulang secara eksplisit."
+- "tajuk_bab ialah tajuk bab yang dilihat pembaca; ia dicetak sebagai tajuk bab dalam manuskrip."
+- "subtajuk_bab dicetak sebagai baris condong di bawah tajuk bab; ia bukan tajuk adegan."
+- "Tajuk adegan tidak pernah masuk ke dalam prosa penuh."

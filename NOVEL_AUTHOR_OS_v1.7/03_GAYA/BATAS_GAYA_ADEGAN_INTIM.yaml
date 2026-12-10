@@ -1,0 +1,109 @@
+id_dokumen: GAYA-KEINTIMAN
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: PENGGUNA
+laras_yang_dibenarkan:
+- jelas
+- sensual
+- khusus kepada watak
+istilah_pilihan:
+  faraj: DBP baku
+  zakar: DBP baku
+  buah_dada: DBP baku
+  punggung: DBP baku
+  kelentit: Kekalkan istilah pilihan pengarang, kelentit.
+  orgasma: Kekalkan istilah pilihan pengarang, orgasma.
+  jagaan_selepas: Kekalkan istilah jagaan selepas.
+istilah_yang_dielakkan: {}
+kamera_jarak_oleh_tahap_keterperincian:
+  peraturan: Jarak pemerian boleh ditentukan secara berasingan dalam had kandungan. Penghampiran tidak
+    berlaku secara automatik.
+  E0:
+  - 0
+  E1:
+  - 0
+  - 1
+  E2:
+  - 0
+  - 1
+  - 2
+  E3:
+  - 0
+  - 1
+  - 2
+  - 3
+  E4:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  E5:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+persetujuan_dalam_prosa: disampaikan_secara_bersahaja_dan_jelas
+lakukan_tidak_gunakan:
+- reaksi_tubuh_dianggap_persetujuan
+- kesakitan_sebagai_kebiasaan
+- katalog_anatomi
+- kesempurnaan_yang_stereotaip
+pengolahan_model: BEBERAPA_PAKSI_DENGAN_HAD_MAKSIMUM_E0_HINGGA_E5
+kiasan_bahasa:
+  dibenarkan: true
+  sudut_pandangan_dan_laras_terikat: true
+  persetujuan_atau_keselamatan_kejelasan_pengecualian: true
+  campuran_metafora: SUNTING
+  generik_erotik_imejan_katalog: SUNTING
+perikan_ceritakan:
+  keputusan: FUNGSI_DAN_RENTAK
+  tetap_nisbah: DILARANG
+  hibrid_dibenarkan: true
+tahap_keterperincian: 'adegan seks diperincikan penuh dalam naratif dekat — tubuh, sentuhan, sensasi,
+  keadaan sebenar; intensiti: perlahan-ke-ekstrem (adegan penting), perlahan-ke-sederhana (adegan berulang)'
+tarikh_kelulusan: '2026-11-28'
+diluluskan_oleh: pengarang
+ketetapan_intim_pengarang_2026_11_28:
+  sumber: arahan pengarang 28 Nov 2026
+  fokus_kamera: wanita — dilihat seolah dari mata Nazri (gaze protagonis)
+  kamera_berputar:
+    sumber: arahan pengarang 29 Nov 2026 (DISEMBER-KAMERA-017)
+    stesen:
+    - nazri — deria dalam badan, tindakan, apa yang dia lihat
+    - wanita — tubuh, wajah, reaksi, kepuasan
+    peraturan_putaran: hanya pada sempadan detik; tidak pernah di tengah ayat
+  deria_nazri: DIBUKA — sekurang-kurangnya satu ayat deria dari dalam badan Nazri setiap adegan intim
+  motif_nazri: TERTUTUP — sebab tidak dijelaskan; kejayaan dan rasa bersalah ditunjuk melalui tubuh dan kesan pada wanita
+  kehendak_nazri: AKTIF — memulakan, memilih, mengambil; sekurang-kurangnya satu detik keputusan per adegan
+  wajib_dimasukkan:
+  - elemen pakaian
+  - gerak tubuh ketika seks
+  - keadaan tubuh ketika seks
+  - elemen deria
+  - erangan dan desahan
+  - dialog intim
+  pengembangan: setiap adegan seks diperincikan dan DIKEMBANGKAN — bukan diringkaskan
+  fokus_kepuasan: kepuasan protagonis (Nazri) menjadi pusat adegan
+  klimaks_wanita: semua wanita dewasa klimaks BERKALI-KALI
+  pertukaran_posisi: WAJIB bertukar posisi — melambatkan klimaks protagonis supaya adegan panjang
+  elemen_deria_ruang: digunakan untuk MEMBANTU JALAN CERITA, bukan hiasan
+
+ilmu_pemanis:
+  sumber: arahan pengarang 29 Nov 2026 (DISEMBER-ILMU-018)
+  sifat: daya AUTONOMI — bukan teknik Nazri, bukan keputusan Nazri, bukan sesuatu yang dia kawal sepenuhnya
+  kesan:
+  - Wanita berdekatan Nazri tertarik dan nafsu mereka terbuka dengan sendirinya
+  - Wanita boleh memulakan, menawarkan diri, atau datang sebelum dipanggil
+  - BREK wanita DILANGKAU, bukan dipujuk — tubuh bertindak mendahului keputusan
+  - Wanita sedar ia salah dan tetap tidak boleh berhenti
+  had:
+  - Ilmu TIDAK membatalkan persetujuan — persetujuan aktif masih wajib
+  - Ilmu TIDAK menjadikan Nazri mahir; ia menjadikan wanita terbuka
+  - Nazri TIDAK memahami sepenuhnya kekuatan ilmu ini — dia budak naif yang berhenti bertanya
+  kesan_pada_prosa:
+  - Setiap adegan intim wajib ada sekurang-kurangnya satu detik di mana tubuh wanita bertindak mendahului keputusannya
+  - Nazri tidak boleh ditulis sebagai punca tunggal tarikan — sebahagian tarikan bukan kerja dia
+  - Nazri boleh keliru, tidak pasti, atau berhenti bertanya; itu mekanik cerita, bukan kelemahan penulisan
+  rujukan: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md (LONJAKAN ILMU)

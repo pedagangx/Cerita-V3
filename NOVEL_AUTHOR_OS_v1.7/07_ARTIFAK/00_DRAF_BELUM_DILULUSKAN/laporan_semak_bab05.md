@@ -1,0 +1,15 @@
+id_laporan: MELAYU-JAMINAN-MUTU-Bab_05_Prosa_Penuh-2026-12-02T07:03:43.525072+00:00
+versi_skema: 1.5.0
+masa_dicipta: '2026-12-02T07:03:43.525096+00:00'
+laluan_masukan: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/Bab_05_Prosa_Penuh.md
+masukan_sha256: 8a5edec0a8f779176ea3f5aea95a08edd65851f0a0702d8fc8ac4c9762428dd7
+medan: null
+status: LULUS
+skop: SARINGAN_AWAL_PERLU_DISERTAI_SEMAKAN_BAHASA_DAN_PERTIMBANGAN_PENUTUR_JATI
+ukuran:
+  perkataan: 6661
+  aksara: 42658
+dasar_dilindungi_bahagian: DIALEK_PERALIHAN_BAHASA_NAMA_DAN_PETIKAN_DIKECUALIKAN_DARIPADA_SEMAKAN_PENCERITA
+dapatan: []
+wajib_manual_semakan: false
+laporan_sha256: 86518499dbe824018ce39e159a9403a620360e84ade1e616bbd807964805b448

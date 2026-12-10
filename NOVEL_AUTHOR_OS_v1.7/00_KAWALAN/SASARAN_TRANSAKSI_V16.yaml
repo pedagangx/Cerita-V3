@@ -1,0 +1,34 @@
+versi: 1.6.0
+medan_dibenarkan:
+  05_KEADAAN/MEMORI_EPISOD.yaml: [peristiwa]
+  05_KEADAAN/JAM_INDUK.yaml:
+  - kanonik_datetime
+  - cerita_hari
+  - bab_jam
+  - adegan_jam
+  - id_terakhir_peristiwa
+  05_KEADAAN/MATRIKS_PENGETAHUAN.yaml:
+  - fakta
+  05_KEADAAN/KEADAAN_SUARA_WATAK.yaml:
+  - senarai_watak
+  05_KEADAAN/KEADAAN_HUBUNGAN.yaml:
+  - diad
+  05_KEADAAN/KEADAAN_WATAK.yaml:
+  - senarai_watak
+  05_KEADAAN/KEADAAN_DUNIA.yaml:
+  - lokasi
+  - institusi
+  - awam_peristiwa
+  - cuaca
+  - infrastruktur
+  - di_luar_pentas_pelakon
+  - peristiwa_beratur
+  - sebab_riak
+  05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml:
+  - jalinan
+  - janji
+  - status_jalinan
+  05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml:
+  - keputusan
+aturan: Padanan medan akar tepat; enjin, kod, kawalan, rekod kelulusan dan kanun mentah
+  tidak boleh ditulis melalui transaksi keadaan.

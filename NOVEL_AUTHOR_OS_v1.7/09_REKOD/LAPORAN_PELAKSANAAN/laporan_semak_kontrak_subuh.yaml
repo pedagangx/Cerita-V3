@@ -1,0 +1,14 @@
+id_laporan: SEMAK-082d6c3785edd10e
+id_proses: SEMAKAN_STRUKTUR_V16
+subjek_laluan_fail: 07_ARTIFAK/10_DALAM_SEMAKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+subjek_sha256: 082d6c3785edd10e159f8f3fed6506152384a9d865681c97ee7e90177cadf1b1
+status: GAGAL
+semakan:
+- id_semak: STRUKTUR_IDENTITI_KEPUTUSAN_SUMBER
+  status: GAGAL
+  butiran:
+  - 'RESPONS_JENIS_TIDAK_SAH: detik mesti objek'
+semakan_pengarang_masih_diperlukan: true
+batas: Lulus struktur tidak mengesahkan mutu sastera atau semua fakta. Kelulusan bertandatangan mengesahkan versi dan skop
+  keputusan manusia.
+laporan_sha256: ab9049871b46dd81403a23a04b6fb52550f74ef87443d819fe15e80be0e581b2

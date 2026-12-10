@@ -1,0 +1,68 @@
+---MULA_RESPONS_SISTEM_PENGARANG---
+artifak:
+  id_dokumen: SL-B02-SEGMEN-01
+  tajuk: Ilmu yang Diangkat, bahagian 1
+  jenis_artifak: SEGMEN_PROSA
+  kandungan:
+    id_bab: BAB-02
+    urutan_bab: 2
+    id_adegan: B02-KUNJUNGAN
+    urutan_adegan: 1
+    id_kontrak_adegan_sumber: null
+    indeks_segmen: 1
+    senarai_id_detik:
+    - NAMA
+    segmen_terakhir: false
+    segmen_prosa: |-
+      Namanya sudah ada dalam buku Nek Odah. Rozita nampak ekor huruf z itu terjulur dari bawah piring, panjang dan senget macam mata kail yang pernah tersangkut pada ibu jarinya. Dia masih di muka pintu, memegang dua ekor kembung dalam mangkuk tingkat yang sudah kehilangan tingkat atasnya.
+
+      “Awat nama saya ada di situ?”
+
+      Nek Odah mengalihkan piring. Memang namanya. Di sebelahnya ada satu garisan pendek, kemudian kertas kosong sampai ke tepi.
+
+      “Tadi ada orang sebut nama hang,” kata Nek Odah.
+
+      “Siapa?”
+
+      “Mulut aku sendiri. Masuklah dulu, Ita. Air ikan dah menitik atas kaki hang.”
+
+      Sejuknya baru terasa apabila ditegur. Rozita melangkah masuk, mengesat buku lalinya dengan hujung kain. Dari surau di seberang kebun masih kedengaran suara orang berwirid selepas maghrib. Dia memilih waktu itu supaya sempat pulang sebelum Lokman selesai mengasah pisau untuk berniaga esok. Dekat sangat rumah mereka. Dari gerainya dia dapat melihat orang mengibas alas kaki di tangga bidan. Malam ini tiga belas langkah di antara dua pagar itu terasa cukup jauh untuk dia berlatih satu ayat sampai lancar. Sekarang ayat itu hilang.
+
+      “Ikan ni elok lagi,” katanya. “Kalau Nek Odah nak masak asam, jangan buang kepala.”
+
+      Nek Odah menjenguk ke dalam mangkuk. “Hang pernah nampak kepala ikan dalam tong sampah aku?”
+
+      Rozita ketawa juga. Sejak dulu kalau dia beri ikan, perempuan tua ini lebih suka mengorek pipinya daripada makan isi. Yang menyuruh jangan buang kepala itu mulut orang yang sudah sampai ke rumah jiran dan tiba-tiba mahu balik.
+
+      Nazri muncul di pintu dapur dengan kain lap tersangkut di bahu. Selama ini Rozita menyangka dia masih boleh mengagak tinggi budak itu dengan memandang takuk pada tiang gerai. Dulu di situlah Nazri dan budak-budak lain beratur minta ditanda dengan pensel. Apabila Nazri melangkah melintasi ambang bilik, dia terpaksa menundukkan kepala sedikit.
+
+      “Rie simpan ikan ni, Nek?”
+
+      “Tanya orang yang bawa.”
+
+      Nazri menghulurkan tangan. Rozita masih memegang tangkai mangkuknya. Semasa dia teragak-agak, setitik air jatuh lagi, kali ini ke papan di antara kaki mereka. Nazri meletakkan kain lap di bawah mangkuk, kemudian mengangkat kedua-duanya sekali. “Nanti Rie pulangkan mangkuk, Kak Ita.”
+
+      Bunyi langkahnya menghala ke dapur. Nek Odah menarik kerusi rotan ke sisi meja kecil. Di lantai terbentang tilam nipis yang biasa dilihat Rozita dari tingkap. Dia memilih kerusi. Dari situ dia dapat memerhatikan buku itu. Sampulnya dibuat daripada kotak biskut, bahagian gambar disembunyikan di sebelah dalam. Secebis lengan budak lelaki yang memegang biskut kelihatan dekat tulang buku.
+
+      “Lokman ada mai?” tanyanya.
+
+      Nek Odah menarik piring ke tepi. Ada bulatan coklat bekas teh di atas kertas. “Suami hang tak ada kena-mengena dengan tulisan aku.”
+
+      Kalau begitu, siapa yang menyangka dia perlu datang? Sebelah pagi tadi dia sendiri pun belum berani mengakuinya. Rozita mengusap bekas tangkai mangkuk pada telapak tangannya. Dua jalur merah makin pudar, sedangkan pada meja itu namanya tertulis dengan dakwat.
+
+      “Nek Odah,” katanya. Dari dapur terdengar bunyi air paip. Dia menunggu sehingga bunyi air itu menutup suaranya. “Kalau saya cakap, jangan tulis dulu.”
+kapsul_sambungan:
+  id_detik_terakhir: NAMA
+  permulaan_segmen_seterusnya: Nek Odah dan Rozita berdua di ruang hadapan. Rozita mahu didengar sebelum ditulis.
+  kedudukan_dan_objek_aktif:
+  - Rozita di kerusi rotan
+  - buku terbuka atas meja
+  - Nazri membawa ikan dan mangkuk ke dapur
+  kesan_emosi_yang_berlarutan:
+  - Rozita curiga siapa yang menyampaikan namanya
+  tindakan_belum_selesai:
+  - Nyatakan tujuan kedatangan Rozita.
+cadangan_perubahan: []
+ketidakpastian: []
+cadangan_penyuntingan: []
+---TAMAT_RESPONS_SISTEM_PENGARANG---

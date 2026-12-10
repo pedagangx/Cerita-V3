@@ -1,0 +1,84 @@
+id_permintaan: RINTIS-001
+id_pakej: CTX-RINTIS-001
+id_laluan: LALUAN-RINTIS-PERCUBAAN
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+rintis:
+  di_luar_kanon: true
+dasar_penyedia:
+  penyedia: SIMULASI_MANUAL_RUJUKAN
+  disemak_oleh: SISTEM_RINTIS
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+tugas:
+  id_tugas: RINTIS-ADEGAN-001-SEG-001
+  operasi: OLAH_PROSA_SEGMEN
+  bahasa: ms-MY
+  id_bab: CH01
+  urutan_bab: 1
+  id_adegan: SC01
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: RINTIS-ADEGAN-KONTRAK-001
+  arahan_kerja: "Tulis satu segmen pembukaan ringkas dalam Bahasa Melayu baku dengan dialog semula jadi. Jangan tambah fakta di luar konteks."
+pengaktifan_bendera:
+  bahasa_ms: true
+  dialog_hadir: true
+  adegan_ialah_intim: false
+pemilih_sumber:
+  06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md:
+    tajuk_markdown:
+      - Hierarki keputusan
+      - Pemisahan narator–dialog
+      - Pemeriksaan baku minimum
+  06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md:
+    tajuk_markdown:
+      - Bentuk giliran
+      - Anti-mekanikal
+konteks_dalam_permintaan:
+  projek:
+    tajuk: "Projek Tidak Kanon"
+    naratif_bahasa: Bahasa Melayu baku Malaysia
+    kala: lampau
+    sudut_pandangan: orang ketiga terbatas pada C01
+  senarai_watak:
+    C01:
+      nama: Maya
+      rekaan: true
+      umur_pada_adegan: 31
+      matlamat: Mendapatkan penjelasan tanpa menunjukkan kegelisahan.
+      suara: Ringkas, terkawal dan jarang menyebut perasaan secara langsung.
+      bahasa: [ms]
+    C02:
+      nama: Idris
+      rekaan: true
+      umur_pada_adegan: 34
+      matlamat: Menangguhkan jawapan sehingga dia memahami niat Maya.
+      suara: Tenang, menjawab dengan soalan apabila tertekan.
+      bahasa: [ms, en]
+  dialog_bahasa:
+    peraturan: "Melayu + Melayu = Melayu"
+    dipilih: ms
+  kontrak_adegan:
+    lokasi: Kedai kopi hampir tutup
+    masa: 21:40
+    cuaca: Hujan ringan di luar
+    keadaan_entri: Maya menunggu dengan resit lama di bawah tapak tangannya.
+    objektif: Maya mahu tahu mengapa Idris menyimpan resit tersebut.
+    pembangkang: Idris enggan menjawab secara terus.
+    giliran: Idris mengenal pasti tulisan di belakang resit sebelum Maya sempat bertanya.
+    keadaan_keluar: Maya sedar Idris sudah mengetahui tujuan pertemuan itu.
+    detik:
+      - {id_detik: B01, tujuan: Tetapkan ruang, ketegangan dan objek resit.}
+      - {id_detik: B02, tujuan: Idris tiba dan menguji tujuan Maya melalui dialog.}
+      - {id_detik: B03, tujuan: Idris menyebut tulisan di belakang resit dan mengubah imbangan maklumat.}
+peraturan_dilindungi:
+  - Narator menggunakan Bahasa Melayu baku; kedua-dua watak menggunakan Bahasa Melayu.
+  - Elakkan penceritaan katalog, penerangan latar panjang dan pengakuan emosi langsung.
+  - "Resit mesti kekal di bawah tangan Maya sehingga detik terakhir."
+segmen:
+  indeks: 1
+  senarai_id_detik: [B01, B02, B03]
+  segmen_terakhir: true

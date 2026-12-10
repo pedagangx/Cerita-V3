@@ -1,0 +1,88 @@
+id_dokumen: WATAK-002
+id_watak: WATAK-002
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
+  nama_panggilan: Nek Odah
+  kelahiran_tarikh: '1928-01-12'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - nenek protagonis
+  - guru ilmu
+  - bidan kampung
+  profil_dialek: kedah
+  pekerjaan: bidan kampung terkenal kawasan Jitra (Felda Jitra) yang dihormati
+  bahasa_diri_sendiri: 'Nek — kepada semua orang; rujuk Nazri sebagai "Cucu" (nenek kandung) — KEPUTUSAN-052'
+  protokol_hormat: 'Semua watak TIDAK guna "aku" kepada Nek Odah — guna "saya" atau nama diri (cth. Ita, Bibah). Nek Odah watak senior yang dihormati semua orang; "aku" = tidak hormat, tidak sesuai — KEPUTUSAN-050'
+  stabil_rupa:
+    tinggi: 150-152 cm
+    rambut: putih, digulung kemas di tengkuk
+    warna_kulit: sawo matang, kedutan mula jelas di muka, lengan & leher
+    bentuk_tubuh: kurus, pinggang sangat kecil, tulang lebih menonjol
+    bibir: tipis, berkedut halus — tetapi masih lembut bila tersenyum, bibir yang tahu rahsia
+    mata: coklat gelap, pandangan tajam bidan — membaca tubuh sebelum tangan menyentuh
+    bau_tubuh: badan matang + minyak urut + sedikit wangi rempah/herba
+  fizikal_intim:
+    buah_dada: kecil, mulai kendur; puting gelap, mudah menegang
+    punggung: kurus, sedikit merata, kulit mula longgar
+    faraj: longgar selepas usia + kelahiran, masih boleh basah & berdenyut kuat bila suis dibuka
+  pakaian: 'rumah/merawat: kain batik (pelbagai corak/warna) + baju kurung Kedah lengan panjang (KEPUTUSAN-054)'
+  perhiasan: 'kerongsang emas kecil (waris bidan, tak pernah tanggal) — KEPUTUSAN-055'
+  panggilan:
+    naratif: Nek Odah
+    umum: Nek Odah
+    oleh_protagonis: Nek
+    kepada_protagonis: Ayie (prosa terkunci Bab 01/02 — Nek Odah sentiasa 'Ayie')
+    intim: Nek
+    intim_daripada: Ayie
+    larangan:
+    - Mak (oleh Nazri — dia hanya guna Nek)
+    oleh_watak_lain:
+      anak: Mak
+      cucu: Nek
+  kepercayaan:
+  - ilmu tradisional + agama bercampur, tidak fanatik
+  - ilmu mesti hidup — diwarisi turun-temurun
+  hasrat:
+  - rasa diingini walaupun badan tua
+  - pastikan ilmu + teknik diteruskan
+  batas:
+    brek_asas: umur & malu badan tua; 'nenek tak patut'; takut cucu terlalu kerap & dia tak larat
+  psikologi_intim:
+    dorongan_potensi: rasa lapar yang hampir padam tetapi masih ada; keinginan ilmu tidak mati; nikmat
+      melihat cucu mahir & wanita lain puas; rasa 'masih hidup' sebagai perempuan
+    dorongan_yang_membuka: sentuhan + bau lelaki muda; tubuh sendiri dijadikan alat latihan; jagaan selepas
+      yang hormat
+    brek_asas: umur & malu badan tua; 'nenek tak patut'
+    tabu: seks dengan cucu dewasa; menggunakan tubuh sendiri sebagai alat latihan; menyelia seks orang
+      lain
+    moral_dilema: ilmu mesti hidup vs dosa darah; dia guru dan juga perempuan
+    peraturan_seks: Tiada risiko kehamilan. Boleh terima pancut dalam. Lebih suka selepas orgasma wanita,
+      Nazri tahan/keluar mengikut latihan
+    keperluan_batin: ingin rasa diingini walaupun badan tua
+  perancangan_intim:
+    seks_dibuka: 68
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: seks pertama + latihan + anal; mandi bersama; pengawasan wanita lain
+    lokasi_seks: rumah sendiri (tikar, bilik, bilik belakang, beranda, bilik air) — paling selamat
+    cara_pendekatan: sudah induk. Hormat + lembut + guna sebagai guru praktis. jagaan selepas penting
+  suara_penanda:
+  - bijak, praktikal
+  - berwibawa sebagai guru
+  - lembut tetapi tegas dalam ilmu
+  ilmu:
+    tahap: guru
+    jenis:
+    - penunduk
+    - pemanis
+    - penaik aura
+    peranan: pemindah ilmu
+  status_hubungan: 'Janda (arwah suami: Haji Nordin)'
+  proses_perkenalan: nenek kandung — dikenali sejak lahir; peneman sejak Okt 1988
+  peleraian: 'DIRANCANG: kematian Saodah (fasa Pulang)'
+signature_seks: 'review/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — rambut putih gulung kemas kekal+kerongsang emas+minyak angin kapak/urut; threesome dengan Rozita (marathon JUMAAT 23 Ogos 1996 malam di rumahnya); turun ilmu sepenuhnya+seks sehingga Nazri terkencing (bilik tidur utama); RM3,000 + RM1,000 Halimah kenduri (Sabtu 24 malam selepas Isyak)'

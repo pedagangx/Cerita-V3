@@ -1,0 +1,2470 @@
+tindakan: TRANSAKSI_KEADAAN
+skop:
+  spesifikasi_sha256: d55250922ad930bead3d286c0c70cef14f5eb9a81c064a593da1b882070f0292
+  spesifikasi:
+    id_urus_niaga: BACKFILL-BAB01-08
+    versi_asas:
+    - laluan_fail: 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+      sha256: 0ea2cd07923d5ae9ee3858deaa62badd45d0e03adaf7ee7af9abc22d10cd0969
+    - laluan_fail: 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+      sha256: 202130ed9975f155ed6319f53958a168e5eee6c804bffabefe9de6c2255843ac
+    - laluan_fail: 05_KEADAAN/MEMORI_EPISOD.yaml
+      sha256: 56b4d4ec00febc88447c33cc7993bdec7bc0f2e0edaa303100754b97cd81f366
+    - laluan_fail: 05_KEADAAN/KEADAAN_WATAK.yaml
+      sha256: 4ff60596fc720c3f30f10a2ee4c3715c6d478918781be75d19b296441f1998b8
+    - laluan_fail: 05_KEADAAN/JAM_INDUK.yaml
+      sha256: 1f83ec041323480ffe995143d1ef7406340f1083e3dd7d4850cde8fb671b50e5
+    perubahan_keadaan:
+    - id_perubahan: UBAH-001
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+      laluan_json: diad
+      sebelum:
+        HUB-001:
+          arah:
+            WATAK-002->WATAK-005:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 8
+              percaya: 9
+            WATAK-005->WATAK-002:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 6
+              percaya: 9
+          awam: anak berbakti; ibu disayangi
+          jenis: ibu–anak kandung
+          peribadi: beban jagaan tidak diakui
+          pihak:
+          - WATAK-002
+          - WATAK-005
+          sumber: HUB-001
+        HUB-002:
+          arah:
+            WATAK-002->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+            WATAK-031->WATAK-002:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+          awam: anak berjaya bawa barang
+          jenis: ibu–anak kandung
+          peribadi: hadiah bukan pengganti kehadiran
+          pihak:
+          - WATAK-002
+          - WATAK-031
+          sumber: HUB-002
+        HUB-003:
+          arah:
+            WATAK-005->WATAK-031:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+            WATAK-031->WATAK-005:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+          awam: adik-beradik mesra
+          jenis: adik-beradik kandung
+          peribadi: dingin beradab; sindiran halus
+          pihak:
+          - WATAK-005
+          - WATAK-031
+          sumber: HUB-003
+        HUB-004:
+          arah:
+            WATAK-005->WATAK-020:
+              dendam: 6
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+            WATAK-020->WATAK-005:
+              dendam: 1
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+          awam: masih suami isteri
+          jenis: suami–isteri (berasingan)
+          peribadi: benci yang sunyi
+          pihak:
+          - WATAK-005
+          - WATAK-020
+          sumber: HUB-004
+        HUB-005:
+          arah:
+            WATAK-005->WATAK-028:
+              dendam: 8
+              hormat: 2
+              kasih_sayang: 0
+              percaya: 1
+              takut: 2
+            WATAK-028->WATAK-005:
+              dendam: 0
+              hormat: 4
+              kasih_sayang: 1
+              percaya: 3
+              takut: 6
+          awam: tidak bertemu
+          jenis: isteri tua lawan isteri muda
+          peribadi: Halimah benci; Faridah takut
+          pihak:
+          - WATAK-005
+          - WATAK-028
+          sumber: HUB-005
+        HUB-006:
+          arah:
+            WATAK-020->WATAK-028:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 4
+              kuasa: 7
+              percaya: 4
+            WATAK-028->WATAK-020:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 3
+              kuasa: 3
+              percaya: 4
+          awam: pasangan selesa
+          jenis: suami–isteri muda
+          peribadi: Faridah sunyi
+          pihak:
+          - WATAK-020
+          - WATAK-028
+          sumber: HUB-006
+        HUB-007:
+          arah:
+            WATAK-005->anak:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 6
+              kuasa: 7
+            anak->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+              kuasa: 5
+          awam: ibu kuat; anak berbakti
+          jenis: ibu–anak kandung
+          peribadi: kasih tidak rata; Nazri paling disayang
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          - WATAK-024
+          - WATAK-025
+          - WATAK-001
+          sumber: HUB-007
+        HUB-008:
+          arah:
+            WATAK-001->WATAK-002:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 8
+              percaya: 9
+            WATAK-002->WATAK-001:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 9
+              percaya: 9
+          awam: nenek dan cucu kesayangan
+          jenis: nenek–cucu; guru–murid
+          peribadi: ilmu diwarisi kepada cucu lelaki
+          pihak:
+          - WATAK-002
+          - WATAK-001
+          sumber: HUB-008
+        HUB-009:
+          arah:
+            WATAK-001->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 1
+            WATAK-031->WATAK-001:
+              dendam: 2
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 2
+          awam: Mak Ngah dan anak saudara mesra
+          jenis: ibu saudara–anak saudara
+          peribadi: Hashimah melihat Nazri sebagai pintu kepada ilmu
+          pihak:
+          - WATAK-031
+          - WATAK-001
+          sumber: HUB-009
+        HUB-011:
+          arah:
+            WATAK-001->WATAK-028:
+              hormat: 5
+              kasih_sayang: 3
+              keinginan: 1
+            WATAK-028->WATAK-001:
+              hormat: 5
+              kasih_sayang: 4
+              keinginan: 1
+          awam: sopan
+          jenis: anak tiri–ibu tiri
+          peribadi: Halimah curiga
+          pihak:
+          - WATAK-001
+          - WATAK-028
+          sumber: HUB-011
+        HUB-012:
+          arah:
+            WATAK-005->WATAK-006:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+            WATAK-006->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+          awam: ibu dan anak rapat
+          jenis: ibu–anak sulung
+          peribadi: dua-dua menyembunyikan keperitan
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          sumber: HUB-012
+        HUB-013:
+          arah:
+            WATAK-031->anak:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 7
+            anak->WATAK-031:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 5
+          awam: keluarga bandar kemas
+          jenis: ibu–anak; suami–isteri
+          peribadi: Hashimah mahu menang berbanding Halimah
+          pihak:
+          - WATAK-031
+          - WATAK-032
+          - WATAK-033
+          - WATAK-034
+          sumber: HUB-013
+        HUB-014:
+          arah:
+            WATAK-005->menantu:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 5
+            menantu->WATAK-005:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 4
+          awam: keluarga menerima menantu
+          jenis: menantu–ibu mertua
+          peribadi: Halimah menilai menantu ikut apa yang diberi kepada anaknya
+          pihak:
+          - WATAK-023
+          - WATAK-008
+          - WATAK-007
+          - WATAK-039
+          - WATAK-005
+          - WATAK-002
+          sumber: HUB-014
+        HUB-015:
+          arah:
+            WATAK-001->sepupu:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+            WATAK-032->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 3
+              kuasa: 3
+            WATAK-033->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+          awam: sepupu mesra; keluarga bandar melayan saudara kampung
+          jenis: sepupu; bandar lawan kampung
+          peribadi: Aisyah sunyi (suami jauh); Balqis memerhati; Nazri tahu dia patut menjauh
+          pihak:
+          - WATAK-001
+          - WATAK-032
+          - WATAK-033
+          sumber: HUB-015
+        HUB-016:
+          arah:
+            isteri->lelaki:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 2
+              kuasa: 4
+            lelaki->isteri:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 7
+              kuasa: 4
+          awam: keluarga yang suaminya bekerja jauh
+          jenis: suami-isteri jarak jauh; pola keluarga
+          peribadi: setiap kepulangan ialah pemeriksaan yang tidak diumumkan
+          pihak:
+          - WATAK-034
+          - WATAK-031
+          - WATAK-039
+          - WATAK-032
+          sumber: HUB-016
+      selepas:
+        HUB-001:
+          arah:
+            WATAK-002->WATAK-005:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 8
+              percaya: 9
+            WATAK-005->WATAK-002:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 6
+              percaya: 9
+          awam: anak berbakti; ibu disayangi
+          jenis: ibu–anak kandung
+          peribadi: beban jagaan tidak diakui
+          pihak:
+          - WATAK-002
+          - WATAK-005
+          sumber: HUB-001
+        HUB-002:
+          arah:
+            WATAK-002->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+            WATAK-031->WATAK-002:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+          awam: anak berjaya bawa barang
+          jenis: ibu–anak kandung
+          peribadi: hadiah bukan pengganti kehadiran
+          pihak:
+          - WATAK-002
+          - WATAK-031
+          sumber: HUB-002
+        HUB-003:
+          arah:
+            WATAK-005->WATAK-031:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+            WATAK-031->WATAK-005:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+          awam: adik-beradik mesra
+          jenis: adik-beradik kandung
+          peribadi: dingin beradab; sindiran halus
+          pihak:
+          - WATAK-005
+          - WATAK-031
+          sumber: HUB-003
+        HUB-004:
+          arah:
+            WATAK-005->WATAK-020:
+              dendam: 6
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+            WATAK-020->WATAK-005:
+              dendam: 1
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+          awam: masih suami isteri
+          jenis: suami–isteri (berasingan)
+          peribadi: benci yang sunyi
+          pihak:
+          - WATAK-005
+          - WATAK-020
+          sumber: HUB-004
+        HUB-005:
+          arah:
+            WATAK-005->WATAK-028:
+              dendam: 8
+              hormat: 2
+              kasih_sayang: 0
+              percaya: 1
+              takut: 2
+            WATAK-028->WATAK-005:
+              dendam: 0
+              hormat: 4
+              kasih_sayang: 1
+              percaya: 3
+              takut: 6
+          awam: tidak bertemu
+          jenis: isteri tua lawan isteri muda
+          peribadi: Halimah benci; Faridah takut
+          pihak:
+          - WATAK-005
+          - WATAK-028
+          sumber: HUB-005
+        HUB-006:
+          arah:
+            WATAK-020->WATAK-028:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 4
+              kuasa: 7
+              percaya: 4
+            WATAK-028->WATAK-020:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 3
+              kuasa: 3
+              percaya: 4
+          awam: pasangan selesa
+          jenis: suami–isteri muda
+          peribadi: Faridah sunyi
+          pihak:
+          - WATAK-020
+          - WATAK-028
+          sumber: HUB-006
+        HUB-007:
+          arah:
+            WATAK-005->anak:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 6
+              kuasa: 7
+            anak->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+              kuasa: 5
+          awam: ibu kuat; anak berbakti
+          jenis: ibu–anak kandung
+          peribadi: kasih tidak rata; Nazri paling disayang
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          - WATAK-024
+          - WATAK-025
+          - WATAK-001
+          sumber: HUB-007
+        HUB-008:
+          arah:
+            WATAK-001->WATAK-002:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 8
+              percaya: 9
+              keinginan: 9
+            WATAK-002->WATAK-001:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 9
+              percaya: 9
+              keinginan: 9
+          awam: nenek dan cucu kesayangan
+          jenis: nenek–cucu; guru–murid
+          peribadi: ilmu diwarisi kepada cucu lelaki; keintiman rutin (070) — tidur berbogel hampir setiap malam; helah pelajaran
+            menyembunyikan keinginan
+          pihak:
+          - WATAK-002
+          - WATAK-001
+          sumber: HUB-008
+        HUB-009:
+          arah:
+            WATAK-001->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 1
+            WATAK-031->WATAK-001:
+              dendam: 2
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 2
+          awam: Mak Ngah dan anak saudara mesra
+          jenis: ibu saudara–anak saudara
+          peribadi: Hashimah melihat Nazri sebagai pintu kepada ilmu
+          pihak:
+          - WATAK-031
+          - WATAK-001
+          sumber: HUB-009
+        HUB-011:
+          arah:
+            WATAK-001->WATAK-028:
+              hormat: 5
+              kasih_sayang: 3
+              keinginan: 1
+            WATAK-028->WATAK-001:
+              hormat: 5
+              kasih_sayang: 4
+              keinginan: 1
+          awam: sopan
+          jenis: anak tiri–ibu tiri
+          peribadi: Halimah curiga
+          pihak:
+          - WATAK-001
+          - WATAK-028
+          sumber: HUB-011
+        HUB-012:
+          arah:
+            WATAK-005->WATAK-006:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+            WATAK-006->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+          awam: ibu dan anak rapat
+          jenis: ibu–anak sulung
+          peribadi: dua-dua menyembunyikan keperitan
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          sumber: HUB-012
+        HUB-013:
+          arah:
+            WATAK-031->anak:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 7
+            anak->WATAK-031:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 5
+          awam: keluarga bandar kemas
+          jenis: ibu–anak; suami–isteri
+          peribadi: Hashimah mahu menang berbanding Halimah
+          pihak:
+          - WATAK-031
+          - WATAK-032
+          - WATAK-033
+          - WATAK-034
+          sumber: HUB-013
+        HUB-014:
+          arah:
+            WATAK-005->menantu:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 5
+            menantu->WATAK-005:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 4
+          awam: keluarga menerima menantu
+          jenis: menantu–ibu mertua
+          peribadi: Halimah menilai menantu ikut apa yang diberi kepada anaknya
+          pihak:
+          - WATAK-023
+          - WATAK-008
+          - WATAK-007
+          - WATAK-039
+          - WATAK-005
+          - WATAK-002
+          sumber: HUB-014
+        HUB-015:
+          arah:
+            WATAK-001->sepupu:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+            WATAK-032->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 3
+              kuasa: 3
+            WATAK-033->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+          awam: sepupu mesra; keluarga bandar melayan saudara kampung
+          jenis: sepupu; bandar lawan kampung
+          peribadi: Aisyah sunyi (suami jauh); Balqis memerhati; Nazri tahu dia patut menjauh
+          pihak:
+          - WATAK-001
+          - WATAK-032
+          - WATAK-033
+          sumber: HUB-015
+        HUB-016:
+          arah:
+            isteri->lelaki:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 2
+              kuasa: 4
+            lelaki->isteri:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 7
+              kuasa: 4
+          awam: keluarga yang suaminya bekerja jauh
+          jenis: suami-isteri jarak jauh; pola keluarga
+          peribadi: setiap kepulangan ialah pemeriksaan yang tidak diumumkan
+          pihak:
+          - WATAK-034
+          - WATAK-031
+          - WATAK-039
+          - WATAK-032
+          sumber: HUB-016
+        HUB-017:
+          arah:
+            WATAK-001->WATAK-004:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 8
+              percaya: 8
+            WATAK-004->WATAK-001:
+              hormat: 8
+              kasih_sayang: 8
+              keinginan: 7
+              percaya: 8
+          awam: saudara dirawat di rumah Nek Odah
+          jenis: pesakit–pembantu bidan; saudara
+          peribadi: malam pertama semasa rawatan (5/5); keluarga palsu seketika; ARC TERTANGGUH (B13)
+          pihak:
+          - WATAK-001
+          - WATAK-004
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-018:
+          arah:
+            WATAK-001->WATAK-003:
+              hormat: 7
+              kasih_sayang: 7
+              keinginan: 9
+              percaya: 8
+            WATAK-003->WATAK-001:
+              hormat: 7
+              kasih_sayang: 8
+              keinginan: 8
+              percaya: 8
+          awam: jiran mesra — Ayie/Kak Ita
+          jenis: jiran bersebelahan; keintiman tersembunyi
+          peribadi: kekasih gelap; keluarga palsu dodoi; rutin Isnin–Sabtu; Lokman tidak tahu
+          pihak:
+          - WATAK-001
+          - WATAK-003
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-019:
+          arah:
+            WATAK-001->WATAK-035:
+              hormat: 9
+              kasih_sayang: 7
+              keinginan: 8
+              percaya: 8
+            WATAK-035->WATAK-001:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 9
+              percaya: 7
+          awam: guru PI menghormati murid cemerlang
+          jenis: guru–murid; ustazah–pelajar T6
+          peribadi: malam pertama bilik PI (20/5); janji rahsia dua hala; hasrat tertekan nota tadabbur; suami tidak tahu
+          pihak:
+          - WATAK-001
+          - WATAK-035
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-020:
+          arah:
+            WATAK-001->WATAK-036:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 7
+              percaya: 8
+            WATAK-036->WATAK-001:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 8
+              percaya: 8
+          awam: rakan karib kohort 6A
+          jenis: teman sebaya; rakan sekolah
+          peribadi: pemberi cepat — kasut Power; rahsia panggung dua hala (18/5); belum ditebus
+          pihak:
+          - WATAK-001
+          - WATAK-036
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-021:
+          arah:
+            WATAK-001->WATAK-037:
+              hormat: 9
+              kasih_sayang: 6
+              keinginan: 6
+              percaya: 8
+            WATAK-037->WATAK-001:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 7
+              percaya: 7
+          awam: cikgu catur dan wakil sekolah
+          jenis: guru catur–bakat; pengiring
+          peribadi: sponsor/upah — tangga ciuman pipi ke sudut bibir; kalah makin terikat; wakil daerah 12 Jun
+          pihak:
+          - WATAK-001
+          - WATAK-037
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+      sebab: 'Backfill Bab 01-08: keinginan rutin Nek-Nazri (070) + lima hubungan intim baharu (Habibah, Rozita, Aminah, Farah,
+        Rohani) — KEPUTUSAN-107 audit pengarang'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-002
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+      laluan_json: fakta
+      sebelum: {}
+      selepas:
+        FAKTA-001:
+          fakta: Nek Odah mengetahui semua hubungan intim Nazri — Nazri jujur dan tidak menipu dia
+          knowers:
+            WATAK-002:
+              saluran: pemerhatian langsung + kejujuran Nazri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-03-12'
+            WATAK-001:
+              saluran: pengetahuan sendiri + kata Nek
+              kepercayaan: pasti
+              diperoleh_pada: '1996-03-12'
+        FAKTA-002:
+          fakta: Nazri dan Habibah berkongsi malam pertama semasa rawatan di rumah Nek Odah (5 Mei 1996) — rahsia antara mereka
+          knowers:
+            WATAK-004:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-05'
+            WATAK-001:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-05'
+            WATAK-002:
+              saluran: tuan rumah — dia hadir dalam rumah
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-06'
+        FAKTA-003:
+          fakta: Rozita tahu Habibah tidur di rumah Nek Odah untuk rawatan dan dia cemburu
+          knowers:
+            WATAK-003:
+              saluran: perbualan halaman + pemerhatian jiran (Bab 04)
+              kepercayaan: tinggi
+              diperoleh_pada: '1996-04-15'
+            WATAK-001:
+              saluran: memerhati muka Rozita semasa cadangan itu
+              kepercayaan: sederhana
+              diperoleh_pada: '1996-04-15'
+        FAKTA-004:
+          fakta: Lokman tidak tahu hubungan Nazri–Rozita; Nek Odah tahu (lampu serambi dinyalakan untuk dia)
+          knowers:
+            WATAK-003:
+              saluran: pengetahuan sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-08'
+            WATAK-001:
+              saluran: pengetahuan sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-08'
+            WATAK-002:
+              saluran: lampu serambi + pintu dapur
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-09'
+        FAKTA-005:
+          fakta: Farah dan Nazri berkongsi rahsia panggung wayang (18 Mei) — wayang tidak dibincang antara mereka
+          knowers:
+            WATAK-036:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-18'
+            WATAK-001:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-18'
+        FAKTA-006:
+          fakta: Suami Aminah (ustaz, watak bayangan) tidak tahu malam pertama 20 Mei — dia percaya isteri sepenuhnya
+          knowers:
+            WATAK-035:
+              saluran: pengetahuan sendiri + janji rahsia
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-20'
+            WATAK-001:
+              saluran: janji rahsia dua hala
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-20'
+        FAKTA-007:
+          fakta: Aminah sedar suaminya tidak pernah memuaskan dia — satu posisi berulang bertahun; hasrat tertekan keluar
+            melalui nota tadabbur
+          knowers:
+            WATAK-035:
+              saluran: dalaman sendiri + nota sewaktu kahwin
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-13'
+            WATAK-001:
+              saluran: membaca nota tertinggal dalam buku tadabbur
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-12'
+      sebab: 'Siapa tahu apa sejak 28 Feb 1996: Nek Odah serba tahu (Nazri jujur); siling antara watak; Rozita cemburu Habibah
+        — jawapan audit pengarang KEPUTUSAN-107'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-003
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/MEMORI_EPISOD.yaml
+      laluan_json: peristiwa
+      sebelum: []
+      selepas:
+      - id: EP-BACKFILL-001
+        pada: '1996-03-12T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama dengan Nek Odah
+        ingatan: 'Helah yang bunyinya pelajaran: "Mai sini. Nek nak tengok apa hang belajar malam ni." Bau kemenyan dan minyak
+          urut; tangan tua yang lebih yakin daripada tangannya sendiri; dia belajar bahawa ilmu diajar turun-temurun, malam,
+          tanpa nama.'
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 1
+        perubahan:
+          keintiman: bermula
+          ilmu: inti diturunkan sepenuhnya
+      - id: EP-BACKFILL-002
+        pada: '1996-03-12T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-002
+        tentang: Malam pertama dengan cucu
+        ingatan: Dia makan dengan tenang, senyum dalam hati. Zakar itu mula di farajnya dan dia yakin ia pasti berulang mencari
+          jalan pulang walaupun berapa ramai faraj lain menunggu. Guru jaga maruah dengan bahasa kelas.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 2
+        perubahan:
+          keintiman: bermula
+          kedudukan: pemegang rahsia keluarga
+      - id: EP-BACKFILL-003
+        pada: '1996-05-05T23:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama Habibah semasa rawatan
+        ingatan: Tiga sesi urut yang berubah menjadi malam; "mengulum"; kedua tapak tangannya menongkat lantai atas bahu Habibah;
+          dia pancut dalam tanpa sedar — kali pertama kawalan ilmunya kalah kepada tubuh.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 3
+        perubahan:
+          keintiman: Habibah bermula
+          kawalan: kehilangan pertama
+      - id: EP-BACKFILL-004
+        pada: '1996-05-05T23:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-004
+        tentang: Malam pertama dengan Nazri
+        ingatan: Rawatan yang dia tunggu sejak sampai; kemban yang longgar tanpa segan; bilik tetamu yang bukan bilik dia;
+          dia memanggil dirinya "Bibah" malam itu — kelegaan dan rindu datang serentak seperti demam.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 4
+        perubahan:
+          keintiman: bermula
+          kerinduan: berakar
+      - id: EP-BACKFILL-005
+        pada: '1996-05-08T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama Rozita — bilik gelap
+        ingatan: Bau kretek dan tuala basah; dia menyelinap masuk dahulu dan menunggu dalam gelap penuh; pelukan dari belakang
+          sebelum pintu sempat dikunci; tangisan Adlina memaksa satu detik keputusan — dia pilih teruskan; keluarga palsu
+          dalam gelap dodoi.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 5
+        perubahan:
+          keintiman: Rozita bermula
+          dilema: anak tidur sebelah
+      - id: EP-BACKFILL-006
+        pada: '1996-05-08T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-003
+        tentang: Malam pertama dengan Ayie
+        ingatan: Pintu dapur tidak pernah dikunci untuk dia; TV kartun dan lullaby jadi topeng bunyi; dia yang memilih teruskan
+          ketika tangisan Adlina; "Sabtu malam nanti, Ita nak lagi, boleh?" — dia yang minta dahulu, dan dia tidak menyesal.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 6
+        perubahan:
+          keintiman: bermula
+          kuasa: dia yang memilih
+      - id: EP-BACKFILL-007
+        pada: '1996-05-11T21:30:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Dapur Rozita — gaya bebas penuh
+        ingatan: Kain batik basah di pinggang; lima pusingan dari sinki ke kerusi; Milo panas dibancuh semasa bogel; perbualan
+          seperti pasangan lama; lampu serambi Nek menyala menunggu dia pulang.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 7
+        perubahan:
+          keintiman: Rozita mendalam
+          ritual: Milo berbogel
+      - id: EP-BACKFILL-008
+        pada: '1996-05-11T21:30:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-003
+        tentang: Dapur sendiri, Milo berbogel
+        ingatan: Bayang mereka di dinding dapur; dia rasa muda semula, seperti sebelum dua anak dan jeti Lokman; dia bancuh
+          Milo sambil bogel dan ketawa itu jujur.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 8
+        perubahan:
+          keintiman: mendalam
+          keyakinan: muda semula
+      - id: EP-BACKFILL-009
+        pada: '1996-05-13T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Ciuman pertama Aminah — kelas tadabbur
+        ingatan: Bau attar; tangan ustazah atas tangan murid tanpa sedar; dia minta upah dan mencium bibir, kemudian melepaskan
+          tepat ketika mula lupa nama — hasrat bergantung sengaja tidak ditunaikan.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 9
+        perubahan:
+          keintinan: Aminah bermula
+          taktik: tunaikan bila waktunya
+      - id: EP-BACKFILL-010
+        pada: '1996-05-13T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-035
+        tentang: Nota lama tertinggal
+        ingatan: 'Buku tadabbur yang dia hulurkan membawa nota zaman muda: cium sampai lupa nama; dari belakang. Dia tersentak
+          membaca sendiri ayatnya; tangan kanan murid itu terasa lagi walaupun kelas sudah bersurai.'
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 10
+        perubahan:
+          hasrat: tertekan terbuka
+          rahsia: terbocor kepada satu orang
+      - id: EP-BACKFILL-011
+        pada: '1996-05-15T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Rohani — sudut bibir
+        ingatan: Upah dua ciuman yang dia tawarkan sendiri "dekat sikit pun tak apa"; singgah sudut bibir, tangan singgah
+          bahu; tangga pipi ke tubuh bermula; dia simpan, tidak ambil.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 11
+        perubahan:
+          keintinan: Rohani eskalasi
+          taktik: tangga
+      - id: EP-BACKFILL-012
+        pada: '1996-05-15T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-037
+        tentang: Rematch minggu depan
+        ingatan: Dia kalah lagi dan makin terikat; tanda nama dan cermin mata tetap kemas tapi tawarannya sendiri longgar;
+          "Cikgu nak rematch minggu depan" — dia yang menunggu.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 12
+        perubahan:
+          keintinan: eskalasi
+          dinamik: kalah makin terikat
+      - id: EP-BACKFILL-013
+        pada: '1996-05-18T18:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Farah — kasut Power dan panggung
+        ingatan: Kasut Power putih saiz sebelas dibayar cepat sebelum sempat ditolak; Sembilu II baris belakang; tangan Farah
+          sendiri letak tangannya antara celah paha; subang emas memantul skrin; "kejap" di bilik air lampu kuning.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 13
+        perubahan:
+          keintinan: Farah bermula
+          ekonomi: kasut Power — hadiah
+      - id: EP-BACKFILL-014
+        pada: '1996-05-18T18:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-036
+        tentang: Panggung dengan Rie
+        ingatan: Dia bayar dua-dua kasut cepat supaya tidak sempat ditolak; klimaksnya tersorok dalam ciuman tanpa bunyi,
+          bertopeng muzik tema; kepala dia atas bahu Nazri dalam bas malam, dan dia tidak peduli nama jadi bahan cakap.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 14
+        perubahan:
+          keintinan: bermula
+          keberanian: dia yang beri cepat
+      - id: EP-BACKFILL-015
+        pada: '1996-05-20T17:15:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama Aminah — bilik PI
+        ingatan: Pintu dikunci oleh dia sendiri; meja guru empat posisi empat klimaks; satu peniti golek hilang bawah meja;
+          azan Maghrib tenggelam sayup di bawah erangan; "Astaghfirullah, sedapnya Nazri"; azan Isyak menutup; confront dan
+          janji rahsia; buku tadabbur dia ambil balik.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 15
+        perubahan:
+          keintinan: Aminah malam pertama
+          rahsia: janji dua hala
+      - id: EP-BACKFILL-016
+        pada: '1996-05-20T17:15:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-035
+        tentang: Duduk, Ustazah
+        ingatan: Dia duduk di kerusi sendiri bila disuruh; istighfarnya pecah penuh di klimaks keempat; dua puluh tahun ladang
+          dibajak dengan cara yang salah oleh suami sendiri; buku tadabbur dia ambil balik kerana rahsia itu terlalu berat
+          untuk ditinggalkan di tangan murid.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 16
+        perubahan:
+          keintinan: malam pertama
+          kesedaran: ladang dibajak salah
+      sebab: 16 episod memor dwi-POV (Nazri + setiap wanita) dengan butiran deria untuk sokongan flashback F3+ — KEPUTUSAN-107
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-004
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/KEADAAN_WATAK.yaml
+      laluan_json: senarai_watak
+      sebelum: {}
+      selepas:
+        WATAK-001:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Aminah: nota dua belum tertunai penuh
+            Rozita: rutin Isnin-Sabtu
+            Farah: hadiah belum ditebus
+            Rohani: jaga air muka cikgu
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-001
+          niat: sedia bertanding catur daerah 12 Jun; tunaikan nota tadabbur bila waktunya
+          obligasi:
+          - wakil sekolah catur
+          - pembantu bidan Nek Odah
+          perasaan:
+            Nazri: tenang, mula faham harga
+            umum: yakin
+          rahsia_digenggam:
+          - semua hubungan intim — rahsia dari dunia
+          - Nek tahu segalanya
+          sumber_daya:
+            baju_sekolah_t6: baju putih + seluar hijau zaitun — Mak beli, Ita gosok, Nek berkat (5 Mei 1996)
+            kasut_power: kasut Power putih ~RM50 — hadiah Farah (18 Mei 1996)
+            pakaian_asal: apa yang ada dalam prosa sejak Bab 01
+          tekanan: 2
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-002:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: keinginan rutin (070)
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-001
+          niat: menunggu cucu pulang setiap malam; merawat pesakit
+          obligasi:
+          - bidan kampung
+          - pemegang ilmu keluarga
+          perasaan:
+            Nek Odah: tenang, senyum dalam hati
+          rahsia_digenggam:
+          - dia tahu segalanya dan membiarkan
+          sumber_daya:
+            rumah: LOK-001 rumah sendiri
+            ilmu: turun-temurun lengkap
+          tekanan: 0
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-003:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: rindu berulang
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-002
+          niat: Sabtu malam nanti, Ita nak lagi
+          obligasi:
+          - anak-anak ke nenek Jumaat-Ahad
+          - Lokman jeti malam
+          perasaan:
+            Rozita: muda semula
+            cemburu: Habibah di rumah Nek
+          rahsia_digenggam:
+          - hubungan dengan Ayie dari Lokman
+          sumber_daya:
+            pintu_dapur: tidak dikunci untuk Ayie
+          tekanan: 0
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-004:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: rindu berakar
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-001
+          niat: rawatan berlanjutan; pulang ke suami Jalil
+          obligasi:
+          - rawatan Nek Odah
+          - suami Jalil (Bandar)
+          perasaan:
+            Habibah: kelegaan bercampur rindu
+          rahsia_digenggam:
+          - malam pertama dengan Nazri
+          sumber_daya: {}
+          tekanan: 3
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-035:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: ketagihan yang menakutkan diri sendiri
+            suami: rasa bersalah
+          keletihan: 2
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-021
+          niat: elak Nazri minggu ini — tapi kerongsang tetap tersamat
+          obligasi:
+          - guru PI sekolah
+          - isteri ustaz
+          perasaan:
+            Aminah: berat, berhati-hati
+            dalaman: takut hanyut
+          rahsia_digenggam:
+          - malam pertama bilik PI
+          sumber_daya:
+            kerongsang: hadiah Nazri kotak "I Love You" — dijaga
+            buku_tadabbur: diambil balik
+          tekanan: 6
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-036:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: rindu yang tak tahu macam mana nak mahu lagi
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-025
+          niat: study sama-sama lagi; tengok tape sekali lagi
+          obligasi:
+          - pelajar T6 kohort 6A
+          perasaan:
+            Farah: senyum senyuman baru — rumah dia dah dilawati
+          rahsia_digenggam:
+          - salah tape — video lucah (siapa punya? tidak ditanya)
+          - panggung 18 Mei
+          sumber_daya:
+            kasut_power_dibeli: RM50 untuk Nazri
+          tekanan: 1
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-037:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: kalah makin terikat
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-021
+          niat: rematch minggu depan; pengiring ke daerah 12 Jun
+          obligasi:
+          - guru catur
+          - pengiring wakil sekolah
+          perasaan:
+            Rohani: bangga pada bakat, resah pada diri
+          rahsia_digenggam:
+          - ciuman sudut bibir — upah eskalasi
+          sumber_daya:
+            cermin_mata: signature kekal semasa intim
+          tekanan: 1
+          terakhir_peristiwa: BACKFILL-BAB01-08
+      sebab: 'Keadaan 7 watak pada akhir Bab 08 (20 Mei 1996): hasrat, obligasi, rahsia, ekonomi (baju sekolah Mak 5/5, kasut
+        Power Farah 18/5) — KEPUTUSAN-107'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-005
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/JAM_INDUK.yaml
+      laluan_json: kanonik_datetime
+      sebelum: '1996-02-28T00:00:00+08:00'
+      selepas: '1996-05-20T22:30:00+08:00'
+      sebab: Jam maju ke akhir Bab 08 (penutup D8) — permulaan Bab 09 regen
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-006
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/JAM_INDUK.yaml
+      laluan_json: cerita_hari
+      sebelum: 0
+      selepas: 81
+      sebab: 28 Feb ke 20 Mei 1996 = 81 hari cerita
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-007
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/JAM_INDUK.yaml
+      laluan_json: id_terakhir_peristiwa
+      sebelum: null
+      selepas: BACKFILL-BAB01-08
+      sebab: 'Peristiwa terakhir diluluskan: backfill kanun Bab 01-08'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+  sumber_peristiwa:
+  - id_peristiwa: BACKFILL-BAB01-08
+    status: DICADANGKAN
+    mula_pada: '1996-05-20T22:30:00+08:00'
+    artifak_sumber:
+      id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+      versi: 1
+    perubahan_keadaan:
+    - id_perubahan: UBAH-001
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+      laluan_json: diad
+      sebelum:
+        HUB-001:
+          arah:
+            WATAK-002->WATAK-005:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 8
+              percaya: 9
+            WATAK-005->WATAK-002:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 6
+              percaya: 9
+          awam: anak berbakti; ibu disayangi
+          jenis: ibu–anak kandung
+          peribadi: beban jagaan tidak diakui
+          pihak:
+          - WATAK-002
+          - WATAK-005
+          sumber: HUB-001
+        HUB-002:
+          arah:
+            WATAK-002->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+            WATAK-031->WATAK-002:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+          awam: anak berjaya bawa barang
+          jenis: ibu–anak kandung
+          peribadi: hadiah bukan pengganti kehadiran
+          pihak:
+          - WATAK-002
+          - WATAK-031
+          sumber: HUB-002
+        HUB-003:
+          arah:
+            WATAK-005->WATAK-031:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+            WATAK-031->WATAK-005:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+          awam: adik-beradik mesra
+          jenis: adik-beradik kandung
+          peribadi: dingin beradab; sindiran halus
+          pihak:
+          - WATAK-005
+          - WATAK-031
+          sumber: HUB-003
+        HUB-004:
+          arah:
+            WATAK-005->WATAK-020:
+              dendam: 6
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+            WATAK-020->WATAK-005:
+              dendam: 1
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+          awam: masih suami isteri
+          jenis: suami–isteri (berasingan)
+          peribadi: benci yang sunyi
+          pihak:
+          - WATAK-005
+          - WATAK-020
+          sumber: HUB-004
+        HUB-005:
+          arah:
+            WATAK-005->WATAK-028:
+              dendam: 8
+              hormat: 2
+              kasih_sayang: 0
+              percaya: 1
+              takut: 2
+            WATAK-028->WATAK-005:
+              dendam: 0
+              hormat: 4
+              kasih_sayang: 1
+              percaya: 3
+              takut: 6
+          awam: tidak bertemu
+          jenis: isteri tua lawan isteri muda
+          peribadi: Halimah benci; Faridah takut
+          pihak:
+          - WATAK-005
+          - WATAK-028
+          sumber: HUB-005
+        HUB-006:
+          arah:
+            WATAK-020->WATAK-028:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 4
+              kuasa: 7
+              percaya: 4
+            WATAK-028->WATAK-020:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 3
+              kuasa: 3
+              percaya: 4
+          awam: pasangan selesa
+          jenis: suami–isteri muda
+          peribadi: Faridah sunyi
+          pihak:
+          - WATAK-020
+          - WATAK-028
+          sumber: HUB-006
+        HUB-007:
+          arah:
+            WATAK-005->anak:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 6
+              kuasa: 7
+            anak->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+              kuasa: 5
+          awam: ibu kuat; anak berbakti
+          jenis: ibu–anak kandung
+          peribadi: kasih tidak rata; Nazri paling disayang
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          - WATAK-024
+          - WATAK-025
+          - WATAK-001
+          sumber: HUB-007
+        HUB-008:
+          arah:
+            WATAK-001->WATAK-002:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 8
+              percaya: 9
+            WATAK-002->WATAK-001:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 9
+              percaya: 9
+          awam: nenek dan cucu kesayangan
+          jenis: nenek–cucu; guru–murid
+          peribadi: ilmu diwarisi kepada cucu lelaki
+          pihak:
+          - WATAK-002
+          - WATAK-001
+          sumber: HUB-008
+        HUB-009:
+          arah:
+            WATAK-001->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 1
+            WATAK-031->WATAK-001:
+              dendam: 2
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 2
+          awam: Mak Ngah dan anak saudara mesra
+          jenis: ibu saudara–anak saudara
+          peribadi: Hashimah melihat Nazri sebagai pintu kepada ilmu
+          pihak:
+          - WATAK-031
+          - WATAK-001
+          sumber: HUB-009
+        HUB-011:
+          arah:
+            WATAK-001->WATAK-028:
+              hormat: 5
+              kasih_sayang: 3
+              keinginan: 1
+            WATAK-028->WATAK-001:
+              hormat: 5
+              kasih_sayang: 4
+              keinginan: 1
+          awam: sopan
+          jenis: anak tiri–ibu tiri
+          peribadi: Halimah curiga
+          pihak:
+          - WATAK-001
+          - WATAK-028
+          sumber: HUB-011
+        HUB-012:
+          arah:
+            WATAK-005->WATAK-006:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+            WATAK-006->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+          awam: ibu dan anak rapat
+          jenis: ibu–anak sulung
+          peribadi: dua-dua menyembunyikan keperitan
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          sumber: HUB-012
+        HUB-013:
+          arah:
+            WATAK-031->anak:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 7
+            anak->WATAK-031:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 5
+          awam: keluarga bandar kemas
+          jenis: ibu–anak; suami–isteri
+          peribadi: Hashimah mahu menang berbanding Halimah
+          pihak:
+          - WATAK-031
+          - WATAK-032
+          - WATAK-033
+          - WATAK-034
+          sumber: HUB-013
+        HUB-014:
+          arah:
+            WATAK-005->menantu:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 5
+            menantu->WATAK-005:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 4
+          awam: keluarga menerima menantu
+          jenis: menantu–ibu mertua
+          peribadi: Halimah menilai menantu ikut apa yang diberi kepada anaknya
+          pihak:
+          - WATAK-023
+          - WATAK-008
+          - WATAK-007
+          - WATAK-039
+          - WATAK-005
+          - WATAK-002
+          sumber: HUB-014
+        HUB-015:
+          arah:
+            WATAK-001->sepupu:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+            WATAK-032->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 3
+              kuasa: 3
+            WATAK-033->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+          awam: sepupu mesra; keluarga bandar melayan saudara kampung
+          jenis: sepupu; bandar lawan kampung
+          peribadi: Aisyah sunyi (suami jauh); Balqis memerhati; Nazri tahu dia patut menjauh
+          pihak:
+          - WATAK-001
+          - WATAK-032
+          - WATAK-033
+          sumber: HUB-015
+        HUB-016:
+          arah:
+            isteri->lelaki:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 2
+              kuasa: 4
+            lelaki->isteri:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 7
+              kuasa: 4
+          awam: keluarga yang suaminya bekerja jauh
+          jenis: suami-isteri jarak jauh; pola keluarga
+          peribadi: setiap kepulangan ialah pemeriksaan yang tidak diumumkan
+          pihak:
+          - WATAK-034
+          - WATAK-031
+          - WATAK-039
+          - WATAK-032
+          sumber: HUB-016
+      selepas:
+        HUB-001:
+          arah:
+            WATAK-002->WATAK-005:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 8
+              percaya: 9
+            WATAK-005->WATAK-002:
+              dendam: 0
+              hormat: 9
+              kasih_sayang: 9
+              kebergantungan: 6
+              percaya: 9
+          awam: anak berbakti; ibu disayangi
+          jenis: ibu–anak kandung
+          peribadi: beban jagaan tidak diakui
+          pihak:
+          - WATAK-002
+          - WATAK-005
+          sumber: HUB-001
+        HUB-002:
+          arah:
+            WATAK-002->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+            WATAK-031->WATAK-002:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 7
+              kebergantungan: 3
+              percaya: 7
+          awam: anak berjaya bawa barang
+          jenis: ibu–anak kandung
+          peribadi: hadiah bukan pengganti kehadiran
+          pihak:
+          - WATAK-002
+          - WATAK-031
+          sumber: HUB-002
+        HUB-003:
+          arah:
+            WATAK-005->WATAK-031:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+            WATAK-031->WATAK-005:
+              dendam: 4
+              hormat: 5
+              kasih_sayang: 6
+              kuasa: 5
+              percaya: 4
+          awam: adik-beradik mesra
+          jenis: adik-beradik kandung
+          peribadi: dingin beradab; sindiran halus
+          pihak:
+          - WATAK-005
+          - WATAK-031
+          sumber: HUB-003
+        HUB-004:
+          arah:
+            WATAK-005->WATAK-020:
+              dendam: 6
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+            WATAK-020->WATAK-005:
+              dendam: 1
+              hormat: 3
+              kasih_sayang: 2
+              kuasa: 7
+              percaya: 2
+          awam: masih suami isteri
+          jenis: suami–isteri (berasingan)
+          peribadi: benci yang sunyi
+          pihak:
+          - WATAK-005
+          - WATAK-020
+          sumber: HUB-004
+        HUB-005:
+          arah:
+            WATAK-005->WATAK-028:
+              dendam: 8
+              hormat: 2
+              kasih_sayang: 0
+              percaya: 1
+              takut: 2
+            WATAK-028->WATAK-005:
+              dendam: 0
+              hormat: 4
+              kasih_sayang: 1
+              percaya: 3
+              takut: 6
+          awam: tidak bertemu
+          jenis: isteri tua lawan isteri muda
+          peribadi: Halimah benci; Faridah takut
+          pihak:
+          - WATAK-005
+          - WATAK-028
+          sumber: HUB-005
+        HUB-006:
+          arah:
+            WATAK-020->WATAK-028:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 4
+              kuasa: 7
+              percaya: 4
+            WATAK-028->WATAK-020:
+              hormat: 4
+              kasih_sayang: 3
+              keinginan: 3
+              kuasa: 3
+              percaya: 4
+          awam: pasangan selesa
+          jenis: suami–isteri muda
+          peribadi: Faridah sunyi
+          pihak:
+          - WATAK-020
+          - WATAK-028
+          sumber: HUB-006
+        HUB-007:
+          arah:
+            WATAK-005->anak:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 6
+              kuasa: 7
+            anak->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+              kuasa: 5
+          awam: ibu kuat; anak berbakti
+          jenis: ibu–anak kandung
+          peribadi: kasih tidak rata; Nazri paling disayang
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          - WATAK-024
+          - WATAK-025
+          - WATAK-001
+          sumber: HUB-007
+        HUB-008:
+          arah:
+            WATAK-001->WATAK-002:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 8
+              percaya: 9
+              keinginan: 9
+            WATAK-002->WATAK-001:
+              hormat: 9
+              kasih_sayang: 9
+              pengetahuan: 9
+              percaya: 9
+              keinginan: 9
+          awam: nenek dan cucu kesayangan
+          jenis: nenek–cucu; guru–murid
+          peribadi: ilmu diwarisi kepada cucu lelaki; keintiman rutin (070) — tidur berbogel hampir setiap malam; helah pelajaran
+            menyembunyikan keinginan
+          pihak:
+          - WATAK-002
+          - WATAK-001
+          sumber: HUB-008
+        HUB-009:
+          arah:
+            WATAK-001->WATAK-031:
+              dendam: 0
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 1
+            WATAK-031->WATAK-001:
+              dendam: 2
+              hormat: 7
+              kasih_sayang: 6
+              keinginan: 2
+          awam: Mak Ngah dan anak saudara mesra
+          jenis: ibu saudara–anak saudara
+          peribadi: Hashimah melihat Nazri sebagai pintu kepada ilmu
+          pihak:
+          - WATAK-031
+          - WATAK-001
+          sumber: HUB-009
+        HUB-011:
+          arah:
+            WATAK-001->WATAK-028:
+              hormat: 5
+              kasih_sayang: 3
+              keinginan: 1
+            WATAK-028->WATAK-001:
+              hormat: 5
+              kasih_sayang: 4
+              keinginan: 1
+          awam: sopan
+          jenis: anak tiri–ibu tiri
+          peribadi: Halimah curiga
+          pihak:
+          - WATAK-001
+          - WATAK-028
+          sumber: HUB-011
+        HUB-012:
+          arah:
+            WATAK-005->WATAK-006:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+            WATAK-006->WATAK-005:
+              hormat: 8
+              kasih_sayang: 8
+              kebergantungan: 5
+          awam: ibu dan anak rapat
+          jenis: ibu–anak sulung
+          peribadi: dua-dua menyembunyikan keperitan
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          sumber: HUB-012
+        HUB-013:
+          arah:
+            WATAK-031->anak:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 7
+            anak->WATAK-031:
+              hormat: 7
+              kasih_sayang: 7
+              kuasa: 5
+          awam: keluarga bandar kemas
+          jenis: ibu–anak; suami–isteri
+          peribadi: Hashimah mahu menang berbanding Halimah
+          pihak:
+          - WATAK-031
+          - WATAK-032
+          - WATAK-033
+          - WATAK-034
+          sumber: HUB-013
+        HUB-014:
+          arah:
+            WATAK-005->menantu:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 5
+            menantu->WATAK-005:
+              hormat: 6
+              kasih_sayang: 5
+              kuasa: 4
+          awam: keluarga menerima menantu
+          jenis: menantu–ibu mertua
+          peribadi: Halimah menilai menantu ikut apa yang diberi kepada anaknya
+          pihak:
+          - WATAK-023
+          - WATAK-008
+          - WATAK-007
+          - WATAK-039
+          - WATAK-005
+          - WATAK-002
+          sumber: HUB-014
+        HUB-015:
+          arah:
+            WATAK-001->sepupu:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+            WATAK-032->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 3
+              kuasa: 3
+            WATAK-033->WATAK-001:
+              hormat: 6
+              kasih_sayang: 5
+              keinginan: 2
+              kuasa: 3
+          awam: sepupu mesra; keluarga bandar melayan saudara kampung
+          jenis: sepupu; bandar lawan kampung
+          peribadi: Aisyah sunyi (suami jauh); Balqis memerhati; Nazri tahu dia patut menjauh
+          pihak:
+          - WATAK-001
+          - WATAK-032
+          - WATAK-033
+          sumber: HUB-015
+        HUB-016:
+          arah:
+            isteri->lelaki:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 2
+              kuasa: 4
+            lelaki->isteri:
+              hormat: 6
+              kasih_sayang: 6
+              keinginan: 7
+              kuasa: 4
+          awam: keluarga yang suaminya bekerja jauh
+          jenis: suami-isteri jarak jauh; pola keluarga
+          peribadi: setiap kepulangan ialah pemeriksaan yang tidak diumumkan
+          pihak:
+          - WATAK-034
+          - WATAK-031
+          - WATAK-039
+          - WATAK-032
+          sumber: HUB-016
+        HUB-017:
+          arah:
+            WATAK-001->WATAK-004:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 8
+              percaya: 8
+            WATAK-004->WATAK-001:
+              hormat: 8
+              kasih_sayang: 8
+              keinginan: 7
+              percaya: 8
+          awam: saudara dirawat di rumah Nek Odah
+          jenis: pesakit–pembantu bidan; saudara
+          peribadi: malam pertama semasa rawatan (5/5); keluarga palsu seketika; ARC TERTANGGUH (B13)
+          pihak:
+          - WATAK-001
+          - WATAK-004
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-018:
+          arah:
+            WATAK-001->WATAK-003:
+              hormat: 7
+              kasih_sayang: 7
+              keinginan: 9
+              percaya: 8
+            WATAK-003->WATAK-001:
+              hormat: 7
+              kasih_sayang: 8
+              keinginan: 8
+              percaya: 8
+          awam: jiran mesra — Ayie/Kak Ita
+          jenis: jiran bersebelahan; keintiman tersembunyi
+          peribadi: kekasih gelap; keluarga palsu dodoi; rutin Isnin–Sabtu; Lokman tidak tahu
+          pihak:
+          - WATAK-001
+          - WATAK-003
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-019:
+          arah:
+            WATAK-001->WATAK-035:
+              hormat: 9
+              kasih_sayang: 7
+              keinginan: 8
+              percaya: 8
+            WATAK-035->WATAK-001:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 9
+              percaya: 7
+          awam: guru PI menghormati murid cemerlang
+          jenis: guru–murid; ustazah–pelajar T6
+          peribadi: malam pertama bilik PI (20/5); janji rahsia dua hala; hasrat tertekan nota tadabbur; suami tidak tahu
+          pihak:
+          - WATAK-001
+          - WATAK-035
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-020:
+          arah:
+            WATAK-001->WATAK-036:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 7
+              percaya: 8
+            WATAK-036->WATAK-001:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 8
+              percaya: 8
+          awam: rakan karib kohort 6A
+          jenis: teman sebaya; rakan sekolah
+          peribadi: pemberi cepat — kasut Power; rahsia panggung dua hala (18/5); belum ditebus
+          pihak:
+          - WATAK-001
+          - WATAK-036
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+        HUB-021:
+          arah:
+            WATAK-001->WATAK-037:
+              hormat: 9
+              kasih_sayang: 6
+              keinginan: 6
+              percaya: 8
+            WATAK-037->WATAK-001:
+              hormat: 8
+              kasih_sayang: 7
+              keinginan: 7
+              percaya: 7
+          awam: cikgu catur dan wakil sekolah
+          jenis: guru catur–bakat; pengiring
+          peribadi: sponsor/upah — tangga ciuman pipi ke sudut bibir; kalah makin terikat; wakil daerah 12 Jun
+          pihak:
+          - WATAK-001
+          - WATAK-037
+          sumber: TRANSAKSI-BACKFILL-BAB01-08
+      sebab: 'Backfill Bab 01-08: keinginan rutin Nek-Nazri (070) + lima hubungan intim baharu (Habibah, Rozita, Aminah, Farah,
+        Rohani) — KEPUTUSAN-107 audit pengarang'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-002
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+      laluan_json: fakta
+      sebelum: {}
+      selepas:
+        FAKTA-001:
+          fakta: Nek Odah mengetahui semua hubungan intim Nazri — Nazri jujur dan tidak menipu dia
+          knowers:
+            WATAK-002:
+              saluran: pemerhatian langsung + kejujuran Nazri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-03-12'
+            WATAK-001:
+              saluran: pengetahuan sendiri + kata Nek
+              kepercayaan: pasti
+              diperoleh_pada: '1996-03-12'
+        FAKTA-002:
+          fakta: Nazri dan Habibah berkongsi malam pertama semasa rawatan di rumah Nek Odah (5 Mei 1996) — rahsia antara mereka
+          knowers:
+            WATAK-004:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-05'
+            WATAK-001:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-05'
+            WATAK-002:
+              saluran: tuan rumah — dia hadir dalam rumah
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-06'
+        FAKTA-003:
+          fakta: Rozita tahu Habibah tidur di rumah Nek Odah untuk rawatan dan dia cemburu
+          knowers:
+            WATAK-003:
+              saluran: perbualan halaman + pemerhatian jiran (Bab 04)
+              kepercayaan: tinggi
+              diperoleh_pada: '1996-04-15'
+            WATAK-001:
+              saluran: memerhati muka Rozita semasa cadangan itu
+              kepercayaan: sederhana
+              diperoleh_pada: '1996-04-15'
+        FAKTA-004:
+          fakta: Lokman tidak tahu hubungan Nazri–Rozita; Nek Odah tahu (lampu serambi dinyalakan untuk dia)
+          knowers:
+            WATAK-003:
+              saluran: pengetahuan sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-08'
+            WATAK-001:
+              saluran: pengetahuan sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-08'
+            WATAK-002:
+              saluran: lampu serambi + pintu dapur
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-09'
+        FAKTA-005:
+          fakta: Farah dan Nazri berkongsi rahsia panggung wayang (18 Mei) — wayang tidak dibincang antara mereka
+          knowers:
+            WATAK-036:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-18'
+            WATAK-001:
+              saluran: pelaku sendiri
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-18'
+        FAKTA-006:
+          fakta: Suami Aminah (ustaz, watak bayangan) tidak tahu malam pertama 20 Mei — dia percaya isteri sepenuhnya
+          knowers:
+            WATAK-035:
+              saluran: pengetahuan sendiri + janji rahsia
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-20'
+            WATAK-001:
+              saluran: janji rahsia dua hala
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-20'
+        FAKTA-007:
+          fakta: Aminah sedar suaminya tidak pernah memuaskan dia — satu posisi berulang bertahun; hasrat tertekan keluar
+            melalui nota tadabbur
+          knowers:
+            WATAK-035:
+              saluran: dalaman sendiri + nota sewaktu kahwin
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-13'
+            WATAK-001:
+              saluran: membaca nota tertinggal dalam buku tadabbur
+              kepercayaan: pasti
+              diperoleh_pada: '1996-05-12'
+      sebab: 'Siapa tahu apa sejak 28 Feb 1996: Nek Odah serba tahu (Nazri jujur); siling antara watak; Rozita cemburu Habibah
+        — jawapan audit pengarang KEPUTUSAN-107'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-003
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/MEMORI_EPISOD.yaml
+      laluan_json: peristiwa
+      sebelum: []
+      selepas:
+      - id: EP-BACKFILL-001
+        pada: '1996-03-12T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama dengan Nek Odah
+        ingatan: 'Helah yang bunyinya pelajaran: "Mai sini. Nek nak tengok apa hang belajar malam ni." Bau kemenyan dan minyak
+          urut; tangan tua yang lebih yakin daripada tangannya sendiri; dia belajar bahawa ilmu diajar turun-temurun, malam,
+          tanpa nama.'
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 1
+        perubahan:
+          keintiman: bermula
+          ilmu: inti diturunkan sepenuhnya
+      - id: EP-BACKFILL-002
+        pada: '1996-03-12T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-002
+        tentang: Malam pertama dengan cucu
+        ingatan: Dia makan dengan tenang, senyum dalam hati. Zakar itu mula di farajnya dan dia yakin ia pasti berulang mencari
+          jalan pulang walaupun berapa ramai faraj lain menunggu. Guru jaga maruah dengan bahasa kelas.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 2
+        perubahan:
+          keintiman: bermula
+          kedudukan: pemegang rahsia keluarga
+      - id: EP-BACKFILL-003
+        pada: '1996-05-05T23:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama Habibah semasa rawatan
+        ingatan: Tiga sesi urut yang berubah menjadi malam; "mengulum"; kedua tapak tangannya menongkat lantai atas bahu Habibah;
+          dia pancut dalam tanpa sedar — kali pertama kawalan ilmunya kalah kepada tubuh.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 3
+        perubahan:
+          keintiman: Habibah bermula
+          kawalan: kehilangan pertama
+      - id: EP-BACKFILL-004
+        pada: '1996-05-05T23:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-004
+        tentang: Malam pertama dengan Nazri
+        ingatan: Rawatan yang dia tunggu sejak sampai; kemban yang longgar tanpa segan; bilik tetamu yang bukan bilik dia;
+          dia memanggil dirinya "Bibah" malam itu — kelegaan dan rindu datang serentak seperti demam.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 4
+        perubahan:
+          keintiman: bermula
+          kerinduan: berakar
+      - id: EP-BACKFILL-005
+        pada: '1996-05-08T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama Rozita — bilik gelap
+        ingatan: Bau kretek dan tuala basah; dia menyelinap masuk dahulu dan menunggu dalam gelap penuh; pelukan dari belakang
+          sebelum pintu sempat dikunci; tangisan Adlina memaksa satu detik keputusan — dia pilih teruskan; keluarga palsu
+          dalam gelap dodoi.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 5
+        perubahan:
+          keintiman: Rozita bermula
+          dilema: anak tidur sebelah
+      - id: EP-BACKFILL-006
+        pada: '1996-05-08T22:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-003
+        tentang: Malam pertama dengan Ayie
+        ingatan: Pintu dapur tidak pernah dikunci untuk dia; TV kartun dan lullaby jadi topeng bunyi; dia yang memilih teruskan
+          ketika tangisan Adlina; "Sabtu malam nanti, Ita nak lagi, boleh?" — dia yang minta dahulu, dan dia tidak menyesal.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 6
+        perubahan:
+          keintiman: bermula
+          kuasa: dia yang memilih
+      - id: EP-BACKFILL-007
+        pada: '1996-05-11T21:30:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Dapur Rozita — gaya bebas penuh
+        ingatan: Kain batik basah di pinggang; lima pusingan dari sinki ke kerusi; Milo panas dibancuh semasa bogel; perbualan
+          seperti pasangan lama; lampu serambi Nek menyala menunggu dia pulang.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 7
+        perubahan:
+          keintiman: Rozita mendalam
+          ritual: Milo berbogel
+      - id: EP-BACKFILL-008
+        pada: '1996-05-11T21:30:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-003
+        tentang: Dapur sendiri, Milo berbogel
+        ingatan: Bayang mereka di dinding dapur; dia rasa muda semula, seperti sebelum dua anak dan jeti Lokman; dia bancuh
+          Milo sambil bogel dan ketawa itu jujur.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 8
+        perubahan:
+          keintiman: mendalam
+          keyakinan: muda semula
+      - id: EP-BACKFILL-009
+        pada: '1996-05-13T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Ciuman pertama Aminah — kelas tadabbur
+        ingatan: Bau attar; tangan ustazah atas tangan murid tanpa sedar; dia minta upah dan mencium bibir, kemudian melepaskan
+          tepat ketika mula lupa nama — hasrat bergantung sengaja tidak ditunaikan.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 9
+        perubahan:
+          keintinan: Aminah bermula
+          taktik: tunaikan bila waktunya
+      - id: EP-BACKFILL-010
+        pada: '1996-05-13T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-035
+        tentang: Nota lama tertinggal
+        ingatan: 'Buku tadabbur yang dia hulurkan membawa nota zaman muda: cium sampai lupa nama; dari belakang. Dia tersentak
+          membaca sendiri ayatnya; tangan kanan murid itu terasa lagi walaupun kelas sudah bersurai.'
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 10
+        perubahan:
+          hasrat: tertekan terbuka
+          rahsia: terbocor kepada satu orang
+      - id: EP-BACKFILL-011
+        pada: '1996-05-15T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Rohani — sudut bibir
+        ingatan: Upah dua ciuman yang dia tawarkan sendiri "dekat sikit pun tak apa"; singgah sudut bibir, tangan singgah
+          bahu; tangga pipi ke tubuh bermula; dia simpan, tidak ambil.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 11
+        perubahan:
+          keintinan: Rohani eskalasi
+          taktik: tangga
+      - id: EP-BACKFILL-012
+        pada: '1996-05-15T17:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-037
+        tentang: Rematch minggu depan
+        ingatan: Dia kalah lagi dan makin terikat; tanda nama dan cermin mata tetap kemas tapi tawarannya sendiri longgar;
+          "Cikgu nak rematch minggu depan" — dia yang menunggu.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 12
+        perubahan:
+          keintinan: eskalasi
+          dinamik: kalah makin terikat
+      - id: EP-BACKFILL-013
+        pada: '1996-05-18T18:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Farah — kasut Power dan panggung
+        ingatan: Kasut Power putih saiz sebelas dibayar cepat sebelum sempat ditolak; Sembilu II baris belakang; tangan Farah
+          sendiri letak tangannya antara celah paha; subang emas memantul skrin; "kejap" di bilik air lampu kuning.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 13
+        perubahan:
+          keintinan: Farah bermula
+          ekonomi: kasut Power — hadiah
+      - id: EP-BACKFILL-014
+        pada: '1996-05-18T18:00:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-036
+        tentang: Panggung dengan Rie
+        ingatan: Dia bayar dua-dua kasut cepat supaya tidak sempat ditolak; klimaksnya tersorok dalam ciuman tanpa bunyi,
+          bertopeng muzik tema; kepala dia atas bahu Nazri dalam bas malam, dan dia tidak peduli nama jadi bahan cakap.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 14
+        perubahan:
+          keintinan: bermula
+          keberanian: dia yang beri cepat
+      - id: EP-BACKFILL-015
+        pada: '1996-05-20T17:15:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-001
+        tentang: Malam pertama Aminah — bilik PI
+        ingatan: Pintu dikunci oleh dia sendiri; meja guru empat posisi empat klimaks; satu peniti golek hilang bawah meja;
+          azan Maghrib tenggelam sayup di bawah erangan; "Astaghfirullah, sedapnya Nazri"; azan Isyak menutup; confront dan
+          janji rahsia; buku tadabbur dia ambil balik.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 15
+        perubahan:
+          keintinan: Aminah malam pertama
+          rahsia: janji dua hala
+      - id: EP-BACKFILL-016
+        pada: '1996-05-20T17:15:00+08:00'
+        cabang: UTAMA
+        pemilik: WATAK-035
+        tentang: Duduk, Ustazah
+        ingatan: Dia duduk di kerusi sendiri bila disuruh; istighfarnya pecah penuh di klimaks keempat; dua puluh tahun ladang
+          dibajak dengan cara yang salah oleh suami sendiri; buku tadabbur dia ambil balik kerana rahsia itu terlalu berat
+          untuk ditinggalkan di tangan murid.
+        sumber: kanun Bab 01-08 (prosa DIKUNCI) + PLOT-RINGKAS-001
+        urutan: 16
+        perubahan:
+          keintinan: malam pertama
+          kesedaran: ladang dibajak salah
+      sebab: 16 episod memor dwi-POV (Nazri + setiap wanita) dengan butiran deria untuk sokongan flashback F3+ — KEPUTUSAN-107
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-004
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/KEADAAN_WATAK.yaml
+      laluan_json: senarai_watak
+      sebelum: {}
+      selepas:
+        WATAK-001:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Aminah: nota dua belum tertunai penuh
+            Rozita: rutin Isnin-Sabtu
+            Farah: hadiah belum ditebus
+            Rohani: jaga air muka cikgu
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-001
+          niat: sedia bertanding catur daerah 12 Jun; tunaikan nota tadabbur bila waktunya
+          obligasi:
+          - wakil sekolah catur
+          - pembantu bidan Nek Odah
+          perasaan:
+            Nazri: tenang, mula faham harga
+            umum: yakin
+          rahsia_digenggam:
+          - semua hubungan intim — rahsia dari dunia
+          - Nek tahu segalanya
+          sumber_daya:
+            baju_sekolah_t6: baju putih + seluar hijau zaitun — Mak beli, Ita gosok, Nek berkat (5 Mei 1996)
+            kasut_power: kasut Power putih ~RM50 — hadiah Farah (18 Mei 1996)
+            pakaian_asal: apa yang ada dalam prosa sejak Bab 01
+          tekanan: 2
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-002:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: keinginan rutin (070)
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-001
+          niat: menunggu cucu pulang setiap malam; merawat pesakit
+          obligasi:
+          - bidan kampung
+          - pemegang ilmu keluarga
+          perasaan:
+            Nek Odah: tenang, senyum dalam hati
+          rahsia_digenggam:
+          - dia tahu segalanya dan membiarkan
+          sumber_daya:
+            rumah: LOK-001 rumah sendiri
+            ilmu: turun-temurun lengkap
+          tekanan: 0
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-003:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: rindu berulang
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-002
+          niat: Sabtu malam nanti, Ita nak lagi
+          obligasi:
+          - anak-anak ke nenek Jumaat-Ahad
+          - Lokman jeti malam
+          perasaan:
+            Rozita: muda semula
+            cemburu: Habibah di rumah Nek
+          rahsia_digenggam:
+          - hubungan dengan Ayie dari Lokman
+          sumber_daya:
+            pintu_dapur: tidak dikunci untuk Ayie
+          tekanan: 0
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-004:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: rindu berakar
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-001
+          niat: rawatan berlanjutan; pulang ke suami Jalil
+          obligasi:
+          - rawatan Nek Odah
+          - suami Jalil (Bandar)
+          perasaan:
+            Habibah: kelegaan bercampur rindu
+          rahsia_digenggam:
+          - malam pertama dengan Nazri
+          sumber_daya: {}
+          tekanan: 3
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-035:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: ketagihan yang menakutkan diri sendiri
+            suami: rasa bersalah
+          keletihan: 2
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-021
+          niat: elak Nazri minggu ini — tapi kerongsang tetap tersamat
+          obligasi:
+          - guru PI sekolah
+          - isteri ustaz
+          perasaan:
+            Aminah: berat, berhati-hati
+            dalaman: takut hanyut
+          rahsia_digenggam:
+          - malam pertama bilik PI
+          sumber_daya:
+            kerongsang: hadiah Nazri kotak "I Love You" — dijaga
+            buku_tadabbur: diambil balik
+          tekanan: 6
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-036:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: rindu yang tak tahu macam mana nak mahu lagi
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-025
+          niat: study sama-sama lagi; tengok tape sekali lagi
+          obligasi:
+          - pelajar T6 kohort 6A
+          perasaan:
+            Farah: senyum senyuman baru — rumah dia dah dilawati
+          rahsia_digenggam:
+          - salah tape — video lucah (siapa punya? tidak ditanya)
+          - panggung 18 Mei
+          sumber_daya:
+            kasut_power_dibeli: RM50 untuk Nazri
+          tekanan: 1
+          terakhir_peristiwa: BACKFILL-BAB01-08
+        WATAK-037:
+          aktif_tarikh_akhir: []
+          hasrat:
+            Nazri: kalah makin terikat
+          keletihan: 0
+          kepercayaan: {}
+          kesihatan: {}
+          lokasi: LOK-021
+          niat: rematch minggu depan; pengiring ke daerah 12 Jun
+          obligasi:
+          - guru catur
+          - pengiring wakil sekolah
+          perasaan:
+            Rohani: bangga pada bakat, resah pada diri
+          rahsia_digenggam:
+          - ciuman sudut bibir — upah eskalasi
+          sumber_daya:
+            cermin_mata: signature kekal semasa intim
+          tekanan: 1
+          terakhir_peristiwa: BACKFILL-BAB01-08
+      sebab: 'Keadaan 7 watak pada akhir Bab 08 (20 Mei 1996): hasrat, obligasi, rahsia, ekonomi (baju sekolah Mak 5/5, kasut
+        Power Farah 18/5) — KEPUTUSAN-107'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-005
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/JAM_INDUK.yaml
+      laluan_json: kanonik_datetime
+      sebelum: '1996-02-28T00:00:00+08:00'
+      selepas: '1996-05-20T22:30:00+08:00'
+      sebab: Jam maju ke akhir Bab 08 (penutup D8) — permulaan Bab 09 regen
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-006
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/JAM_INDUK.yaml
+      laluan_json: cerita_hari
+      sebelum: 0
+      selepas: 81
+      sebab: 28 Feb ke 20 Mei 1996 = 81 hari cerita
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    - id_perubahan: UBAH-007
+      id_peristiwa: BACKFILL-BAB01-08
+      laluan_sasaran: 05_KEADAAN/JAM_INDUK.yaml
+      laluan_json: id_terakhir_peristiwa
+      sebelum: null
+      selepas: BACKFILL-BAB01-08
+      sebab: 'Peristiwa terakhir diluluskan: backfill kanun Bab 01-08'
+      artifak_sumber:
+        id_dokumen: PLOT-RINGKAS-SEGITIGA-LARANGAN-001
+        versi: 1
+    artifak_sumber_sha256: e52d59cae370d3ee939bb306cea0f5fd8b199aa2e50213fed68284f95cbd3f1d
+  asas:
+    05_KEADAAN/KEADAAN_HUBUNGAN.yaml: 0ea2cd07923d5ae9ee3858deaa62badd45d0e03adaf7ee7af9abc22d10cd0969
+    05_KEADAAN/MATRIKS_PENGETAHUAN.yaml: 202130ed9975f155ed6319f53958a168e5eee6c804bffabefe9de6c2255843ac
+    05_KEADAAN/MEMORI_EPISOD.yaml: 56b4d4ec00febc88447c33cc7993bdec7bc0f2e0edaa303100754b97cd81f366
+    05_KEADAAN/KEADAAN_WATAK.yaml: 4ff60596fc720c3f30f10a2ee4c3715c6d478918781be75d19b296441f1998b8
+    05_KEADAAN/JAM_INDUK.yaml: 1f83ec041323480ffe995143d1ef7406340f1083e3dd7d4850cde8fb671b50e5
+  sasaran_selepas:
+    05_KEADAAN/KEADAAN_HUBUNGAN.yaml: 05d91a615495f67023c938d808998a0e318fe86628e625c8767561803bdb5fb0
+    05_KEADAAN/MATRIKS_PENGETAHUAN.yaml: 1ccc2d7100532c84ed6482d086d8a24f71521934307fa41b83a8fba3698476a5
+    05_KEADAAN/MEMORI_EPISOD.yaml: 77f0bdae58fdd8a3065241a48801770ceea43056b2b1f3a2d0365cfaf73840b6
+    05_KEADAAN/KEADAAN_WATAK.yaml: dfff49d4114c9d62d727693f39a99f46d2587b3b303f42ebc876bc61e126f9af
+    05_KEADAAN/JAM_INDUK.yaml: b014d0fc9fac2a0dea9047c320b9214fd0e360a460a8b0c4c7f35b899f431af2

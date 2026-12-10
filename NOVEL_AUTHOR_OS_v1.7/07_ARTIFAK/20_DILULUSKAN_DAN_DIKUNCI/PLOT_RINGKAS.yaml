@@ -1,0 +1,113 @@
+id_dokumen: ART-PLOT-RINGKAS-001
+tajuk: "PLOT RINGKAS — Segitiga Larangan: Fasa Kampung (Bab 1+)"
+jenis_artifak: PLOT_RINGKAS
+versi: 2
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: 2026-10-02
+dicipta_oleh: KECERDASAN_BUATAN_ATAU_PENGGUNA
+gambaran_masukan:
+  id_laluan: LALUAN-PLOT-RINGKAS
+  jam_induk: 2026-10-02
+  versi_sumber:
+  - "02_KANON/PANDUAN_NOVEL.yaml DILULUSKAN_DAN_DIKUNCI"
+  - "02_KANON/PANDUAN_WATAK.yaml DILULUSKAN_DAN_DIKUNCI"
+  - "02_KANON/TAKWIM_KRONOLOGI.yaml DILULUSKAN_DAN_DIKUNCI"
+  - "01_PROJEK/KONTRAK_NARATIF.yaml DILULUSKAN_DAN_DIKUNCI"
+asal_usul:
+- sumber: arahan pengarang 2 Okt 2026 — Bab 1 'Ilmu yang Diturunkan' penuh
+- sumber: 'keputusan kanon: premis, persoalan pusat, konflik Dilema-Rasa, pengakhiran
+    ironik'
+- 'pindaan pengarang 3 Okt 2026: benih awal Halimah dibuang — pemanasan perlahan paling
+  lambat, tiada benih awal'
+kandungan:
+  ringkasan_cerita_satu_ayat: Seorang bidan kampung menurunkan ilmu penunduk kepada cucunya supaya ilmu
+    itu tidak hilang zaman — tetapi ilmu itu memakan penciptanya dahulu, dan kini
+    memakan pewarisnya pula.
+  premis: Ilmu pemanis, penunduk dan penaik aura diajar dan diturunkan oleh Saodah
+    (Nek Odah), bidan kampung Jitra yang sangat dihormati, kepada Nazri cucunya (18)
+    supaya ilmu itu diwarisi dan tidak dilupakan zaman. Ilmu itu menjadikan wanita
+    berdekatan Nazri tertarik dan terbuka nafsu — termasuk ahli keluarga Nazri sendiri.
+    Kesan pertama jatuh kepada penciptanya sendiri.
+  pusat_soalan: 'Seorang anak kampung mewarisi ilmu turun-temurun yang sepatutnya
+    diamalkan demi mengukuhkannya — tetapi demi mencuba, lalu demi kepentingan diri
+    sendiri: adakah dia menguasai ilmu itu, atau ilmu itu yang menguasai dirinya?'
+  pengakhiran_arah: 'IRONIK — Nazri merasakan dia disayangi semua wanita dan dia menyayangi
+    semua wanita yang disetubuhinya, tetapi cinta sejati tidak pernah hadir; segalanya
+    memuaskan nafsu sahaja. (Fasa kampung ialah babak pertama ke arah ini: benih kesombongan
+    dan ketagihan mula ditanam.)'
+  skop: Fasa kampung sahaja (Bab 1 dan seterusnya sehingga harem kampung terbina).
+    Fasa KL/London dirancang berasingan.
+  sebab_teras:
+  - langkah: 1
+    sebab: Haji Osman meninggal (Sep 1988); Halimah bimbang ibunya tinggal bersendirian
+    akibat: Nazri (11) dibawa tinggal bersama Saodah di Felda Jitra — menjadi peneman
+      lalu pembantu bidan
+    kos: Nazri terpisah dari ibu bapanya; Saodah kehilang suami tetapi mendapat pewaris
+      peneman
+  - langkah: 2
+    sebab: Nazri dewasa (18, Sep 1995) dan sudah lama membantu merawat pesakit; Saodah
+      (68) mula merasakan umur tidak berpihak
+    akibat: Sejak Okt 1995 Saodah mengurut zakar Nazri atas nama rawatan membesarkan
+      — sempadan guru-pembantu mula kabur di bawah tangan yang sama
+    kos: Saodah mula berbohong kepada dirinya sendiri (ini rawatan, bukan keinginan)
+  - langkah: 3
+    sebab: Cuti sekolah bermula (~28 Feb 1996); Saodah yakin Nazri pewaris yang layak
+      — ilmu lain (urut) sudah diturunkan, ilmu inti belum
+    akibat: Ilmu penunduk, pemanis dan penaik aura diturunkan kepada Nazri
+    kos: Nazri kini membawa daya yang dia tidak fahami sepenuhnya; Saodah melepaskan
+      kawalan terhadap ilmu itu
+  - langkah: 4
+    sebab: Nazri mengamalkan ilmu selama 2 minggu; aura berubah
+    akibat: "Saodah — sudah menopaus — mula terangsang dan berdenyut setiap kali berselisih dengan cucunya; ilmu yang dia sendiri ajar memakan penciptanya"
+    kos: Saodah kehilangan ketenangan moralnya; alasan mula dibina (sunyi, mengajar,
+      pewaris)
+  - langkah: 5
+    sebab: Nafsu Saodah mengatasi segala alasan; malam itu dia menawarkan diri menjadi
+      yang pertama atas alasan mengajar teknik bersetubuh
+    akibat: Malam pertama (perlahan-ke-ekstrem); sejak itu tidur bersama setiap malam
+      di bilik utama — ruang tilam Haji Osman terbiar 7+ tahun akhirnya diisi
+    kos: Garisan hubungan sedarah nenek-cucu dilintasi secara sedar; Saodah tewas
+      kepada ilmunya sendiri dan tahu itu
+  - langkah: 6
+    sebab: Usia lanjut Saodah tidak mampu memuaskan nafsu muda Nazri yang sentiasa
+      tegang
+    akibat: Saodah mula merancang memperkenalkan wanita pesakit kepada Nazri atas
+      alasan rawatan dibantu pembantunya
+    kos: Saodah berubah dari guru menjadi penyambung dahi — peranan bidannya diperalat
+      untuk mendapatkan tubuh bagi cucunya
+  watak_arka:
+    Nazri: naif peneman-pembantu -> pewaris ilmu -> sedar kuasa tarikannya -> mula
+      menuntut (benih kesombongan dan ketagihan ditanam; arah pengakhiran ironik bermula)
+    Saodah: 'bidan dihormati, guru tegas -> tewas pada ilmu ciptaan sendiri -> penyambung
+      dahi yang memalatkan peranan bidan; dilema moralnya: sedar dosa tetapi alasan
+      sentiasa siap'
+    Rozita: isteri yang nafsunya mati (suis terkunci oleh suami yang tak pandai cari)
+      -> suis dibuka malam Khamis -> ketagihan bermula (pesakit pertama fasa seterusnya)
+    Halimah: "ibu berasingan di KL — watak pemanasan perlahan PALING lambat; TIADA benih awal: ketiadaannya dirasai tetapi perkembangan hubungannya tidak dimulakan awal; perkembangan penuh menunggu fasa Pulang"
+  janji_peta:
+  - janji: Ilmu itu memakan penciptanya dahulu, pewarisnya pula kemudian
+    ditanam: Bab 1 — Saodah tewas kepada ilmunya sendiri
+    dituntun: fasa-fasa berikutnya — Nazri hilang keupayaan mengasihi
+  - janji: Harem terbina dari bilik rawatan bidan
+    ditanam: Bab 1 — alasan rawatan sebagai pintu masuk
+    dituntun: Bab 2+ — Rozita pesakit pertama, kemudian pesakit-pesakit lain
+  - janji: 'Pengakhiran ironik: disayangi semua, mencintai tiada'
+    ditanam: Bab 1 — Nazri mula rasa dihargai/dikehendaki buat pertama kali (kehangatan
+      palsu pertama)
+    dituntun: novel penuh
+  - janji: Dilema moral Saodah tidak selesai dengan malam pertama — ia berlipat ganda
+    ditanam: Bab 1 — alasan sentiasa siap walaupun hati tahu
+    dituntun: setiap pesakit baharu menambah lapisan dosa yang sama
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null
+medan_arahan_kerja: null
+tarikh_kelulusan: '2026-10-02'
+diluluskan_oleh: "pengarang (N N) — kelulusan sembang 3 Okt 2026"

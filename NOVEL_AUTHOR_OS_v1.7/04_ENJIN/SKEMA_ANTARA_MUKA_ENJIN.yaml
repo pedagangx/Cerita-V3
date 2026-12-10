@@ -1,0 +1,21 @@
+id_skema: ENJIN-ANTARA-MUKA-1
+wajib_senarai_medan:
+- id_enjin
+- versi
+- tugas_kelas
+- tujuan
+- senarai_masukan
+- rujukan
+- syarat_wajib
+- proses
+- senarai_keluaran
+- menulis_ke
+- menghasilkan
+- pengesah
+- dasar_kegagalan
+peraturan:
+- "masukan dan rujukan adalah laluan relatif yang jelas"
+- "Pintu keras mendahului generasi calon"
+- "keluaran dan dicadangkan delta adalah berasingan"
+- "tiada enjin menulis terus"
+- "Setiap enjin mempunyai sekurang-kurangnya satu pengesahan."

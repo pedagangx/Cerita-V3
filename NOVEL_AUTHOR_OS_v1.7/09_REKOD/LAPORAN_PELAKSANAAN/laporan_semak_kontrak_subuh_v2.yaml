@@ -1,0 +1,13 @@
+id_laporan: SEMAK-96e2225f104c34d7
+id_proses: SEMAKAN_STRUKTUR_V16
+subjek_laluan_fail: 07_ARTIFAK/10_DALAM_SEMAKAN/KONTRAK-BAB09-SUBUH-BERJEMAAH-001.yaml
+subjek_sha256: 96e2225f104c34d7f69785df804aa0bc2b55c23fb40123b05e1f3a2381486665
+status: LULUS
+semakan:
+- id_semak: STRUKTUR_IDENTITI_KEPUTUSAN_SUMBER
+  status: LULUS
+  butiran: []
+semakan_pengarang_masih_diperlukan: true
+batas: Lulus struktur tidak mengesahkan mutu sastera atau semua fakta. Kelulusan bertandatangan mengesahkan versi dan skop
+  keputusan manusia.
+laporan_sha256: a722a35ff50bb2cb8b63b3b7262fdb10dfbfe7e125e94136dbd61a7cb1b27b8d

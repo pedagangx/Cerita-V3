@@ -1,0 +1,41 @@
+id_audit: "AUDIT-KONTEKS_PENYUSUNAN-2026-09-19T17:59:48.893538+00:00"
+versi_skema: 1.4.0
+id_proses: KONTEKS_PENYUSUNAN
+keterangan: "Konteksnya tepat, terikat, kaya dengan asal usul dan tidak mempunyai peninggalan senyap."
+subjek_laluan_fail: 12_RINTIS/pelaksanaan/rintis-800-perkataan-disahkan/pakej_konteks.yaml
+subjek_sha256: f88cd9a4a084c1849d38763dae2a4febb4f45f6dd1b698a1d7ad2d1438c61af2
+masa_dicipta: '2026-09-19T17:59:48.893846+00:00'
+status: LULUS
+ringkasan:
+  lulus: 6
+  amaran: 0
+  fail: 0
+  disekat: 0
+semakan:
+- id_semak: sedia
+  status: LULUS
+  jenis: MEDAN_SAMA
+  butiran: "sebenar='SEDIA'"
+- id_semak: tiada_penyekat
+  status: LULUS
+  jenis: SENARAI_MAKSIMUM
+  butiran: "panjang=0"
+- id_semak: dimuatkan_senarai_sumber
+  status: LULUS
+  jenis: SENARAI_MIN
+  butiran: "panjang=11"
+- id_semak: terang_keluaran_unit
+  status: LULUS
+  jenis: MEDAN_DALAM
+  butiran: "sebenar='PERKATAAN'"
+- id_semak: penyedia_dasar_permit_tugas
+  status: LULUS
+  jenis: MEDAN_SAMA
+  butiran: "sebenar=Benar"
+- id_semak: pakej_cincangan
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: "sebenar='38a9df61f7a0e2cf0b6082207278a02d32255f5b2c3db609b86c7872d3dd9c44'"
+bukti: {}
+perakuan: {}
+laporan_sha256: b45983cef3b68d6f078a94a1a99535ecbe015ccf49a42403a0515966d557d0e0

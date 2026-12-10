@@ -1,0 +1,60 @@
+id_matriks: SISTEM-KEUPAYAAN-1
+versi: 1.3.0
+makna: "AKTIF bermaksud infrastruktur wujud, bukan kanon khusus projek telah dibekalkan"
+keupayaan:
+- keupayaan: induk_penghalaan
+  keadaan: AKTIF
+  modul:
+  - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+- keupayaan: menaip_artifak
+  keadaan: AKTIF
+  modul:
+  - 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+  - 00_KAWALAN/SKEMA_ARTIFAK
+- keupayaan: ringkas_terperinci_plot
+  keadaan: AKTIF
+  modul:
+  - 04_ENJIN/06_ENJIN_PLOT_RINGKAS.yaml
+  - 04_ENJIN/07_ENJIN_PLOT_TERPERINCI.yaml
+- keupayaan: adegan_prosa_penyuntingan
+  keadaan: AKTIF
+  modul:
+  - 04_ENJIN/08_ENJIN_REKA_BENTUK_ADEGAN.yaml
+  - 04_ENJIN/11_ENJIN_PROSA.yaml
+  - 04_ENJIN/12_ENJIN_PENYUNTINGAN.yaml
+- keupayaan: manuskrip_kompilasi
+  keadaan: AKTIF
+  modul:
+  - 04_ENJIN/17_ENJIN_PENYUSUN_MANUSKRIP.yaml
+  - 11_ALAT/susun_manuskrip.py
+- keupayaan: bahasa_dialog_dialek
+  keadaan: AKTIF_DENGAN_DAERAH_SEMAKAN
+  modul:
+  - 04_ENJIN/13_ENJIN_DIALOG_BAHASA_MELAYU.yaml
+- keupayaan: vokal_cuaca_persekitaran_bunyi
+  keadaan: AKTIF
+  modul:
+  - 04_ENJIN/14_ENJIN_SUARA_DAN_PERSEKITARAN_BUNYI.yaml
+  - 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
+- keupayaan: makna_tersirat_metafora_pemerian_dan_penceritaan
+  keadaan: AKTIF
+  modul:
+  - 04_ENJIN/16_ENJIN_MAKNA_TERSIRAT_DAN_BAHASA_KIASAN.yaml
+- keupayaan: dewasa_keintiman_keselamatan
+  keadaan: AKTIF_DENGAN_MUTLAK_SYARAT
+  modul:
+  - 04_ENJIN/DEWASA_01_ENJIN_KELAYAKAN_DAN_PERSETUJUAN.yaml
+  - 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
+- keupayaan: projek_khusus_kanon
+  keadaan: WAJIB_PROJEK_MASUKAN
+  modul:
+  - 01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml
+- keupayaan: mudah_berubah_atau_tinggi_taruhan_fakta
+  keadaan: WAJIB_LUARAN_PENGESAHAN
+  modul:
+  - 02_KANON/LEJAR_BUKTI_PENYELIDIKAN.yaml
+- keupayaan: penerbitan_pematuhan
+  keadaan: WAJIB_BIDANG_KUASA_DAN_TARIKH
+  modul:
+  - 01_PROJEK/PROFIL_PENERBITAN.yaml

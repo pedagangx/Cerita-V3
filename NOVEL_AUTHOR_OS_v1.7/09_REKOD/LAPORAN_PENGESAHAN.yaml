@@ -1,0 +1,205 @@
+id_laporan: SISTEM-PENGESAHAN-TERKINI
+masa_dijana: '2026-12-10T06:06:12.140518+00:00'
+status: LULUS
+lulus: 49
+amaran: 1
+gagal: 0
+ujian:
+- id_uji: yaml.penguraian
+  status: LULUS
+  butiran: semua fail YAML
+- id_uji: daftar.tiada_senarai_fail
+  status: LULUS
+  butiran: semua fail yang didaftarkan
+- id_uji: daftar.anak_yatim
+  status: LULUS
+  butiran: semua fail didaftarkan
+- id_uji: daftar.pengguna_fail
+  status: LULUS
+  butiran: Setiap fail mempunyai sekurang-kurangnya satu pengguna.
+- id_uji: masa_pelaksanaan.senarai_keluaran_ditadbir
+  status: LULUS
+  butiran: semua 168 keluaran masa larian kitar_hayat/jalankan ditadbir
+- id_uji: masa_pelaksanaan.kawalan_versi
+  status: LULUS
+  butiran: 1.7.0
+- id_uji: laluan.laluan
+  status: LULUS
+  butiran: Semua sasaran laluan wujud
+- id_uji: laluan.luar_talian_simpanan_pengasingan
+  status: LULUS
+  butiran: storan sejuk bukanlah masukan laluan lalai
+- id_uji: pencetus.azam
+  status: LULUS
+  butiran: semua pemicu diselesaikan
+- id_uji: enjin.antara_muka
+  status: LULUS
+  butiran: semua enjin memenuhi antara muka
+- id_uji: formula.berat
+  status: LULUS
+  butiran: semua berat formula 1.0
+- id_uji: rujukan.penggunaan
+  status: LULUS
+  butiran: setiap rujukan mempunyai penggunaan
+- id_uji: rujukan.tiada_tanpa_rujukan
+  status: LULUS
+  butiran: setiap rujukan digunakan
+- id_uji: rujukan.laluan_benar_benar_memuat
+  status: LULUS
+  butiran: setiap laluan yang didakwa benar-benar merujuk failnya
+- id_uji: rujukan.setiap_sumber_laluan_boleh_dimuat
+  status: LULUS
+  butiran: setiap sumber yang diisytihar oleh laluan boleh dimuat
+- id_uji: kanon.perihalan_tubuh_tiada_angka
+  status: LULUS
+  butiran: perihalan tubuh bebas angka — saiz, bentuk dan puting diterangkan, bukan
+    diukur
+- id_uji: rujukan.tiada_seksyen_yatim
+  status: AMARAN
+  butiran:
+  - '27 fail, 1,348,732 aksara (~337,183 token) tidak sampai ke meja penulis. Ini
+    inventori keputusan pengarang: tarik seksyen melalui `rujukan_tambahan`, pecahkan
+    fail, atau buang. Bukan kecacatan yang menghalang penjanaan.'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md: 159/160 seksyen, 100,296/103,867
+    aksara tidak dipilih — cth: "seks [pencetus: #s]"; 1. Pengenalan: Apa Itu Debaran
+    Dilarang?; Prinsip Asas; Perbezaan Debaran Dilarang vs Risiko'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-konflik.md: 122/123
+    seksyen, 96,586/102,259 aksara tidak dipilih — cth: Panduan Penulisan — Struktur
+    Konflik; Panduan Momen Rapuh: Kerentanan Emosi sebagai Pusingan Kekal; 1. Definisi:
+    Apa Itu Momen Rapuh; Prinsip Asas'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-klasik.md: 399/400 seksyen, 90,952/97,003
+    aksara tidak dipilih — cth: Rujukan Klasik; RUJUKAN KLASIK & PENYELIDIKAN MODEN;
+    Indeks Rujukan untuk Novel-Kita; PENGENALAN'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md: 145/146 seksyen, 85,454/88,309
+    aksara tidak dipilih — cth: Panduan Fisiologi; Bahasa Tubuh Seksual: Sebelum,
+    Ketika, Selepas; PENGENALAN; FASA 1: SEBELUM (Antisipasi & Tarikan)'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-ilmu-tradisional.md: 147/148 seksyen,
+    82,814/90,781 aksara tidak dipilih — cth: § ilmu [pencetus: #i]; 1. Pengenalan:
+    Apa Itu Ilmu Pemanis?; Kedudukan dalam Formula Penerimaan; 2. Sumber Rujukan Tradisional'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md: 122/123 seksyen, 79,407/82,256
+    aksara tidak dipilih — cth: "gas-brek [pencetus: #g]"; 1. Pengenalan: Mengapa
+    DORONGAN dan BREK?; Kaitan dengan Formula Penerimaan; 2. Sistem DORONGAN: Gairah
+    Seksual (Skala 1-10)'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-akibat.md: 90/91
+    seksyen, 77,297/79,639 aksara tidak dipilih — cth: Panduan Penulisan — Struktur
+    Akibat; Panduan Akibat: Selepas Adegan — Perubahan Kuasa, Emosi, dan Dinamik;
+    1. Definisi: Apa Itu Akibat; Prinsip Asas'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md: 42/43 seksyen,
+    73,221/78,820 aksara tidak dipilih — cth: Katalog Akta Seks — Rujukan Spesifik
+    Per Akta; A. AKTA FARAJ; 1. Faraj — Mubalik (Pelabuhan); 2. Faraj — Perempuan
+    atas (Gadis lelaki)'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md: 111/114 seksyen, 66,277/73,664
+    aksara tidak dipilih — cth: Panduan Deria & Ruang — Segitiga Larangan; 1. Profil
+    Sensorik per Watak; Nek Odah; Rozita'
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-struktur-tiga-babak.md: 137/140 seksyen,
+    56,126/62,678 aksara tidak dipilih — cth: Premis & Struktur Novel; Premis; 1.
+    Apa Itu Premis?; 1.1 Perbezaan: Premis vs. Logline vs. Sinopsis'
+- id_uji: capaian_semula.pengguna_sahaja
+  status: LULUS
+  butiran: storan sejuk hanya jelas
+- id_uji: dewasa.syarat_wajib
+  status: LULUS
+  butiran: pintu keras dewasa dan invarian tidak bertindih
+- id_uji: dewasa.kontrak_kandungan
+  status: LULUS
+  butiran: Kontrak kandungan melindungi umur dan persetujuan
+- id_uji: kitar_hayat.zon
+  status: LULUS
+  butiran: Semua zon kitaran hayat wujud.
+- id_uji: permulaan.tiada_prosa
+  status: LULUS
+  butiran: projek meninggalkan PENYEDIAAN AWAL melalui keputusan pengarang yang diluluskan;prosa
+    kekal dihalau oleh pintu masa jalan
+- id_uji: bahasa.dbp_pencerita
+  status: LULUS
+  butiran: DBP-piawai narasi dan dasar bukan penggantian
+- id_uji: bahasa.profil_dialek
+  status: LULUS
+  butiran: semua 16 keadaan/wilayah profil terikat dan lengkap
+- id_uji: bahasa.keadaan_suara
+  status: LULUS
+  butiran: negeri suara watak menyokong idiolek dinamik dan memori pengulangan
+- id_uji: persekitaran.iklim_takwim
+  status: LULUS
+  butiran: monsun/intermonsoon "Kelompok dan dasar ketidakpastian"
+- id_uji: persekitaran.keadaan_cuaca
+  status: LULUS
+  butiran: keadaan cuaca meliputi masa, tempat, hujan, angin, cahaya, bunyi dan kegigihan
+- id_uji: persekitaran.keadaan_vokal_persekitaran_bunyi
+  status: LULUS
+  butiran: skema vokal dan akustik lengkap
+- id_uji: dewasa.keintiman_vokal_peralatan
+  status: LULUS
+  butiran: Acara vokal intim dan peralatan angkasa penuh
+- id_uji: dewasa.vokal_peralatan_persetujuan
+  status: LULUS
+  butiran: Kesunyian tidak pernah menjadi persetujuan dan peralatan mempunyai matriks
+    persetujuan yang berasingan.
+- id_uji: teknik_penulisan.keadaan_makna_tersirat
+  status: LULUS
+  butiran: makna tersirat trek permukaan/peribadi Maksud isyarat inferens dan delta
+- id_uji: teknik_penulisan.pengolahan_vektor
+  status: LULUS
+  butiran: Rawatan adegan mempunyai sepuluh kapak bebas.
+- id_uji: teknik_penulisan.tiada_automatik_peningkatan
+  status: LULUS
+  butiran: Rawatan dan brek tidak linear adalah jelas
+- id_uji: penyusun.artifak_senarai_jenis
+  status: LULUS
+  butiran: Semua artifak jenis mempunyai skema dan laluan pengeluar yang dibenarkan.
+- id_uji: penyusun.boleh_dilaksanakan
+  status: LULUS
+  butiran: Pengkompil bukan penulisan berlebihan deterministik mengesahkan kunci dan
+    mengeluarkan senarai
+- id_uji: penyusun.promosi_kontrak
+  status: LULUS
+  butiran: promosi menguatkuasakan skema jenis dan rekod kunci pendamping
+- id_uji: penyusun.laporan_ditandatangani_pengesah
+  status: LULUS
+  butiran: Semakan statik pendawaian sahaja; regresi v1.6 menguji tandatangan skop
+    dan laporan yang dikira semula
+- id_uji: asal_usul.skema_bukti
+  status: LULUS
+  butiran: Pengenalan sumber kebolehgunaan dan keyakinan
+- id_uji: belum_diputuskan.tiada_kosong_pemegang_tempat
+  status: LULUS
+  butiran: Tiada pemegang tempat kosong kekal
+- id_uji: belum_diputuskan.arahan
+  status: LULUS
+  butiran: Semua pilihan projek yang belum diselesaikan mempunyai arahan kecerdasan
+    buatan yang jelas.
+- id_uji: belum_diputuskan.padanan
+  status: LULUS
+  butiran: semua 5 Bidang tidak dapat diselesaikan operasi mempunyai pengikatan resolusi
+    langsung
+- id_uji: masa_pelaksanaan.keluaran_had_800_perkataan
+  status: LULUS
+  butiran: Profil pengeluaran aktif dicapped dengan keras pada 800 perkataan setiap
+    respons
+- id_uji: masa_pelaksanaan.permulaan_spesifikasi_v14
+  status: LULUS
+  butiran: v1.4 arahan pembinaan induk mengikat masa larian 800 perkataan, matriks
+    kualiti dan kitaran hayat
+- id_uji: masa_pelaksanaan.konteks_fail_ditutup
+  status: LULUS
+  butiran: konteks memerlukan artifak yang tepat dan gagal ditutup tanpa gangguan
+    senyap
+- id_uji: masa_pelaksanaan.mutu_syarat_liputan
+  status: LULUS
+  butiran: 20 Proses pengeluaran mempunyai senarai semak
+- id_uji: masa_pelaksanaan.syarat_padanan
+  status: LULUS
+  butiran: semua pengikatan gerbang boleh laku leraikan laluan
+- id_uji: kanon.panggilan_watak_lengkap
+  status: LULUS
+  butiran: setiap fail watak mempunyai blok panggilan lengkap
+- id_uji: kanon.panggilan_tiada_perlanggaran
+  status: LULUS
+  butiran: tiada dua watak berkongsi nama intim atau nama umum
+- id_uji: kanon.panggilan_protagonis_tunggal
+  status: LULUS
+  butiran: protagonis dipanggil 'Rie' umum / 'Ayie' keluarga (KEPUTUSAN-035/038) —
+    tiada 'Ayie' luar keluarga
+- id_uji: pengesah.daftar
+  status: LULUS
+  butiran: Semua pengesahan wujud

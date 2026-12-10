@@ -1,0 +1,68 @@
+---MULA_RESPONS_SISTEM_PENGARANG---
+artifak:
+  id_dokumen: SL-B02-SEGMEN-02
+  tajuk: Ilmu yang Diangkat, bahagian 2
+  jenis_artifak: SEGMEN_PROSA
+  kandungan:
+    id_bab: BAB-02
+    urutan_bab: 2
+    id_adegan: B02-KUNJUNGAN
+    urutan_adegan: 1
+    id_kontrak_adegan_sumber: null
+    indeks_segmen: 2
+    senarai_id_detik:
+    - SUARA
+    segmen_terakhir: false
+    segmen_prosa: |-
+      Nek Odah memasukkan pensel di celah sanggulnya. Perkara sekecil itu melegakan Rozita. Setidak-tidaknya dia akan nampak kalau perempuan itu hendak menulis lagi.
+
+      “Bukan sakit badan,” katanya. “Makan saya habis. Tidur pun elok.”
+
+      “Kalau macam tu, kurang satu kerja aku.”
+
+      Rozita memicit bibir supaya jangan ketawa. Begini pula rupanya menyebut perkara yang telah berbulan-bulan membebani dada. Ada sela untuk ketawa, ada dengung nyamuk di bawah kerusi dan ada juga keinginan yang cukup kuat untuk bercakap tentang berapa mahal harga ais pagi tadi.
+
+      “Di gerai kami tu, kalau saya hulur tangan ke belakang, Lokman tahu apa yang saya nak. Pisau, tali, kain, semua dia tahu. Tak payah pandang. Sampai rumah, saya boleh duduk sebelah dia sepanjang malam. Dia tak nampak pun.”
+
+      “Hang nak dia nampak apa?”
+
+      Kalau di gerai, sudah tentu dia ada jawapan. Berapa kati pun orang tunjuk dengan jari, dia tahu berapa ekor hendak disauk. Bagaimana hendak menyukat yang ini?
+
+      Dia teringat suatu pagi pada awal perkahwinan mereka. Wang baki seorang pelanggan tidak cukup sepuluh sen. Lokman telah menyelongkar saku, laci, kemudian kasut getahnya sendiri, membuatkan pelanggan itu tergelak sampai terlupa menuntut baki. Tengah hari itu Rozita terjumpa duit tersebut di bawah tapak dacing. Lokman menggerudi lubang kecil di tepinya, mengikatnya pada palang gerai dan berpesan, kalau dia perlukan suaminya di tengah sesak orang membeli, ketuklah syiling itu dua kali pada besi. Bunyinya nyaring dan lucu. Sebulan juga mereka menggunakannya untuk memanggil satu sama lain tanpa apa-apa hajat. Sedap rasanya apabila wajah yang dicari itu segera berpaling.
+
+      Syiling itu masih ada. Sekarang, kalau dia mengetuknya, Lokman akan membongkok mengambil sebungkus lagi beg plastik. Selalunya memang itu yang diperlukannya. Itulah yang susah hendak diterangkan. Suaminya boleh berbuat segala yang sepatutnya dan masih membuat dia rasa begitu sepi.
+
+      “Semalam dia belah buah limau untuk saya. Sampai dibuang bijinya. Saya pandang tangan dia dan saya cuba ingat bila kali terakhir saya teringin nak pegang tangan tu.”
+
+      Nek Odah menunggu.
+
+      “Saya tak ingat,” kata Rozita. “Yang saya takut, saya pun dah tak teringin nak ingat.”
+
+      Dari dapur, air berhenti mengalir. Rozita mendengar tutup periuk diletakkan perlahan-lahan di atas simen. Berapa banyak yang sempat didengar budak itu? Alangkah senangnya kalau Nek Odah sekadar mengangguk, membungkus sesuatu dengan kertas dan menyuruhnya pulang. Selama ini dia sangka itulah tujuan dia datang. Sebaliknya dia duduk di sini untuk memberitahu seorang lain bahawa suaminya membuangkan biji limau untuknya. Terasa hendak menangis pula mengenangkan biji limau itu.
+
+      “Hang mahu dia berubah,” kata Nek Odah, “atau hang mahu rasa yang dulu tu balik?”
+
+      “Saya nak tahu sama ada saya masih boleh rasa begitu. Walaupun dia tak berubah.”
+
+      Kali ini dia dapat mendengar suaranya sendiri sampai ke hujung ayat. Nek Odah mengambil pensel dari sanggul. Apabila Rozita memandang tangannya, dia meletakkan pensel itu di atas meja, di sebelah Rozita.
+
+      “Buku ni pun hang jaga sat,” katanya. “Aku nak pi tengok apa yang jadi pada ikan hang. Dari tadi dok senyap sangat di dapur tu.”
+
+      Belum sempat dia bangun, kepala Nazri telah terjulur dari balik pintu. Sebelah tangannya menyembunyikan sesuatu di belakang badan.
+kapsul_sambungan:
+  id_detik_terakhir: SUARA
+  permulaan_segmen_seterusnya: Nazri muncul di pintu dapur sambil menyembunyikan sesuatu. Buku dan pensel dalam
+    jangkauan Rozita.
+  kedudukan_dan_objek_aktif:
+  - Rozita di kerusi
+  - Nek Odah masih di sisi
+  - Nazri di ambang
+  - mangkuk di dapur
+  kesan_emosi_yang_berlarutan:
+  - Rozita merindui rasa ingin memandang dan dipandang
+  tindakan_belum_selesai:
+  - Ketahui apa yang dilakukan Nazri di dapur.
+cadangan_perubahan: []
+ketidakpastian: []
+cadangan_penyuntingan: []
+---TAMAT_RESPONS_SISTEM_PENGARANG---

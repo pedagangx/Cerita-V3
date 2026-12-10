@@ -1,0 +1,11 @@
+id_keadaan: KEADAAN-JALINAN
+jalinan: {}
+janji: {}
+status_jalinan:
+- benih
+- aktif
+- meningkat
+- tidak_aktif
+- dibayar_terpadam
+- ditinggalkan_dengan_sebab
+versi_skema: 1.2.0

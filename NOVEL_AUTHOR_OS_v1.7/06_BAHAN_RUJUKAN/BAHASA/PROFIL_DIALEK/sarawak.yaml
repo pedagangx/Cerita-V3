@@ -1,0 +1,54 @@
+id_profil: DIALEK-SARAWAK
+versi: 1.3.0
+bidang_kuasa: Sarawak
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Sarawak Melayu"
+- "Repertoir berbilang bahasa komuniti"
+kelompok_daerah:
+- Kuching/Samarahan
+- Sri Aman/Betong
+- "Sibu/Bintulu bandar rangkaian"
+- Miri/Limbang
+- "dalaman komuniti"
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - kamek
+  - kitak
+  - sidak
+  kosa_kata:
+  - sik
+  - mok
+  - madah
+  - kenak
+  - polah
+  partikel: []
+  irama:
+  - "Tatabahasa dan kadet Melayu Sarawak"
+  - "ortografi tempatan terpilih"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya lebih awal? Mereka sudah sampai tadi.
+  ringan: Kenak kitak sik madah awal? Sidak dah sampai tadi.
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Bahasa Melayu Sarawak berbeza daripada bahasa Iban, Bidayuh, Melanau dan bahasa setempat yang lain."
+- "Pertemuan bahasa di Miri dan Limbang berbeza daripada Kuching."
+- "Pilih hanya penanda yang wajar dalam sesuatu giliran bertutur."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

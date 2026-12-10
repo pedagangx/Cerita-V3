@@ -1,0 +1,38 @@
+id_pengesah: VAL-ARTIFAK-PENYUSUN
+versi: 1.3.0
+tujuan: "Semak kontrak mengikut jenis artifak, graf naratif dan penyusunan manuskrip dalam urutan yang tekal."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Jenis artifak telah didaftarkan."
+- "Metadata dan medan kandungan wajib tersedia."
+- "Laluan penghasilan diberi kuasa."
+- "Artifak sumber telah diluluskan dan dikunci."
+- "Rujukan kepada kontrak adegan dapat ditemukan."
+- "Nombor urutan bab dan adegan ialah nombor bulat dan setiap kedudukan unik."
+- "Setiap hubungan dalam graf naratif mempunyai sasaran yang sah."
+- "Semua keputusan yang menghalang kerja telah diselesaikan."
+- "Urutan penyusunan dapat dihasilkan semula."
+- "Nilai cincangan kandungan direkodkan."
+- "Artifak sumber terpelihara."
+- "Fail keluaran sedia ada tidak ditulis ganti."
+kegagalan_kod:
+- JENIS_TIDAK_DIKETAHUI_ARTIFAK
+- ARTIFAK_SKEMA_TIADA
+- KANDUNGAN_MEDAN_TIADA
+- UNAUTHORISED_PENERBIT_LALUAN
+- SUMBER_RUJUKAN_TIDAK_DIKUNCI
+- ADEGAN_KONTRAK_BELUM_DIPUTUSKAN
+- URUTAN_KEKUNCI_TIDAK_SAH
+- PENDUA_ADEGAN_KEKUNCI
+- GRAF_TEPI_ROSAK
+- BELUM_DIPUTUSKAN_BINA_PEMBLOKIR
+- NONDETERMINISTIC_URUTAN
+- BINA_CINCANGAN_TIADA
+- SUMBER_RUJUKAN_MUTASI
+- KELUARAN_TULIS_GANTI
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

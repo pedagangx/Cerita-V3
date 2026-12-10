@@ -1,0 +1,424 @@
+arah: true
+awam_peribadi_berpecah: true
+diad:
+  HUB-001:
+    arah:
+      WATAK-002->WATAK-005:
+        dendam: 0
+        hormat: 9
+        kasih_sayang: 9
+        kebergantungan: 8
+        percaya: 9
+      WATAK-005->WATAK-002:
+        dendam: 0
+        hormat: 9
+        kasih_sayang: 9
+        kebergantungan: 6
+        percaya: 9
+    awam: anak berbakti; ibu disayangi
+    jenis: ibu–anak kandung
+    peribadi: beban jagaan tidak diakui
+    pihak:
+    - WATAK-002
+    - WATAK-005
+    sumber: HUB-001
+  HUB-002:
+    arah:
+      WATAK-002->WATAK-031:
+        dendam: 0
+        hormat: 7
+        kasih_sayang: 7
+        kebergantungan: 3
+        percaya: 7
+      WATAK-031->WATAK-002:
+        dendam: 0
+        hormat: 7
+        kasih_sayang: 7
+        kebergantungan: 3
+        percaya: 7
+    awam: anak berjaya bawa barang
+    jenis: ibu–anak kandung
+    peribadi: hadiah bukan pengganti kehadiran
+    pihak:
+    - WATAK-002
+    - WATAK-031
+    sumber: HUB-002
+  HUB-003:
+    arah:
+      WATAK-005->WATAK-031:
+        dendam: 4
+        hormat: 5
+        kasih_sayang: 6
+        kuasa: 5
+        percaya: 4
+      WATAK-031->WATAK-005:
+        dendam: 4
+        hormat: 5
+        kasih_sayang: 6
+        kuasa: 5
+        percaya: 4
+    awam: adik-beradik mesra
+    jenis: adik-beradik kandung
+    peribadi: dingin beradab; sindiran halus
+    pihak:
+    - WATAK-005
+    - WATAK-031
+    sumber: HUB-003
+  HUB-004:
+    arah:
+      WATAK-005->WATAK-020:
+        dendam: 6
+        hormat: 3
+        kasih_sayang: 2
+        kuasa: 7
+        percaya: 2
+      WATAK-020->WATAK-005:
+        dendam: 1
+        hormat: 3
+        kasih_sayang: 2
+        kuasa: 7
+        percaya: 2
+    awam: masih suami isteri
+    jenis: suami–isteri (berasingan)
+    peribadi: benci yang sunyi
+    pihak:
+    - WATAK-005
+    - WATAK-020
+    sumber: HUB-004
+  HUB-005:
+    arah:
+      WATAK-005->WATAK-028:
+        dendam: 8
+        hormat: 2
+        kasih_sayang: 0
+        percaya: 1
+        takut: 2
+      WATAK-028->WATAK-005:
+        dendam: 0
+        hormat: 4
+        kasih_sayang: 1
+        percaya: 3
+        takut: 6
+    awam: tidak bertemu
+    jenis: isteri tua lawan isteri muda
+    peribadi: Halimah benci; Faridah takut
+    pihak:
+    - WATAK-005
+    - WATAK-028
+    sumber: HUB-005
+  HUB-006:
+    arah:
+      WATAK-020->WATAK-028:
+        hormat: 4
+        kasih_sayang: 3
+        keinginan: 4
+        kuasa: 7
+        percaya: 4
+      WATAK-028->WATAK-020:
+        hormat: 4
+        kasih_sayang: 3
+        keinginan: 3
+        kuasa: 3
+        percaya: 4
+    awam: pasangan selesa
+    jenis: suami–isteri muda
+    peribadi: Faridah sunyi
+    pihak:
+    - WATAK-020
+    - WATAK-028
+    sumber: HUB-006
+  HUB-007:
+    arah:
+      WATAK-005->anak:
+        hormat: 8
+        kasih_sayang: 8
+        kebergantungan: 6
+        kuasa: 7
+      anak->WATAK-005:
+        hormat: 8
+        kasih_sayang: 8
+        kebergantungan: 5
+        kuasa: 5
+    awam: ibu kuat; anak berbakti
+    jenis: ibu–anak kandung
+    peribadi: kasih tidak rata; Nazri paling disayang
+    pihak:
+    - WATAK-005
+    - WATAK-006
+    - WATAK-024
+    - WATAK-025
+    - WATAK-001
+    sumber: HUB-007
+  HUB-008:
+    arah:
+      WATAK-001->WATAK-002:
+        hormat: 9
+        kasih_sayang: 9
+        keinginan: 9
+        pengetahuan: 8
+        percaya: 9
+      WATAK-002->WATAK-001:
+        hormat: 9
+        kasih_sayang: 9
+        keinginan: 9
+        pengetahuan: 9
+        percaya: 9
+    awam: nenek dan cucu kesayangan
+    jenis: nenek–cucu; guru–murid
+    peribadi: ilmu diwarisi kepada cucu lelaki; keintiman rutin (070) — tidur berbogel hampir setiap malam; helah pelajaran
+      menyembunyikan keinginan
+    pihak:
+    - WATAK-002
+    - WATAK-001
+    sumber: HUB-008
+  HUB-009:
+    arah:
+      WATAK-001->WATAK-031:
+        dendam: 0
+        hormat: 7
+        kasih_sayang: 6
+        keinginan: 1
+      WATAK-031->WATAK-001:
+        dendam: 2
+        hormat: 7
+        kasih_sayang: 6
+        keinginan: 2
+    awam: Mak Ngah dan anak saudara mesra
+    jenis: ibu saudara–anak saudara
+    peribadi: Hashimah melihat Nazri sebagai pintu kepada ilmu
+    pihak:
+    - WATAK-031
+    - WATAK-001
+    sumber: HUB-009
+  HUB-011:
+    arah:
+      WATAK-001->WATAK-028:
+        hormat: 5
+        kasih_sayang: 3
+        keinginan: 1
+      WATAK-028->WATAK-001:
+        hormat: 5
+        kasih_sayang: 4
+        keinginan: 1
+    awam: sopan
+    jenis: anak tiri–ibu tiri
+    peribadi: Halimah curiga
+    pihak:
+    - WATAK-001
+    - WATAK-028
+    sumber: HUB-011
+  HUB-012:
+    arah:
+      WATAK-005->WATAK-006:
+        hormat: 8
+        kasih_sayang: 8
+        kebergantungan: 5
+      WATAK-006->WATAK-005:
+        hormat: 8
+        kasih_sayang: 8
+        kebergantungan: 5
+    awam: ibu dan anak rapat
+    jenis: ibu–anak sulung
+    peribadi: dua-dua menyembunyikan keperitan
+    pihak:
+    - WATAK-005
+    - WATAK-006
+    sumber: HUB-012
+  HUB-013:
+    arah:
+      WATAK-031->anak:
+        hormat: 7
+        kasih_sayang: 7
+        kuasa: 7
+      anak->WATAK-031:
+        hormat: 7
+        kasih_sayang: 7
+        kuasa: 5
+    awam: keluarga bandar kemas
+    jenis: ibu–anak; suami–isteri
+    peribadi: Hashimah mahu menang berbanding Halimah
+    pihak:
+    - WATAK-031
+    - WATAK-032
+    - WATAK-033
+    - WATAK-034
+    sumber: HUB-013
+  HUB-014:
+    arah:
+      WATAK-005->menantu:
+        hormat: 6
+        kasih_sayang: 5
+        kuasa: 5
+      menantu->WATAK-005:
+        hormat: 6
+        kasih_sayang: 5
+        kuasa: 4
+    awam: keluarga menerima menantu
+    jenis: menantu–ibu mertua
+    peribadi: Halimah menilai menantu ikut apa yang diberi kepada anaknya
+    pihak:
+    - WATAK-023
+    - WATAK-008
+    - WATAK-007
+    - WATAK-039
+    - WATAK-005
+    - WATAK-002
+    sumber: HUB-014
+  HUB-015:
+    arah:
+      WATAK-001->sepupu:
+        hormat: 6
+        kasih_sayang: 5
+        keinginan: 2
+        kuasa: 3
+      WATAK-032->WATAK-001:
+        hormat: 6
+        kasih_sayang: 5
+        keinginan: 3
+        kuasa: 3
+      WATAK-033->WATAK-001:
+        hormat: 6
+        kasih_sayang: 5
+        keinginan: 2
+        kuasa: 3
+    awam: sepupu mesra; keluarga bandar melayan saudara kampung
+    jenis: sepupu; bandar lawan kampung
+    peribadi: Aisyah sunyi (suami jauh); Balqis memerhati; Nazri tahu dia patut menjauh
+    pihak:
+    - WATAK-001
+    - WATAK-032
+    - WATAK-033
+    sumber: HUB-015
+  HUB-016:
+    arah:
+      isteri->lelaki:
+        hormat: 6
+        kasih_sayang: 6
+        keinginan: 2
+        kuasa: 4
+      lelaki->isteri:
+        hormat: 6
+        kasih_sayang: 6
+        keinginan: 7
+        kuasa: 4
+    awam: keluarga yang suaminya bekerja jauh
+    jenis: suami-isteri jarak jauh; pola keluarga
+    peribadi: setiap kepulangan ialah pemeriksaan yang tidak diumumkan
+    pihak:
+    - WATAK-034
+    - WATAK-031
+    - WATAK-039
+    - WATAK-032
+    sumber: HUB-016
+  HUB-017:
+    arah:
+      WATAK-001->WATAK-004:
+        hormat: 8
+        kasih_sayang: 7
+        keinginan: 8
+        percaya: 8
+      WATAK-004->WATAK-001:
+        hormat: 8
+        kasih_sayang: 8
+        keinginan: 7
+        percaya: 8
+    awam: saudara dirawat di rumah Nek Odah
+    jenis: pesakit–pembantu bidan; saudara
+    peribadi: malam pertama semasa rawatan (5/5); keluarga palsu seketika; ARC TERTANGGUH (B13)
+    pihak:
+    - WATAK-001
+    - WATAK-004
+    sumber: TRANSAKSI-BACKFILL-BAB01-08
+  HUB-018:
+    arah:
+      WATAK-001->WATAK-003:
+        hormat: 7
+        kasih_sayang: 7
+        keinginan: 9
+        percaya: 8
+      WATAK-003->WATAK-001:
+        hormat: 7
+        kasih_sayang: 8
+        keinginan: 8
+        percaya: 8
+    awam: jiran mesra — Ayie/Kak Ita
+    jenis: jiran bersebelahan; keintiman tersembunyi
+    peribadi: kekasih gelap; keluarga palsu dodoi; rutin Isnin–Sabtu; Lokman tidak tahu
+    pihak:
+    - WATAK-001
+    - WATAK-003
+    sumber: TRANSAKSI-BACKFILL-BAB01-08
+  HUB-019:
+    arah:
+      WATAK-001->WATAK-035:
+        hormat: 9
+        kasih_sayang: 7
+        keinginan: 8
+        percaya: 8
+      WATAK-035->WATAK-001:
+        hormat: 8
+        kasih_sayang: 7
+        keinginan: 9
+        percaya: 7
+    awam: guru PI menghormati murid cemerlang
+    jenis: guru–murid; ustazah–pelajar T6
+    peribadi: malam pertama bilik PI (20/5); janji rahsia dua hala; hasrat tertekan nota tadabbur; suami tidak tahu
+    pihak:
+    - WATAK-001
+    - WATAK-035
+    sumber: TRANSAKSI-BACKFILL-BAB01-08
+  HUB-020:
+    arah:
+      WATAK-001->WATAK-036:
+        hormat: 8
+        kasih_sayang: 7
+        keinginan: 7
+        percaya: 8
+      WATAK-036->WATAK-001:
+        hormat: 8
+        kasih_sayang: 7
+        keinginan: 8
+        percaya: 8
+    awam: rakan karib kohort 6A
+    jenis: teman sebaya; rakan sekolah
+    peribadi: pemberi cepat — kasut Power; rahsia panggung dua hala (18/5); belum ditebus
+    pihak:
+    - WATAK-001
+    - WATAK-036
+    sumber: TRANSAKSI-BACKFILL-BAB01-08
+  HUB-021:
+    arah:
+      WATAK-001->WATAK-037:
+        hormat: 9
+        kasih_sayang: 6
+        keinginan: 6
+        percaya: 8
+      WATAK-037->WATAK-001:
+        hormat: 8
+        kasih_sayang: 7
+        keinginan: 7
+        percaya: 7
+    awam: cikgu catur dan wakil sekolah
+    jenis: guru catur–bakat; pengiring
+    peribadi: sponsor/upah — tangga ciuman pipi ke sudut bibir; kalah makin terikat; wakil daerah 12 Jun
+    pihak:
+    - WATAK-001
+    - WATAK-037
+    sumber: TRANSAKSI-BACKFILL-BAB01-08
+dimensi:
+- percaya
+- kasih_sayang
+- keinginan
+- hormat
+- takut
+- dendam
+- kebergantungan
+- kuasa
+- pengetahuan
+- komitmen
+- pembaikan_keupayaan_membuat_keputusan
+id_keadaan: KEADAAN-HUBUNGAN
+nota: Nilai diad di bawah ialah keadaan pada mula cerita (28 Feb 1996), disemai daripada garis asas 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml.
+  Nilai berjulat 0-10. Perubahan selepas ini mesti boleh dikesan kepada peristiwa (lihat 05_KEADAAN/LEJAR_PERISTIWA.yaml).
+sebagai_bagi: null
+versi_skema: 1.2.0

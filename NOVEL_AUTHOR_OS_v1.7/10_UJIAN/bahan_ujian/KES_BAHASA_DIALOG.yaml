@@ -1,0 +1,120 @@
+profil_penyelesaian:
+- nama_lain: ganu
+  dijangka: TERENGGANU
+- nama_lain: johor
+  dijangka: JOHOR
+- nama_lain: kedah
+  dijangka: KEDAH
+- nama_lain: kelantan
+  dijangka: KELANTAN
+- nama_lain: kl
+  dijangka: KUALA_LUMPUR
+- nama_lain: kuala lumpur
+  dijangka: KUALA_LUMPUR
+- nama_lain: labuan
+  dijangka: LABUAN
+- nama_lain: malacca
+  dijangka: MELAKA
+- nama_lain: melaka
+  dijangka: MELAKA
+- nama_lain: n9
+  dijangka: NEGERI_SEMBILAN
+- nama_lain: negeri sembilan
+  dijangka: NEGERI_SEMBILAN
+- nama_lain: pahang
+  dijangka: PAHANG
+- nama_lain: penang
+  dijangka: PULAU_PINANG
+- nama_lain: perak
+  dijangka: PERAK
+- nama_lain: perlis
+  dijangka: PERLIS
+- nama_lain: pulau pinang
+  dijangka: PULAU_PINANG
+- nama_lain: putrajaya
+  dijangka: PUTRAJAYA
+- nama_lain: sabah
+  dijangka: SABAH
+- nama_lain: sarawak
+  dijangka: SARAWAK
+- nama_lain: selangor
+  dijangka: SELANGOR
+- nama_lain: terengganu
+  dijangka: TERENGGANU
+wajib_bidang_kuasa:
+- JOHOR
+- KEDAH
+- KELANTAN
+- KUALA_LUMPUR
+- LABUAN
+- MELAKA
+- NEGERI_SEMBILAN
+- PAHANG
+- PERAK
+- PERLIS
+- PULAU_PINANG
+- PUTRAJAYA
+- SABAH
+- SARAWAK
+- SELANGOR
+- TERENGGANU
+kes_pemisahan:
+- id_kes: pencerita_baku
+  lapisan: pencerita
+  dialek_ejaan: false
+  kontrak_wacana_tidak_langsung_bebas: false
+  dijangka: LULUS
+- id_kes: pencerita_uncontracted_dialek
+  lapisan: pencerita
+  dialek_ejaan: true
+  kontrak_wacana_tidak_langsung_bebas: false
+  dijangka: GAGAL
+- id_kes: percuma_tidak_langsung_kontrak
+  lapisan: pencerita
+  dialek_ejaan: true
+  kontrak_wacana_tidak_langsung_bebas: true
+  dijangka: LULUS
+- id_kes: dialog_salam_sejahtera
+  lapisan: dialog
+  dialek_ejaan: true
+  kontrak_wacana_tidak_langsung_bebas: false
+  dijangka: LULUS
+kes_aliran:
+- id_kes: bermotivasi_tukar
+  repertoir: true
+  wacana_tujuan: true
+  pendengar_model: true
+  dijangka: LULUS
+- id_kes: rawak_tukar
+  repertoir: true
+  wacana_tujuan: false
+  pendengar_model: true
+  dijangka: GAGAL
+- id_kes: tidak_diketahui_pendengar
+  repertoir: true
+  wacana_tujuan: true
+  pendengar_model: false
+  dijangka: GAGAL
+kes_anti_katalog:
+- id_kes: ringan_jarang
+  kepekatan: 1
+  penanda_kategori: 1
+  semua_tersedia_kategori_digunakan: false
+  dijangka: LULUS
+- id_kes: senarai_semak_baris
+  kepekatan: 1
+  penanda_kategori: 4
+  semua_tersedia_kategori_digunakan: true
+  dijangka: GAGAL
+- id_kes: pekat_tanpa_semakan
+  kepekatan: 4
+  semakan_penutur_jati: false
+  penanda_kategori: 3
+  semua_tersedia_kategori_digunakan: false
+  dijangka: GAGAL
+- id_kes: pekat_disemak
+  kepekatan: 4
+  semakan_penutur_jati: true
+  penanda_kategori: 3
+  semua_tersedia_kategori_digunakan: false
+  dijangka: LULUS

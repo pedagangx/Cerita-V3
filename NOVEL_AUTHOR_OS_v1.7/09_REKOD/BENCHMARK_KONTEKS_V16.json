@@ -1,0 +1,45 @@
+{
+  "kes": "Permintaan rintis neutral v1.5.1 yang sama; tiada model/API dipanggil. Masa satu larian setempat bukan jaminan prestasi.",
+  "ukuran": [
+    {
+      "versi": "1.5.1",
+      "status": "SEDIA",
+      "sumber": 12,
+      "aksara_sumber": 35258,
+      "aksara_arahan": 40162,
+      "saat": 0.1971,
+      "fail": [
+        "00_KAWALAN/DAFTAR_LALUAN.yaml",
+        "00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md",
+        "00_KAWALAN/DASAR_KONTEKS.yaml",
+        "00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml",
+        "00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml",
+        "01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml",
+        "03_GAYA/LARAS_BAHASA.yaml",
+        "04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml",
+        "06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md",
+        "06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md",
+        "06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md",
+        "KONTEKS_DALAM_PERMINTAAN"
+      ]
+    },
+    {
+      "versi": "1.6.0",
+      "status": "SEDIA",
+      "sumber": 7,
+      "aksara_sumber": 18764,
+      "aksara_arahan": 22479,
+      "saat": 0.2774,
+      "fail": [
+        "00_KAWALAN/DAFTAR_LALUAN.yaml",
+        "00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md",
+        "03_GAYA/LARAS_BAHASA.yaml",
+        "04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml",
+        "06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md",
+        "06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md",
+        "KONTEKS_DALAM_PERMINTAAN"
+      ]
+    }
+  ],
+  "pengurangan_aksara_arahan_peratus": 44.03
+}

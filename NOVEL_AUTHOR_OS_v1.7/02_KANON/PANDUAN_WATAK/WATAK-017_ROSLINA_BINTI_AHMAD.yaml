@@ -1,0 +1,50 @@
+id_dokumen: WATAK-017
+id_watak: WATAK-017
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Roslina binti Ahmad
+  nama_panggilan: Dr. Roslina
+  kelahiran_tarikh: '1957-04-30'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - doktor / wakil kerajaan Malaysia di London
+  - kekasih sulit
+  profil_dialek: kuala_lumpur + inggeris
+  stabil_rupa:
+    buah_dada: penuh, sedikit kendur; puting sederhana
+    punggung: penuh
+    bentuk_tubuh: gempal
+    dinamik_tubuh_per_fasa: umur 38→42
+  panggilan:
+    naratif: Dr. Roslina
+    umum: Dr. Roslina
+    oleh_protagonis: Dr. Roslina → Roslina → Ina
+    kepada_protagonis: Nazri → Sayang
+    intim: Ina
+    intim_daripada: Dr. Roslina
+    nota_panggilan: 'Keputusan pengarang 29 Nov 2026: naratif KEKAL ''Dr. Roslina'' sepanjang cerita —
+      jarak profesional tidak pernah hilang. ''Ina'' hidup hanya dalam dialog intim. Gelaran itu bukan
+      halangan yang diatasi; ia sebahagian daripada hubungan itu.'
+    larangan:
+    - Lina
+  psikologi_intim:
+    dorongan_potensi: kekasih sulit; pelarian kesedihan Nazri selepas Nek Odah meninggal
+    dorongan_yang_membuka: ''
+    brek_asas: status; kerja
+    tabu: —
+    peraturan_seks: —
+    keperluan_batin: Nazri tinggal bersama
+  perancangan_intim:
+    seks_dibuka: 38
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: kekasih suling London
+    lokasi_seks: pejabat; apartmen Roslina (Nazri pindah)
+    cara_pendekatan: momen pejabat
+  status_hubungan: Bujang
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

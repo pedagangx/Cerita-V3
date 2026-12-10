@@ -1,0 +1,36 @@
+id_pengesah: VAL-VOKAL-CUACA-MASA
+versi: 1.3.0
+tujuan: "Semak perubahan suara, keadaan akustik, musim, tempoh siang, cuaca dan kesinambungan persekitaran."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Suara lazim watak disokong oleh sumber atau ditandai sebagai belum diketahui."
+- "Ciri suara tidak diteka daripada stereotaip identiti."
+- "Cara bercakap sesuai dengan tubuh dan emosi semasa. Suara sahaja tidak membuktikan persetujuan."
+- "Kebolehdengaran sepadan dengan jarak, bunyi latar, penghalang dan kelantangan."
+- "Sumber bunyi mempunyai kedudukan dalam ruang."
+- "Musim ditentukan mengikut tempat dan tarikh. Ketidakpastian pada peralihan musim dinyatakan."
+- "Jenis sumber cuaca dan tahap keyakinan dinyatakan."
+- "Permulaan hujan atau angin dan kesannya digambarkan."
+- "Kebasahan permukaan serta kesan suara dan cuaca berterusan selama yang munasabah."
+- "Keadaan cahaya matahari sepadan dengan tempat, tarikh dan waktu."
+- "Cuaca tidak menentukan emosi watak secara automatik."
+kegagalan_kod:
+- VOKAL_STEREOTAIP_INFERENS
+- VOKAL_KEADAAN_TELEPORT
+- KEBOLEHLAKSANAAN_RALAT
+- BUNYI_SUMBER_RUJUKAN_TIADA
+- PERSEKITARAN_BUNYI_KATALOG
+- MUSIM_LOKASI_MASA_RALAT
+- MONSUN_SEMPADAN_TIDAK_PASTI
+- CUACA_SUMBER_RUJUKAN_TIDAK_DINYATAKAN
+- HUJAN_TANPA_PERALIHAN
+- ANGIN_KESAN_TIADA
+- PERMUKAAN_PENGERINGAN_TELEPORT
+- SURIA_FASA_RALAT
+- CUACA_PERASAAN_DEMIMINISME
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

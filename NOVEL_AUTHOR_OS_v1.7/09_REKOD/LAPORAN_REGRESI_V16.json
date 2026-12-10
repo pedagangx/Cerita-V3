@@ -1,0 +1,407 @@
+{
+  "versi": "1.7.0",
+  "masa": "2026-12-10T06:07:53.439638+00:00",
+  "status": "LULUS",
+  "lulus": 99,
+  "gagal": 0,
+  "ujian": [
+    {
+      "id_uji": "test_F01_prosa_disabled_no_output",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F01_provider_gate",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F02_trigger_mismatch",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F02_unknown_route",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F02_unknown_trigger",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_expired_signature",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_fake_report_rejected",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_forged_signature",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_lock_valid_and_read",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_locked_content_tamper",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_replay",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_unsigned_legacy_lock",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_valid_signature",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_wrong_project",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_wrong_reviewer",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F03_wrong_scope",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F04_allowlist_field_rejected",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F04_engine_write_rejected",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F05_locked_import_destination",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F06_traversal",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F06_zone_override",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F07_artifact_direct_path",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F07_no_bulk_character_read",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F08_packet_changed",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F08_packet_rehashed",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F08_stale_control",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F08_stale_source",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F09_mandatory_priority",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F09_mandatory_selector",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F10_final_budget_measured",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F10_task_budget",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_incomplete_stream",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_prompt_no_yaml_alias",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_provider_null",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_reference_list_item",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_response_root_list",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_id_adegan",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_id_bab",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_indeks_segmen",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_segmen_prosa",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_segmen_terakhir",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_senarai_id_detik",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_urutan_adegan",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_type_urutan_bab",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_yaml_alias",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F11_yaml_duplicate",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F12_all_five_output_types",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F12_wrong_response_type",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F12_wrong_source_role_kind",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F13_unresolved_preserved",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_concurrent_commit_one_wins",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_1",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_2",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_3",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_4",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_5",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_6",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_7",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_crash_boundary_8",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_event_time_bound_to_approval",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_stale_transaction",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F14_transaction_success_replay",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F15_adapter_positive_and_duplicate",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F15_checkpoint_backwards",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F15_checkpoint_rebind",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F15_checkpoint_stale_revision",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F16_missing_previous",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F16_reject_id_bab",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F16_reject_id_kontrak_adegan_sumber",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F16_reject_segmen_terakhir",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F16_reject_senarai_id_detik",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F16_valid_assembly",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F17_ages_birthday_and_flashback",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F17_preserve_pov_time_scene",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F17_unknown_outline_field",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F18_dialogue_preserved",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F18_language_heuristics",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F19_historical_state",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F19_initial_not_production",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F19_initial_tamper",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F19_invalid_knowledge",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F19_knowledge_pov_time",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F19_signed_initialisation",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F21_event_history_tamper",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F21_sixty_scenes_replay",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F23_catalog_exact_selection",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F23_catalog_pipeline",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F23_dialect_exact",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_F23_unknown_id",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_RC2_amaran_bahasa",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_RC2_dialog_dan_penegasan",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_RC2_irama_lokasi",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_RC2_kelayakan",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_RC2_memori_episod",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_RC2_pelan_dua_pov",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_V170_irama_diagnostik_tanpa_sasaran",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_V170_laporan_bahasa_memuat_irama",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_cache_returns_independent_copy",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_lifecycle_resit_protected",
+      "status": "LULUS"
+    }
+  ],
+  "mod": "DETERMINISTIK_NEUTRAL_DALAM_SALINAN",
+  "ujian_model_langsung": false
+}

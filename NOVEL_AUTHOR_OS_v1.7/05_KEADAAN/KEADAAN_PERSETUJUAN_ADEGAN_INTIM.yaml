@@ -1,0 +1,48 @@
+id_keadaan: KEADAAN-KEINTIMAN-PERSETUJUAN
+versi_skema: 1.2.0
+id_adegan: null
+peserta: {}
+aktiviti: {}
+skema_peserta:
+  umur_pada_adegan: null
+  umur_disahkan: false
+  rekaan: true
+  keupayaan_membuat_keputusan_jelas: false
+  keadaan_persetujuan: TIDAK_DIKETAHUI
+  dorongan: 0
+  brek: 5
+  senarai_had_mutlak: []
+  senarai_had_anjal: []
+  henti_isyarat: []
+  semak_dalam_pilihan: []
+  jagaan_selepas_perlu: []
+aktiviti_persetujuan_keadaan:
+- TIDAK_DIKETAHUI
+- "TIADA"
+- BUKA_KE_BINCANG
+- YA_AKTIF
+- DITARIK_BALIK
+adegan_mutlak_syarat:
+  semua_rekaan: true
+  minimum_umur: 18
+  umur_diketahui: true
+  keupayaan_membuat_keputusan_jelas: true
+  aktif_khusus_persetujuan: true
+  paksaan_tidak_hadir: true
+  dilarang_tidak_hadir: true
+  mutlak_had_tidak_hadir: true
+  brek_henti_ambang: 4
+debaran_boleh_pengecualian: false
+dorongan_boleh_tersirat_persetujuan: false
+tubuh_respons_boleh_tersirat_persetujuan: false
+ruang_gambaran_semasa: {}
+kedudukan_sejarah: []
+risiko_laras: []
+kesan_susulan_genap_tempoh: []
+peralatan_persetujuan: {}
+vokal_isyarat_kontrak:
+  diucapkan_henti_perkataan: []
+  tidak_lisan_henti_isyarat: []
+  semak_dalam_kaedah: null
+  kebolehlaksanaan_keperluan: JELAS
+  diam_bermaksud_persetujuan: false

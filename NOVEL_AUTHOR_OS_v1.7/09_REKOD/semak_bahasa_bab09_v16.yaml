@@ -1,0 +1,44 @@
+id_laporan: MELAYU-JAMINAN-MUTU-Bab09_uji_v16-2026-12-05T19:12:44.347500+00:00
+versi_skema: 1.5.0
+masa_dicipta: '2026-12-05T19:12:44.347528+00:00'
+laluan_masukan: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/Bab09_uji_v16.md
+masukan_sha256: aa8b37253ef9b944003278f491ae7b4885117e56f6f3400f74989c2dec3cc793
+medan: null
+status: AMARAN
+skop: SARINGAN_AWAL_PERLU_DISERTAI_SEMAKAN_BAHASA_DAN_PERTIMBANGAN_PENUTUR_JATI
+ukuran:
+  perkataan: 8422
+  aksara: 51568
+dasar_dilindungi_bahagian: DIALEK_PERALIHAN_BAHASA_NAMA_DAN_PETIKAN_DIKECUALIKAN_DARIPADA_SEMAKAN_PENCERITA
+dapatan:
+- id_semak: TIDAK_SENGAJA_PERKATAAN_PENDUA
+  tahap_keseriusan: AMARAN
+  mesej: Perkataan berturut-turut berulang.
+  padanan:
+  - astaghfirullah
+- id_semak: SANGAT_PANJANG_AYAT
+  tahap_keseriusan: AMARAN
+  mesej: Ayat melebihi 60 patah perkataan; semak kejelasan.
+  padanan:
+  - '67'
+  - '62'
+  - '100'
+  - '68'
+  - '174'
+  - '238'
+  - '129'
+  - '125'
+  - '70'
+  - '106'
+- id_semak: IRAMA_BERPOTONG
+  tahap_keseriusan: AMARAN
+  mesej: Semak sama ada hentakan disengajakan. Sambung pemerhatian dengan tindakan atau akibat jika sesuai.
+  padanan:
+  - 'Perenggan 12, ayat 4–6: [2, 3, 5] perkataan'
+  - 'Perenggan 56: sekurang-kurangnya 60% ayat mempunyai enam perkataan atau kurang.'
+  - 'Perenggan 56, ayat 1–3: [3, 1, 2] perkataan'
+wajib_manual_semakan: true
+pengesahan_dbp: TIDAK_DIDAKWA
+semakan_dialog: DIPISAHKAN_UNTUK_PENILAIAN_SUARA_DAN_PENUTUR
+ubah_automatik: false
+laporan_sha256: 088449839a949ce1a5bf9ff94b59701db0b1ba15ad813337bbb8603e2dc12ff7

@@ -1,0 +1,26 @@
+id_laporan: SYARAT-LALUAN-ADEGAN-PROSA-2026-11-28T05:57:03.603727+00:00
+versi_skema: 1.5.0
+id_laluan: LALUAN-ADEGAN-PROSA
+masa_dicipta: '2026-11-28T05:57:03.603727+00:00'
+permintaan_laluan_fail: 12_RINTIS/pelaksanaan/bab-02/s01/permintaan.yaml
+permintaan_sha256: 6de7ee241adff019f3ad363463896638c148170827580421ed47006e865d76a5
+sumber_rujukan_senarai_nilai_cincangan:
+  05_KEADAAN/KEADAAN_PROJEK.yaml: 8f77e9a33bddf0e7c2688d554b06f90ad76b7f0ab2fb73d1d0308bb4460cd684
+status: GAGAL
+hasil:
+- id_syarat: PROJEK_IALAH_PENGHASILAN
+  status: LULUS
+  sebenar: PENGHASILAN
+  dijangka: PENGHASILAN
+  butiran: null
+- id_syarat: PROSA_PENJANAAN_DIAKTIFKAN
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: TEPAT_DIKUNCI_ADEGAN_KONTRAK
+  status: GAGAL
+  sebenar: null
+  dijangka: null
+  butiran: 'WAJIB_ARTIFAK_PERANAN: sumber_rujukan_adegan_kontrak'
+laporan_sha256: cc8234c58c13e09109b9ff03b5a468eb69bb09934738368dbcae4c9181f914d1

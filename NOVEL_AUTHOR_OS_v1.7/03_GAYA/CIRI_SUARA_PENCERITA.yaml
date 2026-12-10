@@ -1,0 +1,68 @@
+id_dokumen: GAYA-SUARA
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: PENGGUNA
+naratif_jarak: 'dekat secara lalai (dalam tubuh watak fokus); KECUALIAN: adegan
+  seks diperincikan penuh dalam naratif dekat — tidak dikejapkan; menjauh hanya di
+  pembuka/penutup bab dan detik sedar (mengecut paling dekat)'
+ayat_kecenderungan:
+- ayat panjang mengalir untuk pemanasan perlahan
+- ayat pendek berketuk untuk detik sedar dan orgasma
+- "fragmen untuk wacana tidak langsung bebas (fikiran watak tanpa petik)"
+- ayat deria (bau/sentuh/bunyi) sebagai penanda lokasi
+had_irama_ayat:
+  prinsip: "Naratif mesti MENGALIR. Serpihan pendek ialah penekanan sekali-sekala, bukan tekstur asas. Jika satu perenggan boleh dibaca sebagai senarai, ia rosak."
+  median_patah_minimum: 7
+  nisbah_ayat_pendek_maksimum: 0.15
+  ayat_pendek_patah: 3
+  maksimum_ayat_pendek_berturutan: 2
+  wajib_ayat_panjang_per_perenggan: "Setiap perenggan mengandungi sekurang-kurangnya satu ayat melebihi 12 patah perkataan."
+  serpihan_dibenarkan: "Hanya untuk detik sedar, kejutan, atau orgasma — maksimum 2 berturutan, kemudian kembali mengalir."
+  dilarang:
+  - "Serpihan sebagai tekstur berterusan"
+  - "Perenggan yang keseluruhannya ayat 1-3 patah"
+  - "Mengulang serpihan yang sama (cth 'Bibir rapat.') lebih 2 kali dalam satu adegan"
+  - "Menulis butiran sebagai senarai tindakan berketuk (cth 'Dia baring. Kaki terbuka. Baju masih dipakai.') — gabungkan menjadi ayat mengalir"
+  ujian: "audit-mutu SEGMEN_PROSA semak irama_ayat_aliran"
+imejan_logik:
+- metafora dari dunia kampung (padi, hujan, bumbung zink, minyak urut)
+- metafora tubuh dari bidang perubatan tradisional (urut, akar, tenaga)
+- elak metafora Inggeris terjemahan langsung
+emosi_sekatan: tunjuk dahulu, nama kemudian — emosi fizikal dahulu; penamaan
+  emosi hanya bila watak fokus sedar apa dia rasa
+jenaka: jenaka mesra — sinisme lembut watak dewasa; tiada humor narator dalam
+  adegan intim kecuali humor watak sendiri (gelak gugup watak boleh)
+dilarang_tabiat:
+- kata-kata sifat bertindan (sangat amat)
+- penjelasan emosi terus selepas menunjukkan (menunjuk lalu memberitahu)
+- "keterangan penutur yang berulang-ulang (kata dia, kata dia)"
+- erangan sebagai naratif tanpa petik (mesti dalam petik sebagai dialog)
+- 'gelaran direka untuk watak kanon (cth ''dok'' untuk Nek Odah — panggilan kanon:
+  Nek/Nenek sahaja)'
+- kata ganti 'aku' dalam dialog Nazri dengan Nek Odah (guna 'Rie')
+- ejaan fonetik dialek berlebihan (lengaiq, lamaq, macak, dengaq) — kolokial ya, ejaan
+  songsang tidak
+- "dialog 'dilembutkan' hingga jadi ayat sekolah mekanikal (cth 'Jangan kepenatan nanti.') — loghat dibina melalui irama dan pilihan kata (pergi, sat, tu, nak, ni), bukan melalui ejaan piawai yang kaku"
+positif_contoh:
+- "'Budak ini... macam mana budak ini boleh buat dia rasa begitu?' (wacana tidak langsung bebas Rozita — tiada petik, tiada label)"
+- "'Nek rasa bukan suis hang mati, tapi laki hang yang tak pandai cari.' (dialog loghat Kedah Nek Odah — label ringan)"
+- '''Untuk apa Nek bagi Rie semua ni?'' (dialog Nazri — ganti diri Rie, bukan aku)'
+- "'Nek, sampai bila nak tumbuk tu? Pergi rehat sat, Rie ambil alih.' (loghat Kedah melalui irama ayat — pergi/sat/nak — bukan ejaan songsang, bukan ayat sekolah)"
+negatif_contoh:
+- '''Rozita berasa cemburu dan terangsang pada masa yang sama.'' (memberitahu tanpa
+  menunjukkan)'
+- "'Kata Rozita, \"Saya rasa terangsang.\" Kata Nek Odah, \"Bagus.\" (label mekanikal berulang)"
+dasar_penyelesaian: "Gunakan panduan ini sebagai asas. Dapatkan kelulusan pengarang sebelum menghasilkan prosa rasmi."
+tarikh_kelulusan: '2026-10-02'
+diluluskan_oleh: pengarang — kelulusan naratif 3 Okt 2026
+panggilan_naratif:
+  prinsip: "Panggilan ialah kanun, bukan hiasan. Guna bentuk yang direkod dalam blok `panggilan` fail
+    watak — jangan cipta variasi sendiri."
+  sumber: 02_KANON/PANDUAN_WATAK/WATAK-*.yaml -> watak.panggilan
+  peraturan:
+  - "Guna medan `naratif` sahaja dalam prosa. Jangan guna nama intim dalam naratif."
+  - "Protagonis sentiasa 'Nazri' dalam naratif dan 'Rie' dalam dialog. Tiada 'Ayie'."
+  - "Saodah sentiasa 'Nek Odah' dalam naratif — bukan 'Nek' sahaja."
+  - "Gelaran dan istilah kekeluargaan KEKAL semasa adegan intim: Halimah kekal 'Mak', Hashimah kekal
+    'Mak Ngah', Aminah kekal 'Ustazah'. Jarak tidak runtuh; ia sebahagian daripada ketegangan."
+  - "Hormati medan `larangan` setiap watak (cth: 'Mak' tidak boleh merujuk Saodah)."
+  ujian: audit kanon.panggilan_watak_lengkap / kanon.panggilan_tiada_perlanggaran / kanon.panggilan_protagonis_tunggal

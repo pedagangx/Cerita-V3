@@ -1,0 +1,21 @@
+id_skema: SKEMA-SEGMEN_PROSA-1
+versi: 1.4.0
+jenis_artifak: SEGMEN_PROSA
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+  - id_bab
+  - urutan_bab
+  - id_adegan
+  - urutan_adegan
+  - id_kontrak_adegan_sumber
+  - indeks_segmen
+  - senarai_id_detik
+  - segmen_terakhir
+  - segmen_prosa
+  - kapsul_sambungan
+syarat_tetap:
+  - "indeks_segmen adalah integer positif"
+  - "Segmen bukan akhir mempunyai kapsul sambungan"
+  - "saran mengikut belanjawan keluaran unit yang dipilih"
+  - "keluaran model yang diimport kekal RAFT dan DIPERLUKAN"
+  - "Segmen tidak boleh dipromosikan secara langsung sebagai adegan manuskrip"

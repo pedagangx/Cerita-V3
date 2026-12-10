@@ -1,0 +1,563 @@
+id_dokumen: KANON-HUBUNGAN-KELUARGA
+versi: 1.0.0
+status: DRAF
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+keterangan: >-
+  Peta lapisan hubungan kluster keluarga Felda Jitra (fasa pertama). Setiap lapisan
+  menyatakan jenis ikatan, arah dua hala (apa yang dirasa lawan apa yang ditunjuk),
+  perbezaan awam/peribadi, dimensi asas, ketegangan, benih adegan, dan arka. Benih
+  adegan ialah cara lapisan ini masuk ke dalam novel. Fasa bandar, London dan sekolah
+  menyusul kemudian.
+skop:
+  fasa: 1
+  nama: Felda Jitra — keluarga Nek Odah
+  teras: [WATAK-002, WATAK-005, WATAK-031]
+  sokongan: [WATAK-006, WATAK-024, WATAK-025, WATAK-001, WATAK-020, WATAK-028, WATAK-023, WATAK-008, WATAK-007, WATAK-032, WATAK-033, WATAK-034, WATAK-039]
+  belum_dimasukkan: [London, bandar Dato' Razali, sekolah SMK Rancangan Felda]
+nota_nama_pengarang: >-
+  SELESAI (29 Nov 2026, arahan pengarang): adik Halimah / anak kedua Nek Odah bernama
+  HASHIMAH (WATAK-031, penjahit Bandar Jitra, 42 tahun). Nama Normah dipindahkan kepada
+  anak Habibah (WATAK-010, 15 tahun). Pertukaran ini menyelesaikan percanggahan lama
+  dalam WATAK-010 (peranan "anak Habibah" lawan "adik perempuan Halimah").
+percanggahan_dikesan:
+  - id: HUB-PC-001
+    status: SELESAI (29 Nov 2026)
+    isu: Tarikh lahir adik Halimah (dahulu 1951-06-24) hanya 2 bulan 16 hari selepas Halimah (1951-04-08).
+    penyelesaian: Hashimah (WATAK-031) ditetapkan 1953-06-24 — 42 tahun, 2 tahun lebih muda dari Halimah.
+  - id: HUB-PC-002
+    status: SELESAI (29 Nov 2026)
+    isu: WATAK-010 berperanan "anak Habibah" tetapi peranan_cerita "adik perempuan Halimah".
+    penyelesaian: Pertukaran nama — WATAK-010 kini Normah (anak Habibah); WATAK-031 kini Hashimah (adik Halimah).
+peta_keluarga:
+  ketua: WATAK-002
+  pasangan_ketua: WATAK-021
+  anak_perempuan:
+    - id: WATAK-005
+      nama: Halimah
+      kedudukan: anak sulung
+      tinggal: rumah kayu Felda (10 minit jalan / 4 minit basikal dari rumah Nek Odah)
+    - id: WATAK-031
+      nama: Hashimah
+      kedudukan: anak kedua
+      tinggal: rumah teres Bandar Jitra (LOK-020)
+  cucu_daripada_halimah: [WATAK-006, WATAK-024, WATAK-025, WATAK-001]
+  cucu_daripada_hashimah: [WATAK-032, WATAK-033]
+  menantu: [WATAK-023, WATAK-008, WATAK-007, WATAK-034, WATAK-039]
+  paksi_luar_keluarga:
+    - id: WATAK-020
+      nama: Megat
+      peranan: suami rasmi Halimah (berasingan)
+    - id: WATAK-028
+      nama: Faridah
+      peranan: isteri muda Megat, ibu tiri Nazri
+prinsip_lapisan:
+  - Setiap lapisan ada dua wajah — awam (apa yang kampung lihat) dan peribadi (apa yang sebenarnya).
+  - Setiap lapisan ada arah — rasa satu pihak bukan rasa pihak yang lain.
+  - Lapisan tidak berubah kerana peristiwa tunggal; ia berubah kerana hutang yang tidak dibayar.
+  - Kebencian yang paling kuat ialah kebencian yang tidak boleh diucap (Halimah-Faridah, Halimah-Hashimah).
+  - Lapisan keluarga ialah tekanan latar: ia membentuk kenapa Halimah jadi seperti dia, kenapa Nazri jadi seperti dia.
+lapisan:
+  - id: HUB-001
+    nama: Nek Odah ↔ Halimah
+    pihak: [WATAK-002, WATAK-005]
+    jenis: ibu–anak kandung; jagaan harian
+    ikatan: >-
+      Halimah anak sulung yang tinggal paling dekat. Dialah yang datang setiap hari —
+      pasar, ubat, teman, masak. Nek Odah tidak meminta; Halimah tidak menawarkan.
+      Ia jadi begitu kerana jarak rumah, bukan kerana perjanjian.
+    arah:
+      WATAK-002_ke_WATAK-005:
+        rasa: Kasih yang bercampur bergantung. Halimah anak yang ada di sisi; yang lain ada tetapi jauh.
+        niat: Tidak mahu membebankan; tidak mahu mengaku perlukan bantuan.
+        tunjuk: Sopan, berterima kasih berlebihan, kadang menolak bantuan supaya tidak menyusahkan.
+      WATAK-005_ke_WATAK-002:
+        rasa: Kasih + letih + rasa terpilih. Dia yang menjaga, dia juga yang disayang.
+        niat: Menjaga sepenuh hati; tetapi diam-diam mengharapkan pengiktirafan.
+        tunjuk: Cekap, tidak mengeluh, cepat menawarkan diri sebelum diminta.
+    awam: Anak yang berbakti, ibu yang disayangi. Contoh keluarga.
+    peribadi: Halimah letih dan terperangkap; Nek Odah sedar dan rasa bersalah; kedua-dua tidak pernah bercakap terus.
+    dimensi:
+      percaya: 9
+      kasih_sayang: 9
+      hormat: 9
+      kebergantungan: 8
+      dendam: 0
+    ketegangan: Beban jagaan yang tidak diakui. Halimah tidak boleh mengeluh kerana "anak baik tidak mengeluh".
+    benih_adegan:
+      - Halimah datang pagi dengan nasi bungkus; mengeluh tentang Hashimah dalam nada jenaka yang terlalu tajam.
+      - Nek Odah menyebut nama Hashimah; Halimah membisu seketika sebelum tukar cerita.
+      - Nek Odah memberi Halimah sesuatu (sireh, kain, wang) yang tidak diberi kepada Hashimah — tanda anak emas yang tidak diucap.
+    arka: >-
+      Halimah jadi anak emas kerana dia yang hadir. Apabila ilmu Nek Odah diwarisi kepada
+      Nazri (cucu, bukan anak), Halimah rasa tersisih dari ibunya sendiri — benih keretakan
+      yang tidak pernah dia akui.
+  - id: HUB-002
+    nama: Nek Odah ↔ Hashimah
+    pihak: [WATAK-002, WATAK-031]
+    jenis: ibu–anak kandung; anak di bandar
+    ikatan: >-
+      Hashimah anak kedua, tinggal di Bandar Jitra. Dia balik hujung minggu, bawa kain dan
+      duit. Kehadirannya jarang; pemberiannya kerap.
+    arah:
+      WATAK-002_ke_WATAK-031:
+        rasa: Kasih tetapi jauh. Bangga anak jadi orang bandar; juga rasa ditinggalkan.
+        niat: Tidak mahu menyalahkan; tidak mahu menuntut.
+        tunjuk: Menerima hadiah dengan sopan; mata mencari Halimah.
+      WATAK-031_ke_WATAK-002:
+        rasa: Rasa bersalah yang bertukar jadi pembelaan diri ("aku ada kerja, aku ada keluarga").
+        niat: Menebus ketidakhadiran dengan barang.
+        tunjuk: Sibuk, cekap, banyak bercakap tentang harga dan jahitan.
+    awam: Anak yang berjaya, balik bawa barang. Kampung memuji.
+    peribadi: Hashimah rasa tidak cukup; Nek Odah rasa hadiah bukan pengganti kehadiran.
+    dimensi:
+      percaya: 7
+      kasih_sayang: 7
+      hormat: 7
+      kebergantungan: 3
+      dendam: 2
+    ketegangan: Kehadiran lawan pemberian. Hashimah memberi; Halimah hadir. Ibu tidak pernah menimbang, tetapi kedua-dua anak menimbang sendiri.
+    benih_adegan:
+      - Hashimah balik dengan kain baharu; Nek Odah menerima, memuji kain, tidak memuji anak.
+      - Hashimah menawarkan bawa Nek Odah ke klinik bandar; Nek Odah menolak, mahu Halimah yang teman.
+    arka: >-
+      Hashimah mula datang lebih kerap apabila Nek Odah sakit — bukan kerana kasih, tetapi
+      kerana takut ketinggalan dalam pembahagian (rumah, ilmu, "berkat").
+  - id: HUB-003
+    nama: Halimah ↔ Hashimah
+    pihak: [WATAK-005, WATAK-031]
+    jenis: adik-beradik kandung
+    ikatan: >-
+      Dua perempuan yang terikat oleh hutang yang tidak seorang pun setuju bayar. Halimah
+      membayar dengan kehadiran; Hashimah membayar dengan wang. Masing-masing rasa pihak
+      satu lagi dapat bahagian yang lebih mudah.
+    jawapan_kawan_atau_musuh: >-
+      Bukan musuh terbuka, bukan kawan sejati. "Dingin beradab" — gencatan senjata yang
+      bertahan selagi Nek Odah masih hidup. Selepas itu, tiada apa yang menahannya.
+    arah:
+      WATAK-005_ke_WATAK-031:
+        rasa: Cemburu yang dibungkus jadi simpati. Hashimah ada wang, rumah teres, suami, anak yang boleh sekolah. Halimah ada rumah kayu, suami yang lari, anak yang lumpuh.
+        niat: Tidak mahu mengaku cemburu; mahu Hashimah rasa bersalah tanpa disalahkan.
+        tunjuk: Mesra di depan orang; sindiran halus bila berdua.
+      WATAK-031_ke_WATAK-005:
+        rasa: Rasa bersalah + rasa tidak dihargai. Dia hantar duit, kain; Halimah terima dingin.
+        niat: Mahu diiktiraf sebagai anak yang turut berbakti.
+        tunjuk: Pemurah berlebihan, bercakap tentang pengorbanannya sendiri.
+    awam: Adik-beradik yang mesra. Bergurau, saling menolong di kenduri.
+    peribadi: Dingin, sindiran halus, perbandingan anak dan rumah.
+    dimensi:
+      percaya: 4
+      kasih_sayang: 6
+      hormat: 5
+      kuasa: 5
+      dendam: 4
+    ketegangan: Siapa yang berkorban lebih, dan siapa yang ibu sayang. Hashimah rasa Halimah "menguasai" ibu; Halimah rasa Hashimah "lari" dari tanggungjawab.
+    benih_adegan:
+      - Pertengkaran halus tentang siapa patut bawa Nek Odah ke hospital — dua-dua menawarkan diri, dua-dua tidak mahu yang satu lagi menang.
+      - Hashimah menyindir rumah kayu Halimah; Halimah menyindir suami Hashimah yang jauh.
+      - Halimah menolak duit Hashimah; Hashimah meninggalkannya di atas meja.
+      - Anak-anak dibandingkan — Aisyah/Balqis yang bersekolah tinggi lawan Naimah/Najmuddin yang hidup susah.
+    arka: >-
+      Memuncak apabila warisan ilmu Nek Odah jatuh kepada Nazri (anak Halimah). Hashimah,
+      yang paling berminat ilmu sejak muda tetapi tidak pernah diajar, rasa Halimah
+      "menang" sekali lagi. Selepas kematian Nek Odah, gencatan senjata tamat.
+  - id: HUB-004
+    nama: Halimah ↔ Megat
+    pihak: [WATAK-005, WATAK-020]
+    jenis: suami–isteri (berasingan, masih berkahwin)
+    ikatan: >-
+      Megat meninggalkan Halimah kira-kira lima tahun lalu untuk Faridah. Dia masih
+      suami sah di atas kertas, masih bakhil dengan wang, masih datang sesekali untuk
+      urusan yang tidak melibatkan Halimah.
+    arah:
+      WATAK-005_ke_WATAK-020:
+        rasa: Marah yang sudah jadi sunyi. Dulu cinta; sekarang benci yang tidak dibakar lagi.
+        niat: Tidak mahu bercerai (malu, atau takut kehilangan status isteri sah).
+        tunjuk: Sopan beku bila bertemu; tidak menyebut namanya di depan anak-anak.
+      WATAK-020_ke_WATAK-005:
+        rasa: Acuh. Halimah "sudah tua, tidak berguna".
+        niat: Menghantar sedikit wang untuk mengekalkan kawalan, bukan tanggungjawab.
+        tunjuk: Jarang balik; bila balik, cepat pergi.
+    awam: Masih suami isteri.
+    peribadi: Halimah benci; Megat acuh.
+    dimensi:
+      percaya: 2
+      kasih_sayang: 2
+      hormat: 3
+      dendam: 6
+      kuasa: 7
+    ketegangan: Halimah tidak boleh membenci dengan bebas kerana dia masih bergantung pada nama Megat untuk maruah.
+    benih_adegan:
+      - Megat balik kampung untuk urusan tanah; Halimah menyambut dengan sopan beku, tidak menjemput masuk.
+      - Wang bulanan yang tidak cukup; Halimah mengira di depan anak, tidak mengeluh.
+    arka: Megat mungkin datang semula untuk sesuatu; atau Halimah akhirnya melepaskan tanpa pernah mengucap.
+  - id: HUB-005
+    nama: Halimah ↔ Faridah
+    pihak: [WATAK-005, WATAK-028]
+    jenis: isteri tua lawan isteri muda (isteri Megat)
+    ikatan: >-
+      Faridah ialah apa yang Halimah dahulu — muda, diingini, dipilih. Setiap kali Halimah
+      melihat Faridah, dia melihat penggantinya. Kebencian ini bukan sekadar cemburu; ia
+      penghinaan yang hidup.
+    arah:
+      WATAK-005_ke_WATAK-028:
+        rasa: Benci. Faridah curi suami, curi kebahagiaan, curi masa depan rumah tangga.
+        niat: Tidak mahu Faridah dekat dengan anak-anaknya — terutama Nazri.
+        tunjuk: Berpaling di pasar; membisu bila nama Faridah disebut.
+      WATAK-028_ke_WATAK-005:
+        rasa: Takut + rasa bersalah + sedikit rasa tidak bersalah (dia tidak paksa Megat).
+        niat: Mahu berbaik; mahu dilihat bukan perampas.
+        tunjuk: Cuba menyapa; ditolak; berundur.
+    awam: Tidak bertemu. Kalau bertemu, sopan.
+    peribadi: Halimah benci; Faridah takut.
+    dimensi:
+      percaya: 1
+      kasih_sayang: 0
+      hormat: 2
+      takut: 6
+      dendam: 8
+    ketegangan: >-
+      Halimah tidak boleh melawan Faridah secara terbuka — Faridah juga isteri sah. Jadi
+      kebencian jadi racun dalaman. Lebih parah: Nazri ialah orang terakhir yang "milik"
+      Halimah. Jika Faridah (ibu tiri, muda, serumah dengan Megat) mengambil Nazri juga,
+      Halimah tiada apa-apa lagi.
+    benih_adegan:
+      - Halimah melihat Faridah di pasar; berpaling; tangan menggenggam kuat.
+      - Nazri menyebut Faridah dengan nada biasa; Halimah membeku; Nazri tidak faham kenapa.
+      - Halimah melarang Nazri ke rumah Megat tanpa sebab yang jelas.
+    arka: >-
+      Kebencian Halimah jadi brek dan konflik untuk laluan Faridah dalam novel. Ia juga
+      jadi cermin: Halimah melihat dirinya yang dulu pada Faridah, dan membenci cermin itu.
+  - id: HUB-006
+    nama: Megat ↔ Faridah
+    pihak: [WATAK-020, WATAK-028]
+    jenis: suami–isteri muda
+    ikatan: Megat (50) mengahwini Faridah (31) selepas meninggalkan Halimah. Faridah muda, cantik, jauh lebih muda daripada suaminya.
+    arah:
+      WATAK-020_ke_WATAK-028:
+        rasa: Rasa memiliki. Faridah ialah tanda dia masih mampu memilih.
+        niat: Mengekalkan kawalan; bakhil dengan wang tetapi pemurah dengan janji.
+        tunjuk: Mengawal; cemburu; tidak mahu Faridah keluar sendiri.
+      WATAK-028_ke_WATAK-020:
+        rasa: Sunyi dalam rumah yang penuh. Dikahwini kerana muda, bukan kerana dicintai.
+        niat: Mencari sesuatu yang Megat tidak beri.
+        tunjuk: Patuh di depan; dingin bila berdua.
+    awam: Pasangan yang selesa.
+    peribadi: Faridah sunyi; Megat tidak sedar atau tidak peduli.
+    dimensi:
+      percaya: 4
+      kasih_sayang: 3
+      keinginan: 4
+      hormat: 4
+      kuasa: 7
+    ketegangan: Faridah muda yang tidak dilayan. Megat tua yang tidak mahu mengaku lemah.
+    benih_adegan:
+      - Faridah menunggu Megat balik; Megat balik lewat, bau rokok dan peluh.
+      - Faridah memandang cermin lama; mengira tahun yang tinggal.
+    arka: Kesunyian Faridah ialah pintu masuk kepada laluan intimnya kemudian.
+  - id: HUB-007
+    nama: Halimah ↔ anak-anak (Naimah, Najmuddin, Najmi, Nazri)
+    pihak: [WATAK-005, WATAK-006, WATAK-024, WATAK-025, WATAK-001]
+    jenis: ibu–anak kandung
+    ikatan: Halimah membesarkan empat anak hampir sendirian selepas Megat pergi. Bangga, tetapi letih.
+    arah:
+      WATAK-005_ke_anak:
+        rasa: Kasih yang tidak rata. Nazri (anak bongsu) paling disayang — anak lelaki terakhir, anak yang tinggal.
+        niat: Melindungi Nazri lebih daripada yang lain.
+        tunjuk: Lebih lembut dengan Nazri; lebih keras dengan yang lain.
+      anak_ke_WATAK-005:
+        rasa: Naimah — hormat + rasa tersisih (dia sudah keluar rumah). Najmi — jauh, tentera. Najmuddin — dekat, pekerja ladang, berkahwin tanpa cinta. Nazri — sayang, tetapi mula rasa ruang yang terlalu sempit.
+        niat: Naimah mahu dihargai; Najmuddin mahu rumah tangganya kelihatan kukuh; Nazri mahu bebas.
+        tunjuk: Naimah menolong tanpa diminta; Najmuddin bekerja tanpa bercakap; Nazri patuh di depan, jauh di belakang.
+    awam: Ibu yang kuat, anak-anak yang berbakti.
+    peribadi: Kasih yang tidak rata; cemburu adik-beradik yang tidak diucap.
+    dimensi:
+      kasih_sayang: 8
+      hormat: 8
+      kebergantungan: 6
+      kuasa: 7
+    ketegangan: Halimah memegang terlalu kuat kepada Nazri kerana Nazri anak terakhir yang tinggal. Ini jadi tekanan kepada Nazri — dan kepada hubungan Halimah-Nazri kemudian.
+    benih_adegan:
+      - Halimah menyimpan lauk terbaik untuk Nazri; Naimah perasan, tidak berkata.
+      - Halimah menanya Nazri soalan yang terlalu banyak; Nazri menjawab pendek.
+    arka: Semakin Nazri dewasa dan ditarik ke dunia luar (sekolah, ilmu, London), semakin Halimah menggenggam.
+  - id: HUB-008
+    nama: Nek Odah ↔ Nazri
+    pihak: [WATAK-002, WATAK-001]
+    jenis: nenek–cucu; guru–murid; pewaris ilmu
+    ikatan: Nazri tinggal dengan Nek Odah sejak 10 tahun. Nek Odah memilih cucu lelaki ini untuk mewarisi ilmu.
+    arah:
+      WATAK-002_ke_WATAK-001:
+        rasa: Kasih + harapan. Nazri ialah masa depan ilmu.
+        niat: Memastikan ilmu hidup; memastikan Nazri kuat.
+        tunjuk: Tegas dalam ilmu; lembut di luar.
+      WATAK-001_ke_WATAK-002:
+        rasa: Sayang + kagum + takut gagal.
+        niat: Mahu mahir; mahu diterima.
+        tunjuk: Patuh, tekun, diam.
+    awam: Nenek dan cucu kesayangan.
+    peribadi: Nek Odah memilih cucu lelaki, bukan anak perempuan — keputusan yang tidak pernah dijelaskan kepada sesiapa.
+    dimensi:
+      percaya: 9
+      kasih_sayang: 9
+      hormat: 9
+      pengetahuan: 9
+    ketegangan: Ilmu diwarisi kepada cucu lelaki. Anak-anak perempuan (Halimah, Hashimah) tidak pernah ditanya, tidak pernah dijelaskan.
+    benih_adegan:
+      - Nek Odah mengajar Nazri di beranda; Hashimah memerhati dari jauh.
+      - Nek Odah menyebut "ilmu mesti hidup"; Halimah mendengar, tidak faham maksud sebenar.
+    arka: Ilmu ini yang akan memakan penciptanya dahulu, kemudian pewarisnya.
+  - id: HUB-009
+    nama: Hashimah ↔ Nazri (Mak Ngah)
+    pihak: [WATAK-031, WATAK-001]
+    jenis: ibu saudara–anak saudara
+    ikatan: Hashimah ialah Mak Ngah. Penjahit; Nazri datang bila ada kain atau urusan.
+    arah:
+      WATAK-031_ke_WATAK-001:
+        rasa: Kasih + cemburu + harapan. Hashimah paling berminat ilmu sejak muda tetapi tidak pernah diajar. Nazri dapat apa yang dia mahukan.
+        niat: Mendekati Nazri untuk mendekati ilmu.
+        tunjuk: Mesra, pemurah, banyak bertanya.
+      WATAK-001_ke_WATAK-031:
+        rasa: Sayang biasa; belum nampak apa yang Hashimah mahu.
+        niat: Menolong bila diminta.
+        tunjuk: Sopan, hormat.
+    awam: Mak Ngah dan anak saudara yang mesra.
+    peribadi: Hashimah melihat Nazri sebagai pintu kepada ilmu yang dia tidak pernah dapat.
+    dimensi:
+      kasih_sayang: 6
+      hormat: 7
+      keinginan: 2
+      dendam: 2
+    ketegangan: Pembalikan kuasa akan datang — dia yang sepatutnya guru (umur, minat) akan diajar oleh anak saudara yang muda.
+    benih_adegan:
+      - Hashimah meminta Nazri ajar sedikit ilmu; alasan kain/jahitan.
+      - Hashimah menyentuh lengan Nazri bila mengukur kain; terlalu lama sedikit.
+    arka: Laluan intim Mak Ngah — pembalikan kuasa guru-murid, dan penebusan rasa terpinggir.
+  - id: HUB-010
+    nama: Nek Odah ↔ cucu-cucu lain (Naimah, Najmuddin, Najmi, Aisyah, Balqis)
+    pihak: [WATAK-002, WATAK-006, WATAK-024, WATAK-025, WATAK-032, WATAK-033]
+    jenis: nenek–cucu
+    ikatan: Cucu-cucu datang sesekali. Naimah cucu sulung; Aisyah dan Balqis cucu dari bandar.
+    arah:
+      WATAK-002_ke_cucu:
+        rasa: Kasih yang rata, tetapi perhatian tertumpu pada Nazri.
+        niat: Tidak membezakan di depan orang.
+        tunjuk: Sama mesra dengan semua.
+      cucu_ke_WATAK-002:
+        rasa: Sayang; Naimah rasa tanggungjawab; Aisyah/Balqis rasa jauh.
+        niat: Naimah menolong; yang lain datang bila ada masa.
+        tunjuk: Sopan.
+    awam: Keluarga besar yang rapat.
+    peribadi: Perhatian Nek Odah tidak rata; cucu-cucu lain perasan.
+    dimensi:
+      kasih_sayang: 7
+      hormat: 8
+    ketegangan: Nazri ialah cucu yang tinggal dan yang dipilih. Yang lain datang dan pergi.
+    benih_adegan:
+      - Kenduri di rumah Nek Odah; semua cucu ada; Nazri duduk paling dekat.
+    arka: Perbezaan ini jadi latar kepada rasa "Nazri lain" dalam keluarga.
+  - id: HUB-011
+    nama: Nazri ↔ Faridah
+    pihak: [WATAK-001, WATAK-028]
+    jenis: anak tiri–ibu tiri
+    ikatan: Faridah ialah ibu tiri Nazri melalui perkahwinannya dengan Megat. Hubungan nipis tetapi ada.
+    arah:
+      WATAK-001_ke_WATAK-028:
+        rasa: Tidak pasti. Faridah muda, tidak seperti ibu; tidak seperti sesiapa dalam hidupnya.
+        niat: Sopan; belum ada niat lain.
+        tunjuk: Hormat, jarak.
+      WATAK-028_ke_WATAK-001:
+        rasa: Rasa ingin tahu + sedikit kasih sayang yang tidak berbalas (anak lelaki suaminya).
+        niat: Berbaik; mencari hubungan.
+        tunjuk: Mesra berhati-hati.
+    awam: Ibu tiri dan anak tiri yang sopan.
+    peribadi: Halimah memandang hubungan ini dengan curiga.
+    dimensi:
+      kasih_sayang: 3
+      hormat: 5
+      keinginan: 1
+    ketegangan: Halimah tidak suka mereka rapat. Setiap kebaikan Faridah kepada Nazri dibaca sebagai rampasan.
+    benih_adegan:
+      - Faridah menghulurkan air kepada Nazri; Halimah melihat; tiada apa diucap, tetapi udara berubah.
+    arka: Potensi laluan intim ibu tiri — tetapi dibendung oleh kebencian Halimah dan tabu keluarga.
+  - id: HUB-012
+    nama: Halimah ↔ Naimah
+    pihak: [WATAK-005, WATAK-006]
+    jenis: ibu–anak sulung
+    ikatan: Naimah sudah berkahwin dengan Salim (kaki judi). Dia tinggal berasingan tetapi dekat.
+    arah:
+      WATAK-005_ke_WATAK-006:
+        rasa: Kesian + risau + sedikit kecewa (anak sulung yang hidup susah).
+        niat: Menolong tanpa mengganggu rumah tangga Naimah.
+        tunjuk: Menyuruh bawa anak-anak balik; memberi lauk.
+      WATAK-006_ke_WATAK-005:
+        rasa: Sayang + rasa bersalah (tidak mampu tolong ibu seperti yang sepatutnya).
+        niat: Menolong ibu; menyembunyikan masalah rumah tangga sendiri.
+        tunjuk: Ceria di depan; diam bila ditanya pasal Salim.
+    awam: Ibu dan anak yang rapat.
+    peribadi: Naimah menyembunyikan keperitan; Halimah pura tidak tahu.
+    dimensi:
+      kasih_sayang: 8
+      hormat: 8
+      kebergantungan: 5
+    ketegangan: Dua perempuan yang menjaga maruah masing-masing dengan berdiam.
+    benih_adegan:
+      - Naimah datang dengan anak; Halimah tidak tanya pasal Salim; dua-dua tahu.
+    arka: Naimah jadi cermin kepada Halimah — perempuan yang terperangkap dengan lelaki yang tidak layak.
+  - id: HUB-013
+    nama: Hashimah ↔ Aisyah & Balqis (dan Rashid)
+    pihak: [WATAK-031, WATAK-032, WATAK-033, WATAK-034]
+    jenis: ibu–anak; suami–isteri
+    ikatan: Hashimah mengurus rumah sendiri; Rashid jauh (pemandu lori jarak jauh ke Singapura); Aisyah sudah berkahwin dengan Zamri tetapi masih tinggal di rumah Hashimah (kerja kedai kain Alor Setar); Balqis pelajar diploma.
+    arah:
+      WATAK-031_ke_anak:
+        rasa: Bangga + tekanan. Anak-anak mesti jadi lebih baik daripada dia.
+        niat: Memastikan anak-anak tidak jatuh seperti Halimah.
+        tunjuk: Mengawal, menasihati, membandingkan.
+      anak_ke_WATAK-031:
+        rasa: Sayang + sesak. Aisyah mahu bebas; Balqis mahu dilihat dewasa.
+        niat: Aisyah mencari ruang sendiri; Balqis mencari pengiktirafan.
+        tunjuk: Patuh di depan; jauh di belakang.
+    awam: Keluarga bandar yang kemas.
+    peribadi: Hashimah membandingkan anaknya dengan anak Halimah; mahu menang.
+    dimensi:
+      kasih_sayang: 7
+      hormat: 7
+      kuasa: 7
+    ketegangan: Hashimah mahu anak-anaknya "lebih" daripada anak-anak Halimah — ukuran yang tidak pernah diucap.
+    benih_adegan:
+      - Hashimah menyebut pencapaian Aisyah di depan Halimah; Halimah tersenyum.
+    arka: Anak-anak Hashimah jadi pembanding senyap kepada anak-anak Halimah.
+  - id: HUB-014
+    nama: Menantu (Salim, Wahida, Suraya, Zamri) ↔ keluarga
+    pihak: [WATAK-023, WATAK-008, WATAK-007, WATAK-039, WATAK-005, WATAK-002]
+    jenis: menantu–ibu mertua
+    ikatan: 'Salim suami Naimah (kaki judi); Wahida isteri Najmuddin — dikahwinkan untuk menutup malu
+      selepas bapanya sendiri menangkap mereka berkhalwat, padahal tiada apa-apa berlaku, tiada cinta;
+      Suraya bakal isteri Najmi (anggota tentera, kerap tiada); Zamri suami Aisyah (pegawai kerajaan di Sabah).'
+    arah:
+      menantu_ke_WATAK-005:
+        rasa: Salim — tidak peduli. Wahida — hormat tanpa kasih; dia tidak pernah mahu perkahwinan ini.
+          Suraya — hormat + tidak pasti.
+        niat: Wahida mahu diterima sebagai isteri yang sah; Suraya mahu kepastian.
+        tunjuk: Sopan.
+      WATAK-005_ke_menantu:
+        rasa: Salim — benci senyap. Wahida — kasihan + terima kasih. Suraya — simpati.
+        niat: Melindungi anak-anaknya.
+        tunjuk: Mesra dengan Wahida dan Suraya; dingin dengan Salim.
+    awam: Keluarga yang menerima menantu.
+    peribadi: Halimah menilai setiap menantu mengikut apa yang mereka beri kepada anaknya.
+    dimensi:
+      hormat: 6
+      kasih_sayang: 5
+      kuasa: 5
+    ketegangan: 'Dua menantu yang tidak mendapat apa yang mereka mahu — Wahida tidak pernah mahu
+      perkahwinan itu, Suraya mahu lelaki yang berjuang untuknya. Halimah mengenali corak itu kerana
+      dia sendiri pernah berada di situ.'
+    benih_adegan:
+      - Wahida datang setiap hari; Halimah menyediakan air; tiada siapa bercakap banyak.
+      - Suraya menunggu surat atau berita daripada Najmi; Halimah menunggu bersamanya.
+    arka: 'Wahida dan Suraya jadi cermin kepada kedudukan perempuan dalam keluarga ini — seorang yang
+      dikahwinkan tanpa mahu, seorang yang mahu diperjuangkan.'
+    nota_kerosakan: 'Lumpuh Najmuddin berlaku KEMUDIAN (ketika Nazri di London), bukan pada garis masa 1996.'
+  - id: HUB-015
+    nama: Nazri ↔ Aisyah & Balqis (sepupu bandar)
+    pihak: [WATAK-001, WATAK-032, WATAK-033]
+    jenis: sepupu; bandar lawan kampung
+    ikatan: >-
+      Mereka sepupu yang jarang bertemu. Nazri datang ke rumah Hashimah atas urusan kain
+      atau menghantar barang dari kampung. Aisyah lima tahun lebih tua; Balqis setahun
+      lebih tua. Kedua-duanya bandar, sekolah, tidak tahu apa yang Nazri tahu.
+    arah:
+      WATAK-032_ke_WATAK-001:
+        rasa: Tertarik dari awal; ingin tahu apa yang kampung bisik tentang dia.
+        niat: Mendekati tanpa tahu kenapa.
+        tunjuk: Lurus, terbuka, banyak bertanya — dia yang memulakan.
+      WATAK-033_ke_WATAK-001:
+        rasa: Ingin tahu + cabar. Dia mahu tahu apa yang orang dewasa sembunyikan.
+        niat: Membuktikan dia bukan budak.
+        tunjuk: Pemalu di depan orang; berani bila berdua.
+      WATAK-001_ke_sepupu:
+        rasa: Selesa + berhati-hati. Mereka bukan sebahagian dari dunia ilmu.
+        niat: Menjaga jarak supaya tidak menyeret mereka masuk.
+        tunjuk: Sopan, menolong, tidak bercakap tentang Nek Odah.
+    awam: Sepupu yang mesra; keluarga bandar melayan saudara kampung dengan baik.
+    peribadi: Aisyah sunyi (suami jauh); Balqis memerhati; Nazri tahu dia sepatutnya menjauh.
+    dimensi:
+      kasih_sayang: 5
+      hormat: 6
+      kuasa: 3
+    ketegangan: Rumah Hashimah ialah satu-satunya tempat Nazri boleh masuk tanpa curiga — dan satu-satunya tempat dia patut elak.
+    benih_adegan:
+      - Aisyah menyuruh Nazri duduk di ruang jahitan sementara dia ambil kain di atas; mesin berhenti.
+      - Balqis berdiri di hujung tangga dan tidak berkata apa-apa.
+    arka: Dua sepupu bandar jadi jalan masuk kepada Bandar Jitra dan kepada risiko yang tidak ada di kampung.
+  - id: HUB-016
+    nama: Lelaki jauh ↔ perempuan yang menunggu (Rashid↔Hashimah, Zamri↔Aisyah)
+    pihak: [WATAK-034, WATAK-031, WATAK-039, WATAK-032]
+    jenis: suami–isteri jarak jauh; pola keluarga
+    ikatan: >-
+      Dua lelaki dalam keluarga ini bekerja jauh dan pulang hanya bila keadaan benarkan —
+      Rashid memandu lori ke Singapura, Zamri pegawai kerajaan di Sabah. Dua perempuan
+      tinggal di rumah yang sama dan menunggu. Kepulangan mereka tidak pernah pasti,
+      tetapi diketahui bakal berlaku.
+    arah:
+      lelaki_ke_isteri:
+        rasa: Rindu yang sudah lama tidak dilayan; rasa memiliki yang tidak pernah diuji.
+        niat: Bila pulang, mahu isterinya — mahu rumah seperti yang dia tinggalkan.
+        tunjuk: Hadiah, wang, permintaan seks yang tidak dijangka.
+      isteri_ke_lelaki:
+        rasa: Sayang + bersalah + lelah berpura-pura. Nafsu sudah dipenuhi di tempat lain.
+        niat: Mengekalkan rupa rumah yang tidak berubah.
+        tunjuk: Melayan, tersenyum, mengelak soalan tentang badan dan masa.
+    awam: Keluarga yang suaminya bekerja jauh — perkara biasa, tiada siapa bertanya.
+    peribadi: Setiap kepulangan ialah pemeriksaan yang tidak diumumkan.
+    dimensi:
+      kasih_sayang: 6
+      hormat: 6
+      kuasa: 4
+    ketegangan: >-
+      Suami mahu isterinya; isteri sudah tidak dahaga. Yang paling berbahaya bukan
+      ketiadaan mereka — tetapi kepulangan mereka.
+    benih_adegan:
+      - Lori Rashid masuk ke halaman tanpa diduga; Hashimah sedang di ruang jahitan.
+      - Zamri telefon dari Sabah menyebut tarikh; Aisyah mengira hari.
+      - Suami minta, isteri melayan — dan berpura-pura tidak ada apa-apa yang berubah.
+    arka: >-
+      Tarikh kepulangan jadi jam yang berdetak di belakang setiap adegan intim di LOK-020;
+      semakin lama rahsia berjalan, semakin mahal harga kepulangan itu.
+bagaimana_masuk_novel:
+  prinsip: >-
+    Lapisan ini tidak dimasukkan sebagai penerangan. Ia dimasukkan sebagai tekanan latar
+    yang membentuk tindakan: apa yang Halimah tidak ucap, apa yang Hashimah hantar, apa
+    yang Faridah tidak dapat, apa yang Nek Odah pilih untuk tidak jelaskan.
+  kaedah:
+    - Subteks dalam dialog: Halimah dan Hashimah bercakap tentang kain, cuaca, anak — tidak pernah tentang ibu atau wang.
+    - Objek sebagai wakil: kain Hashimah, duit di atas meja, lauk terbaik untuk Nazri, sireh Nek Odah.
+    - POV Halimah: kebencian Faridah ditunjuk melalui apa yang dia lihat dan tidak sebut.
+    - POV Nazri: dia nampak ketegangan tetapi tidak faham; pembaca faham lebih awal.
+    - Eskalasi: setiap lapisan punya satu peristiwa yang menaikkannya — sakit Nek Odah, kepulangan Megat, warisan ilmu.
+  jadual_eskalasi:
+    - fasa: Prolog
+      lapisan_aktif: [HUB-001, HUB-003, HUB-005, HUB-008]
+      peristiwa: Ilmu diturunkan kepada Nazri; Halimah dan Hashimah memerhati dari sisi berbeza.
+    - fasa: Pertengahan
+      lapisan_aktif: [HUB-004, HUB-006, HUB-009, HUB-011]
+      peristiwa: Megat/Faridah masuk semula; Hashimah mula mendekati Nazri.
+    - fasa: Pulang
+      lapisan_aktif: [HUB-002, HUB-003, HUB-012, HUB-014]
+      peristiwa: Nek Odah sakit/meninggal; gencatan senjata tamat; pembahagian.
+  nota: >-
+    Jadual eskalasi ini cadangan; ia bergantung kepada arc Bab I yang akan diberikan pengarang.
+rujukan_silang:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-005_HALIMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-031_HASHIMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-032_AISYAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-033_BALQIS.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-039_ZAMRI.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-028_FARIDAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-020_MEGAT.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml
+  - 02_KANON/PETA_KUASA_SOSIAL.yaml
+  - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml

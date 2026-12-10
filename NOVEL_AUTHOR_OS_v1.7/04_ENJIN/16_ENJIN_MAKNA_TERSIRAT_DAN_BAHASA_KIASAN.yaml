@@ -1,0 +1,48 @@
+id_enjin: ENJIN-MAKNA-TERSIRAT-KIASAN
+versi: 1.3.0
+tugas_kelas: teknik_penulisan
+tujuan: "Rancang makna tersirat, ironi dramatik, kiasan serta pilihan antara pemerian dengan penceritaan langsung mengikut sebab yang boleh ditelusuri."
+senarai_masukan:
+- 05_KEADAAN/KEADAAN_WATAK.yaml
+- 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+- 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+- 05_KEADAAN/KEADAAN_SUARA_WATAK.yaml
+- 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+- 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+- 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+- 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+- 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+syarat_wajib:
+- "sudut pandangan dan akses pengetahuan diselesaikan"
+- "Pendengar dan Hubungan pelakon"
+- "Keambiguan kiasan tidak dapat menggantikan kejelasan persetujuan atau keselamatan."
+proses:
+- "Bezakan isi ujaran daripada tujuan yang dinyatakan dan yang dirahsiakan."
+- "Bandingkan emosi sebenar dengan emosi yang ditunjukkan, serta fakta yang diketahui dengan dakwaan watak."
+- "Pilih beberapa isyarat yang dapat dikesan oleh watak sudut pandangan."
+- "Bezakan tafsiran pembaca, pendengar dan watak sudut pandangan."
+- "Rancang salah tafsir, pembetulan, pendedahan atau perkara yang dibawa ke hadapan."
+- "Pilih cara penceritaan mengikut fungsi adegan."
+- "Pilih imejan yang serasi dengan suara watak apabila diperlukan."
+- "Semak lejar imejan dan pengulangan kelompok metafora."
+- "Rekodkan perubahan pada setiap detik dan kekaburan yang masih terbuka di luar prosa."
+senarai_keluaran:
+- peta_makna_tersirat
+- dramatik_ironi_peta
+- perikan_ceritakan_rancangan
+- kiasan_bahasa_rancangan
+- dicadangkan_makna_tersirat_kiasan_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+- 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+- 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+dasar_kegagalan: "KURANGKAN_ATAU_BUANG_TIDAK_DISOKONG_MAKNA_TERSIRAT_ATAU_IMEJAN; JANGAN_SEKALI_KALI_JELASKAN_TERSEMBUNYI_MAKNA_SEBAGAI_A_SENYAP_PILIHAN_SANDARAN"

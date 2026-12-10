@@ -1,0 +1,56 @@
+id_keadaan: KEADAAN-MAKNA-TERSIRAT-KIASAN
+versi_skema: 1.3.0
+sebagai_bagi: null
+aktif_makna_tersirat_jalinan: {}
+dramatik_ironi_lejar: {}
+imejan_lejar: {}
+skema_detik:
+  id_detik: null
+  pelaku: null
+  pendengar: null
+  permukaan_kandungan: null
+  ucapan_bertindak: null
+  awam_matlamat: null
+  peribadi_matlamat: null
+  dirasai_perasaan: null
+  dipaparkan_perasaan: null
+  senarai_id_ditahan_fakta: []
+  tekanan: null
+  isyarat_saluran: []
+  bertujuan_pembaca_inferens: null
+  pendengar_inferens: null
+  salah_membaca_atau_pembaikan: null
+  kuasa_bergerak: null
+  nilai_sebelum: null
+  nilai_selepas: null
+  bawa_ke_hadapan: null
+skema_ironi:
+  id_jalinan: null
+  id_fakta: null
+  pembaca_tahu: false
+  sudut_pandangan_tahu: false
+  watak_pengetahuan: {}
+  isyarat_sejarah: []
+  risiko_jika_didedahkan: null
+  dirancang_dedahkan_atau_pelunasan: null
+  status: benih
+skema_imejan:
+  id_imejan: null
+  unsur_yang_diperikan: null
+  pembanding: null
+  dasar_perbandingan: null
+  sudut_pandangan_pemilik: null
+  motif_keluarga: null
+  laras: null
+  fungsi: null
+  pertama_digunakan_pada: null
+  terkini_menggunakan: []
+  evolusi: null
+  campuran_pembanding_risiko: false
+  kejelasan_risiko: false
+syarat_tetap:
+- "tidak setiap pusingan memerlukan subteks"
+- "petunjuk memerlukan bukti yang boleh diakses sudut pandangan"
+- "pendengar pembaca dan tafsiran sudut pandangan kekal berasingan"
+- "Diam dan bahasa kiasan tidak membuktikan persetujuan."
+- "imej dikesan untuk mencegah pengulangan dan metafora bercampur"

@@ -1,0 +1,74 @@
+id_permintaan: REQ-B09-SUBUH
+id_laluan: LALUAN-ADEGAN-PROSA
+pencetus: /adegan.prosa
+tugas:
+  id_bab: BAB-9
+  tajuk_bab: Subuh Berjemaah
+  tujuan: Nazri imam solat subuh berjemaah; ustazah di belakang murid.
+  id_tugas: B09-SUBUH-S01
+  bahasa: ms-MY
+  masa: '1996-05-20T22:30:00+08:00'
+  id_adegan: BAB09-SUBUH-BERJEMAAH
+  pov: WATAK-001
+  pov_asal: null
+  id_watak:
+  - WATAK-001
+  - WATAK-035
+  umur_pada_adegan:
+    WATAK-001: 18
+    WATAK-035: 34
+  id_cabang: UTAMA
+  id_snapshot: null
+  operasi: OLAH_PROSA_SEGMEN
+  urutan_bab: 9
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  arahan_kerja: Tulis prosa detik takbir hingga salam pertama.
+pengaktifan_bendera:
+  watak_diperlukan: true
+  lokasi_diperlukan: true
+  bahasa_ms: true
+pemilih_sumber:
+  02_KANON\PANDUAN_WATAK\WATAK-001_NAZRI.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.nama_panggilan
+    - watak.panggilan
+    - watak.suara_penanda
+    - watak.profil_dialek
+    - watak.status_hubungan
+    - watak.peranan
+  02_KANON\PANDUAN_WATAK\WATAK-035_AMINAH.yaml:
+    yaml_laluan:
+    - watak.nama_penuh
+    - watak.kelahiran_tarikh
+    - watak.nama_panggilan
+    - watak.panggilan
+    - watak.suara_penanda
+    - watak.profil_dialek
+    - watak.status_hubungan
+    - watak.peranan
+  02_KANON\PANDUAN_LOKASI\BANDAR_JITRA\LOK-024_rumah_aminah_bandar_jitra.yaml:
+    yaml_laluan: []
+id_pakej: CTX-B09-SUBUH
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+dasar_penyedia:
+  penyedia: PENGARANG_MANUAL
+  disemak_oleh: PENGARANG
+  tugas_dibenarkan: true
+  pintasan_diminta: false
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+artifak_rujukan:
+- id_dokumen: KONTRAK-BAB09-SUBUH-BERJEMAAH-001
+  versi: 2
+  peranan: sumber_rujukan_adegan_kontrak
+segmen:
+  indeks: 1
+  senarai_id_detik:
+  - DET-SUBUH-01
+  - DET-SUBUH-02
+  segmen_terakhir: false

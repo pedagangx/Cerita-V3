@@ -1,0 +1,30 @@
+id_laporan: SYARAT-LALUAN-RINTIS-PERCUBAAN-2026-11-28T05:57:03.912686+00:00
+versi_skema: 1.5.0
+id_laluan: LALUAN-RINTIS-PERCUBAAN
+masa_dicipta: '2026-11-28T05:57:03.912686+00:00'
+permintaan_laluan_fail: 12_RINTIS/pelaksanaan/bab-02/s01/permintaan.yaml
+permintaan_sha256: 6de7ee241adff019f3ad363463896638c148170827580421ed47006e865d76a5
+sumber_rujukan_senarai_nilai_cincangan: {}
+status: LULUS
+hasil:
+- id_syarat: RINTIS_IALAH_BUKAN_KANONIK
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: TERANG_KELUARAN_UNIT
+  status: LULUS
+  sebenar: PERKATAAN
+  dijangka: PERKATAAN
+  butiran: null
+- id_syarat: KELUARAN_HAD_800
+  status: LULUS
+  sebenar: 800
+  dijangka: 800
+  butiran: null
+- id_syarat: TUGAS_DIBENARKAN_OLEH_DASAR_PENYEDIA
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+laporan_sha256: 37f97df4560975f5905f8736753687d9db24988fc99ad2755f4faae41202b9cc

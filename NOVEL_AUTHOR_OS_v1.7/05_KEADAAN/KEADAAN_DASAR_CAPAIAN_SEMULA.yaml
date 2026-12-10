@@ -1,0 +1,23 @@
+id_keadaan: KEADAAN-CAPAIAN-SEMULA
+versi_skema: 1.2.0
+lalai_sertakan:
+- 00_KAWALAN
+- 01_PROJEK
+- 02_KANON
+- 03_GAYA
+- 04_ENJIN
+- 05_KEADAAN
+- 06_BAHAN_RUJUKAN
+- 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+lalai_kecualikan:
+- 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+- 07_ARTIFAK/10_DALAM_SEMAKAN
+- 07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN
+- 07_ARTIFAK/90_SIMPANAN_KHAS_PENGGUNA
+- 09_REKOD
+terang_sahaja:
+  07_ARTIFAK/90_SIMPANAN_KHAS_PENGGUNA:
+    pencetus: "/arkib.buka"
+    id_memerlukan_dokumen: true
+    benarkan_semantik_cari: false
+    benarkan_latar_belakang_indeks: false

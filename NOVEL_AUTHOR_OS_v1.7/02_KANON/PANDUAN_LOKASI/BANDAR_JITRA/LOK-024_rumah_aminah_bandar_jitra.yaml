@@ -1,0 +1,21 @@
+id_dokumen: LOK-024
+id_lokasi: LOK-024
+status: DRAF
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+nota_asal: 'Entri ringkas dicipta semasa prosa Bab 09 (arah plot DIKUNCI 096). Zon BANDAR_JITRA = andaian enjin (guru + suami ustaz, kereta Proton) — pengarang boleh alihkan.'
+lokasi:
+  nama: Rumah Aminah (suami ustaz)
+  zon: BANDAR_JITRA
+  jenis: rumah kediaman guru
+  butiran:
+  - pintu depan + koridor lampu kekuningan; dinding cat berkeping
+  - ruang tamu: sofa tua kulit keras, sejadah dalam almari
+  - bilik air: kolah kecil, pancuran, tiada cermin besar
+  - dapur: meja makan, peti ais
+  - langsir belakang (langit biru menjelang Subuh kelihatan)
+  - katil kahwin TIDAK dimasuki (Bab 09 — kanun 095)
+  fungsi_gas:
+  - kepemilikan: rumah kahwin ustazah = cas tabu tertinggi sekolah
+  - kekosongan: suami keluar kawasan = tiada saksi
+  penampilan_pertama: Bab 09 D5

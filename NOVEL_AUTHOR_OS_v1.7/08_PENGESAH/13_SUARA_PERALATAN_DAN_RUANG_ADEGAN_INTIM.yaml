@@ -1,0 +1,42 @@
+id_pengesah: VAL-KEINTIMAN-VOKAL-PERALATAN-RUANG
+versi: 1.3.0
+tujuan: "Semak makna dan kebolehdengaran suara, privasi, persetujuan berkaitan dengan peralatan, keselamatan, ruang serta kesinambungan objek dalam adegan intim dewasa."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Suara dan diam dinilai secara berasingan daripada persetujuan."
+- "Arahan berhenti, kesakitan dan keraguan diberi keutamaan."
+- "Pertanyaan tentang keadaan pasangan mesti dapat didengar atau disampaikan melalui isyarat yang dipersetujui dan dapat dilihat."
+- "Ciri suara ditentukan mengikut watak tanpa andaian berdasarkan jantina."
+- "Tiada peningkatan keamatan secara automatik atau senarai bunyi yang berulang."
+- "Semua peralatan yang digunakan terdapat dalam inventori."
+- "Pemilik dan pengguna yang diberi kebenaran dikenal pasti."
+- "Persetujuan khusus bagi kegiatan meliputi setiap alat yang berkenaan."
+- "Keadaan, kebersihan, bahan dan alahan diperiksa."
+- "Risiko elektrik, air, kabel, haba, tepi, beban dan bunyi diperiksa."
+- "Kedudukan dan pemindahan peralatan bersambung secara munasabah."
+- "Privasi terpelihara dan laluan keluar boleh digunakan."
+- "Pembersihan dan penyimpanan direkodkan selepas adegan."
+kegagalan_kod:
+- VOKAL_PERSETUJUAN_INFLASI
+- DIAM_SEBAGAI_PERSETUJUAN
+- HENTI_ISYARAT_BERTOPENG
+- CHECKIN_TIDAK_DAPAT_DIDENGAR
+- JANTINA_VOKAL_STEREOTAIP
+- TEMPLAT_VOKAL_PENINGKATAN_BERTAHAP
+- VOKAL_KATALOG
+- PERALATAN_TIDAK_DIDAFTARKAN
+- PEMILIK_AUTHORISATION_TIDAK_DIKETAHUI
+- PERALATAN_PERSETUJUAN_TIADA
+- PERALATAN_KEADAAN_SEMASA_TIDAK_SELAMAT
+- MATERIAL_ALAHAN_RISIKO
+- KUASA_AIR_KABEL_RISIKO
+- MUAT_KESTABILAN_RALAT
+- PERALATAN_TELEPORT
+- PRIVASI_KELUAR_KEGAGALAN
+- PEMBERSIHAN_SIMPANAN_TIADA
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

@@ -1,0 +1,35 @@
+id_model: HIDUP-CERITA-KEADAAN-1
+keadaan_lapisan:
+  kanonik: "fakta yang diluluskan oleh pengarang dan artifak yang dikunci"
+  diperoleh: "nilai boleh dikira semula seperti umur dan dana yang tersedia"
+  masa_pelaksanaan: "semasa adegan/dunia snapshot"
+  dicadangkan: "Perubahan calon yang tidak diluluskan"
+peristiwa_keperluan:
+- id_peristiwa
+- mula_pada
+- tamat_pada
+- lokasi
+- pelakon
+- kerana
+- penglihatan
+- perubahan_keadaan
+- artifak_sumber
+keadaan_domain:
+- masa
+- dunia
+- watak
+- umur_kehidupan_peringkat
+- hubungan
+- ekonomi
+- pengetahuan
+- busana_tubuh
+- keintiman_persetujuan
+- jalinan_janji
+- motif_irama
+- kebergantungan
+syarat_tetap:
+- "umur berasal dari tarikh lahir dan jam induk"
+- "Pelakon luar pentas mara melalui barisan acara"
+- "pengetahuan memerlukan saluran maklumat dan kependaman"
+- "semua perubahan keadaan boleh dikesan kepada peristiwa"
+- "Cadangan yang ditolak tidak pernah berubah atau keadaan masa pelaksanaan."

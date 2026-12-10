@@ -1,0 +1,52 @@
+id_enjin: ENJIN-ADEGAN-REKA-BENTUK
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Sediakan kontrak adegan yang menyatakan perubahan nilai, hubungan antara detik, strategi deria dan kesan selepas adegan."
+senarai_masukan:
+- 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI
+- 05_KEADAAN/JAM_INDUK.yaml
+- 05_KEADAAN/KEADAAN_WATAK.yaml
+- 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+- 05_KEADAAN/KEADAAN_DUNIA.yaml
+- 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+- 05_KEADAAN/KEADAAN_MOTIF_DAN_IRAMA.yaml
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+- 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+- 05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml
+- 05_KEADAAN/KEADAAN_MAKNA_TERSIRAT_DAN_KIASAN.yaml
+- 05_KEADAAN/KEADAAN_PENGOLAHAN_ADEGAN.yaml
+- 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+- 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_PERSEKITARAN_BUNYI_DAN_AKUSTIK.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_MAKNA_TERSIRAT_DAN_IRONI_DRAMATIK.md
+- 06_BAHAN_RUJUKAN/TEKNIK_PENULISAN/PANDUAN_BAHASA_KIASAN_PEMERIAN_DAN_PENCERITAAN.md
+syarat_wajib:
+- "plot terperinci atau pengarang yang diluluskan"
+proses:
+- "Baca kontrak bab berdasarkan ID."
+- "Nyatakan nilai sebelum dan selepas adegan."
+- "Sediakan pilihan detik cerita."
+- "Hitung skor nilai adegan (SVS) dan kemunasabahan tindakan (APS)."
+- "Pilih saluran deria."
+- "Rancang kesan yang berlarutan dan perubahan keadaan."
+senarai_keluaran:
+- kontrak_adegan
+- detik_peta
+- adegan_perubahan_keadaan
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/03_KANON_DAN_KESINAMBUNGAN.yaml
+- 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+- 08_PENGESAH/06_TEMA_IRAMA_DAN_PENGULANGAN.yaml
+- 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
+- 08_PENGESAH/14_MAKNA_TERSIRAT_KIASAN_DAN_PENGOLAHAN.yaml
+- 08_PENGESAH/15_PENYUSUN_ARTIFAK.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+artifak_kontrak:
+- 00_KAWALAN/SKEMA_ARTIFAK/skema_kontrak_adegan.yaml

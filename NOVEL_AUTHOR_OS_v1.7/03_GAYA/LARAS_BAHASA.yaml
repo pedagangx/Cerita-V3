@@ -1,0 +1,40 @@
+id_dokumen: GAYA-BAHASA
+versi: 1.3.0
+status: AKTIF_LALAI
+kuasa_rujukan: PENGGUNA
+asas_tempatan: ms-MY
+normatif_senarai_sumber:
+- Kamus Dewan Perdana/Kamus Dewan
+- PRPM
+- Tatabahasa Dewan
+- Pedoman Umum Ejaan Bahasa Melayu
+penceritaan:
+  baku: Bahasa Melayu baku Malaysia
+  dbp_kepatuhan: true
+  ejaan_bahasa_percakapan: HANYA_DALAM_WACANA_TIDAK_LANGSUNG_BEBAS_YANG_DIPERSETUJUI
+  tidak_diketahui_butiran: TIDAK_DISAHKAN_BAHASA_BUTIRAN
+  penggunaan_bentuk_bahasa_Indonesia: hanya_jika_sesuai_dengan_watak_atau_latar
+  dasar_inggeris_terjemahan_pinjaman: olah_semula_kecuali_jika_mencerminkan_suara_watak
+dialog:
+  bahasa_percakapan_dibenarkan: true
+  indeks_profil_dialek: 06_BAHAN_RUJUKAN/BAHASA/INDEKS_PROFIL_DIALEK.yaml
+  kepekatan_lalai: 1
+  fonetik_ejaan: gunakan_seperlunya_pada_peringkat_akhir
+  kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+  perkataan_penggantian_penjanaan: DILARANG
+kod_pertukaran:
+  mod: secara_semula_jadi
+  memerlukan:
+  - "Bahasa yang dikuasai oleh watak telah dikenal pasti."
+  - "Watak mempunyai sebab untuk beralih bahasa."
+  - "Ambil kira bahasa yang difahami oleh pendengar."
+  rawak_penyisipan: DILARANG
+ragam_bahasa_watak: {}
+panggilan_hormat: {}
+kata_pinjaman: {}
+elakkan:
+- "Percampuran bahasa Melayu dan bahasa Inggeris yang menyamaratakan pertuturan sesuatu kaum"
+- "Gaya percakapan yang seragam bagi semua watak"
+- "penanda dialek dalam setiap baris"
+- "perbendaharaan kata dialek yang tidak disahkan"
+- "Pencampuran dialek negeri tanpa alasan dalam cerita"

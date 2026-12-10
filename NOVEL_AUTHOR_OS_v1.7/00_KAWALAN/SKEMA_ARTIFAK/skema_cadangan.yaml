@@ -1,0 +1,10 @@
+id_skema: SKEMA-CADANGAN-1
+versi: 1.6.0
+jenis_artifak: CADANGAN
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+- premis
+- pilihan
+- kesan_kanon
+syarat_tetap:
+- Cadangan tidak menjadi kanun sehingga diluluskan.

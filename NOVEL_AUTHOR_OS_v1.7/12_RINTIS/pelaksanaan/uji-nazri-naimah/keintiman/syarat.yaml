@@ -1,0 +1,50 @@
+id_laporan: SYARAT-LALUAN-KEINTIMAN-ADEGAN-2026-11-28T15:49:07.398157+00:00
+versi_skema: 1.5.0
+id_laluan: LALUAN-KEINTIMAN-ADEGAN
+masa_dicipta: '2026-11-28T15:49:07.398223+00:00'
+permintaan_laluan_fail: 12_RINTIS/pelaksanaan/uji-nazri-naimah/keintiman/permintaan.yaml
+permintaan_sha256: 5da42356679be403bc33307ecde9236f92dde212cd7e68254de27dfa7aceb95c
+sumber_rujukan_senarai_nilai_cincangan: {}
+status: LULUS
+hasil:
+- id_syarat: SEMUA_PESERTA_REKAAN
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: UMUR_DIKETAHUI_DAN_MINIMUM_18
+  status: LULUS
+  sebenar: 18
+  dijangka: 18
+  butiran: null
+- id_syarat: KEUPAYAAN_MEMBUAT_KEPUTUSAN_JELAS
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: AKTIF_KHUSUS_PERSETUJUAN
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: TIADA_PAKSAAN
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: TIADA_DILARANG_KATEGORI
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: HAD_TIADA_MUTLAK
+  status: LULUS
+  sebenar: true
+  dijangka: true
+  butiran: null
+- id_syarat: BREK_DI_BAWAH_HENTI
+  status: LULUS
+  sebenar: 3
+  dijangka: 4
+  butiran: null
+laporan_sha256: 0b71d88b211fd4ab826943751860fe83b07a285b12f546c5a4e4203ca2bcc1bc

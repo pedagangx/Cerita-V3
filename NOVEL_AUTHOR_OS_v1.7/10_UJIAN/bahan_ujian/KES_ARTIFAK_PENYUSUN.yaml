@@ -1,0 +1,74 @@
+kes_pesanan:
+- id_kes: diperintahkan
+  rekod:
+  - - 1
+    - 1
+    - A
+  - - 1
+    - 2
+    - B
+  - - 2
+    - 1
+    - C
+  dijangka:
+  - A
+  - B
+  - C
+- id_kes: perlu_isih
+  rekod:
+  - - 2
+    - 1
+    - C
+  - - 1
+    - 2
+    - B
+  - - 1
+    - 1
+    - A
+  dijangka:
+  - A
+  - B
+  - C
+kes_kelayakan:
+- id_kes: dikunci_bersih
+  status: DILULUSKAN_DAN_DIKUNCI
+  jenis_artifak: DRAF_PROSA
+  belum_diputuskan: false
+  pendua: false
+  kunci_sah: true
+  dijangka: LULUS
+- id_kes: draf_dikecualikan
+  status: DRAF
+  jenis_artifak: DRAF_PROSA
+  belum_diputuskan: false
+  pendua: false
+  kunci_sah: true
+  dijangka: GAGAL
+- id_kes: belum_diputuskan_disekat
+  status: DILULUSKAN_DAN_DIKUNCI
+  jenis_artifak: DRAF_PROSA
+  belum_diputuskan: true
+  pendua: false
+  kunci_sah: true
+  dijangka: GAGAL
+- id_kes: pendua_disekat
+  status: DILULUSKAN_DAN_DIKUNCI
+  jenis_artifak: DRAF_PROSA
+  belum_diputuskan: false
+  pendua: true
+  kunci_sah: true
+  dijangka: GAGAL
+- id_kes: jenis_salah
+  status: DILULUSKAN_DAN_DIKUNCI
+  jenis_artifak: KONTRAK_ADEGAN
+  belum_diputuskan: false
+  pendua: false
+  kunci_sah: true
+  dijangka: GAGAL
+- id_kes: tidak_sah_kunci
+  status: DILULUSKAN_DAN_DIKUNCI
+  jenis_artifak: DRAF_PROSA
+  belum_diputuskan: false
+  pendua: false
+  kunci_sah: false
+  dijangka: GAGAL

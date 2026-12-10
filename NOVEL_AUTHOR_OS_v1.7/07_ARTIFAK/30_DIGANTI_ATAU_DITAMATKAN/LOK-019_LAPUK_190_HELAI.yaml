@@ -1,0 +1,17 @@
+id_dokumen: LOK-019
+id_lokasi: LOK-019
+status: DIGANTI_ATAU_DITAMATKAN
+kuasa_rujukan: ARKIB
+induk: null
+nota_arkib: Entri lokasi lapuk. Ditanda lapuk selepas keputusan pengguna 17 Sep 2026 (rumah teres bata
+  merah menggantikan 190 Helai). Dikeluarkan daripada kanon semasa pecahan PANDUAN_LOKASI 28 Nov 2026.
+  Kekal untuk sejarah keputusan.
+lokasi:
+  id_lokasi: LOK-019
+  zon: london
+  tajuk: '[LAPUK] Rumah Maggie — 190 Helai, Barat laut'
+  lapuk: true
+  pencetus: '#helai190'
+  nota: ENTRI LAPUK — jangan guna. Ditanda lapuk selepas keputusan pengguna 17 Sep 2026 (rumah teres bata
+    merah). Kekal untuk sejarah keputusan.
+  nama_lokasi: 190 Helai (Berkeley Kumpulan), Barat laut, WC2R1DT — pangsapuri mewah

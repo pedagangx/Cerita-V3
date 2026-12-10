@@ -1,0 +1,33 @@
+id_skema: SKEMA-ARTIFAK-1
+wajib:
+- id_dokumen
+- tajuk
+- jenis_artifak
+- versi
+- status
+- kuasa_rujukan
+- masa_dicipta
+- gambaran_masukan
+- asal_usul
+- belum_diputuskan_keputusan
+- cadangan_perubahan
+- laporan_pengesah
+status_enum:
+- DRAF
+- DALAM_SEMAKAN
+- DILULUSKAN_DAN_DIKUNCI
+- DITOLAK
+- DISUNTING
+kuasa_rujukan_enum:
+- PENGGUNA
+- KANON
+- DIPEROLEH
+- DICADANGKAN
+- RUJUKAN
+peraturan:
+- "id_dokumen ialah tidak dapat diubah"
+- "artifak yang diluluskan, tarikh_kelulusan, sha256 dan rekod_penguncian"
+- "cadangan_perubahan jangan mutateskanon secara automatik"
+- "Nilai yang tidak diketahui kekal jelas atau tidak sah."
+- "kelulusan hanya laporan LULUS luar yang tandatangan dan cincangan subjek disahkan pada masa promosi"
+- "Kelulusan juga memerlukan rekod kelulusan manusia yang tidak dapat diselesaikan"

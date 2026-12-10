@@ -1,0 +1,67 @@
+versi: 1.6.0
+jenis:
+  CADANGAN:
+    medan:
+      premis: teks
+      pilihan: senarai
+      kesan_kanon: senarai
+  PLOT_RINGKAS:
+    medan:
+      ringkasan_cerita_satu_ayat: teks
+      premis: teks
+      pusat_soalan: teks
+      pengakhiran_arah: teks
+      sebab_teras: senarai
+      watak_arka: senarai
+      janji_peta: senarai
+  PLOT_TERPERINCI:
+    medan:
+      id_sumber_rujukan_ringkas_plot: teks
+      tindakan_atau_pergerakan: senarai
+      bab_kontrak: senarai
+      jalinan_peta: senarai
+      persediaan_pelunasan_peta: senarai
+      kronologi_kebergantungan: senarai
+  KONTRAK_ADEGAN:
+    medan:
+      id_adegan: teks
+      id_bab: teks
+      urutan_adegan: positif
+      sudut_pandangan_watak: teks
+      mula_pada: teks
+      id_lokasi: teks
+      keadaan_entri: teks
+      objektif: teks
+      pembangkang: teks
+      giliran: teks
+      keadaan_keluar: teks
+      detik_peta: senarai
+      deria_rancangan: senarai
+      makna_tersirat_rancangan: senarai
+      cadangan_perubahan: senarai
+  SEGMEN_PROSA:
+    medan:
+      id_bab: teks
+      urutan_bab: positif
+      id_adegan: teks
+      urutan_adegan: positif
+      id_kontrak_adegan_sumber: teks
+      indeks_segmen: positif
+      senarai_id_detik: senarai
+      segmen_terakhir: boolean
+      segmen_prosa: teks
+  RANCANGAN_ADEGAN_INTIM:
+    medan:
+      id_adegan: teks
+      laporan_kelayakan: senarai
+      persetujuan_gambaran_semasa: senarai
+      keadaan_dorongan_brek: senarai
+      pengolahan_vektor: senarai
+      detik_lengkung: senarai
+      ruang_susunan_gerak: senarai
+      vokal_akustik_rancangan: senarai
+      peralatan_rancangan: senarai
+      kesan_susulan_rancangan: senarai
+      cadangan_perubahan: senarai
+      kamera_detik: senarai
+      arka_watak: senarai

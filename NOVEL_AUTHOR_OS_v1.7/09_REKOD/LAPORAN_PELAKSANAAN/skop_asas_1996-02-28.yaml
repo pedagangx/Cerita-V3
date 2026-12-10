@@ -1,0 +1,473 @@
+tindakan: ASAS_KEADAAN
+skop:
+  masa_awal: '1996-02-28T00:00:00+08:00'
+  id_snapshot: ASAS-dbe2c1f07764a146
+  keadaan:
+    05_KEADAAN/JAM_INDUK.yaml:
+      id_keadaan: KEADAAN-JAM
+      versi_skema: 1.3.0
+      kanonik_datetime: '1996-02-28T00:00:00+08:00'
+      zon_waktu: Asia/Kuala_Lumpur
+      cerita_hari: 0
+      bab_jam: {}
+      adegan_jam: {}
+      id_terakhir_peristiwa: null
+      dasar_jam: maju_oleh_diluluskan_peristiwa_sahaja
+      id_musim: null
+      suria_fasa: null
+      id_cuaca_gambaran_semasa: null
+      persekitaran_penyelesaian_peraturan: tarikh lerai + zon masa + lokasi sebelum musim, siang atau cuaca
+    05_KEADAAN/MATRIKS_PENGETAHUAN.yaml:
+      id_keadaan: KEADAAN-PENGETAHUAN
+      versi_skema: 1.2.0
+      fakta: {}
+      skema_entri:
+        id_fakta: FAKTA-000
+        knowers: {}
+        sumber_rujukan_saluran: null
+        diperoleh_pada: null
+        keyakinan: null
+        salah_percaya: false
+      dasar_pengetahuan_serba_tahu_bocor: RALAT
+    05_KEADAAN/KEADAAN_SUARA_WATAK.yaml:
+      id_keadaan: KEADAAN-WATAK-SUARA
+      versi_skema: 1.3.0
+      sebagai_bagi: null
+      senarai_watak: {}
+      skema_suara:
+        id_watak: null
+        ragam_bahasa_di_rumah: []
+        ragam_bahasa_semasa: []
+        profil_dialek: null
+        daerah: null
+        penjanaan: null
+        mobiliti_sejarah: []
+        bahasa_repertoir: {}
+        kata_nama_matriks_oleh_pendengar: {}
+        laras_oleh_konteks: {}
+        dialek_kepekatan_oleh_pendengar: {}
+        kod_tukar_pencetus: []
+        idiolek: {}
+        lebih_disukai_pengisi: []
+        dielakkan_terma: []
+        perasaan_pengubahsuai: {}
+        keintiman_laras: {}
+        terkini_bukaan: []
+        terkini_partikel: []
+        terkini_kod_suis: []
+        pengguna_pembetulan: []
+        terakhir_disahkan_peristiwa: null
+      syarat_tetap:
+      - Negeri tempat tinggal sahaja tidak menentukan ragam bahasa di rumah.
+      - Watak dari negeri yang sama boleh mempunyai idiolek yang berbeza.
+      - Dialek dialog tidak mengubah laras baku pencerita.
+      - Maksud persetujuan mesti sentiasa jelas.
+    05_KEADAAN/KEADAAN_WATAK.yaml:
+      id_keadaan: KEADAAN-AKSARA
+      versi_skema: 1.2.0
+      sebagai_bagi: null
+      senarai_watak: {}
+      skema_keadaan_watak:
+        lokasi: null
+        kepercayaan: {}
+        hasrat: {}
+        niat: null
+        perasaan: {}
+        tekanan: 0
+        keletihan: 0
+        kesihatan: {}
+        sumber_daya: {}
+        obligasi: []
+        rahsia_digenggam: []
+        aktif_tarikh_akhir: []
+        terakhir_peristiwa: null
+    05_KEADAAN/KEADAAN_HUBUNGAN.yaml:
+      id_keadaan: KEADAAN-HUBUNGAN
+      versi_skema: 1.2.0
+      sebagai_bagi: null
+      nota: Nilai diad di bawah ialah keadaan pada mula cerita (28 Feb 1996), disemai daripada garis asas 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml.
+        Nilai berjulat 0-10. Perubahan selepas ini mesti boleh dikesan kepada peristiwa (lihat 05_KEADAAN/LEJAR_PERISTIWA.yaml).
+      diad:
+        HUB-001:
+          pihak:
+          - WATAK-002
+          - WATAK-005
+          jenis: ibu–anak kandung
+          sumber: HUB-001
+          arah:
+            WATAK-002->WATAK-005:
+              kasih_sayang: 9
+              hormat: 9
+              kebergantungan: 8
+              percaya: 9
+              dendam: 0
+            WATAK-005->WATAK-002:
+              kasih_sayang: 9
+              hormat: 9
+              kebergantungan: 6
+              percaya: 9
+              dendam: 0
+          awam: anak berbakti; ibu disayangi
+          peribadi: beban jagaan tidak diakui
+        HUB-002:
+          pihak:
+          - WATAK-002
+          - WATAK-031
+          jenis: ibu–anak kandung
+          sumber: HUB-002
+          arah:
+            WATAK-002->WATAK-031:
+              kasih_sayang: 7
+              hormat: 7
+              kebergantungan: 3
+              percaya: 7
+              dendam: 0
+            WATAK-031->WATAK-002:
+              kasih_sayang: 7
+              hormat: 7
+              kebergantungan: 3
+              percaya: 7
+              dendam: 0
+          awam: anak berjaya bawa barang
+          peribadi: hadiah bukan pengganti kehadiran
+        HUB-003:
+          pihak:
+          - WATAK-005
+          - WATAK-031
+          jenis: adik-beradik kandung
+          sumber: HUB-003
+          arah:
+            WATAK-005->WATAK-031:
+              kasih_sayang: 6
+              hormat: 5
+              kuasa: 5
+              percaya: 4
+              dendam: 4
+            WATAK-031->WATAK-005:
+              kasih_sayang: 6
+              hormat: 5
+              kuasa: 5
+              percaya: 4
+              dendam: 4
+          awam: adik-beradik mesra
+          peribadi: dingin beradab; sindiran halus
+        HUB-004:
+          pihak:
+          - WATAK-005
+          - WATAK-020
+          jenis: suami–isteri (berasingan)
+          sumber: HUB-004
+          arah:
+            WATAK-005->WATAK-020:
+              kasih_sayang: 2
+              hormat: 3
+              kuasa: 7
+              percaya: 2
+              dendam: 6
+            WATAK-020->WATAK-005:
+              kasih_sayang: 2
+              hormat: 3
+              kuasa: 7
+              percaya: 2
+              dendam: 1
+          awam: masih suami isteri
+          peribadi: benci yang sunyi
+        HUB-005:
+          pihak:
+          - WATAK-005
+          - WATAK-028
+          jenis: isteri tua lawan isteri muda
+          sumber: HUB-005
+          arah:
+            WATAK-005->WATAK-028:
+              kasih_sayang: 0
+              hormat: 2
+              takut: 2
+              percaya: 1
+              dendam: 8
+            WATAK-028->WATAK-005:
+              kasih_sayang: 1
+              hormat: 4
+              takut: 6
+              percaya: 3
+              dendam: 0
+          awam: tidak bertemu
+          peribadi: Halimah benci; Faridah takut
+        HUB-006:
+          pihak:
+          - WATAK-020
+          - WATAK-028
+          jenis: suami–isteri muda
+          sumber: HUB-006
+          arah:
+            WATAK-020->WATAK-028:
+              kasih_sayang: 3
+              keinginan: 4
+              hormat: 4
+              kuasa: 7
+              percaya: 4
+            WATAK-028->WATAK-020:
+              kasih_sayang: 3
+              keinginan: 3
+              hormat: 4
+              kuasa: 3
+              percaya: 4
+          awam: pasangan selesa
+          peribadi: Faridah sunyi
+        HUB-007:
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          - WATAK-024
+          - WATAK-025
+          - WATAK-001
+          jenis: ibu–anak kandung
+          sumber: HUB-007
+          arah:
+            WATAK-005->anak:
+              kasih_sayang: 8
+              hormat: 8
+              kebergantungan: 6
+              kuasa: 7
+            anak->WATAK-005:
+              kasih_sayang: 8
+              hormat: 8
+              kebergantungan: 5
+              kuasa: 5
+          awam: ibu kuat; anak berbakti
+          peribadi: kasih tidak rata; Nazri paling disayang
+        HUB-008:
+          pihak:
+          - WATAK-002
+          - WATAK-001
+          jenis: nenek–cucu; guru–murid
+          sumber: HUB-008
+          arah:
+            WATAK-002->WATAK-001:
+              kasih_sayang: 9
+              hormat: 9
+              pengetahuan: 9
+              percaya: 9
+            WATAK-001->WATAK-002:
+              kasih_sayang: 9
+              hormat: 9
+              pengetahuan: 8
+              percaya: 9
+          awam: nenek dan cucu kesayangan
+          peribadi: ilmu diwarisi kepada cucu lelaki
+        HUB-009:
+          pihak:
+          - WATAK-031
+          - WATAK-001
+          jenis: ibu saudara–anak saudara
+          sumber: HUB-009
+          arah:
+            WATAK-031->WATAK-001:
+              kasih_sayang: 6
+              hormat: 7
+              keinginan: 2
+              dendam: 2
+            WATAK-001->WATAK-031:
+              kasih_sayang: 6
+              hormat: 7
+              keinginan: 1
+              dendam: 0
+          awam: Mak Ngah dan anak saudara mesra
+          peribadi: Hashimah melihat Nazri sebagai pintu kepada ilmu
+        HUB-011:
+          pihak:
+          - WATAK-001
+          - WATAK-028
+          jenis: anak tiri–ibu tiri
+          sumber: HUB-011
+          arah:
+            WATAK-001->WATAK-028:
+              kasih_sayang: 3
+              hormat: 5
+              keinginan: 1
+            WATAK-028->WATAK-001:
+              kasih_sayang: 4
+              hormat: 5
+              keinginan: 1
+          awam: sopan
+          peribadi: Halimah curiga
+        HUB-012:
+          pihak:
+          - WATAK-005
+          - WATAK-006
+          jenis: ibu–anak sulung
+          sumber: HUB-012
+          arah:
+            WATAK-005->WATAK-006:
+              kasih_sayang: 8
+              hormat: 8
+              kebergantungan: 5
+            WATAK-006->WATAK-005:
+              kasih_sayang: 8
+              hormat: 8
+              kebergantungan: 5
+          awam: ibu dan anak rapat
+          peribadi: dua-dua menyembunyikan keperitan
+        HUB-013:
+          pihak:
+          - WATAK-031
+          - WATAK-032
+          - WATAK-033
+          - WATAK-034
+          jenis: ibu–anak; suami–isteri
+          sumber: HUB-013
+          arah:
+            WATAK-031->anak:
+              kasih_sayang: 7
+              hormat: 7
+              kuasa: 7
+            anak->WATAK-031:
+              kasih_sayang: 7
+              hormat: 7
+              kuasa: 5
+          awam: keluarga bandar kemas
+          peribadi: Hashimah mahu menang berbanding Halimah
+        HUB-014:
+          pihak:
+          - WATAK-023
+          - WATAK-008
+          - WATAK-007
+          - WATAK-039
+          - WATAK-005
+          - WATAK-002
+          jenis: menantu–ibu mertua
+          sumber: HUB-014
+          arah:
+            menantu->WATAK-005:
+              kasih_sayang: 5
+              hormat: 6
+              kuasa: 4
+            WATAK-005->menantu:
+              kasih_sayang: 5
+              hormat: 6
+              kuasa: 5
+          awam: keluarga menerima menantu
+          peribadi: Halimah menilai menantu ikut apa yang diberi kepada anaknya
+        HUB-015:
+          pihak:
+          - WATAK-001
+          - WATAK-032
+          - WATAK-033
+          jenis: sepupu; bandar lawan kampung
+          sumber: HUB-015
+          arah:
+            WATAK-032->WATAK-001:
+              kasih_sayang: 5
+              hormat: 6
+              keinginan: 3
+              kuasa: 3
+            WATAK-033->WATAK-001:
+              kasih_sayang: 5
+              hormat: 6
+              keinginan: 2
+              kuasa: 3
+            WATAK-001->sepupu:
+              kasih_sayang: 5
+              hormat: 6
+              keinginan: 2
+              kuasa: 3
+          awam: sepupu mesra; keluarga bandar melayan saudara kampung
+          peribadi: Aisyah sunyi (suami jauh); Balqis memerhati; Nazri tahu dia patut menjauh
+        HUB-016:
+          pihak:
+          - WATAK-034
+          - WATAK-031
+          - WATAK-039
+          - WATAK-032
+          jenis: suami-isteri jarak jauh; pola keluarga
+          sumber: HUB-016
+          arah:
+            lelaki->isteri:
+              kasih_sayang: 6
+              hormat: 6
+              keinginan: 7
+              kuasa: 4
+            isteri->lelaki:
+              kasih_sayang: 6
+              hormat: 6
+              keinginan: 2
+              kuasa: 4
+          awam: keluarga yang suaminya bekerja jauh
+          peribadi: setiap kepulangan ialah pemeriksaan yang tidak diumumkan
+      dimensi:
+      - percaya
+      - kasih_sayang
+      - keinginan
+      - hormat
+      - takut
+      - dendam
+      - kebergantungan
+      - kuasa
+      - pengetahuan
+      - komitmen
+      - pembaikan_keupayaan_membuat_keputusan
+      arah: true
+      awam_peribadi_berpecah: true
+    05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml:
+      id_keadaan: KEADAAN-JALINAN
+      versi_skema: 1.2.0
+      jalinan: {}
+      janji: {}
+      status_jalinan:
+      - benih
+      - aktif
+      - meningkat
+      - tidak_aktif
+      - dibayar_terpadam
+      - ditinggalkan_dengan_sebab
+    05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml:
+      versi: 1.6.0
+      keputusan: []
+      nota: DITERIMA, DITOLAK, TERBUKA, DIGANTI; hanya keputusan bertandatangan menjadi sumber kanun.
+    05_KEADAAN/MEMORI_EPISOD.yaml:
+      id_keadaan: MEMORI-EPISOD
+      versi_skema: '1.6'
+      peristiwa: []
+    05_KEADAAN/KEADAAN_DUNIA.yaml:
+      id_keadaan: KEADAAN-DUNIA
+      versi_skema: 1.2.0
+      sebagai_bagi: '1996-02-28'
+      nota_pengisian: SEPARA. Keadaan dunia luar yang tidak dikuasai watak tetapi mempengaruhi hidup mereka — peristiwa awam,
+        institusi, riak sebab-kesan merentas bab. Hanya apa yang cerita perlukan disemai; selain itu kosong sehingga bab memerlukannya.
+      lokasi: {}
+      institusi:
+        MARA: Penaja Nazri (Skim Pelajar Cemerlang) — berkuasa atas biasiswa; tekanan kewangan krisis 1997-98 mungkin dirasa
+          (butiran cerita menunggu arc)
+        malaysia_hall_london: Pusat komuniti pelajar Malaysia di London — perjumpaan pelajar Malaysia (rujukan kraf London)
+      awam_peristiwa:
+      - tarikh: '1996'
+        peristiwa: Zaman gemilang Malaysia — ringgit kira-kira RM2.50/USD, inflasi rendah, ekonomi pesat sebelum krisis
+      - tarikh: 1997-07
+        peristiwa: KRISIS KEWANGAN ASIA bermula — spekulasi mata wang; ringgit jatuh daripada kira-kira RM2.50 kepada kira-kira
+          RM4.88/USD pada Jan 1998
+      - tarikh: 1998-09
+        peristiwa: Kawalan modal Malaysia — ringgit dipegang RM3.80/USD; pemulahan bermula 1999
+      - tarikh: 1999-2000
+        peristiwa: Pemulahan beransur — Nazri pulang Jun 2000 ke ekonomi yang baru stabil
+      cuaca: {}
+      infrastruktur: {}
+      di_luar_pentas_pelakon:
+      - Keluarga Dato' Razali — kekayaan terasa krisis 1997-98; gaya hidup Datin Mariana dipotong (arc diluluskan pengarang
+        29 Nov 2026)
+      peristiwa_beratur: []
+      sebab_riak:
+      - Krisis 1997-98 memotong kemampuan kewangan Dato' Razali dan menghalang keseronokan Datin Mariana seperti sebelum ini
+        — dia mengalihkan keseronokan kepada Nazri kelak (WATAK-019, dirancang kemudian)
+  asas_sebelum:
+    05_KEADAAN/JAM_INDUK.yaml: 9b55b9dc94c5c8648c7027a106d2739638b07f7c4f5a6c4c0bbe95f0c61d3061
+    05_KEADAAN/MATRIKS_PENGETAHUAN.yaml: f9b67a61666decd6a2affdaa7f92e12b801f60780338206dc62015affdaad40e
+    05_KEADAAN/KEADAAN_SUARA_WATAK.yaml: b78de6e6c3d3c39e80f84b3f49a3978d2065b4b930a3224621b77061589d4f3e
+    05_KEADAAN/KEADAAN_WATAK.yaml: 73b1f24fac71e855eef8d5a1a689e71c8bdb18660bf4c4ce53c7cebaef5e8fb7
+    05_KEADAAN/KEADAAN_HUBUNGAN.yaml: 86bd5b08f562b4417ac8e7f1f4b4e9c1dc80b783954e423484078fea02baaaf7
+    05_KEADAAN/KEADAAN_JALINAN_DAN_JANJI_CERITA.yaml: 297d9f4a9321d0585a05824dcbd5330a7795c236efb0f9aa74beb8a2c79ec880
+    05_KEADAAN/LEJAR_KEPUTUSAN_EDITORIAL.yaml: 675ec5637b4e42c08f34852d3087fe2ef2a8cfc976e282b8dcb286edf1a382c8
+    05_KEADAAN/MEMORI_EPISOD.yaml: 257f60b299471a36cd264df00bc5a823ee4217961bb610bfc1f30ecf8276e0e0
+    05_KEADAAN/KEADAAN_DUNIA.yaml: 34e1a081730b146c80ec46e8719163b674d9654e2c23848df0d8779d9a6b55ba
+    05_KEADAAN/ASAS_KEADAAN.yaml: a5f2028f63aa640cd935989836592128f58baa9894ff08b474a7a88e9c57fb49
+    05_KEADAAN/KEADAAN_PROJEK.yaml: 505bfb1a7afb2eed90c00402dc88b394c737201ef68c2f69fd693b73230ef294
+  pengakuan: Pengarang menyemak keadaan awal, termasuk senarai kosong. Ini tidak mengesahkan kunci artifak warisan.

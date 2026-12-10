@@ -1,0 +1,24 @@
+id_permintaan: UJI-BAB09-V16-01
+id_pakej: UJI-BAB09-PAKEJ-01
+pencetus: /uji.bab09
+profil_model: LUARAN_MANUAL_800_PERKATAAN
+jenis_sasaran_artifak: SEGMEN_PROSA
+had_keluaran:
+  nilai: 800
+  unit: PERKATAAN
+tugas:
+  id_tugas: UJI-BAB09-TUGAS-01
+  operasi: TULIS_SEGMEN_DRAF
+  bahasa: ms-MY
+  id_bab: BAB-09
+  urutan_bab: 9
+  id_adegan: BAB09-SUBUH-BERJEMAAH
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  tajuk: Ujian Enjin v1.6 — Bab 09 Subuh Berjemaah
+  arahan_kerja: >-
+    Ujian semula enjin v1.6 atas adegan Bab 09 yang telah dikunci: solat Subuh
+    berjemaah berdua — Nazri imam, Ustazah Aminah makmum di belakang. Pagi masih
+    gelap, bilik Pendidikan Islam kosong. Selepas salam, Aminah salam tangan
+    Nazri. Tulis semula segmen ini ikut kanun sepenuhnya untuk perbandingan
+    gaya antara enjin 1.5.1 dan 1.6.

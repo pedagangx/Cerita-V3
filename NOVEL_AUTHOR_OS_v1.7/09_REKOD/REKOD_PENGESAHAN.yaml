@@ -1,0 +1,10 @@
+id_rekod: REKOD-PENGESAHAN
+tambah_sahaja: true
+entri: []
+skema_entri:
+  id_laporan: null
+  pada: null
+  sasaran: null
+  pengesah_versi: []
+  status: null
+  dapatan: []

@@ -1,0 +1,25 @@
+id_dokumen: WATAK-029
+id_watak: WATAK-029
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Hafiz
+  kelahiran_tarikh: '1975-04-18'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - rakan Nazri London
+  panggilan:
+    naratif: Hafiz
+    umum: Piz
+    oleh_protagonis: Piz
+    kepada_protagonis: Rie
+    intim: '—'
+  nota: sampingan
+  peranan_seks: tiada
+  status_hubungan: Bujang
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

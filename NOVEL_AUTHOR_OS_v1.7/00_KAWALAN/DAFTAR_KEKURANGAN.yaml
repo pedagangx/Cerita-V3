@@ -1,0 +1,36 @@
+id_laras: PROAKTIF-KEKURANGAN-1
+versi: 1.3.0
+peraturan: "kecerdasan buatan mengaudit syarat-syarat ini pada pemasangan laluan dan hanya meminta penyekat; modul pilihan diaktifkan oleh kaitan cerita, tidak pernah dipadankan dengan setiap novel."
+kekurangan:
+- id_kekurangan: KEKURANGAN-PROJEK-KANON
+  keadaan: WAJIB_PROJEK_MASUKAN
+  keadaan_semasa: "\"Premis menetapkan sudut pandangan tegang atau arah akhir yang tidak dapat diselesaikan.\""
+  tindakan: "laluan ke MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG dan hanya blok generasi bergantung"
+- id_kekurangan: KEKURANGAN-DIALEK-BUKTI
+  keadaan: WAJIB_LUARAN_SEMAKAN
+  keadaan_semasa: "Dialek kuat 3-5 atau pertuturan hiperlocal"
+  tindakan: "dapatkan daerah korpus/penutur_jati ulasan atau kembali kepada kekuatan 0-2"
+- id_kekurangan: KEKURANGAN-SEJARAH-MUDAH-BERUBAH-FAKTA
+  keadaan: WAJIB_LUARAN_PENGESAHAN
+  keadaan_semasa: "Tuntutan undang-undang cuaca untuk mendapatkan perkhidmatan perubatan atau keselamatan produk adalah tarikh-sensitif/tinggi-taruhan"
+  tindakan: "bukti berwibawa dengan tarikh kebolehgunaan; inferensi label"
+- id_kekurangan: KEKURANGAN-GEOGRAFI-PERJALANAN
+  keadaan: AKTIF_JIKA_PLOT_BERKAITAN
+  keadaan_semasa: "Laluan masa perjalanan atau geografi fizikal mempengaruhi sebab-sebab."
+  tindakan: "\"Garis perjalanan lokasi, mod pengangkutan, tempoh dan ketidakpastian khusus tarikh.\""
+- id_kekurangan: KEKURANGAN-BUDAYA-UNDANG-UNDANG-AGAMA
+  keadaan: AKTIF_JIKA_PLOT_BERKAITAN
+  keadaan_semasa: "Institusi agama tersuai atau sekatan sosial mempengaruhi pilihan"
+  tindakan: "tambah entri kanon dan sensitiviti/bidang Semakan; elakkan generalisasi etnik di seluruh negeri"
+- id_kekurangan: KEKURANGAN-TECH-KOMUNIKASI
+  keadaan: AKTIF_JIKA_PLOT_BERKAITAN
+  keadaan_semasa: "\"Mesej sosial atau pengawasan mempengaruhi aliran pengetahuan\""
+  tindakan: "\"Penyimpanan peranti penjejakan cap masa penghantaran boleh dikesan dan boleh dikesan ke dalam format yang sesuai.\""
+- id_kekurangan: KEKURANGAN-KESIHATAN-REPRODUKTIF
+  keadaan: AKTIF_JIKA_PLOT_BERKAITAN
+  keadaan_semasa: "Kehilangan atau pemulihan ubat STI kehamilan kesihatan"
+  tindakan: "gunakan bukti yang layak, keadaan khusus watak dan ketidakpastian; jangan rujuk stereotaip"
+- id_kekurangan: KEKURANGAN-PENERBITAN
+  keadaan: WAJIB_PENGGUNA_DAN_LUARAN_KEPUTUSAN
+  keadaan_semasa: "draf disediakan untuk pengedaran"
+  tindakan: "Tentukan ulasan undang-undang profil editorial dan platform semasa tanpa mengubah peraturan secara senyap."

@@ -1,0 +1,54 @@
+id_profil: DIALEK-SELANGOR
+versi: 1.3.0
+bidang_kuasa: Selangor
+seragam_di_seluruh_negeri: false
+keluarga_dialek:
+- "Melayu Kolektif Bandar"
+- "varieti daerah dan hubungan migran"
+kelompok_daerah:
+- "Petaling/Klang bandar"
+- Kuala Selangor/Sabak Bernam
+- Hulu Selangor
+- Sepang/Kuala Langat
+kepekatan_lalai: 1
+kepekatan_yang_memerlukan_semakan_penutur_jati: 3
+kaedah_penjanaan: niat_dan_giliran_pertama_tidak_perkataan_penggantian
+umum_penanda:
+  kata_ganti_nama:
+  - aku
+  - kau
+  - diorang
+  kosa_kata:
+  - bagitahu
+  - dah
+  - tak
+  - je
+  partikel:
+  - kan
+  - "lah selektif"
+  irama:
+  - "Garis dasar kolloquial bandar kebangsaan"
+  - "menukar kod hanya daripada repertoir watak"
+contoh_penggunaan:
+  baku: Kenapa awak tidak beritahu saya lebih awal? Mereka sudah sampai.
+  ringan: Kenapa kau tak bagitahu awal? Diorang dah sampai.
+kod_pertukaran:
+  dibenarkan_sahaja_jika:
+  - "Bahasa yang dikuasai watak telah dikenal pasti."
+  - "Bidang perbualan atau keadaan emosi memberi sebab untuk beralih bahasa."
+  - "Pendengar boleh memahami ujaran itu, atau salah faham tersebut memang diperlukan oleh cerita."
+  rawak_percampuran: DILARANG
+amaran_tentang_stereotaip:
+- "Dialek di Selangor berbeza mengikut daerah dan komuniti."
+- "Penggunaan bahasa Jawa, Banjar atau ragam pertuturan keluarga lain memerlukan sokongan daripada kanon watak."
+- "Pertuturan Lembah Klang sahaja tidak mewakili seluruh Selangor."
+keyakinan:
+  bidang_kuasa_entri: tinggi
+  tersenarai_penanda: beroperasi_petunjuk_awal
+  daerah_pentadbiran_ketepatan: memerlukan_projek_penyelidikan
+  pekat_mendalam_dialog: memerlukan_penutur_jati_semakan
+dasar_sumber_rujukan:
+- PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA
+- DBP_PRPM_DAN_DIALEK_GLOSARI
+- PROJEK_KORPUS
+- SEMAKAN_PENUTUR_JATI

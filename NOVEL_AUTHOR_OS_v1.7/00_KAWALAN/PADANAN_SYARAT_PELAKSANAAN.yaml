@@ -1,0 +1,75 @@
+id_daftar: MASA-PELAKSANAAN-SYARAT-PADANAN-1
+versi: 1.5.0
+padanan:
+  LALUAN-ADEGAN-PROSA:
+  - id_syarat: PROJEK_IALAH_PENGHASILAN
+    sumber_rujukan: 05_KEADAAN/KEADAAN_PROJEK.yaml
+    laluan_fail: fasa_projek
+    operator: EQ
+    dijangka: PENGHASILAN
+  - id_syarat: PROSA_PENJANAAN_DIAKTIFKAN
+    sumber_rujukan: 05_KEADAAN/KEADAAN_PROJEK.yaml
+    laluan_fail: benarkan_penjanaan_prosa
+    operator: EQ
+    dijangka: true
+  - id_syarat: TEPAT_DIKUNCI_ADEGAN_KONTRAK
+    operator: ARTIFAK_RUJ_DIKUNCI
+    artifak_peranan: sumber_rujukan_adegan_kontrak
+  LALUAN-KEINTIMAN-ADEGAN:
+  - id_syarat: SEMUA_PESERTA_REKAAN
+    permintaan_laluan_fail: kelayakan.semua_rekaan
+    operator: EQ
+    dijangka: true
+  - id_syarat: UMUR_DIKETAHUI_DAN_MINIMUM_18
+    permintaan_laluan_fail: kelayakan.minimum_umur
+    operator: GTE
+    dijangka: 18
+  - id_syarat: KEUPAYAAN_MEMBUAT_KEPUTUSAN_JELAS
+    permintaan_laluan_fail: kelayakan.keupayaan_membuat_keputusan_jelas
+    operator: EQ
+    dijangka: true
+  - id_syarat: AKTIF_KHUSUS_PERSETUJUAN
+    permintaan_laluan_fail: kelayakan.aktif_khusus_persetujuan
+    operator: EQ
+    dijangka: true
+  - id_syarat: TIADA_PAKSAAN
+    permintaan_laluan_fail: kelayakan.paksaan_tidak_hadir
+    operator: EQ
+    dijangka: true
+  - id_syarat: TIADA_DILARANG_KATEGORI
+    permintaan_laluan_fail: kelayakan.dilarang_tidak_hadir
+    operator: EQ
+    dijangka: true
+  - id_syarat: HAD_TIADA_MUTLAK
+    permintaan_laluan_fail: kelayakan.mutlak_had_tidak_hadir
+    operator: EQ
+    dijangka: true
+  - id_syarat: BREK_DI_BAWAH_HENTI
+    permintaan_laluan_fail: kelayakan.brek
+    operator: LT
+    dijangka: 4
+  LALUAN-RINTIS-PERCUBAAN:
+  - id_syarat: RINTIS_IALAH_BUKAN_KANONIK
+    permintaan_laluan_fail: rintis.di_luar_kanon
+    operator: EQ
+    dijangka: true
+  - id_syarat: TERANG_KELUARAN_UNIT
+    permintaan_laluan_fail: had_keluaran.unit
+    operator: EQ
+    dijangka: PERKATAAN
+  - id_syarat: KELUARAN_HAD_800
+    permintaan_laluan_fail: had_keluaran.nilai
+    operator: EQ
+    dijangka: 800
+  - id_syarat: TUGAS_DIBENARKAN_OLEH_DASAR_PENYEDIA
+    permintaan_laluan_fail: dasar_penyedia.tugas_dibenarkan
+    operator: EQ
+    dijangka: true
+  LALUAN-PLOT-TERPERINCI:
+  - id_syarat: SUMBER_DIKUNCI
+    operator: ARTIFAK_RUJ_DIKUNCI
+    artifak_peranan: sumber_rujukan_plot_ringkas
+  LALUAN-ADEGAN-RANCANGAN:
+  - id_syarat: SUMBER_DIKUNCI
+    operator: ARTIFAK_RUJ_DIKUNCI
+    artifak_peranan: sumber_rujukan_plot_terperinci

@@ -1,0 +1,10 @@
+id_dokumen: KANON-OBJEK
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+objek: {}
+skema_objek:
+  id_objek: OBJ-000
+  pemilik: null
+  lokasi: null
+tarikh_kelulusan: '2026-10-02'
+diluluskan_oleh: "pengarang (N N) — kelulusan sembang 3 Okt 2026"

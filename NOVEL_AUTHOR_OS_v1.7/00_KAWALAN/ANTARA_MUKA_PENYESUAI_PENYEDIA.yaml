@@ -1,0 +1,36 @@
+id_antara_muka: PENYEDIA-PENYESUAI-1
+versi: 1.5.0
+wajib_keupayaan:
+  - id_penyesuai
+  - id_profil_keupayaan
+  - sediakan_permintaan
+  - terima_respons
+  - rekod_jejak
+  - menguatkuasakan_keluaran_peruntukan
+  - dasar_semakan_awal
+permintaan_kontrak:
+  wajib:
+    - id_tugas
+    - konteks_pakej_laluan_fail
+    - arahan_laluan_fail
+    - id_profil_keupayaan
+respons_kontrak:
+  percaya: DRAF_BELUM_DISAHKAN
+  wajib_pemprosesan:
+    - simpan_nilai_cincangan_respons_asal
+    - kuatkuasakan_had_mengikut_unit_yang_dinyatakan
+    - huraikan_respons_mengikut_format_yang_disokong
+    - sahkan_semua_medan_wajib
+    - simpan_hanya_dalam_zon_draf
+    - rekodkan_titik_semak
+larangan:
+  - memintas_dasar_penyedia
+  - mengambil_maklumat_pengesahan_akaun
+  - memotong_konteks_tanpa_pemberitahuan
+  - menulis_terus_ke_dalam_kanon
+  - menerima_dakwaan_model_sebagai_bukti_pengesahan
+dilaksanakan_penyesuai:
+  MANUAL_FAIL_PERTUKARAN:
+    boleh_dilaksanakan: 11_ALAT/penyesuai_luaran_manual.py
+    rangkaian_akses: false
+    keterangan: "Sediakan fail arahan mudah alih dan import fail respons yang dibekalkan oleh pengguna."

@@ -1,0 +1,15 @@
+id_skema: SKEMA-PLOT_TERPERINCI-1
+versi: 1.3.0
+jenis_artifak: PLOT_TERPERINCI
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+- id_sumber_rujukan_ringkas_plot
+- tindakan_atau_pergerakan
+- bab_kontrak
+- jalinan_peta
+- persediaan_pelunasan_peta
+- kronologi_kebergantungan
+syarat_tetap:
+- "plot pendek sumber dikunci"
+- "Setiap bab berubah sekurang-kurangnya satu nilai yang dikesan."
+- "Jalinan mempunyai keadaan dan kecenderungan yang dirancang"

@@ -1,0 +1,17 @@
+id_skema: SKEMA-PENYUSUNAN_MANUSKRIP-1
+versi: 1.3.0
+jenis_artifak: PENYUSUNAN_MANUSKRIP
+melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
+medan_kandungan_wajib:
+- id_bina
+- id_profil
+- termasuk_artifak
+- dikecualikan_artifak
+- deterministik_urutan
+- kandungan_sha256
+- laporan_penyusun
+syarat_tetap:
+- "Prosa yang diluluskan hanya disertakan"
+- "setiap kunci adegan adalah unik"
+- "perintah sumber adalah deterministik"
+- "bina tidak pernah mengubah artifak"

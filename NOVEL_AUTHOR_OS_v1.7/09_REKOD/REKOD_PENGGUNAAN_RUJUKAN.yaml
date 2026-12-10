@@ -1,0 +1,9 @@
+id_rekod: REKOD-RUJUKAN-PENGGUNAAN
+tambah_sahaja: true
+entri: []
+skema_entri:
+  id_pelaksanaan: null
+  rujukan_laluan_fail: null
+  sebab_dimuatkan: null
+  tuntutan_disokong: []
+  tidak_digunakan_selepas_muat: false

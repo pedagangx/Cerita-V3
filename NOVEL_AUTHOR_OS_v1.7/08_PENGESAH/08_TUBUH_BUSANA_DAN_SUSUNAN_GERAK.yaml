@@ -1,0 +1,26 @@
+id_pengesah: VAL-TUBUH-BUSANA-SUSUNAN-GERAK
+versi: 1.2.0
+tujuan: "Semak fakta tubuh, perubahan pakaian, kebolehlaksanaan posisi dan kesinambungan kedudukan dalam ruang."
+lalai_tahap_keseriusan: GAGAL
+semakan:
+- "Ciri tubuh yang tetap dikekalkan."
+- "Pergerakan mengambil kira kecederaan dan keupayaan bergerak."
+- "Lapisan pakaian dan kedudukan setiap barang konsisten."
+- "Tangan yang sedang memegang sesuatu perlu dilepaskan sebelum digunakan untuk tindakan lain."
+- "Titik sokongan dan permukaan stabil."
+- "Peralihan posisi disertai tindakan yang membolehkannya berlaku."
+- "Perpindahan tempat mempunyai pergerakan penghubung yang munasabah."
+kegagalan_kod:
+- TUBUH_KESINAMBUNGAN
+- KECEDERAAN_DIABAIKAN
+- BUSANA_TELEPORT
+- TANGAN_KONFLIK
+- TIDAK_STABIL_SOKONGAN
+- KEDUDUKAN_PERALIHAN_KEKURANGAN
+- RUANG_TELEPORT
+keluaran:
+  status: "LULUS|AMARAN|GAGAL"
+  dapatan: []
+  bukti: []
+  disarankan_tindakan: []
+peraturan: "Keputusan GAGAL menghalang kelulusan. Keputusan AMARAN memerlukan keputusan yang direkodkan. Pengesah tidak boleh mengubah kandungan secara senyap."

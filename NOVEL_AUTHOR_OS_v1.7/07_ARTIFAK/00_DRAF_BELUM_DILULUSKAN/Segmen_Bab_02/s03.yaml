@@ -1,0 +1,173 @@
+id_dokumen: SL-B02-SEGMEN-03
+tajuk: Ilmu yang Diangkat, bahagian 3
+jenis_artifak: SEGMEN_PROSA
+versi_skema: 1.5.0
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: '2026-11-28T05:57:09.140774+00:00'
+dicipta_oleh: LUARAN_MODEL_BELUM_DIPERCAYAI_IMPORT
+gambaran_masukan:
+  id_laluan: LALUAN-RINTIS-PERCUBAAN
+  id_pakej_konteks: SL-B02-PAKEJ-03
+  konteks_pakej_sha256: 6f7c3a3727b487338094200ba50a1dc2187af1bc8e23d19057695c6260081063
+  versi_sumber:
+  - laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+    sha256: 694c6d70f5a7286679cdc0e4a659a0c7349dff6f897a5d63d343e9461b730275
+  - laluan_fail: 00_KAWALAN/INDEKS_PENCETUS.yaml
+    sha256: 569edfda6dfe3d231ef92b6bbbcba4a0c014ab7693f9c8f502003b5f8fa47d2b
+  - laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    sha256: e09df39e698b7fd66d241f49e6bd9041b6282582e3acca922a1cd14d260ed461
+  - laluan_fail: 00_KAWALAN/DASAR_KONTEKS.yaml
+    sha256: 801591334ba5232f91f460c490c9f1d30b7497adef4cbab3eed433d554e1065d
+  - laluan_fail: 00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml
+    sha256: ed38ebd606d570761ac1fb11f19fb00dbd3fbe0233b50a8cae615d6ba5d496e3
+  - laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
+    sha256: f5065bb581242d6a0df9b4ee9d210903eea931e040af3a88dcd74e52c5640aeb
+  - laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
+    sha256: 9312069778ef596573ace7ce37b92b006805d8bcd4f28f5a7d2dc787f43bb8e6
+  - laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+    sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  - laluan_fail: 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
+    sha256: d6c8991e2847c4c9ade35e60ac3f6edb84ea6a3b6761db2debcee4f4fcb67426
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+  - laluan_fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+    sha256: f8e5ebea2da758c519090da41ce0f7dc6fb82e3265c638c8dfdb1536414206af
+  - laluan_fail: 02_KANON/PANDUAN_WATAK.yaml
+    sha256: 84387ed96bc1e09fe1568c6e9868af82b91f2163caf9c073b9fcafd1032c5ca7
+  - laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+    sha256: 1a8aceda189cd83516ce7abc79bddf680f6729848e1f2308f0217ec7ce7a2491
+  - laluan_fail: 02_KANON/PANDUAN_LOKASI.yaml
+    sha256: a5951ba26baf9af672739bf42c3da47429dc18d246ada73cd4019e1efb59b21c
+  - laluan_fail: 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+    sha256: 8740b4e961d2edad1dcd9c01bfa37d82309435bca71ccbcbe85305cff4a27252
+  - laluan_fail: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    sha256: 0bc2b5df03237a310ed5a8e7637bc0f1e0c1624210ff8ba70c403585bc35811b
+  - laluan_fail: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    sha256: 3144c8aac537fccc0528b24478624a491e8d000c6c8a09f4e12f74b752579598
+  - laluan_fail: 03_GAYA/IRAMA_DIALOG.yaml
+    sha256: 67b53f6f4f822dac746dca8cf79097cd8121179ee41b3eb37269e0704d9b9176
+  - laluan_fail: 03_GAYA/SISTEM_DERIA.yaml
+    sha256: 50cd717596b2d7ee1d5314e790a0ab02f45b9b455bd5674b5700769407ee4bc4
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PROFIL_DIALEK/kedah.yaml
+    sha256: 260af65aae65c8df62a273a72e3a6e57f136f32b6356f5c3f8d97f9dfe6be4f3
+  - laluan_fail: KONTEKS_DALAM_PERMINTAAN
+    sha256: 5eb3177c24762e8d7e33873fa9e8b46358c210346b06331308de7137b07e8155
+asal_usul:
+- asal_respons_laluan_fail: 12_RINTIS/pelaksanaan/bab-02/s03/respons.txt
+  asal_respons_sha256: 3d4755468e76dd5c3b63ce3bded19b94528fe7f38120d75b09f892c5273028e7
+kandungan:
+  id_bab: BAB-02
+  urutan_bab: 2
+  id_adegan: B02-KUNJUNGAN
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: null
+  indeks_segmen: 3
+  senarai_id_detik:
+  - PILIHAN
+  segmen_terakhir: false
+  segmen_prosa: '“Kak Ita nak berita baik dulu ka berita buruk?”
+
+
+    “Yang baik.”
+
+
+    “Ikan selamat.”
+
+
+    Dari belakang badannya Nazri mengeluarkan tangkai mangkuk, sebatang dawai melengkung dengan kedua-dua hujungnya terbuka.
+    Mangkuk itu sendiri tersemat di bawah lengannya. Sebaik sahaja Nek Odah nampak apa yang dipegang cucunya, dia tertawa
+    sampai kena pegang lutut.
+
+
+    “Kalau hang di kedai, Rie, malam ni juga hang kena bayar ganti.”
+
+
+    “Dah lama longgar,” kata Rozita. “Bagi sini.”
+
+
+    Nazri meletakkan kedua-duanya di atas meja. Mangkuk itu sudah dicuci dan ditelangkupkan. Di bawah tapaknya ada secalit
+    cat kuku merah, pudar tinggal sebesar biji lada. Dulu semasa kenduri, lima enam orang akan membawa mangkuk yang sama ke
+    dapur orang kahwin. Dia mengenal yang miliknya melalui tanda kecil itu. Sudah berapa lama dia tidak melihat warna asalnya?
+    Merah buah saga. Muda sungguh tangan yang menyapunya dahulu.
+
+
+    “Ada playar, Nek?” tanya Nazri.
+
+
+    “Dalam laci. Tapi kalau Kak Ita ada lagi yang nak diceritakan pada Nek, tinggalkan mangkuk tu dulu.”
+
+
+    Nazri memandang Rozita. Kedua-dua tapak tangannya yang basah diletakkan pada rusuk seluar. Dia sungguh-sungguh menunggu.
+    Jarang benar orang menunggu begitu di hadapan Rozita. Pelanggan menunggu ikan siap disiang. Lokman menunggu pintu dibuka.
+    Ini lain. Satu anggukan atau gelengan daripadanya akan membawa budak itu pergi atau mendekat.
+
+
+    “Ambil playar tu,” katanya. “Biar kak tunjuk. Kalau hang kepit kuat sangat, lagi sekali patah.”
+
+
+    Dahulu, setiap kali diberi kerja, budak ini akan menjawab, tahu dah, sambil berlari. Kali ini dia datang semula, menghulurkan
+    alat itu dengan hulunya menghadap Rozita, kemudian duduk bersila di kaki meja. Rozita membetulkan satu telinga mangkuk
+    sementara Nazri menahan tepinya. Dahinya berkerut. Dari dekat, Rozita nampak kesan luka halus yang membelah kening kirinya.
+    Bekas bucu peti ikan, kalau dia ingat betul.
+
+
+    “Yang ni kerja peti kak dulu, kan?” Dia menunjuk pada keningnya sendiri.
+
+
+    “Lain tu. Peti Kak Ita kena sebelah sini.” Nazri menunjukkan siku. “Kening ni kerja Rie sendiri. Kayuh basikal sambil
+    pandang belakang.”
+
+
+    “Apa yang elok sangat di belakang sampai parit di depan pun hang tak nampak?”
+
+
+    “Siapa kata ada yang elok? Anjing kejar.”
+
+
+    Ketawanya terlepas dahulu, nyaring betul dalam bilik kayu sekecil itu. Nek Odah bangun dan pergi ke dapur. Bunyi seliparnya
+    menyeret di lantai berselang-seli dengan bunyi tangkai yang diketuk Nazri pada tepi mangkuk. Ting. Ting. Dia berhenti
+    untuk menguji sambungannya.
+
+
+    “Cuba Kak Ita angkat.”
+
+
+    Rozita mengangkatnya. Tangkai itu menanggung berat mangkuk, dan apabila dia menghayunnya sedikit, mangkuk itu bergoyang
+    lurus. Nazri mendongak. Seketika itu Rozita terlupa apa jawapan bagi orang yang telah selesai menolongnya. Matanya tertahan
+    pada satu kedut kecil di sudut mata Nazri yang belum habis tertawa.
+
+
+    Kemudian Nazri menoleh ke arah dapur, dan yang mengejutkannya ialah betapa dia mahu muka itu berpaling semula. Ini rupanya
+    perasaan yang tadi begitu susah hendak disebutnya. Datang juga. Di rumah orang. Kepada orang yang salah.
+
+
+    Dia menurunkan mangkuk. “Duduklah sat, Nazri. Kak belum habis cakap.”
+
+
+    Nazri kembali duduk. Kali ini Rozita tahu siapa yang telah memanggilnya.'
+  kapsul_sambungan:
+    id_detik_terakhir: PILIHAN
+    permulaan_segmen_seterusnya: Rozita meminta Nazri duduk. Bunyi dari lorong akan menguji keberaniannya.
+    kedudukan_dan_objek_aktif:
+    - mangkuk kosong yang telah dibaiki di meja
+    - buku dan pensel di sisi Rozita
+    - Nek Odah di dapur
+    - Nazri di lantai
+    kesan_emosi_yang_berlarutan:
+    - Rozita mahu Nazri memandangnya dan menyedari akibat perasaan itu
+    tindakan_belum_selesai:
+    - Rozita perlu menyelesaikan perkara namanya dalam buku.
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan: []
+cadangan_penyuntingan: []
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null

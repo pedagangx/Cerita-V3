@@ -1,0 +1,32 @@
+id_profil: MANUSKRIP-BINA-PROFIL-1
+versi: 1.4.0
+status: DILULUSKAN_DAN_DIKUNCI
+manuskrip_tajuk: Segitiga Larangan
+manuskrip_subtajuk: Dilema dan Rasa
+pengarang_nama_atau_nama_samaran: NNx
+bahasa: ms-MY
+status_sertakan:
+- DILULUSKAN_DAN_DIKUNCI
+jenis_sertakan_artifak:
+- DRAF_PROSA
+isih_urutan:
+- volum_urutan
+- urutan_bab
+- urutan_adegan
+- id_dokumen
+sertakan_adegan_tajuk: false
+sertakan_bab_tajuk: true
+adegan_pemisah: '***'
+depan_perkara: []
+kembali_perkara: []
+keluaran_format:
+- markdown
+tulis_ganti_sedia_ada: false
+terapkan_bina_senarai: true
+penyelesaian_arahan_kerja: "Selesaikan tajuk dan kredit pengarang sebelum pelancaran; pratonton/simulasi mungkin disekat sehingga sekurang-kurangnya satu artifak prosa yang diluluskan wujud."
+nota_tajuk:
+  sumber_tajuk_bab: KONTRAK_BAB (medan tajuk_bab + subtajuk_bab)
+  tajuk_adegan: tidak pernah dicetak ke dalam manuskrip
+  susunan_keutamaan: tajuk_bab -> bab_arah -> id_bab
+tarikh_kelulusan: '2026-11-28'
+diluluskan_oleh: "pengarang (N N) — keputusan 28 Nov 2026 (tajuk bab per bab; tajuk adegan tidak masuk prosa)"

@@ -1,0 +1,49 @@
+id_dokumen: WATAK-008
+id_watak: WATAK-008
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Wahida
+  nama_panggilan: Kak Ida
+  kelahiran_tarikh: '1976-07-19'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - anak jiran belakang rumah Halimah
+  - isteri Najmuddin
+  profil_dialek: kedah
+  stabil_rupa:
+    buah_dada: kecil, kencang; puting kecil, muda
+    punggung: kencat muda
+    bentuk_tubuh: ramping
+    dinamik_tubuh_per_fasa: umur 19→23
+  panggilan:
+    naratif: Wahida
+    umum: Kak Ida
+    oleh_protagonis: Kak Ida → Ida
+    kepada_protagonis: Rie
+    intim: Ida
+    intim_daripada: Kak Ida
+  psikologi_intim:
+    dorongan_potensi: Perkahwinan yang dia tidak pernah mahu — tiada cinta kepada Najmuddin, hanya hormat.
+      Suami lumpuh kemudian (kemalangan kerja).
+    brek_asas: isteri abang
+    tabu: pasangan milik orang (diluluskan kontrak)
+    peraturan_seks: subur → pancut luar
+    keperluan_batin: Tidak pernah mahu perkahwinan ini — yang tinggal hanya hormat, bukan kasih
+  perancangan_intim:
+    seks_dibuka: 19
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: dirancang kemudian
+    lokasi_seks: —
+    cara_pendekatan: —
+  suara_penanda:
+  - loghat Kedah
+  - muda, mesra
+  status_hubungan: Berkahwin dengan Najmuddin — dikahwinkan untuk menutup malu selepas bapanya sendiri
+    menangkap mereka berkhalwat, padahal tiada apa-apa berlaku
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)

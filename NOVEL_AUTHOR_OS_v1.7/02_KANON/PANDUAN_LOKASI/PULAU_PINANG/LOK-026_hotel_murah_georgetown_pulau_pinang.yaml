@@ -1,0 +1,62 @@
+id_dokumen: LOK-026
+id_lokasi: LOK-026
+status: DILULUSKAN
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  id_lokasi: LOK-026
+  zon: pulau_pinang
+  tajuk: Hotel Murah Georgetown — bilik pelajar trip motivasi USM
+  pencetus: '#hotelgeorgetown'
+  nama_lain:
+  - '#hotellmurahpp'
+  - '#bilikhotelpp'
+  - '#hotelpelajarpp'
+  nama_lokasi: Hotel murah 2 bintang, Georgetown, Pulau Pinang
+  jenis: Hotel (separa privat — bilik privat, koridor/lobi awam)
+  penerangan_fizikal:
+  - 'Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel generik)'
+  - 'Lobi: kaunter kayu, kipas siling besar, kunci gantung di papan belakang kaunter, lif kecil era 70-an (lambat, bunyi logam bila bergerak)'
+  - 'Bilik berkembar (2 katil bujang sebilik — pelajar berkongsi): dua katil bujang berjarak, cadar putih hotel — kaku, licin, bau sabun cucian komersial (bukan sabun kampung)'
+  - 'Selimut nipis kelabu di hujung setiap katil (hotel murah — selimut satu lapis)'
+  - 'Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)'
+  - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan oren, neon kedai, orang lalu lalang'
+  - 'Unit AC tingkap (dengung malar) + kipas siling bilik'
+  - 'Bilik air kecil: pancuran berdiri langsir plastik, sinki cermin, tuala nipis'
+  pemilik:
+  - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
+  akses:
+  - Tetamu berdaftar sahaja (kunci bilik)
+  - Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)
+  - Farah + rakan perempuan sebilik (D2-D3, trip motivasi)
+  - Guru pengiring (pegang senarai nama — tiada bimbit, koordinasi kertas)
+  pintu_keluar:
+  - '1. Pintu bilik — berkunci dari dalam + rantai keselamatan era (koridor di luar)'
+  - '2. Tingkap — tinggi pinggang, terus ke jalan Georgetown (bukan laluan keluar — laluan pandangan)'
+  ruang_bersebelahan:
+  - Koridor hotel — dinding nipis: langkah + suara pelajar lalu JELAS kedengaran dalam bilik
+  - Jalan Georgetown di bawah tingkap — bunyi bandar malam (laju, tak kenal siapa mereka)
+  ciri_sensori:
+    visual:
+    - Lampu neon + lampu jalan oren melintasi tingkap (atas dinding, atas kulit)
+    - Cadar putih kaku-bersih — satu-satunya benda bersih-bersih dalam bilik hotel murah
+    - Cermin dada almari nipis (P3)
+    bunyi:
+    - Dengung AC unit tingkap (malar, jadi latar degup)
+    - Bunyi bandar Georgetown — jauh, laju, tak kenal mereka
+    - Langkah + suara pelajar lalu koridor (dinding nipis — beat koridor)
+    - Lif tua bunyi logam
+    bau:
+    - Sabun cucian komersial linen hotel (asing — bukan bau rumah/kampung)
+    - Hawa AC tertutup + hawa bandar dari tingkap
+    sentuhan:
+    - Cadar licin kaku (bukan cadar katil rumah)
+    - Selimut nipis satu lapis
+    - Kerusi kayu keras (P5)
+    suhu:
+    - Sejuk AC berlawan panas badan (dua-dua peluh walau bilik sejuk)
+  risiko: 'Trip sekolah — pelajar sekumpulan + guru pengiring sama hotel; peraturan pergerakan kumpulan; rakan sebilik boleh balik bila-bila (dinner 19:00-22:00)'
+  risiko_intim: 'DINDING NIPIS koridor — suara lalu jelas (beat koridor: beku seketika); TINGKAP tanpa cermin gelap — siluet boleh dilihat dari jalan (beat P4: teransang — sensasi macam seks di tempat awam); bilik bersebelahan rakan sekelas; pura-pura demam + alasan kenyang/kerja sekolah'
+  fungsi_naratif: 'Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka'
+  nota: 'Dibina atas arahan pengarang 5 Dis 2026 (KEPUTUSAN-104). Elemen wajib digunakan dalam adegan seks D3 (ringkas dalam prosa, bukan senarai katalog): cadar, selimut, meja+kerusi, pemandangan luar tingkap, cahaya (neon/lampu jalan), bunyi (AC/bandar/koridor). Era 1996: tiada bimbit, kunci logam, TV satu saluran jika ada.'
+  lapuk: false

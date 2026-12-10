@@ -1,0 +1,35 @@
+id_enjin: ENJIN-KITAR-HAYAT-KUNCI
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Naikkan status artifak selepas kelulusan, simpan setiap versi dan hasilkan rekod kunci yang terlindung daripada perubahan."
+senarai_masukan:
+- 00_KAWALAN/DASAR_KITAR_HAYAT.yaml
+- 05_KEADAAN/KEADAAN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+- 09_REKOD/REKOD_PENGESAHAN.yaml
+- 09_REKOD/LEJAR_PERUBAHAN.yaml
+rujukan: []
+syarat_wajib:
+- "Pengarang memberikan kelulusan secara nyata."
+- "semua pengesahan lulus"
+- "versi sasaran tidak wujud"
+proses:
+- "Sahkan peralihan status yang dibenarkan."
+- "Semak kelulusan pengarang dan keputusan LULUS daripada pengesah."
+- "Hitung nilai cincangan."
+- "Salin ke zon sasaran."
+- "Tulis rekod penguncian."
+- "Tambahkan catatan pada lejar perubahan."
+- "Lindungi versi sedia ada daripada penulisan ganti."
+senarai_keluaran:
+- dipromosikan_artifak
+- rekod_penguncian
+- perubahan_peristiwa
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/10_KITAR_HAYAT_PENGUNCIAN_DAN_FAIL_TANPA_RUJUKAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

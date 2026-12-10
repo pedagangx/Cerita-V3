@@ -1,0 +1,642 @@
+id_urus_niaga: TX-TETAPAN-SEMULA-2026-09-30
+id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+perubahan_keadaan:
+- id_perubahan: R-001
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 05_KEADAAN/KEADAAN_PROJEK.yaml
+  laluan_json: id_projek
+  sebelum: NOVEL-HUJAN-PAGI-001
+  selepas: NOVEL-BELUM-DIPUTUSKAN
+  sebab: "Tetapan semula penuh atas arahan pengarang"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-002
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 05_KEADAAN/KEADAAN_PROJEK.yaml
+  laluan_json: fasa_projek
+  sebelum: PENGHASILAN
+  selepas: PERMULAAN
+  sebab: "Set semula: PENYEDIAAN AWAL untuk novel baharu"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-003
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 05_KEADAAN/KEADAAN_PROJEK.yaml
+  laluan_json: benarkan_penjanaan_prosa
+  sebelum: true
+  selepas: false
+  sebab: "Tetapan semula:Prosa dilumpuhkan semula"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-004
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 05_KEADAAN/KEADAAN_PROJEK.yaml
+  laluan_json: benarkan_pemuktamadan_kanon
+  sebelum: true
+  selepas: false
+  sebab: "Tetapan semula: komit kanon dilumpuhkan semula"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-005
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 05_KEADAAN/KEADAAN_PROJEK.yaml
+  laluan_json: keputusan_yang_menghalang
+  sebelum: []
+  selepas:
+  - "ringkasan projek"
+  - "lengkap kandungan kontrak"
+  - "cipta pelakon dewasa"
+  - "luluskan kanon"
+  - "luluskan plot pendek"
+  - "azam setiap WAJIB_BELUM_DIPUTUSKAN medan yang diperlukan oleh laluan yang dipilih"
+  sebab: "Set semula: Keputusan Sekatan"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-006
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 05_KEADAAN/KEADAAN_PROJEK.yaml
+  laluan_json: artifak_terakhir_yang_diluluskan
+  sebelum: ART-RINTIS-MANUSKRIP-GABUNGAN
+  selepas: null
+  sebab: "Tetapan semula: tiada artifak yang diluluskan"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-010
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml
+  laluan_json: keputusan
+  sebelum:
+  - id_keputusan: DISEMBER-PROJEK-TAJUK
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: tajuk_projek
+    keadaan: DISELESAIKAN
+    soalan: Apakah judul kerja projek?
+    wajib_mengapa: "Tajuk kerja atau ID projek stabil"
+    disarankan_lalai: null
+    pilihan: &id001 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id002
+    - "artifak penamaan"
+    diselesaikan_nilai: "Hujan Pagi di Kedai Kopi Ia"
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-PREMIS
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: premis
+    keadaan: DISELESAIKAN
+    soalan: Apakah premis satu hingga tiga ayat?
+    wajib_mengapa: "Kompilasi plot memerlukan janji sebab"
+    disarankan_lalai: null
+    pilihan: &id003 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id004
+    - plot.ringkas
+    diselesaikan_nilai: Bekas arkitek menjaga kedai kopi warisan bapanya; rakan lama wartawan
+      datang membawa soalan tiga tahun tanpa jawapan dan cerita yang mengancam kedai
+      itu.
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-PUSAT-SOALAN
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: pusat_soalan
+    keadaan: DISELESAIKAN
+    soalan: Apakah persoalan dramatik pusat?
+    wajib_mengapa: "Penilaian tema dan akhir"
+    disarankan_lalai: null
+    pilihan: &id005 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id006
+    - plot.ringkas
+    diselesaikan_nilai: Adakah kebenaran yang ditangguhkan memusnahkan hubungan, atau
+      menunggu memperkuatkannya?
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-PENGAKHIRAN-NIAT
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: pengakhiran_niat
+    keadaan: DISELESAIKAN
+    soalan: Apakah arah/jenis pengakhiran yang dikehendaki?
+    wajib_mengapa: "Pemplotan dan pemetaan pelunasan"
+    disarankan_lalai: null
+    pilihan: &id007 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id008
+    - plot.ringkas
+    - plot.butiran
+    diselesaikan_nilai: 'Terbuka-positif: benang peribadi dileraikan; benang pembangunan
+      kekal terbuka.'
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-SUDUT-PANDANGAN
+    laluan_sasaran: 01_PROJEK/KONTRAK_NARATIF.yaml
+    medan: sudut_pandangan_model
+    keadaan: DISELESAIKAN
+    soalan: "Pilih model sudut pandangan."
+    wajib_mengapa: "Penapisan dan jarak naratif"
+    disarankan_lalai: ketiga_orang_terhad
+    pilihan: &id009 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id010
+    - adegan.rancangan
+    - adegan.prosa
+    diselesaikan_nilai: ketiga_terhad
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-KALA
+    laluan_sasaran: 01_PROJEK/KONTRAK_NARATIF.yaml
+    medan: kala
+    keadaan: DISELESAIKAN
+    soalan: Pilih kala naratif.
+    wajib_mengapa: "Suara konsistensi"
+    disarankan_lalai: lalu
+    pilihan: &id011 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id012
+    - adegan.prosa
+    diselesaikan_nilai: lalu
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-WACANA-TIDAK-LANGSUNG-BEBAS
+    laluan_sasaran: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    medan: percuma_tidak_langsung_gaya
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Adakah wacana tidak langsung percuma digunakan, dan apakah hadnya?"
+    wajib_mengapa: "Pencerita/dialog Kawalan sempadan dan dialek"
+    disarankan_lalai: terkawal
+    pilihan: &id013 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id014
+    - adegan.prosa
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-DUNIA-ZAMAN
+    laluan_sasaran: 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+    medan: zaman
+    keadaan: DISELESAIKAN
+    soalan: "Tentukan tahun/zaman dan zon masa."
+    wajib_mengapa: "Teknologi, bahasa, undang-undang, iklim dan ekonomi"
+    disarankan_lalai: null
+    pilihan: &id015 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id016
+    - kronologi
+    - cuaca
+    - prosa
+    diselesaikan_nilai: kontemporari (2026)
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-MATA-WANG
+    laluan_sasaran: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+    medan: mata_wang
+    keadaan: DISELESAIKAN
+    soalan: Tentukan mata wang utama dan mata wang sampingan.
+    wajib_mengapa: "Ekonomi sebab"
+    disarankan_lalai: null
+    pilihan: &id017 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id018
+    - ekonomi
+    diselesaikan_nilai: MYR
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-HARGA-EPOK
+    laluan_sasaran: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+    medan: harga_epok
+    keadaan: DISELESAIKAN
+    soalan: Tentukan tarikh asas harga.
+    wajib_mengapa: "Harga berubah dari masa ke masa"
+    disarankan_lalai: null
+    pilihan: &id019 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id020
+    - ekonomi
+    diselesaikan_nilai: '2026'
+    diselesaikan_pada: '2026-09-29'
+  - id_keputusan: DISEMBER-NARATIF-JARAK
+    laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    medan: naratif_jarak
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Pilih jarak naratif dan peraturan perubahan jarak.
+    wajib_mengapa: "sudut pandangan dan kawalan kamera sensual"
+    disarankan_lalai: tutup
+    pilihan: &id021 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id022
+    - adegan.prosa
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-EMOSI-SEKATAN
+    laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    medan: emosi_sekatan
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Pilih tahap tahap keterperincian emosi narator."
+    wajib_mengapa: "Suara konsistensi"
+    disarankan_lalai: medium
+    pilihan: &id023 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id024
+    - adegan.prosa
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-HUMOUR
+    laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    medan: humour
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Nyatakan fungsi dan had humor.
+    wajib_mengapa: "Nada kesinambungan"
+    disarankan_lalai: watak_didorong_sahaja
+    pilihan: &id025 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id026
+    - adegan.prosa
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-LATAR-IKLIM
+    laluan_sasaran: 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
+    medan: latar_skop
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Tentukan negara, lokasi tepat, koordinat/elevasi jika perlu dan tahun
+      cerita.
+    wajib_mengapa: "Musim, siang dan resolusi cuaca"
+    disarankan_lalai: null
+    pilihan: &id027 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id028
+    - cuaca.pada
+    - adegan.rancangan
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-MANUSKRIP-TAJUK
+    laluan_sasaran: 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+    medan: manuskrip_tajuk
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Apakah judul manuskrip untuk bina?"
+    wajib_mengapa: "Keluarkan dan pratonton pembinaan"
+    disarankan_lalai: null
+    pilihan: &id029 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id030
+    - susun.novel
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENGARANG-KREDIT
+    laluan_sasaran: 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+    medan: pengarang_nama_atau_nama_samaran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah nama penulis atau nama pena pada manuskrip?
+    wajib_mengapa: "Jirim depan dan identiti bebas"
+    disarankan_lalai: null
+    pilihan: &id031 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id032
+    - susun.novel
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENERBITAN-SASARAN
+    laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+    medan: sasaran_pasaran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah pasaran, negara dan saluran penerbitan sasaran?
+    wajib_mengapa: "Penarafan, undang-undang dan kekangan platform berbeza mengikut destinasi dan tarikh"
+    disarankan_lalai: null
+    pilihan: &id033 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id034
+    - "keluaran versi bina"
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENERBITAN-SALURAN
+    laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+    medan: pengedaran_saluran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah saluran atau platform edaran sasaran?
+    wajib_mengapa: "Peraturan platform dan profil eksport berbeza-beza mengikut saluran dan tarikh"
+    disarankan_lalai: null
+    pilihan: &id035 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id036
+    - "keluaran versi bina"
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENERBITAN-PENARAFAN
+    laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+    medan: kandungan_penarafan_sasaran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah klasifikasi pembaca/kandungan sasaran?
+    wajib_mengapa: "Profil penerbitan tidak boleh dibezakan daripada keterangkuman kreatif"
+    disarankan_lalai: DEWASA_SAHAJA
+    pilihan: &id037 []
+    kuasa_rujukan: PENGGUNA
+    menyekat: &id038
+    - "keluaran versi bina"
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  selepas:
+  - id_keputusan: DISEMBER-PROJEK-TAJUK
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: tajuk_projek
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah judul kerja projek?
+    wajib_mengapa: "Tajuk kerja atau ID projek stabil"
+    disarankan_lalai: null
+    pilihan: *id001
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id002
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PREMIS
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: premis
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah premis satu hingga tiga ayat?
+    wajib_mengapa: "Kompilasi plot memerlukan janji sebab"
+    disarankan_lalai: null
+    pilihan: *id003
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id004
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PUSAT-SOALAN
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: pusat_soalan
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah persoalan dramatik pusat?
+    wajib_mengapa: "Penilaian tema dan akhir"
+    disarankan_lalai: null
+    pilihan: *id005
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id006
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENGAKHIRAN-NIAT
+    laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+    medan: pengakhiran_niat
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah arah/jenis pengakhiran yang dikehendaki?
+    wajib_mengapa: "Pemplotan dan pemetaan pelunasan"
+    disarankan_lalai: null
+    pilihan: *id007
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id008
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-SUDUT-PANDANGAN
+    laluan_sasaran: 01_PROJEK/KONTRAK_NARATIF.yaml
+    medan: sudut_pandangan_model
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Pilih model sudut pandangan."
+    wajib_mengapa: "Penapisan dan jarak naratif"
+    disarankan_lalai: ketiga_orang_terhad
+    pilihan: *id009
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id010
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-KALA
+    laluan_sasaran: 01_PROJEK/KONTRAK_NARATIF.yaml
+    medan: kala
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Pilih kala naratif.
+    wajib_mengapa: "Suara konsistensi"
+    disarankan_lalai: lalu
+    pilihan: *id011
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id012
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-WACANA-TIDAK-LANGSUNG-BEBAS
+    laluan_sasaran: 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+    medan: percuma_tidak_langsung_gaya
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Adakah wacana tidak langsung percuma digunakan, dan apakah hadnya?"
+    wajib_mengapa: "Pencerita/dialog Kawalan sempadan dan dialek"
+    disarankan_lalai: terkawal
+    pilihan: *id013
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id014
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-DUNIA-ZAMAN
+    laluan_sasaran: 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+    medan: zaman
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Tentukan tahun/zaman dan zon masa."
+    wajib_mengapa: "Teknologi, bahasa, undang-undang, iklim dan ekonomi"
+    disarankan_lalai: null
+    pilihan: *id015
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id016
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-MATA-WANG
+    laluan_sasaran: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+    medan: mata_wang
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Tentukan mata wang utama dan mata wang sampingan.
+    wajib_mengapa: "Ekonomi sebab"
+    disarankan_lalai: null
+    pilihan: *id017
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id018
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-HARGA-EPOK
+    laluan_sasaran: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+    medan: harga_epok
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Tentukan tarikh asas harga.
+    wajib_mengapa: "Harga berubah dari masa ke masa"
+    disarankan_lalai: null
+    pilihan: *id019
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id020
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-NARATIF-JARAK
+    laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    medan: naratif_jarak
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Pilih jarak naratif dan peraturan perubahan jarak.
+    wajib_mengapa: "sudut pandangan dan kawalan kamera sensual"
+    disarankan_lalai: tutup
+    pilihan: *id021
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id022
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-EMOSI-SEKATAN
+    laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    medan: emosi_sekatan
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Pilih tahap tahap keterperincian emosi narator."
+    wajib_mengapa: "Suara konsistensi"
+    disarankan_lalai: medium
+    pilihan: *id023
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id024
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-HUMOUR
+    laluan_sasaran: 03_GAYA/CIRI_SUARA_PENCERITA.yaml
+    medan: humour
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Nyatakan fungsi dan had humor.
+    wajib_mengapa: "Nada kesinambungan"
+    disarankan_lalai: watak_didorong_sahaja
+    pilihan: *id025
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id026
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-LATAR-IKLIM
+    laluan_sasaran: 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
+    medan: latar_skop
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Tentukan negara, lokasi tepat, koordinat/elevasi jika perlu dan tahun
+      cerita.
+    wajib_mengapa: "Musim, siang dan resolusi cuaca"
+    disarankan_lalai: null
+    pilihan: *id027
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id028
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-MANUSKRIP-TAJUK
+    laluan_sasaran: 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+    medan: manuskrip_tajuk
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: "Apakah judul manuskrip untuk bina?"
+    wajib_mengapa: "Keluarkan dan pratonton pembinaan"
+    disarankan_lalai: null
+    pilihan: *id029
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id030
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENGARANG-KREDIT
+    laluan_sasaran: 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml
+    medan: pengarang_nama_atau_nama_samaran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah nama penulis atau nama pena pada manuskrip?
+    wajib_mengapa: "Jirim depan dan identiti bebas"
+    disarankan_lalai: null
+    pilihan: *id031
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id032
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENERBITAN-SASARAN
+    laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+    medan: sasaran_pasaran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah pasaran, negara dan saluran penerbitan sasaran?
+    wajib_mengapa: "Penarafan, undang-undang dan kekangan platform berbeza mengikut destinasi dan tarikh"
+    disarankan_lalai: null
+    pilihan: *id033
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id034
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENERBITAN-SALURAN
+    laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+    medan: pengedaran_saluran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah saluran atau platform edaran sasaran?
+    wajib_mengapa: "Peraturan platform dan profil eksport berbeza-beza mengikut saluran dan tarikh"
+    disarankan_lalai: null
+    pilihan: *id035
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id036
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  - id_keputusan: DISEMBER-PENERBITAN-PENARAFAN
+    laluan_sasaran: 01_PROJEK/PROFIL_PENERBITAN.yaml
+    medan: kandungan_penarafan_sasaran
+    keadaan: WAJIB_BELUM_DIPUTUSKAN
+    soalan: Apakah klasifikasi pembaca/kandungan sasaran?
+    wajib_mengapa: "Profil penerbitan tidak boleh dibezakan daripada keterangkuman kreatif"
+    disarankan_lalai: DEWASA_SAHAJA
+    pilihan: *id037
+    kuasa_rujukan: PENGGUNA
+    menyekat: *id038
+    diselesaikan_nilai: null
+    diselesaikan_pada: null
+  sebab: "Set semula: semua keputusan semula WAJIB_BELUM_DIPUTUSKAN"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-020
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  laluan_json: tajuk_projek
+  sebelum: "Hujan Pagi di Kedai Kopi Ia"
+  selepas: WAJIB_BELUM_DIPUTUSKAN
+  sebab: "Tetapan semula: tajuk baharu diperlukan"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-021
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  laluan_json: premis
+  sebelum: Bekas arkitek yang menjaga kedai kopi warisan bapanya dipaksa berhadapan
+    dengan soalan lama yang tidak pernah dijawab, apabila rakan universitinya — kini
+    wartawan — datang membawa cerita yang mengancam kedai itu sendiri.
+  selepas: WAJIB_BELUM_DIPUTUSKAN
+  sebab: "Set semula: premis baharu diperlukan"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-022
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  laluan_json: pusat_soalan
+  sebelum: Adakah kebenaran yang ditangguhkan memusnahkan hubungan, atau menunggu memperkuatkannya?
+  selepas: WAJIB_BELUM_DIPUTUSKAN
+  sebab: Tetapan_semula
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-023
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  laluan_json: pengakhiran_niat
+  sebelum: 'Terbuka-positif: benang peribadi dileraikan; benang pembangunan kekal terbuka.'
+  selepas: WAJIB_BELUM_DIPUTUSKAN
+  sebab: Tetapan_semula
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-024
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  laluan_json: genre
+  sebelum:
+  - kontemporari_drama
+  selepas:
+  - dewasa_percintaan_atau_erotik_fiksyen
+  sebab: 'Hala baharu pengarang: novel erotik sensual dewasa'
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-025
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  laluan_json: dirancang_panjang
+  sebelum:
+    adegan: 3
+    detik: 12
+    perkataan: kira-kira 6300
+  selepas: null
+  sebab: Tetapan_semula
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+- id_perubahan: R-026
+  id_peristiwa: EVT-TETAPAN-SEMULA-2026-09-30
+  laluan_sasaran: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  laluan_json: bukan_negotiables
+  sebelum:
+  - watak_semua_dewasa
+  - naratif_baku_malaysia
+  - tiada_keganasan_fizikal
+  selepas:
+  - semua watak fiksyen berumur 21+
+  - persetujuan aktif dalam setiap adegan intim
+  - naratif baku Malaysia
+  sebab: "Tetapan semula: prinsip wajib novel erotik dewasa"
+  artifak_sumber: TETAPAN-SEMULA-PENGARANG-2026-09-30
+  keyakinan: TERTENTU
+versi_asas:
+- laluan_fail: 05_KEADAAN/KEADAAN_PROJEK.yaml
+  sha256: e9c63448d74291dba4aba0828606818306093991d98b59c318b1761003625580
+- laluan_fail: 01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml
+  sha256: be8dc21a9a0dc59158a1f4ea8a0dbfbba68f5d663fbed6400c8ce9387929b126
+- laluan_fail: 01_PROJEK/RINGKASAN_PROJEK.yaml
+  sha256: 1cab1f6ce31678dad338c24fcd360f9022d40f9929aa96e9bf170481e17d096e
+sebab: "Tetapan semula penuh atas arahan pengarang 2026-09-30; hala baharu: novel erotik sensual dewasa"

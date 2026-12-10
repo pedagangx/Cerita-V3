@@ -1,0 +1,35 @@
+id_enjin: ENJIN-WATAK-KEPERCAYAAN-HASRAT-NIAT
+versi: 1.2.0
+tugas_kelas: teras
+tujuan: "Pilih tindakan yang munasabah dan boleh berubah mengikut kepercayaan, hasrat, niat, tekanan dan akibat kepada watak."
+senarai_masukan:
+- 02_KANON/PANDUAN_WATAK.yaml
+- 02_KANON/PANDUAN_WATAK
+- 05_KEADAAN/KEADAAN_WATAK.yaml
+- 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
+- 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+- 05_KEADAAN/KEADAAN_EKONOMI.yaml
+- 00_KAWALAN/DAFTAR_FORMULA.yaml
+rujukan:
+- 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
+syarat_wajib: []
+proses:
+- "Catat kepercayaan, hasrat dan niat semasa."
+- "Bina tiga tindakan yang mempunyai sebab berlainan."
+- "Hitung skor kemunasabahan tindakan (APS)."
+- "Semak persediaan cerita bagi tindakan yang bercanggah dengan kebiasaan watak."
+- "Pilih tindakan atau kemukakan ketidakpastian untuk keputusan lanjut."
+- "Cadangkan perubahan keadaan watak."
+senarai_keluaran:
+- tindakan_calon
+- laporan_aps
+- perubahan_watak
+menulis_ke: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN
+menghasilkan:
+- artifak
+- cadangan_perubahan
+- asal_usul
+- pengesah_permintaan
+pengesah:
+- 08_PENGESAH/05_WATAK_HUBUNGAN_DAN_PENGETAHUAN.yaml
+dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN

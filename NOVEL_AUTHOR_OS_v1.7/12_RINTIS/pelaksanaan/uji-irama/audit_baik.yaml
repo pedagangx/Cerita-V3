@@ -1,0 +1,41 @@
+id_audit: AUDIT-SEGMEN_PROSA-2026-11-28T16:37:31.791817+00:00
+versi_skema: 1.5.0
+id_proses: SEGMEN_PROSA
+keterangan: Segmen mempunyai pertalian yang jelas, mematuhi had dan disertai kapsul sambungan apabila diperlukan.
+subjek_laluan_fail: 12_RINTIS/pelaksanaan/uji-irama/baik.yaml
+subjek_sha256: d3ee4337341229be0886384bb961f6a2f41a1bfaea2bf5d807d09553ef6ec715
+masa_dicipta: '2026-11-28T16:37:31.791892+00:00'
+status: DISEKAT
+ringkasan:
+  lulus: 4
+  amaran: 0
+  gagal: 0
+  disekat: 1
+semakan:
+- id_semak: prosa_hadir
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: 'sebenar=''Nek Odah bangkit lalu berbaring, kakinya terbuka perlahan sementara kain sarung yang basah di hujung
+    tersorong ke sisi — baju masih dipakai, belum dibuka. Nazri naik di atasnya dan menatap wajah neneknya: mata tertutup,
+    bibir rapat menahan suara, dagu terangkat sedikit seperti orang menahan sesuatu di kerongkong. Tangan tuanya mencari pinggang
+    Nazri dan berhenti di sana, tidak mengarah, hanya memastikan dia ada. Di luar, hujan mengetuk atap zink dengan irama yang
+    tidak tergesa, dan bau minyak kelapa masih melekat di udara bilik itu.'''
+- id_semak: senarai_id_detik
+  status: LULUS
+  jenis: MEDAN_TIDAK_KOSONG
+  butiran: sebenar=['B01']
+- id_semak: indeks_segmen
+  status: LULUS
+  jenis: MEDAN_GTE
+  butiran: sebenar=1
+- id_semak: irama_ayat_aliran
+  status: LULUS
+  jenis: IRAMA_AYAT
+  butiran: 'ayat=4 median=22.0 nisbah_pendek=0.0% larian_pendek=0 terpanjang=24 (median tidak dinilai: sampel < 10 ayat)'
+- id_semak: naratif_aliran_semakan
+  status: DISEKAT
+  jenis: MANUAL_PERAKUAN
+  butiran: Ujian manual diperlukan
+bukti: {}
+perakuan: {}
+laporan_sha256: 06686a24a8c119fbfc0c2775be886cbf8f375585755fe70cb484636a8aa691a7

@@ -1,0 +1,90 @@
+id_dokumen: WATAK-032
+id_watak: WATAK-032
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Aisyah
+  nama_panggilan: Kak Aisyah
+  kelahiran_tarikh: '1972-07-12'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - sepupu sulung Nazri
+  - anak sulung Hashimah
+  - isteri Zamri (suami pegawai kerajaan, ditukarkan ke Sabah)
+  profil_dialek: kedah
+  pekerjaan: pekerja kedai kain Alor Setar (diploma); menetap di rumah Hashimah, Bandar Jitra
+  lokasi: LOK-020
+  stabil_rupa:
+    buah_dada: sederhana, kencang; puting sederhana
+    punggung: sederhana
+    bentuk_tubuh: ramping
+    bibir: penuh, cepat tersenyum
+    mata: coklat muda, pandangan lurus
+    bau_tubuh: sabun wangi + sedikit peluh kerja
+    dinamik_tubuh_per_fasa: umur 23→27
+  personaliti:
+  - Lurus, tidak berhelah. Cakap apa yang dia rasa; menyesal kemudian.
+  - Bertanggungjawab sebagai anak sulung — menolong ibu tanpa diminta.
+  - Ceria di depan orang; sunyi bila bersendirian. Perkahwinan muda yang belum dipenuhi.
+  - Cepat tersenyum, cepat juga terluka. Tidak pandai menyembunyikan rasa.
+  latar_belakang:
+  - Anak sulung Hashimah. Belajar sampai diploma; kerja di kedai kain Alor Setar.
+  - Berkahwin Zamri kira-kira setahun lalu. Zamri pegawai kerajaan; ditukarkan ke Sabah tidak lama selepas
+    kahwin. Tiket kapal terbang mahal — dia pulang hanya bila mampu, bukan mengikut cuti tetap.
+  - Selepas kahwin, dia terus tinggal di rumah Hashimah — belum ada rumah sendiri, dan ibu tidak mahu
+    rumah sunyi.
+  - Suami jauh, ibu sibuk dengan mesin jahit, adik di kolej — dia yang mengurus rumah pada waktu siang.
+  kehidupan_harian:
+  - 'Pagi: bas ke Alor Setar, kerja kedai kain sampai petang.'
+  - 'Petang: balik Bandar Jitra, tolong Hashimah di ruang jahitan, masak.'
+  - 'Malam: telefon Zamri (jarang, mahal), menonton TV, tidur awal.'
+  keluarga:
+    ibu: Hashimah (WATAK-031)
+    bapa: Rashid (WATAK-034) — pemandu lori jarak jauh
+    suami: Zamri (WATAK-039) — pegawai kerajaan, bertugas di Sabah
+    adik: Balqis (WATAK-033)
+    sepupu: Nazri (WATAK-001), Naimah (WATAK-006), Najmuddin (WATAK-024), Najmi (WATAK-025)
+  peranan_dalam_cerita:
+  - Sepupu yang paling terbuka — dia yang mendekati dahulu (pembeza dalam keluarga).
+  - Rumah Hashimah pada waktu siang ialah ruang paling sunyi yang Nazri boleh masuk tanpa curiga.
+  - 'Cermin kepada Naimah dan Hashimah: perempuan dalam keluarga ini menunggu lelaki yang jauh.'
+  panggilan:
+    naratif: Aisyah
+    umum: Kak Aisyah
+    oleh_protagonis: Kak Aisyah → Aisyah
+    kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
+    intim: Aisyah
+    intim_daripada: Kak Aisyah
+  psikologi_intim:
+    dorongan_potensi: dahaga — suami jauh di Sabah, jarang balik; tahu Nazri berubah dari gosip kampung
+    dorongan_yang_membuka: siang rumah kosong; suami jauh; kesunyian yang tidak dilayan sesiapa
+    brek_asas: sepupu; sudah berkahwin — 'aku dah ada suami'
+    tabu: seks sepupu (diluluskan kontrak); zina
+    moral_dilema: maruah isteri orang vs dahaga yang tak dilayan
+    peraturan_seks: subur → pancut luar
+    keperluan_batin: rasa dipilih, bukan tempat ganti suami yang jauh
+    risiko_kepulangan_suami: Zamri di Sabah; tiket kapal terbang mahal, jadi dia pulang hanya bila mampu
+      — tarikhnya tidak pernah pasti tetapi diketahui bakal tiba. Bila dia pulang, dia mahu isterinya.
+      Aisyah terpaksa berpura-pura kerana nafsunya sudah dipenuhi.
+  perancangan_intim:
+    seks_dibuka: 23
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: dia yang mendekati dahulu (pembeza — kebanyakan watak menunggu)
+    lokasi_seks: LOK-020 bilik tidurnya sendiri (rumah kosong siang; Hashimah di ruang jahitan depan)
+    cara_pendekatan: dia memulakan
+  suara_penanda:
+  - loghat Kedah
+  - lurus, tak berhelah
+  - umur 23 — 5 tahun atas Nazri
+  jenis_orgasma: Ledakan (Meletup)
+  status_hubungan: Berkahwin dengan Zamri (pegawai kerajaan di Sabah; dia tinggal bersama Hashimah)
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  nota_pelabuhan_cerita: 'Dikemas kini 29 Nov 2026 (arahan pengarang): salah seorang anak Hashimah sudah
+    berkahwin dan masih tinggal bersama ibunya. Aisyah (anak sulung) dipilih. Latar lama "putus tunang"
+    diganti dengan "suami jauh". Dikemas kini 29 Nov 2026: Zamri ialah pegawai kerajaan yang ditukarkan
+    ke Sabah (bukan kerja kontrak Singapura); pulang hanya bila mampu kerana tiket kapal terbang mahal.'

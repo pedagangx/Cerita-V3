@@ -1,0 +1,16 @@
+id_audit: AUDIT-000
+versi_skema: 1.4.0
+id_proses: null
+subjek_laluan_fail: null
+subjek_sha256: null
+masa_dicipta: null
+status: DISEKAT
+ringkasan:
+  lulus: 0
+  amaran: 0
+  gagal: 0
+  disekat: 0
+semakan: []
+bukti: {}
+perakuan: {}
+laporan_sha256: null
