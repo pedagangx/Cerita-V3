@@ -825,15 +825,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-022-PASAR-PAGI-FELDA-JITRA-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-022_pasar_pagi_felda_jitra.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-025-RUMAH-FARAH-YAML
   laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-025_rumah_farah_felda_jitra.yaml
   kelas_kandungan: KANON
@@ -1381,6 +1372,24 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-GABUNG-2026-12-10-LOK-022-PASAR-PAGI-FELDA-JITRA-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/LOK-022_pasar_pagi_felda_jitra.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-GABUNG-2026-12-10-SEBAB-MD
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/SEBAB.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-BANDAR-LOK-011-RUMAH-KELUARGA-DATO-RAZALI-KLANG-LEMBAH-YAML
   laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/BANDAR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml

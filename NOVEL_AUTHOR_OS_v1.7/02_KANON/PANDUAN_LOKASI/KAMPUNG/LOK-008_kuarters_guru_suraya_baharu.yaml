@@ -140,7 +140,7 @@ lokasi:
     - 'Selepas intim: Rasa peluh, bau pepek, bau air mani - bau yang Suraya cuci cepat (imej guru)'
   akses:
   - 'Akses penuh: #suraya (penghuni)'
-  - 'Akses terhad: #nazri (sebagai "adik tunang Najmudin" — sesekali datang bawa makanan), #najmudin (tunang — jarang,
+  - 'Akses terhad: #nazri (sebagai "adik tunang Najmi" — sesekali datang bawa makanan), #najmi (tunang — jarang,
     askar)'
   - 'Akses dilarang: Murid, jiran sekolah (kecuali waktu rasmi)'
   - 'Waktu: Sepanjang masa, tetapi intim hanya malam (selepas sekolah tutup)'
@@ -185,4 +185,6 @@ lokasi:
   - 'Pintu bilik kerja: Pintu nipis — bunyi tembus dari bilik tidur — penanda risiko (bunyi intim?)'
   - 'Guru sebelah (berkembar): Dinding konkrit — bunyi tembus terhad, tetapi ada'
   - 'Skandal sekolah: Jika orang tahu — imej guru rosak, mutus'
+  - Najmi ialah adik Najmuddin; jangan keliru dua nama ini — Najmi askar dan bertunang dengan Suraya, Najmuddin
+    berkahwin dengan Wahida
   lapuk: false

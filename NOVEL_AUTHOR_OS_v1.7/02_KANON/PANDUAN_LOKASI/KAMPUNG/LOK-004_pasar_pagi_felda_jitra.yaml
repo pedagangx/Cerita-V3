@@ -9,16 +9,20 @@ lokasi:
   - '#pasar'
   - '#gerai_ikan'
   - '#pasar_pagi'
+  - '#pasarpagi'
+  - '#geraiikan'
   nama_lokasi: Pasar pagi Felda Jitra
   jenis: Awam
   zon: kampung
   privasi: 1
   penerangan_fizikal:
-  - Pasar pagi di kawasan Felda, gerai kayu/simen, kanopi terpal
-  - 'Gerai ikan: Rozita & Lokman, tong ikan, timbang, pisau, ais'
-  - Gerai sayur, gerai kain, gerai kuih
-  - 'Tempat duduk: bangku kayu, meja lipat'
-  - Lorong sempit antara gerai
+  - Tapak pasar terbuka tepi jalan raya utama Felda Jitra — gelanggang tanah padat, bumbung zink satu bahagian
+  - 'Gerai kekal papan dan zink: ikan, sayur, daging dan ayam, kuih, runcit (budu, belacan, ikan masin), pakaian
+    terpakai'
+  - Barisan gerai ikan 4-5 buah di hujung tapak, dekat bekas air dan longkang cuci ikan; gerai Lokman dan Rozita
+    paling awal buka
+  - Lampu jalan satu di tengah tapak; gerai luar guna meja kayu dan payung kain
+  - Beroperasi subuh ~5.30 hingga tengah hari ~12.30; paling rancak Jumaat dan Sabtu
   pelan_lantai:
     susun_atur:
     - id: G1
@@ -44,19 +48,25 @@ lokasi:
       - lori ikan
   prop:
     ada:
-    - nama: kanopi terpal
-      simpan: lorong
+    - nama: dacing
+      simpan: G2
+      guna: timbang ikan
+    - nama: papan pemotong
+      simpan: G2
+      guna: kerja potong
+    - nama: guni
+      simpan: G3
+      guna: lapik dan pembalut
+    - nama: bekas air dan longkang
+      simpan: hujung gerai ikan
+      guna: cuci ikan
+    - nama: payung kain
+      simpan: gerai luar
       guna: naung
-    - nama: tong ikan
-      simpan: G2
-      guna: simpan hasil
-    - nama: timbang
-      simpan: G2
-      guna: transaksi
     boleh_ditambah:
     - tikar
-    - guni
     - tuala
+    - surat khabar lama
   objek_seks:
     sedia:
     - nama: stor gerai
@@ -116,8 +126,9 @@ lokasi:
     - 'Ikan: Ikan kembung, ikan pari, ikan tenggiri - rasa laut, rasa segar'
     - 'Buah: Buah tempatan di gerai buah - rambutan, langsat, durian (musim) - rasa kampung'
   akses:
-  - 'Akses penuh: Awam'
-  - 'Waktu: 5 pagi – 10 pagi (paling sibuk 6-8 pagi)'
+  - 'Akses penuh: awam (waktu operasi)'
+  - 'Akses gerai: #lokman #rozita (gerai sendiri)'
+  - 'Waktu: subuh hingga tengah hari; paling sibuk 6-8 pagi'
   pintu_keluar:
   - 1. Pintu hadapan — dari jalan utama, masuk ke lorong gerai
   - 2. Pintu belakang — ke kawasan parkir, lori ikan
@@ -133,19 +144,27 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor:
-    - Awam sepenuhnya
+    - awam sepenuhnya
     - jiran nampak dan dengar
-    - bau ikan
+    - bau ikan kuat
     - lorong sempit
+    - subuh hingga tengah hari sahaja
   fungsi_naratif:
     per_watak:
-      rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat dengar
-        berita, tempat bisik rahsia
-      halimah: Pasar = tempat beli ikan, tempat jumpa kawan - ibu yang bangga; tetapi juga tempat berbisik tentang
-        Nazri
-      habibah: Pasar = tempat cari ubat, tempat jumpa Rozita - janda warak; tetapi juga tempat dengar berita kampung
+      rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
+      halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
+      habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
+      lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
+    jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang; jendela
+      awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
   nota_penulisan:
   - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
   - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
   - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'
+  - 'Harga epok 1996: kembung RM2.50-4.00/kg, pari RM1.50-2.50/kg, sotong RM5-8/kg'
+  - Tiada telefon bimbit; pembalut surat khabar dan guni, bukan beg plastik; timbangan mekanikal; ais blok
+  - Gerai Lokman dan Rozita di hujung barisan ikan, dekat laluan masuk — orang mesti lalu depan
   lapuk: false
+  era: '1996'
+nota_asal: Gabungan LOK-004 dan LOK-022 pada 10 Dis 2026. LOK-022 diarkibkan; semua pencetusnya kini nama_lain di
+  sini. Rujuk _ARKIB/LOKASI/gabung_2026-12-10 untuk versi asal.

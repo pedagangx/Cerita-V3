@@ -62,6 +62,8 @@ LALAI_METADATA = {
     '11_ALAT/jana_gasting_alias.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),
     '11_ALAT/bina_pakej_kanon.py': ('ALAT', 'SISTEM', ['00_KAWALAN/PAKEJ_KANON_ADEGAN.yaml', 'sistem_pengarang.py']),
     '02_KANON/_ARKIB/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml']),
+    '02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/LOK-022_pasar_pagi_felda_jitra.yaml': ('ARKIB', 'KANON', ['02_KANON/_ARKIB/BACA_DAHULU.md']),
+    '02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/SEBAB.md': ('ARKIB', 'KANON', ['02_KANON/_ARKIB/BACA_DAHULU.md']),
     '00_KAWALAN/SKEMA_PAKEJ_KONTEKS.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py']),
     '00_KAWALAN/DASAR_KONTEKS.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py']),
     '00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml': ('KAWALAN', 'SISTEM', ['01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml', '11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py', '11_ALAT/semak_rintis.py']),

@@ -150,10 +150,17 @@ def konflik(masa: str | None) -> list:
     # 3. Tag nama watak dalam fail lokasi yang tidak sepadan mana-mana dosier
     nama_sah = set()
     for f in (AKAR / "02_KANON" / "PANDUAN_WATAK").glob("WATAK-*.yaml"):
-        penuh = str((baca(f).get("watak") or {}).get("nama_penuh") or "").lower()
+        w = baca(f).get("watak") or {}
+        penuh = str(w.get("nama_penuh") or "").lower()
         nama_sah.add(penuh)
         nama_sah.add(re.sub(r"[^a-z]", "", penuh))
-        nama_sah.update(w for w in re.split(r"[^a-z]+", penuh) if len(w) > 2)
+        nama_sah.update(x for x in re.split(r"[^a-z]+", penuh) if len(x) > 2)
+        # panggilan pendek juga sah (Claris untuk Clarissa)
+        panggil = w.get("nama_panggilan") or ""
+        if isinstance(panggil, str):
+            p = panggil.lower()
+            nama_sah.add(p)
+            nama_sah.update(x for x in re.split(r"[^a-z]+", p) if len(x) > 3)
     nama_sah.add("nekodah")
     for f in (AKAR / "02_KANON" / "PANDUAN_LOKASI").rglob("LOK-*.yaml"):
         d = baca(f)

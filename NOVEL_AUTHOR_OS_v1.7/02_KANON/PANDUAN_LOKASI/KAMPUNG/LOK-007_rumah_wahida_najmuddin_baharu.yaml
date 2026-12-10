@@ -157,8 +157,10 @@ lokasi:
     - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
     - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
   akses:
-  - 'Akses penuh: Wahida dan ayahnya; pasangan hanya jika hadir mengikut fasa yang disahkan.'
-  - 'Akses terhad: Halimah, Nazri dengan keizinan penghuni.'
+  - 'Akses penuh: #wahida dan #najmuddin (penghuni); ayah Wahida'
+  - 'Akses terhad: #halimah, #nazri dengan keizinan penghuni'
+  - 'Akses dilarang: orang luar bila tiada penghuni'
+  - 'Waktu: Siang dan malam; intim selepas gelap'
   pintu_keluar:
   - 1. Pintu hadapan di timur, menghadap Lorong 2.
   - 2. Pintu belakang di barat ke halaman dan jurang 30 m menuju R132 (jalan kaki sahaja).
@@ -188,15 +190,15 @@ lokasi:
     sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   bilik_dan_penghuni:
   - ruang: B1
-    fasa_1_1996: Wahida; suami jika ada pada fasa itu
+    fasa_1_1996: Wahida dan Najmuddin
     nota_kerja_london_belum_bermula: Wahida; suami bersyarat
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Identiti pasangan dalam pemetaan belum diputuskan
+    nota: Suami isteri tanpa cinta; berkahwin untuk menutup malu
   - ruang: B2
     fasa_1_1996: Ayah Wahida
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Masih hidup menurut cadangan
+    nota: Ayah Wahida; masih hidup menurut cadangan
   - ruang: B3
     fasa_1_1996: Kosong
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
@@ -216,4 +218,7 @@ lokasi:
   - 'Jarak R132: jurang 30 m; keboleh-dengaran bergantung pada bunyi dan keadaan'
   - 'Mengandung: Wahida subur — risiko kehamilan'
   - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
+  - Najmuddin suami Wahida — bukan pasangan bersyarat lagi; dosier WATAK-024 mengesahkannya
   lapuk: false
+  status_pasangan_dalam_pemetaan: 'Najmuddin — berkahwin dengan Wahida selepas tangkapan khalwat palsu oleh bapa
+    Wahida; tiada cinta. Sumber: WATAK-008 dan WATAK-024 (kedua-dua DILULUSKAN_DAN_DIKUNCI).'
