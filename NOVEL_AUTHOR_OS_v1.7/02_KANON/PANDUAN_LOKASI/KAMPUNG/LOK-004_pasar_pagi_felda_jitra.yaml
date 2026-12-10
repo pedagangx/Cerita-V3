@@ -48,6 +48,24 @@ lokasi:
     - guni
     - tuala
     risiko_utama: Awam sepenuhnya; jiran nampak dan dengar; bau ikan; lorong sempit
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: Awam sepenuhnya'
+  - 'Faktor risiko: jiran nampak dan dengar'
+  - 'Faktor risiko: bau ikan'
+  - 'Faktor risiko: lorong sempit'
+  - 'Rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat dengar berita,
+    tempat bisik rahsia'
+  - 'Halimah: Pasar = tempat beli ikan, tempat jumpa kawan - ibu yang bangga; tetapi juga tempat berbisik tentang
+    Nazri'
+  - 'Habibah: Pasar = tempat cari ubat, tempat jumpa Rozita - janda warak; tetapi juga tempat dengar berita kampung'
+  - 'Kuih pagi: Kuih muih gerai kuih - kuih talam, kuih lapis, kuih seri muka - rasa sarapan kampung'
+  - 'Kopi O: Kopi kampung di gerai kopi - manis pekat, rasa pagi pasar'
+  - 'Ikan: Ikan kembung, ikan pari, ikan tenggiri - rasa laut, rasa segar'
+  - 'Buah: Buah tempatan di gerai buah - rambutan, langsat, durian (musim) - rasa kampung'
+  - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
+  - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
+  - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'
   ciri_sensori:
     visual:
     - Kanopi terpal biru, cahaya matahari tembus di tepi
@@ -89,7 +107,6 @@ lokasi:
     - id: G1
       fungsi: lorong gerai
       kedudukan: tengah
-      tingkap: null
       pintu: lorong
       perabot:
       - gerai kayu
@@ -97,7 +114,6 @@ lokasi:
     - id: G2
       fungsi: gerai ikan
       kedudukan: hujung
-      tingkap: null
       pintu: lorong
       perabot:
       - tong ikan
@@ -106,11 +122,9 @@ lokasi:
     - id: G3
       fungsi: kawasan parkir
       kedudukan: belakang
-      tingkap: null
       pintu: pintu belakang
       perabot:
       - lori ikan
-    had_akses: null
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -124,10 +138,7 @@ lokasi:
     - kawasan parkir
     tidak_nampak:
     - belakang kanopi dari lorong
-  ruang_bersebelahan: []
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat dengar
         berita, tempat bisik rahsia

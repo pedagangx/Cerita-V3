@@ -53,6 +53,23 @@ lokasi:
     - selimut tebal
     - bantal satin
     risiko_utama: Kamera pagar; ibu bapa di rumah; pembantu rumah; kawasan elit bermata
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Kamera pagar'
+  - 'Faktor risiko: ibu bapa di rumah'
+  - 'Faktor risiko: pembantu rumah'
+  - 'Faktor risiko: kawasan elit bermata'
+  - 'Nazri: Rumah Dato'' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie; tempat
+    dia berhadapan dengan kuasa ekonomi dan status'
+  - 'Kopi: Kopi import, bukan kopi kampung — pahit, kaya, penanda status'
+  - 'Makanan: Masakan kakitangan — kari, rendang, tetapi versi mewah — penanda status'
+  - 'Teh: Teh import, bukan teh kampung — penanda status'
+  - 'Wain (jika ada): Wain merah — penanda status, penanda malam formal'
+  - 'Kamera keselamatan: Saksi elektronik — di pagar, di pintu — penanda pemantauan, penanda status'
+  - 'Kakitangan: Saksi manusia — pembantu rumah, tukang kebun — penanda kehadiran, penanda risiko sosial'
+  - 'Sofa kulit: Saksi bisu — mahal, dalam — penanda status, penanda keintinan (bau melekat)'
+  - 'Cermin besar bilik Amirah: Saksi refleksi — penanda kesombongan, penanda keintinan (pantulan)'
+  - 'Pintu kayu tebal: Saksi bunyi — kedap, bukan derak — penanda privasi akustik, penanda status'
   ciri_sensori:
     visual:
     - Rumah besar mewah — seni bina moden, kemas, penanda status
@@ -151,12 +168,10 @@ lokasi:
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
-      tingkap: null
       pintu: koridor
       perabot:
       - tab mandi
       - pancuran
-    had_akses: null
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -171,8 +186,6 @@ lokasi:
     tidak_nampak:
     - isi bilik atas dari ruang tamu
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie; tempat
         dia berhadapan dengan kuasa ekonomi dan status

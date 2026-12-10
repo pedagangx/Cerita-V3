@@ -43,7 +43,6 @@ lokasi:
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - katil
@@ -51,7 +50,6 @@ lokasi:
     - id: B3
       fungsi: bilik
       kedudukan: kiri tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - tilam
@@ -90,8 +88,30 @@ lokasi:
       - buaian
     had_akses: Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: botol minyak urut
+      simpan: rak dapur
+      guna: ilmu dan permulaan rawatan
+    - nama: kerusi rotan
+      simpan: anjung
+      guna: Nek Odah mengawasi dan memberi ruang
+    - nama: buaian lama
+      simpan: anjung
+      guna: menunggu, berbual
+    - nama: kain batik gelap
+      simpan: almari
+      guna: selimut, tutup, buka
+    - nama: cawan porselin
+      simpan: dapur
+      guna: jamu
+    - nama: mentol kuning 40W
+      simpan: siling
+      guna: cahaya malap, penutup muka
+    boleh_ditambah:
+    - tuala
+    - baldi
+    - lampu minyak
+    - tikar mengkuang
   objek_seks:
     sedia:
     - nama: tilam
@@ -110,7 +130,14 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
-    risiko_utama: null
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Fungsi jalan cerita: {''jalan_cerita'': ''Pusat novel — penurunan ilmu, rawatan, intim pertama'', ''tema'':
+    ''Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa'', ''per_watak'': {''nek_odah'':
+    ''Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan'', ''nazri'': ''Murid yang kini mengajar; pusat
+    novel'', ''rozita'': ''Tempat hidup semula, bukan rumah suami'', ''habibah'': ''Tempat bayar dengan tubuh, bukan
+    rumah warak''}}'
+  - Masakan kampung, air rebusan herba, kopi O pekat
   ciri_sensori:
     visual:
     - Dinding kayu gelap berkilat minyak, mentol kuning 40W
@@ -181,7 +208,6 @@ lokasi:
     - pintu dan tingkap R003
   risiko_intim:
     tahap: SEDERHANA
-    faktor: []
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
@@ -191,6 +217,4 @@ lokasi:
         nazri: Murid yang kini mengajar; pusat novel
         rozita: Tempat hidup semula, bukan rumah suami
         habibah: Tempat bayar dengan tubuh, bukan rumah warak
-    tema: null
-    per_watak: {}
   lapuk: false

@@ -45,6 +45,23 @@ lokasi:
     - bantal
     - tuala
     risiko_utama: 850 pelajar; koridor sibuk; dinding nipis
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: 850 pelajar'
+  - 'Faktor risiko: koridor sibuk'
+  - 'Faktor risiko: dinding nipis'
+  - 'Nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato'' di ruang
+    biasa'
+  - 'Kopi/teh: Mesin disediakan - rasa sarapan cepat sebelum kelas'
+  - 'Selepas intim: Rasa peluh muda, syampu bandar - rasa asrama, bukan mewah'
+  - 'Dewan makan: Makanan British - daging panggang, pai gembala, puding roti - rasa asrama'
+  - 'Pantri kongsi: Maggi, nasi goreng (masak sendiri), makanan pelajar antarabangsa - rasa pelajar'
+  - 'Kad kunci: Penanda akses - siapa masuk, bilik mana, bila - dicatat'
+  - 'Makan dewan: Tempat makan bersama - siapa duduk dengan siapa, siapa tiada'
+  - 'Halaman: Tempat sosial - siapa baca, siapa bercakap, siapa berdua'
+  - 'Cucibasin cermin: Tempat Amirah bersiap - dua wajah (bandar vs kampung Melayu)'
+  - 'Telefon: Bapanya Dato'' Razali di KL - alat saksi, alat kawalan, alat risiko'
+  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
   ciri_sensori:
     visual:
     - 'Bloomsbury: Daerah sastera dan akademik - seni bina Georgian, taman dataran, pintu batu'
@@ -113,7 +130,6 @@ lokasi:
     - id: BA1
       fungsi: bilik air kongsi
       kedudukan: koridor
-      tingkap: null
       pintu: koridor
       perabot:
       - pancuran
@@ -128,12 +144,10 @@ lokasi:
     - id: DK
       fungsi: dapur kongsi
       kedudukan: bawah
-      tingkap: null
       pintu: koridor
       perabot:
       - dapur
       - meja
-    had_akses: null
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -146,8 +160,6 @@ lokasi:
     tidak_nampak:
     - bilik lain
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato' di ruang
         biasa

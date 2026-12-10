@@ -1,0 +1,317 @@
+id_dokumen: PAKEJ-KANON-B09-SUBUH-S01
+adegan:
+  id_bab: BAB-09
+  id_adegan: BAB09-SUBUH-BERJEMAAH
+  masa: '1996-05-28T05:48:00+08:00'
+  pov: WATAK-001
+watak:
+- id: WATAK-001
+  nama: Nazri
+  umur_pada_adegan: 18
+  hari_lahir: '1978-02-28'
+  peranan_dalam_adegan: pov
+  suara:
+  - pendiam observatif
+  - patuh guru
+  - masih naif tentang tabu ibu
+  profil_dialek: kedah
+  status_hubungan: Bujang
+  pengetahuan_pada_masa:
+  - Nek Odah mengetahui semua hubungan intim Nazri — Nazri jujur dan tidak menipu dia (diperoleh 1996-03-12)
+  - Nazri dan Habibah berkongsi malam pertama semasa rawatan di rumah Nek Odah (5 Mei 1996) — rahsia antara mereka
+    (diperoleh 1996-05-05)
+  - Rozita tahu Habibah tidur di rumah Nek Odah untuk rawatan dan dia cemburu (diperoleh 1996-04-15)
+  - Lokman tidak tahu hubungan Nazri–Rozita; Nek Odah tahu (lampu serambi dinyalakan untuk dia) (diperoleh 1996-05-08)
+  - Farah dan Nazri berkongsi rahsia panggung wayang (18 Mei) — wayang tidak dibincang antara mereka (diperoleh
+    1996-05-18)
+  - Suami Aminah (ustaz, watak bayangan) tidak tahu malam pertama 20 Mei — dia percaya isteri sepenuhnya (diperoleh
+    1996-05-20)
+  - Aminah sedar suaminya tidak pernah memuaskan dia — satu posisi berulang bertahun; hasrat tertekan keluar melalui
+    nota tadabbur (diperoleh 1996-05-12)
+  tidak_tahu: []
+- id: WATAK-035
+  nama: Aminah binti Ismail
+  umur_pada_adegan: 34
+  hari_lahir: '1962-03-05'
+  peranan_dalam_adegan: peserta
+  suara:
+  - pendiam
+  - agama kuat di luar
+  - pusing cepat bila rasa
+  profil_dialek: kedah
+  status_hubungan: Berkahwin — suami USTAZ di SEKOLAH LAIN; percaya Aminah sepenuhnya (dua-dua berpegang kuat agama);
+    seks mereka biasa ikut adab Islam, Aminah tidak puas (KEPUTUSAN-082); keluar kawasan sebagai PENCERAMAH POLITIK
+    (Bab 09 kanun 091/096); WATAK BAYANGAN — tiada kemunculan Bahagian 1, latar disebut sahaja, mungkin muncul F3+
+    bila Nazri pulang ke Jitra selepas Bahagian 2 (KEPUTUSAN-083); tiada anak atau anak kecil (belum diputuskan)
+  pengetahuan_pada_masa:
+  - Suami Aminah (ustaz, watak bayangan) tidak tahu malam pertama 20 Mei — dia percaya isteri sepenuhnya (diperoleh
+    1996-05-20)
+  - Aminah sedar suaminya tidak pernah memuaskan dia — satu posisi berulang bertahun; hasrat tertekan keluar melalui
+    nota tadabbur (diperoleh 1996-05-13)
+  tidak_tahu:
+  - Nek Odah mengetahui semua hubungan intim Nazri — Nazri jujur dan tidak menipu dia
+  - Nazri dan Habibah berkongsi malam pertama semasa rawatan di rumah Nek Odah (5 Mei 1996) — rahsia antara mereka
+  - Rozita tahu Habibah tidur di rumah Nek Odah untuk rawatan dan dia cemburu
+  - Lokman tidak tahu hubungan Nazri–Rozita; Nek Odah tahu (lampu serambi dinyalakan untuk dia)
+  - Farah dan Nazri berkongsi rahsia panggung wayang (18 Mei) — wayang tidak dibincang antara mereka
+lokasi:
+  id: LOK-024
+  nama: Rumah Aminah, Bandar Jitra, Kedah
+  privasi: 8
+  risiko_intim:
+    tahap: TINGGI
+    faktor:
+    - jiran guru
+    - suami ustaz
+    - tingkap depan
+    - reputasi sekolah
+  prop_sedia:
+  - sejadah
+  - langsir belakang
+  - meja makan
+  objek_seks:
+  - sofa kulit keras
+  - sejadah
+  - langsir
+  garis_pandang:
+    nampak:
+    - koridor depan dari ruang tamu
+    - langit subuh dari tingkap dapur
+    tidak_nampak:
+    - isi bilik utama dari ruang tamu
+benih_tertangguh:
+- id: S01
+  benih: Halimah hampir sentuh tetek Nazri
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S05
+  benih: Nazri berazam cuba semua pepek
+  status: DIAKUI
+  tindakan_disarankan: tuntun
+- id: S06
+  benih: Rozita "esok nak pakai lagi"
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S07
+  benih: Pancut dalam — bukti fizikal
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S08
+  benih: Rozita cemburu — "jangan ambil"
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S09
+  benih: Habibah tidur dengan kote dalam
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S10
+  benih: Halimah bangga + cadang Habibah
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S11
+  benih: Habibah bayar "rawatan" dengan tubuh
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S12
+  benih: Wahida penampilan pertama — Nazri perhati tubuh
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S13
+  benih: Habibah klimaks senyap — pepek 5 tahun kering dibuka
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S14
+  benih: Surat universiti Nazri — jalan keluar dari Felda
+  status: DITANAM
+  tindakan_disarankan: akui
+- id: S15
+  benih: Halimah pergi Megat — minta tolong, Megat guna peluang
+  status: DITANAM
+  tindakan_disarankan: akui
+peristiwa_dunia:
+- tarikh: 1995-10
+  peristiwa: Saodah mula mengurut zakar Nazri (rawatan membesar) — hasil akhirnya hampir 7 inci, tebal
+- tarikh: 1996-02-28 (Rabu)
+  peristiwa: Harijadi ke-18 Nazri; permulaan cuti sekolah; Saodah yakin Nazri pewaris yang layak — ilmu inti (penunduk,
+    pemanis, penaik aura) diturunkan (ilmu urut dll sudah diajar lebih awal)
+- tarikh: 1996-03-10 (Ahad)
+  peristiwa: Nazri amalkan ilmu 2 minggu — Saodah mula terangsang setiap kali berselisih dengannya (menopaus terganggu
+    ilmu)
+- tarikh: 1996-03-12 (Selasa)
+  peristiwa: 'Malam pertama: Saodah, atas alasan mengajar teknik bersetubuh, membenarkan dirinya disetubuhi Nazri
+    (perlahan-ke-ekstrem). Sejak itu tidur bersama setiap malam di bilik utama — tempat Haji Nordin terbiar 7+ tahun'
+- tarikh: 1996-03-28 (Khamis) pagi/tengah hari
+  peristiwa: 'PENUTUP Bab 1: lebih dua minggu selepas malam pertama — Saodah memikirkan cara mengurangkan aktiviti
+    seks mereka; tenaga/nafsunya jauh berbeza dengan Nazri yang mahu hampir setiap hari, zakar sentiasa tegang dalam
+    seluar; tenaga Saodah berkurangan'
+- tarikh: 1996-03-28 (Khamis) selepas maghrib
+  peristiwa: 'Bab 2 bermula terus: Rozita datang berubat (nafsu terkunci); suis nafsunya dibuka malam itu'
+keadaan_masa:
+  jam_cerita: '1996-05-20T22:30:00+08:00'
+  musim: null
+  cuaca: null
+konflik_dikesan:
+- jenis: PENCETUS_BERTINDIH
+  pencetus: '#pasarfelda'
+  lokasi:
+  - LOK-004
+  - LOK-022
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
+  tag: amirah
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
+  tag: datorazali
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
+  tag: klang
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
+  tag: datinmariana
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
+  tag: teresjitra
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-023_panggung_wayang_bandar_jitra.yaml
+  tag: panggungwayang
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-023_panggung_wayang_bandar_jitra.yaml
+  tag: wayangjitra
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-023_panggung_wayang_bandar_jitra.yaml
+  tag: panggung
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-001_rumah_nek_odah_dikemas_kini.yaml
+  tag: nekodah
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-004_pasar_pagi_felda_jitra.yaml
+  tag: gerai
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-004_pasar_pagi_felda_jitra.yaml
+  tag: pasarfelda
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-004_pasar_pagi_felda_jitra.yaml
+  tag: pasar
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-005_masjid_al_awab_masjid_kampung.yaml
+  tag: masjidakwah
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-005_masjid_al_awab_masjid_kampung.yaml
+  tag: masjid
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-005_masjid_al_awab_masjid_kampung.yaml
+  tag: surau
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-008_kuarters_guru_suraya_baharu.yaml
+  tag: kuarters
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-008_kuarters_guru_suraya_baharu.yaml
+  tag: najmudin
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-008_kuarters_guru_suraya_baharu.yaml
+  tag: kuarterssuraya
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-010_belakang_rumah_halimah.yaml
+  tag: belakanghalimah
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-010_belakang_rumah_halimah.yaml
+  tag: belakang
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-010_belakang_rumah_halimah.yaml
+  tag: rambutan
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-010_belakang_rumah_halimah.yaml
+  tag: halaman
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-021_smk_rancangan_felda.yaml
+  tag: smkfelda
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-021_smk_rancangan_felda.yaml
+  tag: sekolah
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-022_pasar_pagi_felda_jitra.yaml
+  tag: pasarpagi
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-022_pasar_pagi_felda_jitra.yaml
+  tag: pasarfelda
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-022_pasar_pagi_felda_jitra.yaml
+  tag: geraiikan
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-013_pangsapuri_roslina_great_dover_street.yaml
+  tag: gdsa
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-013_pangsapuri_roslina_great_dover_street.yaml
+  tag: pangsapuri
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-013_pangsapuri_roslina_great_dover_street.yaml
+  tag: doverstreet
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-013_pangsapuri_roslina_great_dover_street.yaml
+  tag: flatroslina
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
+  tag: asramauk
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
+  tag: amirah
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
+  tag: bloomsbury
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
+  tag: internationalhall
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
+  tag: asrama
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-015_pangsapuri_claris_great_dover_southwark.yaml
+  tag: gdsa
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-015_pangsapuri_claris_great_dover_southwark.yaml
+  tag: pangsapuri
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-015_pangsapuri_claris_great_dover_southwark.yaml
+  tag: flatclaris
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-015_pangsapuri_claris_great_dover_southwark.yaml
+  tag: doverstreet
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
+  tag: asrama
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-017_perpustakaan_kings_college_london.yaml
+  tag: kings
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-017_perpustakaan_kings_college_london.yaml
+  tag: perpustakaanuni
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-017_perpustakaan_kings_college_london.yaml
+  tag: perpustakaan
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
+  tag: clarke
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
+  tag: estet
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
+  tag: estetclarke
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
+  tag: hotelgeorgetown
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
+  tag: hotelpelajarpp
+- jenis: TAG_TIADA_DOSIER
+  fail: LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
+  tag: hotellmurahpp
+- jenis: WATAK_BELUM_DEWASA
+  id: WATAK-009
+  umur: 14
+- jenis: WATAK_BELUM_DEWASA
+  id: WATAK-010
+  umur: 15
+- jenis: WATAK_BELUM_DEWASA
+  id: WATAK-038
+  umur: 10

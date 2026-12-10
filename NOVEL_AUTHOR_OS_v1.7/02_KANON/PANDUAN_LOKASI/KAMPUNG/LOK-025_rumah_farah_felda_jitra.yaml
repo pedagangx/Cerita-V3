@@ -6,7 +6,8 @@ induk: 02_KANON/PANDUAN_LOKASI.yaml
 nota_asal: Dinaik taraf daripada DRAF semasa penyelarasan 10 Dis 2026 — rumah sudah muncul dalam prosa Bab 09 D4.
 lokasi:
   pencetus: '#rumahfarah'
-  nama_lain: ['#rumah_farah']
+  nama_lain:
+  - '#rumah_farah'
   nama_lokasi: Rumah keluarga Farah, Felda Jitra
   jenis: Rumah kampung keluarga (privat)
   zon: kampung
@@ -26,25 +27,35 @@ lokasi:
       kedudukan: hadapan
       tingkap: depan
       pintu: hadapan
-      perabot: [TV, pemain video, sofa kulit keras, kerusi panjang]
+      perabot:
+      - TV
+      - pemain video
+      - sofa kulit keras
+      - kerusi panjang
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
       tingkap: tiada
       pintu: koridor
-      perabot: [katil, almari]
+      perabot:
+      - katil
+      - almari
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
       tingkap: tiada
       pintu: koridor
-      perabot: [katil, tilam]
+      perabot:
+      - katil
+      - tilam
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: belakang
       pintu: belakang
-      perabot: [dapur, meja]
+      perabot:
+      - dapur
+      - meja
     had_akses: Tirai ruang tamu mengawal pandangan dari luar; rumah kosong hanya bila keluarga keluar
   prop:
     ada:
@@ -64,7 +75,11 @@ lokasi:
       simpan: rak bawah TV
       guna: lapik, pembalut, penyembunyi
       had: mudah koyak
-    boleh_ditambah: [bantal, tikar, lilin, air minuman]
+    boleh_ditambah:
+    - bantal
+    - tikar
+    - lilin
+    - air minuman
   objek_seks:
     sedia:
     - nama: sofa kulit keras
@@ -83,18 +98,53 @@ lokasi:
       simpan: tingkap
       fungsi: privasi
       had: tidak penuh
-    cadangan: [bantal tambahan, selimut, tuala]
+    cadangan:
+    - bantal tambahan
+    - selimut
+    - tuala
     risiko_utama: Rumah keluarga — ahli keluarga boleh pulang; gerai ikan sebelah berbunyi; tirai nipis
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: rumah keluarga'
+  - 'Faktor risiko: ahli keluarga boleh pulang'
+  - 'Faktor risiko: jiran gerai'
+  - 'Faktor risiko: tirai nipis'
+  - 'Farah: Pemilik masa, perempuan yang malu tetapi menjemput'
+  - 'Nazri: Tetamu lelaki di rumah keluarga'
+  - 'Fungsi jalan cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri'
+  - 'Fungsi tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta'
+  - air manis
+  - kuih
+  - 'Lakukan: guna TV dan tape sebagai pencetus, bukan hiasan'
+  - 'Jangan: lupa jendela masa — keluarga balik bila-bila'
+  - 'Benih tergantung: siapa penonton tape sebelum Farah'
   ciri_sensori:
-    visual: [TV berbunyi, tirai gelap, lampu ruang tamu malap]
-    auditori: [TV, gerai ikan sebelah, motorsikal lalu]
-    olfaktori: [bau ikan masin dari gerai, sabun, kain lama]
-    sentuhan: [sofa keras, kain batik nipis, lantai papan]
-    rasa: [air manis, kuih]
+    visual:
+    - TV berbunyi
+    - tirai gelap
+    - lampu ruang tamu malap
+    auditori:
+    - TV
+    - gerai ikan sebelah
+    - motorsikal lalu
+    olfaktori:
+    - bau ikan masin dari gerai
+    - sabun
+    - kain lama
+    sentuhan:
+    - sofa keras
+    - kain batik nipis
+    - lantai papan
+    rasa:
+    - air manis
+    - kuih
   akses:
-    penuh: [Farah]
-    terhad: [Nazri atas jemputan]
-    dilarang: [orang luar bila keluarga tiada]
+    penuh:
+    - Farah
+    terhad:
+    - Nazri atas jemputan
+    dilarang:
+    - orang luar bila keluarga tiada
     waktu: Petang hingga malam; kosong bila keluarga keluar
   pintu_keluar:
   - 1. Pintu depan
@@ -109,11 +159,18 @@ lokasi:
   - ruang: B2
     fasa_1_1996: Farah dan adik-adik
   garis_pandang:
-    nampak: [jalan depan, gerai sebelah]
-    tidak_nampak: [isi bilik dari ruang tamu]
+    nampak:
+    - jalan depan
+    - gerai sebelah
+    tidak_nampak:
+    - isi bilik dari ruang tamu
   risiko_intim:
     tahap: TINGGI
-    faktor: [rumah keluarga, ahli keluarga boleh pulang, jiran gerai, tirai nipis]
+    faktor:
+    - rumah keluarga
+    - ahli keluarga boleh pulang
+    - jiran gerai
+    - tirai nipis
   fungsi_naratif:
     jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
     tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta

@@ -1,4 +1,4 @@
-id_permintaan: REQ-B09-SUBUH-2
+﻿id_permintaan: REQ-B09-SUBUH-7
 id_laluan: LALUAN-ADEGAN-PROSA
 pencetus: /adegan.prosa
 tugas:
@@ -51,7 +51,7 @@ pemilih_sumber:
     - watak.peranan
   02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml:
     yaml_laluan: []
-id_pakej: CTX-B09-SUBUH-2
+id_pakej: CTX-B09-SUBUH-7
 profil_model: LUARAN_MANUAL_800_PERKATAAN
 jenis_sasaran_artifak: SEGMEN_PROSA
 dasar_penyedia:
@@ -72,3 +72,8 @@ segmen:
   - DET-SUBUH-01
   - DET-SUBUH-02
   segmen_terakhir: false
+
+
+
+
+

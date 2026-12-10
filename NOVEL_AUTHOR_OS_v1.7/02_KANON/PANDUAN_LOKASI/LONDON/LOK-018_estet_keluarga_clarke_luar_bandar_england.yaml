@@ -53,6 +53,24 @@ lokasi:
     - lilin
     - robe
     risiko_utama: Estet besar — bunyi bergema; tangga berbunyi; keluarga lain boleh ada; jauh dari bantuan
+  gasting_alias:
+  - 'Tahap risiko: RENDAH'
+  - 'Faktor risiko: Estet besar — bunyi bergema'
+  - 'Faktor risiko: tangga berbunyi'
+  - 'Faktor risiko: keluarga lain boleh ada'
+  - 'Faktor risiko: jauh dari bantuan'
+  - 'Sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet = beban
+    dan kasih'
+  - 'Nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta dan kehilangan'
+  - 'Kopi: Kopi import — pahit, kaya — penanda status'
+  - 'Teh Kelabu: Teh import — pekat, sitrus, bergamot — penanda Inggeris, penanda estet'
+  - 'Skon / makanan Inggeris: Skon, diklon krim, — penanda tradisi Inggeris'
+  - 'Wain: Wain merah dari ruang makan formal — penanda status, penanda malam'
+  - 'Pokok oak tua: Saksi bisu — lama, besar, akar — penanda estet, penanda warisan, penanda masa'
+  - 'Perapian: Saksi kehangatan — kayu terbakar, letupan — penanda rumah luar bandar, penanda malam'
+  - 'Laluan kerikil: Saksi kedatangan — bunyi kereta — penanda siapa datang, penanda risiko'
+  - 'Potret keluarga: Saksi warisan — muka lama, mata memerhati — penanda bangsawan, penanda beban warisan'
+  - 'Langsir tebal: Saksi privasi — kain berat, tertutup — penanda malam, penanda keintinan'
   ciri_sensori:
     visual:
     - Rumah besar batu — Georgian/Victorian, tingkap tinggi, cerobong — penanda bangsawan
@@ -151,12 +169,10 @@ lokasi:
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
-      tingkap: null
       pintu: koridor
       perabot:
       - tab mandi berkaki
       - pancuran
-    had_akses: null
   risiko_intim:
     tahap: RENDAH
     faktor:
@@ -171,8 +187,6 @@ lokasi:
     tidak_nampak:
     - bilik atas dari ruang tamu
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet = beban
         dan kasih

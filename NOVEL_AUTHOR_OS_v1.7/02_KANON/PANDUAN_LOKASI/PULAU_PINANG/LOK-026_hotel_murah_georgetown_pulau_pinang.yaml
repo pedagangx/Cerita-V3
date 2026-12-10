@@ -51,6 +51,15 @@ lokasi:
     - tuala tambahan
     - selimut
     risiko_utama: Hotel 2 bintang — dinding nipis; koridor lalu; resepsi bawah; bilik berkunci kad
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Hotel 2 bintang — dinding nipis'
+  - 'Faktor risiko: koridor lalu'
+  - 'Faktor risiko: resepsi bawah'
+  - 'Faktor risiko: bilik berkunci kad'
+  - 'Fungsi jalan cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid
+    (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan
+    ruang privat; jarak pertama mereka dari semua orang yang kenal mereka'
   ciri_sensori:
     visual:
     - Lampu neon + lampu jalan oren melintasi tingkap (atas dinding, atas kulit)
@@ -87,8 +96,6 @@ lokasi:
     jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid (4
       gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan ruang
       privat; jarak pertama mereka dari semua orang yang kenal mereka
-    tema: null
-    per_watak: {}
   lapuk: false
   privasi: 5
   pelan_lantai:
@@ -106,12 +113,10 @@ lokasi:
     - id: BA1
       fungsi: bilik air
       kedudukan: unit
-      tingkap: null
       pintu: dalam bilik
       perabot:
       - pancuran
       - mangkuk tandas
-    had_akses: null
   risiko_intim:
     tahap: SEDERHANA
     faktor:

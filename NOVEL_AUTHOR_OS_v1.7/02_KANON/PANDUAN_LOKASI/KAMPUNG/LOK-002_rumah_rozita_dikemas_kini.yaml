@@ -43,7 +43,6 @@ lokasi:
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - katil
@@ -51,7 +50,6 @@ lokasi:
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - tilam
@@ -81,10 +79,27 @@ lokasi:
       perabot:
       - pancuran
       - kolah
-    had_akses: null
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: katil bujang
+      simpan: B1
+      guna: spring berbunyi, penanda aktiviti
+    - nama: peti sejuk satu pintu
+      simpan: dapur
+      guna: bunyi malam
+    - nama: dapur gas tabung
+      simpan: dapur
+      guna: kerja pagi
+    - nama: tuala kerja
+      simpan: dapur
+      guna: lap ikan dan badan
+    - nama: langsir nipis
+      simpan: tingkap
+      guna: bayang boleh nampak dari luar
+    boleh_ditambah:
+    - tikar
+    - kain batik
+    - bantal tambahan
   objek_seks:
     sedia:
     - nama: katil queen
@@ -103,7 +118,24 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
-    risiko_utama: null
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: rumah jiran berdekatan'
+  - 'Faktor risiko: bunyi papan'
+  - 'Rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang hidup semula'
+  - 'Nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi'
+  - 'Dapur Rozita: Masakan ikan pasar - ikan goreng, ikan masak asam, sambal ikan - rasa laut kampung'
+  - 'Kopi O: Rutin pagi pasar - kopi kampung sebelum buka gerai'
+  - 'Ikan: Ikan segar dari gerai - ikan kembung, ikan pari - rasa kerja, rasa hidup'
+  - 'Selepas intim: Rasa peluh, rasa ikan di tuala - bau kerja melekat di kulit'
+  - 'Katil bujang: Spring berbunyi — penanda aktiviti'
+  - 'Tuala ikan: Bau ikan lekat — Rozita bawa bau kerja ke mana sahaja'
+  - 'Tong ikan: Penanda pekerjaan, penanda status sosial'
+  - 'Langsir nipis: Bayang boleh nampak — penanda risiko jiran'
+  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
+  - Lokman beli dengan pinjaman AgroBank (sebagai peneroka generasi kedua)
+  - Gerai ikan ditubuhkan di halaman depan — sumber pendapatan utama keluarga
+  - 'Lokman: Rumah = tempat tidur dan makan - suami penjual ikan, tidur petang sebelum ke jeti, tidak sedar'
   ciri_sensori:
     visual:
     - Dinding cat hijau pudar, kusam — cat ubah suai
@@ -185,7 +217,6 @@ lokasi:
     fasa_1_1996: Kosong
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: null
   garis_pandang: Dari hadapan, Rozita boleh nampak akses depan R001; dari pintu belakang dia boleh nampak lorong
     belakang. Tingkap B2 Nazri tidak terlihat dari R003.
   risiko_intim:
@@ -194,8 +225,6 @@ lokasi:
     - rumah jiran berdekatan
     - bunyi papan
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang hidup semula
       nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi

@@ -144,6 +144,20 @@ entri:
   konteks_pakej_sha256: c8fe8dcf11071b507abf17cbfcaa5b39786989a58130b51e4d89aebed0fda9a4
   pada: '2026-12-10T05:54:33.143904+00:00'
   status_hasil: MENUNGGU_RESPONS
+- arahan_sha256: d5834c7df3df6a5040a8fcb8072c8d207576b1855ee383eadcb8611f6b11e612
+  artifak_laluan_fail: null
+  id_jalankan: JALANKAN-UTAMA-CTX-B09-SUBUH-6
+  id_penyesuai: MANUAL_FAIL_PERTUKARAN
+  konteks_pakej_sha256: fb919f074ba998d169b74c5a8af02f0be4c1d39b40839e8a2bf49bcd76094907
+  pada: '2026-12-10T07:41:40.589705+00:00'
+  status_hasil: MENUNGGU_RESPONS
+- arahan_sha256: f6f06c79aa9c97616252964009368586caf7257ad1101e2ff9580df3b2c5f339
+  artifak_laluan_fail: null
+  id_jalankan: JALANKAN-UTAMA-CTX-B09-SUBUH-7
+  id_penyesuai: MANUAL_FAIL_PERTUKARAN
+  konteks_pakej_sha256: 8b155d7e194796bc37db3cb9a0e1db80581c90673d726964e567ef5557cd64fe
+  pada: '2026-12-10T07:44:59.556781+00:00'
+  status_hasil: MENUNGGU_RESPONS
 id_rekod: REKOD-MODEL-PELAKSANAAN
 skema_entri:
   arahan_sha256: null

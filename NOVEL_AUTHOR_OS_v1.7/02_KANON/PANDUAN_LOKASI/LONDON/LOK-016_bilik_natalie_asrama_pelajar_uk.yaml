@@ -49,6 +49,23 @@ lokasi:
     - tuala
     - selimut
     risiko_utama: Bilik ~10 m2; jiran dinding; bilik air kongsi
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: Bilik ~10 m2'
+  - 'Faktor risiko: jiran dinding'
+  - 'Faktor risiko: bilik air kongsi'
+  - 'Natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat dendam bermula'
+  - 'Nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil dara Natalie,
+    tempat dia mula berkuasa'
+  - 'Kopi sejuk: Bekas kopi dari kedai — murah, pahit, sejuk — penanda mahasiswa terdesak'
+  - 'Rokok: Natalie merokok — rasa tembakau di bibir, di jari — penanda kebiasaan'
+  - 'Makanan segera: Mi segera, biskut — makanan mahasiswa — rasa biasa, murah'
+  - 'Spring katil: Bunyi bila bergerak — penanda aktiviti, penanda risiko (bilik sebelah dengar)'
+  - 'Poster di dinding: Penanda perempuan muda — julat, gambar — saksi bisu keintiman'
+  - 'Cangkir kopi: Bekas kopi sejuk di meja — penanda kehadiran, penanda rutin mahasiswa'
+  - 'Rokok: Bekas rokok di meja / rak — penanda kebiasaan Natalie, penanda risiko (bau)'
+  - 'Lampu malam: Penanda suasana hati — kuning lembut = intim, mati = tidur, terang = siang'
+  - 'Dinding nipis: Bunyi tembus — bilik sebelah boleh dengar'
   ciri_sensori:
     visual:
     - Bilik kecil, sesak — katil bujang, meja, rak buku, tiada ruang lapang
@@ -112,11 +129,9 @@ lokasi:
     - id: BA1
       fungsi: bilik air kongsi
       kedudukan: luar
-      tingkap: null
       pintu: koridor
       perabot:
       - pancuran
-    had_akses: null
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -129,8 +144,6 @@ lokasi:
     tidak_nampak:
     - bilik lain
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat dendam
         bermula

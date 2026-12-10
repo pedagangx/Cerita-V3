@@ -45,6 +45,27 @@ lokasi:
     - tuala
     - selimut nipis
     risiko_utama: Suci — perlu wuduk; azan boleh memutuskan; jemaah subuh; pintu tidak berkunci
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: Suci — perlu wuduk'
+  - 'Faktor risiko: azan boleh memutuskan'
+  - 'Faktor risiko: jemaah subuh'
+  - 'Faktor risiko: pintu tidak berkunci'
+  - 'Nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang tidak
+    ikhlas'
+  - 'Nek Odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza'
+  - 'Halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah'
+  - 'Air wuduk: Rasa air paip sejuk - kesegahan sebelum solat'
+  - 'Air zam-zam: Sesekali disediakan selepas solat Jumaat - rasa suci, rasa berkat'
+  - 'Kuih kenduri: Selepas solat Jumaat/ramadan - kuih muih jemaah, rasa komuniti'
+  - 'Berbuka puasa: Kurma, air sirap - rasa Ramadan di masjid kampung'
+  - 'Saff solat: Tempat Nazri berdiri, sujud, berdoa — sujud lama, bibir bergerak'
+  - 'Tempat wuduk: Tempat bersih sebelum solat — tetapi tidak boleh cuci dosa yang akan berulang'
+  - 'Pokok ketapang: Tempat Nazri duduk selepas solat, berfikir, menatap langit'
+  - Dibina oleh komuniti Felda ~1980
+  - Tempat arwah Haji Nordin (suami Nek Odah) menjadi imam
+  - Tempat Nazri belajar mengaji dari kecil
+  - Tempat Nazri kembali mencari apa yang hilang — kekhusyukan yang diganti keinginan
   ciri_sensori:
     visual:
     - Dinding batu kelabu, bumbung biru tua
@@ -94,7 +115,6 @@ lokasi:
     - id: TW
       fungsi: tempat wuduk
       kedudukan: sisi
-      tingkap: null
       pintu: pintu sisi
       perabot:
       - paip
@@ -102,12 +122,10 @@ lokasi:
     - id: HL
       fungsi: halaman
       kedudukan: hadapan
-      tingkap: null
       pintu: pintu hadapan
       perabot:
       - pokok ketapang
       - kerusi batu
-    had_akses: null
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -121,10 +139,7 @@ lokasi:
     - ruang solat dari pintu
     tidak_nampak:
     - belakang mimbar
-  ruang_bersebelahan: []
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang tidak
         ikhlas

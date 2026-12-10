@@ -44,6 +44,26 @@ lokasi:
     - bantal
     - tuala
     risiko_utama: Bangunan sama LOK-013; jiran; koridor awam
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: Bangunan sama LOK-013'
+  - 'Faktor risiko: jiran'
+  - 'Faktor risiko: koridor awam'
+  - 'Marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat'
+  - 'Claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin
+    datang'
+  - 'Nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar; bau parfum
+    mahal di bantal'
+  - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
+  - 'Selepas intim: Rasa parfum mahal di bibir - bau melekat, rasa jenama'
+  - 'Daerah Pasaran (dari tingkap): Kopi "tarikh", kuih, roti segar - bau dan rasa bandar'
+  - 'Minuman Claris: Latte, teh gelembung - minuman elit kampus'
+  - 'Cermin besar: Penanda kesombongan - Claris lihat diri, penilaian status, penanda keintiman'
+  - 'Almari jenama: Penanda status - baju mahal, kasut, beg - penanda elit kampus'
+  - 'Telefon: Marcus di sebelah talian - alat saksi, alat kawalan, alat risiko'
+  - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
+  - 'Parfum: Bau mahal yang melekat - penanda kehadiran Claris, penanda keintiman (bau di bantal)'
+  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
   ciri_sensori:
     visual:
     - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak
@@ -106,12 +126,10 @@ lokasi:
     - id: BA1
       fungsi: bilik air ensuite
       kedudukan: unit
-      tingkap: null
       pintu: dalam bilik
       perabot:
       - pancuran
       - cucibasin
-    had_akses: null
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -124,8 +142,6 @@ lokasi:
     tidak_nampak:
     - bilik lain
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
       claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin

@@ -27,7 +27,6 @@ lokasi:
     - id: TAPAK
       fungsi: tapak pasar terbuka
       kedudukan: tengah
-      tingkap: null
       pintu: jalan utama
       perabot:
       - gerai kekal
@@ -35,7 +34,6 @@ lokasi:
     - id: IKAN
       fungsi: barisan gerai ikan
       kedudukan: hujung
-      tingkap: null
       pintu: lorong
       perabot:
       - bekas air
@@ -43,19 +41,16 @@ lokasi:
     - id: PARKIR
       fungsi: kawasan lori
       kedudukan: belakang
-      tingkap: null
       pintu: pintu belakang
       perabot:
       - lori
     - id: STOR
       fungsi: stor gerai
       kedudukan: belakang
-      tingkap: null
       pintu: pintu
       perabot:
       - guni
       - kotak
-    had_akses: null
   prop:
     ada:
     - nama: dacing
@@ -86,17 +81,19 @@ lokasi:
     - guni
     - tuala
     risiko_utama: Awam; subuh hingga tengah hari; jiran nampak; bau kuat
-  ciri_sensori:
-    visual: []
-    auditori: []
-    olfaktori: []
-    sentuhan: []
-    rasa: []
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: Awam'
+  - 'Faktor risiko: subuh hingga tengah hari'
+  - 'Faktor risiko: jiran nampak'
+  - 'Faktor risiko: bau kuat'
+  - 'Fungsi jalan cerita: [''Ruang awam di mana rahsia bergerak di bawah borak harga — wanita-wanita bertemu tanpa
+    rancang (A3: Halimah; A4: Habibah)'', ''Jendela awal hari dinamik Lokman-Rozita (kerja bersama; dunia tak tahu
+    apa yang berlaku semalam)'', ''Tempat hadiah senyap: ikan lebih untuk Halimah (A3 — tanda terima kasih yang
+    Rozita sendiri tak tahu yang mana)'', ''Pintu masuk watak kampung luar kluster (masa depan)'']'
   akses:
   - 'Akses penuh: awam (waktu operasi)'
   - 'Akses gerai: #lokman #rozita (gerai sendiri)'
-  pintu_keluar: []
-  ruang_bersebelahan: []
   pemilik: Awam
   garis_pandang:
     nampak:
@@ -119,6 +116,4 @@ lokasi:
     - 'Tempat hadiah senyap: ikan lebih untuk Halimah (A3 — tanda terima kasih yang Rozita sendiri tak tahu yang
       mana)'
     - Pintu masuk watak kampung luar kluster (masa depan)
-    tema: null
-    per_watak: {}
   lapuk: false

@@ -108,16 +108,82 @@ def benih(had: int = 12) -> list:
     return hasil[:had]
 
 
-def peristiwa(masa: str | None) -> list:
+def peristiwa(masa: str | None, had: int = 3) -> list:
+    """Peristiwa tetap yang paling hampir SEBELUM masa adegan."""
     p = AKAR / "02_KANON" / "TAKWIM_KRONOLOGI.yaml"
     if not p.exists() or not masa:
         return []
-    hasil = []
+    hadapan = str(masa)[:10]
+    calon = []
     for e in baca(p).get("tetap_peristiwa") or []:
         t = str(e.get("tarikh") or "")
-        if t and t[:7] <= str(masa)[:7]:
-            hasil.append({"tarikh": t, "peristiwa": e.get("peristiwa")})
-    return hasil[-6:]
+        if len(t) >= 7 and t[:10] <= hadapan:
+            calon.append((t, e.get("peristiwa")))
+    calon.sort(key=lambda x: x[0])
+    return [{"tarikh": t, "peristiwa": v} for t, v in calon[-had:]]
+
+
+def konflik(masa: str | None) -> list:
+    """Kesan pertindihan dan konflik kanun yang menyentuh adegan ini."""
+    hasil = []
+
+    # 1. Pencetus bertindih merentas fail lokasi
+    peta_pencetus: dict[str, list[str]] = {}
+    for f in (AKAR / "02_KANON" / "PANDUAN_LOKASI").rglob("LOK-*.yaml"):
+        d = baca(f)
+        lk = d.get("lokasi") or {}
+        for t in [lk.get("pencetus")] + list(lk.get("nama_lain") or []):
+            if t:
+                peta_pencetus.setdefault(str(t), []).append(d.get("id_lokasi"))
+    for t, ids in peta_pencetus.items():
+        unik = sorted({i for i in ids if i})
+        if len(unik) > 1:
+            hasil.append({"jenis": "PENCETUS_BERTINDIH", "pencetus": t, "lokasi": unik})
+
+    # 2. Watak berkahwin yang dinyatakan belum diputuskan
+    for f in (AKAR / "02_KANON" / "PANDUAN_LOKASI").rglob("LOK-*.yaml"):
+        d = baca(f)
+        lk = d.get("lokasi") or {}
+        if lk.get("status_pasangan_dalam_pemetaan", "").startswith("BELUM"):
+            hasil.append({"jenis": "PASANGAN_BELUM_DIPUTUSKAN", "lokasi": d.get("id_lokasi")})
+
+    # 3. Tag nama watak dalam fail lokasi yang tidak sepadan mana-mana dosier
+    nama_sah = set()
+    for f in (AKAR / "02_KANON" / "PANDUAN_WATAK").glob("WATAK-*.yaml"):
+        penuh = str((baca(f).get("watak") or {}).get("nama_penuh") or "").lower()
+        nama_sah.add(penuh)
+        nama_sah.add(re.sub(r"[^a-z]", "", penuh))
+        nama_sah.update(w for w in re.split(r"[^a-z]+", penuh) if len(w) > 2)
+    nama_sah.add("nekodah")
+    for f in (AKAR / "02_KANON" / "PANDUAN_LOKASI").rglob("LOK-*.yaml"):
+        d = baca(f)
+        akses = (d.get("lokasi") or {}).get("akses") or {}
+        if isinstance(akses, list):
+            teks_akses = " ".join(str(x) for x in akses).lower()
+        else:
+            teks_akses = " ".join(
+                str(x) for k in ("penuh", "terhad", "dilarang") for x in (akses.get(k) or [])
+            ).lower()
+        for tag in set(re.findall(r"#([a-z]{4,})", teks_akses)):
+            if tag in nama_sah or tag.startswith(("rumah", "bilik", "pasar", "gerai",
+                                                  "masjid", "surau", "sekolah", "asrama",
+                                                  "estet", "halaman", "belakang", "hotel",
+                                                  "panggung", "kuarters", "pangsapuri",
+                                                  "perpustakaan", "rambutan", "teres",
+                                                  "wayang", "jahitan", "klang", "jiran",
+                                                  "awam", "orang", "tetamu", "murid")):
+                continue
+            hasil.append({"jenis": "TAG_TIADA_DOSIER", "fail": f.name, "tag": tag})
+
+    # 4. Umur di luar lingkungan dewasa pada masa adegan
+    if masa:
+        for f in (AKAR / "02_KANON" / "PANDUAN_WATAK").glob("WATAK-*.yaml"):
+            d = baca(f)
+            u = umur((d.get("watak") or {}).get("kelahiran_tarikh"), masa)
+            if u is not None and u < 18:
+                hasil.append({"jenis": "WATAK_BELUM_DEWASA",
+                              "id": d.get("id_watak"), "umur": u})
+    return hasil
 
 
 def utama() -> int:
@@ -164,6 +230,7 @@ def utama() -> int:
         "benih_tertangguh": benih(),
         "peristiwa_dunia": peristiwa(masa),
         "keadaan_masa": jam,
+        "konflik_dikesan": konflik(masa),
     }
     Path(a.keluaran).write_text(
         yaml.safe_dump(out, sort_keys=False, allow_unicode=True, width=110), encoding="utf-8"

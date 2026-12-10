@@ -46,12 +46,10 @@ lokasi:
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
-      tingkap: null
       pintu: dalam bilik
       perabot:
       - tab mandi
       - pancuran
-    had_akses: null
   prop:
     ada:
     - nama: permaidani tebal
@@ -86,6 +84,12 @@ lokasi:
     - selimut
     - bantal tambahan
     risiko_utama: Tuan rumah di lantai bawah; dinding lama; jalan senyap tetapi berhampiran kampus
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Tuan rumah di lantai bawah'
+  - 'Faktor risiko: dinding lama'
+  - 'Faktor risiko: jalan senyap tetapi berhampiran kampus'
+  - 'Fungsi jalan cerita: pintu dibuka pelanggan Rabu → ''Selamat datang rumah'' → rumah baharu Nazri (IM1)'
   ciri_sensori:
     bau:
     - kayu gelap
@@ -99,8 +103,6 @@ lokasi:
   - Maggie, Nazri (penyewa)
   - Sophia (pasangan Maggie — penggunaan bebas)
   - tetamu dengan kebenaran
-  pintu_keluar: []
-  ruang_bersebelahan: []
   pemilik:
   - Maggie (tuan rumah wanita)
   garis_pandang:
@@ -117,6 +119,4 @@ lokasi:
     - jalan senyap tetapi berhampiran kampus
   fungsi_naratif:
     jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
-    tema: null
-    per_watak: {}
   lapuk: false

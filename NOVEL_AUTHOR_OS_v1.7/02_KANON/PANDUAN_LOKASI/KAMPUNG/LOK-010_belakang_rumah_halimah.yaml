@@ -49,6 +49,30 @@ lokasi:
     - kain
     - tuala
     risiko_utama: Luar terbuka; pagar rendah tidak menghalang pandangan; jiran boleh lalu; tanah lembap
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Luar terbuka'
+  - 'Faktor risiko: pagar rendah tidak menghalang pandangan'
+  - 'Faktor risiko: jiran boleh lalu'
+  - 'Faktor risiko: tanah lembap'
+  - 'Halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
+    kelembaman; kini tempat transgresi'
+  - 'Nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan terlarang
+    luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa'
+  - 'Naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku di bawah rambutan
+    malam'
+  - 'Air paip dari dapur: Besi, sedikit tanah — air kampung'
+  - 'Kuih kampung (jika bawa keluar): Kuih talam, kuih lapis — santan dan gula'
+  - Dapur luar digunakan sejak awal — tradisi kampung, memasak dengan tungku kayu
+  - 'Dapur luar tungku kayu: Tradisi kampung — asap, periuk besi, api kayu — bau dan bunyi unik'
+  - 'Rambutan masak: Manis, sedikit masam, airnya sejuk — buah musim'
+  - 'Peluh: Masin, hangat — rasa keintiman luar'
+  - 'Pokok rambutan: Saksi bisu — dahan rendah, buah gugur, akar besar — penanda tempat, penanda musim'
+  - 'Pagar kayu: Saksi sempadan — rendah, lapuk — penanda risiko (jiran nampak)'
+  - 'Daun kering: Saksi lantai — derai bila bergerak — penanda bunyi, penanda risiko (bunyi langkah)'
+  - 'Tali sidai: Saksi rutin — kain basah menggantung — penanda halaman, penanda kehadiran Halimah'
+  - 'Bulan/bintang: Saksi langit — cahaya temaram — penanda waktu, penanda keterbukaan'
+  - 'Terbuka: Tiada dinding, tiada bumbung — sesiapa boleh nampak dari jiran, dari lorong'
   ciri_sensori:
     visual:
     - Pokok rambutan tua — dahan rendah, rimbun, buah merah bergantung (musim)
@@ -115,9 +139,7 @@ lokasi:
     - id: HB
       fungsi: halaman belakang
       kedudukan: belakang rumah
-      tingkap: null
       pintu: pintu dapur
-      perabot: []
     - id: RB
       fungsi: bawah pokok rambutan
       kedudukan: sudut
@@ -128,11 +150,9 @@ lokasi:
     - id: PG
       fungsi: pagar kayu sisi
       kedudukan: sisi
-      tingkap: null
       pintu: gerbang
       perabot:
       - pagar rendah
-    had_akses: null
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -147,8 +167,6 @@ lokasi:
     tidak_nampak:
     - belakang pokok dari pintu dapur
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
         kelembaman; kini tempat transgresi

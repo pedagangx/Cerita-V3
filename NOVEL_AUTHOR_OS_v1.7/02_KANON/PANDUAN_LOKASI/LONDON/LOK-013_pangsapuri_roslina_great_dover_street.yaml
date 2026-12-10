@@ -49,6 +49,25 @@ lokasi:
     - tuala
     - selimut nipis
     risiko_utama: Asrama 769 bilik; jiran sebelah dinding nipis; kunci kad; bunyi koridor
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: Asrama 769 bilik'
+  - 'Faktor risiko: jiran sebelah dinding nipis'
+  - 'Faktor risiko: kunci kad'
+  - 'Faktor risiko: bunyi koridor'
+  - 'Roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu bilik'
+  - 'Nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar di bawah jagaan
+    rasmi'
+  - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
+  - 'Selepas intim: Rasa peluh, rasa parfum profesional - bau melekat di bantal'
+  - 'Daerah Pasaran (dari tingkap): Kopi, kuih, roti segar - bau dan rasa bandar'
+  - 'Makanan Roslina: Nasi goreng, mi goreng - masakan mudah Kelantan di asrama'
+  - 'Komputer riba: Tempat kerja, panggilan video, panggilan seks secara tidak sengaja - skrin saksi dua kehidupan'
+  - 'Almari: Baju profesional + baju Melayu - dua identiti, dua kehidupan'
+  - 'Tudung di cermin: Penanda imej - betulkan, pakai, tanggalkan - transisi antara dua watak'
+  - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
+  - 'Telefon: Suami di sebelah lain dunia - alat saksi, alat keghairahan terlarang, alat risiko'
+  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
   ciri_sensori:
     visual:
     - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak tetapi bersih
@@ -123,7 +142,6 @@ lokasi:
     - id: BA1
       fungsi: bilik air ensuite
       kedudukan: unit
-      tingkap: null
       pintu: dalam bilik
       perabot:
       - pancuran
@@ -131,12 +149,10 @@ lokasi:
     - id: D1
       fungsi: dapur kongsi
       kedudukan: kongruen
-      tingkap: null
       pintu: koridor
       perabot:
       - dapur
       - meja
-    had_akses: null
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -151,8 +167,6 @@ lokasi:
     tidak_nampak:
     - lorong dalam bangunan lain
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu bilik
       nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar di bawah jagaan

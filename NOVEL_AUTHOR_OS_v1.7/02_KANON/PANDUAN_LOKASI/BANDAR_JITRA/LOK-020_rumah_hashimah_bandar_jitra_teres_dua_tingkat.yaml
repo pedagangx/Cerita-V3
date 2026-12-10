@@ -59,6 +59,13 @@ lokasi:
     - bantal
     - selimut
     risiko_utama: Kedai jahitan di depan — pelanggan boleh datang; langsir berlapis tetapi nipis; jalan utama
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Kedai jahitan di depan — pelanggan boleh datang'
+  - 'Faktor risiko: langsir berlapis tetapi nipis'
+  - 'Faktor risiko: jalan utama'
+  - 'Fungsi jalan cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang
+    jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar'
   ciri_sensori:
     visual:
     - cahaya neon putih ruang jahitan (siang + malam)
@@ -99,8 +106,6 @@ lokasi:
   fungsi_naratif:
     jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang jahitan
       malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar
-    tema: null
-    per_watak: {}
   lapuk: false
   privasi: 6
   pelan_lantai:
@@ -118,7 +123,6 @@ lokasi:
     - id: RT
       fungsi: ruang tamu
       kedudukan: bawah tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - sofa tebal
@@ -149,12 +153,10 @@ lokasi:
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
-      tingkap: null
       pintu: koridor
       perabot:
       - pancuran
       - kolah
-    had_akses: null
   risiko_intim:
     tahap: SEDERHANA
     faktor:

@@ -6,7 +6,8 @@ induk: 02_KANON/PANDUAN_LOKASI.yaml
 nota_asal: Dinaik taraf daripada DRAF semasa penyelarasan 10 Dis 2026 — rumah sudah muncul dalam prosa Bab 09 D5.
 lokasi:
   pencetus: '#rumahaminah'
-  nama_lain: ['#rumah_aminah']
+  nama_lain:
+  - '#rumah_aminah'
   nama_lokasi: Rumah Aminah, Bandar Jitra, Kedah
   jenis: Rumah teres kediaman guru (privat)
   zon: bandar_jitra
@@ -26,38 +27,48 @@ lokasi:
       kedudukan: hadapan
       tingkap: depan
       pintu: hadapan
-      perabot: [sofa kulit keras, meja, TV]
+      perabot:
+      - sofa kulit keras
+      - meja
+      - TV
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
       tingkap: tiada
       pintu: koridor
-      perabot: [katil kahwin, almari]
+      perabot:
+      - katil kahwin
+      - almari
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
       tingkap: tiada
       pintu: koridor
-      perabot: [katil, rak]
+      perabot:
+      - katil
+      - rak
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: belakang
       pintu: belakang
-      perabot: [meja makan, peti ais]
+      perabot:
+      - meja makan
+      - peti ais
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
       tingkap: tiada
       pintu: dapur
-      perabot: [kolah, pancuran]
+      perabot:
+      - kolah
+      - pancuran
     had_akses: Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095
   prop:
     ada:
     - nama: sejadah
       simpan: almari ruang tamu
       guna: solat jemaah
-      had: null
     - nama: langsir belakang
       simpan: tingkap dapur
       guna: penutup, kawalan cahaya
@@ -65,8 +76,11 @@ lokasi:
     - nama: meja makan
       simpan: dapur
       guna: sarapan, tempat duduk
-      had: null
-    boleh_ditambah: [tuala kecil, cerek, cawan, kain sembahyang]
+    boleh_ditambah:
+    - tuala kecil
+    - cerek
+    - cawan
+    - kain sembahyang
   objek_seks:
     sedia:
     - nama: sofa kulit keras
@@ -81,18 +95,54 @@ lokasi:
       simpan: tingkap
       fungsi: penutup pandangan
       had: nipis, tidak penuh
-    cadangan: [bantal kecil, selimut lipat, tuala besar]
+    cadangan:
+    - bantal kecil
+    - selimut lipat
+    - tuala besar
     risiko_utama: Rumah bertingkap depan terus ke jalan; suami ustaz boleh pulang; jiran guru mengenal kereta
+  gasting_alias:
+  - 'Tahap risiko: TINGGI'
+  - 'Faktor risiko: jiran guru'
+  - 'Faktor risiko: suami ustaz'
+  - 'Faktor risiko: tingkap depan'
+  - 'Faktor risiko: reputasi sekolah'
+  - 'Aminah: pemilik ruang, guru yang tidur dengan murid'
+  - 'Nazri: tetamu lelaki di rumah guru'
+  - 'Fungsi jalan cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek'
+  - 'Fungsi tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah'
+  - telur dadar
+  - air paip sejuk
+  - 'Lakukan: kontras ritual suci dan ingatan malam sebelumnya'
+  - 'Jangan: masuk bilik kahwin tanpa sebab kanun'
   ciri_sensori:
-    visual: [cat berkeping, lampu kekuningan koridor, sofa tua]
-    auditori: [azan subuh jauh, kipas siling, bunyi peti ais]
-    olfaktori: [attar Aminah, nasi dipanaskan, sabun biasa]
-    sentuhan: [sofa keras, lantai simen sejuk, sejadah nipis]
-    rasa: [telur dadar, air paip sejuk]
+    visual:
+    - cat berkeping
+    - lampu kekuningan koridor
+    - sofa tua
+    auditori:
+    - azan subuh jauh
+    - kipas siling
+    - bunyi peti ais
+    olfaktori:
+    - attar Aminah
+    - nasi dipanaskan
+    - sabun biasa
+    sentuhan:
+    - sofa keras
+    - lantai simen sejuk
+    - sejadah nipis
+    rasa:
+    - telur dadar
+    - air paip sejuk
   akses:
-    penuh: [Aminah]
-    terhad: [Nazri atas jemputan, suami Aminah]
-    dilarang: [murid lain, jiran dalam]
+    penuh:
+    - Aminah
+    terhad:
+    - Nazri atas jemputan
+    - suami Aminah
+    dilarang:
+    - murid lain
+    - jiran dalam
     waktu: Sebelum waktu sekolah
   pintu_keluar:
   - 1. Pintu depan ke koridor
@@ -108,11 +158,18 @@ lokasi:
   - ruang: B2
     fasa_1_1996: Kosong
   garis_pandang:
-    nampak: [koridor depan dari ruang tamu, langit subuh dari tingkap dapur]
-    tidak_nampak: [isi bilik utama dari ruang tamu]
+    nampak:
+    - koridor depan dari ruang tamu
+    - langit subuh dari tingkap dapur
+    tidak_nampak:
+    - isi bilik utama dari ruang tamu
   risiko_intim:
     tahap: TINGGI
-    faktor: [jiran guru, suami ustaz, tingkap depan, reputasi sekolah]
+    faktor:
+    - jiran guru
+    - suami ustaz
+    - tingkap depan
+    - reputasi sekolah
   fungsi_naratif:
     jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
     tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah

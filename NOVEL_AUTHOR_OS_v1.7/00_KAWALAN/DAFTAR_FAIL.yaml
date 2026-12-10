@@ -3958,6 +3958,94 @@ senarai_fail:
   dirujuk_oleh:
   - 11_ALAT/bina_pakej_kanon.py
   - sistem_pengarang.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U08-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u08-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U09-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u09-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U10-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u10-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U11-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u11-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U12-PAKEJ-YAML
+  laluan_fail: 09_REKOD/RANGKA/u12-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U13-PAKEJ-YAML
+  laluan_fail: 09_REKOD/RANGKA/u13-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U14-PAKEJ-YAML
+  laluan_fail: 09_REKOD/RANGKA/u14-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U15-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u15-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U16-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u16-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh: []
+- id_dokumen: FAIL-09-REKOD-RANGKA-U17-PAKEJ-YAML
+  laluan_fail: 09_REKOD/RANGKA/u17-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh: []
 - id_dokumen: FAIL-09-REKOD-LALUAN-PELAKSANAAN-REKOD-YAML
   laluan_fail: 09_REKOD/REKOD_PELAKSANAAN_LALUAN.yaml
   kelas_kandungan: REKOD
@@ -4323,6 +4411,16 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
   - sistem_pengarang.py
+- id_dokumen: FAIL-11-ALAT-JANA-GASTING-ALIAS-PY
+  laluan_fail: 11_ALAT/jana_gasting_alias.py
+  kelas_kandungan: ALAT
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/SKEMA_LOKASI_V2.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-11-ALAT-JANA-PELAN-LANTAI-PY
   laluan_fail: 11_ALAT/jana_pelan_lantai.py
   kelas_kandungan: TIDAK_DIKELASKAN

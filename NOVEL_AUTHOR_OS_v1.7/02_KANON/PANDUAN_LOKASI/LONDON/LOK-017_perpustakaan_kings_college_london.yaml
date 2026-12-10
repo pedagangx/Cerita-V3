@@ -44,6 +44,28 @@ lokasi:
     - tuala
     - selimut nipis
     risiko_utama: Semi-awam; pelajar lain; CCTV; bunyi bergema
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Semi-awam'
+  - 'Faktor risiko: pelajar lain'
+  - 'Faktor risiko: CCTV'
+  - 'Faktor risiko: bunyi bergema'
+  - 'Angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
+    dan fizikal'
+  - 'Natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
+    terlarang'
+  - 'Nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden, bukan
+    jiran kampung'
+  - 'Kopi: Dari kafe perpustakaan atau dibawa — pahit, sejuk — penanda mahasiswa'
+  - 'Air paip: Dari air pancut — besi, sedikit klorin — air bandar'
+  - 'Gula-gula / makanan ringan: Dibawa pelajar — penanda belajar panjang'
+  - 'CCTV: Saksi elektronik — pemantauan berterusan, rekod — penanda risiko tertinggi'
+  - 'Rak buku: Saksi bisu — kayu, buku — perlindungan separa dari pandangan, tetapi bukan dari CCTV'
+  - 'Buku: Saksi akademik — halaman, debu — penanda ruang, penanda keintinan di celah ilmu'
+  - 'Lampu neon: Saksi cahaya — terang, putih — penanda ruang awam, penanda tiada privasi visual'
+  - 'Kad kunci: Saksi akses — siapa masuk, bila — dicatat, penanda risiko'
+  - 'CCTV: Pemantauan berterusan — rekod visual, penanda risiko tertinggi'
+  - 'Ruang awam: Pelajar lain, kakitangan, keselamatan — sesiapa boleh lalu'
   ciri_sensori:
     visual:
     - Rak buku tinggi — kayu, logam, buku bersusun — penanda akademik
@@ -116,12 +138,10 @@ lokasi:
     - id: KAREL
       fungsi: karel individu
       kedudukan: belakang
-      tingkap: null
       pintu: pintu
       perabot:
       - meja
       - kerusi
-    had_akses: null
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -136,8 +156,6 @@ lokasi:
     tidak_nampak:
     - belakang rak
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
         dan fizikal

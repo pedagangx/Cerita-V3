@@ -48,6 +48,11 @@ lokasi:
     - selimut
     - tuala
     risiko_utama: Gelap tetapi ada penonton lain; kipas dan projektor menutup bunyi; lorong orang lalu
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Gelap tetapi ada penonton lain'
+  - 'Faktor risiko: kipas dan projektor menutup bunyi'
+  - 'Faktor risiko: lorong orang lalu'
   ciri_sensori:
     visual:
     - cahaya skrin kelip-kelip atas muka penonton; beam projektor dengan habuk
@@ -76,14 +81,12 @@ lokasi:
     - id: PH
       fungsi: ruang penonton
       kedudukan: tengah
-      tingkap: null
       pintu: pintu depan
       perabot:
       - kerusi kayu berlapik
     - id: BR
       fungsi: baris belakang
       kedudukan: belakang
-      tingkap: null
       pintu: lorong
       perabot:
       - kerusi gelap
@@ -97,11 +100,9 @@ lokasi:
     - id: BC
       fungsi: bilik air dan belakang
       kedudukan: belakang
-      tingkap: null
       pintu: pintu belakang
       perabot:
       - sinki
-    had_akses: null
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -114,7 +115,3 @@ lokasi:
     - pintu dari lorong
     tidak_nampak:
     - baris belakang dari pintu masuk
-  fungsi_naratif:
-    jalan_cerita: null
-    tema: null
-    per_watak: {}

@@ -43,7 +43,6 @@ lokasi:
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - katil
@@ -51,7 +50,6 @@ lokasi:
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - tilam
@@ -81,10 +79,27 @@ lokasi:
       perabot:
       - pancuran
       - kolah
-    had_akses: null
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: katil queen
+      simpan: B1
+      guna: tapak, tilam tebal
+    - nama: kain batik di kerusi
+      simpan: ruang tamu
+      guna: alas dan penutup
+    - nama: Quran di meja
+      simpan: ruang tamu
+      guna: penanda warak
+    - nama: kemenyan
+      simpan: dapur
+      guna: bau Jumaat
+    - nama: peti sejuk
+      simpan: dapur
+      guna: simpanan
+    boleh_ditambah:
+    - sejadah
+    - tuala
+    - bantal tambahan
   objek_seks:
     sedia:
     - nama: katil
@@ -103,7 +118,24 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
-    risiko_utama: null
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: rumah jiran berdekatan'
+  - 'Faktor risiko: bunyi papan'
+  - 'Habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan'
+  - 'Nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi'
+  - 'Dapur Habibah: Masakan warak - sayur, ikan rebus, sup - mudah, bersih, janda warak'
+  - 'Kuih muih: Habibah buat kuih untuk jiran - kuih tradisi, rama-rama, kuih lapis'
+  - 'Kopi O: Rutin pagi Habibah - kopi kampung sebelum Quran'
+  - 'Selepas intim: Rasa peluh, rasa kemenyan di kulit - bau suci vs bau terlarang'
+  - 'Cermin besar: Habibah periksa diri — sebelum dan selepas'
+  - 'Kemenyan: Bau warak, bau suci — kontras dengan bau terlarang'
+  - 'Abaya di almari: Penanda status — janda warak, bakal isteri Jalil'
+  - 'Quran di meja: Penanda iman — kontras dengan perbuatan'
+  - 'Meja belajar Normah: Penanda budak — Normah di rumah = risiko (sedar?)'
+  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
+  - Warisan arwah suami Habibah (peneroka Felda generasi pertama)
+  - Habibah jaga kebersihan dan kerapihan — cermin besar, kemenyan, Quran
   ciri_sensori:
     visual:
     - Dinding cat putih bersih, kemas — cat ubah suai
@@ -189,17 +221,12 @@ lokasi:
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
     nota: Nama belum diputuskan
-  garis_pandang:
-    nampak: []
-    tidak_nampak: []
   risiko_intim:
     tahap: SEDERHANA
     faktor:
     - rumah jiran berdekatan
     - bunyi papan
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan
       nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi

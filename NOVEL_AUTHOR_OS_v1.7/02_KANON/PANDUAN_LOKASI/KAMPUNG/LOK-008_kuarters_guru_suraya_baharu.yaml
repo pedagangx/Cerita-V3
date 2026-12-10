@@ -47,6 +47,27 @@ lokasi:
     - bantal tambahan
     - selimut lipat
     risiko_utama: Kuarters berkembar — guru sebelah boleh nampak; jauh dari pekan; tiada saksi melainkan jiran guru
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: Kuarters berkembar — guru sebelah boleh nampak'
+  - 'Faktor risiko: jauh dari pekan'
+  - 'Faktor risiko: tiada saksi melainkan jiran guru'
+  - 'Suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat rancang
+    pengajaran, tempat privasi malam'
+  - 'Nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat pembukaan,
+    tempat dekati guru'
+  - 'Dapur Suraya: Masakan mudah - mi goreng, nasi goreng, telur - guru masak mudah'
+  - 'Kopi/teh: Rutin malam guru - kafein untuk rancang pengajaran'
+  - 'Selepas intim: Rasa peluh, bau pepek, bau air mani - bau yang Suraya cuci cepat (imej guru)'
+  - 'Makanan bawa Nazri: Sesekali bawa makanan kampung - kuih, nasi lemak - rasa kampung di kuarters'
+  - 'Meja kerja bilik kerja: Fail sekolah, kertas ujian, komputer riba — penanda guru, penanda kerja, penanda privasi
+    (bilik sebelah bilik tidur)'
+  - 'Baju kurung di almari: Penanda imej guru — kontras dengan bau terlarang'
+  - 'Loceng sekolah: Penanda waktu — intim hanya selepas loceng terhenti'
+  - 'Langsir tebal bilik tidur: Penanda privasi — gelap, tertutup, rahsia'
+  - 'Pintu bilik kerja: Pintu nipis — bunyi tembus dari bilik tidur — penanda risiko (bunyi intim?)'
+  - 'Guru sebelah (berkembar): Dinding konkrit — bunyi tembus terhad, tetapi ada'
+  - 'Skandal sekolah: Jika orang tahu — imej guru rosak, mutus'
   ciri_sensori:
     visual:
     - Dinding batu/konkrit, cat putih/pic — kuarters kerajaan, lebih moden dari rumah peneroka
@@ -126,7 +147,6 @@ lokasi:
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan
-      tingkap: null
       pintu: koridor
       perabot:
       - katil single
@@ -134,12 +154,10 @@ lokasi:
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
-      tingkap: null
       pintu: dapur
       perabot:
       - pancuran
       - kolah
-    had_akses: null
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -153,8 +171,6 @@ lokasi:
     tidak_nampak:
     - isi bilik dari ruang tamu
   fungsi_naratif:
-    jalan_cerita: null
-    tema: null
     per_watak:
       suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat rancang
         pengajaran, tempat privasi malam

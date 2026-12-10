@@ -45,7 +45,6 @@ lokasi:
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - katil
@@ -53,7 +52,6 @@ lokasi:
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
-      tingkap: null
       pintu: koridor
       perabot:
       - tilam
@@ -83,10 +81,27 @@ lokasi:
       perabot:
       - pancuran
       - kolah
-    had_akses: null
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: TV kecil
+      simpan: ruang tamu
+      guna: bunyi latar, penanda ada orang
+    - nama: katil queen
+      simpan: B1
+      guna: tapak, spring bunyi
+    - nama: peti sejuk kecil
+      simpan: dapur
+      guna: rutin
+    - nama: kain kering
+      simpan: halaman belakang
+      guna: penutup pandangan
+    - nama: dinding zink bilik air
+      simpan: bilik air
+      guna: sejuk, bunyi
+    boleh_ditambah:
+    - tikar
+    - tuala
+    - bantal tambahan
   objek_seks:
     sedia:
     - nama: katil queen
@@ -105,7 +120,17 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
-    risiko_utama: null
+  gasting_alias:
+  - 'Tahap risiko: SEDERHANA'
+  - 'Faktor risiko: rumah jiran berdekatan'
+  - 'Faktor risiko: bunyi papan'
+  - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
+  - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
+  - 'TV kecil: Bunyi — penanda Wahida ada, penanda Wahida jaga'
+  - 'Halimah di R132 seberang jurang belakang: Ibu — mungkin datang, mungkin sedar'
+  - 'Jarak R132: jurang 30 m; keboleh-dengaran bergantung pada bunyi dan keadaan'
+  - 'Mengandung: Wahida subur — risiko kehamilan'
+  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
   ciri_sensori:
     visual:
     - Dinding papan, cat pudar — peneroka asal
@@ -176,24 +201,15 @@ lokasi:
     fasa_1_1996: Kosong
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: null
   - ruang: B4
     fasa_1_1996: Kosong
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: null
-  garis_pandang:
-    nampak: []
-    tidak_nampak: []
   risiko_intim:
     tahap: SEDERHANA
     faktor:
     - rumah jiran berdekatan
     - bunyi papan
-  fungsi_naratif:
-    jalan_cerita: null
-    tema: null
-    per_watak: {}
   lapuk: false
   nota_penulisan:
   - 'TV kecil: Bunyi — penanda Wahida ada, penanda Wahida jaga'
