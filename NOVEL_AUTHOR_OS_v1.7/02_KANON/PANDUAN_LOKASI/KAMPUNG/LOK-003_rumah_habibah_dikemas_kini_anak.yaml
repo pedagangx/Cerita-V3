@@ -10,6 +10,8 @@ lokasi:
   - '#bilik_habibah'
   nama_lokasi: Rumah peneroka Felda Habibah (janda), Felda Jitra
   jenis: Rumah (privat)
+  zon: kampung
+  privasi: 6
   penerangan_fizikal:
   - Lot R042; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
   - Rumah kayu peneroka Felda sederhana, di Lorong 1 Blok 1, pokok rambutan di halaman — rumah asal 1 bilik, ubah
@@ -18,24 +20,90 @@ lokasi:
   - 'Dapur: bersih, wangi, tiada sampah; dapur gas tabung, peti sejuk'
   - 'Ruang tamu: kerusi sofa, kain batik di kerusi, Quran di meja'
   - 'Halaman: Pokok rambutan di hadapan, kebun kecil di belakang'
-  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
-    bilik air — bukan jubin penuh. Mandi paip/mandi biasa'
-  - 'Tandas**: Di dalam rumah selepas ubah suai (jamban duduk), bukan lagi cangkung di luar'
-  pemilik:
-  - '- Status: Milik sendiri (warisan arwah suami, peneroka Felda)'
-  akses:
-  - 'Akses penuh: #habibah, #normah (anak perempuan, 15), 2 anak lelaki (abang & adik Normah)'
-  - 'Akses terhad: #nazri (sebagai "anak cheq Nek Odah", bawa ubat)'
-  - 'Waktu: Siang (berubat), petang'
-  pintu_keluar:
-  - 1. Pintu hadapan — pintu kayu, berkunci, halaman ada pokok rambutan
-  - 2. Pintu belakang — ke dapur, halaman belakang, batas lot sebelah timur
-  - 3. Tingkap bilik — langsir tebal, tertutup sentiasa
-  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
-  ruang_bersebelahan:
-  - 'Hadapan barat: Lorong 1 Blok 1'
-  - 'Utara: sempadan blok; selatan: R044'
-  - 'Belakang timur: batas lot, bukan lorong belakang'
+  pelan_lantai:
+    varian_rumah: 3
+    jumlah_bilik: 4
+    susun_atur:
+    - id: B4
+      fungsi: bilik
+      kedudukan: kanan hadapan
+      tingkap: timur
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B3
+      fungsi: bilik
+      kedudukan: kiri hadapan
+      tingkap: timur
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: kanan tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - katil
+      - almari kayu
+    - id: B2
+      fungsi: bilik
+      kedudukan: kiri tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: timur
+      pintu: hadapan
+      perabot:
+      - sofa
+      - meja kayu
+      - TV
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: barat
+      pintu: belakang
+      perabot:
+      - dapur
+      - para periuk
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: belakang
+      tingkap: barat
+      pintu: dapur
+      perabot:
+      - pancuran
+      - kolah
+    had_akses: null
+  prop:
+    ada: []
+    boleh_ditambah: []
+  objek_seks:
+    sedia:
+    - nama: katil
+      simpan: B1
+      fungsi: tapak utama
+      had: single, rendah
+    - nama: sejadah
+      simpan: almari
+      fungsi: alas
+      had: nipis
+    - nama: kain sembahyang
+      simpan: almari
+      fungsi: penutup
+      had: labuh
+    cadangan:
+    - bantal tambahan
+    - selimut
+    - tuala bersih
+    risiko_utama: null
   ciri_sensori:
     visual:
     - Dinding cat putih bersih, kemas — cat ubah suai
@@ -61,49 +129,26 @@ lokasi:
     - 'Katil queen: Tilam tebal, kain cadar bersih, bantal banyak'
     - 'Suhu: Sejuk (rumah kayu, pokok teduh)'
     - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
-    gasting:
+    rasa:
     - 'Dapur Habibah: Masakan warak - sayur, ikan rebus, sup - mudah, bersih, janda warak'
     - 'Kuih muih: Habibah buat kuih untuk jiran - kuih tradisi, rama-rama, kuih lapis'
     - 'Kopi O: Rutin pagi Habibah - kopi kampung sebelum Quran'
     - 'Selepas intim: Rasa peluh, rasa kemenyan di kulit - bau suci vs bau terlarang'
-    - 'Suasana hati dominan: Tenang, warak, tersembunyi — rumah janda warak dengan anak'
-    - 'Waktu terbaik: Petang (Normah di sekolah, anak lelaki keluar, rumah sunyi)'
-    - 'Perubahan: Pagi = solat, Quran; Petang = berubat (potensi intim); Malam = sunyi, Habibah bersendiriri dengan
-      anak'
-    - 'Bezakan Rozita: Di Lorong 1 Blok 1, tiada gerai, berjiran dengan R044 di selatan — privasi lebih tinggi'
-    - 'Cermin besar: Habibah periksa diri — sebelum dan selepas'
-    - 'Kemenyan: Bau warak, bau suci — kontras dengan bau terlarang'
-    - 'Abaya di almari: Penanda status — janda warak, bakal isteri Jalil'
-    - 'Quran di meja: Penanda iman — kontras dengan perbuatan'
-    - 'Meja belajar Normah: Penanda budak — Normah di rumah = risiko (sedar?)'
-    - 'Fungsi jalan cerita: Potensi lokasi intim masa depan (Habibah datang semula); Normah kembangkan kemudian'
-    - 'Fungsi tema: Rumah janda warak — kontras antara zahir (suci) dan batin (dahaga)'
-    - 'Fungsi watak: Habibah di rumah = janda terhormat dengan anak; di Nek Odah = wanita yang bayar dengan tubuh'
-    - 'Tahap risiko: SEDERHANA (di Lorong 1 Blok 1, tetapi Normah mungkin balik, anak lelaki mungkin ada)'
-    - 'Faktor risiko: Normah balik dari sekolah; anak lelaki di rumah; jiran R044 di selatan'
-    - 'Privasi: 7/10 — PERIBADI'
-    - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
-    - Warisan arwah suami Habibah (peneroka Felda generasi pertama)
-    - Habibah jaga kebersihan dan kerapihan — cermin besar, kemenyan, Quran
-    - Normah anak perempuan (15) — bilik tengah, meja belajar — nanti kembangkan
-    - 2 anak lelaki (abang & adik Normah) — bilik belakang — tidak penting untuk jalan cerita kini
-    - 'Habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan'
-    - 'Normah: Rumah = rumah ibu, rumah sekolah - budak 15, sedar? mungkin'
-    - 'Nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi'
-    - 'Fasa 1 (Prolog I-III): Rumah Habibah aktif - janda warak dengan anak; Normah di sekolah, anak lelaki keluar;
-      potensi intim masa depan'
-    - 'Fasa 2 (Prolog IV-V): Habibah datang semula ke rumah selepas Nek Odah - cermin besar, kemenyan; kontras zahir
-      vs batin'
-    - 'Lakukan: Gunakan kontras zahir (suci, warak, kemenyan) vs batin (dahaga, terlarang) - rumah janda warak'
-    - 'jangan: Jangan lupa Normah - budak 15, mungkin sedar, risiko tertinggi'
-    - 'Inspirasi: Rumah peneroka Felda - kayu, ubah suai, di Lorong 1 Blok 1; janda warak dengan cermin besar'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
-  lapuk: false
-  id_lokasi: LOK-003
-  zon: kampung
-  tajuk: Rumah Habibah (Dikemas Kini — Anak)
+  akses:
+  - 'Akses penuh: #habibah, #normah (anak perempuan, 15), 2 anak lelaki (abang & adik Normah)'
+  - 'Akses terhad: #nazri (sebagai "anak cheq Nek Odah", bawa ubat)'
+  - 'Waktu: Siang (berubat), petang'
+  pintu_keluar:
+  - 1. Pintu hadapan — pintu kayu, berkunci, halaman ada pokok rambutan
+  - 2. Pintu belakang — ke dapur, halaman belakang, batas lot sebelah timur
+  - 3. Tingkap bilik — langsir tebal, tertutup sentiasa
+  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
+  ruang_bersebelahan:
+  - 'Hadapan barat: Lorong 1 Blok 1'
+  - 'Utara: sempadan blok; selatan: R044'
+  - 'Belakang timur: batas lot, bukan lorong belakang'
+  pemilik:
+  - '- Status: Milik sendiri (warisan arwah suami, peneroka Felda)'
   pemetaan_lot:
     blok: 1
     lorong: 1
@@ -144,4 +189,27 @@ lokasi:
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
     nota: Nama belum diputuskan
-  jumlah_bilik: 4
+  garis_pandang:
+    nampak: []
+    tidak_nampak: []
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - rumah jiran berdekatan
+    - bunyi papan
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan
+      nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi
+  lapuk: false
+  nota_penulisan:
+  - 'Cermin besar: Habibah periksa diri — sebelum dan selepas'
+  - 'Kemenyan: Bau warak, bau suci — kontras dengan bau terlarang'
+  - 'Abaya di almari: Penanda status — janda warak, bakal isteri Jalil'
+  - 'Quran di meja: Penanda iman — kontras dengan perbuatan'
+  - 'Meja belajar Normah: Penanda budak — Normah di rumah = risiko (sedar?)'
+  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
+  - Warisan arwah suami Habibah (peneroka Felda generasi pertama)
+  - Habibah jaga kebersihan dan kerapihan — cermin besar, kemenyan, Quran

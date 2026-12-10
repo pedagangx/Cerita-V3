@@ -1,0 +1,133 @@
+id_dokumen: LOK-014
+id_lokasi: LOK-014
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#asramauk'
+  nama_lain:
+  - '#asrama_amirah'
+  - '#internationalhall'
+  - '#bloomsbury'
+  nama_lokasi: International Hall, Lansdowne Terrace, Bloomsbury, London WC1N1DJ
+  jenis: Asrama interkolegiat Universiti London (separa-privat)
+  penerangan_fizikal:
+  - Asrama interkolegiat Universiti London - 850 pelajar, pasangan, dan keluarga
+  - 'Tiga jenis penginapan: bilik tidur belajar tunggal (paling biasa), studio (postgrad), pangsapuri
+    keluarga (Georgian Terrace)'
+  - 'Bilik tidur belajar tunggal: cuci dalam bilik, tandas/mandi kongsi; ~10-12 m2'
+  - 'Studio: dapur kecil + bilik air persendirian'
+  - 'Tiga sayap: Sayap Utara (1963), Sayap Barat (1968), Georgian Terrace (sambungan)'
+  - Direnovasi 2002-03, dibuka semula 2003
+  - 24/7 penerimaan, akses kad kunci, Pasukan Warden di tapak
+  - 'Dewan makan: sarapan 8-9:30 (hujung minggu 11-12:30), makan malam 18:00-19:30'
+  - 'Pantri setiap tingkat: peti sejuk + gelombang mikro'
+  - 'Kemudahan: gelanggang skuasy, bilik biasa (meja kolam), bilik wayang, bilik muzik (piano), dua halaman
+    taman, dobi (dioperasikan syiling), kawasan belajar, mesin layan diri.'
+  - 'Wi-Fi: Penduduk Meluncur (kelajuan tinggi)'
+  - 'Lif: empat lif'
+  pemilik:
+  - '- Status: Sewa (Amirah sebagai pelajar UoL - UCL/KCL)'
+  akses:
+  - 'Akses penuh: #amirah (bilik persendirian)'
+  - 'Akses terhad: #nazri (pelajar King''s College - sesetengah ruang kongsi)'
+  - 'Akses dilarang: Warden Pasukan (jangan libatkan)'
+  - 'Masa: Sepanjang masa (reseptif) 24/7), tetapi ruang makan ada masa'
+  pintu_keluar:
+  - 1. Pintu utama - penerimaan 24/7, akses kad kunci, Lansdowne Terrace
+  - 2. Lif - empat lif ke tingkat kediaman
+  - 3. Pintu bilik Amirah - berkunci, kad kunci
+  - 4. Dapur/pantri kongsi - setiap tingkat, peti sejuk + gelombang mikro
+  - 5. Taman halaman - dua taman, ruang terbuka
+  ruang_bersebelahan:
+  - 'Utara: Russell Square (~5 minit berjalan) - taman, kafe, restoran'
+  - 'Timur: King''s Cross St Pancras (~10 minit) - pengangkutan hub (berbilang baris)'
+  - 'Selatan: Holborn (~8 minit) - Pusat/Piccadilly Baris'
+  - 'Barat: British Muzium (~7 minit), British Perpustakaan (~12 minit)'
+  - 'Berdekatan: UCL Bloomsbury (~18 minit berjalan), SOAS, LSE, Tavistock Square, Gordon Square'
+  ciri_sensori:
+    visual:
+    - 'Bloomsbury: Daerah sastera dan akademik - seni bina Georgian, taman dataran, pintu batu'
+    - 'Bangunan: Sayap Utara (1963, moden), Sayap Barat (1968, dibuka Queen Mother), Georgian Terrace (klasik)'
+    - 'Bilik: Basuh pinggan, katil tunggal, meja, kerusi, almari bersih, ringkas, akademik'
+    - 'Koridor: Panjang, lampu neon, pintu berturut - asrama universiti'
+    - 'Makan dewan: Besar, meja panjang, kerusi kayu - makan bersama, bukan privasi'
+    - 'Halaman: Taman kecil, pokok, bangku - ruang terbuka, tempat duduk baca'
+    - 'Russell Square: Taman elegan, pokok, air pancut - 5 minit berjalan'
+    auditori:
+    - 'Bunyi asrama: Langkah di koridor, pintu buka tutup, lif bunyi - pelajar'
+    - 'Bunyi makan dewan: Perbualan, pinggan, kerusi - makan bersama, sosial'
+    - 'Bunyi Bloomsbury: Pejalan kaki, basikal, bas - bandar akademik, lebih senyap dari Helai'
+    - 'Bunyi Russell Square: Taman - burung, angin, daun - ruang hijau'
+    - 'Bunyi dari tingkap: Jalan Bloomsbury - senyap berbanding Helai, akademik'
+    - 'Bunyi Amirah: Muzik pop, telefon panggilan (bahasa Melayu), ketawa dengan kawan'
+    olfaktori:
+    - 'Bau tetap: Syampu bandar (Amirah - wangi moden), sabun biasa, kain bersih'
+    - 'Bau kontekstual: Dewan makan (makanan British - panggang, pai, puding), pantri (gelombang mikro,
+      pelbagai makanan pelajar)'
+    - 'Bloomsbury bau: Taman, pokok, daun - lebih segar daripada Helai atau Southwark'
+    - 'Bau Amirah bila ghairah: Manis - wangi moden + peluh muda'
+    - 'Bau kawan: Parfum pelajar antarabangsa - pelbagai, campur'
+    sentuhan:
+    - 'Lantai: Karpet nipis atau linoleum - sejuk, biasa (bukan mewah)'
+    - 'Katil bujang: Tilam biasa, spring bunyi - asrama pelajar'
+    - 'Meja: Kayu komposit - tempat belajar, bukan mewah'
+    - 'Dinding: Plaster cat putih, nipis - bunyi tembus dari bilik sebelah'
+    - 'Suhu: Pemanasan pusat - hangat, tetapi bilik kecil'
+    - 'Pintu: Ringan, kad kunci - bunyi klik'
+    gasting:
+    - 'Dewan makan: Makanan British - daging panggang, pai gembala, puding roti - rasa asrama'
+    - 'Pantri kongsi: Maggi, nasi goreng (masak sendiri), makanan pelajar antarabangsa - rasa pelajar'
+    - 'Kopi/teh: Mesin disediakan - rasa sarapan cepat sebelum kelas'
+    - 'Selepas intim: Rasa peluh muda, syampu bandar - rasa asrama, bukan mewah'
+    - 'Suasana hati dominan: Akademik, sosial, antarabangsa - 850 pelajar dari seluruh dunia'
+    - 'Waktu terbaik: Petang (kelas tamat, halaman, bilik biasa) dan malam (koridor senyap)'
+    - 'Perubahan: Pagi = sibuk (sarapan, kelas); Petang = sosial (halaman, umum bilik); Malam = privasi
+      terhad (bilik berkunci, tetapi dinding nipis)'
+    - 'Bezakan GDSA: Interkolegiat - pelajar dari UCL, KCL, SOAS, LSE bercampur; lebih sosial, lebih ramai'
+    - 'Kad kunci: Penanda akses - siapa masuk, bilik mana, bila - dicatat'
+    - 'Makan dewan: Tempat makan bersama - siapa duduk dengan siapa, siapa tiada'
+    - 'Halaman: Tempat sosial - siapa baca, siapa bercakap, siapa berdua'
+    - 'Cucibasin cermin: Tempat Amirah bersiap - dua wajah (bandar vs kampung Melayu)'
+    - 'Telefon: Bapanya Dato'' Razali di KL - alat saksi, alat kawalan, alat risiko'
+    - 'Fungsi jalan cerita: Tempat pembukaan Nazri+Amirah di UK - asrama, bukan mewah; dinding nipis,
+      pangsapuri-kawan, makan dewan sosial'
+    - 'Fungsi tema: Kontras - anak Dato'' di asrama pelajar vs Nazri di pangsapuri mewah Maggie; dua dunia
+      London yang berbeza'
+    - 'Fungsi watak: Amirah di asrama = anak keluarga status tinggi yang cuba merdeka - tetapi asrama
+      = dinding nipis, privasi terhad'
+    - 'Tahap risiko: SEDERHANA-TINGGI (asrama = dinding nipis, 850 pelajar, dewan makan sosial, kad kekunci)'
+    - 'Faktor risiko:'
+    - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
+    - '850 pelajar: Sosial, gosip, siapa nampak siapa'
+    - 'Dewan Makan: Tempat Awam - Siapa Makan Siapa'
+    - 'Kad kunci: Akses dicatat - siapa masuk bilik bila'
+    - 'Warden Pasukan: Penjaga asrama - autoriti'
+    - 'Dato'' Razali: Bapa di KL - telefon panggilan, kawalan jauh'
+    - 'Cara mengurangkan risiko: Bilik berkunci, waktu malam, halaman (terbuka tetapi senyap)'
+    - 'Privasi: 4/10 - SEMI-PERIBADI (bilik persendirian, tetapi asrama besar = sosial + dinding nipis)'
+    - International Hall dimiliki Universiti London, dibuka Utara Sayap 1963 (India High Pesuruhjaya),
+      Barat Sayap 1968 (Queen Elizabeth Queen Ibu)
+    - Direnovasi 2002-03, dibuka semula oleh Puteri Royal
+    - 850 pelajar, pasangan, keluarga - pelajar dari UCL, KCL, SOAS, LSE, Queen Mary
+    - 'Alamat: Lansdowne Terrace, London WC1N 1DJ (Brunswick Square)'
+    - 'Amirah: Asrama = cuba merdeka dari keluarga status - tetapi dinding nipis, gosip, kad kunci'
+    - 'Nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak
+      Dato'' di ruang biasa'
+    - 'Fasa 1 (Prolog I-III): Asrama Amirah belum wujud dalam naratif - Nazri masih di kampung'
+    - 'Fasa 2 (Prolog IV-V): Asrama Amirah belum wujud - Nazri bersedia ke London'
+    - 'Fasa 3 (Imisi 01-15): Asrama aktif - Amirah di International Hall, dewan makan sibuk, halaman sosial;
+      Nazri datang sebagai pelajar biasa'
+    - 'Fasa 4 (Bab 01+): Asrama = ruang keintinan terhad - dinding nipis, kad kunci dicatat, pangsapuri-kawan
+      berdekatan'
+    - 'Lakukan: Gunakan ruang makan sebagai ruang sosial - siapa makan dengan siapa, gosip, penemuan'
+    - 'jangan: Jangan lupa kad kunci - akses dicatat, ini bukan ruang bebas'
+    - 'Inspirasi: International Hall, Bloomsbury - akademik, antarabangsa, 850 pelajar; kontras dengan
+      pangsapuri Maggie'
+  risiko: null
+  fungsi_naratif: null
+  nota: null
+  lapuk: false
+  id_lokasi: LOK-014
+  zon: london
+  tajuk: Asrama Amirah - International Hall, Bloomsbury

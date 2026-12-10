@@ -1,0 +1,163 @@
+id_dokumen: LOK-001
+id_lokasi: LOK-001
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#rumahnekodah'
+  nama_lain:
+  - '#rumah_nek'
+  - '#bilik_nekodah'
+  - '#rumah_bidan'
+  nama_lokasi: Rumah kayu peneroka Felda, hujung lorong, R001, Felda Jitra
+  jenis: Rumah (privat)
+  zon: kampung
+  privasi: 9
+  era: '1965-1996'
+  penerangan_fizikal:
+  - Rumah kayu cengal satu tingkat, lot penjuru; pintu hadapan timur, dua sisi pada lorong belakang
+  - Dapur kayu asal, kemudian gas dan peti sejuk; anjung dengan buaian lama dan kerusi rotan
+  - Bilik air bersambung selepas ubah suai, dinding zink berkarat, lantai simen
+  - Pokok mangga di belakang, pagar kayu rendah, tiada jiran di barat dan utara
+  pelan_lantai:
+    varian_rumah: 1
+    jumlah_bilik: 4
+    susun_atur:
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: kiri hadapan, selepas ruang tamu
+      tingkap: depan timur
+      pintu: koridor
+      perabot: [katil, almari kayu]
+    - id: B2
+      fungsi: bilik
+      kedudukan: kanan belakang
+      tingkap: barat ke lorong belakang
+      pintu: koridor
+      perabot: [tilam, rak]
+    - id: B3
+      fungsi: bilik
+      kedudukan: kiri belakang
+      tingkap: barat
+      pintu: koridor
+      perabot: [tilam]
+    - id: B4
+      fungsi: bilik
+      kedudukan: kanan hadapan
+      tingkap: depan timur
+      pintu: koridor
+      perabot: [kosong]
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: barat
+      pintu: belakang ke pokok mangga
+      perabot: [dapur, para periuk]
+    had_akses: Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003
+  prop:
+    ada:
+    - nama: botol minyak urut
+      simpan: rak dapur
+      guna: penanda ilmu dan permulaan rawatan
+    - nama: kain batik gelap
+      simpan: almari
+      guna: selimut, tutup, buka
+    - nama: kerusi rotan
+      simpan: anjung
+      guna: Nek Odah mengawasi dan memberi ruang
+    - nama: buaian lama
+      simpan: anjung
+      guna: menunggu, berbual
+    - nama: cawan porselin
+      simpan: dapur
+      guna: jamu
+    boleh_ditambah: [tuala, baldi, lampu minyak, tikar mengkuang, gunting kain]
+    objek_seks:
+      sedia:
+      - nama: tilam
+        simpan: B2 dan B3
+        fungsi: tapak utama
+        had: nipis, berderak; lantai papan
+      - nama: kain batik
+        simpan: almari
+        fungsi: penutup dan alas
+        had: pendek, mudah terheret
+      - nama: minyak urut
+        simpan: rak dapur
+        fungsi: pelincir dan wangian
+        had: melekit, perlu di lap
+      cadangan: [bantal tambahan, tuala bersih, selimut tebal sebagai alas]
+      risiko_utama: Papan nipis, bunyi tembus ke R003; kipas papan berbunyi
+  ciri_sensori:
+    visual:
+    - Dinding kayu gelap berkilat minyak, mentol kuning 40W
+    - Tilam biru pudar di B2, tilam coklat di B3
+    auditori:
+    - Cengkerik, kipas papan berputar, kayu berderak bila sejuk
+    - Azan Masjid Al-Awab jelas, bukan sayup
+    olfaktori:
+    - Minyak urut serai dan kayu cendana, kayu lama, debu
+    - Selepas hujan: kayu basah, daun mangga
+    sentuhan:
+    - Lantai papan berderak dan tidak rata
+    - Tilam lembut tengah cekung; suhu sejuk malam
+    rasa:
+    - Masakan kampung, air rebusan herba, kopi O pekat
+  akses:
+    penuh: ['#nekodah', '#nazri']
+    terhad: ['#rozita', '#habibah']
+    dilarang: [awam]
+    waktu: Sepanjang masa; intim hanya malam
+  pintu_keluar:
+  - 1. Pintu hadapan, tidak berkunci siang, berkunci malam
+  - 2. Pintu dapur ke pokok mangga
+  - 3. Tingkap B2 dan B3 ke halaman belakang
+  ruang_bersebelahan:
+  - 'Hadapan timur: Lorong 1 Blok 3'
+  - 'Selatan: R003 Rozita, pusat 20.12 m'
+  - 'Barat dan utara: lorong belakang laterit, tiada rumah'
+  pemilik: Warisan arwah Haji Nordin, peneroka generasi pertama Felda Jitra
+  pemetaan_lot:
+    blok: 3
+    lorong: 1
+    baris: ganjil
+    lot_ke: 1
+    id_lot: R001
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 1
+    pusat_m: [25.15, 10.06]
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Nek Odah
+    selepas_london: BELUM_DIPUTUSKAN
+  - ruang: B2
+    fasa_1_1996: Nazri
+    selepas_london: BELUM_DIPUTUSKAN
+    nota: Tingkap barat, tidak kelihatan dari R003
+  - ruang: B3
+    fasa_1_1996: Tetamu dan urut
+    selepas_london: BELUM_DIPUTUSKAN
+  - ruang: B4
+    fasa_1_1996: Kosong
+    selepas_london: BELUM_DIPUTUSKAN
+  garis_pandang:
+    nampak: [sesiapa melalui lorong belakang dari B2, hujan, gelap]
+    tidak_nampak: [pintu dan tingkap R003]
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor: [R003 didiami Rozita, motorsikal lalu, Normah boleh datang tanpa duga, azan Subuh]
+  fungsi_naratif:
+    jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
+    tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
+    per_watak:
+      nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
+      nazri: Murid yang kini mengajar; pusat novel
+      rozita: Tempat hidup semula, bukan rumah suami
+      habibah: Tempat bayar dengan tubuh, bukan rumah warak
+  nota_penulisan:
+  - 'Lakukan: kontras siang (formal, sembuh) dan malam (rahsia, terlarang)'
+  - 'Jangan: lupa kerusi rotan Nek Odah sebagai kedudukan pengawas'
+  - 'Ubah suai kanun: 1 bilik ke 4 bilik; tandas luar ke dalam'
+  lapuk: false

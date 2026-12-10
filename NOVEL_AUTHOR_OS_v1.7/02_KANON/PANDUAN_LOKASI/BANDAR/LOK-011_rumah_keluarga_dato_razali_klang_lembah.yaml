@@ -11,6 +11,7 @@ lokasi:
   - '#klang_lembah'
   nama_lokasi: Rumah Dato' Razali, Klang Lembah, Malaysia
   jenis: Rumah (privat, keluarga status tinggi)
+  zon: bandar
   penerangan_fizikal:
   - Rumah besar mewah di kawasan perumahan elit Klang Lembah — bukan kampung, bukan bandar
   - Rumah berkembar (semi-D) atau banglo — bergantung status, tetapi mewah, luas
@@ -18,33 +19,40 @@ lokasi:
   - Ruang tamu besar — sofa kulit, perabot mahal, ukiran, seni — penanda kekayaan
   - Ruang makan formal — meja makan besar, kerusi, pinggan mangkuk kristal — penanda status
   - Bilik tamu tetamu — bilik untuk tetamu, kemas, bersebelahan ruang tamu
-  - Dapur moden — kabinet, ketuhar, peti sejuk besar — bukan dapur kampung
-  - Bilik utama (Dato' Razali & Datin Mariana) — katil raja, almari pakaian, bilik air en-himpunan
-  - Bilik Amirah — katil queen, meja solek, cermin besar, almari pakaian — penanda anak perempuan status
-    tinggi
-  - Bilik tetamu — untuk tetamu, kemas, berasingan
-  - Hawa dingin — pemanasan/penyejukan pusat — sejuk, kering, bukan kampung
-  - Pagar utama — pintu automatik, kamera keselamatan, penjaga — penanda status dan kawalan
-  pemilik:
-  - '- Status: Milik sendiri (rumah mewah, keluarga status tinggi)'
-  akses:
-  - 'Akses penuh: #datorazali, #datinmariana (Datin Mariana), #amirah (anak perempuan)'
-  - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan Amirah"), kakitangan (pembantu rumah, tukang
-    kebun)'
-  - 'Akses dilarang: Orang luar tanpa jemputan — pagar utama, kamera, penjaga'
-  - 'Waktu: Sepanjang masa, tetapi privasi terhad — keluarga, kakitangan, kamera'
-  pintu_keluar:
-  - 1. Pintu utama — pintu kayu tebal, kamera keselamatan, penjaga — pintu utama mewah
-  - 2. Pagar utama — pintu automatik, kamera — sempadan luar, kawalan akses
-  - 3. Pintu belakang — ke taman, pagar besi — laluan taman
-  - 4. Pintu sampingan — pintu kakitangan, laluan belakang — bukan pintu utama
-  ruang_bersebelahan:
-  - 'Rumah jiran: Berkembar (jika semi-D) — dinding konkrit tebal, bunyi tidak tembus; tetapi jiran elit
-    = gosip'
-  - 'Taman: Luas, terbuka, pokok hiasan — ruang luar, tetapi pagar dan kamera'
-  - 'Dapur: Bersebelahan ruang makan — kakitangan, bunyi masak, penanda kehadiran'
-  - 'Bilik Amirah: Bersebelahan bilik tetamu — dinding konkrit, bunyi terhad; tetapi Datin Mariana mungkin
-    lalu'
+  prop:
+    ada:
+    - nama: kamera keselamatan
+      simpan: pagar
+      guna: pemantauan
+    - nama: TV besar
+      simpan: ruang tamu
+      guna: status
+    - nama: peti sejuk dua pintu
+      simpan: dapur
+      guna: kemewahan
+    boleh_ditambah:
+    - robe mandi
+    - selimut tebal
+    - bantal satin
+  objek_seks:
+    sedia:
+    - nama: katil king
+      simpan: B1
+      fungsi: tapak luas
+      had: spring lembut
+    - nama: sofa mewah
+      simpan: ruang tamu
+      fungsi: ruang alternatif
+      had: luas, rendah
+    - nama: tab mandi
+      simpan: BA1
+      fungsi: rendam
+      had: licin bila basah
+    cadangan:
+    - robe mandi
+    - selimut tebal
+    - bantal satin
+    risiko_utama: Kamera pagar; ibu bapa di rumah; pembantu rumah; kawasan elit bermata
   ciri_sensori:
     visual:
     - Rumah besar mewah — seni bina moden, kemas, penanda status
@@ -59,8 +67,7 @@ lokasi:
     - 'Bunyi kakitangan: Langkah pembantu rumah, pinggan, dapur — penanda kehadiran'
     - 'Bunyi Dato'' Razali: Suara lelaki berkuasa, telefon panggilan, surat khabar — penanda autoriti'
     - 'Bunyi Datin Mariana: Suara wanita elit, telefon panggilan, TV — penanda status'
-    - 'Bunyi Amirah: Muzik pop, telefon panggilan (bahasa Melayu + Bahasa inggeris), ketawa — penanda
-      anak manja'
+    - 'Bunyi Amirah: Muzik pop, telefon panggilan (bahasa Melayu + Bahasa inggeris), ketawa — penanda anak manja'
     - 'Bunyi luar: Taman — burung, angin, pokok — tetapi senyap berbanding kampung'
     - 'Bunyi pintu: Berat, kayu tebal — bunyi kedap, bukan bunyi papan'
     olfaktori:
@@ -78,78 +85,103 @@ lokasi:
     - 'Dinding: Konkrit atau plaster tebal — bunyi tidak tembus — penanda privasi akustik'
     - 'Suhu: Hawa dingin — sejuk, kering, kawalan — bukan suhu kampung'
     - 'Pintu: Kayu tebal, berat — bunyi kedap, bukan bunyi papan'
-    gasting:
+    rasa:
     - 'Kopi: Kopi import, bukan kopi kampung — pahit, kaya, penanda status'
-    - 'Makanan: Masakan kakitangan — kari, rendang, tetapi versi mewah — penanda status'
-    - 'Teh: Teh import, bukan teh kampung — penanda status'
-    - 'Wain (jika ada): Wain merah — penanda status, penanda malam formal'
-    - 'Suasana hati dominan: Mewah, terkawal, status — bukan kampung, bukan asrama; rumah keluarga elit'
-    - 'Waktu terbaik: Malam (kakitangan tidur, Dato'' Razali tidur) — tetapi Datin Mariana mungkin sedar'
-    - 'Perubahan: Pagi = sibuk (sarapan, Dato'' Razali kerja); Petang = sunyi (Amirah di kelas/luar);
-      Malam = privasi terhad (kakitangan tidur, tetapi keluarga ada)'
-    - 'Bezakan kampung: Rumah mewah, bukan rumah kayu — dinding konkrit, hawa dingin, perabot mahal; tetapi
-      keluarga dan kakitangan = risiko sosial, bukan risiko fizikal'
-    - 'Kamera keselamatan: Saksi elektronik — di pagar, di pintu — penanda pemantauan, penanda status'
-    - 'Kakitangan: Saksi manusia — pembantu rumah, tukang kebun — penanda kehadiran, penanda risiko sosial'
-    - 'Sofa kulit: Saksi bisu — mahal, dalam — penanda status, penanda keintinan (bau melekat)'
-    - 'Cermin besar bilik Amirah: Saksi refleksi — penanda kesombongan, penanda keintinan (pantulan)'
-    - 'Pintu kayu tebal: Saksi bunyi — kedap, bukan derak — penanda privasi akustik, penanda status'
-    - 'Fungsi jalan cerita: Tempat konflik Dato'' Razali vs Nazri; Amirah di rumah keluarga; Datin Mariana;
-      keintinan potensi di rumah mewah'
-    - 'Fungsi tema: Kekayaan vs kemiskinan — rumah mewah Klang Lembah vs rumah kayu Felda; status sosial
-      vs cinta terlarang; kuasa ekonomi vs kuasa seksual'
-    - 'Fungsi watak: Amirah di rumah = anak manja, status-sedar; Dato'' Razali = bapa berkuasa; Datin
-      Mariana = ibu elit; Nazri = pelajar kampung di rumah mewah'
-    - 'Tahap risiko: TINGGI (keluarga, kakitangan, kamera keselamatan)'
-    - 'Faktor risiko:'
-    - 'Dato'' Razali: Bapa berkuasa — mungkin balik, mungkin sedar, mungkin marah'
-    - 'Datin Mariana: Ibu elit — mungkin sedar, mungkin gosip, mungkin lalu'
-    - 'Kakitangan: Pembantu rumah, tukang kebun — mungkin nampak, mungkin dengar, mungkin gosip'
-    - 'Kamera keselamatan: Pagar, pintu — pemantauan, rekod'
-    - 'Gosip elit: Lembah Klang — jiran elit, komuniti status tinggi, gosip sosial'
-    - 'Cara mengurangkan risiko: Waktu malam (kakitangan tidur), bilik berkunci (dinding konkrit, bunyi
-      tidak tembus); tetapi keluarga ada = risiko sosial tinggi'
-    - 'Privasi: 3/10 — SEMI-PERIBADI (rumah mewah, dinding konkrit, tetapi keluarga + kakitangan + kamera)'
-    - Rumah mewah Dato' Razali — keluarga status tinggi Klang Lembah
-    - Dato' Razali — tokoh korporat / politik, rumah penanda status
-    - Amirah dibesarkan di rumah mewah — anak perempuan manja, status-sedar
-    - Datin Mariana — isteri elit, sosialit, penanda status keluarga
-    - 'Amirah: Rumah = ruang status — mewah, terkawal, manja; tetapi juga ruang kawalan bapa, ruang ekspektasi'
-    - 'Dato'' Razali: Rumah = kuasa, status, kepunyaan — tempat dia berkuasa, tempat dia kawal keluarga'
-    - 'Datin Mariana: Rumah = status, sosial — tempat dia menghiburkan, tempat dia gosip, tempat dia elit'
-    - 'Nazri: Rumah Dato'' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan
-      Maggie; tempat dia berhadapan dengan kuasa ekonomi dan status'
-    - 'Keadaan: Rumah mewah biasa — keluarga, kakitangan, status — dirujuk dari London melalui Amirah'
-    - 'Atmosfera: Mewah, terkawal, status'
-    - 'Kepentingan: Penubuhan status — Amirah sebagai anak Dato'', rumah sebagai penanda kuasa'
-    - 'Perubahan: Nazri masuk rumah — konflik Dato'' Razali vs Nazri bermula'
-    - 'Sebab: Nazri pulang, hubungan dengan Amirah, Dato'' Razali menentang'
-    - 'Kesan: Rumah berubah dari ruang status ke ruang konflik — kuasa ekonomi vs kuasa seksual'
-    - 'Keadaan: Bilik Amirah, malam, kakitangan tidur — keintinan potensi di rumah mewah'
-    - 'Transformasi: Rumah mewah menjadi ruang transgresi — anak Dato'' dan pelajar kampung, status vs
-      cinta terlarang'
-    - Gunakan hawa dingin sebagai sauh — sejuk, kering, kawalan — kontras dengan kampung
-    - Tekankan perabot mahal — sofa kulit, tilam senyap, jubin marmar — penanda status
-    - Gunakan kakitangan sebagai penanda risiko sosial — bukan jiran kampung, tetapi pembantu rumah
-    - 'Kontraskan dengan kampung: dinding konkrit vs papan, hawa dingin vs angin, tilam senyap vs spring
-      bunyi'
-    - Jangan jadikan terlalu mudah — Dato' Razali, Datin Mariana, kakitangan = risiko nyata
-    - Jangan lupa kamera keselamatan — pemantauan, rekod, bukti elektronik
-    - Jangan abaikan status — ini rumah Dato', bukan rumah biasa; status ialah faktor
-    - Rumah mewah Lembah Klang — semi-D/banglo elit, taman, pagar besi, kamera
-    - Filem keluarga elit Malaysia — rumah besar, perabot mahal, kakitangan, status
-    - Sensasi transgresi kelas — pelajar kampung di rumah mewah, cinta terlarang merentasi kelas
-    - 'Hawa dingin: Penanda status dan kawalan — sejuk, kering, bukan angin kampung'
-    - 'Kamera keselamatan: Penanda pemantauan moden — bukan jiran, bukan suami, tetapi kamera'
-    - 'Dinding konkrit: Penanda privasi akustik — bunyi tidak tembus, tetapi risiko sosial tinggi'
-    - 'Sofa kulit: Mahal, dalam — sokongan, kreativiti posisi, bau melekat'
-    - 'Katil queen: Tilam mahal, spring senyap — sokongan, penanda aktiviti (senyap)'
-    - 'Meja solek: Cermin besar — refleksi, kesombongan, kreativiti visual'
-    - 'Pintu kayu tebal: Berkunci — privasi akustik, penanda status'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
+  akses:
+  - 'Akses penuh: #datorazali, #datinmariana (Datin Mariana), #amirah (anak perempuan)'
+  - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan Amirah"), kakitangan (pembantu rumah, tukang kebun)'
+  - 'Akses dilarang: Orang luar tanpa jemputan — pagar utama, kamera, penjaga'
+  - 'Waktu: Sepanjang masa, tetapi privasi terhad — keluarga, kakitangan, kamera'
+  pintu_keluar:
+  - 1. Pintu utama — pintu kayu tebal, kamera keselamatan, penjaga — pintu utama mewah
+  - 2. Pagar utama — pintu automatik, kamera — sempadan luar, kawalan akses
+  - 3. Pintu belakang — ke taman, pagar besi — laluan taman
+  - 4. Pintu sampingan — pintu kakitangan, laluan belakang — bukan pintu utama
+  ruang_bersebelahan:
+  - 'Rumah jiran: Berkembar (jika semi-D) — dinding konkrit tebal, bunyi tidak tembus; tetapi jiran elit = gosip'
+  - 'Taman: Luas, terbuka, pokok hiasan — ruang luar, tetapi pagar dan kamera'
+  - 'Dapur: Bersebelahan ruang makan — kakitangan, bunyi masak, penanda kehadiran'
+  - 'Bilik Amirah: Bersebelahan bilik tetamu — dinding konkrit, bunyi terhad; tetapi Datin Mariana mungkin lalu'
+  pemilik:
+  - '- Status: Milik sendiri (rumah mewah, keluarga status tinggi)'
   lapuk: false
-  id_lokasi: LOK-011
-  zon: bandar
-  tajuk: Rumah Keluarga Dato' Razali — Klang Lembah
+  privasi: 8
+  pelan_lantai:
+    jumlah_bilik: 4
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: depan
+      pintu: hadapan
+      perabot:
+      - sofa mewah
+      - meja marmar
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: atas
+      tingkap: depan
+      pintu: koridor
+      perabot:
+      - katil king
+      - almari besar
+    - id: B2
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: depan
+      pintu: koridor
+      perabot:
+      - katil queen
+      - almari
+    - id: B3
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: belakang
+      pintu: koridor
+      perabot:
+      - katil single
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot:
+      - dapur
+      - pulau meja
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: atas
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - tab mandi
+      - pancuran
+    had_akses: null
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Kamera pagar
+    - ibu bapa di rumah
+    - pembantu rumah
+    - kawasan elit bermata
+  garis_pandang:
+    nampak:
+    - pagar dan laluan masuk dari kamera
+    - taman depan
+    tidak_nampak:
+    - isi bilik atas dari ruang tamu
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie; tempat
+        dia berhadapan dengan kuasa ekonomi dan status
+  nota_penulisan:
+  - 'Makanan: Masakan kakitangan — kari, rendang, tetapi versi mewah — penanda status'
+  - 'Teh: Teh import, bukan teh kampung — penanda status'
+  - 'Wain (jika ada): Wain merah — penanda status, penanda malam formal'
+  - 'Kamera keselamatan: Saksi elektronik — di pagar, di pintu — penanda pemantauan, penanda status'
+  - 'Kakitangan: Saksi manusia — pembantu rumah, tukang kebun — penanda kehadiran, penanda risiko sosial'
+  - 'Sofa kulit: Saksi bisu — mahal, dalam — penanda status, penanda keintinan (bau melekat)'
+  - 'Cermin besar bilik Amirah: Saksi refleksi — penanda kesombongan, penanda keintinan (pantulan)'
+  - 'Pintu kayu tebal: Saksi bunyi — kedap, bukan derak — penanda privasi akustik, penanda status'

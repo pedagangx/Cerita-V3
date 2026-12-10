@@ -10,6 +10,8 @@ lokasi:
   - '#bilik_naimah'
   nama_lokasi: Rumah peneroka Felda Naimah & Salim, Felda Jitra
   jenis: Rumah (separa privat)
+  zon: kampung
+  privasi: 6
   penerangan_fizikal:
   - Lot R024; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
   - Rumah kayu peneroka Felda, berdekatan lorong, tidak jauh dari rumah Halimah — rumah asal 1 bilik, ubah suai
@@ -19,22 +21,90 @@ lokasi:
   - 'Halaman: Pagar kayu, pokok bunga, kebun kecil'
   - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
     bilik air — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk, angin masih masuk'
-  - 'Tandas**: Di dalam rumah selepas ubah suai (jamban duduk), bukan lagi cangkung di luar'
-  pemilik:
-  - '- Status: Milik sendiri (rumah peneroka Felda, pinjaman)'
-  akses:
-  - 'Akses penuh: #naimah, #salim, #salina (anak tiri)'
-  - 'Akses terhad: #nazri (adik ipar — "Kak Mah, Nazri datang"), #halimah (ibu — sesekali)'
-  - 'Waktu: Sepanjang masa, tetapi intim hanya bila Salim tiada'
-  pintu_keluar:
-  - 1. Pintu hadapan — pintu kayu, berkunci, halaman
-  - 2. Pintu belakang — pintu dapur, halaman belakang
-  - 3. Tingkap bilik — langsir, keluar ke halaman
-  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
-  ruang_bersebelahan:
-  - 'Hadapan barat: Lorong 1 Blok 2'
-  - 'Utara dan selatan: lot jiran'
-  - 'Belakang timur: batas blok, bukan laluan awam'
+  pelan_lantai:
+    varian_rumah: 3
+    jumlah_bilik: 4
+    susun_atur:
+    - id: B4
+      fungsi: bilik
+      kedudukan: kanan hadapan
+      tingkap: timur
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B3
+      fungsi: bilik
+      kedudukan: kiri hadapan
+      tingkap: timur
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: kanan tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - katil
+      - almari kayu
+    - id: B2
+      fungsi: bilik
+      kedudukan: kiri tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: timur
+      pintu: hadapan
+      perabot:
+      - sofa
+      - meja kayu
+      - TV
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: barat
+      pintu: belakang
+      perabot:
+      - dapur
+      - para periuk
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: belakang
+      tingkap: barat
+      pintu: dapur
+      perabot:
+      - pancuran
+      - kolah
+    had_akses: null
+  prop:
+    ada: []
+    boleh_ditambah: []
+  objek_seks:
+    sedia:
+    - nama: katil
+      simpan: B1
+      fungsi: tapak utama
+      had: single, rendah
+    - nama: tikar
+      simpan: ruang tamu
+      fungsi: alas
+      had: nipis
+    - nama: kain batik
+      simpan: almari
+      fungsi: penutup
+      had: pendek
+    cadangan:
+    - bantal tambahan
+    - selimut
+    - tuala bersih
+    risiko_utama: null
   ciri_sensori:
     visual:
     - Dinding papan, cat pudar — peneroka asal
@@ -61,57 +131,26 @@ lokasi:
     - 'Katil queen: Tilam biasa, spring bunyi'
     - 'Suhu: Panas siang, sejuk malam'
     - 'Bilik air: Simen, sejuk; zink panas siang — bersambung, bukan jubin penuh'
-    gasting:
+    rasa:
     - 'Dapur Naimah: Masakan sederhana kampung - asam pedas, gulai, ikan kering - mudah tetapi sedap'
     - 'Kuih: Salina bawa kuih balik sekolah - kuih muih kampung, rasa budak'
     - 'Kopi O: Rutin pagi Naimah - kopi kampung, manis pekat'
     - 'Selepas intim: Rasa peluh, rasa kain basah - rasa terlarang di rumah kakak'
-    - 'Suasana hati dominan: Sederhana, keluarga — rumah kakak, suami, anak tiri'
-    - 'Waktu terbaik: Bila Salim tiada (kerja/judi/kawan) — Naimah sunyi, peluang'
-    - 'Perubahan: Pagi = sarapan, Salim kerja; Tengah hari = Salim tiada (peluang); Petang = Salina balik; Malam
-      = Salim balik (risiko)'
-    - 'Bezakan Halimah: Rumah Naimah lebih kecil (4 bilik vs 5 bilik), lebih rapat jiran — risiko lebih tinggi dari
-      rumah Halimah'
-    - 'Katil queen: Spring bunyi — penanda aktiviti (bila Salim tiada)'
-    - 'TV: Bunyi — penanda kehadiran, penanda risiko (Salim dengar?)'
-    - 'Meja Salina: Buku, kertas — penanda budak, penanda kehadiran Salina'
-    - 'Pintu bilik Salina: Pintu nipis — bunyi buka tutup, penanda risiko (Salina sedar?)'
-    - 'Fungsi jalan cerita: Tempat pembukaan laluan kakak-adik (Prolog IV dirancang); bila Salim tiada, Naimah sunyi,
-      peluang'
-    - 'Fungsi tema: Rumah kakak — kontras: Naimah lebih longgar dari Halimah, tetapi Salim mungkin ada; ruang dahaga
-      tersembunyi di celah keluarga'
-    - 'Fungsi watak: Naimah di rumah = kakak yang dahaga tersembunyi; Salim = suami yang kurang melayan; Salina
-      = anak tiri yang sedar?'
-    - 'Tahap risiko: TINGGI (Salim mungkin balik, Salina di bilik sebelah, jiran rapat)'
-    - 'Faktor risiko:'
-    - 'Salim balik: Suami — BREK, risiko tertinggi bila suami ada'
-    - 'Salina sedar: Anak tiri 14 — boleh dengar, boleh nampak'
-    - 'Jiran rapat: Dinding nipis — bunyi tembus'
-    - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'
-    - 'Cara mengurangkan risiko: Waktu Salim kerja/judi; bilik berkunci; tetapi Salina di bilik sebelah'
-    - 'Privasi: 4/10 — SEMI-PERIBADI (bilik persendirian, tetapi jiran rapat + Salina + Salim mungkin balik)'
-    - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
-    - Naimah kahwin Salim, pindah ke rumah peneroka — berdekatan rumah Halimah (kakak)
-    - Salina anak tiri Salim (14) — bilik tengah, meja belajar
-    - 'Naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi'
-    - 'Salim: Rumah = tempat tidur dan makan — suami biasa, kerja/judi'
-    - 'Salina: Rumah = bilik budak — sekolah, kuih, muzik; sedar? mungkin'
-    - 'Nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina
-      mungkin sedar'
-    - 'Fasa 1 (Prolog I-III): Rumah Naimah aktif - keluarga normal, Salim kerja/judi, Naimah dahaga tersembunyi'
-    - 'Fasa 2 (Prolog IV-V): Pembukaan laluan kakak-adik - Salim tiada, Naimah sunyi, Nazri datang; Salina mungkin
-      sedar'
-    - 'Lakukan: Gunakan ketiadaan Salim sebagai pencetus peluang - kerja/judi/kawan, bukan sentiasa'
-    - 'jangan: Jangan lupa Salina di bilik sebelah - pintu nipis, budak sedar, risiko tertinggi'
-    - 'Inspirasi: Rumah peneroka Felda kecil - 4 bilik, jiran rapat, dinding nipis; dahaga tersembunyi di celah
-      keluarga'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
-  lapuk: false
-  id_lokasi: LOK-009
-  zon: kampung
-  tajuk: Rumah Naimah (Dikemas Kini)
+  akses:
+  - 'Akses penuh: #naimah, #salim, #salina (anak tiri)'
+  - 'Akses terhad: #nazri (adik ipar — "Kak Mah, Nazri datang"), #halimah (ibu — sesekali)'
+  - 'Waktu: Sepanjang masa, tetapi intim hanya bila Salim tiada'
+  pintu_keluar:
+  - 1. Pintu hadapan — pintu kayu, berkunci, halaman
+  - 2. Pintu belakang — pintu dapur, halaman belakang
+  - 3. Tingkap bilik — langsir, keluar ke halaman
+  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
+  ruang_bersebelahan:
+  - 'Hadapan barat: Lorong 1 Blok 2'
+  - 'Utara dan selatan: lot jiran'
+  - 'Belakang timur: batas blok, bukan laluan awam'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, pinjaman)'
   pemetaan_lot:
     blok: 2
     lorong: 1
@@ -152,4 +191,28 @@ lokasi:
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
     nota: Varian 3 mempunyai empat bilik
-  jumlah_bilik: 4
+  garis_pandang:
+    nampak: []
+    tidak_nampak: []
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - rumah jiran berdekatan
+    - bunyi papan
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
+      nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina
+        mungkin sedar
+  lapuk: false
+  nota_penulisan:
+  - 'Katil queen: Spring bunyi — penanda aktiviti (bila Salim tiada)'
+  - 'TV: Bunyi — penanda kehadiran, penanda risiko (Salim dengar?)'
+  - 'Meja Salina: Buku, kertas — penanda budak, penanda kehadiran Salina'
+  - 'Pintu bilik Salina: Pintu nipis — bunyi buka tutup, penanda risiko (Salina sedar?)'
+  - 'Salim balik: Suami — BREK, risiko tertinggi bila suami ada'
+  - 'Salina sedar: Anak tiri 14 — boleh dengar, boleh nampak'
+  - 'Jiran rapat: Dinding nipis — bunyi tembus'
+  - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'

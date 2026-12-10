@@ -10,6 +10,8 @@ lokasi:
   - '#bilik_halimah'
   nama_lokasi: Rumah peneroka Felda Halimah, Felda Jitra
   jenis: Rumah (privat — keluarga)
+  zon: kampung
+  privasi: 6
   penerangan_fizikal:
   - Lot R132; varian 2; 5 bilik. Pelan bilik bernombor dalam peta kanun.
   - Rumah kayu peneroka Felda, tingkat atas tanah (rumah panggung), berhampiran lorong utama — rumah asal 1 bilik,
@@ -18,24 +20,98 @@ lokasi:
   - 'Dapur: dapur gas tabung, peti sejuk, periuk, kuali — dapur Halimah, mudah tetapi bersih'
   - 'Halaman depan: Pagar kayu rendah, pokok bunga, kasut di pintu'
   - 'Halaman belakang: Kain kering, pokok pisang, kebun kecil sayur — R151 Wahida berjiran di belakang'
-  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
-    bilik air — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk, angin masih masuk dari celah zink'
-  - 'Tandas**: Di dalam rumah selepas ubah suai (jamban duduk), bukan lagi cangkung di luar'
-  pemilik:
-  - '- Status: Milik sendiri (rumah peneroka Felda, warisan keluarga)'
-  akses:
-  - 'Akses penuh: #halimah (penghuni)'
-  - 'Akses terhad: #nazri (anak — kembali dari London, Bab 01), #megat (suami — jarang datang)'
-  - 'Akses dilarang: #faridah (isteri muda — Halimah halang), jiran (kecuali waktu kenduri)'
-  - 'Waktu: Sepanjang masa'
-  pintu_keluar:
-  - 1. Pintu hadapan — pintu kayu, berkunci, halaman depan, kasut di luar
-  - 2. Pintu belakang — pintu dapur, keluar ke halaman belakang, jalan ke R151 Wahida
-  - 3. Tingkap bilik Nazri (asal) — kecil, rendah, keluar ke halaman belakang
-  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
-  ruang_bersebelahan:
-  - 'Hadapan barat: Lorong 2 Blok 2'
-  - 'Belakang timur: jurang 30 m ke R151, rambutan, perigi, semak; laluan kaki sahaja'
+  pelan_lantai:
+    varian_rumah: 2
+    jumlah_bilik: 5
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: timur
+      pintu: hadapan
+      perabot:
+      - sofa
+      - meja kayu
+      - TV
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: kanan tengah
+      tingkap: timur
+      pintu: koridor
+      perabot:
+      - katil
+      - almari kayu
+    - id: B2
+      fungsi: bilik
+      kedudukan: kiri tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B3
+      fungsi: bilik
+      kedudukan: kanan belakang
+      tingkap: barat
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B4
+      fungsi: bilik
+      kedudukan: kiri belakang
+      tingkap: barat
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B5
+      fungsi: bilik
+      kedudukan: belakang
+      tingkap: barat
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: barat
+      pintu: belakang
+      perabot:
+      - dapur
+      - para periuk
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: belakang
+      tingkap: barat
+      pintu: dapur
+      perabot:
+      - pancuran
+      - kolah
+    had_akses: null
+  prop:
+    ada: []
+    boleh_ditambah: []
+  objek_seks:
+    sedia:
+    - nama: katil queen
+      simpan: B1
+      fungsi: tapak utama
+      had: spring
+    - nama: tikar mengkuang
+      simpan: ruang tamu
+      fungsi: alas
+      had: kesat
+    - nama: tuala
+      simpan: bilik air
+      fungsi: lap
+      had: kecil
+    cadangan:
+    - bantal tambahan
+    - selimut
+    - tuala bersih
+    risiko_utama: null
   ciri_sensori:
     visual:
     - Dinding papan kayu gelap, kusam — peneroka asal, cat pudar
@@ -63,58 +139,26 @@ lokasi:
     - 'Katil queen bilik Halimah: Tilam biasa, spring bunyi bila bergerak'
     - 'Suhu: Panas siang, sejuk malam (kipas siling di bilik hadapan)'
     - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
-    gasting:
+    rasa:
     - 'Dapur Halimah: Asam pedas, kari, ikan kering - mudah kampung, masakan ibu'
     - 'Kopi O: Rutin pagi Halimah - kopi kampung, manis pekat, sebelum solat subuh'
     - 'Kuih muih: Halimah buat kuih sesekali - kuih talam, kuih koci - rasa kampung'
     - 'Selepas intim: Rasa peluh ibu, rasa kain basah - rasa terlarang, rasa pecah tabu tertinggi'
-    - 'Suasana hati dominan: Tegang, keluarga — rumah peneroka dengan penghuni, Megat sering tiada; hadir apabila
-      pulang'
-    - 'Waktu terbaik: Pagi (Halimah solat, sunyi); Tengah hari (letih, tidur); Malam (semua tidur, tegang, dinding
-      nipis)'
-    - 'Perubahan: Pagi = solat, sarapan, kerja; Tengah hari = letih, tidur; Petang = masak, jaga rumah; Malam =
-      tidur, tegang'
-    - 'Bezakan Nek Odah: Rumah keluarga, bukan rumah bidan — Halimah sering sendiri; Megat bermalam apabila pulang;
-      risiko dari jiran rapat'
-    - 'Gambar keluarga lama: Tiada gambar Megat+Faridah — penanda pecah keluarga'
-    - 'Katil bilik Nazri (asal): Tilam bujang — bilik Nazri semasa kecil, kini kosong — penanda kehilangan'
-    - 'Kasut Megat di pintu: Bau peluh, penanda kehadiran — bila kasut tiada, Megat sering tiada; hadir apabila
-      pulang'
-    - 'Fungsi jalan cerita: Tempat Halimah hantar Nazri "ajar" Faridah (potensi Bab 01+); rumah keluarga — BREK
-      tertinggi (ibu kandung)'
-    - 'Fungsi tema: Kontras — rumah "lama" Halimah (kayu, lapar, terpencil) vs rumah "baharu" Megat+Faridah (teres,
-      kemas, berbunga); dua kehidupan, satu Megat'
-    - 'Fungsi watak: Halimah di rumah = ibu yang lapar dan rindu, sering sendiri; Megat bermalam apabila pulang
-      (kehadiran Megat bergantung pada malam, Nazri pergi)'
-    - 'Tahap risiko: SANGAT TINGGI (Halimah di rumah, jiran rapat, dinding nipis)'
-    - 'Faktor risiko:'
-    - 'Halimah di rumah: Ibu kandung — BREK tertinggi, sentuhan = pecah tabu'
-    - 'Jiran rapat: Dinding papan nipis — bunyi tembus, garis pandang bergantung pada kedudukan'
-    - 'Mengandung: Halimah subur — risiko kehamilan'
-    - 'Cara mengurangkan risiko: Waktu malam (semua tidur); bilik berkunci; tetapi dinding nipis'
-    - 'Privasi: 3/10 — SEMI-PERIBADI (rumah keluarga, jiran rapat, dinding nipis)'
-    - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 5 bilik
-    - Halimah tinggal sejak kahwin Megat (~1970-an); Megat pindah ke rumah teres Faridah (~2011)
-    - Nazri dibesarkan Nek Odah dari umur 11, tetapi bilik asalnya di rumah Halimah — kini kosong/tetamu
-    - Naimah kahwin Salim, ada rumah peneroka Felda sendiri berdekatan (bukan tinggal bersama Halimah)
-    - Wahida di R151 seberang jurang belakang; status pasangannya dalam peta belum diputuskan
-    - 'Halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
-      sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang'
-    - 'Nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi'
-    - 'Fasa 1 (Prolog I-III): Rumah Halimah aktif - keluarga pecah, Megat sering tiada; hadir apabila pulang, Nazri
-      dibesarkan Nek Odah; bilik Nazri kosong'
-    - 'Fasa 2 (Prolog IV-V): Halimah hantar Nazri "ajar" Faridah - rumah ibu, BREK tertinggi; Nazri mula sedar ibu
-      lapar'
-    - 'Lakukan: Gunakan kontras rumah "lama" Halimah (kayu, lapar) vs rumah "baharu" Megat+Faridah (teres, kemas)'
-    - 'jangan: Jangan lupa jiran rapat - dinding papan nipis, bunyi tembus, garis pandang bergantung pada kedudukan'
-    - 'Inspirasi: Rumah peneroka Felda - kayu, panggung, ubah suai; ibu yang ditinggalkan, lapar dan rindu'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
-  lapuk: false
-  id_lokasi: LOK-006
-  zon: kampung
-  tajuk: Rumah Halimah (Dikemas Kini)
+  akses:
+  - 'Akses penuh: #halimah (penghuni)'
+  - 'Akses terhad: #nazri (anak — kembali dari London, Bab 01), #megat (suami — jarang datang)'
+  - 'Akses dilarang: #faridah (isteri muda — Halimah halang), jiran (kecuali waktu kenduri)'
+  - 'Waktu: Sepanjang masa'
+  pintu_keluar:
+  - 1. Pintu hadapan — pintu kayu, berkunci, halaman depan, kasut di luar
+  - 2. Pintu belakang — pintu dapur, keluar ke halaman belakang, jalan ke R151 Wahida
+  - 3. Tingkap bilik Nazri (asal) — kecil, rendah, keluar ke halaman belakang
+  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
+  ruang_bersebelahan:
+  - 'Hadapan barat: Lorong 2 Blok 2'
+  - 'Belakang timur: jurang 30 m ke R151, rambutan, perigi, semak; laluan kaki sahaja'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, warisan keluarga)'
   pemetaan_lot:
     blok: 2
     lorong: 2
@@ -160,5 +204,28 @@ lokasi:
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: Nazri jika menetap; belum diputuskan
     nota: Cadangan hanya untuk Bahagian 2
-  jumlah_bilik: 5
-  kehadiran_megat: Suami Halimah; tidur di B1 apabila pulang bermalam, tidak semestinya hadir setiap malam.
+  garis_pandang:
+    nampak: []
+    tidak_nampak: []
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - rumah jiran berdekatan
+    - bunyi papan
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
+        sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
+      nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
+  lapuk: false
+  nota_penulisan:
+  - 'Gambar keluarga lama: Tiada gambar Megat+Faridah — penanda pecah keluarga'
+  - 'Katil bilik Nazri (asal): Tilam bujang — bilik Nazri semasa kecil, kini kosong — penanda kehilangan'
+  - 'Kasut Megat di pintu: Bau peluh, penanda kehadiran — bila kasut tiada, Megat sering tiada; hadir apabila pulang'
+  - 'Halimah di rumah: Ibu kandung — BREK tertinggi, sentuhan = pecah tabu'
+  - 'Jiran rapat: Dinding papan nipis — bunyi tembus, garis pandang bergantung pada kedudukan'
+  - 'Mengandung: Halimah subur — risiko kehamilan'
+  - 'Cara mengurangkan risiko: Waktu malam (semua tidur); bilik berkunci; tetapi dinding nipis'
+  - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 5 bilik

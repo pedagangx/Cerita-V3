@@ -11,6 +11,7 @@ lokasi:
   - '#natalie_bilik'
   nama_lokasi: Bilik Natalie di asrama/pangsapuri pelajar, London
   jenis: Asrama (separa-privat)
+  zon: london
   penerangan_fizikal:
   - Bilik kecil asrama pelajar — ~10 m2, katil bujang, meja, rak buku
   - Katil bujang — tilam nipis, spring bunyi, cadar murah
@@ -18,23 +19,36 @@ lokasi:
   - Rak buku — buku teks, novel murah, majalah
   - Poster di dinding — julat, gambar kawan, gambar bandar
   - Lampu malam — lampu meja kecil, cahaya kuning lembut
-  - 'Bilik air: Berkongsi atau ensuite (bergantung asrama) — biasa, bukan mewah'
-  - Dinding nipis — plaster cat putih, bunyi tembus dari bilik sebelah
-  pemilik:
-  - '- Status: Sewa (Natalie sebagai pelajar)'
-  akses:
-  - 'Akses penuh: #natalie (bilik persendirian)'
-  - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan"), kawan Natalie (sesekali)'
-  - 'Akses dilarang: Penyewa lain, warden asrama (jangan libatkan)'
-  - 'Waktu: Sepanjang masa (penerimaan mungkin 24/7 atau terhad)'
-  pintu_keluar:
-  - 1. Pintu bilik — berkunci, kad kunci atau kunci biasa
-  - 2. Pintu ke koridor — bunyi buka tutup, langkah di luar
-  - 3. Tingkap — pemandangan bandar atau dalaman, langsir murah
-  ruang_bersebelahan:
-  - 'Bilik sebelah: Pelajar lain — dinding nipis, bunyi tembus (suara, TV, katil spring)'
-  - 'Koridor: Langkah, pintu, lif — bunyi asrama malar'
-  - 'Dapur kongsi (jika ada): Pinggan, kuali, perbualan pangsapuri-kawan'
+  prop:
+    ada:
+    - nama: komputer riba
+      simpan: meja
+      guna: kerja
+    - nama: buku dan nota
+      simpan: meja
+      guna: penanda pelajar
+    - nama: cadar murah
+      simpan: katil
+      guna: rutin
+    boleh_ditambah:
+    - bantal
+    - tuala
+    - selimut
+  objek_seks:
+    sedia:
+    - nama: katil bujang
+      simpan: B1
+      fungsi: tapak sempit
+      had: tilam nipis, spring bunyi
+    - nama: lantai
+      simpan: B1
+      fungsi: alas
+      had: keras
+    cadangan:
+    - bantal
+    - tuala
+    - selimut
+    risiko_utama: Bilik ~10 m2; jiran dinding; bilik air kongsi
   ciri_sensori:
     visual:
     - Bilik kecil, sesak — katil bujang, meja, rak buku, tiada ruang lapang
@@ -64,73 +78,70 @@ lokasi:
     - 'Dinding: Plaster nipis — bunyi tembus, tiada privasi akustik'
     - 'Suhu: Pemanasan pusat, bilik kecil — cepat panas, cepat sejuk'
     - 'Poster: Kertas, pita — tekstur murah, penanda perempuan muda'
-    gasting:
+    rasa:
     - 'Kopi sejuk: Bekas kopi dari kedai — murah, pahit, sejuk — penanda mahasiswa terdesak'
-    - 'Rokok: Natalie merokok — rasa tembakau di bibir, di jari — penanda kebiasaan'
-    - 'Makanan segera: Mi segera, biskut — makanan mahasiswa — rasa biasa, murah'
-    - 'Suasana hati dominan: Mahasiswa terdesak — bilik kecil, berselerak, murah; tetapi intim di lampu
-      malam'
-    - 'Waktu terbaik: Malam (koridor senyap, pangsapuri-kawan tidur, lampu malam)'
-    - 'Perubahan: Pagi = tergesa-gesa (kelas, kopi); Petang = sunyi (Natalie mungkin tiada); Malam = intim
-      (lampu malam, bilik kecil, privasi terhad)'
-    - 'Bezakan Maggie: Asrama murah, bukan pangsapuri mewah — dinding nipis, tilam nipis, tiada petugas
-      khidmat tetamu'
-    - 'Spring katil: Bunyi bila bergerak — penanda aktiviti, penanda risiko (bilik sebelah dengar)'
-    - 'Poster di dinding: Penanda perempuan muda — julat, gambar — saksi bisu keintiman'
-    - 'Cangkir kopi: Bekas kopi sejuk di meja — penanda kehadiran, penanda rutin mahasiswa'
-    - 'Rokok: Bekas rokok di meja / rak — penanda kebiasaan Natalie, penanda risiko (bau)'
-    - 'Lampu malam: Penanda suasana hati — kuning lembut = intim, mati = tidur, terang = siang'
-    - 'Fungsi jalan cerita: Tempat Natalie hilang dara kepada Nazri (Selingan 13-14) — bilik kecil, dinding
-      nipis, keghairahan terlarang mahasiswa'
-    - 'Fungsi tema: Asrama pelajar vs pangsapuri mewah Maggie — dua dunia London; Natalie = mahasiswa
-      terdesak, bukan elit'
-    - 'Fungsi watak: Natalie di bilik = perempuan muda yang hilang dara — pendiam, pemerhati, sabar; bilik
-      kecil = keintinan terpaksa, bukan mewah'
-    - 'Tahap risiko: SEDERHANA (asrama, jiran bilik sebelah, dinding nipis)'
-    - 'Faktor risiko:'
-    - 'Dinding nipis: Bunyi tembus — bilik sebelah boleh dengar'
-    - 'Rakan kongsi: Pelajar lain berdekatan — koridor, dapur kongsi'
-    - 'Spring katil: Bunyi bila bergerak — penanda aktiviti'
-    - 'Bau: Minyak wangi murah + rokok + peluh — bau melekat, bukti fizikal'
-    - 'Penerimaan/kad_kunci: Akses dicatat — siapa masuk bila'
-    - 'Cara mengurangkan risiko: Bilik berkunci, waktu malam, spring senyap (sukar), ventilasi (bau rokok)'
-    - 'Privasi: 4/10 — SEMI-PERIBADI (bilik persendirian, tetapi asrama = dinding nipis + pangsapuri-kawan)'
-    - Asrama pelajar di London — bilik kecil, sewa murah, pelajar antarabangsa dan tempatan
-    - Natalie sebagai pelajar — tahun tiga, mahasiswa terdesak, merokok, kopi sejuk
-    - Bilik ini menjadi tempat kehilangan dara Natalie kepada Nazri — peristiwa yang mengubah hubungan
-    - 'Natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat
-      dendam bermula'
-    - 'Nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil
-      dara Natalie, tempat dia mula berkuasa'
-    - 'Keadaan: Bilik biasa — kopi, buku, poster, rokok — mahasiswa terdesak'
-    - 'Atmosfera: Rutin mahasiswa — sibuk, terdesak, sunyi'
-    - 'Kepentingan: Penubuhan normal — Natalie sebagai mahasiswa biasa'
-    - 'Perubahan: Bilik berubah dari ruang belajar ke ruang keintinan'
-    - 'Sebab: Nazri datang, Natalie hilang dara — bilik kecil, lampu malam, spring bunyi'
-    - 'Kesan: Bilik menjadi penanda kehilangan dara, penanda perubahan hubungan'
-    - 'Keadaan: Bilik kembali ke rutin — tetapi kenangan melekat'
-    - 'Transformasi: Bilik kini penanda dendam — Natalie guna kenangan ini sebagai senjata ekonomi'
-    - Gunakan lampu malam sebagai sauh atmosfera — kuning lembut, intim, temaram
-    - Tekankan bilik kecil — sesak, terpaksa, intim bukan mewah
-    - Gunakan spring katil bunyi sebagai penanda risiko dan aktiviti
-    - Kontraskan dengan pangsapuri Maggie — murah vs mewah, terdesak vs terkawal
-    - Jangan jadikan terlalu romantis — ini bilik asrama murah, bukan hotel
-    - Jangan lupa dinding nipis — bunyi tembus, pangsapuri-kawan berdekatan
-    - Jangan abaikan rokok dan kopi sejuk — penanda watak Natalie
-    - Asrama pelajar London — bilik kecil, poster, spring bunyi, dinding nipis
-    - Filem mahasiswa UK — bilik kecil, terdesak, kopi, rokok, lampu malam
-    - Sensasi kehilangan dara — bilik kecil, spring bunyi, lampu malam, sakit+lega
-    - 'Poster di dinding: Penanda perempuan muda — julat, gambar, majalah — saksi bisu keintiman'
-    - 'Lampu malam: Cahaya kuning lembut — penanda suasana hati, penanda intim, bukan lampu utama'
-    - 'Bau rokok + kopi sejuk: Tanda Natalie — mahasiswa terdesak, bukan elit'
-    - 'Katil bujang: Tilam nipis, spring bunyi — sokongan, penanda aktiviti'
-    - 'Meja belajar: Permukaan keras — sokongan, kreativiti posisi'
-    - 'Rak buku: Sokongan, pegangan — kreativiti posisi'
-    - 'Lampu malam: Atmosfera — kuning lembut, intim, temaram'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
+  akses:
+  - 'Akses penuh: #natalie (bilik persendirian)'
+  - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan"), kawan Natalie (sesekali)'
+  - 'Akses dilarang: Penyewa lain, warden asrama (jangan libatkan)'
+  - 'Waktu: Sepanjang masa (penerimaan mungkin 24/7 atau terhad)'
+  pintu_keluar:
+  - 1. Pintu bilik — berkunci, kad kunci atau kunci biasa
+  - 2. Pintu ke koridor — bunyi buka tutup, langkah di luar
+  - 3. Tingkap — pemandangan bandar atau dalaman, langsir murah
+  ruang_bersebelahan:
+  - 'Bilik sebelah: Pelajar lain — dinding nipis, bunyi tembus (suara, TV, katil spring)'
+  - 'Koridor: Langkah, pintu, lif — bunyi asrama malar'
+  - 'Dapur kongsi (jika ada): Pinggan, kuali, perbualan pangsapuri-kawan'
+  pemilik:
+  - '- Status: Sewa (Natalie sebagai pelajar)'
   lapuk: false
-  id_lokasi: LOK-016
-  zon: london
-  tajuk: Bilik Natalie — Asrama Pelajar UK
+  privasi: 4
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: B1
+      fungsi: bilik
+      kedudukan: unit
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - katil bujang
+      - meja belajar
+      - rak buku
+    - id: BA1
+      fungsi: bilik air kongsi
+      kedudukan: luar
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - pancuran
+    had_akses: null
+  risiko_intim:
+    tahap: TINGGI
+    faktor:
+    - Bilik ~10 m2
+    - jiran dinding
+    - bilik air kongsi
+  garis_pandang:
+    nampak:
+    - pintu dan koridor
+    tidak_nampak:
+    - bilik lain
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat dendam
+        bermula
+      nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil dara Natalie,
+        tempat dia mula berkuasa
+  nota_penulisan:
+  - 'Rokok: Natalie merokok — rasa tembakau di bibir, di jari — penanda kebiasaan'
+  - 'Makanan segera: Mi segera, biskut — makanan mahasiswa — rasa biasa, murah'
+  - 'Spring katil: Bunyi bila bergerak — penanda aktiviti, penanda risiko (bilik sebelah dengar)'
+  - 'Poster di dinding: Penanda perempuan muda — julat, gambar — saksi bisu keintiman'
+  - 'Cangkir kopi: Bekas kopi sejuk di meja — penanda kehadiran, penanda rutin mahasiswa'
+  - 'Rokok: Bekas rokok di meja / rak — penanda kebiasaan Natalie, penanda risiko (bau)'
+  - 'Lampu malam: Penanda suasana hati — kuning lembut = intim, mati = tidur, terang = siang'
+  - 'Dinding nipis: Bunyi tembus — bilik sebelah boleh dengar'

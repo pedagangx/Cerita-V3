@@ -1,18 +1,128 @@
 id_dokumen: LOK-025
 id_lokasi: LOK-025
-status: DRAF
+status: DILULUSKAN
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
-nota_asal: 'Entri ringkas dicipta semasa prosa Bab 09 (arah plot DIKUNCI 096).'
+nota_asal: Dinaik taraf daripada DRAF semasa penyelarasan 10 Dis 2026 — rumah sudah muncul dalam prosa Bab 09 D4.
 lokasi:
-  nama: Rumah Farah
-  zon: KAMPUNG
-  jenis: rumah kampung keluarga Farah
-  butiran:
-  - ruang tamu: TV + VCP, sofa kulit keras, kerusi panjang, kain batik lipat
-  - tirai boleh tarik; rak bawah TV dengan tumpukan surat khabar lama
-  - keluarga keluar kendiri rumah saudara Sabtu (jendela kosong)
-  fungsi_gas:
-  - kekosongan: rumah kosong sebelum keluarga balik = sempadan masa Farah kawal sendiri
-  - benih: tape lucah di bawah surat khabar — siapa penonton sebelum Farah? (tergantung)
+  pencetus: '#rumahfarah'
+  nama_lain: ['#rumah_farah']
+  nama_lokasi: Rumah keluarga Farah, Felda Jitra
+  jenis: Rumah kampung keluarga (privat)
+  zon: kampung
+  privasi: 7
+  era: 1996
+  penerangan_fizikal:
+  - Rumah kayu kampung satu tingkat, ruang tamu menghadap TV dan pemain video
+  - Sofa kulit keras, kerusi panjang, kain batik lipat di sisi
+  - Tirai boleh tarik pada tingkap ruang tamu
+  - Rak bawah TV menyimpan tumpukan surat khabar lama
+  - Gerai ikan keluarga sebelah; dapur di belakang
+  pelan_lantai:
+    jumlah_bilik: 3
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: depan
+      pintu: hadapan
+      perabot: [TV, pemain video, sofa kulit keras, kerusi panjang]
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: kanan tengah
+      tingkap: tiada
+      pintu: koridor
+      perabot: [katil, almari]
+    - id: B2
+      fungsi: bilik
+      kedudukan: kiri tengah
+      tingkap: tiada
+      pintu: koridor
+      perabot: [katil, tilam]
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot: [dapur, meja]
+    had_akses: Tirai ruang tamu mengawal pandangan dari luar; rumah kosong hanya bila keluarga keluar
+  prop:
+    ada:
+    - nama: pemain video dan tape
+      simpan: bawah TV
+      guna: tontonan bersama, pencetus suasana
+      had: era 1996, tiada cakera
+    - nama: tirai tingkap
+      simpan: tingkap ruang tamu
+      guna: kawalan pandangan
+      had: boleh ditarik, nipis
+    - nama: kain batik lipat
+      simpan: sofa
+      guna: alas, selimut
+      had: pendek
+    - nama: surat khabar lama
+      simpan: rak bawah TV
+      guna: lapik, pembalut, penyembunyi
+      had: mudah koyak
+    boleh_ditambah: [bantal, tikar, lilin, air minuman]
+  objek_seks:
+    sedia:
+    - nama: sofa kulit keras
+      simpan: ruang tamu
+      fungsi: duduk rapat, sokongan
+      had: keras, berkeriut
+    - nama: kerusi panjang
+      simpan: ruang tamu
+      fungsi: baring, sandaran
+      had: sempit untuk dua
+    - nama: kain batik
+      simpan: sofa
+      fungsi: alas dan penutup
+      had: nipis
+    - nama: tirai
+      simpan: tingkap
+      fungsi: privasi
+      had: tidak penuh
+    cadangan: [bantal tambahan, selimut, tuala]
+    risiko_utama: Rumah keluarga — ahli keluarga boleh pulang; gerai ikan sebelah berbunyi; tirai nipis
+  ciri_sensori:
+    visual: [TV berbunyi, tirai gelap, lampu ruang tamu malap]
+    auditori: [TV, gerai ikan sebelah, motorsikal lalu]
+    olfaktori: [bau ikan masin dari gerai, sabun, kain lama]
+    sentuhan: [sofa keras, kain batik nipis, lantai papan]
+    rasa: [air manis, kuih]
+  akses:
+    penuh: [Farah]
+    terhad: [Nazri atas jemputan]
+    dilarang: [orang luar bila keluarga tiada]
+    waktu: Petang hingga malam; kosong bila keluarga keluar
+  pintu_keluar:
+  - 1. Pintu depan
+  - 2. Pintu dapur ke belakang
+  ruang_bersebelahan:
+  - 'Sebelah: gerai ikan keluarga'
+  - 'Hadapan: jalan kampung'
+  pemilik: Keluarga Farah; bapa Farah pemilik
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Ibu bapa Farah
+  - ruang: B2
+    fasa_1_1996: Farah dan adik-adik
+  garis_pandang:
+    nampak: [jalan depan, gerai sebelah]
+    tidak_nampak: [isi bilik dari ruang tamu]
+  risiko_intim:
+    tahap: TINGGI
+    faktor: [rumah keluarga, ahli keluarga boleh pulang, jiran gerai, tirai nipis]
+  fungsi_naratif:
+    jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
+    tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
+    per_watak:
+      farah: Pemilik masa, perempuan yang malu tetapi menjemput
+      nazri: Tetamu lelaki di rumah keluarga
+  nota_penulisan:
+  - 'Lakukan: guna TV dan tape sebagai pencetus, bukan hiasan'
+  - 'Jangan: lupa jendela masa — keluarga balik bila-bila'
+  - 'Benih tergantung: siapa penonton tape sebelum Farah'
   penampilan_pertama: Bab 09 D4
+  lapuk: false

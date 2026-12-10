@@ -4,9 +4,6 @@ status: DILULUSKAN
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
 lokasi:
-  id_lokasi: LOK-026
-  zon: pulau_pinang
-  tajuk: Hotel Murah Georgetown — bilik pelajar trip motivasi USM
   pencetus: '#hotelgeorgetown'
   nama_lain:
   - '#hotellmurahpp'
@@ -14,28 +11,46 @@ lokasi:
   - '#hotelpelajarpp'
   nama_lokasi: Hotel murah 2 bintang, Georgetown, Pulau Pinang
   jenis: Hotel (separa privat — bilik privat, koridor/lobi awam)
+  zon: pulau_pinang
   penerangan_fizikal:
-  - 'Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel generik)'
-  - 'Lobi: kaunter kayu, kipas siling besar, kunci gantung di papan belakang kaunter, lif kecil era 70-an (lambat, bunyi logam bila bergerak)'
-  - 'Bilik berkembar (2 katil bujang sebilik — pelajar berkongsi): dua katil bujang berjarak, cadar putih hotel — kaku, licin, bau sabun cucian komersial (bukan sabun kampung)'
-  - 'Selimut nipis kelabu di hujung setiap katil (hotel murah — selimut satu lapis)'
-  - 'Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)'
-  - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan oren, neon kedai, orang lalu lalang'
-  - 'Unit AC tingkap (dengung malar) + kipas siling bilik'
-  - 'Bilik air kecil: pancuran berdiri langsir plastik, sinki cermin, tuala nipis'
-  pemilik:
-  - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
-  akses:
-  - Tetamu berdaftar sahaja (kunci bilik)
-  - Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)
-  - Farah + rakan perempuan sebilik (D2-D3, trip motivasi)
-  - Guru pengiring (pegang senarai nama — tiada bimbit, koordinasi kertas)
-  pintu_keluar:
-  - '1. Pintu bilik — berkunci dari dalam + rantai keselamatan era (koridor di luar)'
-  - '2. Tingkap — tinggi pinggang, terus ke jalan Georgetown (bukan laluan keluar — laluan pandangan)'
-  ruang_bersebelahan:
-  - Koridor hotel — dinding nipis: langkah + suara pelajar lalu JELAS kedengaran dalam bilik
-  - Jalan Georgetown di bawah tingkap — bunyi bandar malam (laju, tak kenal siapa mereka)
+  - Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel
+    generik)
+  - 'Lobi: kaunter kayu, kipas siling besar, kunci gantung di papan belakang kaunter, lif kecil era 70-an (lambat,
+    bunyi logam bila bergerak)'
+  - 'Bilik berkembar (2 katil bujang sebilik — pelajar berkongsi): dua katil bujang berjarak, cadar putih hotel
+    — kaku, licin, bau sabun cucian komersial (bukan sabun kampung)'
+  - Selimut nipis kelabu di hujung setiap katil (hotel murah — selimut satu lapis)
+  - Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)
+  - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan
+    oren, neon kedai, orang lalu lalang'
+  prop:
+    ada:
+    - nama: TV
+      simpan: B1
+      guna: bunyi latar
+    - nama: cerek
+      simpan: meja
+      guna: jamu
+    - nama: tuala hotel
+      simpan: BA1
+      guna: rutin
+    boleh_ditambah:
+    - tuala tambahan
+    - selimut
+  objek_seks:
+    sedia:
+    - nama: katil queen
+      simpan: B1
+      fungsi: tapak
+      had: spring hotel
+    - nama: lantai
+      simpan: B1
+      fungsi: alas
+      had: jubin sejuk
+    cadangan:
+    - tuala tambahan
+    - selimut
+    risiko_utama: Hotel 2 bintang — dinding nipis; koridor lalu; resepsi bawah; bilik berkunci kad
   ciri_sensori:
     visual:
     - Lampu neon + lampu jalan oren melintasi tingkap (atas dinding, atas kulit)
@@ -55,8 +70,57 @@ lokasi:
     - Kerusi kayu keras (P5)
     suhu:
     - Sejuk AC berlawan panas badan (dua-dua peluh walau bilik sejuk)
-  risiko: 'Trip sekolah — pelajar sekumpulan + guru pengiring sama hotel; peraturan pergerakan kumpulan; rakan sebilik boleh balik bila-bila (dinner 19:00-22:00)'
-  risiko_intim: 'DINDING NIPIS koridor — suara lalu jelas (beat koridor: beku seketika); TINGKAP tanpa cermin gelap — siluet boleh dilihat dari jalan (beat P4: teransang — sensasi macam seks di tempat awam); bilik bersebelahan rakan sekelas; pura-pura demam + alasan kenyang/kerja sekolah'
-  fungsi_naratif: 'Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka'
-  nota: 'Dibina atas arahan pengarang 5 Dis 2026 (KEPUTUSAN-104). Elemen wajib digunakan dalam adegan seks D3 (ringkas dalam prosa, bukan senarai katalog): cadar, selimut, meja+kerusi, pemandangan luar tingkap, cahaya (neon/lampu jalan), bunyi (AC/bandar/koridor). Era 1996: tiada bimbit, kunci logam, TV satu saluran jika ada.'
+  akses:
+  - Tetamu berdaftar sahaja (kunci bilik)
+  - Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)
+  - Farah + rakan perempuan sebilik (D2-D3, trip motivasi)
+  - Guru pengiring (pegang senarai nama — tiada bimbit, koordinasi kertas)
+  pintu_keluar:
+  - 1. Pintu bilik — berkunci dari dalam + rantai keselamatan era (koridor di luar)
+  - 2. Tingkap — tinggi pinggang, terus ke jalan Georgetown (bukan laluan keluar — laluan pandangan)
+  ruang_bersebelahan:
+  - Koridor hotel — dinding nipis: langkah + suara pelajar lalu JELAS kedengaran dalam bilik
+  - Jalan Georgetown di bawah tingkap — bunyi bandar malam (laju, tak kenal siapa mereka)
+  pemilik:
+  - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
+  fungsi_naratif:
+    jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid (4
+      gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan ruang
+      privat; jarak pertama mereka dari semua orang yang kenal mereka
+    tema: null
+    per_watak: {}
   lapuk: false
+  privasi: 5
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: B1
+      fungsi: bilik hotel
+      kedudukan: unit
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - katil queen
+      - meja kecil
+      - TV
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: unit
+      tingkap: null
+      pintu: dalam bilik
+      perabot:
+      - pancuran
+      - mangkuk tandas
+    had_akses: null
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Hotel 2 bintang — dinding nipis
+    - koridor lalu
+    - resepsi bawah
+    - bilik berkunci kad
+  garis_pandang:
+    nampak:
+    - koridor dari pintu
+    tidak_nampak:
+    - bilik jiran

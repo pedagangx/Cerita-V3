@@ -11,6 +11,7 @@ lokasi:
   - '#doverstreet_claris'
   nama_lokasi: Great Dover Street Apartments (GDSA), 165 Great Dover Street, London SE1 4XA
   jenis: Asrama/pangsapuri pelajar (separa-privat)
+  zon: london
   penerangan_fizikal:
   - Asrama pelajar King's College London - bangunan yang sama dengan pangsapuri Roslina
   - 769 bilik ensuite, 7 tingkat, panel suria bumbung
@@ -18,10 +19,60 @@ lokasi:
   - 'Dapur: gelombang mikro, ketuhar, peti sejuk/peti_sejuk - setiap pangsapuri ada dapur kongsi'
   - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
   - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
-  - 24/7 penerimaan, CCTV, akses kad kunci
-  - Dobi, Wi-Fi, basikal storan
-  pemilik:
-  - '- Status: Sewa (Claris sebagai pelajar Tahun 2)'
+  prop:
+    ada:
+    - nama: meja
+      simpan: B1
+      guna: ruang kerja
+    - nama: rak
+      simpan: B1
+      guna: simpanan
+    boleh_ditambah:
+    - bantal
+    - tuala
+  objek_seks:
+    sedia:
+    - nama: katil bujang
+      simpan: B1
+      fungsi: tapak sempit
+      had: single
+    - nama: lantai
+      simpan: B1
+      fungsi: alas
+      had: keras
+    cadangan:
+    - bantal
+    - tuala
+    risiko_utama: Bangunan sama LOK-013; jiran; koridor awam
+  ciri_sensori:
+    visual:
+    - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak
+    - 'Tingkap: Pemandangan Great Dover Street - sama dengan Roslina tetapi tingkat berbeza'
+    - 'Dapur kongsi: Bersih, tetapi tanda pelajar - magnet peti sejuk, nota, jadual masak'
+    - 'Koridor: Lampu neon, pintu bilik berturut - asrama pelajar'
+    - 'Bezakan Roslina: Claris lebih kemas, lebih gaya - parfum mahal, cermin besar, baju elit'
+    - 'Almari: Baju mahal, kasut jenama, beg tangan - penanda status elit kampus'
+    auditori:
+    - 'Bunyi asrama: Langkah koridor, pintu, lif - pelajar'
+    - 'Bunyi bandar: Bas, siren, kereta - malar'
+    - 'Bunyi dapur: Pinggan, kuali, rakan kongsi pangsapuri'
+    - 'Bunyi Claris: Muzik pop Mandopop/K-pop, telefon panggilan (Bahasa_bercampur/Mandarin), ketawa dengan kawan
+      elit'
+    - 'Bunyi Marcus: Kadang-kala - suara lelaki, perbualan, sesekali pertengkaran'
+    olfaktori:
+    - 'Bau tetap: Parfum mahal (Claris - bunga, mahal), badan terurus, syampu jenama'
+    - 'Bau kontekstual: Bau masak dapur kongsi (pelajar antarabangsa)'
+    - 'Bau Daerah Pasaran: Kopi, bawang, ikan asap, roti - dari tingkap siang'
+    - 'Bau Marcus: Cukur selepas, rokok kadang-kala - bau lelaki elit'
+    - 'Bau keintiman: Parfum mahal + peluh - bau yang berbeza dari Roslina (lebih jenama, lebih sedar diri)'
+    sentuhan:
+    - Sama dengan pangsapuri Roslina - bangunan yang sama
+    - Lantai linoleum, katil bujang spring bunyi, meja komposit, dinding nipis
+    - 'Bezakan: Claris ada cermin besar (aldiari), bantal hiasan, lampu meja - personaliti elit'
+    - 'Suhu: Pemanasan pusat, bilik kecil'
+    rasa:
+    - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
+    - 'Selepas intim: Rasa parfum mahal di bibir - bau melekat, rasa jenama'
   akses:
   - 'Akses penuh: #claris (bilik persendirian)'
   - 'Akses terhad: #marcus (kekasih - akses sebagai pelawat), #nazri (pelajar King''s - akses sebagai "kenalan")'
@@ -36,88 +87,57 @@ lokasi:
   - Daerah Pasaran (~5 minit), Pecahan (~10 minit), London Bridge Stesen (~10 minit)
   - Guy's Campus (~10 minit berjalan)
   - 'Perbezaan daripada Roslina: Tingkat berbeza, rata, rakan kongsi berbeza'
-  ciri_sensori:
-    visual:
-    - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak
-    - 'Tingkap: Pemandangan Great Dover Street - sama dengan Roslina tetapi tingkat berbeza'
-    - 'Dapur kongsi: Bersih, tetapi tanda pelajar - magnet peti sejuk, nota, jadual masak'
-    - 'Koridor: Lampu neon, pintu bilik berturut - asrama pelajar'
-    - 'Bezakan Roslina: Claris lebih kemas, lebih gaya - parfum mahal, cermin besar, baju elit'
-    - 'Almari: Baju mahal, kasut jenama, beg tangan - penanda status elit kampus'
-    auditori:
-    - 'Bunyi asrama: Langkah koridor, pintu, lif - pelajar'
-    - 'Bunyi bandar: Bas, siren, kereta - malar'
-    - 'Bunyi dapur: Pinggan, kuali, rakan kongsi pangsapuri'
-    - 'Bunyi Claris: Muzik pop Mandopop/K-pop, telefon panggilan (Bahasa_bercampur/Mandarin), ketawa dengan
-      kawan elit'
-    - 'Bunyi Marcus: Kadang-kala - suara lelaki, perbualan, sesekali pertengkaran'
-    olfaktori:
-    - 'Bau tetap: Parfum mahal (Claris - bunga, mahal), badan terurus, syampu jenama'
-    - 'Bau kontekstual: Bau masak dapur kongsi (pelajar antarabangsa)'
-    - 'Bau Daerah Pasaran: Kopi, bawang, ikan asap, roti - dari tingkap siang'
-    - 'Bau Marcus: Cukur selepas, rokok kadang-kala - bau lelaki elit'
-    - 'Bau keintiman: Parfum mahal + peluh - bau yang berbeza dari Roslina (lebih jenama, lebih sedar
-      diri)'
-    sentuhan:
-    - Sama dengan pangsapuri Roslina - bangunan yang sama
-    - Lantai linoleum, katil bujang spring bunyi, meja komposit, dinding nipis
-    - 'Bezakan: Claris ada cermin besar (aldiari), bantal hiasan, lampu meja - personaliti elit'
-    - 'Suhu: Pemanasan pusat, bilik kecil'
-    gasting:
-    - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
-    - 'Daerah Pasaran (dari tingkap): Kopi "tarikh", kuih, roti segar - bau dan rasa bandar'
-    - 'Minuman Claris: Latte, teh gelembung - minuman elit kampus'
-    - 'Selepas intim: Rasa parfum mahal di bibir - bau melekat, rasa jenama'
-    - 'Suasana hati dominan: Asrama pelajar elit - bersih, kemas, tetapi bukan mewah; Claris jaga status'
-    - 'Waktu terbaik: Malam (Marcus balik, atau Marcus tiada - peluang)'
-    - 'Perubahan: Pagi = kelas (Claris kemas, profesional); Petang = sosial (kawan elit, umum bilik);
-      Malam = privasi bilik (Marcus tiada = peluang; Marcus ada = tegang)'
-    - 'Bezakan Roslina: Claris lebih sedar diri, lebih status-sedar - benda-benda jenama, cermin besar,
-      kemas'
-    - 'Cermin besar: Penanda kesombongan - Claris lihat diri, penilaian status, penanda keintiman'
-    - 'Almari jenama: Penanda status - baju mahal, kasut, beg - penanda elit kampus'
-    - 'Telefon: Marcus di sebelah talian - alat saksi, alat kawalan, alat risiko'
-    - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
-    - 'Parfum: Bau mahal yang melekat - penanda kehadiran Claris, penanda keintiman (bau di bantal)'
-    - 'Fungsi jalan cerita: Tempat keintiman potensi Nazri+Claris - asrama, dinding nipis, Marcus mungkin
-      datang; keghairahan terlarang khianat di ruang pelajar'
-    - 'Fungsi tema: Kontras - Claris di asrama elit (jenama, status) vs Roslina di asrama yang sama (profesional,
-      dahaga); bangunan sama, dua kehidupan berbeza'
-    - 'Fungsi watak: Claris di pangsapuri = elit yang jaga status; Marcus ada = tegang; Marcus tiada =
-      peluang; Nazri = keintiman dengan musuh kekasih'
-    - 'Tahap risiko: TINGGI (asrama = dinding nipis + Marcus mungkin datang + pangsapuri-kawan berdekatan)'
-    - 'Faktor risiko:'
-    - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
-    - 'Marcus: Kekasih - mungkin datang tanpa amaran, mungkin dengar, mungkin nampak'
-    - 'Rakan kongsi: Pelajar lain - kongsi dapur, koridor'
-    - 'Penerimaan 24/7: Siapa masuk keluar dicatat'
-    - 'Gosip kampus: Claris elit - siapa nampak siapa, siapa dengan siapa'
-    - 'Parfum: Bau mahal melekat di bantal, di katil - bukti fizikal'
-    - 'Cara mengurangkan risiko: Bilik berkunci, Marcus tiada, waktu malam, ventilasi (bau)'
-    - 'Privasi: 4/10 - SEMI-PERIBADI (bilik persendirian, tetapi asrama + Marcus + rakan kongsi pangsapuri)'
-    - GDSA dimiliki King's College London - bangunan yang sama dengan pangsapuri Roslina
-    - Claris sebagai pelajar Tahun 2 - tingkat berbeza dari Roslina
-    - Berdekatan dengan Pasar Daerah, Pecahan, Kampus Lelaki
-    - 'Claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus
-      mungkin datang'
-    - 'Nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar;
-      bau parfum mahal di bantal'
-    - 'Marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat'
-    - 'Fasa 1 (Prolog I-III): Pangsapuri Claris belum wujud dalam naratif - Nazri masih di kampung'
-    - 'Fasa 2 (Prolog IV-V): Pangsapuri Claris belum wujud - Nazri bersedia ke London'
-    - 'Fasa 3 (Selingan 01-15): Claris di asrama GDSA - bilik kecil, cermin besar, jenama; Marcus datang
-      sesekali; Nazri mula kenal sebagai musuh Marcus'
-    - 'Fasa 4 (Bab 01+): Pangsapuri Claris = lokasi keintinan khianat - bau parfum mahal di bantal, spring
-      katil bunyi, Marcus mungkin datang'
-    - 'Lakukan: Gunakan cermin besar sebagai sauh visual - Claris lihat diri, Nazri lihat Claris, dua
-      bayang'
-    - 'jangan: Jangan jadikan pangsapuri terlalu mewah - ini asrama pelajar, bukan pangsapuri Maggie'
-    - 'Inspirasi: Asrama universiti UK - bilik kecil, dinding nipis, pangsapuri-kawan berdekatan; kontras
-      elit vs biasa'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
+  pemilik:
+  - '- Status: Sewa (Claris sebagai pelajar Tahun 2)'
   lapuk: false
-  id_lokasi: LOK-015
-  zon: london
-  tajuk: Pangsapuri Claris - Great Dover Street Apartments, Southwark
+  privasi: 4
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: B1
+      fungsi: bilik
+      kedudukan: unit
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - katil bujang
+      - meja
+      - almari
+    - id: BA1
+      fungsi: bilik air ensuite
+      kedudukan: unit
+      tingkap: null
+      pintu: dalam bilik
+      perabot:
+      - pancuran
+      - cucibasin
+    had_akses: null
+  risiko_intim:
+    tahap: TINGGI
+    faktor:
+    - Bangunan sama LOK-013
+    - jiran
+    - koridor awam
+  garis_pandang:
+    nampak:
+    - koridor dari pintu
+    tidak_nampak:
+    - bilik lain
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
+      claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin
+        datang
+      nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar; bau parfum
+        mahal di bantal
+  nota_penulisan:
+  - 'Daerah Pasaran (dari tingkap): Kopi "tarikh", kuih, roti segar - bau dan rasa bandar'
+  - 'Minuman Claris: Latte, teh gelembung - minuman elit kampus'
+  - 'Cermin besar: Penanda kesombongan - Claris lihat diri, penilaian status, penanda keintiman'
+  - 'Almari jenama: Penanda status - baju mahal, kasut, beg - penanda elit kampus'
+  - 'Telefon: Marcus di sebelah talian - alat saksi, alat kawalan, alat risiko'
+  - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
+  - 'Parfum: Bau mahal yang melekat - penanda kehadiran Claris, penanda keintiman (bau di bantal)'
+  - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'

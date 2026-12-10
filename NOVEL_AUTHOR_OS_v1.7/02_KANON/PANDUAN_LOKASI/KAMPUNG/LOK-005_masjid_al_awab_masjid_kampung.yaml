@@ -10,22 +10,41 @@ lokasi:
   - '#surau_kampung'
   nama_lokasi: Masjid Al-Awab, Felda Jitra
   jenis: Awam (suci)
+  zon: kampung
   penerangan_fizikal:
   - Masjid kampung kecil, satu tingkat, dinding batu, bumbung biru
   - 'Ruang solat: saff kecil, tikar getah, kipas siling'
   - 'Tempat wuduk: paip, simen basah'
   - 'Halaman: pokok ketapang, kerusi batu, tapak kasut'
   - Mimbar kayu, papan kenyataan
-  pemilik:
-  - '- Status: Wakaf'
-  akses:
-  - 'Akses penuh: Awam'
-  - 'Waktu: Sepanjang masa (solat 5 waktu, Tadarus, Kuliah)'
-  pintu_keluar:
-  - 1. Pintu hadapan — pintu kayu besar, masuk ke ruang solat
-  - 2. Pintu sisi — ke tempat wuduk
-  - 3. Pintu belakang — ke tanah perkuburan kecil di belakang
-  ruang_bersebelahan: []
+  prop:
+    ada:
+    - nama: sejadah
+      simpan: RS
+      guna: solat
+    - nama: telekung
+      simpan: rak
+      guna: solat wanita
+    - nama: Quran
+      simpan: rehal
+      guna: bacaan
+    boleh_ditambah:
+    - tuala
+    - selimut nipis
+  objek_seks:
+    sedia:
+    - nama: sejadah
+      simpan: RS
+      fungsi: alas
+      had: nipis, lantai simen sejuk
+    - nama: bilik air wuduk
+      simpan: TW
+      fungsi: ruang basah
+      had: sempit, licin
+    cadangan:
+    - tuala
+    - selimut nipis
+    risiko_utama: Suci — perlu wuduk; azan boleh memutuskan; jemaah subuh; pintu tidak berkunci
   ciri_sensori:
     visual:
     - Dinding batu kelabu, bumbung biru tua
@@ -46,54 +65,77 @@ lokasi:
     - 'Lantai simen: sejuk, keras'
     - 'Tikar getah: licin, sedikit melekit'
     - 'Suhu: Sejuk (bangunan batu, bayu)'
-    gasting:
+    rasa:
     - 'Air wuduk: Rasa air paip sejuk - kesegahan sebelum solat'
     - 'Air zam-zam: Sesekali disediakan selepas solat Jumaat - rasa suci, rasa berkat'
     - 'Kuih kenduri: Selepas solat Jumaat/ramadan - kuih muih jemaah, rasa komuniti'
-    - 'Berbuka puasa: Kurma, air sirap - rasa Ramadan di masjid kampung'
-    - 'Suasana hati dominan: Suci, tenang, kecil'
-    - 'Waktu terbaik: Selepas Asar (senyap, jemaah sedikit, khusyuk) dan selepas Isyak (paling sunyi)'
-    - 'Perubahan: Subuh = segar, harapan; Zuhur = panas, sibuk; Asar = tenang, refleksi; Maghrib = peralihan; Isyak
-      = sunyi, rahsia'
-    - 'Saff solat: Tempat Nazri berdiri, sujud, berdoa — sujud lama, bibir bergerak'
-    - 'Tempat wuduk: Tempat bersih sebelum solat — tetapi tidak boleh cuci dosa yang akan berulang'
-    - 'Pokok ketapang: Tempat Nazri duduk selepas solat, berfikir, menatap langit'
-    - 'Fungsi jalan cerita: Tempat Nazri mencari kekhusyukan, mencari ampun — tetapi ampun bukan doa yang betul
-      untuk lelaki yang tahu dia akan buat semula'
-    - 'Fungsi tema: Masjid sebagai kontras — suci vs terlarang, doa vs keinginan, ampunan vs kuasa'
-    - 'Fungsi watak: Nazri di masjid = lelaki yang bergelut dengan Tuhan, bukan lelaki yang menyerah'
-    - 'Tahap risiko: Bukan risiko intim — risiko rohani (dosa, kemunafikan)'
-    - 'Privasi: 5/10 — SEMI-PERIBADI (awam tetapi solat adalah peribadi)'
-    - Dibina oleh komuniti Felda ~1980
-    - Tempat arwah Haji Nordin (suami Nek Odah) menjadi imam
-    - Tempat Nazri belajar mengaji dari kecil
-    - Tempat Nazri kembali mencari apa yang hilang — kekhusyukan yang diganti keinginan
-    - 'Nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang tidak
-      ikhlas'
-    - 'Nek Odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza'
-    - 'Halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah'
-    - 'Fasa 1 (Prolog I-III): Masjid aktif - Nazri bergelut dengan Tuhan, solat selepas Isyak, sujud lama; mencari
-      ampun yang tidak ikhlas'
-    - 'Fasa 2 (Prolog IV-V): Masjid = tempat peralihan - Nazri bersedia ke London, solat minta petunjuk; tetapi
-      hati sudah berat keinginan'
-    - 'Fasa 3 (Selingan 01-15): Masjid ditinggalkan - Nazri di London, tiada solat di masjid kampung; Nek Odah dan
-      Halimah terus solat'
-    - 'Fasa 4 (Bab 01+): Masjid = lokasi kepulangan - Nazri kembali dari London, solat mencari kekhusyukan yang
-      hilang; tetapi keinginan lebih kuat dari ampun'
-    - 'Lakukan: Gunakan kontras suci vs terlarang - masjid sebagai ruang bergelut dengan Tuhan, bukan ruang menyerah'
-    - 'jangan: Jangan jadikan masjid sebagai tempat resolusi rohani - Nazri tahu dia akan buat semula'
-    - 'Inspirasi: Masjid kampung Felda - batu, bumbung biru, tikar getah; imam datuk, mengaji kecil'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
+  akses:
+  - 'Akses penuh: Awam'
+  - 'Waktu: Sepanjang masa (solat 5 waktu, Tadarus, Kuliah)'
+  pintu_keluar:
+  - 1. Pintu hadapan — pintu kayu besar, masuk ke ruang solat
+  - 2. Pintu sisi — ke tempat wuduk
+  - 3. Pintu belakang — ke tanah perkuburan kecil di belakang
+  pemilik:
+  - '- Status: Wakaf'
   lapuk: false
-  id_lokasi: LOK-005
-  zon: kampung
-  tajuk: Masjid Al-Awab (Masjid Kampung)
-  pemetaan_kemudahan:
-    nama_peta: surau
-    identiti: Masjid Al-Awab (LOK-005)
-    pusat_m:
-    - 190
-    - 221
-    azan_R001: jelas didengar; jangan deskripsikan sebagai sayup dari R001
+  privasi: 5
+  pelan_lantai:
+    susun_atur:
+    - id: RS
+      fungsi: ruang solat
+      kedudukan: tengah
+      tingkap: tingkap tinggi
+      pintu: hadapan
+      perabot:
+      - tikar getah
+      - mimbar
+      - rehal
+    - id: TW
+      fungsi: tempat wuduk
+      kedudukan: sisi
+      tingkap: null
+      pintu: pintu sisi
+      perabot:
+      - paip
+      - simen
+    - id: HL
+      fungsi: halaman
+      kedudukan: hadapan
+      tingkap: null
+      pintu: pintu hadapan
+      perabot:
+      - pokok ketapang
+      - kerusi batu
+    had_akses: null
+  risiko_intim:
+    tahap: TINGGI
+    faktor:
+    - Suci — perlu wuduk
+    - azan boleh memutuskan
+    - jemaah subuh
+    - pintu tidak berkunci
+  garis_pandang:
+    nampak:
+    - halaman dari jalan
+    - ruang solat dari pintu
+    tidak_nampak:
+    - belakang mimbar
+  ruang_bersebelahan: []
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang tidak
+        ikhlas
+      nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
+      halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+  nota_penulisan:
+  - 'Berbuka puasa: Kurma, air sirap - rasa Ramadan di masjid kampung'
+  - 'Saff solat: Tempat Nazri berdiri, sujud, berdoa — sujud lama, bibir bergerak'
+  - 'Tempat wuduk: Tempat bersih sebelum solat — tetapi tidak boleh cuci dosa yang akan berulang'
+  - 'Pokok ketapang: Tempat Nazri duduk selepas solat, berfikir, menatap langit'
+  - Dibina oleh komuniti Felda ~1980
+  - Tempat arwah Haji Nordin (suami Nek Odah) menjadi imam
+  - Tempat Nazri belajar mengaji dari kecil
+  - Tempat Nazri kembali mencari apa yang hilang — kekhusyukan yang diganti keinginan

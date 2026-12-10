@@ -11,6 +11,7 @@ lokasi:
   - '#clarke_manor'
   nama_lokasi: Estet keluarga Clarke, luar bandar England
   jenis: Rumah besar (privat, keluarga bangsawan)
+  zon: london
   penerangan_fizikal:
   - Rumah besar luar bandar England — estet keluarga Clarke, bangsawan / tuan tanah
   - Seni bina Georgia atau Victoria — batu, batu kapur, tingkap tinggi, cerobong batu.
@@ -18,29 +19,40 @@ lokasi:
   - Pagar batu rendah — sempadan estet, gerbang besi tempa — penanda bangsawan
   - Bilik tetamu — bilik besar, katil queen, perabot antik, langsir tebal — penanda estet
   - Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan
-  - Perpustakaan peribadi — rak buku, kayu oak, kerusi kulit — penanda keluarga terpelajar
-  - Dapur besar — dapur lama + moden, Aga tukang masak, perabot kayu — penanda estet tradisional
-  - Bilik utama (bilik tidur utama) — katil raja, perabot antik, langsir tebal, bilik air en-himpunan
-  - Bilik Sophia — bilik kecil peribadi, katil queen, meja, rak buku, cermin — penanda anak perempuan
-  - Taman belakang — taman berbunga, bangku kayu, pokok oak — ruang luar, privasi tinggi
-  - Laluan kerikil — pintu masuk ke rumah, bunyi kereta di kerikil — penanda kedatangan
-  pemilik:
-  - '- Status: Milik warisan (estet keluarga, turun-temurun)'
-  akses:
-  - 'Akses penuh: #sophia, keluarga Clarke (bapa, ibu, saudara)'
-  - 'Akses terhad: #nazri (pelawat — akses sebagai "tetamu Sophia"), kakitangan estet (tukang kebun, pembantu)'
-  - 'Akses dilarang: Orang luar tanpa jemputan — gerbang besi, pagar batu, privasi tinggi'
-  - 'Waktu: Sepanjang masa, privasi tinggi — estet luar bandar, tiada jiran berdekatan'
-  pintu_keluar:
-  - 1. Gerbang besi tempa — pintu masuk estet, kerikil, laluan ke rumah — penanda bangsawan
-  - 2. Pintu utama — pintu kayu oak tebal, pintu besar — penanda warisan
-  - 3. Pintu belakang — ke taman belakang, pokok oak — laluan taman
-  - 4. Pintu sampingan — pintu kakitangan, laluan dapur — bukan pintu utama
-  ruang_bersebelahan:
-  - 'Taman: Luas, terbuka, pokok oak — ruang luar, privasi tinggi, tiada jiran berdekatan'
-  - 'Hutan / padang: Di luar estet — luar bandar, senyap, tiada bandar'
-  - 'Bilik tetamu: Bersebelahan bilik utama — dinding tebal, bunyi terhad'
-  - 'Perpustakaan: Bersebelahan ruang tamu — kayu oak, senyap, privasi tinggi'
+  prop:
+    ada:
+    - nama: perapian
+      simpan: ruang tamu
+      guna: haba dan cahaya
+    - nama: tangga kayu
+      simpan: tengah
+      guna: bunyi
+    - nama: tab mandi berkaki
+      simpan: BA1
+      guna: rendam
+    boleh_ditambah:
+    - selimut bulu
+    - lilin
+    - robe
+  objek_seks:
+    sedia:
+    - nama: katil empat tiang
+      simpan: B1
+      fungsi: tapak utama
+      had: tinggi, tirai katil
+    - nama: permaidani
+      simpan: ruang tamu
+      fungsi: alas
+      had: tebal
+    - nama: tab mandi
+      simpan: BA1
+      fungsi: rendam
+      had: logam, licin
+    cadangan:
+    - selimut bulu
+    - lilin
+    - robe
+    risiko_utama: Estet besar — bunyi bergema; tangga berbunyi; keluarga lain boleh ada; jauh dari bantuan
   ciri_sensori:
     visual:
     - Rumah besar batu — Georgian/Victorian, tingkap tinggi, cerobong — penanda bangsawan
@@ -65,8 +77,7 @@ lokasi:
     - 'Pagi: Bau taman (embun, bunga), kopi (kakitangan masak), kayu oak — pagi estet'
     - 'Petang: Bau teh (Earl Kelabu), taman, kayu — petang Inggeris'
     - 'Malam: Bau perapian (kayu terbakar), kayu oak, hujan — malam luar bandar'
-    - 'Bau keintinan: Mawar + kayu oak + teh Earl Kelabu + peluh — bau Sophia, bau estet, bau transgresi
-      bangsawan'
+    - 'Bau keintinan: Mawar + kayu oak + teh Earl Kelabu + peluh — bau Sophia, bau estet, bau transgresi bangsawan'
     - 'Bau selepas hujan: Batu basah, taman basah, kayu basah — bau England, lembap, berat'
     sentuhan:
     - 'Lantai: Kayu oak atau jubin batu — keras, sejuk, penanda warisan'
@@ -75,81 +86,103 @@ lokasi:
     - 'Dinding: Batu atau plaster tebal — bunyi tidak tembus — penanda privasi akustik'
     - 'Suhu: Pemanasan pusat + perapian — hangat, tetapi sejuk di luar (luar bandar England)'
     - 'Pintu: Kayu oak tebal, berat — bunyi kedap, penanda warisan'
-    gasting:
-    - 'Teh Kelabu: Teh import — pekat, sitrus, bergamot — penanda Inggeris, penanda estet'
+    rasa:
     - 'Kopi: Kopi import — pahit, kaya — penanda status'
-    - 'Skon / makanan Inggeris: Skon, diklon krim, — penanda tradisi Inggeris'
-    - 'Wain: Wain merah dari ruang makan formal — penanda status, penanda malam'
-    - 'Suasana hati dominan: Tenteram, warisan, luar bandar — estet Inggeris, bukan bandar, bukan kampung'
-    - 'Waktu terbaik: Malam (perapian, hujan, senyap) — privasi tinggi, intim, puitis'
-    - 'Perubahan: Pagi = taman, embun, kopi; Petang = teh, taman, senyap; Malam = perapian, hujan, keintinan'
-    - 'Bezakan Maggie: Estet luar bandar, bukan pangsapuri bandar — taman, pokok oak, perapian; privasi
-      tinggi, tiada jiran, tiada bandar'
-    - 'Bezakan kampung: Estet Inggeris, bukan kampung Melayu — batu, bukan kayu; oak, bukan rambutan;
-      hujan, bukan monsun'
-    - 'Pokok oak tua: Saksi bisu — lama, besar, akar — penanda estet, penanda warisan, penanda masa'
-    - 'Perapian: Saksi kehangatan — kayu terbakar, letupan — penanda rumah luar bandar, penanda malam'
-    - 'Laluan kerikil: Saksi kedatangan — bunyi kereta — penanda siapa datang, penanda risiko'
-    - 'Potret keluarga: Saksi warisan — muka lama, mata memerhati — penanda bangsawan, penanda beban warisan'
-    - 'Langsir tebal: Saksi privasi — kain berat, tertutup — penanda malam, penanda keintinan'
-    - 'Fungsi jalan cerita: Tempat Sophia di estet (Selingan 14); Nazri kunjung estet; perpisahan; anak
-      Sophia (kehamilan)'
-    - 'Fungsi tema: Bangsawan vs pelajar kampung — estet Inggeris vs Felda; warisan vs cinta terlarang;
-      perpisahan merentasi kelas dan benua'
-    - 'Fungsi watak: Sophia di estet = anak duke, bangsawan, terkawal; Nazri = pelajar kampung di estet
-      Inggeris; perpisahan = cinta merentasi kelas yang tidak boleh kekal'
-    - 'Tahap risiko: RENDAH (estet luar bandar, privasi tinggi, tiada jiran berdekatan, kakitangan profesional)'
-    - 'Faktor risiko:'
-    - 'Keluarga Clarke: Bapa (duke), ibu — mungkin sedar, mungkin menentang (kelas, bangsa)'
-    - 'Kakitangan: Tukang kebun, pembantu — profesional, tidak gosip (tetapi sedar)'
-    - 'Perpisahan: Risiko emosi, bukan risiko dikesan — Sophia dan Nazri berpisah'
-    - 'Kehamilan: Sophia mungkin hamil — anak sebagai akibat, bukan risiko dikesan'
-    - 'Cara mengurangkan risiko: Estet luar bandar, privasi tinggi, kakitangan profesional; risiko utama
-      adalah emosi (perpisahan), bukan dikesan'
-    - 'Privasi: 5/10 — PERIBADI (estet luar bandar, tiada jiran, tetapi keluarga dan kakitangan ada)'
-    - Estet keluarga Clarke — turun-temurun, keluarga bangsawan Inggeris (duke / tuan tanah)
-    - Rumah besar Georgian/Victorian — batu, oak, warisan — penanda status lama
-    - Sophia dibesarkan di estet — anak perempuan duke, terkawal, tetapi mencari kebebasan di London
-    - Estet menjadi tempat perpisahan Sophia dan Nazri — tempat kehamilan, tempat anak
-    - 'Sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak;
-      estet = beban dan kasih'
-    - 'Nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta
-      dan kehilangan'
-    - 'Keluarga Clarke: Estet = warisan, status — Sophia anak mereka, Nazri pelajar kampung; estet = sempadan
-      kelas'
-    - 'Keadaan: Estet biasa — keluarga, taman, warisan — dirujuk dari London melalui Sophia'
-    - 'Atmosfera: Tenteram, warisan, luar bandar'
-    - 'Kepentingan: Penubuhan status — Sophia sebagai anak duke, estet sebagai penanda warisan'
-    - 'Perubahan: Nazri kunjung estet — estet menjadi tempat perpisahan'
-    - 'Sebab: Sophia di estet, Nazri datang, cinta terakhir sebelum pemulangan Nazri ke Malaysia'
-    - 'Kesan: Estet berubah dari ruang warisan ke ruang perpisahan — oak, hujan, perapian menjadi sauh
-      deria kehilangan'
-    - 'Keadaan: Sophia di estet dengan anak — kehamilan, kelahiran, ibu tunggal'
-    - 'Transformasi: Estet menjadi ruang ibu — Sophia dan anak, tanpa Nazri; estet = warisan dan kehilangan
-      bercampur'
-    - Gunakan kayu oak sebagai sauh deria — bau, tekstur, bunyi — penanda estet Inggeris
-    - Gunakan hujan sebagai sauh atmosfera — hujan England, malar, puitis, melankolik
-    - Tekankan perapian — kehangatan, kayu terbakar, suasana hati — penanda rumah luar bandar
-    - 'Kontraskan dengan kampung: batu vs kayu, oak vs rambutan, hujan vs monsun, estet vs Felda'
-    - Jangan jadikan terlalu romantis — ini estet bangsawan, bukan hotel; ada beban warisan
-    - Jangan lupa perpisahan — estet ini tempat perpisahan, bukan tempat bahagia; oak dan hujan = melankolik
-    - Jangan abaikan keluarga Clarke — bapa (duke), ibu — kelas, bangsa, status ialah faktor
-    - Estet luar bandar England — rumah besar Georgian/Victorian, taman, pokok oak, hujan
-    - Filem estet Inggeris — Kebanggaan dan Prejudis, Downton Abbey — bangsawan, warisan, kelas
-    - Sensasi perpisahan — estet, hujan, perapian, kehilangan; cinta merentasi kelas dan benua yang tidak
-      boleh kekal
-    - 'Pokok oak tua: Penanda warisan dan masa — lama, besar, akar — saksi bisu estet dan perpisahan'
-    - 'Perapian: Penanda rumah luar bandar — kehangatan, kayu terbakar, suasana hati — bukan hawa dingin'
-    - 'Hujan England: Penanda atmosfera — malar, puitis, melankolik — bukan monsun kampung'
-    - 'Perapian: Kehangatan, suasana hati, kayu terbakar — atmosfera, penanda rumah luar bandar'
-    - 'Katil queen bilik tetamu: Tilam mahal, linen bersih — sokongan, penanda estet'
-    - 'Sofa kulit antik: Lembut, dalam — sokongan, kreativiti posisi'
-    - 'Rak buku perpustakaan: Kayu oak, buku — sokongan, tekstur, bau'
-    - 'Piano (jika ada): Penanda Sophia, penanda muzik, penanda estet — sokongan, kreativiti'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
+  akses:
+  - 'Akses penuh: #sophia, keluarga Clarke (bapa, ibu, saudara)'
+  - 'Akses terhad: #nazri (pelawat — akses sebagai "tetamu Sophia"), kakitangan estet (tukang kebun, pembantu)'
+  - 'Akses dilarang: Orang luar tanpa jemputan — gerbang besi, pagar batu, privasi tinggi'
+  - 'Waktu: Sepanjang masa, privasi tinggi — estet luar bandar, tiada jiran berdekatan'
+  pintu_keluar:
+  - 1. Gerbang besi tempa — pintu masuk estet, kerikil, laluan ke rumah — penanda bangsawan
+  - 2. Pintu utama — pintu kayu oak tebal, pintu besar — penanda warisan
+  - 3. Pintu belakang — ke taman belakang, pokok oak — laluan taman
+  - 4. Pintu sampingan — pintu kakitangan, laluan dapur — bukan pintu utama
+  ruang_bersebelahan:
+  - 'Taman: Luas, terbuka, pokok oak — ruang luar, privasi tinggi, tiada jiran berdekatan'
+  - 'Hutan / padang: Di luar estet — luar bandar, senyap, tiada bandar'
+  - 'Bilik tetamu: Bersebelahan bilik utama — dinding tebal, bunyi terhad'
+  - 'Perpustakaan: Bersebelahan ruang tamu — kayu oak, senyap, privasi tinggi'
+  pemilik:
+  - '- Status: Milik warisan (estet keluarga, turun-temurun)'
   lapuk: false
-  id_lokasi: LOK-018
-  zon: london
-  tajuk: Estet Keluarga Clarke — Luar Bandar England
+  privasi: 9
+  pelan_lantai:
+    jumlah_bilik: 4
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: bawah hadapan
+      tingkap: tinggi
+      pintu: hadapan
+      perabot:
+      - sofa antik
+      - perapian
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: atas
+      tingkap: taman
+      pintu: koridor
+      perabot:
+      - katil empat tiang
+      - almari antik
+    - id: B2
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: taman
+      pintu: koridor
+      perabot:
+      - katil queen
+    - id: B3
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: belakang
+      pintu: koridor
+      perabot:
+      - katil single
+    - id: D1
+      fungsi: dapur
+      kedudukan: bawah belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot:
+      - dapur besar
+      - meja panjang
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: atas
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - tab mandi berkaki
+      - pancuran
+    had_akses: null
+  risiko_intim:
+    tahap: RENDAH
+    faktor:
+    - Estet besar — bunyi bergema
+    - tangga berbunyi
+    - keluarga lain boleh ada
+    - jauh dari bantuan
+  garis_pandang:
+    nampak:
+    - taman dan laluan kerikil
+    - laluan masuk
+    tidak_nampak:
+    - bilik atas dari ruang tamu
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet = beban
+        dan kasih
+      nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta dan kehilangan
+  nota_penulisan:
+  - 'Teh Kelabu: Teh import — pekat, sitrus, bergamot — penanda Inggeris, penanda estet'
+  - 'Skon / makanan Inggeris: Skon, diklon krim, — penanda tradisi Inggeris'
+  - 'Wain: Wain merah dari ruang makan formal — penanda status, penanda malam'
+  - 'Pokok oak tua: Saksi bisu — lama, besar, akar — penanda estet, penanda warisan, penanda masa'
+  - 'Perapian: Saksi kehangatan — kayu terbakar, letupan — penanda rumah luar bandar, penanda malam'
+  - 'Laluan kerikil: Saksi kedatangan — bunyi kereta — penanda siapa datang, penanda risiko'
+  - 'Potret keluarga: Saksi warisan — muka lama, mata memerhati — penanda bangsawan, penanda beban warisan'
+  - 'Langsir tebal: Saksi privasi — kain berat, tertutup — penanda malam, penanda keintinan'

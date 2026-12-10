@@ -4,28 +4,88 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
 lokasi:
-  id_lokasi: LOK-012
-  zon: london
-  tajuk: Rumah Maggie — rumah teres bata merah, berhampiran King's College
   pencetus: '#rumahmaggie'
   nama_lain:
   - '#rumah_maggie'
   - '#rumah_bata_merah'
   nama_lokasi: Rumah teres bata merah, kawasan senyap, beberapa minit berjalan kaki dari King's College
   jenis: Rumah teres dua tingkat (privat)
-  keputusan_pengguna: '17 Sep 2026: rumah teres bata merah (enjin asal IM1 + jalan cerita ringkas diluluskan),
-    BUKAN pangsapuri 190 Strand'
+  zon: london
+  privasi: 7
   penerangan_fizikal:
   - Fasad bata merah kemas, lantai berkilat, permaidani tebal, perabot kayu gelap
-  - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap
-    jalan senyap
+  - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap jalan senyap
   - Maggie tinggal lantai bawah; Nazri sewa bilik atas
-  pemilik:
-  - Maggie (tuan rumah wanita)
-  akses:
-  - Maggie, Nazri (penyewa)
-  - Sophia (pasangan Maggie — penggunaan bebas)
-  - tetamu dengan kebenaran
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: bawah hadapan
+      tingkap: depan
+      pintu: hadapan
+      perabot:
+      - sofa kulit
+      - permaidani
+    - id: D1
+      fungsi: dapur
+      kedudukan: bawah belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot:
+      - dapur
+      - meja
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: atas hadapan
+      tingkap: jalan
+      pintu: koridor
+      perabot:
+      - katil besar
+      - almari
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: atas
+      tingkap: null
+      pintu: dalam bilik
+      perabot:
+      - tab mandi
+      - pancuran
+    had_akses: null
+  prop:
+    ada:
+    - nama: permaidani tebal
+      simpan: ruang tamu
+      guna: penebat bunyi
+    - nama: cermin
+      simpan: bilik air
+      guna: pandang
+    - nama: teko
+      simpan: dapur
+      guna: jamu
+    boleh_ditambah:
+    - tuala besar
+    - selimut
+    - bantal tambahan
+  objek_seks:
+    sedia:
+    - nama: katil besar
+      simpan: B1
+      fungsi: tapak utama
+      had: cadar putih, spring
+    - nama: permaidani
+      simpan: ruang tamu
+      fungsi: alas lantai
+      had: tebal, kesat
+    - nama: tab mandi
+      simpan: BA1
+      fungsi: rendam
+      had: dalam, licin
+    cadangan:
+    - tuala besar
+    - selimut
+    - bantal tambahan
+    risiko_utama: Tuan rumah di lantai bawah; dinding lama; jalan senyap tetapi berhampiran kampus
   ciri_sensori:
     bau:
     - kayu gelap
@@ -35,5 +95,28 @@ lokasi:
     - langkah Maggie atas lantai kayu
     - hujan atas tingkap
     - kereta jauh
-  risiko_intim: bilik atas + lantai kayu = bunyi berderit; jiran berdekatan (teres) = bunyi menjalar
-  fungsi_naratif: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+  akses:
+  - Maggie, Nazri (penyewa)
+  - Sophia (pasangan Maggie — penggunaan bebas)
+  - tetamu dengan kebenaran
+  pintu_keluar: []
+  ruang_bersebelahan: []
+  pemilik:
+  - Maggie (tuan rumah wanita)
+  garis_pandang:
+    nampak:
+    - jalan senyap dari bilik atas
+    - taman kecil
+    tidak_nampak:
+    - lantai bawah dari bilik atas
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Tuan rumah di lantai bawah
+    - dinding lama
+    - jalan senyap tetapi berhampiran kampus
+  fungsi_naratif:
+    jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+    tema: null
+    per_watak: {}
+  lapuk: false

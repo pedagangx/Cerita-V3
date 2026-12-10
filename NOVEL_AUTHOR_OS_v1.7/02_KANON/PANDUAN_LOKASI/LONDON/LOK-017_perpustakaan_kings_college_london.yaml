@@ -11,6 +11,7 @@ lokasi:
   - '#perpustakaan_universiti'
   nama_lokasi: King's College London (Knight's Library / Strand Library)
   jenis: Awam (akademik, semi-awam)
+  zon: london
   penerangan_fizikal:
   - Perpustakaan akademik King's College London — ruang awam, akses pelajar dan kakitangan
   - Rak buku tinggi — kayu, logam, buku akademik bersusun
@@ -18,26 +19,31 @@ lokasi:
   - Sudut sunyi — di celah rak, di sudut terpencil, di tingkat atas — ruang semi-privat dalam ruang awam
   - Bilik kumpulan — bilik kaca atau bilik tertutup — ruang kongsi, bunyi terhad
   - CCTV — di ruang awam, koridor, pintu masuk — pemantauan berterusan
-  - Akses kad kunci — pelajar King's sahaja, dicatat
-  - Lampu neon — terang, putih, klinikal — bukan lampu hangat
-  - Tingkap tinggi — cahaya semula jadi siang, gelap malam
-  pemilik:
-  - '- Status: Institusi (perpustakaan universiti)'
-  akses:
-  - 'Akses penuh: Pelajar King''s College London (kad kunci), kakitangan'
-  - 'Akses terhad: #nazri (pelajar King''s — akses penuh sebagai pelajar), #natalie, #angela, watak UK lain'
-  - 'Akses dilarang: Orang awam (bukan pelajar King''s), pelawat tanpa kad'
-  - 'Waktu: Waktu operasi perpustakaan (biasanya 8:00-22:00, sesetengah 24/7 peperiksaan)'
-  pintu_keluar:
-  - 1. Pintu utama — akses kad kunci, CCTV, penerimaan/keselamatan
-  - 2. Lif — ke tingkat berbeza, rak buku, sudut belajar
-  - 3. Tangga — antara tingkat, laluan terpencil
-  - 4. Sudut sunyi — di celah rak, di tingkat atas — tiada pintu, ruang terbuka dalam perpustakaan
-  ruang_bersebelahan:
-  - 'Koridor perpustakaan: Langkah, pintu, lif — bunyi malar, CCTV'
-  - 'Ruang belajar utama: Meja panjang, kerusi, pelajar — awam, terbuka'
-  - 'Bilik kumpulan: Bilik kaca — bunyi terhad, tetapi boleh nampak'
-  - 'Rak buku: Celah rak — sudut sunyi, semi-privat, tiada CCTV langsung'
+  prop:
+    ada:
+    - nama: rak buku
+      simpan: RAK
+      guna: tutup pandangan
+    - nama: meja panjang
+      simpan: MEJA
+      guna: kerja
+    boleh_ditambah:
+    - tuala
+    - selimut nipis
+  objek_seks:
+    sedia:
+    - nama: karel individu
+      simpan: KAREL
+      fungsi: ruang separa tertutup
+      had: sempit, meja keras
+    - nama: lorong rak
+      simpan: RAK
+      fungsi: berdiri
+      had: laluan orang
+    cadangan:
+    - tuala
+    - selimut nipis
+    risiko_utama: Semi-awam; pelajar lain; CCTV; bunyi bergema
   ciri_sensori:
     visual:
     - Rak buku tinggi — kayu, logam, buku bersusun — penanda akademik
@@ -68,80 +74,83 @@ lokasi:
     - 'Rak buku: Kayu, logam — keras, dingin — tekstur akademik'
     - 'Suhu: Pemanasan pusat — hangat, kering, sejuk di celah rak (angin dari tingkap)'
     - 'Buku: Kulit, kertas, debu — tekstur buku, penanda ruang'
-    gasting:
+    rasa:
     - 'Kopi: Dari kafe perpustakaan atau dibawa — pahit, sejuk — penanda mahasiswa'
     - 'Air paip: Dari air pancut — besi, sedikit klorin — air bandar'
-    - 'Gula-gula / makanan ringan: Dibawa pelajar — penanda belajar panjang'
-    - 'Suasana hati dominan: Senyap, akademik, terkawal — ruang belajar, bukan ruang intim; tetapi sudut
-      sunyi = peluang'
-    - 'Waktu terbaik: Malam (peperiksaan 24/7) atau waktu kurang sibuk — sudut sunyi, CCTV mungkin kurang
-      aktif'
-    - 'Perubahan: Pagi = sibuk (pelajar, kelas); Petang = sibuk (belajar); Malam = sunyi (peperiksaan,
-      sudut terpencil)'
-    - 'Bezakan asrama: Awam, bukan privat — CCTV, pelajar lain, kakitangan; tetapi sudut sunyi = semi-privat
-      dalam awam'
-    - 'CCTV: Saksi elektronik — pemantauan berterusan, rekod — penanda risiko tertinggi'
-    - 'Rak buku: Saksi bisu — kayu, buku — perlindungan separa dari pandangan, tetapi bukan dari CCTV'
-    - 'Buku: Saksi akademik — halaman, debu — penanda ruang, penanda keintinan di celah ilmu'
-    - 'Lampu neon: Saksi cahaya — terang, putih — penanda ruang awam, penanda tiada privasi visual'
-    - 'Kad kunci: Saksi akses — siapa masuk, bila — dicatat, penanda risiko'
-    - 'Fungsi jalan cerita: Tempat adegan seks semi-awam — Angela dan/atau Natalie; keghairahan terlarang
-      dari keterbukaan dalam ruang akademik'
-    - 'Fungsi tema: Tabu akademik — seks di ruang ilmu = transgresi intelek dan fizikal; CCTV = pengawasan
-      moden; sudut sunyi = peluang dalam pengawasan'
-    - 'Fungsi watak: Angela di perpustakaan = akademik tajam, dominan; Natalie = mahasiswa terdesak; Nazri
-      = pelajar yang melanggar ruang akademik'
-    - 'Tahap risiko: SANGAT TINGGI (awam, CCTV, pelajar lain, kakitangan)'
-    - 'Faktor risiko:'
-    - 'CCTV: Pemantauan berterusan — rekod visual, penanda risiko tertinggi'
-    - 'Ruang awam: Pelajar lain, kakitangan, keselamatan — sesiapa boleh lalu'
-    - 'Akses dicatat: Kad kunci — siapa masuk, bila — bukti elektronik'
-    - 'Bunyi: Senyap — bunyi tembus (bisikan, spring, nafas) — penanda risiko'
-    - 'Lampu neon: Terang — tiada perlindungan visual, tiada temaram'
-    - 'Cara mengurangkan risiko: Sudut sunyi di celah rak (CCTV mungkin tidak liput), waktu malam (kurang
-      pelajar), bisikan; tetapi CCTV = risiko tidak boleh hapus'
-    - 'Privasi: 1/10 — AWAM (ruang awam, CCTV, akses dicatat)'
-    - Perpustakaan King's College London — institusi akademik, koleksi bersejarah
-    - Maughan Perpustakaan (gedung utama) atau perpustakaan kampus — ruang belajar pelajar
-    - CCTV dan kad kunci — sistem keselamatan moden universiti
-    - Sudut sunyi — di celah rak, di tingkat atas — tradisi perpustakaan, ruang semi-privat
-    - 'Angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
-      intelek dan fizikal'
-    - 'Natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang,
-      keghairahan terlarang'
-    - 'Nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko
-      moden, bukan jiran kampung'
-    - 'Keadaan: Perpustakaan biasa — belajar, buku, senyap — ruang akademik normal'
-    - 'Atmosfera: Senyap, terkawal, akademik'
-    - 'Kepentingan: Penubuhan normal — perpustakaan sebagai ruang belajar'
-    - 'Perubahan: Sudut sunyi berubah dari ruang belajar ke ruang keintinan semi-awam'
-    - 'Sebab: Nazri dan pasangan (Angela/Natalie) mencari ruang semi-privat dalam ruang awam'
-    - 'Kesan: Rak buku, CCTV, lampu neon — semua menjadi sauh deria transgresi akademik'
-    - 'Keadaan: Perpustakaan kembali ke rutin — tetapi kenangan melekat'
-    - 'Transformasi: Sudut sunyi kini penanda dosa akademik — buku, rak, CCTV — semua saksi'
-    - Gunakan senyap sebagai sauh — bukan senyap penuh, tetapi senyap perpustakaan (bisikan, halaman,
-      langkah)
-    - Tekankan CCTV — risiko moden, bukan jiran kampung; pengawasan elektronik
-    - Gunakan bau buku lama sebagai sauh deria — kertas, debu, kulit
-    - Kontraskan sudut sunyi dengan ruang awam — semi-privat dalam awam, keghairahan terlarang dari keterbukaan
-    - Jangan jadikan terlalu mudah — CCTV, pelajar lain, kakitangan = risiko nyata
-    - Jangan lupa lampu neon — terang, bukan temaram; keintinan di bawah cahaya terang = transgresif
-    - Jangan abaikan kad kunci — akses dicatat, bukti elektronik
-    - Perpustakaan universiti UK — Maughan Perpustakaan KCL, rak buku tinggi, sudut sunyi
-    - Filem perpustakaan — senyap, akademik, CCTV, keghairahan terlarang semi-awam
-    - Sensasi seks semi-awam — keghairahan terlarang dari keterbukaan, risiko dikesan, senyap
-    - 'CCTV: Penanda risiko moden — bukan jiran, bukan suami, tetapi kamera; pengawasan elektronik'
-    - 'Sudut sunyi di celah rak: Semi-privat dalam awam — perlindungan separa dari pandangan, tetapi bukan
-      dari CCTV'
-    - 'Lampu neon terang: Keintinan di bawah cahaya terang — tiada temaram, tiada perlindungan visual'
-    - 'Rak buku: Sokongan, perlindungan separa — kreativiti posisi di celah rak'
-    - 'Meja belajar: Permukaan keras — sokongan, kreativiti posisi'
-    - 'Kerusi: Sokongan, ketinggian — kreativiti posisi'
-    - 'Buku: Alas, tekstur — bau, sentuh, rasa (debu, kertas)'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
+  akses:
+  - 'Akses penuh: Pelajar King''s College London (kad kunci), kakitangan'
+  - 'Akses terhad: #nazri (pelajar King''s — akses penuh sebagai pelajar), #natalie, #angela, watak UK lain'
+  - 'Akses dilarang: Orang awam (bukan pelajar King''s), pelawat tanpa kad'
+  - 'Waktu: Waktu operasi perpustakaan (biasanya 8:00-22:00, sesetengah 24/7 peperiksaan)'
+  pintu_keluar:
+  - 1. Pintu utama — akses kad kunci, CCTV, penerimaan/keselamatan
+  - 2. Lif — ke tingkat berbeza, rak buku, sudut belajar
+  - 3. Tangga — antara tingkat, laluan terpencil
+  - 4. Sudut sunyi — di celah rak, di tingkat atas — tiada pintu, ruang terbuka dalam perpustakaan
+  ruang_bersebelahan:
+  - 'Koridor perpustakaan: Langkah, pintu, lif — bunyi malar, CCTV'
+  - 'Ruang belajar utama: Meja panjang, kerusi, pelajar — awam, terbuka'
+  - 'Bilik kumpulan: Bilik kaca — bunyi terhad, tetapi boleh nampak'
+  - 'Rak buku: Celah rak — sudut sunyi, semi-privat, tiada CCTV langsung'
+  pemilik:
+  - '- Status: Institusi (perpustakaan universiti)'
   lapuk: false
-  id_lokasi: LOK-017
-  zon: london
-  tajuk: Perpustakaan King's College London
+  privasi: 3
+  pelan_lantai:
+    susun_atur:
+    - id: RAK
+      fungsi: lorong rak buku
+      kedudukan: tengah
+      tingkap: tinggi
+      pintu: lorong
+      perabot:
+      - rak logam
+    - id: MEJA
+      fungsi: meja belajar
+      kedudukan: sisi
+      tingkap: tingkap
+      pintu: lorong
+      perabot:
+      - meja panjang
+      - kerusi
+    - id: KAREL
+      fungsi: karel individu
+      kedudukan: belakang
+      tingkap: null
+      pintu: pintu
+      perabot:
+      - meja
+      - kerusi
+    had_akses: null
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Semi-awam
+    - pelajar lain
+    - CCTV
+    - bunyi bergema
+  garis_pandang:
+    nampak:
+    - lorong utama dari pintu
+    - meja dari tingkap
+    tidak_nampak:
+    - belakang rak
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
+        dan fizikal
+      natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
+        terlarang
+      nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden, bukan
+        jiran kampung
+  nota_penulisan:
+  - 'Gula-gula / makanan ringan: Dibawa pelajar — penanda belajar panjang'
+  - 'CCTV: Saksi elektronik — pemantauan berterusan, rekod — penanda risiko tertinggi'
+  - 'Rak buku: Saksi bisu — kayu, buku — perlindungan separa dari pandangan, tetapi bukan dari CCTV'
+  - 'Buku: Saksi akademik — halaman, debu — penanda ruang, penanda keintinan di celah ilmu'
+  - 'Lampu neon: Saksi cahaya — terang, putih — penanda ruang awam, penanda tiada privasi visual'
+  - 'Kad kunci: Saksi akses — siapa masuk, bila — dicatat, penanda risiko'
+  - 'CCTV: Pemantauan berterusan — rekod visual, penanda risiko tertinggi'
+  - 'Ruang awam: Pelajar lain, kakitangan, keselamatan — sesiapa boleh lalu'

@@ -1,0 +1,147 @@
+id_dokumen: LOK-008
+id_lokasi: LOK-008
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#kuarterssuraya'
+  nama_lain:
+  - '#kuarters_suraya'
+  - '#bilik_suraya'
+  - '#kuarters_guru'
+  nama_lokasi: Kuarters Guru Berkembar, SMK Rancangan Felda, Felda Jitra
+  jenis: Kuarters guru (separa privat — kediaman guru)
+  penerangan_fizikal:
+  - Kuarters guru jenis berkembar (semi-D) — dua unit bercantung, satu unit Suraya, satu unit guru lain
+  - Kawasan luar bandar/pedalaman — berhampiran sekolah, jauh dari pekan, dikelilingi kebun dan sawah
+  - 'Bahan: Dinding batu/konkrit (kuarters kerajaan, bukan kayu peneroka), atap zink, lantai simen/jubin'
+  - 'Saiz: Sederhana — lebih kecil dari rumah peneroka, tetapi lebih moden (konkrit, bukan kayu)'
+  - '3 bilik**:'
+  - 'Bilik tidur utama: Katil queen, almari, meja sisi, kipas siling, langsir tebal — bilik tidur Suraya,
+    privasi'
+  - 'Bilik kerja/pejabat kecil (sebelah bilik tidur utama): Meja kerja, kerusi, rak buku, komputer/komputer_riba,
+    fail sekolah, kertas ujian — pejabat kecil Suraya, tempat rancang pengajaran, juga tempat privasi'
+  - 'Bilik tetamu: Katil bujang, almari kecil, kerusi — bilik tetamu, jarang diguna (Suraya tinggal seorang)'
+  - 'Ruang tamu: Sofa, meja, TV — ruang duduk, sempit tetapi kemas'
+  - 'Dapur: Dapur gas, peti sejuk, periuk — dapur mudah, Suraya masak mudah'
+  - 'Bilik air**: Di dalam kuarters (bersambung), jubin, mandi biasa — moden (bukan zink seperti rumah
+    peneroka)'
+  - 'Tandas**: Di dalam kuarters (jamban duduk) — moden'
+  - 'Halaman: Kecil, pagar ranting, pokok bunga, laluan ke sekolah berdekatan'
+  - 'Beranda/anjung: Kerusi plastik, tempat kering kain, pemandangan kebun/sekolah'
+  pemilik:
+  - '- Status: Sewa kerajaan (guru ditempatkan, bukan milik sendiri)'
+  akses:
+  - 'Akses penuh: #suraya (penghuni)'
+  - 'Akses terhad: #nazri (sebagai "adik tunang Najmudin" — sesekali datang bawa makanan), #najmudin (tunang
+    — jarang, askar)'
+  - 'Akses dilarang: Murid, jiran sekolah (kecuali waktu rasmi)'
+  - 'Waktu: Sepanjang masa, tetapi intim hanya malam (selepas sekolah tutup)'
+  pintu_keluar:
+  - 1. Pintu hadapan — pintu kayu, berkunci, beranda, laluan ke sekolah
+  - 2. Pintu belakang — pintu dapur, halaman belakang, pagar ranting
+  - 3. Pintu bilik kerja — pintu biasa, sebelah bilik tidur utama — pintu nipis, bunyi tembus
+  - 4. Pintu bilik tidur utama — pintu biasa, berkunci — privasi
+  ruang_bersebelahan:
+  - 'Hadapan: Laluan ke sekolah, pokok, beranda'
+  - 'Belakang: Halaman kecil, pagar ranting, kebun jiran'
+  - 'Unit sebelah (berkembar): Guru lain — dinding konkrit berkembar, bunyi tembus terhad (lebih baik
+    dari papan)'
+  - 'Sekolah: Berdekatan — bunyi loceng, kanak-kanak, kenderaan guru'
+  - 'Kawasan sekitar: Kebun, sawah, pokok — kawasan luar bandar, jauh dari pekan'
+  ciri_sensori:
+    visual:
+    - Dinding batu/konkrit, cat putih/pic — kuarters kerajaan, lebih moden dari rumah peneroka
+    - Lantai jubin — bersih, licin (bukan papan berderak)
+    - Langsir tebal di bilik tidur — gelap, privasi
+    - Meja kerja bilik kerja — kemas, fail, komputer riba, rak buku — pejabat kecil
+    - Sofa ruang tamu — sederhana, kemas — ruang duduk guru
+    - 'Halaman: Pokok bunga, pagar ranting — kemas, kecil'
+    - 'Pemandangan beranda: Kebun, sawah, sekolah — kawasan luar bandar'
+    auditori:
+    - Bunyi loceng sekolah — penanda waktu (pagi, rehat, petang)
+    - Bunyi kanak-kanak sekolah — bermain, belajar — latar biasa
+    - Bunyi kenderaan guru — motorsikal, kereta — pagi dan petang
+    - Sunyi malam — tiada jiran rapat (kuarters berjauhan), tiada lorong sibuk
+    - Bunyi serangga malam — jangkrik, cengkerik — kawasan luar bandar
+    - 'Bunyi bilik kerja: Ketik komputer riba, kertas, buka fail — bunyi kerja guru'
+    - 'Bunyi dari unit sebelah (berkembar): TV, radio — dinding konkrit, bunyi tembus terhad'
+    - Tiada bunyi azan dekat — masjid jauh dari kuarters sekolah
+    olfaktori:
+    - 'Bau tetap: Sabun, bedak, kain bersih — bau guru, bau Suraya'
+    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya ada di kuarters guru perempuan'
+    - 'Bau dapur: Masakan mudah — mi goreng, nasi goreng, telur — guru masak mudah'
+    - 'Bau sekolah: Kapur, kertas, buku — melekat di baju Suraya balik sekolah'
+    - 'Bau selepas intim: Bau peluh, bau pepek, bau air mani — bau yang Suraya cuci cepat (tambah baik
+      guru)'
+    - 'Bau bilik air: Sabun biasa, syampu — moden, jubin, bersih'
+    sentuhan:
+    - Lantai jubin — licin, sejuk, bersih (bukan papan berderak)
+    - Sofa sederhana — biasa, tidak keras, tidak mewah
+    - 'Katil queen: Tilam biasa, kain cadar bersih — bilik guru'
+    - 'Meja kerja: Kayu, keras — pejabat, bukan tempat lembut'
+    - 'Suhu: Panas siang (konkrit panas), sejuk malam (kipas siling)'
+    - 'Bilik air: Jubin, sejuk, bersih — moden (bukan zink)'
+    gasting:
+    - 'Dapur Suraya: Masakan mudah - mi goreng, nasi goreng, telur - guru masak mudah'
+    - 'Kopi/teh: Rutin malam guru - kafein untuk rancang pengajaran'
+    - 'Makanan bawa Nazri: Sesekali bawa makanan kampung - kuih, nasi lemak - rasa kampung di kuarters'
+    - 'Selepas intim: Rasa peluh, bau pepek, bau air mani - bau yang Suraya cuci cepat (imej guru)'
+    - 'Suasana hati dominan: Kemas, sunyi, terkawal — kuarters guru, imej guru, jaga penampilan'
+    - 'Waktu terbaik: Malam (selepas sekolah tutup, loceng terhenti, sunyi) — privasi sebenar'
+    - 'Perubahan: Pagi = sibuk sekolah; Tengah hari = rehat; Petang = rancang pengajaran (bilik kerja);
+      Malam = sunyi, kesunyian, potensi intim'
+    - 'Bezakan rumah peneroka: Konkrit (bukan kayu), jubin (bukan papan), moden (bukan zink) — tetapi
+      sunyi dan terpencil (kawasan luar bandar)'
+    - 'Bezakan Nek Odah: Kuarters kerajaan, bukan rumah warisan — tiada sejarah keluarga, tiada ilmu turun-temurun;
+      tetapi sunyi dan privasi'
+    - 'Meja kerja bilik kerja: Fail sekolah, kertas ujian, komputer riba — penanda guru, penanda kerja,
+      penanda privasi (bilik sebelah bilik tidur)'
+    - 'Baju kurung di almari: Penanda imej guru — kontras dengan bau terlarang'
+    - 'Loceng sekolah: Penanda waktu — intim hanya selepas loceng terhenti'
+    - 'Langsir tebal bilik tidur: Penanda privasi — gelap, tertutup, rahsia'
+    - 'Pintu bilik kerja: Pintu nipis — bunyi tembus dari bilik tidur — penanda risiko (bunyi intim?)'
+    - 'Fungsi jalan cerita: Pembukaan di kuarters guru — tempat Nazri dekati Suraya (adik ipar bakal);
+      kesunyian kuarters = peluang'
+    - 'Fungsi tema: Kuarters guru — kontras: imej guru (suci, tegas) vs kesunyian perempuan (dahaga, lembut);
+      zahir vs batin'
+    - 'Fungsi watak: Suraya di kuarters = guru tegas di sekolah, perempuan sunyi di rumah; tunang askar
+      jarang ada'
+    - 'Tahap risiko: SEDERHANA (kuarters sekolah, tetapi sunyi malam; guru sebelah mungkin dengar)'
+    - 'Faktor risiko:'
+    - 'Guru sebelah (berkembar): Dinding konkrit — bunyi tembus terhad, tetapi ada'
+    - 'Skandal sekolah: Jika orang tahu — imej guru rosak, mutus'
+    - 'Najmudin balik: Tunang askar — jarang, tetapi mungkin balik cuti'
+    - 'Mulut kampung: Walaupun kuarters jauh, kawasan luar bandar — orang tahu'
+    - 'Cara mengurangkan risiko: Waktu malam (selepas loceng terhenti); pintu berkunci; bilik kerja sebgai
+      penimbal (bunyi dari bilik tidur tembus ke bilik kerja dahulu)'
+    - 'Privasi: 6/10 — PERIBADI (kuarters berjauhan, tetapi berkembar)'
+    - Kuarters guru kerajaan, dibina untuk guru SMK Rancangan Felda di Felda Jitra (selesai 29 Nov 2026 — dahulunya disebut "SK Luar Bandar"; tiada sekolah rendah berasingan dalam kanon)
+    - Suraya ditempatkan sebagai guru — tinggal seorang (tunang Najmudin askar, jarang ada)
+    - Kuarters berkembar — unit sebelah guru lain (berubah-ubah, bergantung penempatan)
+    - Kawasan luar bandar — jauh dari pekan, berdekatan sekolah, dikelilingi kebun dan sawah
+    - 'Suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat
+      rancang pengajaran, tempat privasi malam'
+    - 'Nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat
+      pembukaan, tempat dekati guru'
+    - 'Najmudin: Kuarters = rumah tunang — jarang balik (askar); tidak tahu apa yang berlaku semasa tiada'
+    - 'Fasa 1 (Prolog I-III): Kuarters Suraya aktif - guru tegas di sekolah, sunyi di kuarters; tunang
+      askar jarang ada'
+    - 'Fasa 2 (Prolog IV-V): Pembukaan Nazri+Suraya - Nazri dekati guru sebagai "adik tunang Najmudin";
+      kesunyian kuarters = peluang'
+    - 'Fasa 3 (Selingan 01-15): Kuarters ditinggalkan - Nazri di London; Suraya terus sunyi, Najmudin
+      terus askar'
+    - 'Fasa 4 (Bab 01+): Kuarters = lokasi kepulangan - Nazri kembali, Suraya mungkin masih sunyi; tunang
+      mungkin balik?'
+    - 'Lakukan: Gunakan kontras imej guru (suci, tegas) vs kesunyian perempuan (dahaga, lembut) - zahir
+      vs batin'
+    - 'jangan: Jangan lupa loceng sekolah - intim hanya selepas loceng terhenti'
+    - 'Inspirasi: Kuarters guru luar bandar - konkrit, jubin, moden; tetapi sunyi, terpencil, jauh dari
+      pekan'
+  risiko: null
+  fungsi_naratif: null
+  nota: null
+  lapuk: false
+  id_lokasi: LOK-008
+  zon: kampung
+  tajuk: Kuarters Guru Suraya (Baharu)

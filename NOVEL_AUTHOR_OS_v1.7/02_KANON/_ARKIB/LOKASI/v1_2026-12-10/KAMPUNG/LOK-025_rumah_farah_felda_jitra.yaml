@@ -1,0 +1,18 @@
+id_dokumen: LOK-025
+id_lokasi: LOK-025
+status: DRAF
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+nota_asal: 'Entri ringkas dicipta semasa prosa Bab 09 (arah plot DIKUNCI 096).'
+lokasi:
+  nama: Rumah Farah
+  zon: KAMPUNG
+  jenis: rumah kampung keluarga Farah
+  butiran:
+  - ruang tamu: TV + VCP, sofa kulit keras, kerusi panjang, kain batik lipat
+  - tirai boleh tarik; rak bawah TV dengan tumpukan surat khabar lama
+  - keluarga keluar kendiri rumah saudara Sabtu (jendela kosong)
+  fungsi_gas:
+  - kekosongan: rumah kosong sebelum keluarga balik = sempadan masa Farah kawal sendiri
+  - benih: tape lucah di bawah surat khabar — siapa penonton sebelum Farah? (tergantung)
+  penampilan_pertama: Bab 09 D4

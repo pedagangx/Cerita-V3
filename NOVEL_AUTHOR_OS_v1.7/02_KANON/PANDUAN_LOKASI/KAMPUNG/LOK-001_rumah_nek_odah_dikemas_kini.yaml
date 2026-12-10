@@ -9,144 +9,188 @@ lokasi:
   - '#rumah_nek'
   - '#bilik_nekodah'
   - '#rumah_bidan'
-  nama_lokasi: Rumah kayu peneroka Felda, hujung lorong, Felda Jitra
+  nama_lokasi: Rumah kayu peneroka Felda, hujung lorong, R001, Felda Jitra
   jenis: Rumah (privat)
+  zon: kampung
+  privasi: 9
+  era: 1965-1996
   penerangan_fizikal:
-  - Lot R001; varian 1; 4 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah kayu cengal satu tingkat, dibina ~1965 (rumah peneroka generasi pertama), lantai papan
-  - Hujung lorong tanah, pokok mangga di belakang, pagar kayu rendah
-  - 'Dapur: dapur kayu, periuk besi, cawan porselin, tiada peti sejuk (asal); kemudian dapur gas + peti sejuk (ubah
-    suai)'
-  - 'Anjung: kerusi malas, buaian lama, kipas papan'
-  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
-    bilik air — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk pagi dan malam, angin masih masuk dari celah zink'
-  - 'Tandas**: Di dalam rumah selepas ubah suai (jamban duduk), bukan lagi cangkung di luar'
-  pemilik:
-  - '- Status pemilikan: Warisan (rumah arwah suami, Haji Nordin, peneroka asal Felda)'
-  akses:
-  - 'Akses penuh: #nekodah, #nazri'
-  - 'Akses terhad: #rozita (pesakit, waktu siang/malam dengan kebenaran), #habibah (pesakit, bermalam)'
-  - 'Akses dilarang: Awam'
-  - 'Waktu: Sepanjang masa, tetapi intim hanya malam'
-  pintu_keluar:
-  - 1. Pintu hadapan — pintu kayu, tidak berkunci siang, berkunci malam
-  - 2. Pintu belakang — pintu dapur, langsir, keluar ke pokok mangga
-  - 3. Tingkap bilik belakang — kecil, rendah, keluar ke halaman belakang
-  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
-  ruang_bersebelahan:
-  - 'Hadapan timur: Lorong 1 Blok 3'
-  - 'Selatan: R003 (Rozita), jarak pusat 20.12 m'
-  - 'Barat dan utara: lorong belakang laterit; tiada rumah pada dua sisi itu'
+  - Rumah kayu cengal satu tingkat, lot penjuru; pintu hadapan timur, dua sisi pada lorong belakang
+  - Dapur kayu asal, kemudian gas dan peti sejuk; anjung dengan buaian lama dan kerusi rotan
+  - Bilik air bersambung selepas ubah suai, dinding zink berkarat, lantai simen
+  - Pokok mangga di belakang, pagar kayu rendah, tiada jiran di barat dan utara
+  pelan_lantai:
+    varian_rumah: 1
+    jumlah_bilik: 4
+    susun_atur:
+    - id: B4
+      fungsi: bilik
+      kedudukan: kanan hadapan
+      tingkap: timur
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: timur
+      pintu: hadapan
+      perabot:
+      - sofa
+      - meja kayu
+      - TV
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: kanan tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - katil
+      - almari kayu
+    - id: B3
+      fungsi: bilik
+      kedudukan: kiri tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: B2
+      fungsi: bilik
+      kedudukan: kiri belakang
+      tingkap: barat
+      pintu: koridor
+      perabot:
+      - tilam
+      - rak
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: barat
+      pintu: belakang
+      perabot:
+      - dapur
+      - para periuk
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: belakang
+      tingkap: barat
+      pintu: dapur
+      perabot:
+      - pancuran
+      - kolah
+    - id: AN
+      fungsi: anjung
+      kedudukan: kiri hadapan
+      tingkap: timur
+      pintu: hadapan
+      perabot:
+      - kerusi rotan
+      - buaian
+    had_akses: Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003
+  prop:
+    ada: []
+    boleh_ditambah: []
+  objek_seks:
+    sedia:
+    - nama: tilam
+      simpan: B2 dan B3
+      fungsi: tapak utama
+      had: nipis, papan berderak
+    - nama: kain batik
+      simpan: almari
+      fungsi: penutup dan alas
+      had: pendek, mudah terheret
+    - nama: minyak urut
+      simpan: rak dapur
+      fungsi: pelincir dan wangian
+      had: melekit, perlu dilap
+    cadangan:
+    - bantal tambahan
+    - selimut
+    - tuala bersih
+    risiko_utama: null
   ciri_sensori:
     visual:
-    - Dinding kayu gelap, kusam, kilat minyak — papan peneroka asal
-    - Cahaya kuning dari mentol 40W (asal); kemudian lampu biasa — malam lebih terang dari asal tetapi masih gelap
-    - Tilam biru pudar di bilik depan, tilam coklat di bilik belakang
-    - Kain batik warna gelap sebagai selimut
-    - 'Bilik air: Dinding zink berkarat (bukan jubin penuh), lantai simen basah — bersambung dengan rumah'
+    - Dinding kayu gelap berkilat minyak, mentol kuning 40W
+    - Tilam biru pudar di B2, tilam coklat di B3
     auditori:
-    - Cengkerik malam, bunyi kipas papan berputar
-    - Azan Subuh dari Masjid Al-Awab/surau yang azannya jelas
-    - Bunyi motorsikal di lorong sesekali
-    - Bunyi kayu berderak bila rumah sejuk — papan lama
-    - Bunyi air dari paip/timba di bilik air
-    - Azan Masjid Al-Awab/surau didengar jelas dari R001.
+    - Cengkerik, kipas papan berputar, kayu berderak bila sejuk
+    - Azan Masjid Al-Awab jelas, bukan sayup
     olfaktori:
-    - 'Bau tetap: Minyak urut (serai + kayu cendana), kayu lama, debu'
-    - 'Bau kontekstual: Bau jantan muda (Nazri) di tilam, bau pepek wanita selepas intim, bau kemenyan Nek Odah'
-    - 'Bau selepas hujan: Kayu basah, tanah, daun mangga'
-    - 'Bau bilik air: Zink berkarat, sabun biasa, air — bersambung, bukan moden penuh'
+    - Minyak urut serai dan kayu cendana, kayu lama, debu
+    - Selepas hujan: kayu basah, daun mangga
     sentuhan:
-    - Lantai papan berderak, tidak rata — kayu peneroka asal
-    - Tilam lembut, lama, tengah cekung
-    - 'Suhu: Panas siang, sejuk malam (tiada kipas di bilik belakang)'
-    - 'Bilik air: Lantai simen basah, sejuk, licin; dinding zink panas siang — bersambung, bukan jubin penuh'
-    gasting:
-    - 'Dapur Nek Odah: Masakan kampung - asam pedas, ikan kering, sayur kebun - mudah, tradisi'
-    - 'Air rebusan: Herba kampung - daun mangga, serai, halia - rasa ubat, rasa warisan'
-    - 'Kopi O: Rutin pagi Nek Odah - kopi kampung, manis pekat, sebelum subuh'
-    - 'Selepas intim: Rasa peluh muda, rasa minyak urut di kulit - bau siang vs bau malam'
-    - 'Suasana hati dominan: Intim, sunyi, rahsia — rumah peneroka lama di hujung lorong'
-    - 'Waktu terbaik: Malam (selepas azan Isyak) hingga Subuh'
-    - 'Perubahan: Siang = rumah bidan (formal, sembuh); Malam = ruang rahsia (intim, terlarang)'
-    - 'Bezakan Maggie: Tiada petugas khidmat tetamu, tiada penebat bunyi — papan nipis, bunyi tembus, tetapi R003
-      yang didiami Rozita = bunyi mungkin didengar jiran'
-    - 'Tilam bilik depan: Saksi penurunan ilmu (Nek Odah), rawatan Rozita, rawatan Habibah'
-    - 'Tilam bilik belakang: Saksi tidur bersama (Habibah + kote dalam), intim penuh'
-    - 'Kerusi rotan: Tempat Nek Odah mengawasi, strategi, memberi ruang'
-    - 'Botol minyak urut: Penanda ilmu, penanda rawatan, penanda permulaan'
-    - 'Kain batik: Selimut, tutup, buka — peralihan dari siang ke malam'
-    - 'Fungsi jalan cerita: Pusat novel — tempat penurunan ilmu, rawatan, intim'
-    - 'Fungsi tema: Rumah sebagai sekolah dan bilik tidur serentak — siang sembuh, malam berdosa'
-    - 'Fungsi watak: Nek Odah sebagai pemilik ruang, Nazri sebagai murid yang kini mengajar'
-    - 'Tahap risiko: BERGANTUNG ADEGAN (hujung lorong tetapi R003 didiami Rozita)'
-    - 'Faktor risiko: Motorsikal lalu, Normah mungkin datang tanpa duga, azan Subuh'
-    - 'Privasi: 9/10 — PERIBADI'
-    - Rumah arwah suami Nek Odah (Haji Nordin), peneroka generasi pertama Felda Jitra (~1965)
-    - Tempat Nek Odah menerima ilmu dari neneknya
-    - Tempat penurunan ilmu kepada Nazri (Prolog I)
-    - Tilam yang sama — tiga generasi ilmu
-    - 'Ubah suai: 1 bilik asal → 4 bilik (tiga bilik tambahan); tandas luar → tandas dalam; bilik air zink → bilik
-      air bersambung dengan dinding zink'
-    - 'Nek Odah: Rumah = rumah arwah Datuk, rumah ilmu - tiga generasi di tilam yang sama; penjaga rahsia kampung'
-    - 'Nazri: Rumah = sekolah dan bilik tidur - siang belajar urut, malam belajar terlarang; pusat novel'
-    - 'Rozita: Rumah Nek Odah = tempat hidup semula - siang sembuh, malam berdosa; bukan rumah suami'
-    - 'Habibah: Rumah Nek Odah = tempat bayar dengan tubuh - siang rawat, malam intim; bukan rumah warak'
-    - 'Fasa 1 (Prolog I-III): Rumah Nek Odah aktif - pusat novel; penurunan ilmu, rawatan Rozita, rawatan Habibah;
-      siang sembuh, malam berdosa'
-    - 'Fasa 2 (Prolog IV-V): Rumah = tempat peralihan - Nazri mula mengajar (bukan murid lagi); Habibah datang semula
-      ke rumah sendiri'
-    - 'Lakukan: Gunakan kontras siang (sembuh) vs malam (berdosa) - rumah sebagai sekolah dan bilik tidur serentak'
-    - 'jangan: Jangan lupa kerusi rotan Nek Odah - dia mengawasi, strategi, memberi ruang'
-    - 'Inspirasi: Rumah peneroka Felda di hujung lorong - kayu, tilam, minyak urut; tiga generasi ilmu di tilam
-      yang sama'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
-  lapuk: false
-  id_lokasi: LOK-001
-  zon: kampung
-  tajuk: Rumah Nek Odah (Dikemas Kini)
-  garis_pandang: Tingkap B2 Nazri menghadap barat ke lorong belakang; tidak terlihat dari pintu atau tingkap R003.
+    - Lantai papan berderak dan tidak rata
+    - Tilam lembut tengah cekung; suhu sejuk malam
+    rasa:
+    - Masakan kampung, air rebusan herba, kopi O pekat
+  akses:
+    penuh:
+    - '#nekodah'
+    - '#nazri'
+    terhad:
+    - '#rozita'
+    - '#habibah'
+    dilarang:
+    - awam
+    waktu: Sepanjang masa; intim hanya malam
+  pintu_keluar:
+  - 1. Pintu hadapan, tidak berkunci siang, berkunci malam
+  - 2. Pintu dapur ke pokok mangga
+  - 3. Tingkap B2 dan B3 ke halaman belakang
+  ruang_bersebelahan:
+  - 'Hadapan timur: Lorong 1 Blok 3'
+  - 'Selatan: R003 Rozita, pusat 20.12 m'
+  - 'Barat dan utara: lorong belakang laterit, tiada rumah'
+  pemilik: Warisan arwah Haji Nordin, peneroka generasi pertama Felda Jitra
   pemetaan_lot:
     blok: 3
     lorong: 1
     baris: ganjil
     lot_ke: 1
-    sempadan_x_m:
-    - 0
-    - 50.29
-    sempadan_y_m:
-    - 0.0
-    - 20.12
-    pusat_m:
-    - 25.15
-    - 10.06
+    id_lot: R001
     pintu_hadapan: timur
     belakang: barat
     varian_rumah: 1
-    id_lot: R001
+    pusat_m:
+    - 25.15
+    - 10.06
     sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   bilik_dan_penghuni:
   - ruang: B1
     fasa_1_1996: Nek Odah
-    nota_kerja_london_belum_bermula: Nek Odah, sehingga ada keputusan
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Haji Nordin telah meninggal sebelum kisah ini
+    selepas_london: BELUM_DIPUTUSKAN
   - ruang: B2
     fasa_1_1996: Nazri
-    nota_kerja_london_belum_bermula: Kosong; Nazri di London
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Tingkap barat; tidak kelihatan dari R003
+    selepas_london: BELUM_DIPUTUSKAN
+    nota: Tingkap barat, tidak kelihatan dari R003
   - ruang: B3
-    fasa_1_1996: Tetamu / urut
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Ruang pelbagai guna menurut varian 1
+    fasa_1_1996: Tetamu dan urut
+    selepas_london: BELUM_DIPUTUSKAN
   - ruang: B4
     fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Tiada penghuni dinamakan
-  jumlah_bilik: 4
-  status_selepas_london: BELUM_DIPUTUSKAN; jangan tetapkan rumah kosong atau peristiwa kematian.
+    selepas_london: BELUM_DIPUTUSKAN
+  garis_pandang:
+    nampak:
+    - sesiapa melalui lorong belakang dari B2
+    - hujan
+    - gelap
+    tidak_nampak:
+    - pintu dan tingkap R003
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor: []
+  fungsi_naratif:
+    jalan_cerita:
+      jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
+      tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
+      per_watak:
+        nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
+        nazri: Murid yang kini mengajar; pusat novel
+        rozita: Tempat hidup semula, bukan rumah suami
+        habibah: Tempat bayar dengan tubuh, bukan rumah warak
+    tema: null
+    per_watak: {}
+  lapuk: false

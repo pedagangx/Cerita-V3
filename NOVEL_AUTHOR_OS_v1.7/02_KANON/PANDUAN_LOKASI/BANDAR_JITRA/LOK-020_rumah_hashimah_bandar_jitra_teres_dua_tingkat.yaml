@@ -4,9 +4,6 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
 lokasi:
-  id_lokasi: LOK-020
-  zon: bandar_jitra
-  tajuk: Rumah Hashimah — Bandar Jitra, rumah teres dua tingkat
   pencetus: '#rumahhashimah'
   nama_lain:
   - '#rumah_hashimah'
@@ -14,35 +11,54 @@ lokasi:
   - '#teresjitra'
   nama_lokasi: Rumah teres dua tingkat, Bandar Jitra (pekan Jitra), Kedah
   jenis: Rumah teres dua tingkat (privat)
+  zon: bandar_jitra
   penerangan_fizikal:
-  - 'Rumah teres dua tingkat tepi jalan utama Bandar Jitra — bukan Felda; dinding bata simen, bumbung genting'
-  - 'Tingkat bawah, ruang depan = kedai jahitan separa terbuka: meja jahit Singer lama + mesin overlock, manekin separuh badan, rak kain batik/kebaya, cermin penuh badan'
-  - 'Langsir kain urutan memisahkan ruang jahitan dari ruang tamu — privasi berlapis'
-  - 'Tingkat bawah, ruang tamu: sofa tebal, TV, hiasan dinding keluarga (gambar Nek Odah, Halimah, Hashimah zaman muda)'
-  - 'Tingkat bawah, dapur belakang: dapur gas, meja makan bulat, pintu belakang ke laman simen kecil dengan tali baju'
-  - 'Tingkat bawah, bilik air tetamu kecil di bawah tangga'
-  - 'Tangga simen ke tingkat atas — anak tangga ketiga dan ketujuh berbunyi (penanda bunyi)'
-  - 'Tingkat atas, bilik utama (Hashimah): katil queen, almari kayu, mesin jahit simpanan'
-  - 'Tingkat atas, bilik Aisyah: katil queen, meja solek, gambar perkahwinan di dinding'
-  - 'Tingkat atas, bilik Balqis: katil bujang, rak buku teks diploma, tingkap menghadap lorong belakang'
-  - 'Tingkat atas, bilik air utama: dinding nipis (papan lapis), bunyi paip jelas kedengaran'
-  - 'Tingkat atas, ruang kecil hujung tangga: seterika, bakul kain, cermin panjang'
-  pemilik:
-  - Hashimah (milik sendiri — beli hasil simpanan jahitan + wang Rashid dari kerja lori jarak jauh)
-  akses:
-  - Hashimah, Aisyah, Balqis (penuh)
-  - Zamri (menantu — jarang, hanya bila pulang dari Sabah)
-  - Nazri (sepupu — datang atas urusan ilmu/kain)
-  - pelanggan jahitan (ruang depan sahaja, waktu siang)
-  pintu_keluar:
-  - '1. Pintu depan — terus ke ruang jahitan (pelanggan masuk sini)'
-  - '2. Pintu belakang — dapur ke laman simen, tali baju, pagar zink rendah ke lorong belakang'
-  - '3. Tingkap bilik Balqis (tingkat atas) — menghadap lorong belakang, tinggi pinggang'
-  - '4. Tangga simen dalam rumah — satu-satunya laluan antara tingkat bawah dan atas; berbunyi di anak ketiga dan ketujuh'
-  ruang_bersebelahan:
-  - 'Rumah teres sebelah (kiri): keluarga Cina kedai runcit — bunyi radio + motor penghantaran pagi'
-  - 'Rumah teres sebelah (kanan): kosong (kedai tutup) — senyap'
-  - 'Jalan utama: kenderaan lalu-lalang, bunyi bas Jitra-Kuala Kedah'
+  - Rumah teres dua tingkat tepi jalan utama Bandar Jitra — bukan Felda; dinding bata simen, bumbung genting
+  - 'Tingkat bawah, ruang depan = kedai jahitan separa terbuka: meja jahit Singer lama + mesin overlock, manekin
+    separuh badan, rak kain batik/kebaya, cermin penuh badan'
+  - Langsir kain urutan memisahkan ruang jahitan dari ruang tamu — privasi berlapis
+  - 'Tingkat bawah, ruang tamu: sofa tebal, TV, hiasan dinding keluarga (gambar Nek Odah, Halimah, Hashimah zaman
+    muda)'
+  - 'Tingkat bawah, dapur belakang: dapur gas, meja makan bulat, pintu belakang ke laman simen kecil dengan tali
+    baju'
+  - Tingkat bawah, bilik air tetamu kecil di bawah tangga
+  prop:
+    ada:
+    - nama: mesin jahit
+      simpan: JD
+      guna: bunyi dan kerja
+    - nama: langsir kain
+      simpan: RT
+      guna: privasi berlapis
+    - nama: cermin penuh badan
+      simpan: JD
+      guna: pandang diri
+    - nama: manekin
+      simpan: JD
+      guna: bentuk badan
+    boleh_ditambah:
+    - kain batik
+    - bantal
+    - selimut
+  objek_seks:
+    sedia:
+    - nama: katil queen
+      simpan: B1
+      fungsi: tapak utama
+      had: spring
+    - nama: sofa tebal
+      simpan: RT
+      fungsi: alternatif
+      had: tebal, rendah
+    - nama: langsir kain
+      simpan: RT
+      fungsi: privasi
+      had: boleh ditarik
+    cadangan:
+    - kain batik
+    - bantal
+    - selimut
+    risiko_utama: Kedai jahitan di depan — pelanggan boleh datang; langsir berlapis tetapi nipis; jalan utama
   ciri_sensori:
     visual:
     - cahaya neon putih ruang jahitan (siang + malam)
@@ -63,6 +79,91 @@ lokasi:
     - kain urutan licin di meja jahit
     - baju belum siap berpin jarum
     - susur tangan tangga kayu licin
-  risiko_intim: 'DUA TINGKAT + bilik air dinding nipis = bunyi paip dan langkah tangga terdengar; tetapi tingkat atas beri pemisahan dari ruang jahitan depan. Pelanggan boleh datang bila-bila masa siang; jiran kedai runcit buka awal. Aisyah/Balqis balik = pintu depan terus ke ruang tengah — tiada amaran masa. Anak tangga berbunyi = penanda pergerakan antara tingkat.'
-  fungsi_naratif: 'rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar'
-  nota: 'Bandar Jitra bukan Felda Jitra — pembeza kelas/suara: rumah simen dua tingkat bandar vs rumah kayu peneroka Nek Odah; jiran kedai bukan jiran kampung. Dikemas kini 29 Nov 2026 (arahan pengarang): rumah teres dua tingkat, pemilik dinamakan Hashimah (dahulu Normah).'
+  akses:
+  - Hashimah, Aisyah, Balqis (penuh)
+  - Zamri (menantu — jarang, hanya bila pulang dari Sabah)
+  - Nazri (sepupu — datang atas urusan ilmu/kain)
+  - pelanggan jahitan (ruang depan sahaja, waktu siang)
+  pintu_keluar:
+  - 1. Pintu depan — terus ke ruang jahitan (pelanggan masuk sini)
+  - 2. Pintu belakang — dapur ke laman simen, tali baju, pagar zink rendah ke lorong belakang
+  - 3. Tingkap bilik Balqis (tingkat atas) — menghadap lorong belakang, tinggi pinggang
+  - 4. Tangga simen dalam rumah — satu-satunya laluan antara tingkat bawah dan atas; berbunyi di anak ketiga dan
+    ketujuh
+  ruang_bersebelahan:
+  - 'Rumah teres sebelah (kiri): keluarga Cina kedai runcit — bunyi radio + motor penghantaran pagi'
+  - 'Rumah teres sebelah (kanan): kosong (kedai tutup) — senyap'
+  - 'Jalan utama: kenderaan lalu-lalang, bunyi bas Jitra-Kuala Kedah'
+  pemilik:
+  - Hashimah (milik sendiri — beli hasil simpanan jahitan + wang Rashid dari kerja lori jarak jauh)
+  fungsi_naratif:
+    jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang jahitan
+      malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar
+    tema: null
+    per_watak: {}
+  lapuk: false
+  privasi: 6
+  pelan_lantai:
+    jumlah_bilik: 3
+    susun_atur:
+    - id: JD
+      fungsi: ruang jahitan
+      kedudukan: bawah hadapan
+      tingkap: jalan
+      pintu: hadapan
+      perabot:
+      - meja jahit Singer
+      - mesin overlock
+      - manekin
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: bawah tengah
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - sofa tebal
+      - TV
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: atas
+      tingkap: jalan
+      pintu: koridor
+      perabot:
+      - katil queen
+      - almari
+    - id: B2
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: belakang
+      pintu: koridor
+      perabot:
+      - katil single
+    - id: D1
+      fungsi: dapur
+      kedudukan: bawah belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot:
+      - dapur
+      - meja bulat
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: atas
+      tingkap: null
+      pintu: koridor
+      perabot:
+      - pancuran
+      - kolah
+    had_akses: null
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Kedai jahitan di depan — pelanggan boleh datang
+    - langsir berlapis tetapi nipis
+    - jalan utama
+  garis_pandang:
+    nampak:
+    - jalan utama dari JD
+    - laluan masuk
+    tidak_nampak:
+    - bilik atas dari RT

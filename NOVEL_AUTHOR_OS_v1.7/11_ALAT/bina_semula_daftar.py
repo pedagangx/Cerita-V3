@@ -35,6 +35,21 @@ LALAI_METADATA = {
     '02_KANON/PETA_FASA_LOKASI.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_NOVEL.yaml', '02_KANON/TAKWIM_KRONOLOGI.yaml']),
     '00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.5.md': ('KAWALAN', 'SISTEM', ['00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md', 'BACA_DAHULU.md']),
     '00_KAWALAN/SKEMA_ARTIFAK/skema_segmen_prosa.yaml': ('KAWALAN', 'SISTEM', ['00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml', '11_ALAT/penghurai_dan_pembaik_respons.py', '11_ALAT/penyusun_segmen.py']),
+    '00_KAWALAN/SKEMA_LOKASI_V2.yaml': ('KAWALAN', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '11_ALAT/seragam_lokasi.py']),
+    '09_REKOD/RANGKA/u01-perm.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u01.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u02-perm.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u03-perm.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u03.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u04-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u04-perm.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u05-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u06-pakej-kanon.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '09_REKOD/RANGKA/u07-pakej-kanon.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py', 'sistem_pengarang.py']),
+    '02_KANON/_ARKIB/LOKASI/v1_2026-12-10/SEBAB.md': ('DOKUMENTASI', 'SISTEM', ['02_KANON/_ARKIB/BACA_DAHULU.md']),
+    '00_KAWALAN/PAKEJ_KANON_ADEGAN.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py', '00_KAWALAN/PANDUAN_RANGKA_ADEGAN.md']),
+    '11_ALAT/bina_pakej_kanon.py': ('ALAT', 'SISTEM', ['00_KAWALAN/PAKEJ_KANON_ADEGAN.yaml', 'sistem_pengarang.py']),
+    '02_KANON/_ARKIB/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml']),
     '00_KAWALAN/SKEMA_PAKEJ_KONTEKS.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py']),
     '00_KAWALAN/DASAR_KONTEKS.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py']),
     '00_KAWALAN/PROFIL_KEUPAYAAN_MODEL.yaml': ('KAWALAN', 'SISTEM', ['01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml', '11_ALAT/pembina_pakej_konteks.py', '11_ALAT/penyusun_arahan.py', '11_ALAT/semak_rintis.py']),
@@ -71,14 +86,11 @@ LALAI_METADATA = {
     '00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '00_KAWALAN/DAFTAR_LALUAN.yaml', 'BACA_DAHULU.md']),
     '12_RINTIS/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md', '10_UJIAN/uji_pelaksanaan_v15.py']),
     '09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['11_ALAT/kitar_hayat_artifak.py', '11_ALAT/pelaksana_audit_mutu.py']),
-    '09_REKOD/RANGKA/u01.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
-    '09_REKOD/RANGKA/u01-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
-    '09_REKOD/RANGKA/u02-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
-    '09_REKOD/RANGKA/u03.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
-    '09_REKOD/RANGKA/u03-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
-    '09_REKOD/RANGKA/u04-perm.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
-    '09_REKOD/RANGKA/u04-pakej.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
-    '09_REKOD/RANGKA/u05-pakej.yaml': ('REKOD', 'PROJEK', ['sistem_pengarang.py', '11_ALAT/penterjemah_rangka.py']),
+    '11_ALAT/seragam_lokasi.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '02_KANON/PANDUAN_LOKASI.yaml']),
+    '11_ALAT/jana_pelan_lantai.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '02_KANON/PANDUAN_LOKASI.yaml']),
+    '11_ALAT/isi_pelan_bukan_felda.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '02_KANON/PANDUAN_LOKASI.yaml']),
+    '11_ALAT/isi_pelan_awam.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '02_KANON/PANDUAN_LOKASI.yaml']),
+    '11_ALAT/lengkap_lokasi.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '02_KANON/PANDUAN_LOKASI.yaml']),
     '09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml.bak': ('REKOD', 'PROJEK', ['09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml']),
     'PERALIHAN_v1.3_KE_v1.4.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md']),
     'REKOD_PEMBINAAN_DAN_UJIAN.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md', 'STATUS_PELAKSANAAN.md']),
@@ -114,6 +126,10 @@ def utama():
         if laluan_fail.startswith('02_KANON/PANDUAN_WATAK/'):
             lalai_kelas, lalai_kuasa_rujukan = 'KANON', 'KANON'
             lalai_pengguna_fail = ['02_KANON/PANDUAN_WATAK.yaml']
+        # Fail arkib kanon: disimpan untuk sejarah, bukan konteks lalai.
+        if laluan_fail.startswith('02_KANON/_ARKIB/'):
+            lalai_kelas, lalai_kuasa_rujukan = 'ARKIB', 'KANON'
+            lalai_pengguna_fail = ['02_KANON/_ARKIB/BACA_DAHULU.md']
         # Fail lokasi individu: dirujuk oleh indeks lokasi (02_KANON/PANDUAN_LOKASI.yaml),
         # yang pula dirujuk oleh enjin dan laluan.
         if laluan_fail.startswith('02_KANON/PANDUAN_LOKASI/'):

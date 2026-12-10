@@ -1,0 +1,64 @@
+id_dokumen: PAKEJ_KANON_ADEGAN
+versi: 1.0.0
+tujuan: Bahan rujukan wajib semasa menyemak dan menulis adegan — watak, lokasi, benih tertangguh, umur, peristiwa dunia.
+dibina_oleh: 11_ALAT/bina_pakej_kanon.py
+cara_pakai:
+- Jalankan rangka adegan seperti biasa.
+- Jalankan bina_pakej_kanon.py dengan permintaan dan fail keluaran.
+- Lampirkan fail keluaran bersama pakej konteks dan arahan.
+- Semasa semakan, sahkan setiap item dalam senarai_semak_semakan.
+laluan_sumber:
+  watak: 02_KANON/PANDUAN_WATAK
+  lokasi: 02_KANON/PANDUAN_LOKASI
+  benih: Cerita/02_dinamik/seed-tracker.md
+  umur: dikira daripada watak.kelahiran_tarikh dan masa adegan
+  peristiwa_dunia: 02_KANON/TAKWIM_KRONOLOGI.yaml
+  peristiwa_cerita: 05_KEADAAN/LEJAR_PERISTIWA.yaml
+  keadaan_watak: 05_KEADAAN/KEADAAN_WATAK.yaml
+medan_keluaran:
+  adegan:
+    id_bab: teks
+    id_adegan: teks
+    masa: ISO 8601 dengan zon
+    pov: id watak
+  watak:
+  - id: WATAK-###
+    nama: teks
+    umur_pada_adegan: integer
+    hari_lahir: tarikh
+    peranan_dalam_adegan: teks
+    suara: teks ringkas
+    profil_dialek: teks
+    status_hubungan: teks
+    skor_tabu_semasa: integer atau null
+    pengetahuan_pada_masa: senarai fakta yang diketahui
+    tidak_tahu: senarai fakta yang belum diketahui
+  lokasi:
+    id: LOK-###
+    nama: teks
+    privasi: integer
+    risiko_intim: teks
+    prop_sedia: senarai
+    objek_seks: senarai
+    garis_pandang: peta
+  benih_tertangguh:
+  - id: S##
+    benih: teks
+    status: DITANAM, DIAKUI atau DITUNTUN
+    tindakan_disarankan: tanam, akui, tuntun atau bayar
+  peristiwa_dunia:
+  - tarikh: teks
+    peristiwa: teks
+    jarak_dari_adegan: teks
+  keadaan_masa:
+    jam_cerita: teks
+    musim: teks
+    cuaca: teks
+senarai_semak_semakan:
+- Nama dan panggilan setiap watak tepat.
+- Umur sepadan dengan masa adegan, bukan masa hari ini.
+- Persetujuan aktif ada bila perlu.
+- Setiap benih tertangguh ada tindakan atau sebab ditunda.
+- Tiada peristiwa dunia bercanggah dengan tarikh.
+- Prop dan objek seks hanya yang ada dalam lokasi.
+- Tiada fakta yang watak POV belum tahu.

@@ -1,0 +1,53 @@
+id_dokumen: LOK-023
+id_lokasi: LOK-023
+status: DILULUSKAN
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  id_lokasi: LOK-023
+  zon: bandar_jitra
+  tajuk: Panggung Wayang Bandar Jitra — panggung moreng satu tingkat era 1996
+  pencetus: '#panggungwayang'
+  nama_lain:
+  - '#wayangjitra'
+  - '#panggung'
+  nama_lokasi: Panggung Wayang Bandar Jitra (pekan Jitra), Kedah
+  jenis: Panggung wayang awam (komersial — tiket)
+  penerangan_fizikal:
+  - 'Satu tingkat, ~300 kerusi kayu berlapik kain rosak — baris belakang paling gelap dan paling sunyi'
+  - 'Kipas berdiri di lorong tengah + kipas siling besar — TIADA air-cond (panggung moreng zaman VCD, hampir nazak)'
+  - 'Skrin kain besar; projektor 35mm dari bilik kecil atas belakang — beam dengan habuk dalam cahaya'
+  - '3 sesi sehari (petang ~3, ~6, ~9); tiket RM2.50; kaunter tiket kayu + gerai kecil depan: kacang tiga sudut kon kertas + air kotak'
+  - 'Pintu dua daun kayu berat dengan kain gelap menahan cahaya; lorong tepi sempit'
+  - 'Bilik air belakang: tandas kecil, lampu kuning, singki dengan cermin kabur, pintu berkunci — satu-satunya ruang bersendirian'
+  - 'Papan tanda tayangan dicat tangan; poster filem lama pudar depan panggung'
+  pemilik:
+  - 'Pengurus panggung tempatan (keluarga lama Bandar Jitra) — filem lama yang pasti laku ditayang semula'
+  akses:
+  - 'Umum (tiket RM2.50, sesi 3/6/9)'
+  - 'Farah + Nazri (Sabtu 18 Mei 1996, sesi 6:00ptg, baris belakang — Bab 08 D4)'
+  pintu_keluar:
+  - '1. Pintu dua daun kayu depan — ke jalan utama Bandar Jitra'
+  - '2. Pintu belakang lorong tepi — ke bilik air + kawasan belakang panggung'
+  ruang_bersebelahan:
+  - 'Kedai kopi Cina sebelah; jalan utama Jitra; stesen bas dalam jarak berjalan (bas kampung terakhir ~5ptg)'
+  ciri_sensori:
+    visual:
+    - cahaya skrin kelip-kelip atas muka penonton; beam projektor dengan habuk
+    - gelap hampir penuh baris belakang; kerusi lapik kain rosak
+    bunyi:
+    - projektor berdetak dari bilik atas belakang; muzik + dialog filem = topeng bunyi
+    - kerusi kayu berderit; kipas berdengung
+    bau:
+    - kacang tiga sudut panggang; habuk lama; minyak wangi murah Farah
+    sentuh:
+    - armrest kayu boleh diangkat; kain kerusi hangat; hening bergetar bila muzik kuat
+  fungsi_gas:
+  - 'Kegelapan = kebenaran (kanun ruang-GAS): panggung hampir kosong (6-7 penontoon, semua jauh depan) = privasi baris belakang'
+  - 'Topeng bunyi filem: muzik tema + adegan emosi menutup bunyi dua-dua'
+  - 'Risiko halus: penjaga dengan torch lalu; penonton lain; filem berhenti tiba-tiba (filem 35mm putus)'
+  era_1996:
+  - 'Zaman VCD membunuh panggung kampung — tayangan kedua filem lama yang pasti laku (SEMBILU II, asal 1 Jun 1995)'
+  - 'Tiada telefon bimbit; tiket kayu; kon kertas kacang; air kotak'
+  sejarah_adegan:
+  - 'Bab 08 D4 (Sabtu 18 Mei 1996): Farah intim #1 — klimaks atas rangsangan tangan Nazri sahaja, seluar jeans kekal dipakai basah tembus; Farah ke bilik air bersihkan selepas (KEPUTUSAN-084)'

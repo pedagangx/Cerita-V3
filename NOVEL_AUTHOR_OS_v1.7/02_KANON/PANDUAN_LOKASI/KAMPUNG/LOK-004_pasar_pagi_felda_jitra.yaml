@@ -11,22 +11,43 @@ lokasi:
   - '#pasar_pagi'
   nama_lokasi: Pasar pagi Felda Jitra
   jenis: Awam
+  zon: kampung
   penerangan_fizikal:
   - Pasar pagi di kawasan Felda, gerai kayu/simen, kanopi terpal
   - 'Gerai ikan: Rozita & Lokman, tong ikan, timbang, pisau, ais'
   - Gerai sayur, gerai kain, gerai kuih
   - 'Tempat duduk: bangku kayu, meja lipat'
   - Lorong sempit antara gerai
-  pemilik:
-  - '- Status: Sewa gerai'
-  akses:
-  - 'Akses penuh: Awam'
-  - 'Waktu: 5 pagi – 10 pagi (paling sibuk 6-8 pagi)'
-  pintu_keluar:
-  - 1. Pintu hadapan — dari jalan utama, masuk ke lorong gerai
-  - 2. Pintu belakang — ke kawasan parkir, lori ikan
-  - 3. Lorong sisi — antara gerai, sempit
-  ruang_bersebelahan: []
+  prop:
+    ada:
+    - nama: kanopi terpal
+      simpan: lorong
+      guna: naung
+    - nama: tong ikan
+      simpan: G2
+      guna: simpan hasil
+    - nama: timbang
+      simpan: G2
+      guna: transaksi
+    boleh_ditambah:
+    - tikar
+    - guni
+    - tuala
+  objek_seks:
+    sedia:
+    - nama: stor gerai
+      simpan: belakang
+      fungsi: ruang tertutup sementara
+      had: sempit, gelap
+    - nama: lorong sisi
+      simpan: G1
+      fungsi: berdiri
+      had: sempit, laluan orang
+    cadangan:
+    - tikar
+    - guni
+    - tuala
+    risiko_utama: Awam sepenuhnya; jiran nampak dan dengar; bau ikan; lorong sempit
   ciri_sensori:
     visual:
     - Kanopi terpal biru, cahaya matahari tembus di tepi
@@ -47,45 +68,73 @@ lokasi:
     - 'Lantai simen: basah, licin, berlumut'
     - 'Permukaan gerai: papan basah, sisik ikan'
     - 'Suhu: Panas lembap (pagi tropika)'
-    gasting:
+    rasa:
     - 'Kuih pagi: Kuih muih gerai kuih - kuih talam, kuih lapis, kuih seri muka - rasa sarapan kampung'
     - 'Kopi O: Kopi kampung di gerai kopi - manis pekat, rasa pagi pasar'
     - 'Ikan: Ikan kembung, ikan pari, ikan tenggiri - rasa laut, rasa segar'
     - 'Buah: Buah tempatan di gerai buah - rambutan, langsat, durian (musim) - rasa kampung'
-    - 'Suasana hati dominan: Sibuk, riuh, mesra'
-    - 'Waktu terbaik: 6-8 pagi (paling sibuk, paling mesra)'
-    - 'Perubahan: Awal pagi = lori ikan, sepi; 6-8 = sibuk, mesra; 9-10 = reda, baki'
-    - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
-    - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
-    - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'
-    - 'Fungsi jalan cerita: Tempat watak wanita bertemu — Halimah, Rozita, Habibah bersembang, berbisik'
-    - 'Fungsi tema: Pasar sebagai ruang awam di mana rahsia tersembunyi di sebalik senyum'
-    - 'Fungsi watak: Rozita di pasar = isteri penjual ikan yang cerah; Halimah = ibu yang bangga; Habibah
-      = janda warak yang mencari ubat'
-    - 'Tahap risiko: RENDAH untuk intim (awam), TINGGI untuk penemuan (jiran nampak, dengar)'
-    - 'Privasi: 1/10 — AWAM'
-    - 'Rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat
-      dengar berita, tempat bisik rahsia'
-    - 'Halimah: Pasar = tempat beli ikan, tempat jumpa kawan - ibu yang bangga; tetapi juga tempat berbisik
-      tentang Nazri'
-    - 'Habibah: Pasar = tempat cari ubat, tempat jumpa Rozita - janda warak; tetapi juga tempat dengar
-      berita kampung'
-    - 'Fasa 1 (Prolog I-III): Pasar aktif - watak wanita bertemu, bersembang, berbisik; ruang awam di
-      mana rahsia tersembunyi'
-    - 'Fasa 2 (Prolog IV-V): Pasar = tempat berita - Nazri pergi London, jiran mula bisik; Halimah bangga
-      tetapi rindu'
-    - 'Fasa 3 (Selingan 01-15): Pasar berjalan - Rozita terus jual ikan, Habibah terus cari ubat; Halimah
-      beli ikan seorang'
-    - 'Fasa 4 (Bab 01+): Pasar = tempat kepulangan - Nazri kembali, jiran mula gosip; pasar sebagai ruang
-      saksi kampung'
-    - 'Lakukan: Gunakan pasar sebagai ruang awam di mana rahsia tersembunyi di sebalik senyum - bukan
-      tempat intim'
-    - 'jangan: Jangan lupa risiko penemuan - jiran nampak, jiran dengar, gosip bermula'
-    - 'Inspirasi: Pasar pagi Felda - kanopi terpal, gerai kayu, lorong sempit; ikan, sayur, kuih, kain'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
+  akses:
+  - 'Akses penuh: Awam'
+  - 'Waktu: 5 pagi – 10 pagi (paling sibuk 6-8 pagi)'
+  pintu_keluar:
+  - 1. Pintu hadapan — dari jalan utama, masuk ke lorong gerai
+  - 2. Pintu belakang — ke kawasan parkir, lori ikan
+  - 3. Lorong sisi — antara gerai, sempit
+  pemilik:
+  - '- Status: Sewa gerai'
   lapuk: false
-  id_lokasi: LOK-004
-  zon: kampung
-  tajuk: Pasar Pagi Felda Jitra
+  privasi: 1
+  pelan_lantai:
+    susun_atur:
+    - id: G1
+      fungsi: lorong gerai
+      kedudukan: tengah
+      tingkap: null
+      pintu: lorong
+      perabot:
+      - gerai kayu
+      - kanopi terpal
+    - id: G2
+      fungsi: gerai ikan
+      kedudukan: hujung
+      tingkap: null
+      pintu: lorong
+      perabot:
+      - tong ikan
+      - timbang
+      - pisau
+    - id: G3
+      fungsi: kawasan parkir
+      kedudukan: belakang
+      tingkap: null
+      pintu: pintu belakang
+      perabot:
+      - lori ikan
+    had_akses: null
+  risiko_intim:
+    tahap: TINGGI
+    faktor:
+    - Awam sepenuhnya
+    - jiran nampak dan dengar
+    - bau ikan
+    - lorong sempit
+  garis_pandang:
+    nampak:
+    - lorong gerai dari jalan
+    - kawasan parkir
+    tidak_nampak:
+    - belakang kanopi dari lorong
+  ruang_bersebelahan: []
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat dengar
+        berita, tempat bisik rahsia
+      halimah: Pasar = tempat beli ikan, tempat jumpa kawan - ibu yang bangga; tetapi juga tempat berbisik tentang
+        Nazri
+      habibah: Pasar = tempat cari ubat, tempat jumpa Rozita - janda warak; tetapi juga tempat dengar berita kampung
+  nota_penulisan:
+  - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
+  - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
+  - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'

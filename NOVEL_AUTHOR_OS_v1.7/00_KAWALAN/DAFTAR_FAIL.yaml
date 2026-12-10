@@ -270,6 +270,16 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/penyemak_syarat_pelaksanaan.py
+- id_dokumen: FAIL-00-KAWALAN-PAKEJ-KANON-ADEGAN-YAML
+  laluan_fail: 00_KAWALAN/PAKEJ_KANON_ADEGAN.yaml
+  kelas_kandungan: KAWALAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/PANDUAN_RANGKA_ADEGAN.md
+  - 11_ALAT/bina_pakej_kanon.py
 - id_dokumen: FAIL-00-KAWALAN-PENGARANG-SISTEM-INDUK-MD
   laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
   kelas_kandungan: KAWALAN
@@ -433,6 +443,16 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_JENIS_ARTIFAK.yaml
   - 11_ALAT/penghurai_dan_pembaik_respons.py
   - 11_ALAT/penyusun_segmen.py
+- id_dokumen: FAIL-00-KAWALAN-SKEMA-LOKASI-V2-YAML
+  laluan_fail: 00_KAWALAN/SKEMA_LOKASI_V2.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 11_ALAT/seragam_lokasi.py
 - id_dokumen: FAIL-00-KAWALAN-ARTIFAK-METADATA-SKEMA-YAML
   laluan_fail: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
   kelas_kandungan: KAWALAN
@@ -1352,6 +1372,250 @@ senarai_fail:
   - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
   - 04_ENJIN/07_ENJIN_PLOT_TERPERINCI.yaml
   - 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
+- id_dokumen: FAIL-02-KANON-ARKIB-BACA-DAHULU-MD
+  laluan_fail: 02_KANON/_ARKIB/BACA_DAHULU.md
+  kelas_kandungan: DOKUMENTASI
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-BANDAR-LOK-011-RUMAH-KELUARGA-DATO-RAZALI-KLANG-LEMBAH-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/BANDAR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-BANDAR-JITRA-LOK-020-RUMAH-HASHIMAH-BANDAR-JITRA-TERES-DUA-TINGKAT-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-BANDAR-JITRA-LOK-023-PANGGUNG-WAYANG-BANDAR-JITRA-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-BANDAR-JITRA-LOK-024-RUMAH-AMINAH-BANDAR-JITRA-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-001-RUMAH-NEK-ODAH-DIKEMAS-KINI-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-001_rumah_nek_odah_dikemas_kini.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-002-RUMAH-ROZITA-DIKEMAS-KINI-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-003-RUMAH-HABIBAH-DIKEMAS-KINI-ANAK-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-004-PASAR-PAGI-FELDA-JITRA-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-004_pasar_pagi_felda_jitra.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-005-MASJID-AL-AWAB-MASJID-KAMPUNG-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-005_masjid_al_awab_masjid_kampung.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-006-RUMAH-HALIMAH-DIKEMAS-KINI-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-007-RUMAH-WAHIDA-NAJMUDDIN-BAHARU-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-008-KUARTERS-GURU-SURAYA-BAHARU-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-008_kuarters_guru_suraya_baharu.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-009-RUMAH-NAIMAH-DIKEMAS-KINI-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-010-BELAKANG-RUMAH-HALIMAH-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-010_belakang_rumah_halimah.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-021-SMK-RANCANGAN-FELDA-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-021_smk_rancangan_felda.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-022-PASAR-PAGI-FELDA-JITRA-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-022_pasar_pagi_felda_jitra.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-025-RUMAH-FARAH-FELDA-JITRA-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-025_rumah_farah_felda_jitra.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-LONDON-LOK-012-RUMAH-MAGGIE-RUMAH-TERES-BATA-MERAH-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-LONDON-LOK-013-PANGSAPURI-ROSLINA-GREAT-DOVER-STREET-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-LONDON-LOK-014-ASRAMA-AMIRAH-INTERNATIONAL-HALL-BLOOMSBURY-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-LONDON-LOK-015-PANGSAPURI-CLARIS-GREAT-DOVER-SOUTHWARK-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-LONDON-LOK-016-BILIK-NATALIE-ASRAMA-PELAJAR-UK-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-LONDON-LOK-017-PERPUSTAKAAN-KINGS-COLLEGE-LONDON-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-LONDON-LOK-018-ESTET-KELUARGA-CLARKE-LUAR-BANDAR-ENGLAND-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-PULAU-PINANG-LOK-026-HOTEL-MURAH-GEORGETOWN-PULAU-PINANG-YAML
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-SEBAB-MD
+  laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/SEBAB.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-03-GAYA-KEINTIMAN-GAYA-BATAS-YAML
   laluan_fail: 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
   kelas_kandungan: GAYA
@@ -3594,6 +3858,7 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U01-YAML
@@ -3604,6 +3869,7 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U02-PERM-YAML
@@ -3614,6 +3880,7 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U03-PERM-YAML
@@ -3624,6 +3891,7 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U03-YAML
@@ -3634,6 +3902,7 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U04-PAKEJ-YAML
@@ -3644,6 +3913,7 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U04-PERM-YAML
@@ -3654,6 +3924,7 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U05-PAKEJ-YAML
@@ -3664,7 +3935,28 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - 11_ALAT/penterjemah_rangka.py
+  - sistem_pengarang.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U06-PAKEJ-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u06-pakej-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
+  - sistem_pengarang.py
+- id_dokumen: FAIL-09-REKOD-RANGKA-U07-PAKEJ-KANON-YAML
+  laluan_fail: 09_REKOD/RANGKA/u07-pakej-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
   - sistem_pengarang.py
 - id_dokumen: FAIL-09-REKOD-LALUAN-PELAKSANAAN-REKOD-YAML
   laluan_fail: 09_REKOD/REKOD_PELAKSANAAN_LALUAN.yaml
@@ -3983,6 +4275,16 @@ senarai_fail:
   dirujuk_oleh:
   - 11_ALAT/penguncian_v16.py
   - 11_ALAT/transaksi_v16.py
+- id_dokumen: FAIL-11-ALAT-BINA-PAKEJ-KANON-PY
+  laluan_fail: 11_ALAT/bina_pakej_kanon.py
+  kelas_kandungan: ALAT
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/PAKEJ_KANON_ADEGAN.yaml
+  - sistem_pengarang.py
 - id_dokumen: FAIL-11-ALATAN-BINA-SEMULA-DAFTAR-PY
   laluan_fail: 11_ALAT/bina_semula_daftar.py
   kelas_kandungan: ALAT
@@ -4001,6 +4303,36 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - PENYELENGGARA
+- id_dokumen: FAIL-11-ALAT-ISI-PELAN-AWAM-PY
+  laluan_fail: 11_ALAT/isi_pelan_awam.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - sistem_pengarang.py
+- id_dokumen: FAIL-11-ALAT-ISI-PELAN-BUKAN-FELDA-PY
+  laluan_fail: 11_ALAT/isi_pelan_bukan_felda.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - sistem_pengarang.py
+- id_dokumen: FAIL-11-ALAT-JANA-PELAN-LANTAI-PY
+  laluan_fail: 11_ALAT/jana_pelan_lantai.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - sistem_pengarang.py
 - id_dokumen: FAIL-11-ALAT-KATALOG-RUJUKAN-PY
   laluan_fail: 11_ALAT/katalog_rujukan.py
   kelas_kandungan: MODUL_V16
@@ -4050,6 +4382,16 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/penyusun_arahan.py
+- id_dokumen: FAIL-11-ALAT-LENGKAP-LOKASI-PY
+  laluan_fail: 11_ALAT/lengkap_lokasi.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - sistem_pengarang.py
 - id_dokumen: FAIL-11-ALATAN-LULUSKAN-ARTIFAK-PY
   laluan_fail: 11_ALAT/luluskan_artifak.py
   kelas_kandungan: ALAT
@@ -4222,6 +4564,16 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/uji_pelaksanaan_v15.py
+  - sistem_pengarang.py
+- id_dokumen: FAIL-11-ALAT-SERAGAM-LOKASI-PY
+  laluan_fail: 11_ALAT/seragam_lokasi.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
   - sistem_pengarang.py
 - id_dokumen: FAIL-11-ALAT-STORAN-BERJURNAL-PY
   laluan_fail: 11_ALAT/storan_berjurnal.py

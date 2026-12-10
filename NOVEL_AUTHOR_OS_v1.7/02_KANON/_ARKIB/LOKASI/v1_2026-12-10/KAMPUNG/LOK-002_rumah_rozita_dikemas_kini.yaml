@@ -1,0 +1,150 @@
+id_dokumen: LOK-002
+id_lokasi: LOK-002
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#rumahrozita'
+  nama_lain:
+  - '#rumah_ita'
+  - '#bilik_rozita'
+  nama_lokasi: Rumah peneroka Felda Rozita & Lokman, Felda Jitra
+  jenis: Rumah (separa privat)
+  penerangan_fizikal:
+  - Lot R003; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah papan peneroka Felda kecil, berhampiran gerai ikan — rumah asal 1 bilik, ubah suai 4 bilik
+  - 'Ruang tamu: Jadi ruang jual ikan — tong ikan, bakul, timbang, meja gerai'
+  - 'Dapur: dapur kecil, dapur gas tabung (ubah suai dari minyak tanah), peti sejuk satu pintu'
+  - 'Halaman depan: Tong ikan, bakul, timbang, meja gerai — gerai ikan beroperasi'
+  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
+    bilik air — bukan jubin penuh. Mandi paip. Sejuk, angin masuk'
+  - 'Tandas**: Di dalam rumah selepas ubah suai (jamban duduk), bukan lagi cangkung di luar'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, pinjaman AgroBank)'
+  akses:
+  - 'Akses penuh: #rozita, #lokman'
+  - 'Akses terhad: #nazri (sebagai "anak cheq Nek Odah", waktu siang)'
+  - 'Waktu: Sepanjang masa'
+  pintu_keluar:
+  - 1. Pintu hadapan — terus ke ruang tamu/gerai
+  - 2. Pintu bilik — pintu nipis, tidak berkunci kuat, bunyi pintu berderak
+  - 3. Pintu belakang — ke halaman belakang, tiada pagar
+  - 4. Pintu bilik air — pintu biasa (ubah suai), bersambung dengan rumah
+  ruang_bersebelahan:
+  - 'Hadapan timur: Lorong 1 Blok 3'
+  - 'Utara: R001 (Nek Odah), lot bersebelahan'
+  - 'Belakang barat: lorong belakang laterit'
+  ciri_sensori:
+    visual:
+    - Dinding cat hijau pudar, kusam — cat ubah suai
+    - Langsir nipis — bayang boleh nampak dari luar
+    - Bilik gelap siang (langsir tebal), terang malam (lampu koridor)
+    - 'Bilik air: Dinding zink berkarat (bukan jubin penuh), lantai simen — bersambung dengan rumah'
+    auditori:
+    - 'Bunyi kerja gerai: Pisau, ais, orang tawar ikan — dari halaman depan'
+    - Bunyi motorsikal lalu
+    - Bunyi kipas siling berderak
+    - 'Bunyi dari bilik sebelah: TV, radio Kedah FM — jiran rapat, dinding nipis'
+    - 'Bunyi bilik air: Air paip — bersambung dengan rumah'
+    olfaktori:
+    - 'Bau tetap: Ikan kering, ikan basah, ais — bau kerja gerai'
+    - 'Bau kontekstual: Bau jantan muda (Nazri) yang melekat di baju/tuala'
+    - 'Bau selepas mandi: Sabun ikan, air garam'
+    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
+    sentuhan:
+    - Lantai linoleum, licin, sejuk — ubah suai dari papan asal
+    - 'Katil bujang: Tilam nipis, spring bunyi bila bergerak'
+    - 'Suhu: Panas siang (gerai), sederhana malam'
+    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
+    gasting:
+    - 'Dapur Rozita: Masakan ikan pasar - ikan goreng, ikan masak asam, sambal ikan - rasa laut kampung'
+    - 'Kopi O: Rutin pagi pasar - kopi kampung sebelum buka gerai'
+    - 'Ikan: Ikan segar dari gerai - ikan kembung, ikan pari - rasa kerja, rasa hidup'
+    - 'Selepas intim: Rasa peluh, rasa ikan di tuala - bau kerja melekat di kulit'
+    - 'Suasana hati dominan: Sibuk siang (gerai), sunyi malam'
+    - 'Waktu terbaik: Tengah hari (suami tidur tengah hari, Rozita "rehat")'
+    - 'Perubahan: Pagi = sibuk gerai; Tengah hari = peluang; Malam = suami ada'
+    - 'Bezakan Nek Odah: Rumah kecil, jiran rapat, gerai beroperasi — risiko tinggi'
+    - 'Katil bujang: Spring berbunyi — penanda aktiviti'
+    - 'Tuala ikan: Bau ikan lekat — Rozita bawa bau kerja ke mana sahaja'
+    - 'Tong ikan: Penanda pekerjaan, penanda status sosial'
+    - 'Langsir nipis: Bayang boleh nampak — penanda risiko jiran'
+    - 'Fungsi jalan cerita: Tempat Rozita mahu Nazri datang (potensi), bukan tempat intim utama'
+    - 'Fungsi tema: Kontras — rumah miskin, gerai, suami tidur; vs rumah Nek Odah — rahsia, ilmu, keintiman'
+    - 'Fungsi watak: Rozita di rumah = isteri penjual ikan; di Nek Odah = wanita yang hidup semula'
+    - 'Tahap risiko: TINGGI (suami mungkin ada, gerai berdekatan, jiran nampak)'
+    - 'Faktor risiko: Suami (Lokman) tidur petang sebelum ke jeti (bilik utama sama dengan Rozita, DISEMBER-LOKMAN-033);
+      gerai beroperasi halaman depan; jiran rapat dinding nipis'
+    - 'Privasi: 3/10 — SEMI-PERIBADI'
+    - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
+    - Lokman beli dengan pinjaman AgroBank (sebagai peneroka generasi kedua)
+    - Gerai ikan ditubuhkan di halaman depan — sumber pendapatan utama keluarga
+    - 'Rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang hidup semula'
+    - 'Lokman: Rumah = tempat tidur dan makan - suami penjual ikan, tidur petang sebelum ke jeti, tidak sedar'
+    - 'Nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi'
+    - 'Fasa 1 (Prolog I-III): Rumah Rozita aktif - isteri penjual ikan, gerai beroperasi, suami tidur tengah hari;
+      potensi intim terhad'
+    - 'Fasa 2 (Prolog IV-V): Rozita mahu Nazri datang - tetapi suami, gerai, jiran = risiko tinggi; bukan tempat
+      intim utama'
+    - 'Lakukan: Gunakan kontras rumah miskin (gerai, suami) vs rumah Nek Odah (rahsia, ilmu, keintiman)'
+    - 'jangan: Jangan jadikan rumah Rozita sebagai tempat intim utama - risiko terlalu tinggi'
+    - 'Inspirasi: Rumah peneroka Felda dengan gerai ikan - halaman depan jadi ruang awam, ruang intim terhad'
+  risiko:
+    jendela_mingguan: 'DISEMBER-JENDELA-034 (30 Nov 2026): Isnin–Khamis malam = RISIKO TINGGI (anak-anak di rumah;
+      Lokman keluar ke jeti selepas Maghrib, balik ~2–3 pagi); Jumaat & Sabtu malam = RISIKO RENDAH (anak-anak di
+      rumah ibu Lokman Jumaat petang–Ahad tengah hari; Lokman keluar ke jeti) — satu-satunya jendela selamat untuk
+      Nazri; Ahad malam = TIADA PELUANG (anak-anak balik tengah hari; Lokman TIDAK keluar membeli ikan, di rumah);
+      siang = risiko sederhana–tinggi (sulung sekolah, bongsu umur 3 di rumah). Jam kerja Lokman: keluar ~8 malam
+      (selepas Maghrib), balik ~3 pagi; pergerakan Rozita pulang 2 pagi (DISEMBER-JENDELA-036)'
+    protokol_mitigasi: 'Setiap risiko ada kaedah pengurangan (arahan pengarang 30 Nov): Nazri masuk ikut pintu dapur
+      (tidak dikunci oleh Rozita untuk dia), terus ke bilik; Rozita alih perhatian anak; anak tidur dahulu sebelum
+      intim'
+  fungsi_naratif: null
+  nota: null
+  lapuk: false
+  id_lokasi: LOK-002
+  zon: kampung
+  tajuk: Rumah Rozita (Dikemas Kini)
+  garis_pandang: Dari hadapan, Rozita boleh nampak akses depan R001; dari pintu belakang dia boleh nampak lorong
+    belakang. Tingkap B2 Nazri tidak terlihat dari R003.
+  pemetaan_lot:
+    blok: 3
+    lorong: 1
+    baris: ganjil
+    lot_ke: 2
+    sempadan_x_m:
+    - 0
+    - 50.29
+    sempadan_y_m:
+    - 20.12
+    - 40.24
+    pusat_m:
+    - 25.15
+    - 30.18
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 3
+    id_lot: R003
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Rozita + Lokman
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Rumah bersebelahan R001
+  - ruang: B2
+    fasa_1_1996: Anak Rozita; bilik belum disahkan
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Nama dan bilik anak belum diputuskan dalam peta
+  - ruang: B3
+    fasa_1_1996: BELUM_DIPUTUSKAN
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Jangan reka penghuni kedua
+  - ruang: B4
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: null
+  jumlah_bilik: 4

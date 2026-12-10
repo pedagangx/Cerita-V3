@@ -1,0 +1,105 @@
+id_skema: SKEMA-LOKASI-2
+versi: 2.0.0
+menggantikan: SKEMA-LOKASI-1 (blok gasting longgar)
+sebab: Medan seragam, padat, boleh dibaca mesin; gasting dipecah kepada medan berstruktur.
+aplikasi: Semua fail dalam 02_KANON/PANDUAN_LOKASI/
+
+peraturan_saiz:
+  sasaran_bait: 4500
+  maks_bait: 7000
+  jimat: Jangan ulang fakta yang sudah ada dalam PETA_PENEMPATAN_FELDA.yaml atau dosier watak.
+  buang: Blok fasa (Prolog I-III, IV-V, Selingan, Bab 01+) — terbitkan daripada STATE.md semasa membina adegan.
+
+peringkat_atas:
+  - id_dokumen
+  - id_lokasi
+  - status
+  - kuasa_rujukan
+  - induk
+  - lokasi
+
+medan_antara_muka:
+  id_dokumen: "LOK-###, wajib, sepadan nama fail"
+  id_lokasi: "LOK-###, wajib, tiada pendua dalam blok lokasi"
+  status: "DRAF | DILULUSKAN | DILULUSKAN_DAN_DIKUNCI"
+  kuasa_rujukan: "KANON"
+  induk: "02_KANON/PANDUAN_LOKASI.yaml"
+
+medan_lokasi:
+  pencetus: "#namalokasi, huruf kecil, tanpa sengkang"
+  nama_lain: "[] alias pencetus sahaja"
+  nama_lokasi: teks
+  jenis: "jenis + tahap privasi"
+  zon: "kampung | bandar_jitra | bandar | london | pulau_pinang"
+  privasi: "integer 1-10"
+  era: "tahun atau julat, contoh 1965-1996"
+
+  penerangan_fizikal: "[] maksimum 6 baris, bahan dan susun atur sahaja"
+
+  pelan_lantai:
+    varian_rumah: "1|2|3, rujuk PETA_PENEMPATAN_FELDA.yaml"
+    jumlah_bilik: integer
+    susun_atur: "[] setiap ruang"
+    medan_ruang:
+      id: "B1, B2, D1, RT, BA1"
+      fungsi: "bilik utama | bilik | dapur | ruang tamu | bilik air | anjung"
+      kedudukan: "relatif kepada pintu hadapan"
+      tingkap: "arah atau null"
+      pintu: "arah atau null"
+      perabot: []
+    had_akses: "nota ringkas apa yang boleh dilihat dari luar"
+
+  prop:
+    ada: "[] objek sedia ada"
+    medan_prop:
+      nama: objek
+      simpan: lokasi simpanan
+      guna: fungsi naratif
+    boleh_ditambah: "[] prop munasabah era 1996 yang belum ada dalam kanun"
+
+  objek_seks:
+    sedia: "[] objek sedia ada sesuai untuk adegan intim"
+    medan_objek_seks:
+      nama: objek
+      simpan: lokasi
+      fungsi: kegunaan dalam adegan
+      had: batasan fizikal
+    cadangan: "[] objek yang boleh dibawa masuk"
+    risiko_utama: "teks ringkas, bunyi, jiran, garis pandang, kekok"
+
+  ciri_sensori:
+    visual: []
+    auditori: []
+    olfaktori: []
+    sentuhan: []
+    rasa: []
+
+  akses:
+    penuh: []
+    terhad: []
+    dilarang: []
+    waktu: teks
+
+  pintu_keluar: "[] bernombor"
+  ruang_bersebelahan: []
+
+  pemilik: "teks dan status pemilikan"
+  pemetaan_lot: "salin dari PETA_PENEMPATAN_FELDA.yaml jika rumah bernama"
+  bilik_dan_penghuni: "[] setiap bilik, status fasa 1"
+
+  garis_pandang:
+    nampak: []
+    tidak_nampak: []
+
+  risiko_intim:
+    tahap: "RENDAH | SEDERHANA | TINGGI"
+    faktor: []
+
+  fungsi_naratif:
+    jalan_cerita: teks
+    tema: teks
+    per_watak: "{} nama kepada fungsi"
+
+  nota_penulisan: "[] lakukan, jangan, inspirasi"
+
+  lapuk: false

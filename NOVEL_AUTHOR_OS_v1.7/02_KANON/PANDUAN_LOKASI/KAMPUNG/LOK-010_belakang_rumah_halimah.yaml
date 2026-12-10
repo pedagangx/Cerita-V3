@@ -11,6 +11,7 @@ lokasi:
   - '#rambutan'
   nama_lokasi: Ruang luar belakang rumah Halimah, Felda Jitra
   jenis: Tersembunyi (luar, separa terbuka)
+  zon: kampung
   penerangan_fizikal:
   - Halaman belakang rumah kayu peneroka Felda Halimah — kawasan tanah berumput, tidak berpagar tinggi
   - Pokok rambutan tua di sudut halaman — pokok besar, dahan rendah, rimbun
@@ -18,24 +19,36 @@ lokasi:
   - Kawasan sunyi tetapi terbuka — tiada bumbung, tiada dinding, langit terbuka
   - Dapur luar (tungku kayu) di sudut — tradisi kampung
   - Tali sidai kain di antara tiang — kain basah menggantung
-  - Laluan tanah dari pintu belakang rumah ke pokok rambutan
-  pemilik:
-  - '- Status: Milik sendiri (rumah peneroka Felda, warisan)'
-  akses:
-  - 'Akses penuh: #halimah, #nazri (sebagai anak rumah)'
-  - 'Akses terhad: #naimah (kakak — sesekali datang), jiran (berdekatan tetapi berpagar)'
-  - 'Akses dilarang: Bukan ruang untuk orang luar — tetapi terbuka, tiada pintu berkunci'
-  - 'Waktu: Sepanjang masa, tetapi privasi hanya malam (jiran tidur) atau tengah hari (jiran kerja)'
-  pintu_keluar:
-  - 1. Pintu belakang rumah — pintu kayu dari dapur ke halaman belakang
-  - 2. Pagar kayu sisi — gerbang ke halaman jiran / lorong
-  - 3. Tiada pintu berkunci — ruang terbuka, sesiapa boleh lalu
-  - 4. Laluan melalui pokok rambutan — keluar ke kebun / kawasan belakang
-  ruang_bersebelahan:
-  - 'Dalam rumah: Pintu belakang — bunyi dari dapur, bunyi dari bilik boleh tembus'
-  - 'Rumah jiran kiri: Berdekatan — tiada dinding tinggi, bunyi dan pandangan tembus'
-  - 'Rumah jiran kanan: Berdekatan — pagar kayu rendah, boleh nampak'
-  - 'Kebun belakang: Kawasan terbuka — sawah/kebun, tiada perlindungan'
+  prop:
+    ada:
+    - nama: pokok rambutan
+      simpan: RB
+      guna: naung dan tutup pandangan
+    - nama: tali baju
+      simpan: HB
+      guna: kain kering
+    - nama: pagar kayu
+      simpan: PG
+      guna: sempadan
+    boleh_ditambah:
+    - tikar
+    - kain
+    - tuala
+  objek_seks:
+    sedia:
+    - nama: bawah pokok rambutan
+      simpan: RB
+      fungsi: berdiri atau bersandar
+      had: dahan rendah, akar
+    - nama: tikar halaman
+      simpan: HB
+      fungsi: alas
+      had: tanah lembap
+    cadangan:
+    - tikar
+    - kain
+    - tuala
+    risiko_utama: Luar terbuka; pagar rendah tidak menghalang pandangan; jiran boleh lalu; tanah lembap
   ciri_sensori:
     visual:
     - Pokok rambutan tua — dahan rendah, rimbun, buah merah bergantung (musim)
@@ -67,85 +80,88 @@ lokasi:
     - 'Rambutan: Berduri halus, isi putih, basah — tekstur buah'
     - 'Angin malam: Sejuk, lembap, menyentuh kulit telanjang — bau luar, terbuka'
     - 'Suhu: Panas siang (terbuka, tiada bayu), sejuk malam (angin, embun)'
-    gasting:
-    - 'Rambutan masak: Manis, sedikit masam, airnya sejuk — buah musim'
+    rasa:
     - 'Air paip dari dapur: Besi, sedikit tanah — air kampung'
-    - 'Peluh: Masin, hangat — rasa keintiman luar'
     - 'Kuih kampung (jika bawa keluar): Kuih talam, kuih lapis — santan dan gula'
-    - 'Suasana hati dominan: Sunyi, terbuka, terdedah — kontras dengan bilik tertutup; keghairahan terlarang luar,
-      risiko tinggi'
-    - 'Waktu terbaik: Malam (jiran tidur, bunyi cicak, rambutan masak) — tetapi masih terbuka'
-    - 'Perubahan: Pagi = kerja halaman, biasa; Tengah hari = sunyi (jiran kerja, peluang terhad); Malam = sunyi
-      tetapi terbuka (keghairahan terlarang tertinggi, risiko tertinggi)'
-    - 'Bezakan bilik: Tiada dinding, tiada pintu, tiada bumbung — keintiman paling terdedah; kontras total dengan
-      bilik tertutup'
-    - 'Pokok rambutan: Saksi bisu — dahan rendah, buah gugur, akar besar — penanda tempat, penanda musim'
-    - 'Pagar kayu: Saksi sempadan — rendah, lapuk — penanda risiko (jiran nampak)'
-    - 'Daun kering: Saksi lantai — derai bila bergerak — penanda bunyi, penanda risiko (bunyi langkah)'
-    - 'Tali sidai: Saksi rutin — kain basah menggantung — penanda halaman, penanda kehadiran Halimah'
-    - 'Bulan/bintang: Saksi langit — cahaya temaram — penanda waktu, penanda keterbukaan'
-    - 'Fungsi jalan cerita: Tempat adegan seks luar — keghairahan terlarang tertinggi, risiko tertinggi; keintinan
-      di ruang terbuka, transgresif dari bilik'
-    - 'Fungsi tema: Tabu luar — seks di luar rumah = melanggar sempadan fizikal dan sosial; keterbukaan = keterdedahan;
-      pokok rambutan = sumber kehidupan dan sumber dosa'
-    - 'Fungsi watak: Halimah di luar = ibu yang melanggar sempadan terakhir — bukan sahaja bilik, tetapi rumah;
-      Nazri = anak yang bawa ibu ke luar, ke ruang terbuka, ke risiko'
-    - 'Tahap risiko: SANGAT TINGGI (luar, terbuka, jiran nampak, tiada pintu berkunci)'
-    - 'Faktor risiko:'
-    - 'Terbuka: Tiada dinding, tiada bumbung — sesiapa boleh nampak dari jiran, dari lorong'
-    - 'Jiran berdekatan: Rumah peneroka Felda berdekatan — tingkap jiran, halaman jiran'
-    - 'Bunyi tembus: Cicak, daun, langkah, suara — semuanya kedengaran di ruang terbuka'
-    - 'Cahaya: Bulan, lampu jiran, lampu rumah — boleh nampak bayangan'
-    - 'Kehadiran keluarga: Naimah mungkin datang, jiran mungkin lalu, anjing mungkin menyalak'
-    - 'Cara mengurangkan risiko: Waktu malam lewat (jiran tidur); dahan rambutan rendah sebagai perlindungan separa;
-      tetapi tetap terbuka — risiko tidak boleh hapus'
-    - 'Privasi: 1/10 — AWAM-BERSEBELAHAN (luar, terbuka, tiada perlindungan fizikal)'
-    - Halaman belakang rumah peneroka Felda — sejak rumah dibina (1970-an)
-    - Pokok rambutan ditanam oleh Halimah muda — pokok tua, berbuah setiap musim
     - Dapur luar digunakan sejak awal — tradisi kampung, memasak dengan tungku kayu
-    - Kawasan kerja halaman — sidai kain, keringkan padi, tempat kanak-kanak main (Nazri kecil)
-    - 'Halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
-      kelembaman; kini tempat transgresi'
-    - 'Nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan terlarang
-      luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa'
-    - 'Naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku di bawah
-      rambutan malam'
-    - 'Keadaan: Halaman belakang biasa — pokok rambutan, dapur luar, tali sidai'
-    - 'Atmosfera: Rutin kampung, kerja halaman, kanak-kanak main'
-    - 'Kepentingan: Penubuhan normal — halaman sebagai ruang biasa, pokok sebagai pokok'
-    - 'Perubahan: Halaman berubah dari ruang kerja ke ruang keintinan luar'
-    - 'Sebab: Nazri balik, keintinan bermula, bilik tidak cukup — luar menjadi pelarian'
-    - 'Kesan: Pokok rambutan, cicak, daun kering — semua menjadi sauh deria transgresi'
-    - 'Keadaan: Halaman kembali ke rutin — tetapi kenangan melekat'
-    - 'Transformasi: Pokok rambutan kini penanda dosa, bukan sekadar buah; cicak bukan sekadar bunyi, tetapi bunyi
-      malam transgresi'
-    - Gunakan bau rambutan masak sebagai sauh deria utama — manis, masam, pekat
-    - Gunakan bunyi cicak sebagai penanda sunyi dan risiko — "tok... tok... tok..."
-    - Tekankan keterbukaan — tiada dinding, tiada pintu, tiada bumbung — keghairahan terlarang dari keterdedahan
-    - 'Kontraskan dengan bilik: bilik = selamat, luar = bahaya; bilik = tertutup, luar = terbuka'
-    - Jangan jadikan terlalu romantis — ini bukan taman bunga, ini halaman belakang kampung
-    - Jangan abaikan risiko — jiran nampak, bunyi tembus, tiada perlindungan
-    - Jangan lupa musim — rambutan hanya musim tertentu (Jun-Julai), adegan mesti sesuai
-    - Halaman belakang rumah Felda sebenar — pokok buah, pagar kayu, tanah merah
-    - Filem kampung Malaysia — halaman belakang, malam, cicak, bunyi alam
-    - Sensasi seks luar — keghairahan terlarang keterbukaan, risiko dikesan, angin di kulit telanjang
-    - 'Pokok rambutan tua: Ditanam Halimah muda — penanda usia, penanda musim, penanda kehidupan dan dosa'
     - 'Dapur luar tungku kayu: Tradisi kampung — asap, periuk besi, api kayu — bau dan bunyi unik'
-    - 'Keterbukaan total: Tiada lokasi lain dalam novel yang sepenuhnya terbuka — privasi 1/10'
-    - 'Kain batik (tali sidai): Boleh digunakan sebagai alas tanah — kain basah, sejuk'
-    - 'Bangku kayu: Sokongan, tempat duduk, ketinggian — kreativiti posisi'
-    - 'Dahan rambutan rendah: Sokongan, pegangan — kreativiti posisi luar'
-    - 'Daun rambutan: Alas, tekstur — bau, rasa, sentuh'
-  risiko: null
-  fungsi_naratif: null
-  nota: null
-  lapuk: false
-  id_lokasi: LOK-010
-  zon: kampung
-  tajuk: Belakang Rumah Halimah
+  akses:
+  - 'Akses penuh: #halimah, #nazri (sebagai anak rumah)'
+  - 'Akses terhad: #naimah (kakak — sesekali datang), jiran (berdekatan tetapi berpagar)'
+  - 'Akses dilarang: Bukan ruang untuk orang luar — tetapi terbuka, tiada pintu berkunci'
+  - 'Waktu: Sepanjang masa, tetapi privasi hanya malam (jiran tidur) atau tengah hari (jiran kerja)'
+  pintu_keluar:
+  - 1. Pintu belakang rumah — pintu kayu dari dapur ke halaman belakang
+  - 2. Pagar kayu sisi — gerbang ke halaman jiran / lorong
+  - 3. Tiada pintu berkunci — ruang terbuka, sesiapa boleh lalu
+  - 4. Laluan melalui pokok rambutan — keluar ke kebun / kawasan belakang
+  ruang_bersebelahan:
+  - 'Dalam rumah: Pintu belakang — bunyi dari dapur, bunyi dari bilik boleh tembus'
+  - 'Rumah jiran kiri: Berdekatan — tiada dinding tinggi, bunyi dan pandangan tembus'
+  - 'Rumah jiran kanan: Berdekatan — pagar kayu rendah, boleh nampak'
+  - 'Kebun belakang: Kawasan terbuka — sawah/kebun, tiada perlindungan'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, warisan)'
   pemetaan_lot:
     id_lot: R132
     belakang: timur
     jiran_di_seberang: R151 Wahida
     jarak_m: 30
     akses: laluan kaki melalui rambutan, perigi dan semak; tiada laluan kenderaan
+  lapuk: false
+  privasi: 7
+  pelan_lantai:
+    susun_atur:
+    - id: HB
+      fungsi: halaman belakang
+      kedudukan: belakang rumah
+      tingkap: null
+      pintu: pintu dapur
+      perabot: []
+    - id: RB
+      fungsi: bawah pokok rambutan
+      kedudukan: sudut
+      tingkap: rimbun
+      pintu: tiada
+      perabot:
+      - dahan rendah
+    - id: PG
+      fungsi: pagar kayu sisi
+      kedudukan: sisi
+      tingkap: null
+      pintu: gerbang
+      perabot:
+      - pagar rendah
+    had_akses: null
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Luar terbuka
+    - pagar rendah tidak menghalang pandangan
+    - jiran boleh lalu
+    - tanah lembap
+  garis_pandang:
+    nampak:
+    - halaman jiran dari pagar
+    - lorong sisi
+    tidak_nampak:
+    - belakang pokok dari pintu dapur
+  fungsi_naratif:
+    jalan_cerita: null
+    tema: null
+    per_watak:
+      halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
+        kelembaman; kini tempat transgresi
+      nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan terlarang
+        luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
+      naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku di bawah rambutan
+        malam
+  nota_penulisan:
+  - 'Rambutan masak: Manis, sedikit masam, airnya sejuk — buah musim'
+  - 'Peluh: Masin, hangat — rasa keintiman luar'
+  - 'Pokok rambutan: Saksi bisu — dahan rendah, buah gugur, akar besar — penanda tempat, penanda musim'
+  - 'Pagar kayu: Saksi sempadan — rendah, lapuk — penanda risiko (jiran nampak)'
+  - 'Daun kering: Saksi lantai — derai bila bergerak — penanda bunyi, penanda risiko (bunyi langkah)'
+  - 'Tali sidai: Saksi rutin — kain basah menggantung — penanda halaman, penanda kehadiran Halimah'
+  - 'Bulan/bintang: Saksi langit — cahaya temaram — penanda waktu, penanda keterbukaan'
+  - 'Terbuka: Tiada dinding, tiada bumbung — sesiapa boleh nampak dari jiran, dari lorong'

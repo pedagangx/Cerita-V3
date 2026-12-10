@@ -1,21 +1,126 @@
 id_dokumen: LOK-024
 id_lokasi: LOK-024
-status: DRAF
+status: DILULUSKAN
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
-nota_asal: 'Entri ringkas dicipta semasa prosa Bab 09 (arah plot DIKUNCI 096). Zon BANDAR_JITRA = andaian enjin (guru + suami ustaz, kereta Proton) — pengarang boleh alihkan.'
+nota_asal: Dinaik taraf daripada DRAF semasa penyelarasan 10 Dis 2026 — rumah sudah muncul dalam prosa Bab 09 D5.
 lokasi:
-  nama: Rumah Aminah (suami ustaz)
-  zon: BANDAR_JITRA
-  jenis: rumah kediaman guru
-  butiran:
-  - pintu depan + koridor lampu kekuningan; dinding cat berkeping
-  - ruang tamu: sofa tua kulit keras, sejadah dalam almari
-  - bilik air: kolah kecil, pancuran, tiada cermin besar
-  - dapur: meja makan, peti ais
-  - langsir belakang (langit biru menjelang Subuh kelihatan)
-  - katil kahwin TIDAK dimasuki (Bab 09 — kanun 095)
-  fungsi_gas:
-  - kepemilikan: rumah kahwin ustazah = cas tabu tertinggi sekolah
-  - kekosongan: suami keluar kawasan = tiada saksi
+  pencetus: '#rumahaminah'
+  nama_lain: ['#rumah_aminah']
+  nama_lokasi: Rumah Aminah, Bandar Jitra, Kedah
+  jenis: Rumah teres kediaman guru (privat)
+  zon: bandar_jitra
+  privasi: 8
+  era: 1996
+  penerangan_fizikal:
+  - Rumah teres satu tingkat, dinding cat berkeping, koridor lampu kekuningan
+  - Pintu depan ke ruang tamu; sofa tua kulit keras; sejadah dalam almari
+  - Dapur di belakang dengan meja makan dan peti ais
+  - Langsir belakang memandang langit biru menjelang Subuh
+  - Bilik air dengan kolah kecil dan pancuran, tiada cermin besar
+  pelan_lantai:
+    jumlah_bilik: 3
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: depan
+      pintu: hadapan
+      perabot: [sofa kulit keras, meja, TV]
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: kanan tengah
+      tingkap: tiada
+      pintu: koridor
+      perabot: [katil kahwin, almari]
+    - id: B2
+      fungsi: bilik
+      kedudukan: kiri tengah
+      tingkap: tiada
+      pintu: koridor
+      perabot: [katil, rak]
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot: [meja makan, peti ais]
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: belakang
+      tingkap: tiada
+      pintu: dapur
+      perabot: [kolah, pancuran]
+    had_akses: Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095
+  prop:
+    ada:
+    - nama: sejadah
+      simpan: almari ruang tamu
+      guna: solat jemaah
+      had: null
+    - nama: langsir belakang
+      simpan: tingkap dapur
+      guna: penutup, kawalan cahaya
+      had: nipis
+    - nama: meja makan
+      simpan: dapur
+      guna: sarapan, tempat duduk
+      had: null
+    boleh_ditambah: [tuala kecil, cerek, cawan, kain sembahyang]
+  objek_seks:
+    sedia:
+    - nama: sofa kulit keras
+      simpan: ruang tamu
+      fungsi: duduk rapat, sokongan badan
+      had: keras, berkeriut
+    - nama: sejadah
+      simpan: almari
+      fungsi: alas lantai
+      had: nipis, mudah berkedut
+    - nama: langsir
+      simpan: tingkap
+      fungsi: penutup pandangan
+      had: nipis, tidak penuh
+    cadangan: [bantal kecil, selimut lipat, tuala besar]
+    risiko_utama: Rumah bertingkap depan terus ke jalan; suami ustaz boleh pulang; jiran guru mengenal kereta
+  ciri_sensori:
+    visual: [cat berkeping, lampu kekuningan koridor, sofa tua]
+    auditori: [azan subuh jauh, kipas siling, bunyi peti ais]
+    olfaktori: [attar Aminah, nasi dipanaskan, sabun biasa]
+    sentuhan: [sofa keras, lantai simen sejuk, sejadah nipis]
+    rasa: [telur dadar, air paip sejuk]
+  akses:
+    penuh: [Aminah]
+    terhad: [Nazri atas jemputan, suami Aminah]
+    dilarang: [murid lain, jiran dalam]
+    waktu: Sebelum waktu sekolah
+  pintu_keluar:
+  - 1. Pintu depan ke koridor
+  - 2. Pintu dapur ke laman belakang
+  ruang_bersebelahan:
+  - 'Hadapan: koridor rumah teres'
+  - 'Kiri dan kanan: rumah jiran guru'
+  pemilik: Rumah keluarga; suami Aminah pemilik
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Aminah dan suami
+    nota: Katil kahwin tidak dimasuki dalam Bab 09
+  - ruang: B2
+    fasa_1_1996: Kosong
+  garis_pandang:
+    nampak: [koridor depan dari ruang tamu, langit subuh dari tingkap dapur]
+    tidak_nampak: [isi bilik utama dari ruang tamu]
+  risiko_intim:
+    tahap: TINGGI
+    faktor: [jiran guru, suami ustaz, tingkap depan, reputasi sekolah]
+  fungsi_naratif:
+    jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
+    tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
+    per_watak:
+      aminah: pemilik ruang, guru yang tidur dengan murid
+      nazri: tetamu lelaki di rumah guru
+  nota_penulisan:
+  - 'Lakukan: kontras ritual suci dan ingatan malam sebelumnya'
+  - 'Jangan: masuk bilik kahwin tanpa sebab kanun'
   penampilan_pertama: Bab 09 D5
+  lapuk: false

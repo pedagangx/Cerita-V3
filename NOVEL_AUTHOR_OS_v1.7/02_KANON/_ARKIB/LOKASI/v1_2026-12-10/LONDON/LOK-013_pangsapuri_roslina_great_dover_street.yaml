@@ -1,0 +1,128 @@
+id_dokumen: LOK-013
+id_lokasi: LOK-013
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#flatroslina'
+  nama_lain:
+  - '#pangsapuri_roslina'
+  - '#gdsa'
+  - '#doverstreet'
+  nama_lokasi: Great Dover Street Apartments (GDSA), 165 Great Dover Street, London SE1 4XA
+  jenis: Asrama/pangsapuri pelajar (separa-privat)
+  penerangan_fizikal:
+  - Asrama pelajar King's College London, 769 bilik ensuite, 7 tingkat
+  - Bangunan efisien tenaga - panel suria di bumbung (30+ panel)
+  - 'Bilik: ensuite (~10 m2), katil bujang (91x190 cm), meja, kerusi, almari, cucibasin'
+  - 'Dapur: gelombang mikro, ketuhar, peti sejuk/peti_sejuk - setiap pangsapuri ada dapur kongsi'
+  - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
+  - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
+  - 24/7 penerimaan, CCTV di ruang komunal, akses kad kunci
+  - 'Basikal: Storan selamat, akses dinyahaktifkan'
+  - 'Dobi: Mesin basuh + pengering (dioperasikan syiling)'
+  - 'Wi-Fi: Penduduk Meluncur (kelajuan tinggi)'
+  pemilik:
+  - '- Status: Sewa (Roslina sebagai wakil kerajaan / pensyarah)'
+  akses:
+  - 'Akses penuh: #roslina (bilik persendirian)'
+  - 'Akses terhad: #nazri (pelajar di bawah jagaan rasmi - akses sebagai "pelajar")'
+  - 'Akses dilarang: Penyewa lain (jangan libatkan)'
+  - 'Masa: Sepanjang masa (reseptif) 24/7), tetapi Roslina kerja siang'
+  pintu_keluar:
+  - 1. Pintu utama - penerimaan 24/7, akses kad kunci, CCTV
+  - 2. Lif - ke tingkat kediaman
+  - 3. Pintu bilik Roslina - berkunci, kad kunci, Tingkat 7 (seperti sedia ada dalam watak.md)
+  - 4. Dapur kongsi - pintu terbuka untuk rakan kongsi
+  ruang_bersebelahan:
+  - 'Utara: Daerah Pasaran (~5 minit berjalan) - pasar makanan, restoran, kafe'
+  - 'Timur: London Bridge Stesen (~10 minit berjalan) - Jubli Baris, Utara Baris, Negara Rel'
+  - 'Selatan: Great Dover Street - jalan sibuk, bas 21, 35, 40, 133, 168'
+  - 'Barat: Pecahan (~10 minit berjalan), Tate Moden, shakespeare''s Glob (~15 minit)'
+  - 'Berdekatan: Guy''s Campus, King''s College (~10 minit berjalan), Southwark Katedral'
+  ciri_sensori:
+    visual:
+    - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak tetapi bersih
+    - 'Tingkap: Pemandangan Great Dover Street - bas, teksi, pejalan kaki'
+    - 'Dapur kongsi: Bersih (ada pembersih), tetapi tanda pelajar - magnet peti sejuk, nota, jadual masak'
+    - 'Koridor: Lampu neon, pintu bilik berturut - asrama pelajar'
+    - 'Penerimaan: Meja kayu, senyap, CCTV - profesional tetapi bukan mewah'
+    - 'Tingkat 7: Pemandangan dari atas Southwark, Pecahan di latar'
+    auditori:
+    - 'Bunyi asrama: Langkah di koridor, pintu buka tutup, lif bunyi'
+    - 'Bunyi bandar: Bas di Great Dover Street, siren, kereta - malar'
+    - 'Bunyi dapur kongsi: Pinggan, kuali, perbualan pangsapuri-kawan - sesekali'
+    - 'Bunyi Daerah Pasaran: Jualan, perbualan, muzik - dari tingkap, siang'
+    - 'Bunyi kereta api: London Bridge Stesen - klakson, kereta api - dari kejauhan'
+    - 'Bunyi Roslina: TV BBC (berita), suara profesional di telefon, senyap bila kerja'
+    olfaktori:
+    - 'Bau tetap: Wangi pejabat (Roslina - parfum profesional, kain Melayu), sabun hotel'
+    - 'Bau kontekstual: Bau masak dapur kongsi (pelajar antarabangsa - kari, pasta, nasi)'
+    - 'Bau Daerah Pasaran: Kopi, bawang goreng, ikan asap, roti segar - dari tingkap siang'
+    - 'Bau Roslina bila ghairah: Manis - bau kain Melayu + peluh + parfum bercampur'
+    - 'Bau selepas mandi: Sabun, syampu biasa - bukan mewah'
+    sentuhan:
+    - 'Lantai: Linoleum atau karpet nipis - sejuk, keras (bukan kayu oak)'
+    - 'Katil bujang: Tilam nipis, spring bunyi bila bergerak - bukan tilam mahal'
+    - 'Meja: Kayu komposit, permukaan keras - tempat kerja, bukan tempat mewah'
+    - 'Dinding: Plaster cat putih, nipis - bunyi tembus dari bilik sebelah'
+    - 'Suhu: Pemanasan pusat, tetapi bilik kecil - cepat panas, cepat sejuk'
+    - 'Pintu: Ringan, kad kunci - bunyi klik, bukan bunyi berat'
+    gasting:
+    - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
+    - 'Daerah Pasaran (dari tingkap): Kopi, kuih, roti segar - bau dan rasa bandar'
+    - 'Makanan Roslina: Nasi goreng, mi goreng - masakan mudah Kelantan di asrama'
+    - 'Selepas intim: Rasa peluh, rasa parfum profesional - bau melekat di bantal'
+    - 'Suasana hati dominan: Asrama pelajar - bersih, teratur, tetapi bukan mewah; Roslina jaga imej profesional'
+    - 'Waktu terbaik: Malam (resep kurang sibuk, koridor senyap, tidur rata)'
+    - 'Perubahan: Pagi = sibuk (Roslina kerja, pelajar keluar); Petang = pulang; Malam = peluang (senyap,
+      privasi bilik)'
+    - 'Bezakan Maggie: Asrama, bukan pangsapuri mewah - dinding nipis, bunyi tembus, pangsapuri-kawan
+      berdekatan'
+    - 'Komputer riba: Tempat kerja, panggilan video, panggilan seks secara tidak sengaja - skrin saksi
+      dua kehidupan'
+    - 'Almari: Baju profesional + baju Melayu - dua identiti, dua kehidupan'
+    - 'Tudung di cermin: Penanda imej - betulkan, pakai, tanggalkan - transisi antara dua watak'
+    - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
+    - 'Telefon: Suami di sebelah lain dunia - alat saksi, alat keghairahan terlarang, alat risiko'
+    - 'Fungsi jalan cerita: Panggilan seks secara tidak sengaja -> panggilan video suami -> ajar seks;
+      rakan kongsi pangsapuri = risiko mendengar'
+    - 'Fungsi tema: Kontras - wakil kerajaan profesional di luar vs dahaga jarak jauh di bilik; asrama
+      pelajar = ruang berdinding nipis, privasi terhad'
+    - 'Fungsi watak: Roslina di pangsapuri = pensyarah profesional yang pecah menjadi wanita Kelantan
+      dahaga; bilik kecil = keintiman terpaksa, bukan mewah'
+    - 'Tahap risiko: SEDERHANA-TINGGI (asrama = dinding nipis, rakan rata berdekatan, penerimaan) 24/7,
+      CCTV)'
+    - 'Faktor risiko:'
+    - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
+    - 'Rakan kongsi: Pelajar lain di pangsapuri yang sama - kongsi dapur'
+    - 'Penerimaan 24/7: Siapa masuk keluar dicatat'
+    - 'CCTV: Ruang komunal - koridor, dapur, pintu'
+    - 'Komputer_riba/telefon: Suami di sebelah lain dunia - alat saksi'
+    - 'Cara mengurangkan risiko: Bilik berkunci, waktu malam, spring senyap (sukar), telefon di bisu'
+    - 'Privasi: 5/10 - SEMI-PERIBADI (bilik persendirian, tetapi asrama = dinding nipis + pangsapuri-kawan)'
+    - GDSA dimiliki dan dikendalikan oleh King's College London
+    - 769 bilik ensuite, pelajar tahun pertama (tetapi Roslina sebagai wakil kerajaan dapat pangsapuri)
+    - Berdekatan dengan Pasar Daerah, Pecahan, Kampus Lelaki
+    - 'Alamat: 165 Great Dover Street, London SE1 4XA'
+    - 'Roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu
+      bilik'
+    - 'Nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar
+      di bawah jagaan rasmi'
+    - 'Fasa 1 (Prolog I-III): Pangsapuri Roslina belum wujud dalam naratif - Nazri masih di kampung'
+    - 'Fasa 2 (Prolog IV-V): Pangsapuri Roslina belum wujud - Nazri bersedia ke London'
+    - 'Fasa 3 (Selingan 01-15): Roslina di GDSA -bilik kecil, dinding nipis, pangsapuri-kawan berdekatan;
+      panggilan seks tidak sengaja -> telefon bimbit; komputer riba sebagai saksi'
+    - 'Fasa 4 (Bab 01+): Pangsapuri Roslina = ruang keintiman terpaksa - dinding nipis, spring bunyi,
+      penerimaan 24/7'
+    - 'Lakukan: Gunakan komputer riba sebagai objek saksi utama - skrin yang saksi dua kehidupan Roslina'
+    - 'jangan: Jangan lupa spring katil - bunyi ialah penanda risiko utama (pangsapuri-kawan dengar)'
+    - 'Inspirasi: Asrama pelajar UK - bilik kecil, dinding nipis, dapur kongsi; kontras profesional vs
+      peribadi'
+  risiko: null
+  fungsi_naratif: null
+  nota: null
+  lapuk: false
+  id_lokasi: LOK-013
+  zon: london
+  tajuk: Pangsapuri Roslina - Great Dover Street Apartments, Southwark

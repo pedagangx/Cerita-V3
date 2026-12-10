@@ -1,0 +1,72 @@
+id_dokumen: LOK-022
+id_lokasi: LOK-022
+status: DILULUSKAN
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_LOKASI.yaml
+lokasi:
+  pencetus: '#pasarpagi'
+  nama_lain:
+  - '#pasarfelda'
+  - '#geraiikan'
+  nama_lokasi: Pasar pagi Felda Jitra, Kedah
+  jenis: Pasar pagi terbuka (awam)
+  dibina_atas: 'Arahan pengarang 1 Dis 2026 (K3 — Bab 04)'
+  penerangan_fizikal:
+  - 'Tapak pasar terbuka tepi jalan raya utama Felda Jitra — gelanggang tanah padat + bumbung zink satu
+    bahagian (gerai kekal); gerai luar = meja kayu + payung kain'
+  - 'Gerai kekal (papan + zink): gerai ikan, gerai sayur, gerai daging/ayam, gerai kuih, gerai runcit
+    (budu, belacan, ikan masin), gerai pakaian terpakai'
+  - 'Barisan gerai ikan 4-5 buah di hujung tapak (dekat bekas air + longkang kecil untuk cuci ikan) —
+    gerai Lokman & Rozita antara yang paling awal buka dan paling tetap'
+  - 'Lampu jalan satu di tengah tapak; bekas air paip di belakang barisan ikan'
+  - 'Beroperasi harian subuh (~5.30) hingga tengah hari (~12.30); paling rancak Jumaat + Sabtu (hujung
+    minggu kanun — minggu sekolah Ahad-Khamis, DISEMBER-KALENDAR-037)'
+  gerai_lokman_rozita:
+    kedudukan: 'Hujung barisan gerai ikan, dekat laluan masuk tapak — orang lalu mesti lalu depan gerai;
+      bersebelahan gerai sayur Mak Cik Piah (kanun-rekaan)'
+    kelengkapan: 'Meja papan lebar atas dua kuda-kuda; papan pemotong + pisau ikan tajam; bakul rotan
+      besar 3-4 (ikan pilih); tong plastik besar 2 (ikan longgokan); ais blok 2-3 (beli kedai ais Felda,
+      pecah dengan pemukul); surat khabar lama (pembalut); dacing + timbangan meja mekanikal; sercup;
+      kotak kayu duit; papan harga tulisan kapur; bangku kecil 2; payung kain besar (naung); tuala basah
+      + kain lap; baldi; penyodok kecil'
+    pakaian_lokman: 'Baju buruh lama berminyak ikan, seluar pendek kerja, kasut getah, topi jerami tua;
+      tuala kecil sentiasa di bahu; singlet sahaja bila panas naik'
+    pakaian_rozita: 'Baju kurung kerja (kain biasa) + kain batik, tudung litup, apron kain, kasut getah;
+      sarung tangan getah bila cuci ikan; rambut litup rapi'
+    ikan_dijual: 'Kembung, selar, pari, sotong, siakap kecil — tangkapan jeti Kuala Kedah malam sebelumnya
+      (Lokman keluar ~8 malam-~3 pagi, DISEMBER-JENDELA-034); harga kanun-rekaan epok 1996: kembung
+      RM2.50-4.00/kg, pari RM1.50-2.50/kg, sotong RM5-8/kg'
+    rutin: 'Lori pikap sampai ~5.30 subuh; muat turun cepat; Lokman layan borak lelaki (radio kaset di
+      gerai), Rozita layan pelanggan wanita; pukul 11-12 mula berkurun; angkat balik ~12.30; sisa ikan =
+      makanan sendiri / gerai rumah (LOK-002) untuk jualan petang'
+  gaya_orang_kampung:
+  - 'Datang subuh-9 pagi (sebelum panas, sebelum kebun); basikal, motosikal Honda Cup, berjalan kaki
+    bawa bakul / tuppa (bekas makan)'
+  - 'Baju kelawar pagi, kain pelikat lelaki, tudung litup wanita; kanak-kanak belanja 20-50 sen (kuih)'
+  - 'Tawar-menawar wajib — potong 20-50 sen, "bagi la tambah sikit"; borak (anak, kebun, harga getah/sawit)
+    lebih penting dari harga'
+  - 'Sabtu (hari cerita Bab 04): paling rancak — sekolah esok Ahad'
+  - 'Kanak-kanak beli 1-2 ekor kembung untuk umpan pancing sungai'
+  - 'Budu, belacan, ikan masin gerai runcit — bau kuat melintasi barisan; kuih pagi: cek mek molek,
+    kuih talam, nasi lemak bungkus 50 sen (epok 1996)'
+  profil_sensori:
+    bau: 'Ikan segar + ais + embun subuh; budu dari gerai runcit; rokok kretek lelaki; minyak tanah lori'
+    bunyi: 'Dacing "ting" bila timbang; harga dilaung; radio kaset P. Ramlee dari gerai; keramaian bertindih;
+      pisau di papan pemotong'
+    cahaya: 'Subuh biru kelabu ke matahari terik (payung kain jadi naung); zink berpeluh'
+    sentuh: 'Meja basah sejuk; sisik melekat di tapak tangan; tuala lembap; duit syiling basah'
+    rasa: 'Garam angin laut dari ikan Kuala Kedah; hawa panas naik bila matahari tinggi'
+  fungsi_naratif:
+  - 'Ruang awam di mana rahsia bergerak di bawah borak harga — wanita-wanita bertemu tanpa rancang
+    (A3: Halimah; A4: Habibah)'
+  - 'Jendela awal hari dinamik Lokman-Rozita (kerja bersama; dunia tak tahu apa yang berlaku semalam)'
+  - 'Tempat hadiah senyap: ikan lebih untuk Halimah (A3 — tanda terima kasih yang Rozita sendiri tak
+    tahu yang mana)'
+  - 'Pintu masuk watak kampung luar kluster (masa depan)'
+  akses:
+  - 'Akses penuh: awam (waktu operasi)'
+  - 'Akses gerai: #lokman #rozita (gerai sendiri)'
+  risiko: 'Tiada (lokasi awam) — tiada adegan intim di sini'
+  anakronisme_era_1996:
+  - 'TIADA telefon bimbit; pembalut surat khabar + guni (bukan beg plastik melimpah); timbangan mekanikal
+    (bukan digital); ais blok (bukan freezer)'
