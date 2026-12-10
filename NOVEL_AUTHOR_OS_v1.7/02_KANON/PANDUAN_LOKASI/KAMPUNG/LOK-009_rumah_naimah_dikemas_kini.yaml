@@ -85,18 +85,23 @@ lokasi:
     - nama: katil queen
       simpan: B1
       guna: tapak, spring
+      ruang: B1
     - nama: meja belajar Salina
       simpan: B2
       guna: penanda kanak
+      ruang: B2
     - nama: peti sejuk
       simpan: dapur
       guna: rutin
+      ruang: D1
     - nama: rak buku
       simpan: B2
       guna: penutup kecil
+      ruang: B2
     - nama: periuk
       simpan: dapur
       guna: masakan harian
+      ruang: D1
     boleh_ditambah:
     - tikar
     - kain batik
@@ -107,14 +112,17 @@ lokasi:
       simpan: B1
       fungsi: tapak utama
       had: single, rendah
+      ruang: B1
     - nama: tikar
       simpan: ruang tamu
       fungsi: alas
       had: nipis
+      ruang: RT
     - nama: kain batik
       simpan: almari
       fungsi: penutup
       had: pendek
+      ruang: B1
     cadangan:
     - bantal tambahan
     - selimut
@@ -243,3 +251,10 @@ lokasi:
   - 'Jiran rapat: Dinding nipis — bunyi tembus'
   - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'
   lapuk: false
+  garis_pandang:
+    nampak:
+    - halaman depan dari lorong
+    - tingkap bilik hadapan dari jalan
+    tidak_nampak:
+    - dalam rumah dari lorong
+    - bilik B2 dari jalan

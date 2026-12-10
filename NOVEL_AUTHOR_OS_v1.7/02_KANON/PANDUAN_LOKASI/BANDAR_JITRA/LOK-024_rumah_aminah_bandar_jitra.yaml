@@ -69,13 +69,16 @@ lokasi:
     - nama: sejadah
       simpan: almari ruang tamu
       guna: solat jemaah
+      ruang: B1
     - nama: langsir belakang
       simpan: tingkap dapur
       guna: penutup, kawalan cahaya
       had: nipis
+      ruang: D1
     - nama: meja makan
       simpan: dapur
       guna: sarapan, tempat duduk
+      ruang: D1
     boleh_ditambah:
     - tuala kecil
     - cerek
@@ -87,14 +90,17 @@ lokasi:
       simpan: ruang tamu
       fungsi: duduk rapat, sokongan badan
       had: keras, berkeriut
+      ruang: RT
     - nama: sejadah
       simpan: almari
       fungsi: alas lantai
       had: nipis, mudah berkedut
+      ruang: B1
     - nama: langsir
       simpan: tingkap
       fungsi: penutup pandangan
       had: nipis, tidak penuh
+      ruang: LUAR
     cadangan:
     - bantal kecil
     - selimut lipat

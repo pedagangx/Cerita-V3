@@ -63,18 +63,22 @@ lokasi:
       simpan: bawah TV
       guna: tontonan bersama, pencetus suasana
       had: era 1996, tiada cakera
+      ruang: RT
     - nama: tirai tingkap
       simpan: tingkap ruang tamu
       guna: kawalan pandangan
       had: boleh ditarik, nipis
+      ruang: RT
     - nama: kain batik lipat
       simpan: sofa
       guna: alas, selimut
       had: pendek
+      ruang: RT
     - nama: surat khabar lama
       simpan: rak bawah TV
       guna: lapik, pembalut, penyembunyi
       had: mudah koyak
+      ruang: RT
     boleh_ditambah:
     - bantal
     - tikar
@@ -86,18 +90,22 @@ lokasi:
       simpan: ruang tamu
       fungsi: duduk rapat, sokongan
       had: keras, berkeriut
+      ruang: RT
     - nama: kerusi panjang
       simpan: ruang tamu
       fungsi: baring, sandaran
       had: sempit untuk dua
+      ruang: RT
     - nama: kain batik
       simpan: sofa
       fungsi: alas dan penutup
       had: nipis
+      ruang: RT
     - nama: tirai
       simpan: tingkap
       fungsi: privasi
       had: tidak penuh
+      ruang: LUAR
     cadangan:
     - bantal tambahan
     - selimut

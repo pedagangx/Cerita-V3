@@ -86,18 +86,23 @@ lokasi:
     - nama: TV kecil
       simpan: ruang tamu
       guna: bunyi latar, penanda ada orang
+      ruang: RT
     - nama: katil queen
       simpan: B1
       guna: tapak, spring bunyi
+      ruang: B1
     - nama: peti sejuk kecil
       simpan: dapur
       guna: rutin
+      ruang: D1
     - nama: kain kering
       simpan: halaman belakang
       guna: penutup pandangan
+      ruang: LUAR
     - nama: dinding zink bilik air
       simpan: bilik air
       guna: sejuk, bunyi
+      ruang: BA1
     boleh_ditambah:
     - tikar
     - tuala
@@ -108,14 +113,17 @@ lokasi:
       simpan: B1
       fungsi: tapak utama
       had: spring, bunyi
+      ruang: B1
     - nama: tikar
       simpan: B3
       fungsi: alas
       had: nipis
+      ruang: B3
     - nama: tuala
       simpan: bilik air
       fungsi: lap
       had: kecil
+      ruang: BA1
     cadangan:
     - bantal tambahan
     - selimut
@@ -219,6 +227,23 @@ lokasi:
   - 'Mengandung: Wahida subur — risiko kehamilan'
   - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
   - Najmuddin suami Wahida — bukan pasangan bersyarat lagi; dosier WATAK-024 mengesahkannya
+  - 'Wahida subur — peraturan seks: pancut luar'
   lapuk: false
   status_pasangan_dalam_pemetaan: 'Najmuddin — berkahwin dengan Wahida selepas tangkapan khalwat palsu oleh bapa
     Wahida; tiada cinta. Sumber: WATAK-008 dan WATAK-024 (kedua-dua DILULUSKAN_DAN_DIKUNCI).'
+  garis_pandang:
+    nampak:
+    - pintu hadapan dari lorong
+    - halaman belakang dari lorong belakang
+    tidak_nampak:
+    - dalam rumah dari lorong
+    - bilik tengah tanpa tingkap
+    - dapur dari jalan
+  fungsi_naratif:
+    jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat palsu;
+      isteri muda menunggu suami yang jarang ada
+    tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
+    per_watak:
+      wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
+      najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
+      nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang

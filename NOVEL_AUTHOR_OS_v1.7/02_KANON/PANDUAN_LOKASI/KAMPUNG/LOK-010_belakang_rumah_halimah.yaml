@@ -44,12 +44,15 @@ lokasi:
     - nama: pokok rambutan
       simpan: RB
       guna: naung dan tutup pandangan
+      ruang: RB
     - nama: tali baju
       simpan: HB
       guna: kain kering
+      ruang: HB
     - nama: pagar kayu
       simpan: PG
       guna: sempadan
+      ruang: PG
     boleh_ditambah:
     - tikar
     - kain
@@ -60,10 +63,12 @@ lokasi:
       simpan: RB
       fungsi: berdiri atau bersandar
       had: dahan rendah, akar
+      ruang: RB
     - nama: tikar halaman
       simpan: HB
       fungsi: alas
       had: tanah lembap
+      ruang: HB
     cadangan:
     - tikar
     - kain

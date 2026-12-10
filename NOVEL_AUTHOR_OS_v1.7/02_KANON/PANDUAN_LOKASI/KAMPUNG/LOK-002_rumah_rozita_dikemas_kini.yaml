@@ -84,18 +84,23 @@ lokasi:
     - nama: katil bujang
       simpan: B1
       guna: spring berbunyi, penanda aktiviti
+      ruang: B1
     - nama: peti sejuk satu pintu
       simpan: dapur
       guna: bunyi malam
+      ruang: D1
     - nama: dapur gas tabung
       simpan: dapur
       guna: kerja pagi
+      ruang: D1
     - nama: tuala kerja
       simpan: dapur
       guna: lap ikan dan badan
+      ruang: D1
     - nama: langsir nipis
       simpan: tingkap
       guna: bayang boleh nampak dari luar
+      ruang: LUAR
     boleh_ditambah:
     - tikar
     - kain batik
@@ -106,14 +111,17 @@ lokasi:
       simpan: B1
       fungsi: tapak utama
       had: spring, berkeriut
+      ruang: B1
     - nama: tikar
       simpan: ruang tamu
       fungsi: alas lantai
       had: nipis
+      ruang: RT
     - nama: kain batik
       simpan: almari
       fungsi: penutup
       had: pendek
+      ruang: B1
     cadangan:
     - bantal tambahan
     - selimut

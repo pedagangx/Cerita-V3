@@ -44,9 +44,11 @@ lokasi:
     - nama: meja
       simpan: B1
       guna: ruang kerja
+      ruang: B1
     - nama: rak
       simpan: B1
       guna: simpanan
+      ruang: B1
     boleh_ditambah:
     - bantal
     - tuala
@@ -56,10 +58,12 @@ lokasi:
       simpan: B1
       fungsi: tapak sempit
       had: single
+      ruang: B1
     - nama: lantai
       simpan: B1
       fungsi: alas
       had: keras
+      ruang: B1
     cadangan:
     - bantal
     - tuala

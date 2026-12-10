@@ -55,12 +55,15 @@ lokasi:
     - nama: permaidani tebal
       simpan: ruang tamu
       guna: penebat bunyi
+      ruang: RT
     - nama: cermin
       simpan: bilik air
       guna: pandang
+      ruang: BA1
     - nama: teko
       simpan: dapur
       guna: jamu
+      ruang: D1
     boleh_ditambah:
     - tuala besar
     - selimut
@@ -71,14 +74,17 @@ lokasi:
       simpan: B1
       fungsi: tapak utama
       had: cadar putih, spring
+      ruang: B1
     - nama: permaidani
       simpan: ruang tamu
       fungsi: alas lantai
       had: tebal, kesat
+      ruang: RT
     - nama: tab mandi
       simpan: BA1
       fungsi: rendam
       had: dalam, licin
+      ruang: BA1
     cadangan:
     - tuala besar
     - selimut
@@ -120,3 +126,7 @@ lokasi:
   fungsi_naratif:
     jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
   lapuk: false
+  pintu_keluar:
+  - 1. Pintu hadapan bawah — pintu bata merah, ke jalan senyap
+  - 2. Pintu belakang dapur — ke halaman belakang kecil
+  - 3. Tangga dalam — naik ke bilik atas, satu-satunya laluan

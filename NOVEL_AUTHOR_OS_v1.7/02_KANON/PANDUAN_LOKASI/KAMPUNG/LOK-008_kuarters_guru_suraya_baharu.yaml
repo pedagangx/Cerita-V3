@@ -58,12 +58,15 @@ lokasi:
     - nama: cerek
       simpan: dapur
       guna: jamu
+      ruang: D1
     - nama: buku sekolah
       simpan: meja
       guna: penanda guru
+      ruang: RT
     - nama: tuala
       simpan: bilik air
       guna: mandi
+      ruang: BA1
     boleh_ditambah:
     - bantal tambahan
     - selimut lipat
@@ -73,10 +76,12 @@ lokasi:
       simpan: B1
       fungsi: tapak sempit
       had: single, berkeriut
+      ruang: B1
     - nama: tikar
       simpan: ruang tamu
       fungsi: alas lantai
       had: nipis
+      ruang: RT
     cadangan:
     - bantal tambahan
     - selimut lipat

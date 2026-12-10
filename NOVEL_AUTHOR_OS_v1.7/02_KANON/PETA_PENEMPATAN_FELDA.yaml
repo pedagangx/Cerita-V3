@@ -320,7 +320,10 @@ peraturan_penghuni:
 - Bezakan pemilik rumah, penghuni tetap, tetamu bermalam, dan penghuni bersyarat mengikut fasa.
 - Megat tetap suami Halimah; dia bermalam di B1 R132 apabila pulang. Kehadiran pada malam tertentu mesti disahkan
   oleh adegan.
-- 'R151: nama pasangan dan kehadiran dalam pemetaan ditandakan BELUM_DIPUTUSKAN; jangan tebak.'
+- 'R151: pasangan ialah Najmuddin (WATAK-024, berkahwin dengan Wahida); kehadiran pada malam tertentu masih mesti
+  disahkan oleh adegan.'
 - Status R001 selepas Nazri kembali dari London BELUM_DIPUTUSKAN. Peristiwa kematian Saodah bukan fakta berlaku
   dalam peta ini.
 - Bahagian 2 belum bermula; rujukan masa depan hanya nota kerja, bukan fakta adegan yang sudah berlaku.
+- Satu lokasi = satu fail. Pencetus tambahan jadi nama_lain, bukan fail baharu. Rujuk _ARKIB/LOKASI untuk versi
+  yang digabung.

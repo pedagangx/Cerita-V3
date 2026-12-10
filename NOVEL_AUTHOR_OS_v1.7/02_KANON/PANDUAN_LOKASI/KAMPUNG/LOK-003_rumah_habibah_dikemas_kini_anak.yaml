@@ -84,18 +84,23 @@ lokasi:
     - nama: katil queen
       simpan: B1
       guna: tapak, tilam tebal
+      ruang: B1
     - nama: kain batik di kerusi
       simpan: ruang tamu
       guna: alas dan penutup
+      ruang: RT
     - nama: Quran di meja
       simpan: ruang tamu
       guna: penanda warak
+      ruang: RT
     - nama: kemenyan
       simpan: dapur
       guna: bau Jumaat
+      ruang: D1
     - nama: peti sejuk
       simpan: dapur
       guna: simpanan
+      ruang: D1
     boleh_ditambah:
     - sejadah
     - tuala
@@ -106,14 +111,17 @@ lokasi:
       simpan: B1
       fungsi: tapak utama
       had: single, rendah
+      ruang: B1
     - nama: sejadah
       simpan: almari
       fungsi: alas
       had: nipis
+      ruang: B1
     - nama: kain sembahyang
       simpan: almari
       fungsi: penutup
       had: labuh
+      ruang: B1
     cadangan:
     - bantal tambahan
     - selimut
@@ -240,3 +248,12 @@ lokasi:
   - Warisan arwah suami Habibah (peneroka Felda generasi pertama)
   - Habibah jaga kebersihan dan kerapihan — cermin besar, kemenyan, Quran
   lapuk: false
+  garis_pandang:
+    nampak:
+    - halaman depan dan pintu hadapan dari lorong
+    - tingkap bilik hadapan timur dari jalan
+    - halaman belakang dari batas lot timur
+    tidak_nampak:
+    - dalam rumah dari lorong
+    - bilik tengah tanpa tingkap
+    - dapur dari jalan

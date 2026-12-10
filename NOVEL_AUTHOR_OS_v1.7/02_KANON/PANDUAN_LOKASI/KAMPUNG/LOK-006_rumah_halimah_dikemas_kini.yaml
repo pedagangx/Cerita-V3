@@ -93,18 +93,23 @@ lokasi:
     - nama: katil queen
       simpan: B1
       guna: tapak, spring
+      ruang: B1
     - nama: kipas siling
       simpan: B1
       guna: sejuk dan bunyi
+      ruang: B1
     - nama: periuk dan kuali
       simpan: dapur
       guna: rutin
+      ruang: D1
     - nama: kain kering
       simpan: halaman
       guna: penutup pandangan
+      ruang: LUAR
     - nama: almari dua pintu
       simpan: B1
       guna: simpanan pakaian
+      ruang: B1
     boleh_ditambah:
     - tikar mengkuang
     - tuala
@@ -115,14 +120,17 @@ lokasi:
       simpan: B1
       fungsi: tapak utama
       had: spring
+      ruang: B1
     - nama: tikar mengkuang
       simpan: ruang tamu
       fungsi: alas
       had: kesat
+      ruang: RT
     - nama: tuala
       simpan: bilik air
       fungsi: lap
       had: kecil
+      ruang: BA1
     cadangan:
     - bantal tambahan
     - selimut
@@ -261,3 +269,12 @@ lokasi:
   - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 5 bilik
   - Faridah bukan dilarang masuk — Halimah hanya keberatan; kehadirannya menjadi ketegangan, bukan penghalang
   lapuk: false
+  garis_pandang:
+    nampak:
+    - halaman depan dan kasut di pintu dari lorong
+    - tingkap bilik hadapan timur dari jalan
+    - halaman belakang dan kain kering dari jurang 30 m
+    tidak_nampak:
+    - dalam rumah dari lorong
+    - bilik B5 tanpa tingkap
+    - dapur dari jalan

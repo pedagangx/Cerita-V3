@@ -77,15 +77,19 @@ lokasi:
     - nama: mesin jahit
       simpan: JD
       guna: bunyi dan kerja
+      ruang: JD
     - nama: langsir kain
       simpan: RT
       guna: privasi berlapis
+      ruang: RT
     - nama: cermin penuh badan
       simpan: JD
       guna: pandang diri
+      ruang: JD
     - nama: manekin
       simpan: JD
       guna: bentuk badan
+      ruang: JD
     boleh_ditambah:
     - kain batik
     - bantal
@@ -96,14 +100,17 @@ lokasi:
       simpan: B1
       fungsi: tapak utama
       had: spring
+      ruang: B1
     - nama: sofa tebal
       simpan: RT
       fungsi: alternatif
       had: tebal, rendah
+      ruang: RT
     - nama: langsir kain
       simpan: RT
       fungsi: privasi
       had: boleh ditarik
+      ruang: RT
     cadangan:
     - kain batik
     - bantal

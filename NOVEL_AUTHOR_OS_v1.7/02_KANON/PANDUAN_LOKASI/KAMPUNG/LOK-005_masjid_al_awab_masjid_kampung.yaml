@@ -48,12 +48,15 @@ lokasi:
     - nama: sejadah
       simpan: RS
       guna: solat
+      ruang: RS
     - nama: telekung
       simpan: rak
       guna: solat wanita
+      ruang: RS
     - nama: Quran
       simpan: rehal
       guna: bacaan
+      ruang: RS
     boleh_ditambah:
     - tuala
     - selimut nipis
@@ -63,10 +66,12 @@ lokasi:
       simpan: RS
       fungsi: alas
       had: nipis, lantai simen sejuk
+      ruang: RS
     - nama: bilik air wuduk
       simpan: TW
       fungsi: ruang basah
       had: sempit, licin
+      ruang: TW
     cadangan:
     - tuala
     - selimut nipis

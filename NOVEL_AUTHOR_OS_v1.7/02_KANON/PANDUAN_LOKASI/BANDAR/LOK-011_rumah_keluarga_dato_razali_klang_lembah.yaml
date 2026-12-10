@@ -74,12 +74,15 @@ lokasi:
     - nama: kamera keselamatan
       simpan: pagar
       guna: pemantauan
+      ruang: RT
     - nama: TV besar
       simpan: ruang tamu
       guna: status
+      ruang: RT
     - nama: peti sejuk dua pintu
       simpan: dapur
       guna: kemewahan
+      ruang: D1
     boleh_ditambah:
     - robe mandi
     - selimut tebal
@@ -90,14 +93,17 @@ lokasi:
       simpan: B1
       fungsi: tapak luas
       had: spring lembut
+      ruang: B1
     - nama: sofa mewah
       simpan: ruang tamu
       fungsi: ruang alternatif
       had: luas, rendah
+      ruang: RT
     - nama: tab mandi
       simpan: BA1
       fungsi: rendam
       had: licin bila basah
+      ruang: BA1
     cadangan:
     - robe mandi
     - selimut tebal

@@ -43,12 +43,15 @@ lokasi:
     - nama: komputer riba
       simpan: meja
       guna: kerja
+      ruang: B1
     - nama: buku dan nota
       simpan: meja
       guna: penanda pelajar
+      ruang: B1
     - nama: cadar murah
       simpan: katil
       guna: rutin
+      ruang: B1
     boleh_ditambah:
     - bantal
     - tuala
@@ -59,10 +62,12 @@ lokasi:
       simpan: B1
       fungsi: tapak sempit
       had: tilam nipis, spring bunyi
+      ruang: B1
     - nama: lantai
       simpan: B1
       fungsi: alas
       had: keras
+      ruang: B1
     cadangan:
     - bantal
     - tuala

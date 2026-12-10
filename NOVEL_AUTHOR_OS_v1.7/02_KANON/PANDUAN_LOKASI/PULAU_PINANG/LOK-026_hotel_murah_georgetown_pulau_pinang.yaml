@@ -48,12 +48,15 @@ lokasi:
     - nama: TV
       simpan: B1
       guna: bunyi latar
+      ruang: B1
     - nama: cerek
       simpan: meja
       guna: jamu
+      ruang: B1
     - nama: tuala hotel
       simpan: BA1
       guna: rutin
+      ruang: BA1
     boleh_ditambah:
     - tuala tambahan
     - selimut
@@ -63,10 +66,12 @@ lokasi:
       simpan: B1
       fungsi: tapak
       had: spring hotel
+      ruang: B1
     - nama: lantai
       simpan: B1
       fungsi: alas
       had: jubin sejuk
+      ruang: B1
     cadangan:
     - tuala tambahan
     - selimut

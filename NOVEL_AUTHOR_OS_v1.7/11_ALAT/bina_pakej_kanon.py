@@ -162,6 +162,26 @@ def konflik(masa: str | None) -> list:
             nama_sah.add(p)
             nama_sah.update(x for x in re.split(r"[^a-z]+", p) if len(x) > 3)
     nama_sah.add("nekodah")
+    nama_sah.add("odah")
+
+    def _padan_tag(tag: str) -> bool:
+        """Padan tag dengan nama penuh, panggilan, atau tanpa gelaran."""
+        t = tag.lstrip("#")
+        if t in nama_sah:
+            return True
+        # buang gelaran di hadapan: datorazali, datinmariana, drangela, ustazahaminah
+        for gelar in ("dato", "datin", "dr", "ustaz", "ustazah", "haji", "hajah", "tok", "pak", "mak", "kak", "abang"):
+            if t.startswith(gelar) and len(t) > len(gelar) + 2:
+                sisa = t[len(gelar):]
+                if sisa in nama_sah:
+                    return True
+                if any(n.endswith(sisa) or sisa in n for n in nama_sah):
+                    return True
+        # padanan separa yang munasabah (>=5 huruf)
+        if len(t) >= 5 and any(t in n or n in t for n in nama_sah if len(n) >= 4):
+            return True
+        return False
+
     for f in (AKAR / "02_KANON" / "PANDUAN_LOKASI").rglob("LOK-*.yaml"):
         d = baca(f)
         akses = (d.get("lokasi") or {}).get("akses") or {}
@@ -179,6 +199,8 @@ def konflik(masa: str | None) -> list:
                                                   "perpustakaan", "rambutan", "teres",
                                                   "wayang", "jahitan", "klang", "jiran",
                                                   "awam", "orang", "tetamu", "murid")):
+                continue
+            if _padan_tag(tag):
                 continue
             hasil.append({"jenis": "TAG_TIADA_DOSIER", "fail": f.name, "tag": tag})
 

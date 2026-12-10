@@ -49,9 +49,11 @@ lokasi:
     - nama: rak buku
       simpan: RAK
       guna: tutup pandangan
+      ruang: RAK
     - nama: meja panjang
       simpan: MEJA
       guna: kerja
+      ruang: MEJA
     boleh_ditambah:
     - tuala
     - selimut nipis
@@ -61,10 +63,12 @@ lokasi:
       simpan: KAREL
       fungsi: ruang separa tertutup
       had: sempit, meja keras
+      ruang: KAREL
     - nama: lorong rak
       simpan: RAK
       fungsi: berdiri
       had: laluan orang
+      ruang: RAK
     cadangan:
     - tuala
     - selimut nipis

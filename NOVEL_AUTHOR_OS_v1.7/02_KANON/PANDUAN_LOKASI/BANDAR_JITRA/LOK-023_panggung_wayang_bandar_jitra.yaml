@@ -53,12 +53,15 @@ lokasi:
     - nama: kerusi berlapik
       simpan: PH
       guna: duduk
+      ruang: PH
     - nama: kipas berdiri
       simpan: lorong
       guna: sejuk dan bunyi
+      ruang: PH
     - nama: selimut sewa
       simpan: kaunter
       guna: hangat
+      ruang: PH
     boleh_ditambah:
     - selimut
     - tuala
@@ -68,10 +71,12 @@ lokasi:
       simpan: BR
       fungsi: duduk gelap
       had: sempit, lengan tetap
+      ruang: BR
     - nama: bilik air belakang
       simpan: BC
       fungsi: berdiri
       had: sempit
+      ruang: BC
     cadangan:
     - selimut
     - tuala
@@ -115,3 +120,10 @@ lokasi:
     - kipas dan projektor menutup bunyi
     - lorong orang lalu
   lapuk: false
+  fungsi_naratif:
+    jalan_cerita: Ruang gelap awam di bandar — tempat duduk bersebelahan memaksa jarak dekat tanpa perlu bercakap;
+      filem menutup bunyi dan muka
+    tema: Kegelapan yang memberi keberanian dan menyembunyikan muka
+    per_watak:
+      nazri: Panggung = dunia luar kampung, kebebasan bandar yang belum dia kenal
+      faridah: Panggung = tempat keluar dari rumah; alasan sah untuk berdua
