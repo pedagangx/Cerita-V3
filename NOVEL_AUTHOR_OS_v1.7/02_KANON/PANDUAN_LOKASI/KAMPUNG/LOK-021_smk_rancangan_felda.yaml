@@ -13,6 +13,7 @@ lokasi:
   nama_lokasi: SMK Rancangan Felda, Felda Jitra, Kedah
   jenis: Sekolah menengah kebangsaan luar bandar (awam pada waktu sekolah; sunyi selepas waktu)
   zon: kampung
+  privasi: 4
   penerangan_fizikal:
   - Sekolah menengah kebangsaan luar bandar Felda — dibina awal 1980-an, tiga blok dua tingkat, bumbung zink/asbestos,
     cat putih dan kuning pudar
@@ -27,6 +28,53 @@ lokasi:
     lompat tinggi'
   - 'Bilik sukan (hujung Blok C tingkat bawah): stor peralatan (bola, jaring, tiang, raket, jersi), bilik persalinan
     lelaki dan perempuan, bilik air pancuran untuk atlet, bilik simpan jersi dan kasut'
+  pelan_lantai:
+    susun_atur:
+    - id: BS
+      fungsi: bilik sakit
+      kedudukan: Blok A
+      tingkap: tingkap
+      pintu: boleh dikunci
+      perabot:
+      - katil
+      - langsir pemisah
+    - id: BP
+      fungsi: bilik persalinan sukan
+      kedudukan: Blok C
+      tingkap: tinggi
+      pintu: selak
+      perabot:
+      - bangku
+      - penyangkut
+    - id: ST
+      fungsi: stor sukan
+      kedudukan: Blok C
+      pintu: berkunci
+      perabot:
+      - rak
+      - peralatan
+    - id: SA
+      fungsi: stor am bawah tangga
+      kedudukan: Blok B
+      pintu: selak longgar
+      perabot:
+      - kotak
+    - id: PR
+      fungsi: perpustakaan
+      kedudukan: Blok C
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - rak buku
+      - meja
+    - id: BG
+      fungsi: bilik guru
+      kedudukan: Blok A atas
+      tingkap: kaca
+      pintu: berkunci
+      perabot:
+      - meja
+      - kerusi
   prop:
     ada:
     - nama: langsir pemisah
@@ -158,6 +206,19 @@ lokasi:
   pemilik:
   - 'Status: Sekolah kebangsaan bantuan penuh kerajaan (Kementerian Pendidikan Malaysia)'
   - 'Tanah: Rancangan Felda Jitra — tanah kerajaan/Felda, bukan tanah persendirian'
+  garis_pandang:
+    nampak:
+    - koridor dari pintu bilik
+    - padang dari tingkap
+    tidak_nampak:
+    - isi stor dari luar
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Sunyi selepas waktu sekolah
+    - pos pengawal di depan
+    - pagar belakang sering tidak berkunci
+    - bilik berkunci perlu kunci
   fungsi_naratif:
     jalan_cerita:
     - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru yang juga kerabatnya'
@@ -169,68 +230,7 @@ lokasi:
     - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang tidak berkunci
       — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
     - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
-  lapuk: false
-  privasi: 4
-  pelan_lantai:
-    susun_atur:
-    - id: BS
-      fungsi: bilik sakit
-      kedudukan: Blok A
-      tingkap: tingkap
-      pintu: boleh dikunci
-      perabot:
-      - katil
-      - langsir pemisah
-    - id: BP
-      fungsi: bilik persalinan sukan
-      kedudukan: Blok C
-      tingkap: tinggi
-      pintu: selak
-      perabot:
-      - bangku
-      - penyangkut
-    - id: ST
-      fungsi: stor sukan
-      kedudukan: Blok C
-      pintu: berkunci
-      perabot:
-      - rak
-      - peralatan
-    - id: SA
-      fungsi: stor am bawah tangga
-      kedudukan: Blok B
-      pintu: selak longgar
-      perabot:
-      - kotak
-    - id: PR
-      fungsi: perpustakaan
-      kedudukan: Blok C
-      tingkap: tingkap
-      pintu: pintu
-      perabot:
-      - rak buku
-      - meja
-    - id: BG
-      fungsi: bilik guru
-      kedudukan: Blok A atas
-      tingkap: kaca
-      pintu: berkunci
-      perabot:
-      - meja
-      - kerusi
-  risiko_intim:
-    tahap: SEDERHANA
-    faktor:
-    - Sunyi selepas waktu sekolah
-    - pos pengawal di depan
-    - pagar belakang sering tidak berkunci
-    - bilik berkunci perlu kunci
-  garis_pandang:
-    nampak:
-    - koridor dari pintu bilik
-    - padang dari tingkap
-    tidak_nampak:
-    - isi stor dari luar
   nota_penulisan:
   - Debu stor — kering, pahit di tekak
   - Udara petang — lembap, hangat, rasa tanah selepas hujan
+  lapuk: false

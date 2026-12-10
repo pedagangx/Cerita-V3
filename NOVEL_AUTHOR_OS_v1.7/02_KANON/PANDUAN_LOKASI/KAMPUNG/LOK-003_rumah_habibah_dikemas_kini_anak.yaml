@@ -230,7 +230,6 @@ lokasi:
     per_watak:
       habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan
       nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi
-  lapuk: false
   nota_penulisan:
   - 'Cermin besar: Habibah periksa diri — sebelum dan selepas'
   - 'Kemenyan: Bau warak, bau suci — kontras dengan bau terlarang'
@@ -240,3 +239,4 @@ lokasi:
   - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 4 bilik
   - Warisan arwah suami Habibah (peneroka Felda generasi pertama)
   - Habibah jaga kebersihan dan kerapihan — cermin besar, kemenyan, Quran
+  lapuk: false

@@ -248,7 +248,6 @@ lokasi:
       halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
         sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
       nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
-  lapuk: false
   nota_penulisan:
   - 'Gambar keluarga lama: Tiada gambar Megat+Faridah — penanda pecah keluarga'
   - 'Katil bilik Nazri (asal): Tilam bujang — bilik Nazri semasa kecil, kini kosong — penanda kehilangan'
@@ -258,3 +257,4 @@ lokasi:
   - 'Mengandung: Halimah subur — risiko kehamilan'
   - 'Cara mengurangkan risiko: Waktu malam (semua tidur); bilik berkunci; tetapi dinding nipis'
   - Rumah peneroka Felda asal (1 bilik, 1970-an), diubah suai menjadi 5 bilik
+  lapuk: false

@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: Great Dover Street Apartments (GDSA), 165 Great Dover Street, London SE1 4XA
   jenis: Asrama/pangsapuri pelajar (separa-privat)
   zon: london
+  privasi: 4
   penerangan_fizikal:
   - Asrama pelajar King's College London, 769 bilik ensuite, 7 tingkat
   - Bangunan efisien tenaga - panel suria di bumbung (30+ panel)
@@ -19,6 +20,40 @@ lokasi:
   - 'Dapur: gelombang mikro, ketuhar, peti sejuk/peti_sejuk - setiap pangsapuri ada dapur kongsi'
   - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
   - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: RT
+      fungsi: ruang bersama
+      kedudukan: kongruen
+      tingkap: tingkap besar
+      pintu: koridor
+      perabot:
+      - sofa
+      - meja
+    - id: B1
+      fungsi: bilik
+      kedudukan: unit
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - katil bujang 91x190
+      - meja
+      - almari
+    - id: BA1
+      fungsi: bilik air ensuite
+      kedudukan: unit
+      pintu: dalam bilik
+      perabot:
+      - pancuran
+      - cucibasin
+    - id: D1
+      fungsi: dapur kongsi
+      kedudukan: kongruen
+      pintu: koridor
+      perabot:
+      - dapur
+      - meja
   prop:
     ada:
     - nama: meja belajar
@@ -117,42 +152,12 @@ lokasi:
   - 'Berdekatan: Guy''s Campus, King''s College (~10 minit berjalan), Southwark Katedral'
   pemilik:
   - '- Status: Sewa (Roslina sebagai wakil kerajaan / pensyarah)'
-  lapuk: false
-  privasi: 4
-  pelan_lantai:
-    jumlah_bilik: 2
-    susun_atur:
-    - id: RT
-      fungsi: ruang bersama
-      kedudukan: kongruen
-      tingkap: tingkap besar
-      pintu: koridor
-      perabot:
-      - sofa
-      - meja
-    - id: B1
-      fungsi: bilik
-      kedudukan: unit
-      tingkap: tingkap
-      pintu: pintu
-      perabot:
-      - katil bujang 91x190
-      - meja
-      - almari
-    - id: BA1
-      fungsi: bilik air ensuite
-      kedudukan: unit
-      pintu: dalam bilik
-      perabot:
-      - pancuran
-      - cucibasin
-    - id: D1
-      fungsi: dapur kongsi
-      kedudukan: kongruen
-      pintu: koridor
-      perabot:
-      - dapur
-      - meja
+  garis_pandang:
+    nampak:
+    - koridor dari pintu
+    - tingkap ke luar
+    tidak_nampak:
+    - lorong dalam bangunan lain
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -160,12 +165,6 @@ lokasi:
     - jiran sebelah dinding nipis
     - kunci kad
     - bunyi koridor
-  garis_pandang:
-    nampak:
-    - koridor dari pintu
-    - tingkap ke luar
-    tidak_nampak:
-    - lorong dalam bangunan lain
   fungsi_naratif:
     per_watak:
       roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu bilik
@@ -180,3 +179,4 @@ lokasi:
   - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
   - 'Telefon: Suami di sebelah lain dunia - alat saksi, alat keghairahan terlarang, alat risiko'
   - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
+  lapuk: false

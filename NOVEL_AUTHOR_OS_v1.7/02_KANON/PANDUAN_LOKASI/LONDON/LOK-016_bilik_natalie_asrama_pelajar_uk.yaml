@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: Bilik Natalie di asrama/pangsapuri pelajar, London
   jenis: Asrama (separa-privat)
   zon: london
+  privasi: 4
   penerangan_fizikal:
   - Bilik kecil asrama pelajar — ~10 m2, katil bujang, meja, rak buku
   - Katil bujang — tilam nipis, spring bunyi, cadar murah
@@ -19,6 +20,24 @@ lokasi:
   - Rak buku — buku teks, novel murah, majalah
   - Poster di dinding — julat, gambar kawan, gambar bandar
   - Lampu malam — lampu meja kecil, cahaya kuning lembut
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: B1
+      fungsi: bilik
+      kedudukan: unit
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - katil bujang
+      - meja belajar
+      - rak buku
+    - id: BA1
+      fungsi: bilik air kongsi
+      kedudukan: luar
+      pintu: koridor
+      perabot:
+      - pancuran
   prop:
     ada:
     - nama: komputer riba
@@ -112,37 +131,17 @@ lokasi:
   - 'Dapur kongsi (jika ada): Pinggan, kuali, perbualan pangsapuri-kawan'
   pemilik:
   - '- Status: Sewa (Natalie sebagai pelajar)'
-  lapuk: false
-  privasi: 4
-  pelan_lantai:
-    jumlah_bilik: 2
-    susun_atur:
-    - id: B1
-      fungsi: bilik
-      kedudukan: unit
-      tingkap: tingkap
-      pintu: pintu
-      perabot:
-      - katil bujang
-      - meja belajar
-      - rak buku
-    - id: BA1
-      fungsi: bilik air kongsi
-      kedudukan: luar
-      pintu: koridor
-      perabot:
-      - pancuran
+  garis_pandang:
+    nampak:
+    - pintu dan koridor
+    tidak_nampak:
+    - bilik lain
   risiko_intim:
     tahap: TINGGI
     faktor:
     - Bilik ~10 m2
     - jiran dinding
     - bilik air kongsi
-  garis_pandang:
-    nampak:
-    - pintu dan koridor
-    tidak_nampak:
-    - bilik lain
   fungsi_naratif:
     per_watak:
       natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat dendam
@@ -158,3 +157,4 @@ lokasi:
   - 'Rokok: Bekas rokok di meja / rak — penanda kebiasaan Natalie, penanda risiko (bau)'
   - 'Lampu malam: Penanda suasana hati — kuning lembut = intim, mati = tidur, terang = siang'
   - 'Dinding nipis: Bunyi tembus — bilik sebelah boleh dengar'
+  lapuk: false

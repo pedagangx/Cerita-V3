@@ -228,7 +228,6 @@ lokasi:
     per_watak:
       rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang hidup semula
       nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi
-  lapuk: false
   nota_penulisan:
   - 'Katil bujang: Spring berbunyi — penanda aktiviti'
   - 'Tuala ikan: Bau ikan lekat — Rozita bawa bau kerja ke mana sahaja'
@@ -238,3 +237,4 @@ lokasi:
   - Lokman beli dengan pinjaman AgroBank (sebagai peneroka generasi kedua)
   - Gerai ikan ditubuhkan di halaman depan — sumber pendapatan utama keluarga
   - 'Lokman: Rumah = tempat tidur dan makan - suami penjual ikan, tidur petang sebelum ke jeti, tidak sedar'
+  lapuk: false

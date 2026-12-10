@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: Estet keluarga Clarke, luar bandar England
   jenis: Rumah besar (privat, keluarga bangsawan)
   zon: london
+  privasi: 9
   penerangan_fizikal:
   - Rumah besar luar bandar England — estet keluarga Clarke, bangsawan / tuan tanah
   - Seni bina Georgia atau Victoria — batu, batu kapur, tingkap tinggi, cerobong batu.
@@ -19,6 +20,54 @@ lokasi:
   - Pagar batu rendah — sempadan estet, gerbang besi tempa — penanda bangsawan
   - Bilik tetamu — bilik besar, katil queen, perabot antik, langsir tebal — penanda estet
   - Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan
+  pelan_lantai:
+    jumlah_bilik: 4
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: bawah hadapan
+      tingkap: tinggi
+      pintu: hadapan
+      perabot:
+      - sofa antik
+      - perapian
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: atas
+      tingkap: taman
+      pintu: koridor
+      perabot:
+      - katil empat tiang
+      - almari antik
+    - id: B2
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: taman
+      pintu: koridor
+      perabot:
+      - katil queen
+    - id: B3
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: belakang
+      pintu: koridor
+      perabot:
+      - katil single
+    - id: D1
+      fungsi: dapur
+      kedudukan: bawah belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot:
+      - dapur besar
+      - meja panjang
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: atas
+      pintu: koridor
+      perabot:
+      - tab mandi berkaki
+      - pancuran
   prop:
     ada:
     - nama: perapian
@@ -123,56 +172,12 @@ lokasi:
   - 'Perpustakaan: Bersebelahan ruang tamu — kayu oak, senyap, privasi tinggi'
   pemilik:
   - '- Status: Milik warisan (estet keluarga, turun-temurun)'
-  lapuk: false
-  privasi: 9
-  pelan_lantai:
-    jumlah_bilik: 4
-    susun_atur:
-    - id: RT
-      fungsi: ruang tamu
-      kedudukan: bawah hadapan
-      tingkap: tinggi
-      pintu: hadapan
-      perabot:
-      - sofa antik
-      - perapian
-    - id: B1
-      fungsi: bilik utama
-      kedudukan: atas
-      tingkap: taman
-      pintu: koridor
-      perabot:
-      - katil empat tiang
-      - almari antik
-    - id: B2
-      fungsi: bilik
-      kedudukan: atas
-      tingkap: taman
-      pintu: koridor
-      perabot:
-      - katil queen
-    - id: B3
-      fungsi: bilik
-      kedudukan: atas
-      tingkap: belakang
-      pintu: koridor
-      perabot:
-      - katil single
-    - id: D1
-      fungsi: dapur
-      kedudukan: bawah belakang
-      tingkap: belakang
-      pintu: belakang
-      perabot:
-      - dapur besar
-      - meja panjang
-    - id: BA1
-      fungsi: bilik air
-      kedudukan: atas
-      pintu: koridor
-      perabot:
-      - tab mandi berkaki
-      - pancuran
+  garis_pandang:
+    nampak:
+    - taman dan laluan kerikil
+    - laluan masuk
+    tidak_nampak:
+    - bilik atas dari ruang tamu
   risiko_intim:
     tahap: RENDAH
     faktor:
@@ -180,12 +185,6 @@ lokasi:
     - tangga berbunyi
     - keluarga lain boleh ada
     - jauh dari bantuan
-  garis_pandang:
-    nampak:
-    - taman dan laluan kerikil
-    - laluan masuk
-    tidak_nampak:
-    - bilik atas dari ruang tamu
   fungsi_naratif:
     per_watak:
       sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet = beban
@@ -200,3 +199,4 @@ lokasi:
   - 'Laluan kerikil: Saksi kedatangan — bunyi kereta — penanda siapa datang, penanda risiko'
   - 'Potret keluarga: Saksi warisan — muka lama, mata memerhati — penanda bangsawan, penanda beban warisan'
   - 'Langsir tebal: Saksi privasi — kain berat, tertutup — penanda malam, penanda keintinan'
+  lapuk: false

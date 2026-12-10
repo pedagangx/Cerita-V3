@@ -12,12 +12,36 @@ lokasi:
   nama_lokasi: Pasar pagi Felda Jitra
   jenis: Awam
   zon: kampung
+  privasi: 1
   penerangan_fizikal:
   - Pasar pagi di kawasan Felda, gerai kayu/simen, kanopi terpal
   - 'Gerai ikan: Rozita & Lokman, tong ikan, timbang, pisau, ais'
   - Gerai sayur, gerai kain, gerai kuih
   - 'Tempat duduk: bangku kayu, meja lipat'
   - Lorong sempit antara gerai
+  pelan_lantai:
+    susun_atur:
+    - id: G1
+      fungsi: lorong gerai
+      kedudukan: tengah
+      pintu: lorong
+      perabot:
+      - gerai kayu
+      - kanopi terpal
+    - id: G2
+      fungsi: gerai ikan
+      kedudukan: hujung
+      pintu: lorong
+      perabot:
+      - tong ikan
+      - timbang
+      - pisau
+    - id: G3
+      fungsi: kawasan parkir
+      kedudukan: belakang
+      pintu: pintu belakang
+      perabot:
+      - lori ikan
   prop:
     ada:
     - nama: kanopi terpal
@@ -100,31 +124,12 @@ lokasi:
   - 3. Lorong sisi — antara gerai, sempit
   pemilik:
   - '- Status: Sewa gerai'
-  lapuk: false
-  privasi: 1
-  pelan_lantai:
-    susun_atur:
-    - id: G1
-      fungsi: lorong gerai
-      kedudukan: tengah
-      pintu: lorong
-      perabot:
-      - gerai kayu
-      - kanopi terpal
-    - id: G2
-      fungsi: gerai ikan
-      kedudukan: hujung
-      pintu: lorong
-      perabot:
-      - tong ikan
-      - timbang
-      - pisau
-    - id: G3
-      fungsi: kawasan parkir
-      kedudukan: belakang
-      pintu: pintu belakang
-      perabot:
-      - lori ikan
+  garis_pandang:
+    nampak:
+    - lorong gerai dari jalan
+    - kawasan parkir
+    tidak_nampak:
+    - belakang kanopi dari lorong
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -132,12 +137,6 @@ lokasi:
     - jiran nampak dan dengar
     - bau ikan
     - lorong sempit
-  garis_pandang:
-    nampak:
-    - lorong gerai dari jalan
-    - kawasan parkir
-    tidak_nampak:
-    - belakang kanopi dari lorong
   fungsi_naratif:
     per_watak:
       rozita: Pasar = tempat kerja, tempat identiti - isteri penjual ikan yang cerah; tetapi juga tempat dengar
@@ -149,3 +148,4 @@ lokasi:
   - 'Timbang ikan: Penanda transaksi — Rozita timbang ikan untuk Halimah'
   - 'Pisau: Alat kerja, bunyi berulang — irama pasar'
   - 'Tong ikan: Penanda status Rozita — isteri penjual ikan'
+  lapuk: false

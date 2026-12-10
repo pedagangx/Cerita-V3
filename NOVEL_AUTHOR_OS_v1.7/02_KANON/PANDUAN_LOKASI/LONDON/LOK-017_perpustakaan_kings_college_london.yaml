@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: King's College London (Knight's Library / Strand Library)
   jenis: Awam (akademik, semi-awam)
   zon: london
+  privasi: 3
   penerangan_fizikal:
   - Perpustakaan akademik King's College London — ruang awam, akses pelajar dan kakitangan
   - Rak buku tinggi — kayu, logam, buku akademik bersusun
@@ -19,6 +20,30 @@ lokasi:
   - Sudut sunyi — di celah rak, di sudut terpencil, di tingkat atas — ruang semi-privat dalam ruang awam
   - Bilik kumpulan — bilik kaca atau bilik tertutup — ruang kongsi, bunyi terhad
   - CCTV — di ruang awam, koridor, pintu masuk — pemantauan berterusan
+  pelan_lantai:
+    susun_atur:
+    - id: RAK
+      fungsi: lorong rak buku
+      kedudukan: tengah
+      tingkap: tinggi
+      pintu: lorong
+      perabot:
+      - rak logam
+    - id: MEJA
+      fungsi: meja belajar
+      kedudukan: sisi
+      tingkap: tingkap
+      pintu: lorong
+      perabot:
+      - meja panjang
+      - kerusi
+    - id: KAREL
+      fungsi: karel individu
+      kedudukan: belakang
+      pintu: pintu
+      perabot:
+      - meja
+      - kerusi
   prop:
     ada:
     - nama: rak buku
@@ -116,32 +141,12 @@ lokasi:
   - 'Rak buku: Celah rak — sudut sunyi, semi-privat, tiada CCTV langsung'
   pemilik:
   - '- Status: Institusi (perpustakaan universiti)'
-  lapuk: false
-  privasi: 3
-  pelan_lantai:
-    susun_atur:
-    - id: RAK
-      fungsi: lorong rak buku
-      kedudukan: tengah
-      tingkap: tinggi
-      pintu: lorong
-      perabot:
-      - rak logam
-    - id: MEJA
-      fungsi: meja belajar
-      kedudukan: sisi
-      tingkap: tingkap
-      pintu: lorong
-      perabot:
-      - meja panjang
-      - kerusi
-    - id: KAREL
-      fungsi: karel individu
-      kedudukan: belakang
-      pintu: pintu
-      perabot:
-      - meja
-      - kerusi
+  garis_pandang:
+    nampak:
+    - lorong utama dari pintu
+    - meja dari tingkap
+    tidak_nampak:
+    - belakang rak
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -149,12 +154,6 @@ lokasi:
     - pelajar lain
     - CCTV
     - bunyi bergema
-  garis_pandang:
-    nampak:
-    - lorong utama dari pintu
-    - meja dari tingkap
-    tidak_nampak:
-    - belakang rak
   fungsi_naratif:
     per_watak:
       angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
@@ -172,3 +171,4 @@ lokasi:
   - 'Kad kunci: Saksi akses — siapa masuk, bila — dicatat, penanda risiko'
   - 'CCTV: Pemantauan berterusan — rekod visual, penanda risiko tertinggi'
   - 'Ruang awam: Pelajar lain, kakitangan, keselamatan — sesiapa boleh lalu'
+  lapuk: false

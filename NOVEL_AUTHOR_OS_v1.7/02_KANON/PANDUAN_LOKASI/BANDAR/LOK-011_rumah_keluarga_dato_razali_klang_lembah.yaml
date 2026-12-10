@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: Rumah Dato' Razali, Klang Lembah, Malaysia
   jenis: Rumah (privat, keluarga status tinggi)
   zon: bandar
+  privasi: 8
   penerangan_fizikal:
   - Rumah besar mewah di kawasan perumahan elit Klang Lembah — bukan kampung, bukan bandar
   - Rumah berkembar (semi-D) atau banglo — bergantung status, tetapi mewah, luas
@@ -19,6 +20,55 @@ lokasi:
   - Ruang tamu besar — sofa kulit, perabot mahal, ukiran, seni — penanda kekayaan
   - Ruang makan formal — meja makan besar, kerusi, pinggan mangkuk kristal — penanda status
   - Bilik tamu tetamu — bilik untuk tetamu, kemas, bersebelahan ruang tamu
+  pelan_lantai:
+    jumlah_bilik: 4
+    susun_atur:
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: hadapan
+      tingkap: depan
+      pintu: hadapan
+      perabot:
+      - sofa mewah
+      - meja marmar
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: atas
+      tingkap: depan
+      pintu: koridor
+      perabot:
+      - katil king
+      - almari besar
+    - id: B2
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: depan
+      pintu: koridor
+      perabot:
+      - katil queen
+      - almari
+    - id: B3
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: belakang
+      pintu: koridor
+      perabot:
+      - katil single
+    - id: D1
+      fungsi: dapur
+      kedudukan: belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot:
+      - dapur
+      - pulau meja
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: atas
+      pintu: koridor
+      perabot:
+      - tab mandi
+      - pancuran
   prop:
     ada:
     - nama: kamera keselamatan
@@ -121,57 +171,12 @@ lokasi:
   - 'Bilik Amirah: Bersebelahan bilik tetamu — dinding konkrit, bunyi terhad; tetapi Datin Mariana mungkin lalu'
   pemilik:
   - '- Status: Milik sendiri (rumah mewah, keluarga status tinggi)'
-  lapuk: false
-  privasi: 8
-  pelan_lantai:
-    jumlah_bilik: 4
-    susun_atur:
-    - id: RT
-      fungsi: ruang tamu
-      kedudukan: hadapan
-      tingkap: depan
-      pintu: hadapan
-      perabot:
-      - sofa mewah
-      - meja marmar
-    - id: B1
-      fungsi: bilik utama
-      kedudukan: atas
-      tingkap: depan
-      pintu: koridor
-      perabot:
-      - katil king
-      - almari besar
-    - id: B2
-      fungsi: bilik
-      kedudukan: atas
-      tingkap: depan
-      pintu: koridor
-      perabot:
-      - katil queen
-      - almari
-    - id: B3
-      fungsi: bilik
-      kedudukan: atas
-      tingkap: belakang
-      pintu: koridor
-      perabot:
-      - katil single
-    - id: D1
-      fungsi: dapur
-      kedudukan: belakang
-      tingkap: belakang
-      pintu: belakang
-      perabot:
-      - dapur
-      - pulau meja
-    - id: BA1
-      fungsi: bilik air
-      kedudukan: atas
-      pintu: koridor
-      perabot:
-      - tab mandi
-      - pancuran
+  garis_pandang:
+    nampak:
+    - pagar dan laluan masuk dari kamera
+    - taman depan
+    tidak_nampak:
+    - isi bilik atas dari ruang tamu
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -179,12 +184,6 @@ lokasi:
     - ibu bapa di rumah
     - pembantu rumah
     - kawasan elit bermata
-  garis_pandang:
-    nampak:
-    - pagar dan laluan masuk dari kamera
-    - taman depan
-    tidak_nampak:
-    - isi bilik atas dari ruang tamu
   fungsi_naratif:
     per_watak:
       nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie; tempat
@@ -198,3 +197,4 @@ lokasi:
   - 'Sofa kulit: Saksi bisu — mahal, dalam — penanda status, penanda keintinan (bau melekat)'
   - 'Cermin besar bilik Amirah: Saksi refleksi — penanda kesombongan, penanda keintinan (pantulan)'
   - 'Pintu kayu tebal: Saksi bunyi — kedap, bukan derak — penanda privasi akustik, penanda status'
+  lapuk: false

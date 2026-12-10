@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: Ruang luar belakang rumah Halimah, Felda Jitra
   jenis: Tersembunyi (luar, separa terbuka)
   zon: kampung
+  privasi: 7
   penerangan_fizikal:
   - Halaman belakang rumah kayu peneroka Felda Halimah — kawasan tanah berumput, tidak berpagar tinggi
   - Pokok rambutan tua di sudut halaman — pokok besar, dahan rendah, rimbun
@@ -19,6 +20,25 @@ lokasi:
   - Kawasan sunyi tetapi terbuka — tiada bumbung, tiada dinding, langit terbuka
   - Dapur luar (tungku kayu) di sudut — tradisi kampung
   - Tali sidai kain di antara tiang — kain basah menggantung
+  pelan_lantai:
+    susun_atur:
+    - id: HB
+      fungsi: halaman belakang
+      kedudukan: belakang rumah
+      pintu: pintu dapur
+    - id: RB
+      fungsi: bawah pokok rambutan
+      kedudukan: sudut
+      tingkap: rimbun
+      pintu: tiada
+      perabot:
+      - dahan rendah
+    - id: PG
+      fungsi: pagar kayu sisi
+      kedudukan: sisi
+      pintu: gerbang
+      perabot:
+      - pagar rendah
   prop:
     ada:
     - nama: pokok rambutan
@@ -132,27 +152,12 @@ lokasi:
     jiran_di_seberang: R151 Wahida
     jarak_m: 30
     akses: laluan kaki melalui rambutan, perigi dan semak; tiada laluan kenderaan
-  lapuk: false
-  privasi: 7
-  pelan_lantai:
-    susun_atur:
-    - id: HB
-      fungsi: halaman belakang
-      kedudukan: belakang rumah
-      pintu: pintu dapur
-    - id: RB
-      fungsi: bawah pokok rambutan
-      kedudukan: sudut
-      tingkap: rimbun
-      pintu: tiada
-      perabot:
-      - dahan rendah
-    - id: PG
-      fungsi: pagar kayu sisi
-      kedudukan: sisi
-      pintu: gerbang
-      perabot:
-      - pagar rendah
+  garis_pandang:
+    nampak:
+    - halaman jiran dari pagar
+    - lorong sisi
+    tidak_nampak:
+    - belakang pokok dari pintu dapur
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -160,12 +165,6 @@ lokasi:
     - pagar rendah tidak menghalang pandangan
     - jiran boleh lalu
     - tanah lembap
-  garis_pandang:
-    nampak:
-    - halaman jiran dari pagar
-    - lorong sisi
-    tidak_nampak:
-    - belakang pokok dari pintu dapur
   fungsi_naratif:
     per_watak:
       halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
@@ -183,3 +182,4 @@ lokasi:
   - 'Tali sidai: Saksi rutin — kain basah menggantung — penanda halaman, penanda kehadiran Halimah'
   - 'Bulan/bintang: Saksi langit — cahaya temaram — penanda waktu, penanda keterbukaan'
   - 'Terbuka: Tiada dinding, tiada bumbung — sesiapa boleh nampak dari jiran, dari lorong'
+  lapuk: false

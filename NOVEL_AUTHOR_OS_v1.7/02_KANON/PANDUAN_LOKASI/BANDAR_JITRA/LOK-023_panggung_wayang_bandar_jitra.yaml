@@ -11,6 +11,7 @@ lokasi:
   nama_lokasi: Panggung Wayang Bandar Jitra (pekan Jitra), Kedah
   jenis: Panggung wayang awam (komersial — tiket)
   zon: bandar_jitra
+  privasi: 3
   penerangan_fizikal:
   - Satu tingkat, ~300 kerusi kayu berlapik kain rosak — baris belakang paling gelap dan paling sunyi
   - Kipas berdiri di lorong tengah + kipas siling besar — TIADA air-cond (panggung moreng zaman VCD, hampir nazak)
@@ -20,6 +21,33 @@ lokasi:
   - Pintu dua daun kayu berat dengan kain gelap menahan cahaya; lorong tepi sempit
   - 'Bilik air belakang: tandas kecil, lampu kuning, singki dengan cermin kabur, pintu berkunci — satu-satunya ruang
     bersendirian'
+  pelan_lantai:
+    susun_atur:
+    - id: PH
+      fungsi: ruang penonton
+      kedudukan: tengah
+      pintu: pintu depan
+      perabot:
+      - kerusi kayu berlapik
+    - id: BR
+      fungsi: baris belakang
+      kedudukan: belakang
+      pintu: lorong
+      perabot:
+      - kerusi gelap
+    - id: BL
+      fungsi: bilik projektor
+      kedudukan: atas
+      tingkap: kecil
+      pintu: tangga
+      perabot:
+      - projektor 35mm
+    - id: BC
+      fungsi: bilik air dan belakang
+      kedudukan: belakang
+      pintu: pintu belakang
+      perabot:
+      - sinki
   prop:
     ada:
     - nama: kerusi berlapik
@@ -74,44 +102,16 @@ lokasi:
   - Kedai kopi Cina sebelah; jalan utama Jitra; stesen bas dalam jarak berjalan (bas kampung terakhir ~5ptg)
   pemilik:
   - Pengurus panggung tempatan (keluarga lama Bandar Jitra) — filem lama yang pasti laku ditayang semula
-  lapuk: false
-  privasi: 3
-  pelan_lantai:
-    susun_atur:
-    - id: PH
-      fungsi: ruang penonton
-      kedudukan: tengah
-      pintu: pintu depan
-      perabot:
-      - kerusi kayu berlapik
-    - id: BR
-      fungsi: baris belakang
-      kedudukan: belakang
-      pintu: lorong
-      perabot:
-      - kerusi gelap
-    - id: BL
-      fungsi: bilik projektor
-      kedudukan: atas
-      tingkap: kecil
-      pintu: tangga
-      perabot:
-      - projektor 35mm
-    - id: BC
-      fungsi: bilik air dan belakang
-      kedudukan: belakang
-      pintu: pintu belakang
-      perabot:
-      - sinki
-  risiko_intim:
-    tahap: SEDERHANA
-    faktor:
-    - Gelap tetapi ada penonton lain
-    - kipas dan projektor menutup bunyi
-    - lorong orang lalu
   garis_pandang:
     nampak:
     - skrin dari semua baris
     - pintu dari lorong
     tidak_nampak:
     - baris belakang dari pintu masuk
+  risiko_intim:
+    tahap: SEDERHANA
+    faktor:
+    - Gelap tetapi ada penonton lain
+    - kipas dan projektor menutup bunyi
+    - lorong orang lalu
+  lapuk: false

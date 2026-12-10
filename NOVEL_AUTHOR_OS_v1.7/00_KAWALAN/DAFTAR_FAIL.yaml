@@ -4037,7 +4037,8 @@ senarai_fail:
   kitar_hayat: KONFIGURASI
   dasar_bacaan: LALAI
   boleh_diubah: false
-  dirujuk_oleh: []
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
 - id_dokumen: FAIL-09-REKOD-RANGKA-U17-PAKEJ-YAML
   laluan_fail: 09_REKOD/RANGKA/u17-pakej.yaml
   kelas_kandungan: TIDAK_DIKELASKAN
@@ -4045,7 +4046,8 @@ senarai_fail:
   kitar_hayat: KONFIGURASI
   dasar_bacaan: LALAI
   boleh_diubah: false
-  dirujuk_oleh: []
+  dirujuk_oleh:
+  - 11_ALAT/bina_pakej_kanon.py
 - id_dokumen: FAIL-09-REKOD-LALUAN-PELAKSANAAN-REKOD-YAML
   laluan_fail: 09_REKOD/REKOD_PELAKSANAAN_LALUAN.yaml
   kelas_kandungan: REKOD

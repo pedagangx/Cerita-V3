@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: Hotel murah 2 bintang, Georgetown, Pulau Pinang
   jenis: Hotel (separa privat — bilik privat, koridor/lobi awam)
   zon: pulau_pinang
+  privasi: 5
   penerangan_fizikal:
   - Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel
     generik)
@@ -23,6 +24,25 @@ lokasi:
   - Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)
   - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan
     oren, neon kedai, orang lalu lalang'
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: B1
+      fungsi: bilik hotel
+      kedudukan: unit
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - katil queen
+      - meja kecil
+      - TV
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: unit
+      pintu: dalam bilik
+      perabot:
+      - pancuran
+      - mangkuk tandas
   prop:
     ada:
     - nama: TV
@@ -92,31 +112,11 @@ lokasi:
   - Jalan Georgetown di bawah tingkap — bunyi bandar malam (laju, tak kenal siapa mereka)
   pemilik:
   - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
-  fungsi_naratif:
-    jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid (4
-      gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan ruang
-      privat; jarak pertama mereka dari semua orang yang kenal mereka
-  lapuk: false
-  privasi: 5
-  pelan_lantai:
-    jumlah_bilik: 2
-    susun_atur:
-    - id: B1
-      fungsi: bilik hotel
-      kedudukan: unit
-      tingkap: tingkap
-      pintu: pintu
-      perabot:
-      - katil queen
-      - meja kecil
-      - TV
-    - id: BA1
-      fungsi: bilik air
-      kedudukan: unit
-      pintu: dalam bilik
-      perabot:
-      - pancuran
-      - mangkuk tandas
+  garis_pandang:
+    nampak:
+    - koridor dari pintu
+    tidak_nampak:
+    - bilik jiran
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -124,8 +124,8 @@ lokasi:
     - koridor lalu
     - resepsi bawah
     - bilik berkunci kad
-  garis_pandang:
-    nampak:
-    - koridor dari pintu
-    tidak_nampak:
-    - bilik jiran
+  fungsi_naratif:
+    jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid (4
+      gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan ruang
+      privat; jarak pertama mereka dari semua orang yang kenal mereka
+  lapuk: false

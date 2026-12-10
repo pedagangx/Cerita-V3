@@ -54,6 +54,8 @@ LALAI_METADATA = {
     '09_REKOD/RANGKA/u13-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '09_REKOD/RANGKA/u14-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '09_REKOD/RANGKA/u15-kanon.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
+    '09_REKOD/RANGKA/u16-kanon.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
+    '09_REKOD/RANGKA/u17-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '02_KANON/_ARKIB/LOKASI/v1_2026-12-10/SEBAB.md': ('DOKUMENTASI', 'SISTEM', ['02_KANON/_ARKIB/BACA_DAHULU.md']),
     '00_KAWALAN/PAKEJ_KANON_ADEGAN.yaml': ('KAWALAN', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py', '00_KAWALAN/PANDUAN_RANGKA_ADEGAN.md']),
     '11_ALAT/jana_gasting_alias.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),

@@ -12,6 +12,7 @@ lokasi:
   nama_lokasi: International Hall, Lansdowne Terrace, Bloomsbury, London WC1N1DJ
   jenis: Asrama interkolegiat Universiti London (separa-privat)
   zon: london
+  privasi: 4
   penerangan_fizikal:
   - Asrama interkolegiat Universiti London - 850 pelajar, pasangan, dan keluarga
   - 'Tiga jenis penginapan: bilik tidur belajar tunggal (paling biasa), studio (postgrad), pangsapuri keluarga (Georgian
@@ -20,6 +21,38 @@ lokasi:
   - 'Studio: dapur kecil + bilik air persendirian'
   - 'Tiga sayap: Sayap Utara (1963), Sayap Barat (1968), Georgian Terrace (sambungan)'
   - Direnovasi 2002-03, dibuka semula 2003
+  pelan_lantai:
+    susun_atur:
+    - id: B1
+      fungsi: bilik asrama
+      kedudukan: unit
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - katil bujang
+      - meja
+      - almari
+    - id: BA1
+      fungsi: bilik air kongsi
+      kedudukan: koridor
+      pintu: koridor
+      perabot:
+      - pancuran
+    - id: RT
+      fungsi: ruang bersama
+      kedudukan: bawah
+      tingkap: tingkap besar
+      pintu: pintu utama
+      perabot:
+      - sofa
+      - meja
+    - id: DK
+      fungsi: dapur kongsi
+      kedudukan: bawah
+      pintu: koridor
+      perabot:
+      - dapur
+      - meja
   prop:
     ada:
     - nama: meja belajar
@@ -114,51 +147,17 @@ lokasi:
   - 'Berdekatan: UCL Bloomsbury (~18 minit berjalan), SOAS, LSE, Tavistock Square, Gordon Square'
   pemilik:
   - '- Status: Sewa (Amirah sebagai pelajar UoL - UCL/KCL)'
-  lapuk: false
-  privasi: 4
-  pelan_lantai:
-    susun_atur:
-    - id: B1
-      fungsi: bilik asrama
-      kedudukan: unit
-      tingkap: tingkap
-      pintu: pintu
-      perabot:
-      - katil bujang
-      - meja
-      - almari
-    - id: BA1
-      fungsi: bilik air kongsi
-      kedudukan: koridor
-      pintu: koridor
-      perabot:
-      - pancuran
-    - id: RT
-      fungsi: ruang bersama
-      kedudukan: bawah
-      tingkap: tingkap besar
-      pintu: pintu utama
-      perabot:
-      - sofa
-      - meja
-    - id: DK
-      fungsi: dapur kongsi
-      kedudukan: bawah
-      pintu: koridor
-      perabot:
-      - dapur
-      - meja
+  garis_pandang:
+    nampak:
+    - koridor dari pintu
+    tidak_nampak:
+    - bilik lain
   risiko_intim:
     tahap: TINGGI
     faktor:
     - 850 pelajar
     - koridor sibuk
     - dinding nipis
-  garis_pandang:
-    nampak:
-    - koridor dari pintu
-    tidak_nampak:
-    - bilik lain
   fungsi_naratif:
     per_watak:
       nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato' di ruang
@@ -172,3 +171,4 @@ lokasi:
   - 'Cucibasin cermin: Tempat Amirah bersiap - dua wajah (bandar vs kampung Melayu)'
   - 'Telefon: Bapanya Dato'' Razali di KL - alat saksi, alat kawalan, alat risiko'
   - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
+  lapuk: false

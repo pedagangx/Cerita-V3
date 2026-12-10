@@ -233,7 +233,6 @@ lokasi:
       naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
       nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina
         mungkin sedar
-  lapuk: false
   nota_penulisan:
   - 'Katil queen: Spring bunyi — penanda aktiviti (bila Salim tiada)'
   - 'TV: Bunyi — penanda kehadiran, penanda risiko (Salim dengar?)'
@@ -243,3 +242,4 @@ lokasi:
   - 'Salina sedar: Anak tiri 14 — boleh dengar, boleh nampak'
   - 'Jiran rapat: Dinding nipis — bunyi tembus'
   - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'
+  lapuk: false

@@ -11,12 +11,38 @@ lokasi:
   nama_lokasi: Masjid Al-Awab, Felda Jitra
   jenis: Awam (suci)
   zon: kampung
+  privasi: 5
   penerangan_fizikal:
   - Masjid kampung kecil, satu tingkat, dinding batu, bumbung biru
   - 'Ruang solat: saff kecil, tikar getah, kipas siling'
   - 'Tempat wuduk: paip, simen basah'
   - 'Halaman: pokok ketapang, kerusi batu, tapak kasut'
   - Mimbar kayu, papan kenyataan
+  pelan_lantai:
+    susun_atur:
+    - id: RS
+      fungsi: ruang solat
+      kedudukan: tengah
+      tingkap: tingkap tinggi
+      pintu: hadapan
+      perabot:
+      - tikar getah
+      - mimbar
+      - rehal
+    - id: TW
+      fungsi: tempat wuduk
+      kedudukan: sisi
+      pintu: pintu sisi
+      perabot:
+      - paip
+      - simen
+    - id: HL
+      fungsi: halaman
+      kedudukan: hadapan
+      pintu: pintu hadapan
+      perabot:
+      - pokok ketapang
+      - kerusi batu
   prop:
     ada:
     - nama: sejadah
@@ -99,33 +125,12 @@ lokasi:
   - 3. Pintu belakang — ke tanah perkuburan kecil di belakang
   pemilik:
   - '- Status: Wakaf'
-  lapuk: false
-  privasi: 5
-  pelan_lantai:
-    susun_atur:
-    - id: RS
-      fungsi: ruang solat
-      kedudukan: tengah
-      tingkap: tingkap tinggi
-      pintu: hadapan
-      perabot:
-      - tikar getah
-      - mimbar
-      - rehal
-    - id: TW
-      fungsi: tempat wuduk
-      kedudukan: sisi
-      pintu: pintu sisi
-      perabot:
-      - paip
-      - simen
-    - id: HL
-      fungsi: halaman
-      kedudukan: hadapan
-      pintu: pintu hadapan
-      perabot:
-      - pokok ketapang
-      - kerusi batu
+  garis_pandang:
+    nampak:
+    - halaman dari jalan
+    - ruang solat dari pintu
+    tidak_nampak:
+    - belakang mimbar
   risiko_intim:
     tahap: TINGGI
     faktor:
@@ -133,12 +138,6 @@ lokasi:
     - azan boleh memutuskan
     - jemaah subuh
     - pintu tidak berkunci
-  garis_pandang:
-    nampak:
-    - halaman dari jalan
-    - ruang solat dari pintu
-    tidak_nampak:
-    - belakang mimbar
   fungsi_naratif:
     per_watak:
       nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang tidak
@@ -154,3 +153,4 @@ lokasi:
   - Tempat arwah Haji Nordin (suami Nek Odah) menjadi imam
   - Tempat Nazri belajar mengaji dari kecil
   - Tempat Nazri kembali mencari apa yang hilang — kekhusyukan yang diganti keinginan
+  lapuk: false
