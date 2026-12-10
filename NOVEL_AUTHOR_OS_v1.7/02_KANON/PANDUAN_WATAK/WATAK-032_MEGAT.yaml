@@ -1,0 +1,29 @@
+id_dokumen: WATAK-032
+id_watak: WATAK-032
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Megat
+  kelahiran_tarikh: '1945-07-02'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - bapa Nazri
+  - suami rasmi Halimah
+  panggilan:
+    naratif: Megat
+    umum: Pak Megat
+    oleh_protagonis: Ayah
+    kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
+    intim: —
+  nota: tinggalkan keluarga ~5 tahun; isteri muda Faridah; bakhil
+  peranan_seks: tiada
+  status_hubungan: Masih berkahwin dengan Halimah (WATAK-003) dan berkahwin dengan Faridah (WATAK-033) — poligami;
+    bermalam 2 malam seminggu rumah Halimah (hari BELUM_DIPUTUSKAN), 5 malam rumah Faridah; hadir tetapi tidak pernah
+    melayan Halimah
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (poligami, corak bermalam)'

@@ -953,8 +953,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-003-ROZITA-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-003-HALIMAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -962,8 +962,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-004-HABIBAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-004_HABIBAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-004-ROZITA-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-004_ROZITA.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -971,8 +971,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-005-HALIMAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-005_HALIMAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-005-HABIBAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -989,8 +989,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-007-SURAYA-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-007_SURAYA.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-007-WAHIDA-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-007_WAHIDA.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -998,8 +998,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-008-WAHIDA-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-008_WAHIDA.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-008-ROHANI-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-008_ROHANI.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1007,8 +1007,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-009-SALINA-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-009_SALINA.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-009-AMINAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-009_AMINAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1016,8 +1016,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-010-NORMAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-010_NORMAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-010-FARAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1025,8 +1025,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-011-MARGARET-HARRINGTON-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-011_MARGARET_HARRINGTON.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-011-SALINA-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-011_SALINA.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1034,8 +1034,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-012-SOPHIA-CLARKE-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-012_SOPHIA_CLARKE.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-012-NORMAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-012_NORMAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1043,8 +1043,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-013-ANGELA-OKONKWO-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-013_ANGELA_OKONKWO.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-013-MARGARET-HARRINGTON-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-013_MARGARET_HARRINGTON.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1052,8 +1052,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-014-YUKI-TANAKA-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-014_YUKI_TANAKA.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-014-SOPHIA-CLARKE-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-014_SOPHIA_CLARKE.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1061,8 +1061,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-015-CLARISSA-TAN-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-015_CLARISSA_TAN.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-015-NUR-AMIRAH-BINTI-RAZALI-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-015_NUR_AMIRAH_BINTI_RAZALI.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1070,8 +1070,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-016-NATALIE-GOH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-016_NATALIE_GOH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-016-ROSLINA-BINTI-AHMAD-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-016_ROSLINA_BINTI_AHMAD.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1079,8 +1079,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-017-ROSLINA-BINTI-AHMAD-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-017_ROSLINA_BINTI_AHMAD.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-017-ANGELA-OKONKWO-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-017_ANGELA_OKONKWO.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1088,8 +1088,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-018-NUR-AMIRAH-BINTI-RAZALI-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-018_NUR_AMIRAH_BINTI_RAZALI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-018-YUKI-TANAKA-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-018_YUKI_TANAKA.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1097,8 +1097,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-019-DATIN-MARIANA-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-019_DATIN_MARIANA.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-019-CLARISSA-TAN-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-019_CLARISSA_TAN.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1106,8 +1106,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-020-MEGAT-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-020_MEGAT.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-020-NATALIE-GOH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-020_NATALIE_GOH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1115,8 +1115,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-021-HAJI-NORDIN-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-021_HAJI_NORDIN.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-021-NUR-ALIA-BINTI-RAZALI-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1124,8 +1124,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-022-DATO-RAZALI-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-022_DATO_RAZALI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-022-DATIN-MARIANA-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-022_DATIN_MARIANA.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1133,8 +1133,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-023-SALIM-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-023_SALIM.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-023-HASHIMAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-023_HASHIMAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1160,8 +1160,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-026-LOKMAN-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-026-SURAYA-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-026_SURAYA.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1169,8 +1169,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-027-MARCUS-LIM-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_MARCUS_LIM.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-027-SALIM-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1178,8 +1178,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-028-FARIDAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-028_FARIDAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-028-LOKMAN-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1187,8 +1187,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-029-HAFIZ-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-029_HAFIZ.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-029-JALIL-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-029_JALIL.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1196,8 +1196,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-030-JALIL-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_JALIL.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-030-RASHID-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_RASHID.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1205,8 +1205,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-031-HASHIMAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-031_HASHIMAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-031-HAFIZ-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-031_HAFIZ.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1214,8 +1214,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-032-AISYAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-032_AISYAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-032-MEGAT-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1223,8 +1223,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-033-BALQIS-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-033_BALQIS.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-033-FARIDAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1232,8 +1232,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-034-RASHID-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-034_RASHID.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-034-HAJI-NORDIN-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-034_HAJI_NORDIN.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1241,8 +1241,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-035-AMINAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_AMINAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-035-HAJI-OSMAN-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_HAJI_OSMAN.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1250,8 +1250,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-036-FARAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-036_FARAH.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-036-MARCUS-LIM-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-036_MARCUS_LIM.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1259,8 +1259,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-037-ROHANI-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-037_ROHANI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-037-DATO-RAZALI-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-037_DATO_RAZALI.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1268,8 +1268,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-038-HAJAR-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-038_HAJAR.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-038-AISYAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-038_AISYAH.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1286,8 +1286,17 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-040-NUR-ALIA-BINTI-RAZALI-YAML
-  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-040_NUR_ALIA_BINTI_RAZALI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-040-BALQIS-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-040_BALQIS.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-WATAK-WATAK-041-HAJAR-YAML
+  laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-041_HAJAR.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI

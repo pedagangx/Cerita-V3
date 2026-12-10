@@ -1,0 +1,43 @@
+id_dokumen: WATAK-020
+id_watak: WATAK-020
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Natalie Goh
+  nama_panggilan: Nat
+  kelahiran_tarikh: '1972-03-04'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - antagonis wanita tersembunyi
+  profil_dialek: bahasa-percakapan-bandar
+  stabil_rupa:
+    buah_dada: sederhana, kencang; puting sederhana
+    punggung: sederhana
+    bentuk_tubuh: langsing
+    dinamik_tubuh_per_fasa: umur 23→27
+  panggilan:
+    naratif: Natalie
+    umum: Nat
+    oleh_protagonis: Nat
+    kepada_protagonis: Nazri
+    intim: — (London ditangguh)
+  psikologi_intim:
+    dorongan_potensi: kawalan
+    brek_asas: —
+    tabu: —
+    peraturan_seks: —
+    keperluan_batin: kuasa
+  perancangan_intim:
+    seks_dibuka: 23
+    orientasi_seks: —
+    adegan_kunci_dirancang: antagonis tersembunyi — kawalan, fitnah, perang senyap (tiada hubungan intim)
+    lokasi_seks: —
+    cara_pendekatan: —
+  status_hubungan: Bujang
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

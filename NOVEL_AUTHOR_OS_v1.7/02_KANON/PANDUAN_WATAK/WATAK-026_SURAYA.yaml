@@ -1,0 +1,52 @@
+id_dokumen: WATAK-026
+id_watak: WATAK-026
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Suraya
+  nama_panggilan: Cikgu Suraya
+  kelahiran_tarikh: '1971-06-07'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - tunang Najmi (WATAK-025)
+  profil_dialek: kedah
+  pekerjaan: guru
+  stabil_rupa:
+    buah_dada: sederhana, kencang; puting sederhana, muda
+    punggung: kecil
+    bentuk_tubuh: langsing
+    dinamik_tubuh_per_fasa: umur 24→28
+  panggilan:
+    naratif: Suraya
+    umum: Cikgu Suraya
+    oleh_protagonis: Kak Sue → Sue
+    kepada_protagonis: Rie
+    intim: Sue
+    intim_daripada: Kak Sue
+    nota_panggilan: 'Keputusan pengarang 29 Nov 2026: Suraya bukan sekadar guru seperti Rohani dan Aminah — dia
+      BAKAL menjadi kakak ipar Nazri (keluarga) melalui Najmi. Sebab itu panggilannya ''Kak Sue'', bukan ''Cikgu
+      Suraya''.'
+  psikologi_intim:
+    dorongan_potensi: Tunang tentera yang kerap tiada — dia mahu lelaki yang BERJUANG untuk mendapatkannya, bukan
+      yang menunggu
+    brek_asas: tunang abang; maruah guru
+    tabu: pasangan milik orang (diluluskan kontrak)
+    peraturan_seks: subur → pancut luar
+    keperluan_batin: rasa diperjuangi
+  perancangan_intim:
+    seks_dibuka: 24
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: dirancang kemudian
+    lokasi_seks: —
+    cara_pendekatan: —
+  suara_penanda:
+  - loghat Kedah
+  - kemas sebagai guru
+  status_hubungan: Bertunang dengan Najmi
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan (tunang Najmi)'

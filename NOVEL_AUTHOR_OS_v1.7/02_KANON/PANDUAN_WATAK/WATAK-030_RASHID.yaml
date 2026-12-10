@@ -1,0 +1,58 @@
+id_dokumen: WATAK-030
+id_watak: WATAK-030
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Rashid
+  nama_panggilan: Pak Rashid
+  kelahiran_tarikh: '1948-09-06'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - suami Hashimah
+  - bapa Aisyah & Balqis
+  - pemandu lori jarak jauh
+  profil_dialek: kedah
+  pekerjaan: pemandu lori jarak jauh — membawa barang dari Kedah dan Pulau Pinang ke Singapura
+  lokasi: LOK-020 (jarang — di jalan raya, lebuh raya utara–selatan, Singapura)
+  stabil_rupa:
+    tinggi: ~170 cm
+    bentuk_tubuh: tegap, berisi pada umur 47; tangan keras, tapak tangan tebal dari stereng
+    dinamik_tubuh_per_fasa: umur 47→51
+  personaliti:
+  - Pendiam, teratur, kerja sampai habis. Tidak tahu apa yang berlaku di rumahnya.
+  - Selesa di jalan raya lebih daripada di rumah. Rumah ialah tempat berhenti, bukan tempat tinggal.
+  - Bila pulang, dia mahu isterinya. Dia tidak tahu dia sudah lambat.
+  latar_belakang:
+  - 'Pemandu lori jarak jauh: muat barang di Kedah dan Pulau Pinang, hantar ke Singapura. Satu perjalanan mengambil
+    masa berhari-hari; dia pulang hanya antara perjalanan.'
+  - Jadualnya tidak tetap — bergantung kepada muatan, kesesakan, kerosakan lori, dan masa menunggu barang balik.
+    Dia pulang bila kerja benarkan, bukan bila dia mahu.
+  - Wangnya membiayai rumah teres dua tingkat Bandar Jitra bersama hasil jahitan Hashimah.
+  keluarga:
+    isteri: Hashimah (WATAK-023)
+    anak:
+    - Aisyah (WATAK-038)
+    - Balqis (WATAK-040)
+  peranan_dalam_cerita:
+  - Lelaki jauh yang membiayai rumah teres — asas kelas keluarga Hashimah.
+  - Kepulangannya tidak pernah pasti — lori boleh sampai awal. Setiap adegan intim di rumah itu berlaku dalam bayang-bayang
+    dia boleh muncul di pintu.
+  - Dia mahu isterinya bila pulang; dia tidak tahu nafsu Hashimah sudah dipenuhi.
+  panggilan:
+    naratif: Rashid
+    umum: Pak Rashid
+    oleh_protagonis: Pak Rashid
+    kepada_protagonis: Rie
+    intim: —
+  peranan_seks: tiada
+  status_hubungan: Berkahwin dengan Hashimah
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  nota_pelabuhan_cerita: 'Dikemas kini 29 Nov 2026 (arahan pengarang): Rashid ialah pemandu lori jarak jauh yang
+    membawa barang dari Kedah dan Pulau Pinang ke Singapura — bukan pegawai kerajaan. Catatan lama "kerja kontrak
+    Singapura" dibuang; "begitu juga Rashid" merujuk kepada pola ketiadaan (jarang di rumah), bukan jenis pekerjaan.'
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (isteri Hashimah, anak Aisyah dan Balqis)'

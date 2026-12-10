@@ -1,0 +1,42 @@
+id_dokumen: WATAK-033
+id_watak: WATAK-033
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Faridah
+  kelahiran_tarikh: '1965-03-10'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - isteri kedua Megat
+  - ibu tiri Nazri
+  - watak utama
+  panggilan:
+    naratif: Faridah
+    umum: Mak Cik Faridah
+    oleh_protagonis: Mak Cik Faridah → Faridah
+    kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
+    intim: Faridah
+    intim_daripada: Mak Cik Faridah
+  nota: sampingan; ibu tiri Nazri melalui perkahwinan dengan Megat
+  peranan_seks: tiada
+  status_hubungan: Berkahwin dengan Megat (isteri muda); ibu tiri Nazri
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  profil_dialek: kedah
+  tempat_tinggal: rumah Faridah (Megat bermalam 5 malam) — kod LOK ikut PANDUAN_LOKASI
+  psikologi_intim:
+    dorongan_potensi: rumah tangga kedua yang sunyi; suami separuh masa; ibu tiri yang muda
+    brek_asas: BELUM_DIPUTUSKAN (tabu isteri bapa/ibu tiri — CADANGAN menunggu arc pengarang)
+    tabu: BELUM_DIPUTUSKAN (tabu isteri bapa/ibu tiri — CADANGAN menunggu arc pengarang)
+  perancangan_intim:
+    seks_dibuka: BELUM_DIPUTUSKAN (dewasa — 30 pada P1)
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: BELUM_DIPUTUSKAN (dewasa — 30 pada P1)
+    lokasi_seks: BELUM_DIPUTUSKAN (dewasa — 30 pada P1)
+    cara_pendekatan: BELUM_DIPUTUSKAN (dewasa — 30 pada P1)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
+  tempat_tinggal'

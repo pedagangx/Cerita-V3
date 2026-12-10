@@ -17,8 +17,9 @@ watak:
   - bidan kampung
   profil_dialek: kedah
   pekerjaan: bidan kampung terkenal kawasan Jitra (Felda Jitra) yang dihormati
-  bahasa_diri_sendiri: 'Nek — kepada semua orang; rujuk Nazri sebagai "Cucu" (nenek kandung) — KEPUTUSAN-052'
-  protokol_hormat: 'Semua watak TIDAK guna "aku" kepada Nek Odah — guna "saya" atau nama diri (cth. Ita, Bibah). Nek Odah watak senior yang dihormati semua orang; "aku" = tidak hormat, tidak sesuai — KEPUTUSAN-050'
+  bahasa_diri_sendiri: Nek — kepada semua orang; rujuk Nazri sebagai "Cucu" (nenek kandung) — KEPUTUSAN-052
+  protokol_hormat: Semua watak TIDAK guna "aku" kepada Nek Odah — guna "saya" atau nama diri (cth. Ita, Bibah).
+    Nek Odah watak senior yang dihormati semua orang; "aku" = tidak hormat, tidak sesuai — KEPUTUSAN-050
   stabil_rupa:
     tinggi: 150-152 cm
     rambut: putih, digulung kemas di tengkuk
@@ -32,7 +33,7 @@ watak:
     punggung: kurus, sedikit merata, kulit mula longgar
     faraj: longgar selepas usia + kelahiran, masih boleh basah & berdenyut kuat bila suis dibuka
   pakaian: 'rumah/merawat: kain batik (pelbagai corak/warna) + baju kurung Kedah lengan panjang (KEPUTUSAN-054)'
-  perhiasan: 'kerongsang emas kecil (waris bidan, tak pernah tanggal) — KEPUTUSAN-055'
+  perhiasan: kerongsang emas kecil (waris bidan, tak pernah tanggal) — KEPUTUSAN-055
   panggilan:
     naratif: Nek Odah
     umum: Nek Odah
@@ -54,16 +55,15 @@ watak:
   batas:
     brek_asas: umur & malu badan tua; 'nenek tak patut'; takut cucu terlalu kerap & dia tak larat
   psikologi_intim:
-    dorongan_potensi: rasa lapar yang hampir padam tetapi masih ada; keinginan ilmu tidak mati; nikmat
-      melihat cucu mahir & wanita lain puas; rasa 'masih hidup' sebagai perempuan
-    dorongan_yang_membuka: sentuhan + bau lelaki muda; tubuh sendiri dijadikan alat latihan; jagaan selepas
-      yang hormat
+    dorongan_potensi: rasa lapar yang hampir padam tetapi masih ada; keinginan ilmu tidak mati; nikmat melihat cucu
+      mahir & wanita lain puas; rasa 'masih hidup' sebagai perempuan
+    dorongan_yang_membuka: sentuhan + bau lelaki muda; tubuh sendiri dijadikan alat latihan; jagaan selepas yang
+      hormat
     brek_asas: umur & malu badan tua; 'nenek tak patut'
-    tabu: seks dengan cucu dewasa; menggunakan tubuh sendiri sebagai alat latihan; menyelia seks orang
-      lain
+    tabu: seks dengan cucu dewasa; menggunakan tubuh sendiri sebagai alat latihan; menyelia seks orang lain
     moral_dilema: ilmu mesti hidup vs dosa darah; dia guru dan juga perempuan
-    peraturan_seks: Tiada risiko kehamilan. Boleh terima pancut dalam. Lebih suka selepas orgasma wanita,
-      Nazri tahan/keluar mengikut latihan
+    peraturan_seks: Tiada risiko kehamilan. Boleh terima pancut dalam. Lebih suka selepas orgasma wanita, Nazri
+      tahan/keluar mengikut latihan
     keperluan_batin: ingin rasa diingini walaupun badan tua
   perancangan_intim:
     seks_dibuka: 68
@@ -82,7 +82,10 @@ watak:
     - pemanis
     - penaik aura
     peranan: pemindah ilmu
-  status_hubungan: 'Janda (arwah suami: Haji Nordin)'
+  status_hubungan: 'Janda (arwah suami: Haji Nordin, WATAK-034)'
   proses_perkenalan: nenek kandung — dikenali sejak lahir; peneman sejak Okt 1988
   peleraian: 'DIRANCANG: kematian Saodah (fasa Pulang)'
-signature_seks: 'review/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — rambut putih gulung kemas kekal+kerongsang emas+minyak angin kapak/urut; threesome dengan Rozita (marathon JUMAAT 23 Ogos 1996 malam di rumahnya); turun ilmu sepenuhnya+seks sehingga Nazri terkencing (bilik tidur utama); RM3,000 + RM1,000 Halimah kenduri (Sabtu 24 malam selepas Isyak)'
+signature_seks: review/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — rambut putih gulung kemas kekal+kerongsang emas+minyak
+  angin kapak/urut; threesome dengan Rozita (marathon JUMAAT 23 Ogos 1996 malam di rumahnya); turun ilmu sepenuhnya+seks
+  sehingga Nazri terkencing (bilik tidur utama); RM3,000 + RM1,000 Halimah kenduri (Sabtu 24 malam selepas Isyak)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (janda, arwah Haji Nordin)'

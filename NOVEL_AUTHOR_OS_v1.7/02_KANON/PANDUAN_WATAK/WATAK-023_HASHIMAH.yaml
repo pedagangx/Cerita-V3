@@ -1,0 +1,111 @@
+id_dokumen: WATAK-023
+id_watak: WATAK-023
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Hashimah
+  nama_panggilan: Mak Ngah
+  kelahiran_tarikh: '1953-06-24'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - adik Halimah (2 tahun lebih muda)
+  - anak perempuan kedua Nek Odah
+  - ibu saudara Nazri
+  - penjahit Bandar Jitra
+  profil_dialek: kedah
+  pekerjaan: penjahit kampung/bandar (kebaya, kain batik, baju kurung)
+  lokasi: LOK-020
+  stabil_rupa:
+    tinggi: ~155 cm
+    warna_kulit: sawo matang cerah
+    bentuk_tubuh: masih tegap — paling jaga diri antara adik-beradik
+    buah_dada: sederhana penuh, masih tegap; puting sederhana
+    punggung: bulat
+    bibir: padat, cepat bercakap — bibir penjahit yang ukur tanpa pita
+    mata: coklat, cepat mengukur orang seperti mengukur kain
+    bau_tubuh: bedak sejuk + kapur barus — bau isteri kampung yang kemas
+    dinamik_tubuh_per_fasa: umur 42→46
+  personaliti:
+  - 'Praktikal, cepat, tidak suka berputar. Fikir dalam angka: ela kain, harga, jarak, masa.'
+  - Pemurah dengan barang, kedekut dengan kehadiran. Menebus rasa bersalah dengan kain dan wang.
+  - Mengukur semua orang seperti mengukur kain. Cepat tahu saiz badan orang; lambat tahu hati orang.
+  - Tidak pernah mengeluh di depan orang. Mengeluh hanya kepada mesin jahit.
+  - Bangga dengan apa yang dia bina sendiri; takut dilihat sebagai anak yang lari dari tanggungjawab.
+  latar_belakang:
+  - Anak kedua Nek Odah. Tinggalkan Felda Jitra awal dua puluhan — belajar menjahit, kemudian kahwin Rashid dan
+    menetap di Bandar Jitra.
+  - Beli rumah teres dua tingkat sendiri hasil simpanan jahitan dan wang Rashid dari kerja lori jauh. Rumah itu
+    ialah bukti dia berjaya.
+  - Paling berminat ilmu Nek Odah sejak muda — pernah minta diajar, tidak pernah diajar. Tidak pernah diberitahu
+    kenapa.
+  - Balik ke Felda Jitra hujung minggu, bawa kain dan duit. Tidak pernah bermalam lama.
+  kehidupan_harian:
+  - 'Pagi: buka ruang jahitan, ukur pelanggan, mesin berjalan sampai tengah hari.'
+  - 'Petang: siapkan tempahan, urus rumah, telefon Rashid (jarang).'
+  - 'Hujung minggu: balik Felda Jitra (kadang), atau uruskan pelanggan bandar.'
+  keluarga:
+    suami: Rashid (WATAK-030)
+    anak:
+    - Aisyah (WATAK-038)
+    - Balqis (WATAK-040)
+    ibu: Nek Odah (WATAK-002)
+    kakak: Halimah (WATAK-003)
+  peranan_dalam_cerita:
+  - Pintu kepada Bandar Jitra dan dunia luar kampung — Nazri datang atas alasan kain/jahitan.
+  - 'Suara kelas: rumah simen dua tingkat lawan rumah kayu Felda.'
+  - 'Pembalikan kuasa: dia yang sepatutnya guru (umur, minat) akan diajar oleh anak saudara yang muda.'
+  - 'Cermin kepada Halimah: dua cara perempuan membayar hutang yang sama.'
+  panggilan:
+    naratif: Hashimah
+    umum: Mak Ngah
+    oleh_protagonis: Mak Ngah
+    kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
+    oleh_watak_lain:
+      anak: Mak
+      suami: Mak
+      adik_beradik: Hashimah
+      pelanggan: Kak Ngah
+    intim: Mak Ngah
+    intim_daripada: — (kekal; jarak tidak runtuh semasa intim)
+    larangan: []
+  psikologi_intim:
+    dorongan_potensi: rasa terpinggir dari warisan ilmu — Nek Odah pilih cucu lelaki, bukan anak perempuan; dia
+      paling berminat ilmu sejak muda tapi tak pernah diajar
+    dorongan_yang_membuka: 'diajarkan ilmu oleh Nazri (pembalikan kuasa: dia jadi murah kepada cucu); bau minyak
+      urut yang dikenalinya sejak kecil'
+    brek_asas: '''adik Halimah''; maruah ibu saudara; malu umur — ''mak ngak patut'''
+    tabu: seks dengan ibu saudara (diluluskan kontrak — hubungan sedarah konsensual fiksyen)
+    moral_dilema: hasrat vs maruah keluarga; ingin diiktiraf dalam warisan vs takut dilihat sebagai perebut
+    peraturan_seks: 'subur → pancut luar. jagaan selepas: mahu bercakap lama selepas (pembeza)'
+    keperluan_batin: diiktiraf dalam warisan ilmu; rasa muda lagi
+    risiko_kepulangan_suami: Rashid pemandu lori jarak jauh — dia pulang hanya antara perjalanan, dan masa kepulangan
+      itu tidak pernah pasti (muatan, kesesakan, lori rosak). Bila dia pulang, dia mahu isterinya. Hashimah terpaksa
+      berpura-pura kerana nafsunya sudah dipenuhi. Setiap adegan intim di LOK-020 berlaku dalam bayang-bayang dia
+      boleh muncul di pintu.
+  perancangan_intim:
+    seks_dibuka: 42
+    orientasi_seks: heteroseksual
+    adegan_kunci_dirancang: permintaan diajar ilmu (pembuka — alasan kain/jahitan); pembalikan kuasa guru-murid;
+      pemanasan perlahan sederhana — lebih cepat dari Halimah (bukan warak)
+    lokasi_seks: LOK-020 rumah jahitan Bandar Jitra (bilik urutan kain — paling selamat siang; malam ruang jahitan
+      bila mesin berhenti)
+    cara_pendekatan: alasan jahitan → soal ilmu → pembalikan kuasa
+  suara_penanda:
+  - loghat Kedah
+  - cepat, mengukur, praktikal
+  - banyak istilah jahitan dalam kiasan
+  jenis_orgasma: Ombak (Gelombang)
+  status_hubungan: Berkahwin dengan Rashid (pemandu lori jarak jauh; pulang hanya antara perjalanan, jadual tidak
+    tetap)
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  nota_pelabuhan_cerita: 'Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Normah. Pengarang
+    mahu adik Halimah bernama Hashimah (lebih beritma dengan Halimah); nama Normah dipindahkan kepada anak Habibah
+    (WATAK-010). Umur ditetapkan 42 (2 tahun lebih muda dari Halimah, 44). Dikemas kini 29 Nov 2026: Rashid ialah
+    pemandu lori jarak jauh (Kedah/Pulau Pinang–Singapura), bukan pekerja kontrak Singapura — pola ketiadaan (jarang
+    di rumah, jadual tidak tetap) yang sama seperti Zamri, menantu dia.'
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, anak, ibu, kakak)'

@@ -5,7 +5,7 @@ kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
   nama_penuh: Najmuddin
-  kelahiran_tarikh: '1969-11-04'
+  kelahiran_tarikh: '1973-08-14'
   rekaan: true
   jantina: lelaki
   kata_ganti_nama:
@@ -19,10 +19,16 @@ watak:
     umum: Abang Mudin
     oleh_protagonis: Abang Mudin
     kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
-    intim: '—'
-    nota_panggilan: 'Keputusan pengarang 29 Nov 2026: kekal. Abang sulung tidak berhenti jadi abang — hierarki adik-beradik tidak runtuh.'
-  nota: 'Pekerja ladang kelapa sawit. Lumpuh separuh badan selepas kemalangan ketika bekerja — berlaku KEMUDIAN, ketika Nazri belajar di London, bukan pada garis masa 1996.'
+    intim: —
+    nota_panggilan: 'Keputusan pengarang 29 Nov 2026: kekal. Abang sulung tidak berhenti jadi abang — hierarki adik-beradik
+      tidak runtuh.'
+  nota: Pekerja ladang kelapa sawit. Lumpuh separuh badan selepas kemalangan ketika bekerja — berlaku KEMUDIAN,
+    ketika Nazri belajar di London, bukan pada garis masa 1996.
   peranan_seks: tiada
-  status_hubungan: 'Berkahwin dengan Wahida — perkahwinan menutup malu selepas tangkapan khalwat palsu oleh bapa Wahida sendiri; tiada cinta di antara mereka'
+  status_hubungan: Bakal berkahwin dengan Wahida (WATAK-007) — perkahwinan menutup malu selepas bapa Wahida sendiri
+    (Haji Osman, WATAK-035) mengumumkan khalwat, padahal tiada apa-apa berlaku; nikah berlaku Bahagian 2 (tarikh
+    pengarang kemudian)
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1973-08-14, status_hubungan (bakal berkahwin, khalwat
+  palsu)'

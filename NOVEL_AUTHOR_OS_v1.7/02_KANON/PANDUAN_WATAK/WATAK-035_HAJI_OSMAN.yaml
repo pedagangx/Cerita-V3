@@ -1,0 +1,36 @@
+id_dokumen: WATAK-035
+id_watak: WATAK-035
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Haji Osman
+  nama_panggilan: Pak Haji
+  kelahiran_tarikh: '1939-03-14'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - bapa Wahida (WATAK-007; tinggal bersama)
+  - Imam Surau Felda
+  - sumber tekanan moral/agama kampung
+  pekerjaan: imam surau dan pertanian kecil
+  peranan_seks: tiada
+  panggilan:
+    naratif: Haji Osman
+    umum: Haji Osman / Pak Haji
+    oleh_watak_lain:
+      anak: Ayah
+      jiran: Pak Haji
+    oleh_protagonis: Haji Osman
+    kepada_protagonis: Nazri
+    intim: —
+  peranan_naratif: ironi kanun — imam yang mengumumkan khalwat anaknya sendiri, padahal tiada apa berlaku, untuk
+    memaksa nikah dengan Najmuddin menutup malu
+  status_hubungan: Duda; bapa tunggal Wahida
+  stabil_rupa: {}
+  fizikal_intim: {}
+  profil_dialek: kedah
+  tempat_tinggal: rumah sendiri bersama Wahida (kod LOK ikut PANDUAN_LOKASI)
+  nota_migrasi: fail baharu K16 — DISEMBER-PENOMBORAN-002 (2026-12-10)

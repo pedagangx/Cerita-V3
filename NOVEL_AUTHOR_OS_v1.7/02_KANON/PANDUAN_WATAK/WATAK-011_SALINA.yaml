@@ -1,0 +1,53 @@
+id_dokumen: WATAK-011
+id_watak: WATAK-011
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Salina
+  nama_panggilan: Lina
+  kelahiran_tarikh: '1981-08-14'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - anak tiri Naimah
+  profil_dialek: kedah
+  stabil_rupa:
+    bentuk_tubuh: remaja langsing → dewasa muda ramping
+    dinamik_tubuh_per_fasa: umur 14→18
+  panggilan:
+    naratif: Salina
+    umum: Lina
+    oleh_protagonis: Lina
+    kepada_protagonis: Abang Rie
+    intim: — (slot seks OFF sehingga 18)
+  psikologi_intim:
+    brek_asas: remaja pada mula cerita — adegan intim DILARANG sehingga 18+
+    tabu: —
+    peraturan_seks: SEKS DIBUKA 18+ SAHAJA — syarat sistem mengikat (BAWAH_18 → FAIL)
+    keperluan_batin: —
+  perancangan_intim:
+    seks_dibuka: 18+
+    orientasi_seks: —
+    adegan_kunci_dirancang: hanya selepas umur 18
+    lokasi_seks: —
+    cara_pendekatan: —
+  suara_penanda:
+  - remaja
+  - loghat Kedah
+  status_hubungan: Bujang (anak tiri Naimah)
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  slot_seks: OFF — bawah 18; tiada petak seks, tiada thrill tubuh, tiada "lihat" sebagai nafsu
+  peranan_cerita: adik-adik di rumah / kampung; tidak masuk adegan erotik
+  nota_pelabuhan_cerita: 'Dilabuhkan dari ruang kerja ''Cerita'' (WATAK_GABUNGAN.md): anak tiri Naimah (28) dan
+    Salim (38). DISELESAIKAN oleh pengarang 29 Nov 2026 (DISEMBER-SALINA-011): umur Salina ialah 14 tahun pada mula
+    cerita, bukan 9. Angka 14 dalam 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009 (yang menyebut "anak tiri, Salina (14)"
+    dan "Anak tiri 14 — boleh dengar, boleh nampak") ialah nilai berautoriti; tarikh lahir diselaraskan dari 1986-08-14
+    ke 1981-08-14. Salim berumur 23 ketika Salina lahir — anak dari perkahwinan terdahulu.'
+  keluarga:
+    ibu_tiri: Naimah (WATAK-006)
+    bapa: Salim (WATAK-027)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu tiri Naimah, bapa Salim)'

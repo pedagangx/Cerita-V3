@@ -1,0 +1,32 @@
+id_dokumen: WATAK-037
+id_watak: WATAK-037
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Dato' Razali
+  kelahiran_tarikh: '1942-09-13'
+  rekaan: true
+  jantina: lelaki
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - bapa Amirah
+  - pegawai tinggi kerajaan
+  panggilan:
+    naratif: Dato' Razali
+    umum: Dato' Razali
+    oleh_protagonis: Dato'
+    kepada_protagonis: Nazri
+    intim: —
+  nota: isteri Datin Mariana
+  peranan_seks: tiada
+  status_hubungan: Berkahwin dengan Datin Mariana
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  keluarga:
+    anak:
+    - Amirah (WATAK-015)
+    - Nur Alia (WATAK-021)
+    isteri: Datin Mariana (WATAK-022)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (anak Amirah dan Nur Alia, isteri Mariana)'

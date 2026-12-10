@@ -23,27 +23,27 @@ watak:
     bentuk_tubuh: tegap, tangan kasar kerja tapak
     dinamik_tubuh_per_fasa: umur 27→31
   personaliti:
-  - 'Pendiam, rajin, tidak banyak bertanya. Wang dihantar, bukan cerita.'
-  - 'Pulang hanya bila mampu — tiket kapal terbang ke Sabah mahal berbanding gaji.'
-  - 'Bila pulang, dia mahu isterinya. Dia tidak tahu dia sudah lambat.'
+  - Pendiam, rajin, tidak banyak bertanya. Wang dihantar, bukan cerita.
+  - Pulang hanya bila mampu — tiket kapal terbang ke Sabah mahal berbanding gaji.
+  - Bila pulang, dia mahu isterinya. Dia tidak tahu dia sudah lambat.
   latar_belakang:
-  - 'Anak peneroka Felda Jitra juga — kenal keluarga Hashimah dari kecil.'
-  - 'Pegawai kerajaan; ditukarkan ke Sabah tidak lama selepas kahwin. Tiket kapal terbang mahal, jadi kepulangan bergantung kepada kemampuan, bukan cuti tetap.'
-  - 'Aisyah tinggal bersama Hashimah kerana mereka belum ada rumah sendiri.'
+  - Anak peneroka Felda Jitra juga — kenal keluarga Hashimah dari kecil.
+  - Pegawai kerajaan; ditukarkan ke Sabah tidak lama selepas kahwin. Tiket kapal terbang mahal, jadi kepulangan
+    bergantung kepada kemampuan, bukan cuti tetap.
+  - Aisyah tinggal bersama Hashimah kerana mereka belum ada rumah sendiri.
   keluarga:
-    isteri: Aisyah (WATAK-032)
-    ibu_mentua: Hashimah (WATAK-031)
-    bapa_mentua: Rashid (WATAK-034)
+    isteri: Aisyah (WATAK-038)
   peranan_dalam_cerita:
   - 'Salah seorang lelaki yang jauh — pola keluarga: lelaki pergi, perempuan menunggu.'
-  - 'Ketiadaannya ialah sebab rumah Hashimah sunyi pada waktu siang.'
-  - 'Kepulangannya ialah tarikh akhir yang tidak pernah pasti — setiap adegan intim berlaku dalam bayang-bayang dia bakal balik.'
+  - Ketiadaannya ialah sebab rumah Hashimah sunyi pada waktu siang.
+  - Kepulangannya ialah tarikh akhir yang tidak pernah pasti — setiap adegan intim berlaku dalam bayang-bayang dia
+    bakal balik.
   panggilan:
     naratif: Zamri
     umum: Abang Zam
     oleh_protagonis: Abang Zam
     kepada_protagonis: Rie
-    intim: '—'
+    intim: —
   peranan_seks: tiada
   status_hubungan: Berkahwin dengan Aisyah
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
@@ -51,3 +51,4 @@ watak:
   nota_pelabuhan_cerita: 'Watak baharu 29 Nov 2026 (arahan pengarang). Dikemas kini 29 Nov 2026: Zamri ialah pegawai
     kerajaan yang ditukarkan ke Sabah; pulang hanya bila mampu kerana tiket kapal terbang mahal. Catatan lama "kerja
     kontrak Singapura" dibuang.'
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (isteri Aisyah)'

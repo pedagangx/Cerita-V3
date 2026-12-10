@@ -1,15 +1,16 @@
 id_dokumen: KANON-AKSARA
 status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
-keterangan: 'Indeks watak. Setiap watak mempunyai fail tersendiri di dalam direktori 02_KANON/PANDUAN_WATAK/. Enjin memuatkan
-  fail watak yang relevan mengikut senarai_watak di bawah (rujuk laluan_fail). Untuk memuatkan watak tertentu dalam pakej
-  konteks, isytiharkan laluan_fail watak itu dalam pemilih_sumber permintaan dengan yaml_laluan (cth: watak.nama_penuh, watak.panggilan,
-  watak.psikologi_intim).'
+keterangan: Indeks watak. Penomboran 001-041 mengikut kelas keutamaan (DISEMBER-PENOMBORAN-002); slot 042-050 ditempah
+  kosong. Umur DIKIRA daripada kelahiran_tarikh, bukan disimpan. Setiap watak mempunyai fail tersendiri di 02_KANON/PANDUAN_WATAK/.
+  Enjin memuatkan fail yang relevan mengikut senarai_watak; untuk memuatkan watak dalam pakej konteks, isytiharkan
+  laluan_fail dalam pemilih_sumber dengan yaml_laluan.
 direktori_watak: 02_KANON/PANDUAN_WATAK
 senarai_watak:
   WATAK-001:
     nama_penuh: Nazri
     nama_panggilan: Rie
+    kelas: PENTING
     peranan:
     - protagonis
     - pewaris ilmu
@@ -17,152 +18,188 @@ senarai_watak:
   WATAK-002:
     nama_penuh: Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
     nama_panggilan: Nek Odah
+    kelas: PENTING
     peranan:
     - nenek protagonis
     - guru ilmu
     - bidan kampung
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml
   WATAK-003:
-    nama_penuh: Rozita
-    nama_panggilan: Kak Ita
-    peranan:
-    - jiran sebelah Nek Odah
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
-  WATAK-004:
-    nama_penuh: Habibah
-    nama_panggilan: Mak Cik Bibah
-    peranan:
-    - jiran belakang
-    - Jawi Peranakan Penang
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-004_HABIBAH.yaml
-  WATAK-005:
     nama_penuh: Halimah
     nama_panggilan: Mak
+    kelas: PENTING
     peranan:
     - ibu kandung Nazri
     - watak pemanasan perlahan paling lambat
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-005_HALIMAH.yaml
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml
+  WATAK-004:
+    nama_penuh: Rozita
+    nama_panggilan: Kak Ita
+    kelas: PENTING
+    peranan:
+    - jiran sebelah Nek Odah
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-004_ROZITA.yaml
+  WATAK-005:
+    nama_penuh: Habibah
+    nama_panggilan: Mak Cik Bibah
+    kelas: PENTING
+    peranan:
+    - jiran belakang
+    - Jawi Peranakan Penang
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml
   WATAK-006:
     nama_penuh: Naimah
     nama_panggilan: Kak Naimah
+    kelas: PENTING
     peranan:
     - kakak kandung Nazri
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml
   WATAK-007:
-    nama_penuh: Suraya
-    nama_panggilan: Cikgu Suraya
-    peranan:
-    - tunang Najmi (abang Nazri)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-007_SURAYA.yaml
-  WATAK-008:
     nama_penuh: Wahida
     nama_panggilan: Kak Ida
+    kelas: PENTING
     peranan:
     - anak jiran belakang rumah Halimah
     - isteri Najmuddin
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-008_WAHIDA.yaml
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-007_WAHIDA.yaml
+  WATAK-008:
+    nama_penuh: Rohani binti Yusuf
+    nama_panggilan: Cikgu Rohani
+    kelas: PENTING
+    peranan:
+    - guru kelas Tingkatan 6 Nazri, SMK Rancangan Felda (mulai Mei 1996)
+    - guru MATEMATIK + PERAKAUNAN Tingkatan 6 (KEPUTUSAN-070) — banyak ajar Nazri matematik+akaun sampai Nazri jadi
+      wizard angka
+    - penasihat kelab catur sekolah (Rabu petang)
+    - sampingan utama (sekolah)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-008_ROHANI.yaml
   WATAK-009:
+    nama_penuh: Aminah binti Ismail
+    nama_panggilan: Ustazah Aminah
+    kelas: PENTING
+    peranan:
+    - ustazah / guru Pendidikan Islam, SMK Rancangan Felda — kelas Tingkatan 6 Nazri (mulai Mei 1996)
+    - sampingan utama (sekolah)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-009_AMINAH.yaml
+  WATAK-010:
+    nama_penuh: Farah binti Razak
+    nama_panggilan: Farah
+    kelas: PENTING
+    peranan:
+    - lepasan SPM 1995 — menunggu keputusan (7 Mac 1996); Tingkatan 6 Bawah mulai Mei 1996
+    - sampingan utama (sekolah)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml
+  WATAK-011:
     nama_penuh: Salina
     nama_panggilan: Lina
+    kelas: PENTING
     peranan:
     - anak tiri Naimah
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-009_SALINA.yaml
-  WATAK-010:
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-011_SALINA.yaml
+  WATAK-012:
     nama_penuh: Normah
     nama_panggilan: Mah
+    kelas: PENTING
     peranan:
     - anak Habibah
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-010_NORMAH.yaml
-  WATAK-011:
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-012_NORMAH.yaml
+  WATAK-013:
     nama_penuh: Margaret Harrington
     nama_panggilan: Maggie
+    kelas: PENTING
     peranan:
     - tuan rumah London
     - jurubank pelaburan
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-011_MARGARET_HARRINGTON.yaml
-  WATAK-012:
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-013_MARGARET_HARRINGTON.yaml
+  WATAK-014:
     nama_penuh: Sophia Clarke
     nama_panggilan: Sophia
+    kelas: PENTING
     peranan:
     - tuan rumah
     - bangsawan (Duke)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-012_SOPHIA_CLARKE.yaml
-  WATAK-013:
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-014_SOPHIA_CLARKE.yaml
+  WATAK-015:
+    nama_penuh: Nur Amirah binti Razali
+    nama_panggilan: Amirah / Nur Amirah
+    kelas: PENTING
+    peranan:
+    - Pelajar/diaspora UK
+    - anak Dato' Razali
+    - pelajar LLB (Law) King's College London — universiti sama dengan Nazri (Fasa 2 London)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-015_NUR_AMIRAH_BINTI_RAZALI.yaml
+  WATAK-016:
+    nama_penuh: Roslina binti Ahmad
+    nama_panggilan: Dr. Roslina
+    kelas: PENTING
+    peranan:
+    - Graduate Teaching Assistant + calon PhD King's College London
+    - Pengarah Pejabat MARA London (kaunselor pendidikan — kebajikan & keselamatan pelajar tajaan MARA)
+    - kekasih sulit
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-016_ROSLINA_BINTI_AHMAD.yaml
+  WATAK-017:
     nama_penuh: Angela Okonkwo
     nama_panggilan: Dr. Angela
+    kelas: PENTING
     peranan:
     - pensyarah universiti
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-013_ANGELA_OKONKWO.yaml
-  WATAK-014:
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-017_ANGELA_OKONKWO.yaml
+  WATAK-018:
     nama_penuh: Yuki Tanaka
     nama_panggilan: Yuki
+    kelas: PENTING
     peranan:
     - pelajar Jepun
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-014_YUKI_TANAKA.yaml
-  WATAK-015:
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-018_YUKI_TANAKA.yaml
+  WATAK-019:
     nama_penuh: Clarissa Tan
     nama_panggilan: Claris
+    kelas: PENTING
     peranan:
     - pelajar
     - ketua wanita
     - gf Marcus → 'ditaklukkan'
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-015_CLARISSA_TAN.yaml
-  WATAK-016:
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-019_CLARISSA_TAN.yaml
+  WATAK-020:
     nama_penuh: Natalie Goh
     nama_panggilan: Nat
+    kelas: PENTING
     peranan:
     - antagonis wanita tersembunyi
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-016_NATALIE_GOH.yaml
-  WATAK-017:
-    nama_penuh: Roslina binti Ahmad
-    nama_panggilan: Dr. Roslina
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-020_NATALIE_GOH.yaml
+  WATAK-021:
+    nama_penuh: Nur Alia binti Razali
+    nama_panggilan: Alia / Kak Alia
+    kelas: PENTING
     peranan:
-    - doktor / wakil kerajaan Malaysia di London
-    - kekasih sulit
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-017_ROSLINA_BINTI_AHMAD.yaml
-  WATAK-018:
-    nama_penuh: Nur Amirah binti Razali
-    nama_panggilan: Amirah / Nur Amirah
-    peranan:
-    - Pelajar/diaspora UK
-    - anak Dato' Razali
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-018_NUR_AMIRAH_BINTI_RAZALI.yaml
-  WATAK-019:
+    - kakak Amirah (WATAK-018)
+    - anak sulung keluarga Dato' Razali (WATAK-022) dan Datin Mariana (WATAK-019)
+    - SUDAH BERTUNANG dengan pilihan keluarga (diluluskan pengarang 29 Nov 2026; nama tunang belum ditetapkan)
+    - potensi kekasih Nazri — dirancang kemudian
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml
+  WATAK-022:
     nama_penuh: Datin Mariana
     nama_panggilan: Datin Mariana
+    kelas: PENTING
     peranan:
     - ibu Amirah
     - isteri Dato' Razali
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-019_DATIN_MARIANA.yaml
-  WATAK-020:
-    nama_penuh: Megat
-    nama_panggilan: Pak Megat
-    peranan:
-    - bapa Nazri
-    - suami rasmi Halimah
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-020_MEGAT.yaml
-  WATAK-021:
-    nama_penuh: Haji Nordin
-    nama_panggilan: Haji Nordin / Pak Haji
-    peranan:
-    - suami Nek Odah (meninggal ketika Nazri 10 tahun)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-021_HAJI_NORDIN.yaml
-  WATAK-022:
-    nama_penuh: Dato' Razali
-    nama_panggilan: Dato' Razali
-    peranan:
-    - bapa Amirah
-    - pegawai tinggi kerajaan
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-022_DATO_RAZALI.yaml
+    - potensi kekasih Nazri — arc Krisis Kewangan, dirancang kemudian
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-022_DATIN_MARIANA.yaml
   WATAK-023:
-    nama_penuh: Salim
-    nama_panggilan: Salim
+    nama_penuh: Hashimah
+    nama_panggilan: Mak Ngah
+    kelas: PENTING
     peranan:
-    - suami Naimah
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-023_SALIM.yaml
+    - adik Halimah (2 tahun lebih muda)
+    - anak perempuan kedua Nek Odah
+    - ibu saudara Nazri
+    - penjahit Bandar Jitra
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-023_HASHIMAH.yaml
   WATAK-024:
     nama_penuh: Najmuddin
-    nama_panggilan: Abang Mudin
+    nama_panggilan: null
+    kelas: TAMBAHAN
     peranan:
     - abang Nazri
     - pekerja ladang kelapa sawit
@@ -170,122 +207,147 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-024_NAJMUDDIN.yaml
   WATAK-025:
     nama_penuh: Najmi
-    nama_panggilan: Abang Mi
+    nama_panggilan: null
+    kelas: TAMBAHAN
     peranan:
     - abang Nazri
     - anggota tentera
     - tunang Suraya
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-025_NAJMI.yaml
   WATAK-026:
+    nama_penuh: Suraya
+    nama_panggilan: Cikgu Suraya
+    kelas: TAMBAHAN
+    peranan:
+    - tunang Najmi (WATAK-025)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-026_SURAYA.yaml
+  WATAK-027:
+    nama_penuh: Salim
+    nama_panggilan: null
+    kelas: TAMBAHAN
+    peranan:
+    - suami Naimah
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml
+  WATAK-028:
     nama_penuh: Lokman
-    nama_panggilan: Pak Man
+    nama_panggilan: null
+    kelas: TAMBAHAN
     peranan:
     - suami Rozita
     - penjual ikan
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
-  WATAK-027:
-    nama_penuh: Marcus Lim
-    nama_panggilan: Marcus
-    peranan:
-    - Antator UK → anjing lap Natalie
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_MARCUS_LIM.yaml
-  WATAK-028:
-    nama_penuh: Faridah
-    nama_panggilan: Mak Cik Faridah
-    peranan:
-    - isteri muda Megat
-    - ibu tiri Nazri
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-028_FARIDAH.yaml
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml
   WATAK-029:
-    nama_penuh: Hafiz
-    nama_panggilan: Piz
-    peranan:
-    - rakan Nazri London
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-029_HAFIZ.yaml
-  WATAK-030:
     nama_penuh: Jalil
-    nama_panggilan: Pak Jalil
+    nama_panggilan: null
+    kelas: TAMBAHAN
     peranan:
-    - bakal suami Habibah
-    - bekas abang ipar
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_JALIL.yaml
-  WATAK-031:
-    nama_penuh: Hashimah
-    nama_panggilan: Mak Ngah
-    peranan:
-    - adik Halimah (2 tahun lebih muda)
-    - anak perempuan kedua Nek Odah
-    - ibu saudara Nazri
-    - penjahit Bandar Jitra
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-031_HASHIMAH.yaml
-  WATAK-032:
-    nama_penuh: Aisyah
-    nama_panggilan: Kak Aisyah
-    peranan:
-    - sepupu sulung Nazri
-    - anak sulung Hashimah
-    - isteri Zamri (suami pegawai kerajaan, ditukarkan ke Sabah)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-032_AISYAH.yaml
-  WATAK-033:
-    nama_penuh: Balqis
-    nama_panggilan: Kak Qis
-    peranan:
-    - sepupu bongsu Nazri
-    - anak bongsu Hashimah
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-033_BALQIS.yaml
-  WATAK-034:
+    - bakal suami Habibah (~Julai 1996)
+    - bekas abang ipar — abang kepada arwah suami Habibah (arwah meninggal 1992)
+    - lebih tua sedikit dari Habibah (umur 49 pada 1996; pembetulan pengarang 1 Dis 2026 — dahulunya salah rekod
+      b. 1966)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-029_JALIL.yaml
+  WATAK-030:
     nama_penuh: Rashid
     nama_panggilan: Pak Rashid
+    kelas: TAMBAHAN
     peranan:
     - suami Hashimah
     - bapa Aisyah & Balqis
     - pemandu lori jarak jauh
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-034_RASHID.yaml
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_RASHID.yaml
+  WATAK-031:
+    nama_penuh: Hafiz
+    nama_panggilan: null
+    kelas: TAMBAHAN
+    peranan:
+    - rakan Nazri London
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-031_HAFIZ.yaml
+  WATAK-032:
+    nama_penuh: Megat
+    nama_panggilan: null
+    kelas: TAMBAHAN
+    peranan:
+    - bapa Nazri
+    - suami rasmi Halimah
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml
+  WATAK-033:
+    nama_penuh: Faridah
+    nama_panggilan: null
+    kelas: PENTING
+    peranan:
+    - isteri kedua Megat
+    - ibu tiri Nazri
+    - watak utama
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
+  WATAK-034:
+    nama_penuh: Haji Nordin
+    nama_panggilan: null
+    kelas: TAMBAHAN
+    peranan:
+    - suami Nek Odah (meninggal ketika Nazri 10 tahun)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-034_HAJI_NORDIN.yaml
   WATAK-035:
-    nama_penuh: Aminah binti Ismail
-    nama_panggilan: Ustazah Aminah
+    nama_penuh: Haji Osman
+    nama_panggilan: Pak Haji
+    kelas: TAMBAHAN
     peranan:
-    - ustazah / guru Pendidikan Islam, SMK Rancangan Felda
-    - sampingan utama (sekolah)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_AMINAH.yaml
+    - bapa Wahida (WATAK-007; tinggal bersama)
+    - Imam Surau Felda
+    - sumber tekanan moral/agama kampung
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_HAJI_OSMAN.yaml
   WATAK-036:
-    nama_penuh: Farah binti Razak
-    nama_panggilan: Farah
+    nama_penuh: Marcus Lim
+    nama_panggilan: null
+    kelas: TAMBAHAN
     peranan:
-    - lepasan SPM 1995 — menunggu keputusan (7 Mac 1996); Tingkatan 6 Bawah mulai Mei 1996
-    - sampingan utama (sekolah)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-036_FARAH.yaml
+    - anjing lap Natalie (WATAK-020)
+    - kekasih Claris (WATAK-019)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-036_MARCUS_LIM.yaml
   WATAK-037:
-    nama_penuh: Rohani binti Yusuf
-    nama_panggilan: Cikgu Rohani
+    nama_penuh: Dato' Razali
+    nama_panggilan: null
+    kelas: TAMBAHAN
     peranan:
-    - guru SMK Rancangan Felda — akan mengajar kelas Tingkatan 6 Nazri mulai Mei 1996
-    - sampingan utama (sekolah)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-037_ROHANI.yaml
+    - bapa Amirah
+    - pegawai tinggi kerajaan
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-037_DATO_RAZALI.yaml
   WATAK-038:
-    nama_penuh: Hajar
-    nama_panggilan: Hajar
+    nama_penuh: Aisyah
+    nama_panggilan: Kak Aisyah
+    kelas: POTENSI_NAIK
     peranan:
-    - adik-adik di rumah / kampung
-    - sampingan
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-038_HAJAR.yaml
+    - sepupu sulung Nazri
+    - anak sulung Hashimah
+    - isteri Zamri (suami pegawai kerajaan, ditukarkan ke Sabah)
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-038_AISYAH.yaml
+    syarat_naik: sudah 18+; naik bila arc aktif + kelulusan
   WATAK-039:
     nama_penuh: Zamri
     nama_panggilan: Abang Zam
+    kelas: TAMBAHAN
     peranan:
     - suami Aisyah
     - menantu Hashimah
     - pegawai kerajaan ditukarkan ke Sabah
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-039_ZAMRI.yaml
   WATAK-040:
-    nama_penuh: Nur Alia binti Razali
-    nama_panggilan: Alia / Kak Alia
+    nama_penuh: Balqis
+    nama_panggilan: Kak Qis
+    kelas: POTENSI_NAIK
     peranan:
-    - kakak Amirah
-    - anak sulung Dato' Razali dan Datin Mariana
-    - bertunang dengan pilihan keluarga
-    - potensi kekasih Nazri (diluluskan pengarang 29 Nov 2026)
-    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-040_NUR_ALIA_BINTI_RAZALI.yaml
+    - sepupu bongsu Nazri
+    - anak bongsu Hashimah
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-040_BALQIS.yaml
+    syarat_naik: sudah 18+; naik bila arc aktif + kelulusan
+  WATAK-041:
+    nama_penuh: Hajar
+    nama_panggilan: Hajar
+    kelas: POTENSI_NAIK
+    peranan:
+    - adik-adik di rumah / kampung
+    - sampingan
+    laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-041_HAJAR.yaml
+    syarat_naik: cukup 18 pada 20 Julai 2003 — era Bahagian 6
 skema_watak:
   id_watak: WATAK-000
   rekaan: true
@@ -304,7 +366,13 @@ skema_watak:
   batas: {}
   rahsia: []
   fizikal_intim:
-    buah_dada: 'PERIHALAN sahaja — TIADA angka atau huruf cawan (dilarang dalam prosa). Susunan: saiz + bentuk + puting + nota naratif. Saiz: rata | kecil | sederhana | sederhana penuh | penuh | besar | sangat besar. Bentuk: kencang | tegak | bulat | tirus | mulai kendur | kendur | jatuh | memanjang. Puting: kecil | sederhana | besar (+ warna: muda | gelap). Contoh: ''penuh, kendur jelas selepas empat anak, jatuh sedikit ke sisi; puting besar, gelap''. Saiz ditentukan oleh rangka + pariti, bukan angka: 0 anak langsing → kecil/sederhana; 1-2 anak menyusu → sederhana penuh/penuh; 3-4 anak menyusu → penuh dengan kendur jelas; menopaus → kendur/jatuh. Umur dan bilangan anak MESTI bersesuaian.'
+    buah_dada: 'PERIHALAN sahaja — TIADA angka atau huruf cawan (dilarang dalam prosa). Susunan: saiz + bentuk +
+      puting + nota naratif. Saiz: rata | kecil | sederhana | sederhana penuh | penuh | besar | sangat besar. Bentuk:
+      kencang | tegak | bulat | tirus | mulai kendur | kendur | jatuh | memanjang. Puting: kecil | sederhana | besar
+      (+ warna: muda | gelap). Contoh: ''penuh, kendur jelas selepas empat anak, jatuh sedikit ke sisi; puting besar,
+      gelap''. Saiz ditentukan oleh rangka + pariti, bukan angka: 0 anak langsing → kecil/sederhana; 1-2 anak menyusu
+      → sederhana penuh/penuh; 3-4 anak menyusu → penuh dengan kendur jelas; menopaus → kendur/jatuh. Umur dan bilangan
+      anak MESTI bersesuaian.'
     punggung: deskripsi naratif
     zakar_atau_faraj: deskripsi naratif DBP baku (zakar/faraj), bukan slanga
     bibir: 'bentuk + fungsi naratif (cth: ''bibir bawah lebih tebal — sensual bila basah'')'
@@ -318,10 +386,10 @@ skema_watak:
     oleh_protagonis: 'apa NAZRI panggil dia (cth: ''Mak Ngah → Ngah''); perubahan = peristiwa naratif'
     kepada_protagonis: 'apa DIA panggil Nazri (cth: ''Rie'' / ''Abang Rie'')'
     oleh_watak_lain: 'panggilan penting oleh watak tertentu (cth: {suami: Ngah, adik_beradik: Hashimah})'
-    intim: 'nama dalam adegan intim'
-    intim_daripada: 'nama sebelum peralihan intim (kosong jika tiada peralihan)'
+    intim: nama dalam adegan intim
+    intim_daripada: nama sebelum peralihan intim (kosong jika tiada peralihan)
     larangan: 'senarai nama yang TIDAK boleh digunakan untuk watak ini (cth: [Mak])'
-    nota_panggilan: 'sebab keputusan panggilan ini — mengapa ia kekal atau berubah (pilihan)'
+    nota_panggilan: sebab keputusan panggilan ini — mengapa ia kekal atau berubah (pilihan)
   psikologi_intim:
     dorongan_potensi: pendorong spesifik (ilmu penunduk/pemanis/aura, rasa dilarang, nikmat melihat...)
     dorongan_yang_membuka: pencetus spesifik (sentuhan + bau, pengalaman pertama memuaskan...)
@@ -337,12 +405,17 @@ skema_watak:
     cara_pendekatan: siapa mendekati, bagaimana
     orientasi_seks: orientasi watak
 peraturan_panggilan:
-  prinsip: 'Panggilan ialah kanun, bukan hiasan. Perubahan panggilan = peristiwa naratif dan mesti direkod dalam kesinambungan.'
+  prinsip: Panggilan ialah kanun, bukan hiasan. Perubahan panggilan = peristiwa naratif dan mesti direkod dalam
+    kesinambungan.
   gelaran_kekal_semasa_intim: true
-  nota_gelaran_kekal: 'Keputusan pengarang 29 Nov 2026 (D9, D15, D1): gelaran dan istilah kekeluargaan KEKAL semasa intim — Halimah kekal ''Mak'', Hashimah kekal ''Mak Ngah'', Aminah kekal ''Ustazah''. Jarak tidak runtuh; ia sebahagian daripada ketegangan.'
-  nama_protagonis: 'Rie'
-  nota_nama_protagonis: 'Keputusan pengarang 29 Nov 2026 (D12): hanya ''Rie''. ''Ayie'' dibuang sepenuhnya daripada sistem. Adik-adik memanggil ''Abang Rie''.'
-  larangan_perlanggaran: 'Tiada dua watak boleh berkongsi nama PERIBADI (nama intim atau nama umum) yang sama. Istilah kekeluargaan dikecualikan.'
+  nota_gelaran_kekal: 'Keputusan pengarang 29 Nov 2026 (D9, D15, D1): gelaran dan istilah kekeluargaan KEKAL semasa
+    intim — Halimah kekal ''Mak'', Hashimah kekal ''Mak Ngah'', Aminah kekal ''Ustazah''. Jarak tidak runtuh; ia
+    sebahagian daripada ketegangan.'
+  nama_protagonis: Rie
+  nota_nama_protagonis: 'Keputusan pengarang 29 Nov 2026 (D12): hanya ''Rie''. ''Ayie'' dibuang sepenuhnya daripada
+    sistem. Adik-adik memanggil ''Abang Rie''.'
+  larangan_perlanggaran: Tiada dua watak boleh berkongsi nama PERIBADI (nama intim atau nama umum) yang sama. Istilah
+    kekeluargaan dikecualikan.
   istilah_kekeluargaan_boleh_berulang:
   - Mak
   - Ayah
@@ -350,12 +423,62 @@ peraturan_panggilan:
   - Kak
   - Abang
   - Datuk
-  nota_istilah_kekeluargaan: 'Keputusan pengarang 29 Nov 2026 (D2): ''Mak'' BUKAN eksklusif kepada Halimah.
-    Ia istilah peranan, bukan nama peribadi. Halimah ialah ''Mak'' kepada Nazri dan kepada Megat; Hashimah
-    ialah ''Mak'' kepada Aisyah, Balqis dan Rashid. Yang unik ialah nama peribadi, bukan istilah hubungan.'
-  nota_d9: 'Keputusan pengarang 29 Nov 2026 (D9): ''Mak'' kekal walaupun semasa intim. Hormat antara ibu
-    dan anak tidak hilang — hanya tembok hubungan seks yang pecah.'
-sumber_skema_tambahan: Pelabuhan panduan Cerita Segitiga Larangan (DISEMBER-PEMINDAHAN-CERITA-001); istilah tubuh DBP baku
-  (DISEMBER-PEMINDAHAN-CERITA-002)
+  nota_istilah_kekeluargaan: 'Keputusan pengarang 29 Nov 2026 (D2): ''Mak'' BUKAN eksklusif kepada Halimah. Ia istilah
+    peranan, bukan nama peribadi. Halimah ialah ''Mak'' kepada Nazri dan kepada Megat; Hashimah ialah ''Mak'' kepada
+    Aisyah, Balqis dan Rashid. Yang unik ialah nama peribadi, bukan istilah hubungan.'
+  nota_d9: 'Keputusan pengarang 29 Nov 2026 (D9): ''Mak'' kekal walaupun semasa intim. Hormat antara ibu dan anak
+    tidak hilang — hanya tembok hubungan seks yang pecah.'
+  nota: DISEMBER-PANGGILAN-038 mengatasi D12 — "Ayie" ialah panggilan keluarga kepada Nazri; "Rie" untuk rakan/luar;
+    "Abang Rie" untuk adik muda.
+sumber_skema_tambahan: Pelabuhan panduan Cerita Segitiga Larangan (DISEMBER-PEMINDAHAN-CERITA-001); istilah tubuh
+  DBP baku (DISEMBER-PEMINDAHAN-CERITA-002)
 tarikh_kelulusan: '2026-10-02'
 diluluskan_oleh: pengarang (N N) — kelulusan sembang 3 Okt 2026
+kelas_watak:
+  PENTING: dimuatkan dalam pakej konteks utama
+  TAMBAHAN: dimuatkan atas tuntutan (on-demand)
+  POTENSI_NAIK: naik kelas bila syarat dipenuhi dan diluluskan; nombor tidak berubah
+pemetaan_lama:
+  '001': 1
+  '002': 2
+  '003': 4
+  '004': 5
+  '005': 3
+  '006': 6
+  '007': 26
+  008: 7
+  009: 11
+  '010': 12
+  '011': 13
+  '012': 14
+  '013': 17
+  '014': 18
+  '015': 19
+  '016': 20
+  '017': 16
+  018: 15
+  019: 22
+  '020': 32
+  '021': 34
+  '022': 37
+  '023': 27
+  '024': 24
+  '025': 25
+  '026': 28
+  '027': 36
+  028: 33
+  029: 31
+  '030': 29
+  '031': 23
+  '032': 38
+  '033': 40
+  '034': 30
+  '035': 9
+  '036': 10
+  '037': 8
+  038: 41
+  039: 39
+  '040': 21
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): penomboran semula 001-041 mengikut kelas; kelahiran dikemas
+  kini untuk Naimah 1971-08-20, Najmuddin 1973-08-14, Najmi 1975-08-20, Roslina 1961-09-17; lain kekal. Fail baharu
+  035 Haji Osman. Kelas dinyatakan di induk sahaja.'

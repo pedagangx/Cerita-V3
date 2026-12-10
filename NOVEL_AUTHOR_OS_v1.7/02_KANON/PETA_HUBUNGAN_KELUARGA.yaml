@@ -12,43 +12,43 @@ keterangan: >-
 skop:
   fasa: 1
   nama: Felda Jitra — keluarga Nek Odah
-  teras: [WATAK-002, WATAK-005, WATAK-031]
-  sokongan: [WATAK-006, WATAK-024, WATAK-025, WATAK-001, WATAK-020, WATAK-028, WATAK-023, WATAK-008, WATAK-007, WATAK-032, WATAK-033, WATAK-034, WATAK-039]
+  teras: [WATAK-002, WATAK-003, WATAK-023]
+  sokongan: [WATAK-006, WATAK-024, WATAK-025, WATAK-001, WATAK-032, WATAK-033, WATAK-027, WATAK-007, WATAK-026, WATAK-038, WATAK-040, WATAK-030, WATAK-039]
   belum_dimasukkan: [London, bandar Dato' Razali, sekolah SMK Rancangan Felda]
 nota_nama_pengarang: >-
   SELESAI (29 Nov 2026, arahan pengarang): adik Halimah / anak kedua Nek Odah bernama
-  HASHIMAH (WATAK-031, penjahit Bandar Jitra, 42 tahun). Nama Normah dipindahkan kepada
-  anak Habibah (WATAK-010, 15 tahun). Pertukaran ini menyelesaikan percanggahan lama
-  dalam WATAK-010 (peranan "anak Habibah" lawan "adik perempuan Halimah").
+  HASHIMAH (WATAK-023, penjahit Bandar Jitra, 42 tahun). Nama Normah dipindahkan kepada
+  anak Habibah (WATAK-012, 15 tahun). Pertukaran ini menyelesaikan percanggahan lama
+  dalam WATAK-012 (peranan "anak Habibah" lawan "adik perempuan Halimah").
 percanggahan_dikesan:
   - id: HUB-PC-001
     status: SELESAI (29 Nov 2026)
     isu: Tarikh lahir adik Halimah (dahulu 1951-06-24) hanya 2 bulan 16 hari selepas Halimah (1951-04-08).
-    penyelesaian: Hashimah (WATAK-031) ditetapkan 1953-06-24 — 42 tahun, 2 tahun lebih muda dari Halimah.
+    penyelesaian: Hashimah (WATAK-023) ditetapkan 1953-06-24 — 42 tahun, 2 tahun lebih muda dari Halimah.
   - id: HUB-PC-002
     status: SELESAI (29 Nov 2026)
-    isu: WATAK-010 berperanan "anak Habibah" tetapi peranan_cerita "adik perempuan Halimah".
-    penyelesaian: Pertukaran nama — WATAK-010 kini Normah (anak Habibah); WATAK-031 kini Hashimah (adik Halimah).
+    isu: WATAK-012 berperanan "anak Habibah" tetapi peranan_cerita "adik perempuan Halimah".
+    penyelesaian: Pertukaran nama — WATAK-012 kini Normah (anak Habibah); WATAK-023 kini Hashimah (adik Halimah).
 peta_keluarga:
   ketua: WATAK-002
-  pasangan_ketua: WATAK-021
+  pasangan_ketua: WATAK-034
   anak_perempuan:
-    - id: WATAK-005
+    - id: WATAK-003
       nama: Halimah
       kedudukan: anak sulung
       tinggal: rumah kayu Felda (10 minit jalan / 4 minit basikal dari rumah Nek Odah)
-    - id: WATAK-031
+    - id: WATAK-023
       nama: Hashimah
       kedudukan: anak kedua
       tinggal: rumah teres Bandar Jitra (LOK-020)
   cucu_daripada_halimah: [WATAK-006, WATAK-024, WATAK-025, WATAK-001]
-  cucu_daripada_hashimah: [WATAK-032, WATAK-033]
-  menantu: [WATAK-023, WATAK-008, WATAK-007, WATAK-034, WATAK-039]
+  cucu_daripada_hashimah: [WATAK-038, WATAK-040]
+  menantu: [WATAK-027, WATAK-007, WATAK-026, WATAK-030, WATAK-039]
   paksi_luar_keluarga:
-    - id: WATAK-020
+    - id: WATAK-032
       nama: Megat
       peranan: suami rasmi Halimah (berasingan)
-    - id: WATAK-028
+    - id: WATAK-033
       nama: Faridah
       peranan: isteri muda Megat, ibu tiri Nazri
 prinsip_lapisan:
@@ -60,18 +60,18 @@ prinsip_lapisan:
 lapisan:
   - id: HUB-001
     nama: Nek Odah ↔ Halimah
-    pihak: [WATAK-002, WATAK-005]
+    pihak: [WATAK-002, WATAK-003]
     jenis: ibu–anak kandung; jagaan harian
     ikatan: >-
       Halimah anak sulung yang tinggal paling dekat. Dialah yang datang setiap hari —
       pasar, ubat, teman, masak. Nek Odah tidak meminta; Halimah tidak menawarkan.
       Ia jadi begitu kerana jarak rumah, bukan kerana perjanjian.
     arah:
-      WATAK-002_ke_WATAK-005:
+      WATAK-002_ke_WATAK-003:
         rasa: Kasih yang bercampur bergantung. Halimah anak yang ada di sisi; yang lain ada tetapi jauh.
         niat: Tidak mahu membebankan; tidak mahu mengaku perlukan bantuan.
         tunjuk: Sopan, berterima kasih berlebihan, kadang menolak bantuan supaya tidak menyusahkan.
-      WATAK-005_ke_WATAK-002:
+      WATAK-003_ke_WATAK-002:
         rasa: Kasih + letih + rasa terpilih. Dia yang menjaga, dia juga yang disayang.
         niat: Menjaga sepenuh hati; tetapi diam-diam mengharapkan pengiktirafan.
         tunjuk: Cekap, tidak mengeluh, cepat menawarkan diri sebelum diminta.
@@ -94,17 +94,17 @@ lapisan:
       yang tidak pernah dia akui.
   - id: HUB-002
     nama: Nek Odah ↔ Hashimah
-    pihak: [WATAK-002, WATAK-031]
+    pihak: [WATAK-002, WATAK-023]
     jenis: ibu–anak kandung; anak di bandar
     ikatan: >-
       Hashimah anak kedua, tinggal di Bandar Jitra. Dia balik hujung minggu, bawa kain dan
       duit. Kehadirannya jarang; pemberiannya kerap.
     arah:
-      WATAK-002_ke_WATAK-031:
+      WATAK-002_ke_WATAK-023:
         rasa: Kasih tetapi jauh. Bangga anak jadi orang bandar; juga rasa ditinggalkan.
         niat: Tidak mahu menyalahkan; tidak mahu menuntut.
         tunjuk: Menerima hadiah dengan sopan; mata mencari Halimah.
-      WATAK-031_ke_WATAK-002:
+      WATAK-023_ke_WATAK-002:
         rasa: Rasa bersalah yang bertukar jadi pembelaan diri ("aku ada kerja, aku ada keluarga").
         niat: Menebus ketidakhadiran dengan barang.
         tunjuk: Sibuk, cekap, banyak bercakap tentang harga dan jahitan.
@@ -125,7 +125,7 @@ lapisan:
       kerana takut ketinggalan dalam pembahagian (rumah, ilmu, "berkat").
   - id: HUB-003
     nama: Halimah ↔ Hashimah
-    pihak: [WATAK-005, WATAK-031]
+    pihak: [WATAK-003, WATAK-023]
     jenis: adik-beradik kandung
     ikatan: >-
       Dua perempuan yang terikat oleh hutang yang tidak seorang pun setuju bayar. Halimah
@@ -135,11 +135,11 @@ lapisan:
       Bukan musuh terbuka, bukan kawan sejati. "Dingin beradab" — gencatan senjata yang
       bertahan selagi Nek Odah masih hidup. Selepas itu, tiada apa yang menahannya.
     arah:
-      WATAK-005_ke_WATAK-031:
+      WATAK-003_ke_WATAK-023:
         rasa: Cemburu yang dibungkus jadi simpati. Hashimah ada wang, rumah teres, suami, anak yang boleh sekolah. Halimah ada rumah kayu, suami yang lari, anak yang lumpuh.
         niat: Tidak mahu mengaku cemburu; mahu Hashimah rasa bersalah tanpa disalahkan.
         tunjuk: Mesra di depan orang; sindiran halus bila berdua.
-      WATAK-031_ke_WATAK-005:
+      WATAK-023_ke_WATAK-003:
         rasa: Rasa bersalah + rasa tidak dihargai. Dia hantar duit, kain; Halimah terima dingin.
         niat: Mahu diiktiraf sebagai anak yang turut berbakti.
         tunjuk: Pemurah berlebihan, bercakap tentang pengorbanannya sendiri.
@@ -163,18 +163,18 @@ lapisan:
       "menang" sekali lagi. Selepas kematian Nek Odah, gencatan senjata tamat.
   - id: HUB-004
     nama: Halimah ↔ Megat
-    pihak: [WATAK-005, WATAK-020]
+    pihak: [WATAK-003, WATAK-032]
     jenis: suami–isteri (berasingan, masih berkahwin)
     ikatan: >-
       Megat meninggalkan Halimah kira-kira lima tahun lalu untuk Faridah. Dia masih
       suami sah di atas kertas, masih bakhil dengan wang, masih datang sesekali untuk
       urusan yang tidak melibatkan Halimah.
     arah:
-      WATAK-005_ke_WATAK-020:
+      WATAK-003_ke_WATAK-032:
         rasa: Marah yang sudah jadi sunyi. Dulu cinta; sekarang benci yang tidak dibakar lagi.
         niat: Tidak mahu bercerai (malu, atau takut kehilangan status isteri sah).
         tunjuk: Sopan beku bila bertemu; tidak menyebut namanya di depan anak-anak.
-      WATAK-020_ke_WATAK-005:
+      WATAK-032_ke_WATAK-003:
         rasa: Acuh. Halimah "sudah tua, tidak berguna".
         niat: Menghantar sedikit wang untuk mengekalkan kawalan, bukan tanggungjawab.
         tunjuk: Jarang balik; bila balik, cepat pergi.
@@ -193,18 +193,18 @@ lapisan:
     arka: Megat mungkin datang semula untuk sesuatu; atau Halimah akhirnya melepaskan tanpa pernah mengucap.
   - id: HUB-005
     nama: Halimah ↔ Faridah
-    pihak: [WATAK-005, WATAK-028]
+    pihak: [WATAK-003, WATAK-033]
     jenis: isteri tua lawan isteri muda (isteri Megat)
     ikatan: >-
       Faridah ialah apa yang Halimah dahulu — muda, diingini, dipilih. Setiap kali Halimah
       melihat Faridah, dia melihat penggantinya. Kebencian ini bukan sekadar cemburu; ia
       penghinaan yang hidup.
     arah:
-      WATAK-005_ke_WATAK-028:
+      WATAK-003_ke_WATAK-033:
         rasa: Benci. Faridah curi suami, curi kebahagiaan, curi masa depan rumah tangga.
         niat: Tidak mahu Faridah dekat dengan anak-anaknya — terutama Nazri.
         tunjuk: Berpaling di pasar; membisu bila nama Faridah disebut.
-      WATAK-028_ke_WATAK-005:
+      WATAK-033_ke_WATAK-003:
         rasa: Takut + rasa bersalah + sedikit rasa tidak bersalah (dia tidak paksa Megat).
         niat: Mahu berbaik; mahu dilihat bukan perampas.
         tunjuk: Cuba menyapa; ditolak; berundur.
@@ -230,15 +230,15 @@ lapisan:
       jadi cermin: Halimah melihat dirinya yang dulu pada Faridah, dan membenci cermin itu.
   - id: HUB-006
     nama: Megat ↔ Faridah
-    pihak: [WATAK-020, WATAK-028]
+    pihak: [WATAK-032, WATAK-033]
     jenis: suami–isteri muda
     ikatan: Megat (50) mengahwini Faridah (31) selepas meninggalkan Halimah. Faridah muda, cantik, jauh lebih muda daripada suaminya.
     arah:
-      WATAK-020_ke_WATAK-028:
+      WATAK-032_ke_WATAK-033:
         rasa: Rasa memiliki. Faridah ialah tanda dia masih mampu memilih.
         niat: Mengekalkan kawalan; bakhil dengan wang tetapi pemurah dengan janji.
         tunjuk: Mengawal; cemburu; tidak mahu Faridah keluar sendiri.
-      WATAK-028_ke_WATAK-020:
+      WATAK-033_ke_WATAK-032:
         rasa: Sunyi dalam rumah yang penuh. Dikahwini kerana muda, bukan kerana dicintai.
         niat: Mencari sesuatu yang Megat tidak beri.
         tunjuk: Patuh di depan; dingin bila berdua.
@@ -257,15 +257,15 @@ lapisan:
     arka: Kesunyian Faridah ialah pintu masuk kepada laluan intimnya kemudian.
   - id: HUB-007
     nama: Halimah ↔ anak-anak (Naimah, Najmuddin, Najmi, Nazri)
-    pihak: [WATAK-005, WATAK-006, WATAK-024, WATAK-025, WATAK-001]
+    pihak: [WATAK-003, WATAK-006, WATAK-024, WATAK-025, WATAK-001]
     jenis: ibu–anak kandung
     ikatan: Halimah membesarkan empat anak hampir sendirian selepas Megat pergi. Bangga, tetapi letih.
     arah:
-      WATAK-005_ke_anak:
+      WATAK-003_ke_anak:
         rasa: Kasih yang tidak rata. Nazri (anak bongsu) paling disayang — anak lelaki terakhir, anak yang tinggal.
         niat: Melindungi Nazri lebih daripada yang lain.
         tunjuk: Lebih lembut dengan Nazri; lebih keras dengan yang lain.
-      anak_ke_WATAK-005:
+      anak_ke_WATAK-003:
         rasa: Naimah — hormat + rasa tersisih (dia sudah keluar rumah). Najmi — jauh, tentera. Najmuddin — dekat, pekerja ladang, berkahwin tanpa cinta. Nazri — sayang, tetapi mula rasa ruang yang terlalu sempit.
         niat: Naimah mahu dihargai; Najmuddin mahu rumah tangganya kelihatan kukuh; Nazri mahu bebas.
         tunjuk: Naimah menolong tanpa diminta; Najmuddin bekerja tanpa bercakap; Nazri patuh di depan, jauh di belakang.
@@ -309,15 +309,15 @@ lapisan:
     arka: Ilmu ini yang akan memakan penciptanya dahulu, kemudian pewarisnya.
   - id: HUB-009
     nama: Hashimah ↔ Nazri (Mak Ngah)
-    pihak: [WATAK-031, WATAK-001]
+    pihak: [WATAK-023, WATAK-001]
     jenis: ibu saudara–anak saudara
     ikatan: Hashimah ialah Mak Ngah. Penjahit; Nazri datang bila ada kain atau urusan.
     arah:
-      WATAK-031_ke_WATAK-001:
+      WATAK-023_ke_WATAK-001:
         rasa: Kasih + cemburu + harapan. Hashimah paling berminat ilmu sejak muda tetapi tidak pernah diajar. Nazri dapat apa yang dia mahukan.
         niat: Mendekati Nazri untuk mendekati ilmu.
         tunjuk: Mesra, pemurah, banyak bertanya.
-      WATAK-001_ke_WATAK-031:
+      WATAK-001_ke_WATAK-023:
         rasa: Sayang biasa; belum nampak apa yang Hashimah mahu.
         niat: Menolong bila diminta.
         tunjuk: Sopan, hormat.
@@ -335,7 +335,7 @@ lapisan:
     arka: Laluan intim Mak Ngah — pembalikan kuasa guru-murid, dan penebusan rasa terpinggir.
   - id: HUB-010
     nama: Nek Odah ↔ cucu-cucu lain (Naimah, Najmuddin, Najmi, Aisyah, Balqis)
-    pihak: [WATAK-002, WATAK-006, WATAK-024, WATAK-025, WATAK-032, WATAK-033]
+    pihak: [WATAK-002, WATAK-006, WATAK-024, WATAK-025, WATAK-038, WATAK-040]
     jenis: nenek–cucu
     ikatan: Cucu-cucu datang sesekali. Naimah cucu sulung; Aisyah dan Balqis cucu dari bandar.
     arah:
@@ -358,15 +358,15 @@ lapisan:
     arka: Perbezaan ini jadi latar kepada rasa "Nazri lain" dalam keluarga.
   - id: HUB-011
     nama: Nazri ↔ Faridah
-    pihak: [WATAK-001, WATAK-028]
+    pihak: [WATAK-001, WATAK-033]
     jenis: anak tiri–ibu tiri
     ikatan: Faridah ialah ibu tiri Nazri melalui perkahwinannya dengan Megat. Hubungan nipis tetapi ada.
     arah:
-      WATAK-001_ke_WATAK-028:
+      WATAK-001_ke_WATAK-033:
         rasa: Tidak pasti. Faridah muda, tidak seperti ibu; tidak seperti sesiapa dalam hidupnya.
         niat: Sopan; belum ada niat lain.
         tunjuk: Hormat, jarak.
-      WATAK-028_ke_WATAK-001:
+      WATAK-033_ke_WATAK-001:
         rasa: Rasa ingin tahu + sedikit kasih sayang yang tidak berbalas (anak lelaki suaminya).
         niat: Berbaik; mencari hubungan.
         tunjuk: Mesra berhati-hati.
@@ -382,15 +382,15 @@ lapisan:
     arka: Potensi laluan intim ibu tiri — tetapi dibendung oleh kebencian Halimah dan tabu keluarga.
   - id: HUB-012
     nama: Halimah ↔ Naimah
-    pihak: [WATAK-005, WATAK-006]
+    pihak: [WATAK-003, WATAK-006]
     jenis: ibu–anak sulung
     ikatan: Naimah sudah berkahwin dengan Salim (kaki judi). Dia tinggal berasingan tetapi dekat.
     arah:
-      WATAK-005_ke_WATAK-006:
+      WATAK-003_ke_WATAK-006:
         rasa: Kesian + risau + sedikit kecewa (anak sulung yang hidup susah).
         niat: Menolong tanpa mengganggu rumah tangga Naimah.
         tunjuk: Menyuruh bawa anak-anak balik; memberi lauk.
-      WATAK-006_ke_WATAK-005:
+      WATAK-006_ke_WATAK-003:
         rasa: Sayang + rasa bersalah (tidak mampu tolong ibu seperti yang sepatutnya).
         niat: Menolong ibu; menyembunyikan masalah rumah tangga sendiri.
         tunjuk: Ceria di depan; diam bila ditanya pasal Salim.
@@ -406,15 +406,15 @@ lapisan:
     arka: Naimah jadi cermin kepada Halimah — perempuan yang terperangkap dengan lelaki yang tidak layak.
   - id: HUB-013
     nama: Hashimah ↔ Aisyah & Balqis (dan Rashid)
-    pihak: [WATAK-031, WATAK-032, WATAK-033, WATAK-034]
+    pihak: [WATAK-023, WATAK-038, WATAK-040, WATAK-030]
     jenis: ibu–anak; suami–isteri
     ikatan: Hashimah mengurus rumah sendiri; Rashid jauh (pemandu lori jarak jauh ke Singapura); Aisyah sudah berkahwin dengan Zamri tetapi masih tinggal di rumah Hashimah (kerja kedai kain Alor Setar); Balqis pelajar diploma.
     arah:
-      WATAK-031_ke_anak:
+      WATAK-023_ke_anak:
         rasa: Bangga + tekanan. Anak-anak mesti jadi lebih baik daripada dia.
         niat: Memastikan anak-anak tidak jatuh seperti Halimah.
         tunjuk: Mengawal, menasihati, membandingkan.
-      anak_ke_WATAK-031:
+      anak_ke_WATAK-023:
         rasa: Sayang + sesak. Aisyah mahu bebas; Balqis mahu dilihat dewasa.
         niat: Aisyah mencari ruang sendiri; Balqis mencari pengiktirafan.
         tunjuk: Patuh di depan; jauh di belakang.
@@ -430,18 +430,18 @@ lapisan:
     arka: Anak-anak Hashimah jadi pembanding senyap kepada anak-anak Halimah.
   - id: HUB-014
     nama: Menantu (Salim, Wahida, Suraya, Zamri) ↔ keluarga
-    pihak: [WATAK-023, WATAK-008, WATAK-007, WATAK-039, WATAK-005, WATAK-002]
+    pihak: [WATAK-027, WATAK-007, WATAK-026, WATAK-039, WATAK-003, WATAK-002]
     jenis: menantu–ibu mertua
     ikatan: 'Salim suami Naimah (kaki judi); Wahida isteri Najmuddin — dikahwinkan untuk menutup malu
       selepas bapanya sendiri menangkap mereka berkhalwat, padahal tiada apa-apa berlaku, tiada cinta;
       Suraya bakal isteri Najmi (anggota tentera, kerap tiada); Zamri suami Aisyah (pegawai kerajaan di Sabah).'
     arah:
-      menantu_ke_WATAK-005:
+      menantu_ke_WATAK-003:
         rasa: Salim — tidak peduli. Wahida — hormat tanpa kasih; dia tidak pernah mahu perkahwinan ini.
           Suraya — hormat + tidak pasti.
         niat: Wahida mahu diterima sebagai isteri yang sah; Suraya mahu kepastian.
         tunjuk: Sopan.
-      WATAK-005_ke_menantu:
+      WATAK-003_ke_menantu:
         rasa: Salim — benci senyap. Wahida — kasihan + terima kasih. Suraya — simpati.
         niat: Melindungi anak-anaknya.
         tunjuk: Mesra dengan Wahida dan Suraya; dingin dengan Salim.
@@ -462,18 +462,18 @@ lapisan:
     nota_kerosakan: 'Lumpuh Najmuddin berlaku KEMUDIAN (ketika Nazri di London), bukan pada garis masa 1996.'
   - id: HUB-015
     nama: Nazri ↔ Aisyah & Balqis (sepupu bandar)
-    pihak: [WATAK-001, WATAK-032, WATAK-033]
+    pihak: [WATAK-001, WATAK-038, WATAK-040]
     jenis: sepupu; bandar lawan kampung
     ikatan: >-
       Mereka sepupu yang jarang bertemu. Nazri datang ke rumah Hashimah atas urusan kain
       atau menghantar barang dari kampung. Aisyah lima tahun lebih tua; Balqis setahun
       lebih tua. Kedua-duanya bandar, sekolah, tidak tahu apa yang Nazri tahu.
     arah:
-      WATAK-032_ke_WATAK-001:
+      WATAK-038_ke_WATAK-001:
         rasa: Tertarik dari awal; ingin tahu apa yang kampung bisik tentang dia.
         niat: Mendekati tanpa tahu kenapa.
         tunjuk: Lurus, terbuka, banyak bertanya — dia yang memulakan.
-      WATAK-033_ke_WATAK-001:
+      WATAK-040_ke_WATAK-001:
         rasa: Ingin tahu + cabar. Dia mahu tahu apa yang orang dewasa sembunyikan.
         niat: Membuktikan dia bukan budak.
         tunjuk: Pemalu di depan orang; berani bila berdua.
@@ -494,7 +494,7 @@ lapisan:
     arka: Dua sepupu bandar jadi jalan masuk kepada Bandar Jitra dan kepada risiko yang tidak ada di kampung.
   - id: HUB-016
     nama: Lelaki jauh ↔ perempuan yang menunggu (Rashid↔Hashimah, Zamri↔Aisyah)
-    pihak: [WATAK-034, WATAK-031, WATAK-039, WATAK-032]
+    pihak: [WATAK-030, WATAK-023, WATAK-039, WATAK-038]
     jenis: suami–isteri jarak jauh; pola keluarga
     ikatan: >-
       Dua lelaki dalam keluarga ini bekerja jauh dan pulang hanya bila keadaan benarkan —
@@ -551,13 +551,13 @@ bagaimana_masuk_novel:
     Jadual eskalasi ini cadangan; ia bergantung kepada arc Bab I yang akan diberikan pengarang.
 rujukan_silang:
   - 02_KANON/PANDUAN_WATAK.yaml
-  - 02_KANON/PANDUAN_WATAK/WATAK-005_HALIMAH.yaml
-  - 02_KANON/PANDUAN_WATAK/WATAK-031_HASHIMAH.yaml
-  - 02_KANON/PANDUAN_WATAK/WATAK-032_AISYAH.yaml
-  - 02_KANON/PANDUAN_WATAK/WATAK-033_BALQIS.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-023_HASHIMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-038_AISYAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-040_BALQIS.yaml
   - 02_KANON/PANDUAN_WATAK/WATAK-039_ZAMRI.yaml
-  - 02_KANON/PANDUAN_WATAK/WATAK-028_FARIDAH.yaml
-  - 02_KANON/PANDUAN_WATAK/WATAK-020_MEGAT.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml
   - 02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml
   - 02_KANON/PETA_KUASA_SOSIAL.yaml
   - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml

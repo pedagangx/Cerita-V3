@@ -1,0 +1,58 @@
+id_dokumen: WATAK-012
+id_watak: WATAK-012
+status: DILULUSKAN_DAN_DIKUNCI
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_WATAK.yaml
+watak:
+  nama_penuh: Normah
+  nama_panggilan: Mah
+  kelahiran_tarikh: '1980-09-25'
+  rekaan: true
+  jantina: perempuan
+  kata_ganti_nama:
+  - dia
+  peranan:
+  - anak Habibah
+  profil_dialek: peranakan-pulau-pinang
+  stabil_rupa:
+    bentuk_tubuh: remaja berisi → dewasa muda montok
+    dinamik_tubuh_per_fasa: umur 15→19
+  pakaian: 'bawa motor: seluar sukan panjang + t-shirt berwarna (KEPUTUSAN-054)'
+  panggilan:
+    naratif: Normah
+    umum: Mah
+    oleh_protagonis: Mah
+    kepada_protagonis: Abang Rie
+    intim: — (slot seks OFF sehingga 18)
+  psikologi_intim:
+    brek_asas: remaja pada mula cerita — adegan intim DILARANG sehingga 18+
+    tabu: —
+    peraturan_seks: SEKS DIBUKA 18+ SAHAJA — syarat sistem mengikat
+    keperluan_batin: —
+  perancangan_intim:
+    seks_dibuka: 18+
+    orientasi_seks: —
+    adegan_kunci_dirancang: hanya selepas umur 18
+    lokasi_seks: —
+    cara_pendekatan: —
+  suara_penanda:
+  - remaja
+  - Peranakan Penang
+  status_hubungan: Bujang (anak Habibah)
+  proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
+  peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  slot_seks: OFF sehingga 18 — tiada petak seks, tiada thrill tubuh, tiada "lihat" sebagai nafsu
+  peranan_cerita: anak perempuan Habibah; 15 tahun; tinggal di rumah Habibah (LOK-003) bersama ibu dan dua adik-beradik
+    lelaki; jiran belakang rumah Nek Odah
+  nota_pelabuhan_cerita: 'Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Hashimah.
+    Nama Hashimah kini dipakai oleh adik Halimah (WATAK-003). Watak ini kekal sebagai anak Habibah, 15 tahun, kelahiran
+    1980-09-25. Baris lama "adik perempuan Halimah" dalam WATAK_GABUNGAN.md ialah percanggahan yang kini selesai.'
+  wajah: 'cantik seperti bidadari (pandangan Nazri): hidung MANCUNG hasil kacukan anak mami Penang (peranakan Jawi/Mamak),
+    wajah bujur halus, tulang pipi tinggi halus, mata besar gelap, kulit cerah sedikit, manis dan ayu — KEPUTUSAN-057'
+  status_kanun: 'UMUR 15 (1996) — LARANGAN: tiada pemerian seksual/tindakan intim sehingga 18+; potensi arc SELEPAS
+    Nazri pulang London (F3+, ~2000, Normah 19+) — benih estetik sahaja dicatat dalam Bab 06'
+  fisiologi: 'gadis remaja meningkat dewasa (15): badan mula membentuk, tinggi meningkat — peringatan kanun: deskripsi
+    tubuh REMAJA dilarang seksual (gate 18+)'
+  keluarga:
+    ibu: Habibah (WATAK-005)
+nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'
