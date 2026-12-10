@@ -157,6 +157,8 @@ lokasi:
     jiran_di_seberang: R151 Wahida
     jarak_m: 30
     akses: laluan kaki melalui rambutan, perigi dan semak; tiada laluan kenderaan
+    sub_lot_kepada: LOK-006
+    nota: Halaman belakang rumah Halimah; lot R132 dikongsi kerana ia bahagian lot yang sama.
   garis_pandang:
     nampak:
     - halaman jiran dari pagar
@@ -187,4 +189,6 @@ lokasi:
   - 'Tali sidai: Saksi rutin — kain basah menggantung — penanda halaman, penanda kehadiran Halimah'
   - 'Bulan/bintang: Saksi langit — cahaya temaram — penanda waktu, penanda keterbukaan'
   - 'Terbuka: Tiada dinding, tiada bumbung — sesiapa boleh nampak dari jiran, dari lorong'
+  - Ini halaman belakang rumah Halimah (LOK-006), bukan rumah berasingan — lot R132 dikongsi
   lapuk: false
+  induk_lokasi: LOK-006

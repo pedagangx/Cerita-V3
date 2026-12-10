@@ -33,6 +33,13 @@ lokasi:
       - sofa
       - meja kayu
       - TV
+      - radio
+      - rak buku
+      - alas meja bersulam
+      - gambar keluarga di dinding
+      - kipas meja
+      - tikar
+      - langsir
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
@@ -40,7 +47,16 @@ lokasi:
       pintu: koridor
       perabot:
       - katil
-      - almari kayu
+      - almari pakaian
+      - meja solek
+      - cermin meja solek
+      - kerusi kayu
+      - rak
+      - tilam
+      - bantal
+      - selimut lipat
+      - cadar berlapis
+      - kipas siling
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
@@ -48,6 +64,10 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: B3
       fungsi: bilik
       kedudukan: kanan belakang
@@ -56,6 +76,10 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: B4
       fungsi: bilik
       kedudukan: kiri belakang
@@ -64,6 +88,10 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: B5
       fungsi: bilik
       kedudukan: belakang
@@ -72,14 +100,25 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: barat
       pintu: belakang
       perabot:
-      - dapur
-      - para periuk
+      - dapur memasak
+      - periuk dan para
+      - sinki
+      - meja makan
+      - kerusi makan
+      - almari kabinet
+      - para pinggan
+      - kuali
+      - cerek
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
@@ -88,6 +127,13 @@ lokasi:
       perabot:
       - pancuran
       - kolah
+      - tandas
+      - cermin dinding
+      - para sabun
+      - penyidai tuala
+      - tuala
+      - baldi
+      - gayung
   prop:
     ada:
     - nama: katil queen

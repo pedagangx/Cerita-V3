@@ -20,7 +20,7 @@ lokasi:
   - Langsir belakang memandang langit biru menjelang Subuh
   - Bilik air dengan kolah kecil dan pancuran, tiada cermin besar
   pelan_lantai:
-    jumlah_bilik: 3
+    jumlah_bilik: 2
     susun_atur:
     - id: RT
       fungsi: ruang tamu
@@ -31,6 +31,13 @@ lokasi:
       - sofa kulit keras
       - meja
       - TV
+      - sofa
+      - meja kayu
+      - radio
+      - rak buku
+      - alas meja bersulam
+      - gambar keluarga di dinding
+      - kipas meja
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
@@ -38,7 +45,16 @@ lokasi:
       pintu: koridor
       perabot:
       - katil kahwin
-      - almari
+      - almari pakaian
+      - katil
+      - meja solek
+      - cermin meja solek
+      - kerusi kayu
+      - tilam
+      - bantal
+      - selimut lipat
+      - cadar berlapis
+      - rak
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
@@ -47,6 +63,10 @@ lokasi:
       perabot:
       - katil
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: D1
       fungsi: dapur
       kedudukan: belakang
@@ -55,6 +75,15 @@ lokasi:
       perabot:
       - meja makan
       - peti ais
+      - sinki
+      - dapur memasak
+      - kerusi makan
+      - almari kabinet
+      - para pinggan
+      - periuk dan para
+      - kuali
+      - cerek
+      - tong beras
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
@@ -63,6 +92,13 @@ lokasi:
       perabot:
       - kolah
       - pancuran
+      - tandas
+      - cermin dinding
+      - para sabun
+      - penyidai tuala
+      - tuala
+      - baldi
+      - gayung
     had_akses: Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095
   prop:
     ada:

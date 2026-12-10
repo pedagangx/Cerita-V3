@@ -75,6 +75,7 @@ lokasi:
       perabot:
       - meja
       - kerusi
+    jumlah_bilik: 3
   prop:
     ada:
     - nama: langsir pemisah

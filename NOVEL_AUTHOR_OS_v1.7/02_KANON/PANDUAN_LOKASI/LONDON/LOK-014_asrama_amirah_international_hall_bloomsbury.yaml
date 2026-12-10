@@ -31,13 +31,16 @@ lokasi:
       perabot:
       - katil bujang
       - meja
-      - almari
+      - almari pakaian
     - id: BA1
       fungsi: bilik air kongsi
       kedudukan: koridor
       pintu: koridor
       perabot:
       - pancuran
+      - tandas
+      - cermin dinding
+      - para sabun
     - id: RT
       fungsi: ruang bersama
       kedudukan: bawah
@@ -46,13 +49,20 @@ lokasi:
       perabot:
       - sofa
       - meja
+      - TV
+      - rak buku
+      - kipas siling
     - id: DK
       fungsi: dapur kongsi
       kedudukan: bawah
       pintu: koridor
       perabot:
-      - dapur
+      - dapur memasak
       - meja
+      - sinki
+      - peti sejuk
+      - meja makan
+    jumlah_bilik: 1
   prop:
     ada:
     - nama: meja belajar

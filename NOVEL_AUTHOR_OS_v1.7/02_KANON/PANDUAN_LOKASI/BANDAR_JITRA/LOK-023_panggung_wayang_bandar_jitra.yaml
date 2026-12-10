@@ -48,6 +48,7 @@ lokasi:
       pintu: pintu belakang
       perabot:
       - sinki
+    jumlah_bilik: 1
   prop:
     ada:
     - nama: kerusi berlapik

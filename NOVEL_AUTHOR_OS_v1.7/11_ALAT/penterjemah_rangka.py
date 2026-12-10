@@ -45,7 +45,15 @@ KATA_UMUM = {'rumah', 'bilik', 'felda', 'jitra', 'london', 'jalan', 'kawasan', '
 
 
 def _token(teks: str) -> set[str]:
-    return {t for t in re.split(r"[^0-9a-z']+", str(teks).casefold()) if t}
+    # Apostrof dibuang supaya "#bilikclaris" dalam senarai YAML ('#bilikclaris')
+    # bertemu kueri bilikclaris. Ia bukan sebahagian nama.
+    bersih = str(teks).casefold().replace("'", '').replace('"', '')
+    token = {t for t in re.split(r'[^0-9a-z]+', bersih) if t}
+    # Varian tanpa pemisah: "rumah_aminah" dan "rumahaminah" ialah tag yang sama.
+    padat = re.sub(r'[^0-9a-z]+', '', bersih)
+    if padat:
+        token.add(padat)
+    return token
 
 
 def _padan(kueri: str, calon: list[tuple[str, str, Path]]) -> tuple[Path | None, list[str]]:
@@ -83,7 +91,8 @@ def indeks_lokasi() -> list[tuple[str, str, Path]]:
         d = baca_yaml(f)
         lok = d.get('lokasi') or {}
         nama = str(lok.get('nama_lokasi') or f.stem)
-        alias = ' '.join(str(lok.get(k) or '') for k in ('nama_lain', 'tajuk', 'zon'))
+        # pencetus ialah tag utama, jadi ia mesti boleh dicari juga.
+        alias = ' '.join(str(lok.get(k) or '') for k in ('pencetus', 'nama_lain', 'tajuk', 'zon'))
         senarai.append((nama, alias + ' ' + f.stem, f))
     return senarai
 

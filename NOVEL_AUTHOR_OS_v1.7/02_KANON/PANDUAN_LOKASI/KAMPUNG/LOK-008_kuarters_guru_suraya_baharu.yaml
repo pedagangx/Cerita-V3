@@ -21,7 +21,7 @@ lokasi:
   - '3 bilik**:'
   - 'Bilik tidur utama: Katil queen, almari, meja sisi, kipas siling, langsir tebal — bilik tidur Suraya, privasi'
   pelan_lantai:
-    jumlah_bilik: 2
+    jumlah_bilik: 1
     susun_atur:
     - id: RT
       fungsi: ruang tamu
@@ -31,21 +31,46 @@ lokasi:
       perabot:
       - sofa
       - meja
+      - meja kayu
+      - TV
+      - radio
+      - rak buku
+      - alas meja bersulam
+      - gambar keluarga di dinding
+      - kipas meja
+      - tikar
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: belakang
       pintu: belakang
       perabot:
-      - dapur
+      - dapur memasak
       - meja makan
+      - sinki
+      - kerusi makan
+      - almari kabinet
+      - para pinggan
+      - periuk dan para
+      - kuali
+      - cerek
+      - tong beras
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan
       pintu: koridor
       perabot:
       - katil single
-      - almari
+      - almari pakaian
+      - katil
+      - meja solek
+      - cermin meja solek
+      - kerusi kayu
+      - tilam
+      - bantal
+      - selimut lipat
+      - cadar berlapis
+      - rak
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
@@ -53,6 +78,13 @@ lokasi:
       perabot:
       - pancuran
       - kolah
+      - tandas
+      - cermin dinding
+      - para sabun
+      - penyidai tuala
+      - tuala
+      - baldi
+      - gayung
   prop:
     ada:
     - nama: cerek

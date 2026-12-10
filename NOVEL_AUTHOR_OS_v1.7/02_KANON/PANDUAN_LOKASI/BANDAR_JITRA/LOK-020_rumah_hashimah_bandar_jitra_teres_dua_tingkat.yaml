@@ -24,7 +24,7 @@ lokasi:
     baju'
   - Tingkat bawah, bilik air tetamu kecil di bawah tangga
   pelan_lantai:
-    jumlah_bilik: 3
+    jumlah_bilik: 2
     susun_atur:
     - id: JD
       fungsi: ruang jahitan
@@ -42,6 +42,14 @@ lokasi:
       perabot:
       - sofa tebal
       - TV
+      - sofa
+      - meja kayu
+      - radio
+      - rak buku
+      - alas meja bersulam
+      - gambar keluarga di dinding
+      - kipas meja
+      - tikar
     - id: B1
       fungsi: bilik utama
       kedudukan: atas
@@ -49,7 +57,16 @@ lokasi:
       pintu: koridor
       perabot:
       - katil queen
-      - almari
+      - almari pakaian
+      - katil
+      - meja solek
+      - cermin meja solek
+      - kerusi kayu
+      - tilam
+      - bantal
+      - selimut lipat
+      - cadar berlapis
+      - rak
     - id: B2
       fungsi: bilik
       kedudukan: atas
@@ -57,14 +74,27 @@ lokasi:
       pintu: koridor
       perabot:
       - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
+      - rak
+      - tilam
     - id: D1
       fungsi: dapur
       kedudukan: bawah belakang
       tingkap: belakang
       pintu: belakang
       perabot:
-      - dapur
+      - dapur memasak
       - meja bulat
+      - sinki
+      - meja makan
+      - kerusi makan
+      - almari kabinet
+      - para pinggan
+      - periuk dan para
+      - kuali
+      - cerek
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
@@ -72,6 +102,13 @@ lokasi:
       perabot:
       - pancuran
       - kolah
+      - tandas
+      - cermin dinding
+      - para sabun
+      - penyidai tuala
+      - tuala
+      - baldi
+      - gayung
   prop:
     ada:
     - nama: mesin jahit

@@ -156,6 +156,9 @@ lokasi:
     - bau ikan kuat
     - lorong sempit
     - subuh hingga tengah hari sahaja
+    sengaja: true
+    nota: Privasi 1 disengajakan. Objek intim di sini hanya untuk aksi cepat dan berdiri, bukan adegan panjang;
+      stor gerai dan lorong sisi terlalu sempit dan berbau.
   fungsi_naratif:
     per_watak:
       rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
@@ -171,6 +174,7 @@ lokasi:
   - 'Harga epok 1996: kembung RM2.50-4.00/kg, pari RM1.50-2.50/kg, sotong RM5-8/kg'
   - Tiada telefon bimbit; pembalut surat khabar dan guni, bukan beg plastik; timbangan mekanikal; ais blok
   - Gerai Lokman dan Rozita di hujung barisan ikan, dekat laluan masuk — orang mesti lalu depan
+  - Privasi 1 disengajakan — sesuai untuk aksi singkat, bukan adegan panjang
   lapuk: false
   era: '1996'
 nota_asal: Gabungan bekas LOK-004 dan bekas LOK-022 pada 10 Dis 2026. Fail kini satu; semua pencetus lama jadi nama_lain.

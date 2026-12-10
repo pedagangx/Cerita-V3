@@ -159,17 +159,27 @@ for p in fail:
         if r and r != 'LUAR' and r not in ids:
             laporan['M_PROP_RUANG_TIDAK_WUJUD'].append(f'{nf}: {o.get("nama")} di {r}')
 
-    # D
-    penghuni = []
+    # D: kapasiti tidur per bilik
     for b in lk.get('bilik_dan_penghuni') or []:
         isi = str(b.get('fasa_1_1996') or '')
-        if isi and 'kosong' not in isi.lower() and 'belum' not in isi.lower():
-            penghuni.extend(x for x in re.split(r'[,;]| dan ', isi) if x.strip())
-    katil = [o for o in (lk.get('prop') or {}).get('ada') or []
-             if re.search(r'katil|tilam', str(o.get('nama') or ''), re.I)]
-    if katil and len(penghuni) > len(katil):
-        laporan['D_PENGHUNI_MELEBIHI_KATIL'].append(
-            f'{nf}: {len(penghuni)} penghuni, {len(katil)} tempat tidur')
+        if not isi or 'kosong' in isi.lower() or 'belum' in isi.lower():
+            continue
+        bilik = b.get('ruang')
+        if bilik not in ids:
+            laporan['D_BILIK_PENGHUNI_TIDAK_WUJUD'].append(f'{nf}: {bilik}')
+            continue
+        orang = [x.strip() for x in re.split(r'[,;]| dan ', isi) if x.strip()]
+        perabot = [str(y).lower() for x in susun if x.get('id') == bilik
+                   for y in (x.get('perabot') or [])]
+        tempat = [f for f in perabot if 'katil' in f or 'tilam' in f]
+        utama = 'utama' in fungsi.get(bilik, '')
+        muat = 2 if utama else 1  # katil utama untuk pasangan
+        if orang and not tempat:
+            laporan['D_BILIK_TANPA_TEMPAT_TIDUR'].append(
+                f'{nf} {bilik}: {len(orang)} orang, tiada katil atau tilam')
+        elif len(orang) > len(tempat) * (2 if utama else 1):
+            laporan['D_BILIK_TERLALU_SESAK'].append(
+                f'{nf} {bilik}: {len(orang)} orang, {len(tempat)} tempat tidur')
 
     # E
     akses = lk.get('akses') or []
@@ -207,8 +217,9 @@ for p in fail:
             laporan['I_PROP_PENDUA'].append(f'{nf}: {x}')
 
     # J
+    ris = lk.get('risiko_intim') or {}
     if lk.get('privasi') is not None and int(lk['privasi']) <= 2 and \
-            (lk.get('objek_seks') or {}).get('sedia'):
+            (lk.get('objek_seks') or {}).get('sedia') and not ris.get('sengaja'):
         laporan['J_OBJEK_INTIM_PRIVASI_RENDAH'].append(f'{nf}: privasi {lk["privasi"]}')
 
     # N
@@ -228,8 +239,10 @@ for p in fail:
                 laporan['O_VARIAN_BERCANGGAH_PETA'].append(f'{nf}: fail {pl2["varian_rumah"]} vs peta {sahih["varian"]}')
             if pl.get('varian_rumah') and sahih['varian'] and pl['varian_rumah'] != sahih['varian']:
                 laporan['O_PELAN_BERCANGGAH_PETA'].append(f'{nf}: pelan {pl["varian_rumah"]} vs peta {sahih["varian"]}')
-            if sahih['lokasi'] and sahih['lokasi'] != lid:
-                laporan['O_LOT_MILIK_LOKASI_LAIN'].append(f'{nf}: lot {pl2["id_lot"]} untuk {sahih["lokasi"]}')
+            sub = pl2.get('sub_lot_kepada') or lk.get('induk_lokasi')
+            if sahih['lokasi'] and sahih['lokasi'] != lid and sub != sahih['lokasi']:
+                laporan['O_LOT_MILIK_LOKASI_LAIN'].append(
+                    f'{nf}: lot {pl2["id_lot"]} untuk {sahih["lokasi"]}')
 
     # P
     for ruj in set(re.findall(r'(LOK-\d{3})', teks)):

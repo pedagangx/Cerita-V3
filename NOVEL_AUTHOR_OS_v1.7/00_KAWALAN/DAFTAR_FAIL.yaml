@@ -4520,6 +4520,16 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
   - sistem_pengarang.py
+- id_dokumen: FAIL-11-ALAT-LENGKAP-PERABOT-PY
+  laluan_fail: 11_ALAT/lengkap_perabot.py
+  kelas_kandungan: ALAT
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/SKEMA_LOKASI_V2.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-11-ALATAN-LULUSKAN-ARTIFAK-PY
   laluan_fail: 11_ALAT/luluskan_artifak.py
   kelas_kandungan: ALAT

@@ -33,6 +33,10 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: B3
       fungsi: bilik
       kedudukan: kiri hadapan
@@ -41,13 +45,26 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
       pintu: koridor
       perabot:
       - katil
-      - almari kayu
+      - almari pakaian
+      - meja solek
+      - cermin meja solek
+      - kerusi kayu
+      - rak
+      - tilam
+      - bantal
+      - selimut lipat
+      - cadar berlapis
+      - kipas siling
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
@@ -55,6 +72,10 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: RT
       fungsi: ruang tamu
       kedudukan: hadapan
@@ -64,14 +85,28 @@ lokasi:
       - sofa
       - meja kayu
       - TV
+      - radio
+      - rak buku
+      - alas meja bersulam
+      - gambar keluarga di dinding
+      - kipas meja
+      - tikar
+      - langsir
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: barat
       pintu: belakang
       perabot:
-      - dapur
-      - para periuk
+      - dapur memasak
+      - periuk dan para
+      - sinki
+      - meja makan
+      - kerusi makan
+      - almari kabinet
+      - para pinggan
+      - kuali
+      - cerek
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
@@ -80,6 +115,13 @@ lokasi:
       perabot:
       - pancuran
       - kolah
+      - tandas
+      - cermin dinding
+      - para sabun
+      - penyidai tuala
+      - tuala
+      - baldi
+      - gayung
   prop:
     ada:
     - nama: katil queen
@@ -213,24 +255,25 @@ lokasi:
     sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   bilik_dan_penghuni:
   - ruang: B1
-    fasa_1_1996: Naimah + Salim
+    fasa_1_1996: Naimah dan Salim
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Naimah kakak Nazri
+    nota: Suami isteri; bilik utama
   - ruang: B2
     fasa_1_1996: Salina
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Anak tiri Naimah
+    nota: Anak tiri Salim
   - ruang: B3
-    fasa_1_1996: Tetamu / simpanan
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: Kosong
+    nota_kerja_selepas_london_bersyarat: Kosong
+    nota: Tiada penghuni tetap
   - ruang: B4
-    fasa_1_1996: BELUM_DIPUTUSKAN
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Varian 3 mempunyai empat bilik
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: Kosong
+    nota_kerja_selepas_london_bersyarat: Kosong
+    nota: Tiada penghuni tetap
   risiko_intim:
     tahap: SEDERHANA
     faktor:
@@ -250,6 +293,7 @@ lokasi:
   - 'Salina sedar: Anak tiri 14 — boleh dengar, boleh nampak'
   - 'Jiran rapat: Dinding nipis — bunyi tembus'
   - 'Halimah berdekatan: Ibu — mungkin datang, mungkin sedar'
+  - Rumah ada 4 bilik untuk 3 penghuni; B3 dan B4 kosong
   lapuk: false
   garis_pandang:
     nampak:

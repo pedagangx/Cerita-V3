@@ -7,9 +7,11 @@ lokasi:
   pencetus: '#flatroslina'
   nama_lain:
   - '#pangsapuri_roslina'
-  - '#gdsa'
   - '#doverstreet'
-  nama_lokasi: Great Dover Street Apartments (GDSA), 165 Great Dover Street, London SE1 4XA
+  - '#bilikroslina'
+  - GDSA bilik Roslina
+  - Bilik Roslina GDSA
+  nama_lokasi: Bilik Roslina, Great Dover Street Apartments (GDSA), 165 Great Dover Street, London SE1 4XA
   jenis: Asrama/pangsapuri pelajar (separa-privat)
   zon: london
   privasi: 4
@@ -21,7 +23,7 @@ lokasi:
   - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
   - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
   pelan_lantai:
-    jumlah_bilik: 2
+    jumlah_bilik: 1
     susun_atur:
     - id: RT
       fungsi: ruang bersama
@@ -31,6 +33,9 @@ lokasi:
       perabot:
       - sofa
       - meja
+      - TV
+      - rak buku
+      - kipas siling
     - id: B1
       fungsi: bilik
       kedudukan: unit
@@ -39,7 +44,9 @@ lokasi:
       perabot:
       - katil bujang 91x190
       - meja
-      - almari
+      - almari pakaian
+      - katil single
+      - meja belajar
     - id: BA1
       fungsi: bilik air ensuite
       kedudukan: unit
@@ -47,13 +54,18 @@ lokasi:
       perabot:
       - pancuran
       - cucibasin
+      - tandas
+      - cermin dinding
     - id: D1
       fungsi: dapur kongsi
       kedudukan: kongruen
       pintu: koridor
       perabot:
-      - dapur
+      - dapur memasak
       - meja
+      - sinki
+      - peti sejuk
+      - meja makan
   prop:
     ada:
     - nama: meja belajar
@@ -184,4 +196,6 @@ lokasi:
   - 'Spring katil: Bunyi bila bergerak - penanda aktiviti, penanda risiko (pangsapuri-kawan dengar)'
   - 'Telefon: Suami di sebelah lain dunia - alat saksi, alat keghairahan terlarang, alat risiko'
   - 'Dinding nipis: Bunyi tembus - pangsapuri-kawan boleh dengar'
+  - GDSA ada 769 bilik; ini bilik Roslina. Bilik Claris ialah LOK-015 di tingkat lain — jangan campur adegan antara
+    dua bilik.
   lapuk: false

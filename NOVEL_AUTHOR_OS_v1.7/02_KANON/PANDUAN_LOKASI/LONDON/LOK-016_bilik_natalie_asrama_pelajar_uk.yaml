@@ -21,7 +21,7 @@ lokasi:
   - Poster di dinding — julat, gambar kawan, gambar bandar
   - Lampu malam — lampu meja kecil, cahaya kuning lembut
   pelan_lantai:
-    jumlah_bilik: 2
+    jumlah_bilik: 1
     susun_atur:
     - id: B1
       fungsi: bilik
@@ -32,12 +32,18 @@ lokasi:
       - katil bujang
       - meja belajar
       - rak buku
+      - katil single
+      - almari pakaian
+      - kerusi kayu
     - id: BA1
       fungsi: bilik air kongsi
       kedudukan: luar
       pintu: koridor
       perabot:
       - pancuran
+      - tandas
+      - cermin dinding
+      - para sabun
   prop:
     ada:
     - nama: komputer riba

@@ -25,7 +25,7 @@ lokasi:
   - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan
     oren, neon kedai, orang lalu lalang'
   pelan_lantai:
-    jumlah_bilik: 2
+    jumlah_bilik: 1
     susun_atur:
     - id: B1
       fungsi: bilik hotel
@@ -43,6 +43,13 @@ lokasi:
       perabot:
       - pancuran
       - mangkuk tandas
+      - kolah
+      - tandas
+      - cermin dinding
+      - para sabun
+      - penyidai tuala
+      - tuala
+      - baldi
   prop:
     ada:
     - nama: TV

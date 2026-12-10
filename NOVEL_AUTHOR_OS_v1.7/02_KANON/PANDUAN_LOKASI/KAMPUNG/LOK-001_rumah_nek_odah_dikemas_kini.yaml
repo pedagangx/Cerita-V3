@@ -31,6 +31,10 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: RT
       fungsi: ruang tamu
       kedudukan: hadapan
@@ -40,20 +44,39 @@ lokasi:
       - sofa
       - meja kayu
       - TV
+      - radio
+      - rak buku
+      - alas meja bersulam
+      - gambar keluarga di dinding
+      - kipas meja
+      - tikar
+      - langsir
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
       pintu: koridor
       perabot:
       - katil
-      - almari kayu
+      - almari pakaian
+      - meja solek
+      - cermin meja solek
+      - kerusi kayu
+      - rak
+      - tilam
+      - bantal
+      - selimut lipat
+      - cadar berlapis
+      - kipas siling
     - id: B3
-      fungsi: bilik
+      fungsi: bilik tetamu
       kedudukan: kiri tengah
       pintu: koridor
       perabot:
       - tilam
       - rak
+      - bantal
+      - selimut lipat
+      - kerusi lipat
     - id: B2
       fungsi: bilik
       kedudukan: kiri belakang
@@ -62,14 +85,25 @@ lokasi:
       perabot:
       - tilam
       - rak
+      - katil single
+      - almari pakaian
+      - meja belajar
+      - kerusi kayu
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: barat
       pintu: belakang
       perabot:
-      - dapur
-      - para periuk
+      - dapur memasak
+      - periuk dan para
+      - sinki
+      - meja makan
+      - kerusi makan
+      - almari kabinet
+      - para pinggan
+      - kuali
+      - cerek
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
@@ -78,6 +112,13 @@ lokasi:
       perabot:
       - pancuran
       - kolah
+      - tandas
+      - cermin dinding
+      - para sabun
+      - penyidai tuala
+      - tuala
+      - baldi
+      - gayung
     - id: AN
       fungsi: anjung
       kedudukan: kiri hadapan
@@ -86,13 +127,14 @@ lokasi:
       perabot:
       - kerusi rotan
       - buaian
+      - tikar
     had_akses: Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003
   prop:
     ada:
     - nama: botol minyak urut
-      simpan: rak dapur
-      guna: ilmu dan permulaan rawatan
-      ruang: D1
+      simpan: meja ruang tamu
+      guna: urut di ruang tamu
+      ruang: RT
     - nama: kerusi rotan
       simpan: anjung
       guna: Nek Odah mengawasi dan memberi ruang
@@ -131,10 +173,10 @@ lokasi:
       had: pendek, mudah terheret
       ruang: B1
     - nama: minyak urut
-      simpan: rak dapur
+      simpan: meja ruang tamu
       fungsi: pelincir dan wangian
       had: melekit, perlu dilap
-      ruang: D1
+      ruang: RT
     cadangan:
     - bantal tambahan
     - selimut
@@ -203,8 +245,9 @@ lokasi:
     selepas_london: BELUM_DIPUTUSKAN
     nota: Tingkap barat, tidak kelihatan dari R003
   - ruang: B3
-    fasa_1_1996: Tetamu dan urut
-    selepas_london: BELUM_DIPUTUSKAN
+    fasa_1_1996: Tetamu bermalam
+    selepas_london: Tetamu bermalam
+    nota: Bilik tetamu tidur; urut dibuat di ruang tamu, bukan di sini
   - ruang: B4
     fasa_1_1996: Kosong
     selepas_london: BELUM_DIPUTUSKAN
@@ -227,3 +270,5 @@ lokasi:
         rozita: Tempat hidup semula, bukan rumah suami
         habibah: Tempat bayar dengan tubuh, bukan rumah warak
   lapuk: false
+  nota_penulisan:
+  - Urut dibuat di ruang tamu atas tikar; B3 hanya untuk tetamu bermalam

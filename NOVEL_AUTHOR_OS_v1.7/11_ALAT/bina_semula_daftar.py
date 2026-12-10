@@ -62,6 +62,7 @@ LALAI_METADATA = {
     '11_ALAT/jana_gasting_alias.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),
     '11_ALAT/bina_pakej_kanon.py': ('ALAT', 'SISTEM', ['00_KAWALAN/PAKEJ_KANON_ADEGAN.yaml', 'sistem_pengarang.py']),
     '11_ALAT/audit_lokasi.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),
+    '11_ALAT/lengkap_perabot.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),
     '02_KANON/_ARKIB/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml']),
     '02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/LOK-022_pasar_pagi_felda_jitra.yaml': ('ARKIB', 'KANON', ['02_KANON/_ARKIB/BACA_DAHULU.md']),
     '02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/SEBAB.md': ('ARKIB', 'KANON', ['02_KANON/_ARKIB/BACA_DAHULU.md']),
