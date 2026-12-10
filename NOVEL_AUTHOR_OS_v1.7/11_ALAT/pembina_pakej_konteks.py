@@ -27,6 +27,9 @@ from asas_pelaksanaan import (
     waktu_utc_semasa,
 )
 
+# Tujuan dibawa penuh ke arahan; siling ini menghalang bajet meletup.
+HAD_TUJUAN_AKSARA = 1500
+
 
 def pengelasan(laluan_fail: str, required: bool) -> tuple[str, str]:
     if laluan_fail.endswith('PANDUAN_INDUK_SISTEM_PENGARANG.md') or laluan_fail.startswith('00_KAWALAN/'):
@@ -184,6 +187,11 @@ def _bina(permintaan_laluan_fail, id_profil):
     from kontrak_v16 import teks
     teks(task.get('id_tugas'),'tugas.id_tugas')
     teks(task.get('tujuan') or task.get('arahan_kerja'),'tugas.tujuan / arahan_kerja')
+    # Tujuan dibawa penuh ke arahan, jadi ia mesti ada siling. Tanpanya, adegan
+    # besar menyekat bajet walaupun tiada lagi sumber P2/P3 boleh digugurkan.
+    _tujuan = task.get('tujuan') or ''
+    wajib(len(_tujuan) <= HAD_TUJUAN_AKSARA,'TUGAS_TUJUAN_TERLALU_PANJANG',
+          f'{len(_tujuan)} aksara, had {HAD_TUJUAN_AKSARA}. Pecahkan kepada beberapa tugas.')
     if jenis=='SEGMEN_PROSA':
         segment=permintaan.get('segmen')
         wajib(type(segment) is dict and set(segment)=={'indeks','senarai_id_detik','segmen_terakhir'},'SEGMEN_SKEMA_TIDAK_SAH',segment)
@@ -480,7 +488,14 @@ def _bina(permintaan_laluan_fail, id_profil):
         if is_entity:
             entity=baca_yaml(sasaran)
             root='watak' if 'watak' in entity else 'lokasi'
-            minimal=['nama_penuh','kelahiran_tarikh','nama_panggilan','peranan','suara_penanda','profil_dialek'] if root=='watak' else ['nama_lokasi','penerangan_fizikal','akses','pintu_keluar']
+            # Medan minimum: identiti dan suara. Bagi watak, medan intim dan
+            # penampilan ditambah kerana ia dipakai semasa menulis adegan.
+            if root=='watak':
+                minimal=['nama_penuh','kelahiran_tarikh','nama_panggilan','peranan',
+                         'suara_penanda','profil_dialek','panggilan','status_hubungan',
+                         'stabil_rupa','pakaian','psikologi_intim','fizikal_intim','batas']
+            else:
+                minimal=['nama_lokasi','penerangan_fizikal','akses','pintu_keluar']
             paths=[root+'.'+name for name in minimal if name in entity.get(root,{})]
             paths+=['id_watak'] if 'id_watak' in entity else ['id_lokasi'] if 'id_lokasi' in entity else []
             paths+=list((pemilih_fail or {}).get('yaml_laluan',[]))

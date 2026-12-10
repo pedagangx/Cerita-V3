@@ -54,7 +54,7 @@ profil:
         tajuk_markdown:
         - Bentuk giliran
         - Anti-mekanikal
-    had_arahan_aksara: 60000
+    had_arahan_aksara: 96000
     simpanan_respons_aksara: 6400
   LALUAN-PLOT-RINGKAS:
     jenis_artifak: PLOT_RINGKAS
@@ -110,7 +110,7 @@ profil:
         tajuk_markdown:
         - Bentuk giliran
         - Anti-mekanikal
-    had_arahan_aksara: 60000
+    had_arahan_aksara: 96000
     simpanan_respons_aksara: 6400
   LALUAN-PLOT-TERPERINCI:
     jenis_artifak: PLOT_TERPERINCI
@@ -166,7 +166,7 @@ profil:
         tajuk_markdown:
         - Bentuk giliran
         - Anti-mekanikal
-    had_arahan_aksara: 60000
+    had_arahan_aksara: 96000
     simpanan_respons_aksara: 6400
   LALUAN-ADEGAN-RANCANGAN:
     jenis_artifak: KONTRAK_ADEGAN
@@ -220,7 +220,7 @@ profil:
         tajuk_markdown:
         - Bentuk giliran
         - Anti-mekanikal
-    had_arahan_aksara: 60000
+    had_arahan_aksara: 96000
     simpanan_respons_aksara: 6400
   LALUAN-ADEGAN-PROSA:
     jenis_artifak: SEGMEN_PROSA
@@ -277,7 +277,7 @@ profil:
         tajuk_markdown:
         - Bentuk giliran
         - Anti-mekanikal
-    had_arahan_aksara: 60000
+    had_arahan_aksara: 96000
     simpanan_respons_aksara: 6400
   LALUAN-RINTIS-PERCUBAAN:
     jenis_artifak: SEGMEN_PROSA
@@ -327,7 +327,7 @@ profil:
         tajuk_markdown:
         - Bentuk giliran
         - Anti-mekanikal
-    had_arahan_aksara: 60000
+    had_arahan_aksara: 96000
     simpanan_respons_aksara: 6400
   LALUAN-KEINTIMAN-ADEGAN:
     jenis_artifak: RANCANGAN_ADEGAN_INTIM
@@ -378,5 +378,5 @@ profil:
         tajuk_markdown:
         - Bentuk giliran
         - Anti-mekanikal
-    had_arahan_aksara: 60000
+    had_arahan_aksara: 96000
     simpanan_respons_aksara: 6400

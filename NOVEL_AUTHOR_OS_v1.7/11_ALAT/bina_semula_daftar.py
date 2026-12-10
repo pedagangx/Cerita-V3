@@ -42,6 +42,7 @@ LALAI_METADATA = {
     '09_REKOD/RANGKA/u03-perm.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '09_REKOD/RANGKA/u03.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '09_REKOD/RANGKA/u04-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
+    '09_REKOD/RANGKA/u04-perm-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '09_REKOD/RANGKA/u04-perm.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '09_REKOD/RANGKA/u05-pakej.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
     '09_REKOD/RANGKA/u06-pakej-kanon.yaml': ('REKOD', 'PROJEK', ['11_ALAT/bina_pakej_kanon.py']),
