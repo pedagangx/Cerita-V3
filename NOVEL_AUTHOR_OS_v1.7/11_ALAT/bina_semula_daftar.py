@@ -92,6 +92,8 @@ LALAI_METADATA = {
     '09_REKOD/SEJARAH/': ('REKOD', 'PROJEK', ['11_ALAT/kitar_hayat_artifak.py']),
     '09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml': ('REKOD', 'PROJEK', ['10_UJIAN/rintis_neutral_wp10.py']),
     '09_REKOD/AUDIT-SILANG-2026-12-12.yaml': ('REKOD', 'SISTEM', ['08_PENGESAH/sahkan_sistem.py']),
+    '10_UJIAN/uji_aritmetik_tarikh.py': ('UJIAN', 'SISTEM', ['10_UJIAN/uji_invarian.py']),
+    '09_REKOD/A6-EKONOMI-2026-12-12.yaml': ('REKOD', 'PROJEK', ['02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml']),
     '10_UJIAN/uji_invarian.py': ('UJIAN', 'SISTEM', ['00_KAWALAN/DAFTAR_FAIL.yaml']),
     '00_KAWALAN/SKEMA_MANIFEST_SHA256.yaml': ('KAWALAN', 'SISTEM', ['10_UJIAN/uji_invarian.py']),
     '09_REKOD/WP0_SEMAKAN_TANDA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/audit_lokasi.py']),

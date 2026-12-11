@@ -1,0 +1,46 @@
+id_laporan: A6-EKONOMI-2026-12-12
+masa: '2026-12-12T04:40+08:00'
+kuasa: DISEMBER-PENUNGGU-005 A6 — lapor sahaja, tiada suntingan
+status: LAPOR
+skala_rujukan: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml (status kanun)
+
+nota_kepala: >-
+  Skala epok SUDAH wujud dan lengkap. Perbandingan di bawah dibuat terhadapnya.
+  Tiada angka diubah.
+
+angka_kanun:
+  - {nilai: 3000, mata: RM, konteks: 'Saodah + Halimah kenduri (WATAK-002:90)', rujuk_skala: 'RM3,000 = 5-10 bulan gaji pekerja ladang', nisbah: 'TINGGI'}
+  - {nilai: 2000, mata: RM, konteks: 'bekal Rozita (WATAK-004:77)', rujuk_skala: 'RM2,000 = 3-8 bulan gaji ladang; 2 bulan gaji guru', nisbah: 'SEDERHANA-TINGGI'}
+  - {nilai: 5000, mata: RM, konteks: 'bekal Habibah (WATAK-005:79)', rujuk_skala: 'RM5,000 = 8-20 bulan gaji ladang; 3.5-5.5 bulan gaji guru', nisbah: 'TINGGI'}
+  - {nilai: 3000, mata: RM, konteks: 'bekal London Rohani (WATAK-008:108)', rujuk_skala: 'RM3,000 untuk London 1996 — GBP ~RM4; sewa bilik London ~GBP200/bulan', nisbah: 'RENDAH-SEDERHANA'}
+  - {nilai: 1000, mata: RM, konteks: 'bekal Aminah (WATAK-009:96)', rujuk_skala: 'RM1,000 = 1-4 bulan gaji ladang', nisbah: 'SEDERHANA'}
+  - {nilai: 100, mata: RM, konteks: 'bayaran Nazri kepada Habibah (WATAK-005:68)', rujuk_skala: 'RM100 = 8-12 hari gaji ladang', nisbah: 'TINGGI untuk sekali'}
+  - {nilai: 200, mata: RM, konteks: 'bayaran Nek Odah (WATAK-005:68)', rujuk_skala: 'RM200 = upah bidan satu kes', nisbah: 'WAJAR'}
+  - {nilai: 50, mata: RM, konteks: 'kasut Power hadiah Farah (KEADAAN_WATAK:27,132)', rujuk_skala: '—', nisbah: 'WAJAR untuk hadiah'}
+
+percanggahan_ditemui:
+  - id: E1
+    tajuk: Tiket wayang dua harga
+    bukti: 'LOK-023:19,95 = RM2.50; PANDUAN_EKONOMI:40 = RM6.00-7.00'
+    kesan: Adegan wayang boleh menyebut harga yang salah
+    cadangan: 'Pilih satu; RM2.50 lebih munafik untuk panggung kampung 1996'
+
+  - id: E2
+    tajuk: Bayaran Habibah RM100 terlalu tinggi berbanding upah bidan RM200
+    bukti: 'WATAK-005:68 — Nazri RM100 + Nek Odah RM200'
+    kesan: Jika RM100 ialah bayaran sekali, ia hampir separuh upah bidan sepenuh kes
+    cadangan: 'Semak sama ada RM100 itu sekali atau untuk beberapa sesi'
+
+  - id: E3
+    tajuk: Bekal London RM3,000 tanpa tempoh
+    bukti: WATAK-008:108
+    kesan: 1996 GBP~RM4.2; RM3,000 = ~GBP714 — cukup 3-4 bulan sewa bilik sahaja
+    cadangan: 'Tetapkan tempoh liputan atau nyatakan ada biasiswa/penaja'
+
+  - id: E4
+    tajuk: Kenduri RM4,000 tanpa senarai perbelanjaan
+    bukti: WATAK-002:90
+    kesan: Jumlah besar tanpa pecahan tidak boleh disemak
+    cadangan: 'Pecahkan: khemah, katering, hantaran, sumbangan'
+
+tiada_perubahan: true
