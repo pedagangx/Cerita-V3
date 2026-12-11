@@ -1,191 +1,191 @@
 id_laporan: AUDIT-SILANG-2026-12-12
-masa: '2026-12-12T03:45+08:00'
+masa: 2026-12-12T03:45+08:00
 kuasa: pengarang N N — minta audit menyeluruh, bukan tertakluk kepada senarai
-skop: >-
-  Seluruh repo enjin v1.7: keadaan, skema, manifest, rujukan, ujian, integrasi alat.
-  Bukan hanya fail yang disentuh 003.
+skop: 'Seluruh repo enjin v1.7: keadaan, skema, manifest, rujukan, ujian, integrasi alat. Bukan hanya fail yang
+  disentuh 003.'
 status: TERBUKA
-ringkasan: >-
-  Dua puluh satu penemuan. Empat daripadanya menghalang: asas keadaan tidak boleh
-  ditandatangan dalam keadaan sekarang, skema keadaan tiada, format manifest pecah, dan
-  empat belas rujukan aktif menunjuk ke zon yang sudah diarkib. Tujuh lagi percanggahan
-  kanun, termasuk jadual Megat yang C7 sudah putuskan tetapi masih bertanda belum diputuskan
-  di tiga tempat.
-
+ringkasan: 'Dua puluh satu penemuan. Empat daripadanya menghalang: asas keadaan tidak boleh ditandatangan dalam
+  keadaan sekarang, skema keadaan tiada, format manifest pecah, dan empat belas rujukan aktif menunjuk ke zon yang
+  sudah diarkib. Tujuh lagi percanggahan kanun, termasuk jadual Megat yang C7 sudah putuskan tetapi masih bertanda
+  belum diputuskan di tiga tempat.'
 penemuan:
-  - tahap: P0
-    id: A01
-    tajuk: Asas keadaan tidak boleh ditandatangan
-    bukti: >-
-      ASAS_KEADAAN.yaml berstatus SEBELUM_PROSES. keadaan_asas.py:13 mensyaratkan
-      status == BELUM_DISAHKAN untuk membenarkan tandatangan; memori_naratif.py:82
-      mensyaratkan status == DILULUSKAN untuk membenarkan janaan. Tiga nilai berbeza,
-      tiada skema yang menyatukan.
-    kesan: Tandatangan gagal dengan mesej salah (ASAS_TELAH_DISAHKAN). Janaan sentiasa gagal.
-    cadangan: Tetapkan enum (BELUM_DISAHKAN, DILULUSKAN), tukar fail kepada BELUM_DISAHKAN.
-
-  - tahap: P0
-    id: A02
-    tajuk: SKEMA_KEADAAN.yaml tiada
-    bukti: >-
-      Lapan fail keadaan merujuknya; failnya tidak wujud dan tidak didaftar. Dua rujukan
-      sahaja (DAFTAR_FAIL, bina_semula_daftar). bina_pakej_kanon.py:52 mengelak dengan
-      if mk.exists(), jadi kegagalan senyap.
-    kesan: Matriks pengetahuan tidak pernah disahkan bentuknya.
-    cadangan: Bina skema sebenar, atau buang rujukan dan sahkan terus dalam pengesah.
-
-  - tahap: P0
-    id: A03
-    tajuk: Format MANIFEST_SHA256.json pecah
-    bukti: >-
-      Format asal: kunci `fail` (senarai laluan/bait/sha256) + `label`. Format
-      V3 saya: kunci `sha256` (peta) tanpa `label`. Tiada pengguna dalam repo, tetapi
-      wp2_manifest.py — penjana yang direkod dalam skrip bantuan — kini tidak sepadan.
-    kesan: Manifest tidak boleh dijana semula dengan alat asal; label AKTIF-1.7 hilang.
-    cadangan: Pulang kepada format asal, kekalkan medan lejar tambahan.
-
-  - tahap: P0
-    id: A04
-    tajuk: Empat belas rujukan aktif ke zon yang diarkib
-    bukti: >-
-      07_ARTIFAK/00_DRAF, 10_DALAM_SEMAKAN dan 20_DILULUSKAN kini hanya mengandungi
-      BACA_DAHULU.md. Rujukan rosak termasuk PLOT_RINGKAS.yaml (KEADAAN_PROJEK,
-      uji_regresi_v16 F07), PLOT-RINGKAS-SEGITIGA-LARANGAN-001__v00{1} dan
-      KONTRAK-BAB09 v001/v002 (LEJAR_KELULUSAN_DIGUNAKAN), UT.yaml, tiada.yaml.
-    kesan: Ujian lulus tetapi artifak tidak ditemui; Laluan 07_ARTIFAK 20_… kosong.
-    cadangan: Kemas kini setiap rujukan ke laluan arkib, atau pulangkan artifak terkunci.
-
-  - tahap: P1
-    id: A05
-    tajuk: Jadual Megat bercanggah dengan C7
-    bukti: >-
-      PETA_PENEMPATAN_FELDA.jadual_bermalam_megat menetapkan Selasa/Khamis tetap.
-      Tetapi WATAK-003 baris 61-62, WATAK-032 dan KEADAAN_HUBUNGAN masih menulis
-      "hari BELUM_DIPUTUSKAN".
-    kesan: Dua jawapan untuk soalan yang sama; prosa boleh memilih yang salah.
-    cadangan: Ganti di tiga tempat itu; rujuk keputusan DISEMBER-PETA-FELDA-108.
-
-  - tahap: P1
-    id: A06
-    tajuk: Matriks pengetahuan hampir kosong untuk rahsia teras
-    bukti: >-
-      Tujuh fakta sahaja, semuanya peristiwa Mac–Mei 1996. Tiada satu pun menyebut
-      Faridah, Megat, Normah, ilmu Nazri atau Halimah.
-    kesan: Enjin tidak boleh menghalang kebocoran rahsia yang menjadi teras novel.
-    cadangan: Tambah fakta rahsia ikut fasa; kekalkan knowers berperingkat.
-
-  - tahap: P1
-    id: A07
-    tajuk: Skema matriks tidak sepadan dengan datanya
-    bukti: >-
-      skema_entri menyenaraikan `keyakinan` dan `sumber_rujukan_saluran`; data sebenar
-      memakai `kepercayaan` dan `saluran`. Juga `salah_percaya` tiada dalam data.
-    kesan: Pengesah masa depan akan menolak matriks yang sah, atau menerima yang salah.
-    cadangan: Selaraskan nama medan.
-
-  - tahap: P1
-    id: A08
-    tajuk: semak_klimaks.py tidak bersepadu
-    bukti: >-
-      Alat wujud dan diuji, tetapi tiada panggilan daripada sistem_pengarang.py.
-      Hanya didaftar dalam bina_semula_daftar.py.
-    kesan: Formula SEKS-041v2 boleh dilanggar tanpa penolakan automatik.
-    cadangan: Panggil dalam laluan janaan adegan intim atau penyemak syarat.
-
-  - tahap: P1
-    id: A09
-    tajuk: Ujian menyembunyikan artifak hilang
-    bukti: >-
-      test_F07_artifact_direct_path menggunakan self.blocked(), iaitu menguji penolakan.
-      Ia lulus sama ada PLOT_RINGKAS wujud atau tidak.
-    kesan: Kerosakan C3 tidak dikesan suite.
-    cadangan: Tambah ujian kewujudan positif berasingan.
-
-  - tahap: P1
-    id: A10
-    tajuk: Versi 1.6.0 dikod keras dalam lima alat
-    bukti: >-
-      katalog_rujukan.py:?, keadaan_asas.py, penghurai_dan_pembaik_respons.py,
-      penyusun_segmen.py, transaksi_v16.py. VERSI ialah 1.7.0.
-    kesan: Artifak baharu dicap versi skema lama.
-    cadangan: Baca VERSI, jangan kod keras.
-
-  - tahap: P1
-    id: A11
-    tajuk: KEADAAN_PROJEK menunjuk artifak yang sudah diarkib
-    bukti: artifak_terakhir_yang_diluluskan = 07_ARTIFAK/20_…/PLOT_RINGKAS.yaml; fail tiada.
-    kesan: Rujukan kelulusan terakhir menunjuk ruang kosong.
-    cadangan: Kemas kini ke laluan arkib dengan nota.
-
-  - tahap: P2
-    id: A12
-    tajuk: Empat pemblokir WAJIB_BELUM_DIPUTUSKAN masih terbuka
-    bukti: >-
-      KEADAAN_AKUSTIK_DAN_SUARA (selesa_padang_julat), KEADAAN_CUACA_DAN_PERSEKITARAN
-      (jenis_sumber_rujukan), KEADAAN_PENGOLAHAN_ADEGAN (kandungan_had_maksimum),
-      WATAK-033 (tabu/brek_asas).
-    kesan: Audit mutu akan menolak bila laluan berkaitan diaktifkan.
-    cadangan: Senaraikan untuk keputusan pengarang; jangan teka.
-
-  - tahap: P2
-    id: A13
-    tajuk: Dua dosier merujuk lokasi yang tidak wujud
-    bukti: Baris 22-24 laporan audit awal; rujukan LOK-0xx dalam teks kanun.
-    kesan: Kosmetik, tetapi menyukarkan rujukan silang.
-    cadangan: Betulkan semasa kemas kanun seterusnya.
-
-  - tahap: P2
-    id: A14
-    tajuk: Selari 89 rujukan WATAK dalam indeks berbanding 41 dosier
-    bukti: Indeks menyebut setiap WATAK beberapa kali; satu rujukan WATAK-000 hantu.
-    kesan: Tiada dosier hilang, tetapi WATAK-000 tiada entiti.
-    cadangan: Buang atau jelaskan WATAK-000.
-
-  - tahap: P2
-    id: A15
-    tajuk: PROSA_PENJANAAN dan fasa bercanggah dengan realiti
-    bukti: 'KEADAAN_PROJEK: fasa PENGHASILAN, benarkan_penjanaan_prosa true; asas belum ditandatangan.'
-    kesan: Pembaca status menyangka janaan sudah boleh.
-    cadangan: Turunkan sehingga asas ditandatangan.
-
-  - tahap: P2
-    id: A16
-    tajuk: Tiada ujian regresi untuk format manifest
-    bukti: Tiada sebarang ujian membaca MANIFEST_SHA256.json.
-    kesan: Perubahan format senyap seperti A03.
-    cadangan: Tambah ujian bentuk manifest.
-
-  - tahap: P2
-    id: A17
-    tajuk: ARKIB_CERITA_LAMA dan ARKIB_* lain bercampur dalam 30_DIGANTI
-    bukti: Lima folder ARKIB_* berada terus di bawah 30_DIGANTI, bukan di dalam ORFANI.
-    kesan: Struktur arkib tidak seragam; sukar dibezakan mengikut tarikh.
-    cadangan: Pindahkan ke ORFANI atau beri BACA_DAHULU setiap satu.
-
-  - tahap: P2
-    id: A18
-    tajuk: BACA_DAHULU setiap zon arkib tiada isi selepas pembersihan
-    bukti: Bab 00_DRAF, 10_DALAM_SEMAKAN, 20_… tinggal satu fail BACA_DAHULU.
-    kesan: Pembaca tidak tahu ke mana kandungan pergi.
-    cadangan: Tulis penunjuk ke 30_DIGANTI/ORFANI_2026-12-11.
-
-  - tahap: P3
-    id: A19
-    tajuk: FAIL lapuk dalam skrip bantuan luar repo
-    bukti: wp1.ps1 hingga msg_*.txt mencampur laluan lama dan baharu.
-    kesan: Skrip boleh salah pada laluan selepas C3.
-    cadangan: Kemas kini atau tandakan lapuk.
-
-  - tahap: P3
-    id: A20
-    tajuk: Ujian penamaan tidak menguji penolakan sebenar
-    bukti: Beberapa ujian negatif hanya memeriksa kod keluar.
-    kesan: Penolakan boleh berlaku atas sebab salah dan tetap lulus.
-    cadangan: Tegaskan mesej sebab, bukan hanya kod.
-
-  - tahap: P3
-    id: A21
-    tajuk: Tiada semakan silang audit untuk rujukan fail
-    bukti: sahkan_sistem.py menyemak 49 perkara, tiada satu pun tentang kewujudan laluan.
-    kesan: A04 dan A11 tidak akan pernah dikesan automatik.
-    cadangan: Tambah semakan rujukan fail sebagai kelas semakan baharu.
+- tahap: P0
+  id: A01
+  tajuk: Asas keadaan tidak boleh ditandatangan
+  bukti: ASAS_KEADAAN.yaml berstatus SEBELUM_PROSES. keadaan_asas.py:13 mensyaratkan status == BELUM_DISAHKAN untuk
+    membenarkan tandatangan; memori_naratif.py:82 mensyaratkan status == DILULUSKAN untuk membenarkan janaan. Tiga
+    nilai berbeza, tiada skema yang menyatukan.
+  kesan: Tandatangan gagal dengan mesej salah (ASAS_TELAH_DISAHKAN). Janaan sentiasa gagal.
+  cadangan: Tetapkan enum (BELUM_DISAHKAN, DILULUSKAN), tukar fail kepada BELUM_DISAHKAN.
+- tahap: P0
+  id: A02
+  tajuk: SKEMA_KEADAAN.yaml tiada
+  bukti: Lapan fail keadaan merujuknya; failnya tidak wujud dan tidak didaftar. Dua rujukan sahaja (DAFTAR_FAIL,
+    bina_semula_daftar). bina_pakej_kanon.py:52 mengelak dengan if mk.exists(), jadi kegagalan senyap.
+  kesan: Matriks pengetahuan tidak pernah disahkan bentuknya.
+  cadangan: Bina skema sebenar, atau buang rujukan dan sahkan terus dalam pengesah.
+- tahap: P0
+  id: A03
+  tajuk: Format MANIFEST_SHA256.json pecah
+  bukti: 'Format asal: kunci `fail` (senarai laluan/bait/sha256) + `label`. Format V3 saya: kunci `sha256` (peta)
+    tanpa `label`. Tiada pengguna dalam repo, tetapi wp2_manifest.py — penjana yang direkod dalam skrip bantuan
+    — kini tidak sepadan.'
+  kesan: Manifest tidak boleh dijana semula dengan alat asal; label AKTIF-1.7 hilang.
+  cadangan: Pulang kepada format asal, kekalkan medan lejar tambahan.
+- tahap: P0
+  id: A04
+  tajuk: Empat belas rujukan aktif ke zon yang diarkib
+  bukti: 07_ARTIFAK/00_DRAF, 10_DALAM_SEMAKAN dan 20_DILULUSKAN kini hanya mengandungi BACA_DAHULU.md. Rujukan rosak
+    termasuk PLOT_RINGKAS.yaml (KEADAAN_PROJEK, uji_regresi_v16 F07), PLOT-RINGKAS-SEGITIGA-LARANGAN-001__v00{1}
+    dan KONTRAK-BAB09 v001/v002 (LEJAR_KELULUSAN_DIGUNAKAN), UT.yaml, tiada.yaml.
+  kesan: Ujian lulus tetapi artifak tidak ditemui; Laluan 07_ARTIFAK 20_… kosong.
+  cadangan: Kemas kini setiap rujukan ke laluan arkib, atau pulangkan artifak terkunci.
+- tahap: P1
+  id: A05
+  tajuk: Jadual Megat bercanggah dengan C7
+  bukti: PETA_PENEMPATAN_FELDA.jadual_bermalam_megat menetapkan Selasa/Khamis tetap. Tetapi WATAK-003 baris 61-62,
+    WATAK-032 dan KEADAAN_HUBUNGAN masih menulis "hari BELUM_DIPUTUSKAN".
+  kesan: Dua jawapan untuk soalan yang sama; prosa boleh memilih yang salah.
+  cadangan: Ganti di tiga tempat itu; rujuk keputusan DISEMBER-PETA-FELDA-108.
+- tahap: P1
+  id: A06
+  tajuk: Matriks pengetahuan hampir kosong untuk rahsia teras
+  bukti: Tujuh fakta sahaja, semuanya peristiwa Mac–Mei 1996. Tiada satu pun menyebut Faridah, Megat, Normah, ilmu
+    Nazri atau Halimah.
+  kesan: Enjin tidak boleh menghalang kebocoran rahsia yang menjadi teras novel.
+  cadangan: Tambah fakta rahsia ikut fasa; kekalkan knowers berperingkat.
+- tahap: P1
+  id: A07
+  tajuk: Skema matriks tidak sepadan dengan datanya
+  bukti: skema_entri menyenaraikan `keyakinan` dan `sumber_rujukan_saluran`; data sebenar memakai `kepercayaan`
+    dan `saluran`. Juga `salah_percaya` tiada dalam data.
+  kesan: Pengesah masa depan akan menolak matriks yang sah, atau menerima yang salah.
+  cadangan: Selaraskan nama medan.
+- tahap: P1
+  id: A08
+  tajuk: semak_klimaks.py tidak bersepadu
+  bukti: Alat wujud dan diuji, tetapi tiada panggilan daripada sistem_pengarang.py. Hanya didaftar dalam bina_semula_daftar.py.
+  kesan: Formula SEKS-041v2 boleh dilanggar tanpa penolakan automatik.
+  cadangan: Panggil dalam laluan janaan adegan intim atau penyemak syarat.
+- tahap: P1
+  id: A09
+  tajuk: Ujian menyembunyikan artifak hilang
+  bukti: test_F07_artifact_direct_path menggunakan self.blocked(), iaitu menguji penolakan. Ia lulus sama ada PLOT_RINGKAS
+    wujud atau tidak.
+  kesan: Kerosakan C3 tidak dikesan suite.
+  cadangan: Tambah ujian kewujudan positif berasingan.
+- tahap: P1
+  id: A10
+  tajuk: Versi 1.6.0 dikod keras dalam lima alat
+  bukti: katalog_rujukan.py:?, keadaan_asas.py, penghurai_dan_pembaik_respons.py, penyusun_segmen.py, transaksi_v16.py.
+    VERSI ialah 1.7.0.
+  kesan: Artifak baharu dicap versi skema lama.
+  cadangan: Baca VERSI, jangan kod keras.
+- tahap: P1
+  id: A11
+  tajuk: KEADAAN_PROJEK menunjuk artifak yang sudah diarkib
+  bukti: artifak_terakhir_yang_diluluskan = 07_ARTIFAK/20_…/PLOT_RINGKAS.yaml; fail tiada.
+  kesan: Rujukan kelulusan terakhir menunjuk ruang kosong.
+  cadangan: Kemas kini ke laluan arkib dengan nota.
+- tahap: P2
+  id: A12
+  tajuk: Empat pemblokir WAJIB_BELUM_DIPUTUSKAN masih terbuka
+  bukti: KEADAAN_AKUSTIK_DAN_SUARA (selesa_padang_julat), KEADAAN_CUACA_DAN_PERSEKITARAN (jenis_sumber_rujukan),
+    KEADAAN_PENGOLAHAN_ADEGAN (kandungan_had_maksimum), WATAK-033 (tabu/brek_asas).
+  kesan: Audit mutu akan menolak bila laluan berkaitan diaktifkan.
+  cadangan: Senaraikan untuk keputusan pengarang; jangan teka.
+- tahap: P2
+  id: A13
+  tajuk: Dua dosier merujuk lokasi yang tidak wujud
+  bukti: Baris 22-24 laporan audit awal; rujukan LOK-0xx dalam teks kanun.
+  kesan: Kosmetik, tetapi menyukarkan rujukan silang.
+  cadangan: Betulkan semasa kemas kanun seterusnya.
+- tahap: P2
+  id: A14
+  tajuk: Selari 89 rujukan WATAK dalam indeks berbanding 41 dosier
+  bukti: Indeks menyebut setiap WATAK beberapa kali; satu rujukan WATAK-000 hantu.
+  kesan: Tiada dosier hilang, tetapi WATAK-000 tiada entiti.
+  cadangan: Buang atau jelaskan WATAK-000.
+- tahap: P2
+  id: A15
+  tajuk: PROSA_PENJANAAN dan fasa bercanggah dengan realiti
+  bukti: 'KEADAAN_PROJEK: fasa PENGHASILAN, benarkan_penjanaan_prosa true; asas belum ditandatangan.'
+  kesan: Pembaca status menyangka janaan sudah boleh.
+  cadangan: Turunkan sehingga asas ditandatangan.
+- tahap: P2
+  id: A16
+  tajuk: Tiada ujian regresi untuk format manifest
+  bukti: Tiada sebarang ujian membaca MANIFEST_SHA256.json.
+  kesan: Perubahan format senyap seperti A03.
+  cadangan: Tambah ujian bentuk manifest.
+- tahap: P2
+  id: A17
+  tajuk: ARKIB_CERITA_LAMA dan ARKIB_* lain bercampur dalam 30_DIGANTI
+  bukti: Lima folder ARKIB_* berada terus di bawah 30_DIGANTI, bukan di dalam ORFANI.
+  kesan: Struktur arkib tidak seragam; sukar dibezakan mengikut tarikh.
+  cadangan: Pindahkan ke ORFANI atau beri BACA_DAHULU setiap satu.
+- tahap: P2
+  id: A18
+  tajuk: BACA_DAHULU setiap zon arkib tiada isi selepas pembersihan
+  bukti: Bab 00_DRAF, 10_DALAM_SEMAKAN, 20_… tinggal satu fail BACA_DAHULU.
+  kesan: Pembaca tidak tahu ke mana kandungan pergi.
+  cadangan: Tulis penunjuk ke 30_DIGANTI/ORFANI_2026-12-11.
+- tahap: P3
+  id: A19
+  tajuk: FAIL lapuk dalam skrip bantuan luar repo
+  bukti: wp1.ps1 hingga msg_*.txt mencampur laluan lama dan baharu.
+  kesan: Skrip boleh salah pada laluan selepas C3.
+  cadangan: Kemas kini atau tandakan lapuk.
+- tahap: P3
+  id: A20
+  tajuk: Ujian penamaan tidak menguji penolakan sebenar
+  bukti: Beberapa ujian negatif hanya memeriksa kod keluar.
+  kesan: Penolakan boleh berlaku atas sebab salah dan tetap lulus.
+  cadangan: Tegaskan mesej sebab, bukan hanya kod.
+- tahap: P3
+  id: A21
+  tajuk: Tiada semakan silang audit untuk rujukan fail
+  bukti: sahkan_sistem.py menyemak 49 perkara, tiada satu pun tentang kewujudan laluan.
+  kesan: A04 dan A11 tidak akan pernah dikesan automatik.
+  cadangan: Tambah semakan rujukan fail sebagai kelas semakan baharu.
+indeks_bukti:
+  A01:
+  - 05_KEADAAN/ASAS_KEADAAN.yaml:5 (status)
+  - 11_ALAT/keadaan_asas.py:13
+  - 11_ALAT/memori_naratif.py:82
+  - 11_ALAT/memori_naratif.py:24
+  A02:
+  - 'rujukan: 05_KEADAAN/*.yaml medan skema'
+  - 11_ALAT/bina_pakej_kanon.py:52 (if mk.exists)
+  A03:
+  - MANIFEST_SHA256.json (berbanding format di wp2_manifest.py)
+  A04:
+  - 10_UJIAN/uji_pelaksanaan_v15.py:206,207
+  - 10_UJIAN/uji_regresi_v16.py:194,201,330
+  - 05_KEADAAN/KEADAAN_PROJEK.yaml:1
+  - 09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml:5,16,27
+  - 09_REKOD/MIGRASI_V16.yaml:17,23
+  - 09_REKOD/REKOD_PELAKSANAAN_MODEL.yaml:13,36,59,82,105,128
+  - 09_REKOD/semak_bahasa_bab09_v16.yaml:4
+  - 12_RINTIS/pelaksanaan/uji-nazri-naimah/s01/audit_mutu.yaml:5
+  - 12_RINTIS/pelaksanaan/uji-nazri-naimah/s01/semak_bahasa.yaml:4
+  A05:
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml:61-62
+  - 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml:25
+  - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml:10,77
+  A06:
+  - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml (7 fakta)
+  A07:
+  - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml:skema_entri vs fakta
+  A08:
+  - 11_ALAT/semak_klimaks.py (tiada pemanggil)
+  A09:
+  - 10_UJIAN/uji_regresi_v16.py:201
+  A10:
+  - 11_ALAT/keadaan_asas.py
+  - 11_ALAT/penyusun_segmen.py
+  - 11_ALAT/transaksi_v16.py
+  - 11_ALAT/penghurai_dan_pembaik_respons.py
+  - 11_ALAT/katalog_rujukan.py
+  A11:
+  - 05_KEADAAN/KEADAAN_PROJEK.yaml:1
