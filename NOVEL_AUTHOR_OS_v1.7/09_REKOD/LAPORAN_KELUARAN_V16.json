@@ -1,6 +1,6 @@
 {
   "versi": "1.7.0",
-  "masa": "2026-12-11T04:10:26.889842+00:00",
+  "masa": "2026-12-11T04:29:12.787103+00:00",
   "status": "LULUS",
   "lulus": 11,
   "gagal": 0,
@@ -14,7 +14,7 @@
       "id_uji": "F22_pautan_tempatan",
       "status": "LULUS",
       "butiran": {
-        "diperiksa": 71,
+        "diperiksa": 58,
         "rosak": []
       }
     },
