@@ -13,13 +13,8 @@ lokasi:
   jenis: Rumah (privat, keluarga status tinggi)
   zon: bandar
   privasi: 8
-  penerangan_fizikal:
-  - Rumah besar mewah di kawasan perumahan elit Klang Lembah — bukan kampung, bukan bandar
-  - Rumah berkembar (semi-D) atau banglo — bergantung status, tetapi mewah, luas
-  - Taman luas — pokok hiasan, rumput terjaga, pagar besi tempa — penanda status
-  - Ruang tamu besar — sofa kulit, perabot mahal, ukiran, seni — penanda kekayaan
-  - Ruang makan formal — meja makan besar, kerusi, pinggan mangkuk kristal — penanda status
-  - Bilik tamu tetamu — bilik untuk tetamu, kemas, bersebelahan ruang tamu
+  pemilik:
+  - '- Status: Milik sendiri (rumah mewah, keluarga status tinggi)'
   pelan_lantai:
     jumlah_bilik: 3
     susun_atur:
@@ -142,6 +137,47 @@ lokasi:
       - nama: penyidai tuala
       - nama: tuala
       - nama: baldi
+  penerangan_fizikal:
+  - Rumah besar mewah di kawasan perumahan elit Klang Lembah — bukan kampung, bukan bandar
+  - Rumah berkembar (semi-D) atau banglo — bergantung status, tetapi mewah, luas
+  - Taman luas — pokok hiasan, rumput terjaga, pagar besi tempa — penanda status
+  - Ruang tamu besar — sofa kulit, perabot mahal, ukiran, seni — penanda kekayaan
+  - Ruang makan formal — meja makan besar, kerusi, pinggan mangkuk kristal — penanda status
+  - Bilik tamu tetamu — bilik untuk tetamu, kemas, bersebelahan ruang tamu
+  ciri_sensori:
+    visual:
+    - Rumah besar mewah — seni bina moden, kemas, penanda status
+    - 'Ruang tamu: Sofa kulit, perabot mahal, ukiran, seni — bukan sofa kampung'
+    - 'Taman: Pokok hiasan, rumput terjaga, pagar besi tempa — bukan kebun kampung'
+    - 'Hawa dingin: Sejuk, kering — bukan angin kampung'
+    - 'Kamera keselamatan: Di sudut, di pagar — penanda pemantauan, penanda status'
+    - 'Cahaya: Lampu utama, lampu sorot taman — terang, bukan lampu kampung'
+    - 'Bilik Amirah: Katil queen, meja solek, cermin besar — penanda anak perempuan status tinggi'
+    auditori:
+    - 'Bunyi rumah mewah: Senyap — hawa dingin, tiada bunyi luar tembus; tetapi senyap berbeza dari kampung'
+    - 'Bunyi kakitangan: Langkah pembantu rumah, pinggan, dapur — penanda kehadiran'
+    - 'Bunyi Dato'' Razali: Suara lelaki berkuasa, telefon panggilan, surat khabar — penanda autoriti'
+    - 'Bunyi Datin Mariana: Suara wanita elit, telefon panggilan, TV — penanda status'
+    - 'Bunyi Amirah: Muzik pop, telefon panggilan (bahasa Melayu + Bahasa inggeris), ketawa — penanda anak manja'
+    - 'Bunyi luar: Taman — burung, angin, pokok — tetapi senyap berbanding kampung'
+    - 'Bunyi pintu: Berat, kayu tebal — bunyi kedap, bukan bunyi papan'
+    olfaktori:
+    - 'Nota atas: Parfum mahal (Datin Mariana) — bunga, sitrus, jenama'
+    - 'Nota tengah: Bau rumah mewah — perabot mahal, kayu, kain bersih, hawa dingin'
+    - 'Nota dasar: Bau dapur (masakan kakitangan) — rempah, kari, tetapi terkawal (ekzos)'
+    - 'Pagi: Bau kopi (Dato'' Razali), sarapan (kakitangan masak), parfum Datin Mariana — pagi elit'
+    - 'Petang: Bau taman (bunga, rumput), teh petang — petang mewah'
+    - 'Malam: Bau parfum, wain (jika ada), makan malam formal — malam status'
+    - 'Bau keintinan: Parfum mahal + peluh + hawa dingin — bau keintinan di rumah mewah'
+    sentuhan:
+    - 'Lantai: Jubin marmar atau parket — licin, sejuk, kemas — bukan papan kampung'
+    - 'Sofa: Kulit mahal — lembut, dalam, sejuk — bukan sofa kain'
+    - 'Katil: Tilam mahal, linen bersih, spring senyap — bukan tilam kampung'
+    - 'Dinding: Konkrit atau plaster tebal — bunyi tidak tembus — penanda privasi akustik'
+    - 'Suhu: Hawa dingin — sejuk, kering, kawalan — bukan suhu kampung'
+    - 'Pintu: Kayu tebal, berat — bunyi kedap, bukan bunyi papan'
+    rasa:
+    - 'Kopi: Kopi import, bukan kopi kampung — pahit, kaya, penanda status'
   prop:
     ada:
     - nama: kamera keselamatan
@@ -184,40 +220,6 @@ lokasi:
     - selimut tebal
     - bantal satin
     kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Rumah besar mewah — seni bina moden, kemas, penanda status
-    - 'Ruang tamu: Sofa kulit, perabot mahal, ukiran, seni — bukan sofa kampung'
-    - 'Taman: Pokok hiasan, rumput terjaga, pagar besi tempa — bukan kebun kampung'
-    - 'Hawa dingin: Sejuk, kering — bukan angin kampung'
-    - 'Kamera keselamatan: Di sudut, di pagar — penanda pemantauan, penanda status'
-    - 'Cahaya: Lampu utama, lampu sorot taman — terang, bukan lampu kampung'
-    - 'Bilik Amirah: Katil queen, meja solek, cermin besar — penanda anak perempuan status tinggi'
-    auditori:
-    - 'Bunyi rumah mewah: Senyap — hawa dingin, tiada bunyi luar tembus; tetapi senyap berbeza dari kampung'
-    - 'Bunyi kakitangan: Langkah pembantu rumah, pinggan, dapur — penanda kehadiran'
-    - 'Bunyi Dato'' Razali: Suara lelaki berkuasa, telefon panggilan, surat khabar — penanda autoriti'
-    - 'Bunyi Datin Mariana: Suara wanita elit, telefon panggilan, TV — penanda status'
-    - 'Bunyi Amirah: Muzik pop, telefon panggilan (bahasa Melayu + Bahasa inggeris), ketawa — penanda anak manja'
-    - 'Bunyi luar: Taman — burung, angin, pokok — tetapi senyap berbanding kampung'
-    - 'Bunyi pintu: Berat, kayu tebal — bunyi kedap, bukan bunyi papan'
-    olfaktori:
-    - 'Nota atas: Parfum mahal (Datin Mariana) — bunga, sitrus, jenama'
-    - 'Nota tengah: Bau rumah mewah — perabot mahal, kayu, kain bersih, hawa dingin'
-    - 'Nota dasar: Bau dapur (masakan kakitangan) — rempah, kari, tetapi terkawal (ekzos)'
-    - 'Pagi: Bau kopi (Dato'' Razali), sarapan (kakitangan masak), parfum Datin Mariana — pagi elit'
-    - 'Petang: Bau taman (bunga, rumput), teh petang — petang mewah'
-    - 'Malam: Bau parfum, wain (jika ada), makan malam formal — malam status'
-    - 'Bau keintinan: Parfum mahal + peluh + hawa dingin — bau keintinan di rumah mewah'
-    sentuhan:
-    - 'Lantai: Jubin marmar atau parket — licin, sejuk, kemas — bukan papan kampung'
-    - 'Sofa: Kulit mahal — lembut, dalam, sejuk — bukan sofa kain'
-    - 'Katil: Tilam mahal, linen bersih, spring senyap — bukan tilam kampung'
-    - 'Dinding: Konkrit atau plaster tebal — bunyi tidak tembus — penanda privasi akustik'
-    - 'Suhu: Hawa dingin — sejuk, kering, kawalan — bukan suhu kampung'
-    - 'Pintu: Kayu tebal, berat — bunyi kedap, bukan bunyi papan'
-    rasa:
-    - 'Kopi: Kopi import, bukan kopi kampung — pahit, kaya, penanda status'
   akses:
   - 'Akses penuh: #datorazali, #datinmariana (Datin Mariana), #amirah (anak perempuan)'
   - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan Amirah"), kakitangan (pembantu rumah, tukang kebun)'
@@ -233,8 +235,6 @@ lokasi:
   - 'Taman: Luas, terbuka, pokok hiasan — ruang luar, tetapi pagar dan kamera'
   - 'Dapur: Bersebelahan ruang makan — kakitangan, bunyi masak, penanda kehadiran'
   - 'Bilik Amirah: Bersebelahan bilik tetamu — dinding konkrit, bunyi terhad; tetapi Datin Mariana mungkin lalu'
-  pemilik:
-  - '- Status: Milik sendiri (rumah mewah, keluarga status tinggi)'
   garis_pandang:
     nampak:
     - pagar dan laluan masuk dari kamera
@@ -252,9 +252,12 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan
-                    Maggie; tempat dia berhadapan dengan kuasa ekonomi dan status
+                jalan_cerita:
+                  per_watak:
+                    nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan
+                      Maggie; tempat dia berhadapan dengan kuasa ekonomi dan status
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -267,3 +270,8 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, BA1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

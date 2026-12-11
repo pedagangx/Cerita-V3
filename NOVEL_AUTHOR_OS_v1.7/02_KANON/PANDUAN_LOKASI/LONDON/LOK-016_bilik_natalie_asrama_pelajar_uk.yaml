@@ -13,13 +13,8 @@ lokasi:
   jenis: Asrama (separa-privat)
   zon: london
   privasi: 4
-  penerangan_fizikal:
-  - Bilik kecil asrama pelajar — ~10 m2, katil bujang, meja, rak buku
-  - Katil bujang — tilam nipis, spring bunyi, cadar murah
-  - Meja belajar — kayu komposit, komputer riba, buku, nota berselerak
-  - Rak buku — buku teks, novel murah, majalah
-  - Poster di dinding — julat, gambar kawan, gambar bandar
-  - Lampu malam — lampu meja kecil, cahaya kuning lembut
+  pemilik:
+  - '- Status: Sewa (Natalie sebagai pelajar)'
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -52,6 +47,44 @@ lokasi:
       - nama: tandas
       - nama: cermin dinding
       - nama: para sabun
+  penerangan_fizikal:
+  - Bilik kecil asrama pelajar — ~10 m2, katil bujang, meja, rak buku
+  - Katil bujang — tilam nipis, spring bunyi, cadar murah
+  - Meja belajar — kayu komposit, komputer riba, buku, nota berselerak
+  - Rak buku — buku teks, novel murah, majalah
+  - Poster di dinding — julat, gambar kawan, gambar bandar
+  - Lampu malam — lampu meja kecil, cahaya kuning lembut
+  ciri_sensori:
+    visual:
+    - Bilik kecil, sesak — katil bujang, meja, rak buku, tiada ruang lapang
+    - Poster di dinding — julat, gambar, majalah — penanda perempuan muda
+    - Lampu malam — cahaya kuning lembut, bukan lampu utama — intim, temaram
+    - Meja berselerak — komputer riba, buku, nota, cangkir kopi — penanda mahasiswa
+    - Cermin kecil — di meja atau almari — penanda kesombongan muda
+    - Pakaian di kerusi / katil — penanda ruang peribadi, penanda kebiasaan
+    auditori:
+    - 'Bunyi asrama: Langkah koridor, pintu buka tutup, lif — malar, penanda risiko'
+    - 'Bunyi bilik sebelah: Suara, TV, muzik — dinding nipis, tembus'
+    - 'Bunyi Natalie: Muzik pop dari komputer riba, panggilan telefon, ketawa — wanita muda'
+    - 'Bunyi katil: Spring bunyi bila bergerak — penanda aktiviti, penanda risiko'
+    - 'Bunyi bandar: Bas, siren, kereta — dari tingkap, malar'
+    olfaktori:
+    - 'Nota atas: Minyak wangi murah — bunga manis, bukan jenama mahal'
+    - 'Nota tengah: Bau perempuan muda — syampu, sabun tubuh cuci, krim tangan'
+    - 'Nota dasar: Rokok (Natalie merokok kadang-kala), kopi sejuk, kain bersih'
+    - 'Pagi: Bau kopi sejuk, syampu mandi pagi — mahasiswa terdesak'
+    - 'Malam: Minyak wangi murah + rokok + kopi — bau malam perempuan muda'
+    - 'Bau keintiman: Minyak wangi murah + peluh muda + rokok — bau perempuan muda terangsang'
+    - 'Bau selepas: Peluh + air mani + minyak wangi murah — bau kehilangan dara'
+    sentuhan:
+    - 'Lantai: Linoleum atau karpet nipis — sejuk, biasa'
+    - 'Katil bujang: Tilam nipis, spring bunyi — penanda aktiviti, penanda murah'
+    - 'Meja: Kayu komposit — keras, biasa'
+    - 'Dinding: Plaster nipis — bunyi tembus, tiada privasi akustik'
+    - 'Suhu: Pemanasan pusat, bilik kecil — cepat panas, cepat sejuk'
+    - 'Poster: Kertas, pita — tekstur murah, penanda perempuan muda'
+    rasa:
+    - 'Kopi sejuk: Bekas kopi dari kedai — murah, pahit, sejuk — penanda mahasiswa terdesak'
   prop:
     ada:
     - nama: komputer riba
@@ -89,37 +122,6 @@ lokasi:
     - selimut
     kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
       pintar, tiada WhatsApp.
-  ciri_sensori:
-    visual:
-    - Bilik kecil, sesak — katil bujang, meja, rak buku, tiada ruang lapang
-    - Poster di dinding — julat, gambar, majalah — penanda perempuan muda
-    - Lampu malam — cahaya kuning lembut, bukan lampu utama — intim, temaram
-    - Meja berselerak — komputer riba, buku, nota, cangkir kopi — penanda mahasiswa
-    - Cermin kecil — di meja atau almari — penanda kesombongan muda
-    - Pakaian di kerusi / katil — penanda ruang peribadi, penanda kebiasaan
-    auditori:
-    - 'Bunyi asrama: Langkah koridor, pintu buka tutup, lif — malar, penanda risiko'
-    - 'Bunyi bilik sebelah: Suara, TV, muzik — dinding nipis, tembus'
-    - 'Bunyi Natalie: Muzik pop dari komputer riba, panggilan telefon, ketawa — wanita muda'
-    - 'Bunyi katil: Spring bunyi bila bergerak — penanda aktiviti, penanda risiko'
-    - 'Bunyi bandar: Bas, siren, kereta — dari tingkap, malar'
-    olfaktori:
-    - 'Nota atas: Minyak wangi murah — bunga manis, bukan jenama mahal'
-    - 'Nota tengah: Bau perempuan muda — syampu, sabun tubuh cuci, krim tangan'
-    - 'Nota dasar: Rokok (Natalie merokok kadang-kala), kopi sejuk, kain bersih'
-    - 'Pagi: Bau kopi sejuk, syampu mandi pagi — mahasiswa terdesak'
-    - 'Malam: Minyak wangi murah + rokok + kopi — bau malam perempuan muda'
-    - 'Bau keintiman: Minyak wangi murah + peluh muda + rokok — bau perempuan muda terangsang'
-    - 'Bau selepas: Peluh + air mani + minyak wangi murah — bau kehilangan dara'
-    sentuhan:
-    - 'Lantai: Linoleum atau karpet nipis — sejuk, biasa'
-    - 'Katil bujang: Tilam nipis, spring bunyi — penanda aktiviti, penanda murah'
-    - 'Meja: Kayu komposit — keras, biasa'
-    - 'Dinding: Plaster nipis — bunyi tembus, tiada privasi akustik'
-    - 'Suhu: Pemanasan pusat, bilik kecil — cepat panas, cepat sejuk'
-    - 'Poster: Kertas, pita — tekstur murah, penanda perempuan muda'
-    rasa:
-    - 'Kopi sejuk: Bekas kopi dari kedai — murah, pahit, sejuk — penanda mahasiswa terdesak'
   akses:
   - 'Akses penuh: #natalie (bilik persendirian)'
   - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan"), kawan Natalie (sesekali)'
@@ -133,8 +135,6 @@ lokasi:
   - 'Bilik sebelah: Pelajar lain — dinding nipis, bunyi tembus (suara, TV, katil spring)'
   - 'Koridor: Langkah, pintu, lif — bunyi asrama malar'
   - 'Dapur kongsi (jika ada): Pinggan, kuali, perbualan pangsapuri-kawan'
-  pemilik:
-  - '- Status: Sewa (Natalie sebagai pelajar)'
   garis_pandang:
     nampak:
     - pintu dan koridor
@@ -151,11 +151,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat
-                    dendam bermula
-                  nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil
-                    dara Natalie, tempat dia mula berkuasa
+                jalan_cerita:
+                  per_watak:
+                    natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara,
+                      tempat dendam bermula
+                    nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil
+                      dara Natalie, tempat dia mula berkuasa
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -168,3 +171,8 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

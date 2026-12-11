@@ -13,17 +13,8 @@ lokasi:
   jenis: Hotel (separa privat — bilik privat, koridor/lobi awam)
   zon: pulau_pinang
   privasi: 5
-  penerangan_fizikal:
-  - Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel
-    generik)
-  - 'Lobi: kaunter kayu, kipas siling besar, kunci gantung di papan belakang kaunter, lif kecil era 70-an (lambat,
-    bunyi logam bila bergerak)'
-  - 'Bilik berkembar (2 katil bujang sebilik — pelajar berkongsi): dua katil bujang berjarak, cadar putih hotel
-    — kaku, licin, bau sabun cucian komersial (bukan sabun kampung)'
-  - Selimut nipis kelabu di hujung setiap katil (hotel murah — selimut satu lapis)
-  - Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)
-  - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan
-    oren, neon kedai, orang lalu lalang'
+  pemilik:
+  - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -56,6 +47,36 @@ lokasi:
       - nama: penyidai tuala
       - nama: tuala
       - nama: baldi
+  penerangan_fizikal:
+  - Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel
+    generik)
+  - 'Lobi: kaunter kayu, kipas siling besar, kunci gantung di papan belakang kaunter, lif kecil era 70-an (lambat,
+    bunyi logam bila bergerak)'
+  - 'Bilik berkembar (2 katil bujang sebilik — pelajar berkongsi): dua katil bujang berjarak, cadar putih hotel
+    — kaku, licin, bau sabun cucian komersial (bukan sabun kampung)'
+  - Selimut nipis kelabu di hujung setiap katil (hotel murah — selimut satu lapis)
+  - Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)
+  - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan
+    oren, neon kedai, orang lalu lalang'
+  ciri_sensori:
+    visual:
+    - Lampu neon + lampu jalan oren melintasi tingkap (atas dinding, atas kulit)
+    - Cadar putih kaku-bersih — satu-satunya benda bersih-bersih dalam bilik hotel murah
+    - Cermin dada almari nipis (P3)
+    bunyi:
+    - Dengung AC unit tingkap (malar, jadi latar degup)
+    - Bunyi bandar Georgetown — jauh, laju, tak kenal mereka
+    - Langkah + suara pelajar lalu koridor (dinding nipis — beat koridor)
+    - Lif tua bunyi logam
+    bau:
+    - Sabun cucian komersial linen hotel (asing — bukan bau rumah/kampung)
+    - Hawa AC tertutup + hawa bandar dari tingkap
+    sentuhan:
+    - Cadar licin kaku (bukan cadar katil rumah)
+    - Selimut nipis satu lapis
+    - Kerusi kayu keras (P5)
+    suhu:
+    - Sejuk AC berlawan panas badan (dua-dua peluh walau bilik sejuk)
   prop:
     ada:
     - nama: TV
@@ -90,25 +111,6 @@ lokasi:
     - tuala tambahan
     - selimut
     kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Lampu neon + lampu jalan oren melintasi tingkap (atas dinding, atas kulit)
-    - Cadar putih kaku-bersih — satu-satunya benda bersih-bersih dalam bilik hotel murah
-    - Cermin dada almari nipis (P3)
-    bunyi:
-    - Dengung AC unit tingkap (malar, jadi latar degup)
-    - Bunyi bandar Georgetown — jauh, laju, tak kenal mereka
-    - Langkah + suara pelajar lalu koridor (dinding nipis — beat koridor)
-    - Lif tua bunyi logam
-    bau:
-    - Sabun cucian komersial linen hotel (asing — bukan bau rumah/kampung)
-    - Hawa AC tertutup + hawa bandar dari tingkap
-    sentuhan:
-    - Cadar licin kaku (bukan cadar katil rumah)
-    - Selimut nipis satu lapis
-    - Kerusi kayu keras (P5)
-    suhu:
-    - Sejuk AC berlawan panas badan (dua-dua peluh walau bilik sejuk)
   akses:
   - Tetamu berdaftar sahaja (kunci bilik)
   - Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)
@@ -120,8 +122,6 @@ lokasi:
   ruang_bersebelahan:
   - Koridor hotel — dinding nipis: langkah + suara pelajar lalu JELAS kedengaran dalam bilik
   - Jalan Georgetown di bawah tingkap — bunyi bandar malam (laju, tak kenal siapa mereka)
-  pemilik:
-  - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
   garis_pandang:
     nampak:
     - koridor dari pintu
@@ -138,9 +138,12 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
-                  polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang
-                  awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+                jalan_cerita:
+                  jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
+                    polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS
+                    ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -153,3 +156,11 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama
+    kanun (hotel generik)'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

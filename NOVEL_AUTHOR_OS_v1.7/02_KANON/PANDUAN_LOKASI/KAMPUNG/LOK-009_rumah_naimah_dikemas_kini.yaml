@@ -12,15 +12,27 @@ lokasi:
   jenis: Rumah (separa privat)
   zon: kampung
   privasi: 6
-  penerangan_fizikal:
-  - Lot R024; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah kayu peneroka Felda, berdekatan lorong, tidak jauh dari rumah Halimah — rumah asal 1 bilik, ubah suai
-    4 bilik
-  - 'Ruang tamu: Sofa, meja, TV — ruang keluarga, sederhana'
-  - 'Dapur: dapur gas tabung, peti sejuk — dapur Naimah, sederhana'
-  - 'Halaman: Pagar kayu, pokok bunga, kebun kecil'
-  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
-    bilik air — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk, angin masih masuk'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, pinjaman)'
+  pemetaan_lot:
+    blok: 2
+    lorong: 1
+    baris: genap
+    lot_ke: 2
+    sempadan_x_m:
+    - 193.07
+    - 243.36
+    sempadan_y_m:
+    - 20.12
+    - 40.24
+    pusat_m:
+    - 218.22
+    - 30.18
+    pintu_hadapan: barat
+    belakang: timur
+    varian_rumah: 3
+    id_lot: R024
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   pelan_lantai:
     varian_rumah: 3
     jumlah_bilik: 4
@@ -164,6 +176,67 @@ lokasi:
       - nama: tuala
       - nama: baldi
       - nama: gayung
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Naimah dan Salim
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Suami isteri; bilik utama
+  - ruang: B2
+    fasa_1_1996: Salina
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Anak tiri Salim
+  - ruang: B3
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: Kosong
+    nota_kerja_selepas_london_bersyarat: Kosong
+    nota: Tiada penghuni tetap
+  - ruang: B4
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: Kosong
+    nota_kerja_selepas_london_bersyarat: Kosong
+    nota: Tiada penghuni tetap
+  penerangan_fizikal:
+  - Lot R024; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah kayu peneroka Felda, berdekatan lorong, tidak jauh dari rumah Halimah — rumah asal 1 bilik, ubah suai
+    4 bilik
+  - 'Ruang tamu: Sofa, meja, TV — ruang keluarga, sederhana'
+  - 'Dapur: dapur gas tabung, peti sejuk — dapur Naimah, sederhana'
+  - 'Halaman: Pagar kayu, pokok bunga, kebun kecil'
+  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
+    bilik air — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk, angin masih masuk'
+  ciri_sensori:
+    visual:
+    - Dinding papan, cat pudar — peneroka asal
+    - Sofa sederhana, TV, meja — ruang tamu biasa
+    - 'Bilik Salina: Meja belajar, rak buku, katil bujang — bilik budak'
+    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen — bersambung dengan rumah'
+    auditori:
+    - Bunyi TV dari ruang tamu — drama, berita
+    - Bunyi Salina dari bilik sebelah — muzik, ketawa, perbualan — budak
+    - 'Bunyi Salim: Suara lelaki, batuk, kerja — suami'
+    - Bunyi motorsikal di lorong
+    - Bunyi azan dari masjid Felda
+    - 'Bunyi jiran: TV, radio — dinding nipis'
+    - 'Bunyi bilik air: Air paip — bersambung dengan rumah'
+    olfaktori:
+    - 'Bau tetap: Bau rumah + badan wanita muda matang — bau Naimah'
+    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya — bau adik ipar'
+    - 'Bau dapur: Masakan Naimah — sederhana, kampung'
+    - 'Bau Salina: Bau budak — syampu, kuih — bau anak'
+    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
+    sentuhan:
+    - Lantai papan berderak — peneroka asal
+    - Sofa sederhana, biasa
+    - 'Katil queen: Tilam biasa, spring bunyi'
+    - 'Suhu: Panas siang, sejuk malam'
+    - 'Bilik air: Simen, sejuk; zink panas siang — bersambung, bukan jubin penuh'
+    rasa:
+    - 'Dapur Naimah: Masakan sederhana kampung - asam pedas, gulai, ikan kering - mudah tetapi sedap'
+    - 'Kuih: Salina bawa kuih balik sekolah - kuih muih kampung, rasa budak'
+    - 'Kopi O: Rutin pagi Naimah - kopi kampung, manis pekat'
+    - 'Selepas intim: Rasa peluh, rasa kain basah - rasa terlarang di rumah kakak'
   prop:
     ada:
     - nama: katil queen
@@ -215,37 +288,6 @@ lokasi:
     - tuala bersih
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Dinding papan, cat pudar — peneroka asal
-    - Sofa sederhana, TV, meja — ruang tamu biasa
-    - 'Bilik Salina: Meja belajar, rak buku, katil bujang — bilik budak'
-    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen — bersambung dengan rumah'
-    auditori:
-    - Bunyi TV dari ruang tamu — drama, berita
-    - Bunyi Salina dari bilik sebelah — muzik, ketawa, perbualan — budak
-    - 'Bunyi Salim: Suara lelaki, batuk, kerja — suami'
-    - Bunyi motorsikal di lorong
-    - Bunyi azan dari masjid Felda
-    - 'Bunyi jiran: TV, radio — dinding nipis'
-    - 'Bunyi bilik air: Air paip — bersambung dengan rumah'
-    olfaktori:
-    - 'Bau tetap: Bau rumah + badan wanita muda matang — bau Naimah'
-    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya — bau adik ipar'
-    - 'Bau dapur: Masakan Naimah — sederhana, kampung'
-    - 'Bau Salina: Bau budak — syampu, kuih — bau anak'
-    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
-    sentuhan:
-    - Lantai papan berderak — peneroka asal
-    - Sofa sederhana, biasa
-    - 'Katil queen: Tilam biasa, spring bunyi'
-    - 'Suhu: Panas siang, sejuk malam'
-    - 'Bilik air: Simen, sejuk; zink panas siang — bersambung, bukan jubin penuh'
-    rasa:
-    - 'Dapur Naimah: Masakan sederhana kampung - asam pedas, gulai, ikan kering - mudah tetapi sedap'
-    - 'Kuih: Salina bawa kuih balik sekolah - kuih muih kampung, rasa budak'
-    - 'Kopi O: Rutin pagi Naimah - kopi kampung, manis pekat'
-    - 'Selepas intim: Rasa peluh, rasa kain basah - rasa terlarang di rumah kakak'
   akses:
   - 'Akses penuh: #naimah, #salim, #salina (anak tiri)'
   - 'Akses terhad: #nazri (adik ipar — "Kak Mah, Nazri datang"), #halimah (ibu — sesekali)'
@@ -259,48 +301,6 @@ lokasi:
   - 'Hadapan barat: Lorong 1 Blok 2'
   - 'Utara dan selatan: lot jiran'
   - 'Belakang timur: batas blok, bukan laluan awam'
-  pemilik:
-  - '- Status: Milik sendiri (rumah peneroka Felda, pinjaman)'
-  pemetaan_lot:
-    blok: 2
-    lorong: 1
-    baris: genap
-    lot_ke: 2
-    sempadan_x_m:
-    - 193.07
-    - 243.36
-    sempadan_y_m:
-    - 20.12
-    - 40.24
-    pusat_m:
-    - 218.22
-    - 30.18
-    pintu_hadapan: barat
-    belakang: timur
-    varian_rumah: 3
-    id_lot: R024
-    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Naimah dan Salim
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Suami isteri; bilik utama
-  - ruang: B2
-    fasa_1_1996: Salina
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Anak tiri Salim
-  - ruang: B3
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: Kosong
-    nota_kerja_selepas_london_bersyarat: Kosong
-    nota: Tiada penghuni tetap
-  - ruang: B4
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: Kosong
-    nota_kerja_selepas_london_bersyarat: Kosong
-    nota: Tiada penghuni tetap
   garis_pandang:
     nampak:
     - halaman depan dari lorong
@@ -318,10 +318,13 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
-                  nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin
-                    ada, Salina mungkin sedar
+                jalan_cerita:
+                  per_watak:
+                    naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
+                    nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin
+                      ada, Salina mungkin sedar
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -334,3 +337,13 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Rumah kayu peneroka Felda, berdekatan lorong, tidak jauh dari rumah Halimah — rumah asal 1 bilik,
+    ubah suai 4 bilik'
+  - 'CADANGAN: Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
+    bilik air — bukan jubin penuh. Mandi paip/mandi biasa. Sejuk, angin masih masuk'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

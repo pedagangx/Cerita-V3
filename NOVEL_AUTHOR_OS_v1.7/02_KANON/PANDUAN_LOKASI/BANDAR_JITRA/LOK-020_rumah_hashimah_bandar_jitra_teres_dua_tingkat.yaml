@@ -13,16 +13,8 @@ lokasi:
   jenis: Rumah teres dua tingkat (privat)
   zon: bandar_jitra
   privasi: 6
-  penerangan_fizikal:
-  - Rumah teres dua tingkat tepi jalan utama Bandar Jitra — bukan Felda; dinding bata simen, bumbung genting
-  - 'Tingkat bawah, ruang depan = kedai jahitan separa terbuka: meja jahit Singer lama + mesin overlock, manekin
-    separuh badan, rak kain batik/kebaya, cermin penuh badan'
-  - Langsir kain urutan memisahkan ruang jahitan dari ruang tamu — privasi berlapis
-  - 'Tingkat bawah, ruang tamu: sofa tebal, TV, hiasan dinding keluarga (gambar Nek Odah, Halimah, Hashimah zaman
-    muda)'
-  - 'Tingkat bawah, dapur belakang: dapur gas, meja makan bulat, pintu belakang ke laman simen kecil dengan tali
-    baju'
-  - Tingkat bawah, bilik air tetamu kecil di bawah tangga
+  pemilik:
+  - Hashimah (milik sendiri — beli hasil simpanan jahitan + wang Rashid dari kerja lori jarak jauh)
   pelan_lantai:
     jumlah_bilik: 2
     susun_atur:
@@ -137,6 +129,36 @@ lokasi:
       - nama: tuala
       - nama: baldi
       - nama: gayung
+  penerangan_fizikal:
+  - Rumah teres dua tingkat tepi jalan utama Bandar Jitra — bukan Felda; dinding bata simen, bumbung genting
+  - 'Tingkat bawah, ruang depan = kedai jahitan separa terbuka: meja jahit Singer lama + mesin overlock, manekin
+    separuh badan, rak kain batik/kebaya, cermin penuh badan'
+  - Langsir kain urutan memisahkan ruang jahitan dari ruang tamu — privasi berlapis
+  - 'Tingkat bawah, ruang tamu: sofa tebal, TV, hiasan dinding keluarga (gambar Nek Odah, Halimah, Hashimah zaman
+    muda)'
+  - 'Tingkat bawah, dapur belakang: dapur gas, meja makan bulat, pintu belakang ke laman simen kecil dengan tali
+    baju'
+  - Tingkat bawah, bilik air tetamu kecil di bawah tangga
+  ciri_sensori:
+    visual:
+    - cahaya neon putih ruang jahitan (siang + malam)
+    - benang berwarna bertabur di lantai simen
+    - kain batik tergantung seperti langsir panggung
+    - cahaya matahari petang masuk dari tingkap tingkat atas
+    auditori:
+    - deruan mesin jahit (penutup bunyi intim semasa siang)
+    - paip bilik air — bunyi jelas dinding nipis
+    - bas dari jalan utama
+    - anak tangga ketiga dan ketujuh berbunyi
+    bau:
+    - habuk kain + kanji
+    - minyak angin Hashimah
+    - kopi cap kapal dari dapur
+    sentuh:
+    - lantai simen sejuk
+    - kain urutan licin di meja jahit
+    - baju belum siap berpin jarum
+    - susur tangan tangga kayu licin
   prop:
     ada:
     - nama: mesin jahit
@@ -183,26 +205,6 @@ lokasi:
     - bantal
     - selimut
     kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - cahaya neon putih ruang jahitan (siang + malam)
-    - benang berwarna bertabur di lantai simen
-    - kain batik tergantung seperti langsir panggung
-    - cahaya matahari petang masuk dari tingkap tingkat atas
-    auditori:
-    - deruan mesin jahit (penutup bunyi intim semasa siang)
-    - paip bilik air — bunyi jelas dinding nipis
-    - bas dari jalan utama
-    - anak tangga ketiga dan ketujuh berbunyi
-    bau:
-    - habuk kain + kanji
-    - minyak angin Hashimah
-    - kopi cap kapal dari dapur
-    sentuh:
-    - lantai simen sejuk
-    - kain urutan licin di meja jahit
-    - baju belum siap berpin jarum
-    - susur tangan tangga kayu licin
   akses:
   - Hashimah, Aisyah, Balqis (penuh)
   - Zamri (menantu — jarang, hanya bila pulang dari Sabah)
@@ -218,8 +220,6 @@ lokasi:
   - 'Rumah teres sebelah (kiri): keluarga Cina kedai runcit — bunyi radio + motor penghantaran pagi'
   - 'Rumah teres sebelah (kanan): kosong (kedai tutup) — senyap'
   - 'Jalan utama: kenderaan lalu-lalang, bunyi bas Jitra-Kuala Kedah'
-  pemilik:
-  - Hashimah (milik sendiri — beli hasil simpanan jahitan + wang Rashid dari kerja lori jarak jauh)
   garis_pandang:
     nampak:
     - jalan utama dari JD
@@ -237,9 +237,12 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu);
-                  ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan
-                  dari dunia luar
+                jalan_cerita:
+                  jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu);
+                    ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan
+                    dari dunia luar
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -252,3 +255,11 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Tingkat bawah, ruang depan = kedai jahitan separa terbuka: meja jahit Singer lama + mesin overlock,
+    manekin separuh badan, rak kain batik/kebaya, cermin penuh badan'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

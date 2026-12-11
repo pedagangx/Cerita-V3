@@ -14,14 +14,27 @@ lokasi:
   jenis: Rumah (privat — keluarga)
   zon: kampung
   privasi: 6
-  penerangan_fizikal:
-  - Lot R151; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1 bilik, ubah
-    suai 4 bilik
-  - 'Ruang tamu: Kecil, kerusi, TV — ruang sempit, mudah'
-  - 'Dapur: dapur gas tabung, peti sejuk kecil — dapur Wahida, mudah'
-  - 'Halaman depan: Menghadap Lorong 2; akses kaki ke R132 melalui halaman belakang'
-  - 'Halaman belakang: Kain kering, pokok pisang'
+  pemilik:
+  - Keluarga Wahida; pemilik berdaftar belum diputuskan dalam pemetaan ini.
+  pemetaan_lot:
+    blok: 1
+    lorong: 2
+    baris: ganjil
+    lot_ke: 6
+    sempadan_x_m:
+    - 273.36
+    - 323.65
+    sempadan_y_m:
+    - 381.8
+    - 401.92
+    pusat_m:
+    - 298.51
+    - 391.86
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 3
+    id_lot: R151
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   pelan_lantai:
     varian_rumah: 3
     jumlah_bilik: 4
@@ -163,6 +176,58 @@ lokasi:
       - nama: tuala
       - nama: baldi
       - nama: gayung
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Wahida dan Najmuddin
+    nota_kerja_london_belum_bermula: Wahida; suami bersyarat
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Suami isteri tanpa cinta; berkahwin untuk menutup malu
+  - ruang: B2
+    fasa_1_1996: Ayah Wahida
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Ayah Wahida; masih hidup menurut cadangan
+  - ruang: B3
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+  - ruang: B4
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+  penerangan_fizikal:
+  - Lot R151; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1 bilik, ubah
+    suai 4 bilik
+  - 'Ruang tamu: Kecil, kerusi, TV — ruang sempit, mudah'
+  - 'Dapur: dapur gas tabung, peti sejuk kecil — dapur Wahida, mudah'
+  - 'Halaman depan: Menghadap Lorong 2; akses kaki ke R132 melalui halaman belakang'
+  - 'Halaman belakang: Kain kering, pokok pisang'
+  ciri_sensori:
+    visual:
+    - Dinding papan, cat pudar — peneroka asal
+    - Kotak ubat di bilik belakang — penanda penjagaan
+    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen — bersambung dengan rumah'
+    auditori:
+    - Bunyi TV kecil — drama, berita — Wahida tonton
+    - Bunyi dari R132 di seberang jurang belakang bergantung pada keadaan
+    - Bunyi motorsikal di lorong
+    - Bunyi azan dari masjid Felda
+    - 'Bunyi bilik air: Air paip, mandi — bersambung dengan rumah'
+    olfaktori:
+    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya — konteks hubungan belum diputuskan dalam
+      peta'
+    - 'Bau Wahida: Sabun basuhan, badan muda — manis bila ghairah'
+    - 'Bau dapur: Masakan mudah Wahida — kampung ringkas'
+    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
+    sentuhan:
+    - Lantai papan berderak — peneroka asal
+    - 'Katil queen: Tilam biasa, spring bunyi'
+    - 'Suhu: Panas siang, sejuk malam'
+    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
+    rasa:
+    - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
+    - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
   prop:
     ada:
     - nama: TV kecil
@@ -214,31 +279,6 @@ lokasi:
     - tuala bersih
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Dinding papan, cat pudar — peneroka asal
-    - Kotak ubat di bilik belakang — penanda penjagaan
-    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen — bersambung dengan rumah'
-    auditori:
-    - Bunyi TV kecil — drama, berita — Wahida tonton
-    - Bunyi dari R132 di seberang jurang belakang bergantung pada keadaan
-    - Bunyi motorsikal di lorong
-    - Bunyi azan dari masjid Felda
-    - 'Bunyi bilik air: Air paip, mandi — bersambung dengan rumah'
-    olfaktori:
-    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya — konteks hubungan belum diputuskan dalam
-      peta'
-    - 'Bau Wahida: Sabun basuhan, badan muda — manis bila ghairah'
-    - 'Bau dapur: Masakan mudah Wahida — kampung ringkas'
-    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
-    sentuhan:
-    - Lantai papan berderak — peneroka asal
-    - 'Katil queen: Tilam biasa, spring bunyi'
-    - 'Suhu: Panas siang, sejuk malam'
-    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
-    rasa:
-    - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
-    - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
   akses:
   - 'Akses penuh: #wahida dan #najmuddin (penghuni); ayah Wahida'
   - 'Akses terhad: #halimah, #nazri dengan keizinan penghuni'
@@ -250,46 +290,6 @@ lokasi:
   ruang_bersebelahan:
   - 'Hadapan timur: Lorong 2 Blok 1'
   - 'Belakang barat: jurang 30 m ke R132, rambutan, perigi, semak; laluan kaki sahaja'
-  pemilik:
-  - Keluarga Wahida; pemilik berdaftar belum diputuskan dalam pemetaan ini.
-  pemetaan_lot:
-    blok: 1
-    lorong: 2
-    baris: ganjil
-    lot_ke: 6
-    sempadan_x_m:
-    - 273.36
-    - 323.65
-    sempadan_y_m:
-    - 381.8
-    - 401.92
-    pusat_m:
-    - 298.51
-    - 391.86
-    pintu_hadapan: timur
-    belakang: barat
-    varian_rumah: 3
-    id_lot: R151
-    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Wahida dan Najmuddin
-    nota_kerja_london_belum_bermula: Wahida; suami bersyarat
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Suami isteri tanpa cinta; berkahwin untuk menutup malu
-  - ruang: B2
-    fasa_1_1996: Ayah Wahida
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Ayah Wahida; masih hidup menurut cadangan
-  - ruang: B3
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-  - ruang: B4
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
   garis_pandang:
     nampak:
     - pintu hadapan dari lorong
@@ -308,13 +308,16 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat
-                  palsu; isteri muda menunggu suami yang jarang ada
-                tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
-                per_watak:
-                  wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
-                  najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
-                  nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+                jalan_cerita:
+                  jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan
+                    khalwat palsu; isteri muda menunggu suami yang jarang ada
+                  tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
+                  per_watak:
+                    wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
+                    najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
+                    nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -327,3 +330,11 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1
+    bilik, ubah suai 4 bilik'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, B3, BA1) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

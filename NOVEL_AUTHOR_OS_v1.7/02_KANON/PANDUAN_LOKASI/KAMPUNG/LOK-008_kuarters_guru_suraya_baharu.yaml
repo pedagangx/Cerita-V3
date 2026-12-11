@@ -13,13 +13,8 @@ lokasi:
   jenis: Kuarters guru (separa privat — kediaman guru)
   zon: kampung
   privasi: 6
-  penerangan_fizikal:
-  - Kuarters guru jenis berkembar (semi-D) — dua unit bercantung, satu unit Suraya, satu unit guru lain
-  - Kawasan luar bandar/pedalaman — berhampiran sekolah, jauh dari pekan, dikelilingi kebun dan sawah
-  - 'Bahan: Dinding batu/konkrit (kuarters kerajaan, bukan kayu peneroka), atap zink, lantai simen/jubin'
-  - 'Saiz: Sederhana — lebih kecil dari rumah peneroka, tetapi lebih moden (konkrit, bukan kayu)'
-  - '3 bilik**:'
-  - 'Bilik tidur utama: Katil queen, almari, meja sisi, kipas siling, langsir tebal — bilik tidur Suraya, privasi'
+  pemilik:
+  - '- Status: Sewa kerajaan (guru ditempatkan, bukan milik sendiri)'
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -111,41 +106,13 @@ lokasi:
       - nama: tuala
       - nama: baldi
       - nama: gayung
-  prop:
-    ada:
-    - nama: cerek
-      simpan: dapur
-      guna: jamu
-      ruang: D1
-    - nama: buku sekolah
-      simpan: meja
-      guna: penanda guru
-      ruang: RT
-    - nama: tuala
-      simpan: bilik air
-      guna: mandi
-      ruang: BA1
-    boleh_ditambah:
-    - bantal tambahan
-    - selimut lipat
-    intim:
-    - nama: katil single
-      ruang: B1
-      simpan: B1
-      fungsi: tapak sempit
-      had: single, berkeriut
-      keadaan: terpakai
-    - nama: tikar
-      ruang: RT
-      simpan: ruang tamu
-      fungsi: alas lantai
-      had: nipis
-      keadaan: terpakai
-    cadangan:
-    - bantal tambahan
-    - selimut lipat
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
+  penerangan_fizikal:
+  - Kuarters guru jenis berkembar (semi-D) — dua unit bercantung, satu unit Suraya, satu unit guru lain
+  - Kawasan luar bandar/pedalaman — berhampiran sekolah, jauh dari pekan, dikelilingi kebun dan sawah
+  - 'Bahan: Dinding batu/konkrit (kuarters kerajaan, bukan kayu peneroka), atap zink, lantai simen/jubin'
+  - 'Saiz: Sederhana — lebih kecil dari rumah peneroka, tetapi lebih moden (konkrit, bukan kayu)'
+  - '3 bilik**:'
+  - 'Bilik tidur utama: Katil queen, almari, meja sisi, kipas siling, langsir tebal — bilik tidur Suraya, privasi'
   ciri_sensori:
     visual:
     - Dinding batu/konkrit, cat putih/pic — kuarters kerajaan, lebih moden dari rumah peneroka
@@ -182,6 +149,41 @@ lokasi:
     - 'Dapur Suraya: Masakan mudah - mi goreng, nasi goreng, telur - guru masak mudah'
     - 'Kopi/teh: Rutin malam guru - kafein untuk rancang pengajaran'
     - 'Selepas intim: Rasa peluh, bau pepek, bau air mani - bau yang Suraya cuci cepat (imej guru)'
+  prop:
+    ada:
+    - nama: cerek
+      simpan: dapur
+      guna: jamu
+      ruang: D1
+    - nama: buku sekolah
+      simpan: meja
+      guna: penanda guru
+      ruang: RT
+    - nama: tuala
+      simpan: bilik air
+      guna: mandi
+      ruang: BA1
+    boleh_ditambah:
+    - bantal tambahan
+    - selimut lipat
+    intim:
+    - nama: katil single
+      ruang: B1
+      simpan: B1
+      fungsi: tapak sempit
+      had: single, berkeriut
+      keadaan: terpakai
+    - nama: tikar
+      ruang: RT
+      simpan: ruang tamu
+      fungsi: alas lantai
+      had: nipis
+      keadaan: terpakai
+    cadangan:
+    - bantal tambahan
+    - selimut lipat
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   akses:
   - 'Akses penuh: #suraya (penghuni)'
   - 'Akses terhad: #nazri (sebagai "adik tunang Najmi" — sesekali datang bawa makanan), #najmi (tunang — jarang,
@@ -199,8 +201,6 @@ lokasi:
   - 'Unit sebelah (berkembar): Guru lain — dinding konkrit berkembar, bunyi tembus terhad (lebih baik dari papan)'
   - 'Sekolah: Berdekatan — bunyi loceng, kanak-kanak, kenderaan guru'
   - 'Kawasan sekitar: Kebun, sawah, pokok — kawasan luar bandar, jauh dari pekan'
-  pemilik:
-  - '- Status: Sewa kerajaan (guru ditempatkan, bukan milik sendiri)'
   garis_pandang:
     nampak:
     - laluan depan kuarters
@@ -218,11 +218,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat
-                    rancang pengajaran, tempat privasi malam
-                  nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat
-                    pembukaan, tempat dekati guru
+                jalan_cerita:
+                  per_watak:
+                    suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian;
+                      tempat rancang pengajaran, tempat privasi malam
+                    nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat
+                      pembukaan, tempat dekati guru
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -235,3 +238,8 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

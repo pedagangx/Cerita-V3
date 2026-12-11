@@ -13,14 +13,8 @@ lokasi:
   jenis: Asrama interkolegiat Universiti London (separa-privat)
   zon: london
   privasi: 4
-  penerangan_fizikal:
-  - Asrama interkolegiat Universiti London - 850 pelajar, pasangan, dan keluarga
-  - 'Tiga jenis penginapan: bilik tidur belajar tunggal (paling biasa), studio (postgrad), pangsapuri keluarga (Georgian
-    Terrace)'
-  - 'Bilik tidur belajar tunggal: cuci dalam bilik, tandas/mandi kongsi; ~10-12 m2'
-  - 'Studio: dapur kecil + bilik air persendirian'
-  - 'Tiga sayap: Sayap Utara (1963), Sayap Barat (1968), Georgian Terrace (sambungan)'
-  - Direnovasi 2002-03, dibuka semula 2003
+  pemilik:
+  - '- Status: Sewa (Amirah sebagai pelajar UoL - UCL/KCL)'
   pelan_lantai:
     susun_atur:
     - id: B1
@@ -75,37 +69,14 @@ lokasi:
       - nama: peti sejuk
       - nama: meja makan
     jumlah_bilik: 1
-  prop:
-    ada:
-    - nama: meja belajar
-      simpan: B1
-      guna: kerja
-      ruang: B1
-    - nama: komputer riba
-      simpan: B1
-      guna: komunikasi
-      ruang: B1
-    boleh_ditambah:
-    - bantal
-    - tuala
-    intim:
-    - nama: katil bujang
-      ruang: B1
-      simpan: B1
-      fungsi: tapak sempit
-      had: single
-      keadaan: terpakai
-    - nama: lantai
-      ruang: B1
-      simpan: B1
-      fungsi: alas
-      had: keras
-      keadaan: terpakai
-    cadangan:
-    - bantal
-    - tuala
-    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
-      pintar, tiada WhatsApp.
+  penerangan_fizikal:
+  - Asrama interkolegiat Universiti London - 850 pelajar, pasangan, dan keluarga
+  - 'Tiga jenis penginapan: bilik tidur belajar tunggal (paling biasa), studio (postgrad), pangsapuri keluarga (Georgian
+    Terrace)'
+  - 'Bilik tidur belajar tunggal: cuci dalam bilik, tandas/mandi kongsi; ~10-12 m2'
+  - 'Studio: dapur kecil + bilik air persendirian'
+  - 'Tiga sayap: Sayap Utara (1963), Sayap Barat (1968), Georgian Terrace (sambungan)'
+  - Direnovasi 2002-03, dibuka semula 2003
   ciri_sensori:
     visual:
     - 'Bloomsbury: Daerah sastera dan akademik - seni bina Georgian, taman dataran, pintu batu'
@@ -139,6 +110,37 @@ lokasi:
     rasa:
     - 'Kopi/teh: Mesin disediakan - rasa sarapan cepat sebelum kelas'
     - 'Selepas intim: Rasa peluh muda, syampu bandar - rasa asrama, bukan mewah'
+  prop:
+    ada:
+    - nama: meja belajar
+      simpan: B1
+      guna: kerja
+      ruang: B1
+    - nama: komputer riba
+      simpan: B1
+      guna: komunikasi
+      ruang: B1
+    boleh_ditambah:
+    - bantal
+    - tuala
+    intim:
+    - nama: katil bujang
+      ruang: B1
+      simpan: B1
+      fungsi: tapak sempit
+      had: single
+      keadaan: terpakai
+    - nama: lantai
+      ruang: B1
+      simpan: B1
+      fungsi: alas
+      had: keras
+      keadaan: terpakai
+    cadangan:
+    - bantal
+    - tuala
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   akses:
   - 'Akses penuh: #amirah (bilik persendirian)'
   - 'Akses terhad: #nazri (pelajar King''s College - sesetengah ruang kongsi)'
@@ -156,8 +158,6 @@ lokasi:
   - 'Selatan: Holborn (~8 minit) - Pusat/Piccadilly Baris'
   - 'Barat: British Muzium (~7 minit), British Perpustakaan (~12 minit)'
   - 'Berdekatan: UCL Bloomsbury (~18 minit berjalan), SOAS, LSE, Tavistock Square, Gordon Square'
-  pemilik:
-  - '- Status: Sewa (Amirah sebagai pelajar UoL - UCL/KCL)'
   garis_pandang:
     nampak:
     - koridor dari pintu
@@ -174,9 +174,12 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak
-                    Dato' di ruang biasa
+                jalan_cerita:
+                  per_watak:
+                    nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak
+                      Dato' di ruang biasa
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -189,3 +192,8 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

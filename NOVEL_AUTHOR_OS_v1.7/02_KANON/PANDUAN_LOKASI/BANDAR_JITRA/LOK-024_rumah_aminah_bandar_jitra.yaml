@@ -12,12 +12,7 @@ lokasi:
   zon: bandar_jitra
   privasi: 8
   era: 1996
-  penerangan_fizikal:
-  - Rumah teres satu tingkat, dinding cat berkeping, koridor lampu kekuningan
-  - Pintu depan ke ruang tamu; sofa tua kulit keras; sejadah dalam almari
-  - Dapur di belakang dengan meja makan dan peti ais
-  - Langsir belakang memandang langit biru menjelang Subuh
-  - Bilik air dengan kolah kecil dan pancuran, tiada cermin besar
+  pemilik: Rumah keluarga; suami Aminah pemilik
   pelan_lantai:
     jumlah_bilik: 2
     susun_atur:
@@ -127,6 +122,38 @@ lokasi:
       - nama: baldi
       - nama: gayung
     had_akses: Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Aminah dan suami
+    nota: Katil kahwin tidak dimasuki dalam Bab 09
+  - ruang: B2
+    fasa_1_1996: Kosong
+  penerangan_fizikal:
+  - Rumah teres satu tingkat, dinding cat berkeping, koridor lampu kekuningan
+  - Pintu depan ke ruang tamu; sofa tua kulit keras; sejadah dalam almari
+  - Dapur di belakang dengan meja makan dan peti ais
+  - Langsir belakang memandang langit biru menjelang Subuh
+  - Bilik air dengan kolah kecil dan pancuran, tiada cermin besar
+  ciri_sensori:
+    visual:
+    - cat berkeping
+    - lampu kekuningan koridor
+    - sofa tua
+    auditori:
+    - azan subuh jauh
+    - kipas siling
+    - bunyi peti ais
+    olfaktori:
+    - attar Aminah
+    - nasi dipanaskan
+    - sabun biasa
+    sentuhan:
+    - sofa keras
+    - lantai simen sejuk
+    - sejadah nipis
+    rasa:
+    - telur dadar
+    - air paip sejuk
   prop:
     ada:
     - nama: sejadah
@@ -171,26 +198,6 @@ lokasi:
     - selimut lipat
     - tuala besar
     kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - cat berkeping
-    - lampu kekuningan koridor
-    - sofa tua
-    auditori:
-    - azan subuh jauh
-    - kipas siling
-    - bunyi peti ais
-    olfaktori:
-    - attar Aminah
-    - nasi dipanaskan
-    - sabun biasa
-    sentuhan:
-    - sofa keras
-    - lantai simen sejuk
-    - sejadah nipis
-    rasa:
-    - telur dadar
-    - air paip sejuk
   akses:
     penuh:
     - Aminah
@@ -207,13 +214,6 @@ lokasi:
   ruang_bersebelahan:
   - 'Hadapan: koridor rumah teres'
   - 'Kiri dan kanan: rumah jiran guru'
-  pemilik: Rumah keluarga; suami Aminah pemilik
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Aminah dan suami
-    nota: Katil kahwin tidak dimasuki dalam Bab 09
-  - ruang: B2
-    fasa_1_1996: Kosong
   garis_pandang:
     nampak:
     - koridor depan dari ruang tamu
@@ -231,11 +231,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
-                tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
-                per_watak:
-                  aminah: pemilik ruang, guru yang tidur dengan murid
-                  nazri: tetamu lelaki di rumah guru
+                jalan_cerita:
+                  jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
+                  tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
+                  per_watak:
+                    aminah: pemilik ruang, guru yang tidur dengan murid
+                    nazri: tetamu lelaki di rumah guru
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -248,3 +251,8 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, LUAR, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

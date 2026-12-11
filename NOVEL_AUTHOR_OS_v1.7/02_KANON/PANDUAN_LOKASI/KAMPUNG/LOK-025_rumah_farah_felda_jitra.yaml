@@ -12,12 +12,7 @@ lokasi:
   zon: kampung
   privasi: 7
   era: 1996
-  penerangan_fizikal:
-  - Rumah kayu kampung satu tingkat, ruang tamu menghadap TV dan pemain video
-  - Sofa kulit keras, kerusi panjang, kain batik lipat di sisi
-  - Tirai boleh tarik pada tingkap ruang tamu
-  - Rak bawah TV menyimpan tumpukan surat khabar lama
-  - Gerai ikan keluarga sebelah; dapur di belakang
+  pemilik: Keluarga Farah; bapa Farah pemilik
   pelan_lantai:
     jumlah_bilik: 2
     susun_atur:
@@ -107,6 +102,37 @@ lokasi:
       - nama: kuali
       - nama: cerek
     had_akses: Tirai ruang tamu mengawal pandangan dari luar; rumah kosong hanya bila keluarga keluar
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Ibu bapa Farah
+  - ruang: B2
+    fasa_1_1996: Farah dan adik-adik
+  penerangan_fizikal:
+  - Rumah kayu kampung satu tingkat, ruang tamu menghadap TV dan pemain video
+  - Sofa kulit keras, kerusi panjang, kain batik lipat di sisi
+  - Tirai boleh tarik pada tingkap ruang tamu
+  - Rak bawah TV menyimpan tumpukan surat khabar lama
+  - Gerai ikan keluarga sebelah; dapur di belakang
+  ciri_sensori:
+    visual:
+    - TV berbunyi
+    - tirai gelap
+    - lampu ruang tamu malap
+    auditori:
+    - TV
+    - gerai ikan sebelah
+    - motorsikal lalu
+    olfaktori:
+    - bau ikan masin dari gerai
+    - sabun
+    - kain lama
+    sentuhan:
+    - sofa keras
+    - kain batik nipis
+    - lantai papan
+    rasa:
+    - air manis
+    - kuih
   prop:
     ada:
     - nama: pemain video dan tape
@@ -165,26 +191,6 @@ lokasi:
     - tuala
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - TV berbunyi
-    - tirai gelap
-    - lampu ruang tamu malap
-    auditori:
-    - TV
-    - gerai ikan sebelah
-    - motorsikal lalu
-    olfaktori:
-    - bau ikan masin dari gerai
-    - sabun
-    - kain lama
-    sentuhan:
-    - sofa keras
-    - kain batik nipis
-    - lantai papan
-    rasa:
-    - air manis
-    - kuih
   akses:
     penuh:
     - Farah
@@ -199,12 +205,6 @@ lokasi:
   ruang_bersebelahan:
   - 'Sebelah: gerai ikan keluarga'
   - 'Hadapan: jalan kampung'
-  pemilik: Keluarga Farah; bapa Farah pemilik
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Ibu bapa Farah
-  - ruang: B2
-    fasa_1_1996: Farah dan adik-adik
   garis_pandang:
     nampak:
     - jalan depan
@@ -222,11 +222,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
-                tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
-                per_watak:
-                  farah: Pemilik masa, perempuan yang malu tetapi menjemput
-                  nazri: Tetamu lelaki di rumah keluarga
+                jalan_cerita:
+                  jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
+                  tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
+                  per_watak:
+                    farah: Pemilik masa, perempuan yang malu tetapi menjemput
+                    nazri: Tetamu lelaki di rumah keluarga
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -239,3 +242,10 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Rak bawah TV menyimpan tumpukan surat khabar lama'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (LUAR, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

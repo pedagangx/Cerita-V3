@@ -13,13 +13,8 @@ lokasi:
   jenis: Rumah besar (privat, keluarga bangsawan)
   zon: london
   privasi: 9
-  penerangan_fizikal:
-  - Rumah besar luar bandar England — estet keluarga Clarke, bangsawan / tuan tanah
-  - Seni bina Georgia atau Victoria — batu, batu kapur, tingkap tinggi, cerobong batu.
-  - Taman luas — rumput terjaga, pokok oak tua, taman berbunga, laluan kerikil
-  - Pagar batu rendah — sempadan estet, gerbang besi tempa — penanda bangsawan
-  - Bilik tetamu — bilik besar, katil queen, perabot antik, langsir tebal — penanda estet
-  - Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan
+  pemilik:
+  - '- Status: Milik warisan (estet keluarga, turun-temurun)'
   pelan_lantai:
     jumlah_bilik: 3
     susun_atur:
@@ -144,6 +139,48 @@ lokasi:
       - nama: penyidai tuala
       - nama: tuala
       - nama: baldi
+  penerangan_fizikal:
+  - Rumah besar luar bandar England — estet keluarga Clarke, bangsawan / tuan tanah
+  - Seni bina Georgia atau Victoria — batu, batu kapur, tingkap tinggi, cerobong batu.
+  - Taman luas — rumput terjaga, pokok oak tua, taman berbunga, laluan kerikil
+  - Pagar batu rendah — sempadan estet, gerbang besi tempa — penanda bangsawan
+  - Bilik tetamu — bilik besar, katil queen, perabot antik, langsir tebal — penanda estet
+  - Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan
+  ciri_sensori:
+    visual:
+    - Rumah besar batu — Georgian/Victorian, tingkap tinggi, cerobong — penanda bangsawan
+    - Taman luas — rumput terjara, pokok oak tua, taman berbunga — penanda estet
+    - Perapian — kayu oak, api, kehangatan — penanda rumah luar bandar
+    - Perabot antik — kayu oak, kulit, potret keluarga — penanda warisan
+    - Laluan kerikil — batu kecil, kereta di kerikil — penanda kedatangan
+    - Langsir tebal — kain berat, tertutup — penanda privasi, penanda malam
+    - 'Cahaya: Lampu gantung, lilin (kadang-kala), cahaya semula jadi dari tingkap tinggi — penanda estet'
+    auditori:
+    - 'Bunyi estet: Senyap — luar bandar, tiada bandar, tiada siren; tetapi bukan senyap mati — alam'
+    - 'Bunyi taman: Burung, angin di pokok oak, daun — bunyi luar bandar England'
+    - 'Bunyi hujan: Hujan di batu, di tingkap, di bumbung — bunyi England, malar'
+    - 'Bunyi perapian: Kayu terbakar, letupan kecil — kehangatan, penanda rumah luar bandar'
+    - 'Bunyi kerikil: Kereta di laluan kerikil — penanda kedatangan, penanda risiko (siapa datang?)'
+    - 'Bunyi kakitangan: Langkah, pinggan, dapur — penanda kehadiran, penanda estet'
+    - 'Bunyi Sophia: Piano kadang-kala, suara lembut, ketawa — penanda anak perempuan'
+    olfaktori:
+    - 'Nota atas: Bau kayu oak — dari perabot, dari rak buku, dari pintu — bau estet Inggeris'
+    - 'Nota tengah: Bau taman — bunga, rumput, pokok — bau luar bandar England'
+    - 'Nota dasar: Bau hujan — batu basah, permukaan berturap basah, tanah basah — bau England, malar'
+    - 'Pagi: Bau taman (embun, bunga), kopi (kakitangan masak), kayu oak — pagi estet'
+    - 'Petang: Bau teh (Earl Kelabu), taman, kayu — petang Inggeris'
+    - 'Malam: Bau perapian (kayu terbakar), kayu oak, hujan — malam luar bandar'
+    - 'Bau keintinan: Mawar + kayu oak + teh Earl Kelabu + peluh — bau Sophia, bau estet, bau transgresi bangsawan'
+    - 'Bau selepas hujan: Batu basah, taman basah, kayu basah — bau England, lembap, berat'
+    sentuhan:
+    - 'Lantai: Kayu oak atau jubin batu — keras, sejuk, penanda warisan'
+    - 'Sofa: Kulit antik — lembut, dalam, sejuk — penanda estet'
+    - 'Katil: Tilam mahal, linen bersih, spring senyap — penanda bangsawan'
+    - 'Dinding: Batu atau plaster tebal — bunyi tidak tembus — penanda privasi akustik'
+    - 'Suhu: Pemanasan pusat + perapian — hangat, tetapi sejuk di luar (luar bandar England)'
+    - 'Pintu: Kayu oak tebal, berat — bunyi kedap, penanda warisan'
+    rasa:
+    - 'Kopi: Kopi import — pahit, kaya — penanda status'
   prop:
     ada:
     - nama: perapian
@@ -187,41 +224,6 @@ lokasi:
     - robe
     kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
       pintar, tiada WhatsApp.
-  ciri_sensori:
-    visual:
-    - Rumah besar batu — Georgian/Victorian, tingkap tinggi, cerobong — penanda bangsawan
-    - Taman luas — rumput terjara, pokok oak tua, taman berbunga — penanda estet
-    - Perapian — kayu oak, api, kehangatan — penanda rumah luar bandar
-    - Perabot antik — kayu oak, kulit, potret keluarga — penanda warisan
-    - Laluan kerikil — batu kecil, kereta di kerikil — penanda kedatangan
-    - Langsir tebal — kain berat, tertutup — penanda privasi, penanda malam
-    - 'Cahaya: Lampu gantung, lilin (kadang-kala), cahaya semula jadi dari tingkap tinggi — penanda estet'
-    auditori:
-    - 'Bunyi estet: Senyap — luar bandar, tiada bandar, tiada siren; tetapi bukan senyap mati — alam'
-    - 'Bunyi taman: Burung, angin di pokok oak, daun — bunyi luar bandar England'
-    - 'Bunyi hujan: Hujan di batu, di tingkap, di bumbung — bunyi England, malar'
-    - 'Bunyi perapian: Kayu terbakar, letupan kecil — kehangatan, penanda rumah luar bandar'
-    - 'Bunyi kerikil: Kereta di laluan kerikil — penanda kedatangan, penanda risiko (siapa datang?)'
-    - 'Bunyi kakitangan: Langkah, pinggan, dapur — penanda kehadiran, penanda estet'
-    - 'Bunyi Sophia: Piano kadang-kala, suara lembut, ketawa — penanda anak perempuan'
-    olfaktori:
-    - 'Nota atas: Bau kayu oak — dari perabot, dari rak buku, dari pintu — bau estet Inggeris'
-    - 'Nota tengah: Bau taman — bunga, rumput, pokok — bau luar bandar England'
-    - 'Nota dasar: Bau hujan — batu basah, permukaan berturap basah, tanah basah — bau England, malar'
-    - 'Pagi: Bau taman (embun, bunga), kopi (kakitangan masak), kayu oak — pagi estet'
-    - 'Petang: Bau teh (Earl Kelabu), taman, kayu — petang Inggeris'
-    - 'Malam: Bau perapian (kayu terbakar), kayu oak, hujan — malam luar bandar'
-    - 'Bau keintinan: Mawar + kayu oak + teh Earl Kelabu + peluh — bau Sophia, bau estet, bau transgresi bangsawan'
-    - 'Bau selepas hujan: Batu basah, taman basah, kayu basah — bau England, lembap, berat'
-    sentuhan:
-    - 'Lantai: Kayu oak atau jubin batu — keras, sejuk, penanda warisan'
-    - 'Sofa: Kulit antik — lembut, dalam, sejuk — penanda estet'
-    - 'Katil: Tilam mahal, linen bersih, spring senyap — penanda bangsawan'
-    - 'Dinding: Batu atau plaster tebal — bunyi tidak tembus — penanda privasi akustik'
-    - 'Suhu: Pemanasan pusat + perapian — hangat, tetapi sejuk di luar (luar bandar England)'
-    - 'Pintu: Kayu oak tebal, berat — bunyi kedap, penanda warisan'
-    rasa:
-    - 'Kopi: Kopi import — pahit, kaya — penanda status'
   akses:
   - 'Akses penuh: #sophia, keluarga Clarke (bapa, ibu, saudara)'
   - 'Akses terhad: #nazri (pelawat — akses sebagai "tetamu Sophia"), kakitangan estet (tukang kebun, pembantu)'
@@ -237,8 +239,6 @@ lokasi:
   - 'Hutan / padang: Di luar estet — luar bandar, senyap, tiada bandar'
   - 'Bilik tetamu: Bersebelahan bilik utama — dinding tebal, bunyi terhad'
   - 'Perpustakaan: Bersebelahan ruang tamu — kayu oak, senyap, privasi tinggi'
-  pemilik:
-  - '- Status: Milik warisan (estet keluarga, turun-temurun)'
   garis_pandang:
     nampak:
     - taman dan laluan kerikil
@@ -256,11 +256,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak;
-                    estet = beban dan kasih
-                  nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta
-                    dan kehilangan
+                jalan_cerita:
+                  per_watak:
+                    sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak;
+                      estet = beban dan kasih
+                    nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia
+                      cinta dan kehilangan
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -273,3 +276,10 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, BA1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

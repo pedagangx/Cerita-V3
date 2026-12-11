@@ -12,14 +12,27 @@ lokasi:
   jenis: Rumah (privat — keluarga)
   zon: kampung
   privasi: 6
-  penerangan_fizikal:
-  - Lot R132; varian 2; 5 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah kayu peneroka Felda, tingkat atas tanah (rumah panggung), berhampiran lorong utama — rumah asal 1 bilik,
-    ubah suai 5 bilik
-  - 'Ruang tamu: Sofa lama, meja kayu, TV, gambar keluarga — ruang keluarga, sempit'
-  - 'Dapur: dapur gas tabung, peti sejuk, periuk, kuali — dapur Halimah, mudah tetapi bersih'
-  - 'Halaman depan: Pagar kayu rendah, pokok bunga, kasut di pintu'
-  - 'Halaman belakang: Kain kering, pokok pisang, kebun kecil sayur — R151 Wahida berjiran di belakang'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, warisan keluarga)'
+  pemetaan_lot:
+    blok: 2
+    lorong: 2
+    baris: genap
+    lot_ke: 6
+    sempadan_x_m:
+    - 193.07
+    - 243.36
+    sempadan_y_m:
+    - 381.8
+    - 401.92
+    pusat_m:
+    - 218.22
+    - 391.86
+    pintu_hadapan: barat
+    belakang: timur
+    varian_rumah: 2
+    id_lot: R132
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   pelan_lantai:
     varian_rumah: 2
     jumlah_bilik: 5
@@ -182,6 +195,72 @@ lokasi:
       - nama: tuala
       - nama: baldi
       - nama: gayung
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Halimah; Megat apabila bermalam
+    nota_kerja_london_belum_bermula: Halimah; Megat apabila bermalam
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Megat suami; kehadiran fizikal bersyarat
+  - ruang: B2
+    fasa_1_1996: Naimah apabila bermalam
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Kediaman Naimah sendiri ialah R024
+  - ruang: B3
+    fasa_1_1996: Najmi apabila berada di rumah
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Najmi anggota tentera
+  - ruang: B4
+    fasa_1_1996: Najmuddin sebelum pindah
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Perpindahan masa depan belum diputuskan dalam peta
+  - ruang: B5
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: Nazri jika menetap; belum diputuskan
+    nota: Cadangan hanya untuk Bahagian 2
+  penerangan_fizikal:
+  - Lot R132; varian 2; 5 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah kayu peneroka Felda, tingkat atas tanah (rumah panggung), berhampiran lorong utama — rumah asal 1 bilik,
+    ubah suai 5 bilik
+  - 'Ruang tamu: Sofa lama, meja kayu, TV, gambar keluarga — ruang keluarga, sempit'
+  - 'Dapur: dapur gas tabung, peti sejuk, periuk, kuali — dapur Halimah, mudah tetapi bersih'
+  - 'Halaman depan: Pagar kayu rendah, pokok bunga, kasut di pintu'
+  - 'Halaman belakang: Kain kering, pokok pisang, kebun kecil sayur — R151 Wahida berjiran di belakang'
+  ciri_sensori:
+    visual:
+    - Dinding papan kayu gelap, kusam — peneroka asal, cat pudar
+    - 'Cahaya: Mentol 40W (asal); kemudian lampu biasa — ruang tamu terang, bilik gelap'
+    - Sofa lama, kain penutup — ruang tamu sempit, terlalu banyak barang untuk rumah kecil
+    - Gambar keluarga di dinding — gambar lama, tiada gambar Megat+Faridah (Faridah di rumah baharu)
+    - 'Bilik Halimah: Katil queen, almari 2 pintu, kipas siling — bilik seorang isteri yang ditinggalkan'
+    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen, mandi paip — bersambung dengan rumah'
+    auditori:
+    - Bunyi TV dari ruang tamu — drama Melayu, berita
+    - Bunyi motorsikal di lorong — budak balik sekolah, pekerja Felda balik
+    - Bunyi azan dari masjid Felda — dekat, jelas
+    - 'Bunyi jiran: TV, radio, perbualan — dinding papan nipis, bunyi tembus'
+    - 'Bunyi Halimah: Ketuk dapur, langkah di lantai papan, solat — bunyi rutin keluarga'
+    - 'Bunyi bilik air: Air paip, bunyi mandi — bersambung dengan rumah'
+    olfaktori:
+    - 'Bau tetap: Bau rumah + kain + sedikit manis bila dibangkitkan — bau Halimah'
+    - 'Bau kontekstual: Bau jantan muda (Nazri) di bilik lama, bau pepek ibu — bau terlarang'
+    - 'Bau dapur: Masakan Halimah — asam pedas, kari, ikan kering — mudah kampung'
+    - 'Bau bilik air: Zink berkarat, sabun biasa, air — bersambung, bukan moden penuh'
+    - 'Bau selepas hujan: Kayu basah, tanah, daun pisang'
+    sentuhan:
+    - Lantai papan berderak, tidak rata — peneroka asal
+    - Sofa lama, keras — bukan sofa mahal
+    - 'Katil queen bilik Halimah: Tilam biasa, spring bunyi bila bergerak'
+    - 'Suhu: Panas siang, sejuk malam (kipas siling di bilik hadapan)'
+    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
+    rasa:
+    - 'Dapur Halimah: Asam pedas, kari, ikan kering - mudah kampung, masakan ibu'
+    - 'Kopi O: Rutin pagi Halimah - kopi kampung, manis pekat, sebelum solat subuh'
+    - 'Kuih muih: Halimah buat kuih sesekali - kuih talam, kuih koci - rasa kampung'
+    - 'Selepas intim: Rasa peluh ibu, rasa kain basah - rasa terlarang, rasa pecah tabu tertinggi'
   prop:
     ada:
     - nama: katil queen
@@ -233,38 +312,6 @@ lokasi:
     - tuala bersih
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Dinding papan kayu gelap, kusam — peneroka asal, cat pudar
-    - 'Cahaya: Mentol 40W (asal); kemudian lampu biasa — ruang tamu terang, bilik gelap'
-    - Sofa lama, kain penutup — ruang tamu sempit, terlalu banyak barang untuk rumah kecil
-    - Gambar keluarga di dinding — gambar lama, tiada gambar Megat+Faridah (Faridah di rumah baharu)
-    - 'Bilik Halimah: Katil queen, almari 2 pintu, kipas siling — bilik seorang isteri yang ditinggalkan'
-    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen, mandi paip — bersambung dengan rumah'
-    auditori:
-    - Bunyi TV dari ruang tamu — drama Melayu, berita
-    - Bunyi motorsikal di lorong — budak balik sekolah, pekerja Felda balik
-    - Bunyi azan dari masjid Felda — dekat, jelas
-    - 'Bunyi jiran: TV, radio, perbualan — dinding papan nipis, bunyi tembus'
-    - 'Bunyi Halimah: Ketuk dapur, langkah di lantai papan, solat — bunyi rutin keluarga'
-    - 'Bunyi bilik air: Air paip, bunyi mandi — bersambung dengan rumah'
-    olfaktori:
-    - 'Bau tetap: Bau rumah + kain + sedikit manis bila dibangkitkan — bau Halimah'
-    - 'Bau kontekstual: Bau jantan muda (Nazri) di bilik lama, bau pepek ibu — bau terlarang'
-    - 'Bau dapur: Masakan Halimah — asam pedas, kari, ikan kering — mudah kampung'
-    - 'Bau bilik air: Zink berkarat, sabun biasa, air — bersambung, bukan moden penuh'
-    - 'Bau selepas hujan: Kayu basah, tanah, daun pisang'
-    sentuhan:
-    - Lantai papan berderak, tidak rata — peneroka asal
-    - Sofa lama, keras — bukan sofa mahal
-    - 'Katil queen bilik Halimah: Tilam biasa, spring bunyi bila bergerak'
-    - 'Suhu: Panas siang, sejuk malam (kipas siling di bilik hadapan)'
-    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
-    rasa:
-    - 'Dapur Halimah: Asam pedas, kari, ikan kering - mudah kampung, masakan ibu'
-    - 'Kopi O: Rutin pagi Halimah - kopi kampung, manis pekat, sebelum solat subuh'
-    - 'Kuih muih: Halimah buat kuih sesekali - kuih talam, kuih koci - rasa kampung'
-    - 'Selepas intim: Rasa peluh ibu, rasa kain basah - rasa terlarang, rasa pecah tabu tertinggi'
   akses:
   - 'Akses penuh: #halimah (penghuni)'
   - 'Akses terhad: #nazri (anak — kembali dari London, Bab 01), #megat (suami — jarang datang)'
@@ -280,53 +327,6 @@ lokasi:
   ruang_bersebelahan:
   - 'Hadapan barat: Lorong 2 Blok 2'
   - 'Belakang timur: jurang 30 m ke R151, rambutan, perigi, semak; laluan kaki sahaja'
-  pemilik:
-  - '- Status: Milik sendiri (rumah peneroka Felda, warisan keluarga)'
-  pemetaan_lot:
-    blok: 2
-    lorong: 2
-    baris: genap
-    lot_ke: 6
-    sempadan_x_m:
-    - 193.07
-    - 243.36
-    sempadan_y_m:
-    - 381.8
-    - 401.92
-    pusat_m:
-    - 218.22
-    - 391.86
-    pintu_hadapan: barat
-    belakang: timur
-    varian_rumah: 2
-    id_lot: R132
-    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Halimah; Megat apabila bermalam
-    nota_kerja_london_belum_bermula: Halimah; Megat apabila bermalam
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Megat suami; kehadiran fizikal bersyarat
-  - ruang: B2
-    fasa_1_1996: Naimah apabila bermalam
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Kediaman Naimah sendiri ialah R024
-  - ruang: B3
-    fasa_1_1996: Najmi apabila berada di rumah
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Najmi anggota tentera
-  - ruang: B4
-    fasa_1_1996: Najmuddin sebelum pindah
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Perpindahan masa depan belum diputuskan dalam peta
-  - ruang: B5
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: Nazri jika menetap; belum diputuskan
-    nota: Cadangan hanya untuk Bahagian 2
   garis_pandang:
     nampak:
     - halaman depan dan kasut di pintu dari lorong
@@ -346,11 +346,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi;
-                    sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
-                  nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu
-                    tertinggi
+                jalan_cerita:
+                  per_watak:
+                    halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri
+                      pergi; sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
+                    nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu
+                      tertinggi
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -363,3 +366,12 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Rumah kayu peneroka Felda, tingkat atas tanah (rumah panggung), berhampiran lorong utama — rumah
+    asal 1 bilik, ubah suai 5 bilik'
+  - 'CADANGAN: Ruang tamu: Sofa lama, meja kayu, TV, gambar keluarga — ruang keluarga, sempit'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, BA1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

@@ -12,14 +12,27 @@ lokasi:
   jenis: Rumah (separa privat)
   zon: kampung
   privasi: 6
-  penerangan_fizikal:
-  - Lot R003; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah papan peneroka Felda kecil, berhampiran gerai ikan — rumah asal 1 bilik, ubah suai 4 bilik
-  - 'Ruang tamu: Jadi ruang jual ikan — tong ikan, bakul, timbang, meja gerai'
-  - 'Dapur: dapur kecil, dapur gas tabung (ubah suai dari minyak tanah), peti sejuk satu pintu'
-  - 'Halaman depan: Tong ikan, bakul, timbang, meja gerai — gerai ikan beroperasi'
-  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
-    bilik air — bukan jubin penuh. Mandi paip. Sejuk, angin masuk'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, pinjaman AgroBank)'
+  pemetaan_lot:
+    blok: 3
+    lorong: 1
+    baris: ganjil
+    lot_ke: 2
+    sempadan_x_m:
+    - 0
+    - 50.29
+    sempadan_y_m:
+    - 20.12
+    - 40.24
+    pusat_m:
+    - 25.15
+    - 30.18
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 3
+    id_lot: R003
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   pelan_lantai:
     varian_rumah: 3
     jumlah_bilik: 4
@@ -161,6 +174,61 @@ lokasi:
       - nama: tuala
       - nama: baldi
       - nama: gayung
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Rozita + Lokman
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Rumah bersebelahan R001
+  - ruang: B2
+    fasa_1_1996: Anak sulung Rozita (7 tahun)
+    nota_kerja_london_belum_bermula: Anak sulung
+    nota_kerja_selepas_london_bersyarat: Anak sulung
+    nota: Anak sulung; nama belum ditetapkan
+  - ruang: B3
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: Kosong
+    nota_kerja_selepas_london_bersyarat: Kosong
+    nota: Anak bongsu (3 tahun) tidur dengan ibu bapa di B1
+  - ruang: B4
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+  penerangan_fizikal:
+  - Lot R003; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah papan peneroka Felda kecil, berhampiran gerai ikan — rumah asal 1 bilik, ubah suai 4 bilik
+  - 'Ruang tamu: Jadi ruang jual ikan — tong ikan, bakul, timbang, meja gerai'
+  - 'Dapur: dapur kecil, dapur gas tabung (ubah suai dari minyak tanah), peti sejuk satu pintu'
+  - 'Halaman depan: Tong ikan, bakul, timbang, meja gerai — gerai ikan beroperasi'
+  - 'Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
+    bilik air — bukan jubin penuh. Mandi paip. Sejuk, angin masuk'
+  ciri_sensori:
+    visual:
+    - Dinding cat hijau pudar, kusam — cat ubah suai
+    - Langsir nipis — bayang boleh nampak dari luar
+    - Bilik gelap siang (langsir tebal), terang malam (lampu koridor)
+    - 'Bilik air: Dinding zink berkarat (bukan jubin penuh), lantai simen — bersambung dengan rumah'
+    auditori:
+    - 'Bunyi kerja gerai: Pisau, ais, orang tawar ikan — dari halaman depan'
+    - Bunyi motorsikal lalu
+    - Bunyi kipas siling berderak
+    - 'Bunyi dari bilik sebelah: TV, radio Kedah FM — jiran rapat, dinding nipis'
+    - 'Bunyi bilik air: Air paip — bersambung dengan rumah'
+    olfaktori:
+    - 'Bau tetap: Ikan kering, ikan basah, ais — bau kerja gerai'
+    - 'Bau kontekstual: Bau jantan muda (Nazri) yang melekat di baju/tuala'
+    - 'Bau selepas mandi: Sabun ikan, air garam'
+    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
+    sentuhan:
+    - Lantai linoleum, licin, sejuk — ubah suai dari papan asal
+    - 'Katil bujang: Tilam nipis, spring bunyi bila bergerak'
+    - 'Suhu: Panas siang (gerai), sederhana malam'
+    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
+    rasa:
+    - 'Dapur Rozita: Masakan ikan pasar - ikan goreng, ikan masak asam, sambal ikan - rasa laut kampung'
+    - 'Kopi O: Rutin pagi pasar - kopi kampung sebelum buka gerai'
+    - 'Ikan: Ikan segar dari gerai - ikan kembung, ikan pari - rasa kerja, rasa hidup'
+    - 'Selepas intim: Rasa peluh, rasa ikan di tuala - bau kerja melekat di kulit'
   prop:
     ada:
     - nama: katil bujang
@@ -212,33 +280,6 @@ lokasi:
     - tuala bersih
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Dinding cat hijau pudar, kusam — cat ubah suai
-    - Langsir nipis — bayang boleh nampak dari luar
-    - Bilik gelap siang (langsir tebal), terang malam (lampu koridor)
-    - 'Bilik air: Dinding zink berkarat (bukan jubin penuh), lantai simen — bersambung dengan rumah'
-    auditori:
-    - 'Bunyi kerja gerai: Pisau, ais, orang tawar ikan — dari halaman depan'
-    - Bunyi motorsikal lalu
-    - Bunyi kipas siling berderak
-    - 'Bunyi dari bilik sebelah: TV, radio Kedah FM — jiran rapat, dinding nipis'
-    - 'Bunyi bilik air: Air paip — bersambung dengan rumah'
-    olfaktori:
-    - 'Bau tetap: Ikan kering, ikan basah, ais — bau kerja gerai'
-    - 'Bau kontekstual: Bau jantan muda (Nazri) yang melekat di baju/tuala'
-    - 'Bau selepas mandi: Sabun ikan, air garam'
-    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
-    sentuhan:
-    - Lantai linoleum, licin, sejuk — ubah suai dari papan asal
-    - 'Katil bujang: Tilam nipis, spring bunyi bila bergerak'
-    - 'Suhu: Panas siang (gerai), sederhana malam'
-    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
-    rasa:
-    - 'Dapur Rozita: Masakan ikan pasar - ikan goreng, ikan masak asam, sambal ikan - rasa laut kampung'
-    - 'Kopi O: Rutin pagi pasar - kopi kampung sebelum buka gerai'
-    - 'Ikan: Ikan segar dari gerai - ikan kembung, ikan pari - rasa kerja, rasa hidup'
-    - 'Selepas intim: Rasa peluh, rasa ikan di tuala - bau kerja melekat di kulit'
   akses:
   - 'Akses penuh: #rozita, #lokman'
   - 'Akses terhad: #nazri (sebagai "anak cheq Nek Odah", waktu siang)'
@@ -252,47 +293,6 @@ lokasi:
   - 'Hadapan timur: Lorong 1 Blok 3'
   - 'Utara: R001 (Nek Odah), lot bersebelahan'
   - 'Belakang barat: lorong belakang laterit'
-  pemilik:
-  - '- Status: Milik sendiri (rumah peneroka Felda, pinjaman AgroBank)'
-  pemetaan_lot:
-    blok: 3
-    lorong: 1
-    baris: ganjil
-    lot_ke: 2
-    sempadan_x_m:
-    - 0
-    - 50.29
-    sempadan_y_m:
-    - 20.12
-    - 40.24
-    pusat_m:
-    - 25.15
-    - 30.18
-    pintu_hadapan: timur
-    belakang: barat
-    varian_rumah: 3
-    id_lot: R003
-    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Rozita + Lokman
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Rumah bersebelahan R001
-  - ruang: B2
-    fasa_1_1996: Anak sulung Rozita (7 tahun)
-    nota_kerja_london_belum_bermula: Anak sulung
-    nota_kerja_selepas_london_bersyarat: Anak sulung
-    nota: Anak sulung; nama belum ditetapkan
-  - ruang: B3
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: Kosong
-    nota_kerja_selepas_london_bersyarat: Kosong
-    nota: Anak bongsu (3 tahun) tidur dengan ibu bapa di B1
-  - ruang: B4
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
   garis_pandang: Dari hadapan, Rozita boleh nampak akses depan R001; dari pintu belakang dia boleh nampak lorong
     belakang. Tingkap B2 Nazri tidak terlihat dari R003.
   risiko_intim:
@@ -305,11 +305,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang
-                    hidup semula
-                  nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko
-                    tinggi
+                jalan_cerita:
+                  per_watak:
+                    rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita
+                      yang hidup semula
+                    nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko
+                      tinggi
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -322,3 +325,13 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Rumah papan peneroka Felda kecil, berhampiran gerai ikan — rumah asal 1 bilik, ubah suai 4 bilik'
+  - 'CADANGAN: Dapur: dapur kecil, dapur gas tabung (ubah suai dari minyak tanah), peti sejuk satu pintu'
+  - 'CADANGAN: Bilik air**: Bersambung dengan rumah selepas ubah suai (bukan lagi di luar). Dinding zink bagi penyambungan
+    bilik air — bukan jubin penuh. Mandi paip. Sejuk, angin masuk'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

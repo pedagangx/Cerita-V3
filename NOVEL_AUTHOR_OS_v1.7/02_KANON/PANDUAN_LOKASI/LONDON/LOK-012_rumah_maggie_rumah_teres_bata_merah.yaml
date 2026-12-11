@@ -12,10 +12,8 @@ lokasi:
   jenis: Rumah teres dua tingkat (privat)
   zon: london
   privasi: 7
-  penerangan_fizikal:
-  - Fasad bata merah kemas, lantai berkilat, permaidani tebal, perabot kayu gelap
-  - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap jalan senyap
-  - Maggie tinggal lantai bawah; Nazri sewa bilik atas
+  pemilik:
+  - Maggie (tuan rumah wanita)
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -100,6 +98,19 @@ lokasi:
       - nama: penyidai tuala
       - nama: tuala
       - nama: baldi
+  penerangan_fizikal:
+  - Fasad bata merah kemas, lantai berkilat, permaidani tebal, perabot kayu gelap
+  - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap jalan senyap
+  - Maggie tinggal lantai bawah; Nazri sewa bilik atas
+  ciri_sensori:
+    bau:
+    - kayu gelap
+    - lilin vanila (baru dipadam)
+    - kopi Maggie
+    bunyi:
+    - langkah Maggie atas lantai kayu
+    - hujan atas tingkap
+    - kereta jauh
   prop:
     ada:
     - nama: permaidani tebal
@@ -143,15 +154,6 @@ lokasi:
     - bantal tambahan
     kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
       pintar, tiada WhatsApp.
-  ciri_sensori:
-    bau:
-    - kayu gelap
-    - lilin vanila (baru dipadam)
-    - kopi Maggie
-    bunyi:
-    - langkah Maggie atas lantai kayu
-    - hujan atas tingkap
-    - kereta jauh
   akses:
   - Maggie, Nazri (penyewa)
   - Sophia (pasangan Maggie — penggunaan bebas)
@@ -160,8 +162,6 @@ lokasi:
   - 1. Pintu hadapan bawah — pintu bata merah, ke jalan senyap
   - 2. Pintu belakang dapur — ke halaman belakang kecil
   - 3. Tangga dalam — naik ke bilik atas, satu-satunya laluan
-  pemilik:
-  - Maggie (tuan rumah wanita)
   garis_pandang:
     nampak:
     - jalan senyap dari bilik atas
@@ -179,7 +179,10 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+                jalan_cerita:
+                  jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -192,3 +195,10 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Maggie tinggal lantai bawah; Nazri sewa bilik atas'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, BA1, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

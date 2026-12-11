@@ -15,13 +15,8 @@ lokasi:
   jenis: Asrama/pangsapuri pelajar (separa-privat)
   zon: london
   privasi: 4
-  penerangan_fizikal:
-  - Asrama pelajar King's College London, 769 bilik ensuite, 7 tingkat
-  - Bangunan efisien tenaga - panel suria di bumbung (30+ panel)
-  - 'Bilik: ensuite (~10 m2), katil bujang (91x190 cm), meja, kerusi, almari, cucibasin'
-  - 'Dapur: gelombang mikro, ketuhar, peti sejuk/peti_sejuk - setiap pangsapuri ada dapur kongsi'
-  - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
-  - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
+  pemilik:
+  - '- Status: Sewa (Roslina sebagai wakil kerajaan / pensyarah)'
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -78,6 +73,44 @@ lokasi:
       - nama: sinki
       - nama: peti sejuk
       - nama: meja makan
+  penerangan_fizikal:
+  - Asrama pelajar King's College London, 769 bilik ensuite, 7 tingkat
+  - Bangunan efisien tenaga - panel suria di bumbung (30+ panel)
+  - 'Bilik: ensuite (~10 m2), katil bujang (91x190 cm), meja, kerusi, almari, cucibasin'
+  - 'Dapur: gelombang mikro, ketuhar, peti sejuk/peti_sejuk - setiap pangsapuri ada dapur kongsi'
+  - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
+  - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
+  ciri_sensori:
+    visual:
+    - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak tetapi bersih
+    - 'Tingkap: Pemandangan Great Dover Street - bas, teksi, pejalan kaki'
+    - 'Dapur kongsi: Bersih (ada pembersih), tetapi tanda pelajar - magnet peti sejuk, nota, jadual masak'
+    - 'Koridor: Lampu neon, pintu bilik berturut - asrama pelajar'
+    - 'Penerimaan: Meja kayu, senyap, CCTV - profesional tetapi bukan mewah'
+    - 'Tingkat 7: Pemandangan dari atas Southwark, Pecahan di latar'
+    auditori:
+    - 'Bunyi asrama: Langkah di koridor, pintu buka tutup, lif bunyi'
+    - 'Bunyi bandar: Bas di Great Dover Street, siren, kereta - malar'
+    - 'Bunyi dapur kongsi: Pinggan, kuali, perbualan pangsapuri-kawan - sesekali'
+    - 'Bunyi Daerah Pasaran: Jualan, perbualan, muzik - dari tingkap, siang'
+    - 'Bunyi kereta api: London Bridge Stesen - klakson, kereta api - dari kejauhan'
+    - 'Bunyi Roslina: TV BBC (berita), suara profesional di telefon, senyap bila kerja'
+    olfaktori:
+    - 'Bau tetap: Wangi pejabat (Roslina - parfum profesional, kain Melayu), sabun hotel'
+    - 'Bau kontekstual: Bau masak dapur kongsi (pelajar antarabangsa - kari, pasta, nasi)'
+    - 'Bau Daerah Pasaran: Kopi, bawang goreng, ikan asap, roti segar - dari tingkap siang'
+    - 'Bau Roslina bila ghairah: Manis - bau kain Melayu + peluh + parfum bercampur'
+    - 'Bau selepas mandi: Sabun, syampu biasa - bukan mewah'
+    sentuhan:
+    - 'Lantai: Linoleum atau karpet nipis - sejuk, keras (bukan kayu oak)'
+    - 'Katil bujang: Tilam nipis, spring bunyi bila bergerak - bukan tilam mahal'
+    - 'Meja: Kayu komposit, permukaan keras - tempat kerja, bukan tempat mewah'
+    - 'Dinding: Plaster cat putih, nipis - bunyi tembus dari bilik sebelah'
+    - 'Suhu: Pemanasan pusat, tetapi bilik kecil - cepat panas, cepat sejuk'
+    - 'Pintu: Ringan, kad kunci - bunyi klik, bukan bunyi berat'
+    rasa:
+    - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
+    - 'Selepas intim: Rasa peluh, rasa parfum profesional - bau melekat di bantal'
   prop:
     ada:
     - nama: meja belajar
@@ -115,37 +148,6 @@ lokasi:
     - selimut nipis
     kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
       pintar, tiada WhatsApp.
-  ciri_sensori:
-    visual:
-    - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak tetapi bersih
-    - 'Tingkap: Pemandangan Great Dover Street - bas, teksi, pejalan kaki'
-    - 'Dapur kongsi: Bersih (ada pembersih), tetapi tanda pelajar - magnet peti sejuk, nota, jadual masak'
-    - 'Koridor: Lampu neon, pintu bilik berturut - asrama pelajar'
-    - 'Penerimaan: Meja kayu, senyap, CCTV - profesional tetapi bukan mewah'
-    - 'Tingkat 7: Pemandangan dari atas Southwark, Pecahan di latar'
-    auditori:
-    - 'Bunyi asrama: Langkah di koridor, pintu buka tutup, lif bunyi'
-    - 'Bunyi bandar: Bas di Great Dover Street, siren, kereta - malar'
-    - 'Bunyi dapur kongsi: Pinggan, kuali, perbualan pangsapuri-kawan - sesekali'
-    - 'Bunyi Daerah Pasaran: Jualan, perbualan, muzik - dari tingkap, siang'
-    - 'Bunyi kereta api: London Bridge Stesen - klakson, kereta api - dari kejauhan'
-    - 'Bunyi Roslina: TV BBC (berita), suara profesional di telefon, senyap bila kerja'
-    olfaktori:
-    - 'Bau tetap: Wangi pejabat (Roslina - parfum profesional, kain Melayu), sabun hotel'
-    - 'Bau kontekstual: Bau masak dapur kongsi (pelajar antarabangsa - kari, pasta, nasi)'
-    - 'Bau Daerah Pasaran: Kopi, bawang goreng, ikan asap, roti segar - dari tingkap siang'
-    - 'Bau Roslina bila ghairah: Manis - bau kain Melayu + peluh + parfum bercampur'
-    - 'Bau selepas mandi: Sabun, syampu biasa - bukan mewah'
-    sentuhan:
-    - 'Lantai: Linoleum atau karpet nipis - sejuk, keras (bukan kayu oak)'
-    - 'Katil bujang: Tilam nipis, spring bunyi bila bergerak - bukan tilam mahal'
-    - 'Meja: Kayu komposit, permukaan keras - tempat kerja, bukan tempat mewah'
-    - 'Dinding: Plaster cat putih, nipis - bunyi tembus dari bilik sebelah'
-    - 'Suhu: Pemanasan pusat, tetapi bilik kecil - cepat panas, cepat sejuk'
-    - 'Pintu: Ringan, kad kunci - bunyi klik, bukan bunyi berat'
-    rasa:
-    - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
-    - 'Selepas intim: Rasa peluh, rasa parfum profesional - bau melekat di bantal'
   akses:
   - 'Akses penuh: #roslina (bilik persendirian)'
   - 'Akses terhad: #nazri (pelajar di bawah jagaan rasmi - akses sebagai "pelajar")'
@@ -162,8 +164,6 @@ lokasi:
   - 'Selatan: Great Dover Street - jalan sibuk, bas 21, 35, 40, 133, 168'
   - 'Barat: Pecahan (~10 minit berjalan), Tate Moden, shakespeare''s Glob (~15 minit)'
   - 'Berdekatan: Guy''s Campus, King''s College (~10 minit berjalan), Southwark Katedral'
-  pemilik:
-  - '- Status: Sewa (Roslina sebagai wakil kerajaan / pensyarah)'
   garis_pandang:
     nampak:
     - koridor dari pintu
@@ -181,11 +181,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu
-                    bilik
-                  nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar
-                    di bawah jagaan rasmi
+                jalan_cerita:
+                  per_watak:
+                    roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu
+                      bilik
+                    nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar
+                      di bawah jagaan rasmi
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -198,3 +201,8 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

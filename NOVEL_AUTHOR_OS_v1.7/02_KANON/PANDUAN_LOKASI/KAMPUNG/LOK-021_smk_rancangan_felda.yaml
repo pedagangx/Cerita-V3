@@ -14,20 +14,9 @@ lokasi:
   jenis: Sekolah menengah kebangsaan luar bandar (awam pada waktu sekolah; sunyi selepas waktu)
   zon: kampung
   privasi: 4
-  penerangan_fizikal:
-  - Sekolah menengah kebangsaan luar bandar Felda — dibina awal 1980-an, tiga blok dua tingkat, bumbung zink/asbestos,
-    cat putih dan kuning pudar
-  - 'Blok A (paling hadapan, berhampiran pintu pagar utama): Tingkat bawah — pejabat pentadbiran, bilik pengetua,
-    bilik guru kanan, bilik menunggu, bilik mesyuarat kecil, bilik rekod; Tingkat atas — bilik guru besar, bilik
-    cetak/fotokopi, bilik kaunseling, bilik disiplin, bilik simpanan fail'
-  - 'Blok B (tengah, bersambung dengan Blok A melalui koridor berbumbung): Tingkat bawah — bilik darjah Tingkatan
-    1–3; Tingkat atas — bilik darjah Tingkatan 4–6, termasuk bilik Tingkatan 6 Atas (kelas Nazri)'
-  - 'Blok C (paling belakang, menghadap padang): Tingkat bawah — makmal sains (fizik, kimia, biologi), bilik seni,
-    bilik muzik, bilik sukan; Tingkat atas — perpustakaan, bilik tayangan, bilik arkib, bilik mesyuarat besar'
-  - 'Padang besar di belakang Blok C: padang bola sepak, trek larian tanah merah, tiang gol, tiang ragbi, tiang
-    lompat tinggi'
-  - 'Bilik sukan (hujung Blok C tingkat bawah): stor peralatan (bola, jaring, tiang, raket, jersi), bilik persalinan
-    lelaki dan perempuan, bilik air pancuran untuk atlet, bilik simpan jersi dan kasut'
+  pemilik:
+  - 'Status: Sekolah kebangsaan bantuan penuh kerajaan (Kementerian Pendidikan Malaysia)'
+  - 'Tanah: Rancangan Felda Jitra — tanah kerajaan/Felda, bukan tanah persendirian'
   pelan_lantai:
     susun_atur:
     - id: BS
@@ -82,49 +71,20 @@ lokasi:
         keadaan: terpakai
       - nama: kerusi
     jumlah_bilik: 3
-  prop:
-    ada:
-    - nama: langsir pemisah
-      simpan: BS
-      guna: privasi
-      ruang: BS
-    - nama: bangku
-      simpan: BP
-      guna: duduk dan sandar
-      ruang: BP
-    - nama: katil bilik sakit
-      simpan: BS
-      guna: baring
-      ruang: BS
-    boleh_ditambah:
-    - tuala
-    - selimut
-    - tikar
-    intim:
-    - nama: katil bilik sakit
-      ruang: BS
-      simpan: BS
-      fungsi: tapak
-      had: single, tinggi
-      keadaan: terpakai
-    - nama: bangku persalinan
-      ruang: BP
-      simpan: BP
-      fungsi: duduk
-      had: keras, sempit
-      keadaan: terpakai
-    - nama: lantai stor
-      ruang: SA
-      simpan: SA
-      fungsi: berdiri atau alas
-      had: simen, berhabuk
-      keadaan: terpakai
-    cadangan:
-    - tuala
-    - selimut
-    - tikar
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
+  penerangan_fizikal:
+  - Sekolah menengah kebangsaan luar bandar Felda — dibina awal 1980-an, tiga blok dua tingkat, bumbung zink/asbestos,
+    cat putih dan kuning pudar
+  - 'Blok A (paling hadapan, berhampiran pintu pagar utama): Tingkat bawah — pejabat pentadbiran, bilik pengetua,
+    bilik guru kanan, bilik menunggu, bilik mesyuarat kecil, bilik rekod; Tingkat atas — bilik guru besar, bilik
+    cetak/fotokopi, bilik kaunseling, bilik disiplin, bilik simpanan fail'
+  - 'Blok B (tengah, bersambung dengan Blok A melalui koridor berbumbung): Tingkat bawah — bilik darjah Tingkatan
+    1–3; Tingkat atas — bilik darjah Tingkatan 4–6, termasuk bilik Tingkatan 6 Atas (kelas Nazri)'
+  - 'Blok C (paling belakang, menghadap padang): Tingkat bawah — makmal sains (fizik, kimia, biologi), bilik seni,
+    bilik muzik, bilik sukan; Tingkat atas — perpustakaan, bilik tayangan, bilik arkib, bilik mesyuarat besar'
+  - 'Padang besar di belakang Blok C: padang bola sepak, trek larian tanah merah, tiang gol, tiang ragbi, tiang
+    lompat tinggi'
+  - 'Bilik sukan (hujung Blok C tingkat bawah): stor peralatan (bola, jaring, tiang, raket, jersi), bilik persalinan
+    lelaki dan perempuan, bilik air pancuran untuk atlet, bilik simpan jersi dan kasut'
   ciri_sensori:
     visual:
     - Tiga blok dua tingkat, cat putih dan kuning pudar, bumbung zink berkarat di tepi
@@ -169,6 +129,49 @@ lokasi:
     - Air paip bilik air — rasa besi dan karat
     - Kopi bilik guru — pahit, manis, susu pekat
     - Kuih kantin — manis, berminyak, hangat
+  prop:
+    ada:
+    - nama: langsir pemisah
+      simpan: BS
+      guna: privasi
+      ruang: BS
+    - nama: bangku
+      simpan: BP
+      guna: duduk dan sandar
+      ruang: BP
+    - nama: katil bilik sakit
+      simpan: BS
+      guna: baring
+      ruang: BS
+    boleh_ditambah:
+    - tuala
+    - selimut
+    - tikar
+    intim:
+    - nama: katil bilik sakit
+      ruang: BS
+      simpan: BS
+      fungsi: tapak
+      had: single, tinggi
+      keadaan: terpakai
+    - nama: bangku persalinan
+      ruang: BP
+      simpan: BP
+      fungsi: duduk
+      had: keras, sempit
+      keadaan: terpakai
+    - nama: lantai stor
+      ruang: SA
+      simpan: SA
+      fungsi: berdiri atau alas
+      had: simen, berhabuk
+      keadaan: terpakai
+    cadangan:
+    - tuala
+    - selimut
+    - tikar
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   akses:
   - 'Akses penuh (waktu sekolah 7.30 pagi – 2.30 petang): murid, guru, kakitangan sokongan'
   - 'Akses terhad: ibu bapa (pejabat sahaja, perlu daftar), orang luar (kebenaran pengetua)'
@@ -199,9 +202,6 @@ lokasi:
   - 'Kanan: kawasan Felda, rumah peneroka, kedai kecil'
   - 'Bunyi dari luar: motorsikal dan trak Felda, kanak-kanak bermain, azan masjid kampung (jauh, samar), anjing
     menyalak'
-  pemilik:
-  - 'Status: Sekolah kebangsaan bantuan penuh kerajaan (Kementerian Pendidikan Malaysia)'
-  - 'Tanah: Rancangan Felda Jitra — tanah kerajaan/Felda, bukan tanah persendirian'
   garis_pandang:
     nampak:
     - koridor dari pintu bilik
@@ -221,16 +221,19 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru
-                  yang juga kerabatnya'
-                - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
-                - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan berwibawa
-                - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor bawah
-                  tangga, bilik persalinan — ruang sunyi di dalam institusi awam'
-                - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
-                - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang
-                  tidak berkunci — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
-                - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
+                  jalan_cerita:
+                  - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru
+                    yang juga kerabatnya'
+                  - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
+                  - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan berwibawa
+                  - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor bawah
+                    tangga, bilik persalinan — ruang sunyi di dalam institusi awam'
+                  - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
+                  - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang
+                    tidak berkunci — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
+                  - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -243,3 +246,11 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Sekolah menengah kebangsaan luar bandar Felda — dibina awal 1980-an, tiga blok dua tingkat, bumbung
+    zink/asbestos, cat putih dan kuning pudar'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (BP, BS, SA) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

@@ -12,12 +12,8 @@ lokasi:
   jenis: Awam (suci)
   zon: kampung
   privasi: 5
-  penerangan_fizikal:
-  - Masjid kampung kecil, satu tingkat, dinding batu, bumbung biru
-  - 'Ruang solat: saff kecil, tikar getah, kipas siling'
-  - 'Tempat wuduk: paip, simen basah'
-  - 'Halaman: pokok ketapang, kerusi batu, tapak kasut'
-  - Mimbar kayu, papan kenyataan
+  pemilik:
+  - '- Status: Wakaf'
   pelan_lantai:
     susun_atur:
     - id: RS
@@ -45,6 +41,36 @@ lokasi:
       perabot:
       - nama: pokok ketapang
       - nama: kerusi batu
+  penerangan_fizikal:
+  - Masjid kampung kecil, satu tingkat, dinding batu, bumbung biru
+  - 'Ruang solat: saff kecil, tikar getah, kipas siling'
+  - 'Tempat wuduk: paip, simen basah'
+  - 'Halaman: pokok ketapang, kerusi batu, tapak kasut'
+  - Mimbar kayu, papan kenyataan
+  ciri_sensori:
+    visual:
+    - Dinding batu kelabu, bumbung biru tua
+    - 'Cahaya: semula jadi dari tingkap tinggi, kecil'
+    - Tikar getah hijau, saff putih
+    - Mimbar kayu gelap, Quran di rehal
+    auditori:
+    - 'Azan: 5 kali sehari, dari corong'
+    - Bunyi tikar getah bila sujud
+    - 'Bunyi air wuduk: paip, simbas'
+    - Senyap selepas Isyak — hanya cengkerik
+    - 'Bunyi imam mengaji: surah, tartil'
+    olfaktori:
+    - 'Bau tetap: Bau masjid — kemenyan, tikar getah, kayu lama'
+    - 'Bau kontekstual: Bau peluh jemaah, bau minyak wangi lelaki, bau bumi basah selepas hujan'
+    - 'Bau selepas wuduk: Air, sabun, kesegahan'
+    sentuhan:
+    - 'Lantai simen: sejuk, keras'
+    - 'Tikar getah: licin, sedikit melekit'
+    - 'Suhu: Sejuk (bangunan batu, bayu)'
+    rasa:
+    - 'Air wuduk: Rasa air paip sejuk - kesegahan sebelum solat'
+    - 'Air zam-zam: Sesekali disediakan selepas solat Jumaat - rasa suci, rasa berkat'
+    - 'Kuih kenduri: Selepas solat Jumaat/ramadan - kuih muih jemaah, rasa komuniti'
   prop:
     ada:
     - nama: sejadah
@@ -80,30 +106,6 @@ lokasi:
     - selimut nipis
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Dinding batu kelabu, bumbung biru tua
-    - 'Cahaya: semula jadi dari tingkap tinggi, kecil'
-    - Tikar getah hijau, saff putih
-    - Mimbar kayu gelap, Quran di rehal
-    auditori:
-    - 'Azan: 5 kali sehari, dari corong'
-    - Bunyi tikar getah bila sujud
-    - 'Bunyi air wuduk: paip, simbas'
-    - Senyap selepas Isyak — hanya cengkerik
-    - 'Bunyi imam mengaji: surah, tartil'
-    olfaktori:
-    - 'Bau tetap: Bau masjid — kemenyan, tikar getah, kayu lama'
-    - 'Bau kontekstual: Bau peluh jemaah, bau minyak wangi lelaki, bau bumi basah selepas hujan'
-    - 'Bau selepas wuduk: Air, sabun, kesegahan'
-    sentuhan:
-    - 'Lantai simen: sejuk, keras'
-    - 'Tikar getah: licin, sedikit melekit'
-    - 'Suhu: Sejuk (bangunan batu, bayu)'
-    rasa:
-    - 'Air wuduk: Rasa air paip sejuk - kesegahan sebelum solat'
-    - 'Air zam-zam: Sesekali disediakan selepas solat Jumaat - rasa suci, rasa berkat'
-    - 'Kuih kenduri: Selepas solat Jumaat/ramadan - kuih muih jemaah, rasa komuniti'
   akses:
   - 'Akses penuh: Awam'
   - 'Waktu: Sepanjang masa (solat 5 waktu, Tadarus, Kuliah)'
@@ -111,8 +113,6 @@ lokasi:
   - 1. Pintu hadapan — pintu kayu besar, masuk ke ruang solat
   - 2. Pintu sisi — ke tempat wuduk
   - 3. Pintu belakang — ke tanah perkuburan kecil di belakang
-  pemilik:
-  - '- Status: Wakaf'
   garis_pandang:
     nampak:
     - halaman dari jalan
@@ -130,11 +130,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun
-                    yang tidak ikhlas
-                  nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
-                  halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+                jalan_cerita:
+                  per_watak:
+                    nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari
+                      ampun yang tidak ikhlas
+                    nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
+                    halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -147,3 +150,8 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (RS, TW) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

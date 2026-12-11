@@ -14,11 +14,20 @@ lokasi:
   zon: kampung
   privasi: 9
   era: 1965-1996
-  penerangan_fizikal:
-  - Rumah kayu cengal satu tingkat, lot penjuru; pintu hadapan timur, dua sisi pada lorong belakang
-  - Dapur kayu asal, kemudian gas dan peti sejuk; anjung dengan buaian lama dan kerusi rotan
-  - Bilik air bersambung selepas ubah suai, dinding zink berkarat, lantai simen
-  - Pokok mangga di belakang, pagar kayu rendah, tiada jiran di barat dan utara
+  pemilik: Warisan arwah Haji Nordin, peneroka generasi pertama Felda Jitra
+  pemetaan_lot:
+    blok: 3
+    lorong: 1
+    baris: ganjil
+    lot_ke: 1
+    id_lot: R001
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 1
+    pusat_m:
+    - 25.15
+    - 10.06
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   pelan_lantai:
     varian_rumah: 1
     jumlah_bilik: 4
@@ -169,6 +178,41 @@ lokasi:
         ciri: anyaman kasar bila digeser
         keadaan: terpakai
     had_akses: Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Nek Odah
+    selepas_london: BELUM_DIPUTUSKAN
+  - ruang: B2
+    fasa_1_1996: Nazri
+    selepas_london: BELUM_DIPUTUSKAN
+    nota: Tingkap barat, tidak kelihatan dari R003
+  - ruang: B3
+    fasa_1_1996: Tetamu bermalam
+    selepas_london: Tetamu bermalam
+    nota: Bilik tetamu tidur; urut dibuat di ruang tamu, bukan di sini
+  - ruang: B4
+    fasa_1_1996: Kosong
+    selepas_london: BELUM_DIPUTUSKAN
+  penerangan_fizikal:
+  - Rumah kayu cengal satu tingkat, lot penjuru; pintu hadapan timur, dua sisi pada lorong belakang
+  - Dapur kayu asal, kemudian gas dan peti sejuk; anjung dengan buaian lama dan kerusi rotan
+  - Bilik air bersambung selepas ubah suai, dinding zink berkarat, lantai simen
+  - Pokok mangga di belakang, pagar kayu rendah, tiada jiran di barat dan utara
+  ciri_sensori:
+    visual:
+    - Dinding kayu gelap berkilat minyak, mentol kuning 40W
+    - Tilam biru pudar di B2, tilam coklat di B3
+    auditori:
+    - Cengkerik, kipas papan berputar, kayu berderak bila sejuk
+    - Azan Masjid Al-Awab jelas, bukan sayup
+    olfaktori:
+    - Minyak urut serai dan kayu cendana, kayu lama, debu
+    - Selepas hujan: kayu basah, daun mangga
+    sentuhan:
+    - Lantai papan berderak dan tidak rata
+    - Tilam lembut tengah cekung; suhu sejuk malam
+    rasa:
+    - Masakan kampung, air rebusan herba, kopi O pekat
   prop:
     ada:
     - nama: botol minyak urut
@@ -225,21 +269,6 @@ lokasi:
     - tuala bersih
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Dinding kayu gelap berkilat minyak, mentol kuning 40W
-    - Tilam biru pudar di B2, tilam coklat di B3
-    auditori:
-    - Cengkerik, kipas papan berputar, kayu berderak bila sejuk
-    - Azan Masjid Al-Awab jelas, bukan sayup
-    olfaktori:
-    - Minyak urut serai dan kayu cendana, kayu lama, debu
-    - Selepas hujan: kayu basah, daun mangga
-    sentuhan:
-    - Lantai papan berderak dan tidak rata
-    - Tilam lembut tengah cekung; suhu sejuk malam
-    rasa:
-    - Masakan kampung, air rebusan herba, kopi O pekat
   akses:
     penuh:
     - '#nekodah'
@@ -258,35 +287,6 @@ lokasi:
   - 'Hadapan timur: Lorong 1 Blok 3'
   - 'Selatan: R003 Rozita, pusat 20.12 m'
   - 'Barat dan utara: lorong belakang laterit, tiada rumah'
-  pemilik: Warisan arwah Haji Nordin, peneroka generasi pertama Felda Jitra
-  pemetaan_lot:
-    blok: 3
-    lorong: 1
-    baris: ganjil
-    lot_ke: 1
-    id_lot: R001
-    pintu_hadapan: timur
-    belakang: barat
-    varian_rumah: 1
-    pusat_m:
-    - 25.15
-    - 10.06
-    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Nek Odah
-    selepas_london: BELUM_DIPUTUSKAN
-  - ruang: B2
-    fasa_1_1996: Nazri
-    selepas_london: BELUM_DIPUTUSKAN
-    nota: Tingkap barat, tidak kelihatan dari R003
-  - ruang: B3
-    fasa_1_1996: Tetamu bermalam
-    selepas_london: Tetamu bermalam
-    nota: Bilik tetamu tidur; urut dibuat di ruang tamu, bukan di sini
-  - ruang: B4
-    fasa_1_1996: Kosong
-    selepas_london: BELUM_DIPUTUSKAN
   garis_pandang:
     nampak:
     - sesiapa melalui lorong belakang dari B2
@@ -305,13 +305,16 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
-                  tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
-                  per_watak:
-                    nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
-                    nazri: Murid yang kini mengajar; pusat novel
-                    rozita: Tempat hidup semula, bukan rumah suami
-                    habibah: Tempat bayar dengan tubuh, bukan rumah warak
+                  jalan_cerita:
+                    jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
+                    tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
+                    per_watak:
+                      nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
+                      nazri: Murid yang kini mengajar; pusat novel
+                      rozita: Tempat hidup semula, bukan rumah suami
+                      habibah: Tempat bayar dengan tubuh, bukan rumah warak
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -324,3 +327,11 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Dapur kayu asal, kemudian gas dan peti sejuk; anjung dengan buaian lama dan kerusi rotan'
+  - 'CADANGAN: Bilik air bersambung selepas ubah suai, dinding zink berkarat, lantai simen'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, B3, RT) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11

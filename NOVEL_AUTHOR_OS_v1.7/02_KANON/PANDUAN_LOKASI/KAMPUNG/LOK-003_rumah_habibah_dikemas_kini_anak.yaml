@@ -12,14 +12,27 @@ lokasi:
   jenis: Rumah (privat)
   zon: kampung
   privasi: 6
-  penerangan_fizikal:
-  - Lot R042; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah kayu peneroka Felda sederhana, di Lorong 1 Blok 1, pokok rambutan di halaman — rumah asal 1 bilik, ubah
-    suai 4 bilik
-  - Kemas, teratur — Habibah warak, jaga kebersihan
-  - 'Dapur: bersih, wangi, tiada sampah; dapur gas tabung, peti sejuk'
-  - 'Ruang tamu: kerusi sofa, kain batik di kerusi, Quran di meja'
-  - 'Halaman: Pokok rambutan di hadapan, kebun kecil di belakang'
+  pemilik:
+  - '- Status: Milik sendiri (warisan arwah suami, peneroka Felda)'
+  pemetaan_lot:
+    blok: 1
+    lorong: 1
+    baris: genap
+    lot_ke: 1
+    sempadan_x_m:
+    - 329.75
+    - 380.04
+    sempadan_y_m:
+    - 0.0
+    - 20.12
+    pusat_m:
+    - 354.9
+    - 10.06
+    pintu_hadapan: barat
+    belakang: timur
+    varian_rumah: 3
+    id_lot: R042
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   pelan_lantai:
     varian_rumah: 3
     jumlah_bilik: 4
@@ -161,6 +174,65 @@ lokasi:
       - nama: tuala
       - nama: baldi
       - nama: gayung
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Habibah
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Habibah janda
+  - ruang: B2
+    fasa_1_1996: Normah
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Anak perempuan Habibah
+  - ruang: B3
+    fasa_1_1996: Anak lelaki 1
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Nama belum diputuskan
+  - ruang: B4
+    fasa_1_1996: Anak lelaki 2
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Nama belum diputuskan
+  penerangan_fizikal:
+  - Lot R042; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah kayu peneroka Felda sederhana, di Lorong 1 Blok 1, pokok rambutan di halaman — rumah asal 1 bilik, ubah
+    suai 4 bilik
+  - Kemas, teratur — Habibah warak, jaga kebersihan
+  - 'Dapur: bersih, wangi, tiada sampah; dapur gas tabung, peti sejuk'
+  - 'Ruang tamu: kerusi sofa, kain batik di kerusi, Quran di meja'
+  - 'Halaman: Pokok rambutan di hadapan, kebun kecil di belakang'
+  ciri_sensori:
+    visual:
+    - Dinding cat putih bersih, kemas — cat ubah suai
+    - Langsir tebal — gelap walaupun siang
+    - Cermin besar di bilik — Habibah mandi, pakai abaya, periksa diri
+    - Baju abaya di almari, tudung labuh tersangkut
+    - 'Bilik Normah: Meja belajar, rak buku, katil bujang — bilik budak perempuan'
+    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen, mandi paip — bersambung dengan rumah'
+    auditori:
+    - Sunyi — di Lorong 1 Blok 1
+    - Bunyi burung, daun rambutan
+    - Bunyi Normah dari bilik sebelah — belajar, ketawa, muzik — budak perempuan
+    - Bunyi anak lelaki dari bilik belakang (jika ada) — tidak penting
+    - Tiada bunyi lalu lalang
+    - 'Bunyi bilik air: Air paip, mandi — bersambung dengan rumah'
+    olfaktori:
+    - 'Bau tetap: Kemenyan (bakar setiap Jumaat), sabun lembut, kain bersih'
+    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya ada di rumah janda warak'
+    - 'Bau selepas intim: Bau peluh, bau pepek, bau air mani — bau yang Habibah cuci cepat'
+    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
+    sentuhan:
+    - Lantai papan, bersih, licin — peneroka asal, diubah suai dengan kayu baharu
+    - 'Katil queen: Tilam tebal, kain cadar bersih, bantal banyak'
+    - 'Suhu: Sejuk (rumah kayu, pokok teduh)'
+    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
+    rasa:
+    - 'Dapur Habibah: Masakan warak - sayur, ikan rebus, sup - mudah, bersih, janda warak'
+    - 'Kuih muih: Habibah buat kuih untuk jiran - kuih tradisi, rama-rama, kuih lapis'
+    - 'Kopi O: Rutin pagi Habibah - kopi kampung sebelum Quran'
+    - 'Selepas intim: Rasa peluh, rasa kemenyan di kulit - bau suci vs bau terlarang'
   prop:
     ada:
     - nama: katil queen
@@ -212,36 +284,6 @@ lokasi:
     - tuala bersih
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
-  ciri_sensori:
-    visual:
-    - Dinding cat putih bersih, kemas — cat ubah suai
-    - Langsir tebal — gelap walaupun siang
-    - Cermin besar di bilik — Habibah mandi, pakai abaya, periksa diri
-    - Baju abaya di almari, tudung labuh tersangkut
-    - 'Bilik Normah: Meja belajar, rak buku, katil bujang — bilik budak perempuan'
-    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen, mandi paip — bersambung dengan rumah'
-    auditori:
-    - Sunyi — di Lorong 1 Blok 1
-    - Bunyi burung, daun rambutan
-    - Bunyi Normah dari bilik sebelah — belajar, ketawa, muzik — budak perempuan
-    - Bunyi anak lelaki dari bilik belakang (jika ada) — tidak penting
-    - Tiada bunyi lalu lalang
-    - 'Bunyi bilik air: Air paip, mandi — bersambung dengan rumah'
-    olfaktori:
-    - 'Bau tetap: Kemenyan (bakar setiap Jumaat), sabun lembut, kain bersih'
-    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya ada di rumah janda warak'
-    - 'Bau selepas intim: Bau peluh, bau pepek, bau air mani — bau yang Habibah cuci cepat'
-    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
-    sentuhan:
-    - Lantai papan, bersih, licin — peneroka asal, diubah suai dengan kayu baharu
-    - 'Katil queen: Tilam tebal, kain cadar bersih, bantal banyak'
-    - 'Suhu: Sejuk (rumah kayu, pokok teduh)'
-    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
-    rasa:
-    - 'Dapur Habibah: Masakan warak - sayur, ikan rebus, sup - mudah, bersih, janda warak'
-    - 'Kuih muih: Habibah buat kuih untuk jiran - kuih tradisi, rama-rama, kuih lapis'
-    - 'Kopi O: Rutin pagi Habibah - kopi kampung sebelum Quran'
-    - 'Selepas intim: Rasa peluh, rasa kemenyan di kulit - bau suci vs bau terlarang'
   akses:
   - 'Akses penuh: #habibah, #normah (anak perempuan, 15), 2 anak lelaki (abang & adik Normah)'
   - 'Akses terhad: #nazri (sebagai "anak cheq Nek Odah", bawa ubat)'
@@ -255,48 +297,6 @@ lokasi:
   - 'Hadapan barat: Lorong 1 Blok 1'
   - 'Utara: sempadan blok; selatan: R044'
   - 'Belakang timur: batas lot, bukan lorong belakang'
-  pemilik:
-  - '- Status: Milik sendiri (warisan arwah suami, peneroka Felda)'
-  pemetaan_lot:
-    blok: 1
-    lorong: 1
-    baris: genap
-    lot_ke: 1
-    sempadan_x_m:
-    - 329.75
-    - 380.04
-    sempadan_y_m:
-    - 0.0
-    - 20.12
-    pusat_m:
-    - 354.9
-    - 10.06
-    pintu_hadapan: barat
-    belakang: timur
-    varian_rumah: 3
-    id_lot: R042
-    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Habibah
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Habibah janda
-  - ruang: B2
-    fasa_1_1996: Normah
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Anak perempuan Habibah
-  - ruang: B3
-    fasa_1_1996: Anak lelaki 1
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Nama belum diputuskan
-  - ruang: B4
-    fasa_1_1996: Anak lelaki 2
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Nama belum diputuskan
   garis_pandang:
     nampak:
     - halaman depan dan pintu hadapan dari lorong
@@ -316,11 +316,14 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                per_watak:
-                  habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik
-                    kemenyan
-                  nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai
-                    saksi
+                jalan_cerita:
+                  per_watak:
+                    habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik
+                      kemenyan
+                    nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai
+                      saksi
+                tema: null
+                per_watak: {}
               tema: null
               per_watak: {}
             tema: null
@@ -333,3 +336,11 @@ lokasi:
       per_watak: {}
     tema: null
     per_watak: {}
+  sejarah_kenangan:
+  - 'CADANGAN: Rumah kayu peneroka Felda sederhana, di Lorong 1 Blok 1, pokok rambutan di halaman — rumah asal 1
+    bilik, ubah suai 4 bilik'
+  nota_penulisan_jangan:
+  - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
+  - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
+  - Jangan letak aksi intim di luar ruang yang disenaraikan (B1) tanpa sebab naratif.
+  status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
