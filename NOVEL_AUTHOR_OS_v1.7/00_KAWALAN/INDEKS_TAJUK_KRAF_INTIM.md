@@ -248,7 +248,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `FASA 2: KETIKA (Respons, Eskalasi, Orgasma)` — 265
 - `2.1 Bahasa Tubuh Lelaki (Nazri)` — 415
 - `2.2 Bahasa Tubuh Wanita (Halimah)` — 644
-- `2.3 Eskalasi Bahasa Tubuh (DORONGAN Naik)` — 392
+- `2.3 Eskalasi Bahasa Tubuh (GAS Naik)` — 392
 - `2.4 Bahasa Tubuh Semasa Orgasma (Lelaki vs Wanita)` — 505
 - `2.5 Percanggahan Bahasa Tubuh (Konflik Semasa Seks)` — 629
 - `FASA 3: SELEPAS (Pemulihan, Jagaan Selepas, Perubahan Kuasa)` — 286
@@ -667,7 +667,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `5. Cara Tulis dengan Tunjuk-Bukan-Beritahu` — 46
 - `5.1 Emosi Melalui Tubuh` — 600
 - `5.2 Persepsi Berubah Melalui Perincian` — 724
-- `5.3 Rintangan Melalui Percanggahan` — 660
+- `5.3 Brek Melalui Percanggahan` — 660
 - `Panduan Transisi Sudut Pandangan: Beralih antara Watak dengan Licin dalam Orang Ketiga` — 546
 - `1. Definisi Transisi Sudut Pandangan` — 997
 - `2. Jenis Transisi` — 21
@@ -729,7 +729,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `3.3 Fokus Emosi, Bukan Fizikal` — 600
 - `4. Struktur Adegan Pertama` — 197
 - `4.1 Pencetus (Pencetus)` — 910
-- `4.2 Rintangan (Rintangan)` — 892
+- `4.2 Brek (Brek)` — 892
 - `4.3 Keinginan (Keinginan)` — 1102
 - `4.4 Sentuhan Pertama (Pertama Sentuhan)` — 905
 - `4.5 Reaksi (Reaksi)` — 977
@@ -902,7 +902,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `4.2 Kamus Tingkah Laku Penolakan` — 1424
 - `4.3 Penolakan Dalaman vs Penolakan Luaran` — 1658
 - `5. Kesan Penolakan kepada Watak yang Ditolak` — 239
-- `5.1 DORONGAN Turun` — 643
+- `5.1 GAS Turun` — 643
 - `5.2 Ego Tercedera` — 775
 - `5.3 Kesan kepada Dinamik Kuasa` — 665
 - `6. Kesan Penolakan kepada Formula Penerimaan` — 139
@@ -932,7 +932,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `1. Definisi: Apa Itu Konflik dalam Novel Ini` — 859
 - `Prinsip Asas` — 504
 - `2. Jenis Konflik` — 140
-- `2.1 Konflik Dalaman: BREK vs DORONGAN` — 2355
+- `2.1 Konflik Dalaman: BREK vs GAS` — 2355
 - `2.2 Konflik Luaran: Penemuan, Pasangan, Masyarakat` — 2214
 - `2.3 Konflik Moral: Dosa vs Keinginan` — 2532
 - `3. Peringkat Konflik` — 152
@@ -995,7 +995,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `6.1 Menurunkan Dosa` — 838
 - `6.2 Menurunkan Malu` — 888
 - `6.3 Menurunkan Risiko` — 825
-- `7. Dialog yang Menaikkan DORONGAN` — 122
+- `7. Dialog yang Menaikkan GAS` — 122
 - `7.1 Pujian yang Spesifik` — 557
 - `7.2 Pengakuan Keinginan` — 500
 - `7.3 Arahan yang Membina` — 594
@@ -1063,7 +1063,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `Semasa Menulis` — 404
 - `Selepas Menulis` — 304
 - `9. Contoh Dialog` — 20
-- `9.1 Adegan Harian (Skor Penerimaan: 25 — Rintangan)` — 662
+- `9.1 Adegan Harian (Skor Penerimaan: 25 — Brek)` — 662
 - `9.2 Adegan Intim (Skor Penerimaan: 55 — Bergelut)` — 1026
 - `9.3 Adegan Intim (Skor Penerimaan: 95 — Hampir Terima)` — 731
 - `10. Hubungan dengan Dokumen Lain` — 900
@@ -1961,7 +1961,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `9. Hubungan dengan Dokumen Lain` — 1298
 - `1. Pengenalan: Apa Itu Zon Erogen?` — 379
 - `Prinsip Asas` — 460
-- `Kaitan dengan DORONGAN dan Formula Penerimaan` — 689
+- `Kaitan dengan GAS dan Formula Penerimaan` — 689
 - `2. Zon Erogen Wanita: Katalog Terperinci` — 44
 - `2.1 Zon Utama` — 174
 - `2.1.1 Bibir` — 1527
@@ -1984,12 +1984,12 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `4.2 Cara Menulis Respons Fisiologi (Tunjuk-Bukan-Beritahu)` — 740
 - `5. Urutan Rangsangan: Dari Luar ke Dalam` — 44
 - `5.1 Prinsip Urutan` — 485
-- `5.2 Urutan dan DORONGAN` — 799
+- `5.2 Urutan dan GAS` — 799
 - `5.3 Urutan dan BREK` — 483
 - `5.4 Contoh Urutan dalam Adegan` — 1081
-- `6. Kaitan dengan DORONGAN dan Formula Penerimaan` — 52
-- `6.1 Rangsangan dan DORONGAN` — 653
-- `6.2 Urutan dan Bonus DORONGAN` — 412
+- `6. Kaitan dengan GAS dan Formula Penerimaan` — 52
+- `6.1 Rangsangan dan GAS` — 653
+- `6.2 Urutan dan Bonus GAS` — 412
 - `6.3 Pengetahuan Zon dan Komponen Ilmu` — 573
 - `6.4 Teknik dan Komponen Kaedah` — 571
 - `7. Senarai Semak Zon Erogen` — 720
@@ -2052,7 +2052,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `1. Gangguan Luar: Telefon, Pintu, Bunyi` — 1936
 - `2. Gangguan Dalaman: Satu Pihak Berhenti` — 2345
 - `3. Selepas Gangguan: Apa Yang Berlaku?` — 1121
-- `4. DORONGAN Selepas Gangguan: Turun, Tetapi Tidak Ke Sifar` — 1034
+- `4. GAS Selepas Gangguan: Turun, Tetapi Tidak Ke Sifar` — 1034
 - `5. Senarai Semak Adegan Terganggu` — 719
 
 ### `sistem-bahasa-tubuh.md` — 53597 aksara
@@ -2060,7 +2060,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `"Bahasa [pencetus: #bts]"` — 364
 - `1. Pengenalan: Apa Itu Zon Erogen?` — 379
 - `Prinsip Asas` — 460
-- `Kaitan dengan DORONGAN dan Formula Penerimaan` — 689
+- `Kaitan dengan GAS dan Formula Penerimaan` — 689
 - `2. Zon Erogen Wanita: Katalog Terperinci` — 44
 - `2.1 Zon Utama` — 174
 - `2.1.1 Bibir` — 1733
@@ -2083,12 +2083,12 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `4.2 Cara Menulis Respons Fisiologi (Tunjuk-Bukan-Beritahu)` — 740
 - `5. Urutan Rangsangan: Dari Luar ke Dalam` — 44
 - `5.1 Prinsip Urutan` — 485
-- `5.2 Urutan dan DORONGAN` — 799
+- `5.2 Urutan dan GAS` — 799
 - `5.3 Urutan dan BREK` — 483
 - `5.4 Contoh Urutan dalam Adegan` — 1081
-- `6. Kaitan dengan DORONGAN dan Formula Penerimaan` — 52
-- `6.1 Rangsangan dan DORONGAN` — 653
-- `6.2 Urutan dan Bonus DORONGAN` — 412
+- `6. Kaitan dengan GAS dan Formula Penerimaan` — 52
+- `6.1 Rangsangan dan GAS` — 653
+- `6.2 Urutan dan Bonus GAS` — 412
 - `6.3 Pengetahuan Zon dan Komponen Ilmu` — 573
 - `6.4 Teknik dan Komponen Kaedah` — 571
 - `7. Senarai Semak Zon Erogen` — 720
@@ -2141,48 +2141,48 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `Jadual Ringkasan Peristiwa` — 1625
 - `Contoh Pengiraan Adegan` — 1211
 
-### `sistem-dorongan-brek.md` — 81705 aksara
+### `sistem-gas-brek.md` — 81705 aksara
 
 - `"gas-brek [pencetus: #g]"` — 825
-- `1. Pengenalan: Mengapa DORONGAN dan BREK?` — 1011
+- `1. Pengenalan: Mengapa GAS dan BREK?` — 1011
 - `Kaitan dengan Formula Penerimaan` — 736
-- `2. Sistem DORONGAN: Gairah Seksual (Skala 1-10)` — 51
+- `2. Sistem GAS: Gairah Seksual (Skala 1-10)` — 51
 - `2.1 Definisi` — 384
-- `2.2 Tahap DORONGAN dan Penerangan` — 38
-- `DORONGAN 1: Neutral — Tiada Gairah` — 736
-- `DORONGAN 2: Samaran — Gairah Tidak Sedar` — 1032
-- `DORONGAN 3: Kebangkitan — Tubuh Sedar, Minda Menafikan` — 1029
-- `DORONGAN 4: Pengecaman — Sedar dan Bergelut` — 1216
-- `DORONGAN 5: Kegelisahan — Gairah Mengganggu Fungsi` — 1326
-- `DORONGAN 6: Kehilangan Kawalan Separuh — Tubuh Mengatasi Minda` — 1345
-- `DORONGAN 7: Penerimaan Tubuh — Tubuh Menerima Sepenuhnya` — 1216
-- `DORONGAN 8: Desakan — Keinginan Mendesak` — 1311
-- `DORONGAN 9: Kehilangan Diri — Hanya Tubuh dan Keinginan` — 1248
-- `DORONGAN 10: Klimaks dan Kepuasan Puncak` — 1351
-- `3. Sistem BREK: Benteng Rintangan Emosi & Ketakutan (Skala 1-10)` — 68
+- `2.2 Tahap GAS dan Penerangan` — 38
+- `GAS 1: Neutral — Tiada Gairah` — 736
+- `GAS 2: Samaran — Gairah Tidak Sedar` — 1032
+- `GAS 3: Kebangkitan — Tubuh Sedar, Minda Menafikan` — 1029
+- `GAS 4: Pengecaman — Sedar dan Bergelut` — 1216
+- `GAS 5: Kegelisahan — Gairah Mengganggu Fungsi` — 1326
+- `GAS 6: Kehilangan Kawalan Separuh — Tubuh Mengatasi Minda` — 1345
+- `GAS 7: Penerimaan Tubuh — Tubuh Menerima Sepenuhnya` — 1216
+- `GAS 8: Desakan — Keinginan Mendesak` — 1311
+- `GAS 9: Kehilangan Diri — Hanya Tubuh dan Keinginan` — 1248
+- `GAS 10: Klimaks dan Kepuasan Puncak` — 1351
+- `3. Sistem BREK: Benteng Brek Emosi & Ketakutan (Skala 1-10)` — 68
 - `3.1 Definisi` — 354
 - `3.2 Tahap BREK dan Penerangan` — 34
-- `BREK 1: Terbuka — Tiada Rintangan` — 566
-- `BREK 2: Hampir Tiada — Rintangan Samar` — 430
-- `BREK 3: Ringan — Rintangan Sedar Tetapi Lemah` — 526
-- `BREK 4: Sederhana Ringan — Rintangan Aktif Tetapi Boleh Diatasi` — 560
+- `BREK 1: Terbuka — Tiada Brek` — 566
+- `BREK 2: Hampir Tiada — Brek Samar` — 430
+- `BREK 3: Ringan — Brek Sedar Tetapi Lemah` — 526
+- `BREK 4: Sederhana Ringan — Brek Aktif Tetapi Boleh Diatasi` — 560
 - `BREK 5: Sederhana — Pertarangan Sebenar` — 586
-- `BREK 6: Sederhana Tinggi — Rintangan Mengatasi` — 521
-- `BREK 7: Tinggi — Rintangan Kuat` — 509
+- `BREK 6: Sederhana Tinggi — Brek Mengatasi` — 521
+- `BREK 7: Tinggi — Brek Kuat` — 509
 - `BREK 8: Sangat Tinggi — Panik dan Ketakutan` — 531
 - `BREK 9: Ekstrem — Pemutusan` — 448
 - `BREK 10: Maksimum — Kemusnahan` — 526
-- `4. Interaksi DORONGAN dan BREK` — 34
-- `4.1 Matriks DORONGAN-BREK` — 1957
+- `4. Interaksi GAS dan BREK` — 34
+- `4.1 Matriks GAS-BREK` — 1957
 - `4.2 Kombinasi Paling Menarik untuk Novel` — 856
-- `5. Cara Menulis Transisi DORONGAN dan BREK` — 46
-- `5.1 Transisi DORONGAN Naik` — 1281
+- `5. Cara Menulis Transisi GAS dan BREK` — 46
+- `5.1 Transisi GAS Naik` — 1281
 - `5.2 Transisi BREK Turun` — 1543
-- `5.3 Transisi Serentak: DORONGAN Naik + BREK Turun` — 1989
+- `5.3 Transisi Serentak: GAS Naik + BREK Turun` — 1989
 - `6. Kaitan dengan Formula Penerimaan` — 39
-- `6.1 Penukaran DORONGAN ke Dahaga` — 387
+- `6.1 Penukaran GAS ke Dahaga` — 387
 - `6.2 Penukaran BREK ke Jumlah Negatif` — 404
-- `6.3 DORONGAN dan BREK sebagai Alat Naratif` — 574
+- `6.3 GAS dan BREK sebagai Alat Naratif` — 574
 - `7. Senarai Semak Penulisan DORONGAN/BREK` — 1523
 - `1. Prinsip Teras: Skor Hidup di atas Watak Wanita` — 809
 - `2. Formula` — 131
@@ -2190,7 +2190,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `3. Peraturan Pengskoran` — 1166
 - `4. Pecahan Komponen` — 23
 - `4.1 Sisi Positif` — 21
-- `Dahaga / DORONGAN Semasa (0–30)` — 904
+- `Dahaga / GAS Semasa (0–30)` — 904
 - `Pencetus Biasa (0–20)` — 988
 - `Debaran Dilarang (0–25) — Komponen Tetap` — 1797
 - `Peluang (0–15)` — 668
@@ -2226,10 +2226,10 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `10.2 Senarai Semak Mimpi/Kilasan_balik/Fantasi` — 472
 - `10.3 Senarai Semak Konsistensi Merentasi Novel` — 571
 - `TRAJEKTORI SKOR PENERIMAAN` — 30
-- `Laluan Rintangan (Menurunkan Skor ke 0)` — 2154
+- `Laluan Brek (Menurunkan Skor ke 0)` — 2154
 - `Laluan Penerimaan (Menaikkan Skor ke 100+)` — 2431
 - `Syarat Kekal pada 101+ (Ketagihan)` — 405
-- `Jadual Interaksi DORONGAN-BREK-Penerimaan` — 441
+- `Jadual Interaksi GAS-BREK-Penerimaan` — 441
 - `Cadangan Peristiwa untuk Setiap Peralihan` — 1226
 - `PENGENALAN` — 797
 - `DIMENSI 1: KOGNITIF & LITERASI SEKSUAL` — 42
@@ -2306,8 +2306,8 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `5.1 Prinsip Umum` — 566
 - `5.2 Eskalasi Berperingkat` — 509
 - `5.3 Contoh Eskalasi Berperingkat` — 587
-- `6. Kaitan dengan DORONGAN dan BREK` — 38
-- `6.1 Tahap Tabu dan DORONGAN` — 414
+- `6. Kaitan dengan GAS dan BREK` — 38
+- `6.1 Tahap Tabu dan GAS` — 414
 - `6.2 Tahap Tabu dan BREK` — 633
 - `7. Senarai Semak Tahap Tabu` — 588
 - `8. Jadual Rujukan Pantas: Tahap Tabu` — 1159
@@ -2347,7 +2347,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `7. Kaitan dengan Formula Penerimaan` — 39
 - `7.1 Risiko dan Debaran Dilarang` — 927
 - `7.2 Risiko dan BREK` — 491
-- `7.3 Risiko dan DORONGAN` — 810
+- `7.3 Risiko dan GAS` — 810
 - `8. Senarai Semak Risiko` — 586
 - `9. Jadual Rujukan Pantas: Risiko` — 860
 
@@ -2371,7 +2371,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `4.2 Herba Pemanis` — 916
 - `4.3 Minyak Pemanis` — 725
 - `5. Cara Aplikasi Ilmu Pemanis dalam Novel` — 45
-- `5.1 Sebagai Pencetus DORONGAN` — 962
+- `5.1 Sebagai Pencetus GAS` — 962
 - `5.2 Sebagai Eskalasi Bertahap` — 878
 - `5.3 Sebagai Konflik Naratif` — 621
 - `6. Cara Menulis Adegan dengan Ilmu Pemanis (Tunjuk-Bukan-Beritahu)` — 70
@@ -2380,7 +2380,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `6.3 Contoh Adegan: Mandi Bunga` — 1416
 - `6.4 Contoh Adegan: Urut Minyak` — 1462
 - `7. Kaitan dengan Formula Penerimaan` — 39
-- `7.1 Peningkatan Dahaga (DORONGAN)` — 673
+- `7.1 Peningkatan Dahaga (GAS)` — 673
 - `7.2 Komponen Kaedah/Ilmu` — 488
 - `7.3 Aura + Ilmu Pemanis + Ilmu Penunduk` — 558
 - `8. Senarai Semak Penulisan Adegan Pemanis` — 881
@@ -2418,7 +2418,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `10. Amaran dan Batasan` — 26
 - `10.1 Jangan Jadikan Penunduk Sebagai Sihir` — 432
 - `10.2 Jangan Lupa Kos Moral` — 354
-- `10.3 Jangan Hapuskan Rintangan Sepenuhnya` — 840
+- `10.3 Jangan Hapuskan Brek Sepenuhnya` — 840
 - `1. Definisi dan Skop` — 24
 - `1.1 Apakah Doa dan Mantera dalam Konteks Jimak?` — 519
 - `1.2 Perbezaan Doa dan Mantera` — 663
@@ -2515,7 +2515,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `3. Peraturan Jagaan Selepas` — 31
 - `3.1 Jagaan Selepas Mandatori` — 585
 - `3.2 Jagaan Selepas Mempengaruhi Skor` — 1026
-- `3.3 Jagaan Selepas dan DORONGAN Selepas Klimaks` — 695
+- `3.3 Jagaan Selepas dan GAS Selepas Klimaks` — 695
 - `3.4 Jagaan Selepas dan BREK Selepas Klimaks` — 571
 - `4. Cara Menulis Jagaan Selepas dengan Tunjuk-Bukan-Beritahu` — 63
 - `4.1 Prinsip Asas` — 425
@@ -2661,7 +2661,7 @@ Bentuk rentetan (`laluan#Tajuk`) atau bentuk berstruktur kedua-duanya diterima. 
 - `bahasa-percakapan-bandar.md` — 2932 aksara
 - `contoh-kesilapan.md` — 3181 aksara
 - `daftar-petunjuk-awal.md` — 7510 aksara
-- `kajian-tabu-dorongan-brek.md` — 5012 aksara
+- `kajian-tabu-gas-brek.md` — 5012 aksara
 - `kedah.md` — 2193 aksara
 - `panduan-panjang-irama.md` — 6637 aksara
 - `panduan-peralihan.md` — 1635 aksara

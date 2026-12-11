@@ -227,16 +227,16 @@ Jagaan Selepas juga mempengaruhi komponen negatif:
 | Dingin | +3 hingga +5 | +2 hingga +4 |
 | Tiada | +5 hingga +8 | +4 hingga +6 |
 
-### 3.3 Jagaan Selepas dan DORONGAN Selepas Klimaks
+### 3.3 Jagaan Selepas dan GAS Selepas Klimaks
 
-Selepas klimaks, DORONGAN watak wanita akan turun. Jagaan Selepas mempengaruhi **seberapa cepat DORONGAN turun** dan **seberapa rendah ia turun**:
+Selepas klimaks, GAS watak wanita akan turun. Jagaan Selepas mempengaruhi **seberapa cepat GAS turun** dan **seberapa rendah ia turun**:
 
-| Jenis Jagaan Selepas | DORONGAN Selepas Klimaks | Pemulihan |
+| Jenis Jagaan Selepas | GAS Selepas Klimaks | Pemulihan |
 |-----------------|---------------------|-----------|
-| Penuh | Turun ke 4-5, kemudian stabil | DORONGAN kekal sederhana — watak masih rasa terhubung |
-| Minimum | Turun ke 2-3, kemudian stabil | DORONGAN turun rendah — watak rasa terpisah |
-| Dingin | Turun ke 1, mungkin 0 | DORONGAN turun ke neutral — watak rasa kosong |
-| Tiada | Turun ke 1, mungkin 0, mungkin negatif | DORONGAN turun dan BREK naik — watak rasa digunakan |
+| Penuh | Turun ke 4-5, kemudian stabil | GAS kekal sederhana — watak masih rasa terhubung |
+| Minimum | Turun ke 2-3, kemudian stabil | GAS turun rendah — watak rasa terpisah |
+| Dingin | Turun ke 1, mungkin 0 | GAS turun ke neutral — watak rasa kosong |
+| Tiada | Turun ke 1, mungkin 0, mungkin negatif | GAS turun dan BREK naik — watak rasa digunakan |
 
 ### 3.4 Jagaan Selepas dan BREK Selepas Klimaks
 
@@ -401,7 +401,7 @@ Selepas menulis setiap adegan intim, semak:
 - [ ] Adakah perbezaan antara sentuhan seksual dan sentuhan jagaan selepas jelas?
 - [ ] Adakah jagaan selepas mempengaruhi komponen negatif (Dosa, Malu)?
 - [ ] Adakah jagaan selepas dikira dalam kemas kini lejar?
-- [ ] Adakah jagaan selepas mempengaruhi DORONGAN dan BREK selepas klimaks?
+- [ ] Adakah jagaan selepas mempengaruhi GAS dan BREK selepas klimaks?
 - [ ] Adakah jagaan selepas sesuai dengan personaliti Protagonis?
 - [ ] Adakah respons watak wanita terhadap jagaan selepas ditunjukkan?
 - [ ] Adakah tiada penalti tiada-jagaan selepas (kecuali jika sengaja)?
@@ -410,12 +410,12 @@ Selepas menulis setiap adegan intim, semak:
 
 ## 8. Jadual Rujukan Pantas: Jagaan Selepas
 
-| Tahap | Nilai | Kesan DORONGAN | Kesan BREK | Kesan Dosa | Kesan Malu | Bila Gunakan |
+| Tahap | Nilai | Kesan GAS | Kesan BREK | Kesan Dosa | Kesan Malu | Bila Gunakan |
 |-------|-------|-----------|------------|------------|------------|--------------|
-| Penuh | +12 hingga +18 | DORONGAN kekal 4-5 | BREK -2-4 | Dosa -3-5 | Malu -2-4 | Adegan awal, selepas klimaks pertama, selepas adegan sengit |
-| Minimum | +5 hingga +9 | DORONGAN turun ke 2-3 | BREK kekal | Dosa -1-2 | Malu -1-2 | Adegan ringkas, masa terhad, fasa pertengahan |
-| Dingin | +1 hingga +4 (dengan penalti) | DORONGAN turun ke 1 | BREK +3-6 | Dosa +3-5 | Malu +2-4 | Protagonis sengaja, adegan terganggu, watak menolak |
-| Tiada | -12 hingga -22 | DORONGAN turun ke 0 | BREK +5-10 | Dosa +5-8 | Malu +4-6 | TIDAK DIGALAKKAN — penalti besar |
+| Penuh | +12 hingga +18 | GAS kekal 4-5 | BREK -2-4 | Dosa -3-5 | Malu -2-4 | Adegan awal, selepas klimaks pertama, selepas adegan sengit |
+| Minimum | +5 hingga +9 | GAS turun ke 2-3 | BREK kekal | Dosa -1-2 | Malu -1-2 | Adegan ringkas, masa terhad, fasa pertengahan |
+| Dingin | +1 hingga +4 (dengan penalti) | GAS turun ke 1 | BREK +3-6 | Dosa +3-5 | Malu +2-4 | Protagonis sengaja, adegan terganggu, watak menolak |
+| Tiada | -12 hingga -22 | GAS turun ke 0 | BREK +5-10 | Dosa +5-8 | Malu +4-6 | TIDAK DIGALAKKAN — penalti besar |
 
 ---
 

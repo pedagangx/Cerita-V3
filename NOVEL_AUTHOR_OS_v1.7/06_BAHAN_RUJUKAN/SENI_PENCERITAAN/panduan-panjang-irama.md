@@ -68,7 +68,7 @@ perkembangan beransur-ansur di fasa pendekatan TIDAK boleh curi masa daripada fa
 
 - **Perlahan** = ayat panjang, deskriptif, deria penuh
 - **Pantas** = ayat pendek, tindakan, dialog
-- **Berhenti-sekejap** = DORONGAN melonjak, kejutan
+- **Berhenti-sekejap** = GAS melonjak, kejutan
 - **Gelombang** = beberapa putaran, naik turun
 
 ## Contoh: Rozita Rindu 4 Tahun

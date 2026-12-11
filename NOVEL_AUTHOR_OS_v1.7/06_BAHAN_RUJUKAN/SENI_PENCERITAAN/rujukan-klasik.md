@@ -156,7 +156,7 @@ INTEGRASI: Seni Cinta & Etika
 - Teknik sebagai ilmu, bukan sekadar nafsu
 - 64 seni sebagai struktur untuk adegan
 
-KOMPONEN DORONGAN:
+KOMPONEN GAS:
 - G (Gaya): Seni dan teknik dari Kama Sutra
 - A (Aksi): Tindakan fizikal yang terkawal
 - S (Suasana): Atmosfera dari tradisi India
@@ -407,9 +407,9 @@ ANAK:
 - Tarikan peluang: "Kami berdua sahaja"
 
 FORMULA PENERIMAAN:
-TABU + DORONGAN vs BREK + MORAL DILEMA
+TABU + GAS vs BREK + MORAL DILEMA
 - Tabu mencipta BREK awal
-- DORONGAN mencipta tarikan
+- GAS mencipta tarikan
 - Moral Dilema mencipta konflik
 - Risiko mencipta ketegangan
 ```
@@ -479,10 +479,10 @@ APLIKASI: Setiap tahap sebagai bab/perkembangan
 
 **Struktur Formula:**
 ```
-FORMULA PENERIMAAN = DORONGAN + BREK + TABU + MORAL DILEMA + RISIKO
+FORMULA PENERIMAAN = GAS + BREK + TABU + MORAL DILEMA + RISIKO
 
 DIMANA:
-- DORONGAN = Gaya + Aksi + Suasana
+- GAS = Gaya + Aksi + Suasana
 - BREK = Batasan + Risiko + Eksplisit + Kesan
 - TABU = Asal + Pencegahan + Penjelasan
 - MORAL DILEMA = Nilai + Konflik + Keputusan
@@ -493,9 +493,9 @@ DIMANA:
 
 | Komponen | Sumber Klasik | Sumber Moden |
 |----------|---------------|--------------|
-| **DORONGAN - Gaya** | Kama Sutra (64 kala) | Psikologi estetika |
-| **DORONGAN - Aksi** | Ananga Ranga (posisi) | Kinesiologi |
-| **DORONGAN - Suasana** | Serat Centhini (ritual) | Psikologi atmosfera |
+| **GAS - Gaya** | Kama Sutra (64 kala) | Psikologi estetika |
+| **GAS - Aksi** | Ananga Ranga (posisi) | Kinesiologi |
+| **GAS - Suasana** | Serat Centhini (ritual) | Psikologi atmosfera |
 | **BREK - Batasan** | Assikalaibineng (siri') | Persaudaraan isyarat |
 | **BREK - Risiko** | Hukum tradisional | Risiko undang-undang |
 | **BREK - Eksplisit** | Harum Taman | Standard penulisan |
@@ -547,7 +547,7 @@ INTEGRASI:
 - Penunduk = kemampuan mempengaruhi
 - Bukan paksaan, tetapi tarikan
 - Komponen dalam Aura watak
-- Faktor dalam DORONGAN (Gaya)
+- Faktor dalam GAS (Gaya)
 ```
 
 **Sistem Aura:**
@@ -608,7 +608,7 @@ Penerimaan Awal: Menafikan, memadamkan fikiran
 ```
 GUNAKAN:
 - TABU: Backstory pemisahan
-- DORONGAN: Ilmu pemanis ibu, aura anak
+- GAS: Ilmu pemanis ibu, aura anak
 - BREK: Nilai keluarga, hukum agama
 - MORAL DILEMA: Konflik dalaman
 - RISIKO: Risiko sosial
@@ -616,7 +616,7 @@ GUNAKAN:
 CONTOH:
 FORMULA PENERIMAAN: Awal (Bab 1-5)
 TABU: Lemah (pemisahan usia kritikal)
-DORONGAN: 4/10 "Tunjukkan minimum, masih kabur."
+GAS: 4/10 "Tunjukkan minimum, masih kabur."
 BREK: 9/10 (batasan kuat - agama, keluarga)
 MORAL DILEMA: 8/10 (konflik dalaman kuat)
 RISIKO: 7/10 (risiko tinggi jika terbongkar)
@@ -628,14 +628,14 @@ KEPUTUSAN: Menolak, memadamkan fikiran
 ```
 SEIRING PLOT:
 - TABU: Tetap lemah (konsisten)
-- DORONGAN: Meningkat (tarikan bertambah)
+- GAS: Meningkat (tarikan bertambah)
 - BREK: Berkurang (batasan mula rapuh)
 - MORAL DILEMA: Meningkat (konflik lebih rumit)
 - RISIKO: Berubah-ubah (mengikut situasi)
 
 FORMULA PENERIMAAN: Pertengahan (Bab 6-10)
 TABU: Lemah (konsisten)
-DORONGAN: 7/10 (tarikan kuat)
+GAS: 7/10 (tarikan kuat)
 BREK: 6/10 (batasan mula rapuh)
 MORAL DILEMA: 9/10 (konflik maksimum)
 RISIKO: 8/10 (risiko tinggi)
@@ -647,7 +647,7 @@ KEPUTUSAN: Teragak-agak, eksperimen kecil
 ```
 FORMULA PENERIMAAN: Orgasma (Bab 11-15)
 TABU: Lemah (konsisten)
-DORONGAN: 9/10 (tarikan sangat kuat)
+GAS: 9/10 (tarikan sangat kuat)
 BREK: 3/10 (batasan hampir hilang)
 MORAL DILEMA: 10/10 (konflik puncak)
 RISIKO: 9/10 (risiko maksimum)
@@ -656,7 +656,7 @@ KEPUTUSAN: Tindakan berlaku
 
 FORMULA PENERIMAAN: Resolusi (Bab 16+)
 TABU: Lemah (konsisten)
-DORONGAN: 8/10 (tarikan masih ada)
+GAS: 8/10 (tarikan masih ada)
 BREK: 7/10 (batasan kembali - rasa salah)
 MORAL DILEMA: 9/10 (penyesalan/terima)
 RISIKO: 10/10 (jika terbongkar)
@@ -826,7 +826,7 @@ Aura: 8/10
 ## FORMULA PENERIMAAN [DINAMIK]
 ### Fasa 1: Awal (Bab 1-5)
 TABU: Lemah (backstory pemisahan)
-DORONGAN: 4/10 (tarikan minimum)
+GAS: 4/10 (tarikan minimum)
 BREK: 9/10 (batasan kuat)
 MORAL DILEMA: 8/10
 RISIKO: 7/10
@@ -834,7 +834,7 @@ KEPUTUSAN: Menolak
 
 ### Fasa 2: Pertengahan (Bab 6-10)
 TABU: Lemah (konsisten)
-DORONGAN: 7/10 (tarikan bertambah)
+GAS: 7/10 (tarikan bertambah)
 BREK: 6/10 (batasan rapuh)
 MORAL DILEMA: 9/10
 RISIKO: 8/10

@@ -592,7 +592,7 @@ Watak 30–50 telah mengalami kehilangan. Ini mungkin tidak *mendominasi* adegan
    ↓
 2. Pencetus (Picu — boleh dalaman atau luaran)
    ↓
-3. Rintangan (Watak menentang atau menahan)
+3. Brek (Watak menentang atau menahan)
    ↓
 4. Titik pecah (Detik pelepasan dari kawalan)
    ↓

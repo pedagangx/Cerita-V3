@@ -393,9 +393,15 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya,
-                          ilmu); ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang
-                          sunyi yang berasingan dari dunia luar
+                        jalan_cerita:
+                          jalan_cerita:
+                            jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya,
+                              ilmu); ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang
+                              sunyi yang berasingan dari dunia luar
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

@@ -27,9 +27,9 @@ Jangan beritahu pembaca bahawa persepsi watak berubah. Tunjukkan melalui butiran
 **Betul:**
 > Halimah memandang tangan Nazri. Tangan yang — tangan yang besar. Bukan — bukan tangan yang dia kenal. Bukan tangan kecil yang memegang jarinya ketika menyeberang jalan. Tangan ini — tangan ini besar. Tangan ini ada urat. Tangan ini dipanggil. Tangan ini — tangan ini lelaki. Dan "lelaki" itu — "lelaki" itu bukan anak. Dan bukan anak itu — bukan anak itu berlaku. Berlaku di mata, di pandang, di — di tempat yang Halimah tidak mahu pergi.
 
-### 5.3 Rintangan Melalui Percanggahan
+### 5.3 Brek Melalui Percanggahan
 
-Jangan beritahu pembaca bahawa watak menolak. Tunjukkan melalui percanggahan antara kata dan tubuh, antara keinginan dan rintangan.
+Jangan beritahu pembaca bahawa watak menolak. Tunjukkan melalui percanggahan antara kata dan tubuh, antara keinginan dan brek.
 
 **Salah:**
 > Halimah berkata "jangan" tetapi dia sebenarnya mahu Nazri meneruskan.

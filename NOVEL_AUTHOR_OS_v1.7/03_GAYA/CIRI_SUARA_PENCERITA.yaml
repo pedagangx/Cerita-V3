@@ -47,6 +47,10 @@ positif_contoh:
 - "'Nek rasa bukan suis hang mati, tapi laki hang yang tak pandai cari.' (dialog loghat Kedah Nek Odah — label ringan)"
 - '''Untuk apa Nek bagi Rie semua ni?'' (dialog Nazri — ganti diri Rie, bukan aku)'
 - "'Nek, sampai bila nak tumbuk tu? Pergi rehat sat, Rie ambil alih.' (loghat Kedah melalui irama ayat — pergi/sat/nak — bukan ejaan songsang, bukan ayat sekolah)"
+nota_panggilan: >-
+  Contoh 'Rie' di atas ialah Nazri menyebut DIRI. Itu kekal. Panggilan orang lain
+  KEPADA Nazri berbeza: keluarga guna 'Ayie', rakan dan luar guna 'Rie'. Rujuk
+  00_KAWALAN/MATRIKS_PANGGILAN.yaml. Abang Rie = adik muda.
 negatif_contoh:
 - '''Rozita berasa cemburu dan terangsang pada masa yang sama.'' (memberitahu tanpa
   menunjukkan)'

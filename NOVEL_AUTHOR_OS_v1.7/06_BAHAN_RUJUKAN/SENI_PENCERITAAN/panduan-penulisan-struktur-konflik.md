@@ -669,7 +669,7 @@ Apabila jumlah BREK (Dosa + Malu + Risiko) melebihi jumlah positif, watak menola
 - Selepas menolak, watak mungkin menarik diri dan memproses — ini adalah momen susulan yang penting
 
 **Kesan kepada Formula:**
-- Skor Penerimaan rendah (biasanya di bawah 40) — watak berada dalam zon Rintangan
+- Skor Penerimaan rendah (biasanya di bawah 40) — watak berada dalam zon Brek
 - Jika penolakan berlaku walaupun skor tinggi, ini menunjukkan bahawa ada faktor lain yang tidak dikira — tambah peristiwa naratif yang menjelaskan
 
 ### 3.2 Dosa (Rasa bersalah)
@@ -775,11 +775,11 @@ Perhatikan: Tiada kata "menolak." Tiada kata "rasa bersalah." Hanya tubuh yang m
 
 Penolakan tidak berakhir apabila watak menolak. Ia bermula dari situ. Kesan kepada watak yang ditolak — dalam konteks novel ini, biasanya Nazri — adalah bahagian penting adegan dan dinamik.
 
-### 5.1 DORONGAN Turun
+### 5.1 GAS Turun
 
-Apabila Nazri ditolak, dahaga (DORONGAN)nya turun. Tetapi cara ia turun bergantung kepada jenis penolakan:
+Apabila Nazri ditolak, dahaga (GAS)nya turun. Tetapi cara ia turun bergantung kepada jenis penolakan:
 
-| Jenis Penolakan | Kesan DORONGAN Nazri | Tempoh |
+| Jenis Penolakan | Kesan GAS Nazri | Tempoh |
 |-----------------|-------------------|--------|
 | Lembut | Turun sedikit — kekeliruan, bukan kecederaan | Sementara — boleh pulih dalam jam |
 | Tegas | Turun sederhana — kesedaran bahawa garis itu nyata | Sederhana — boleh mengambil hari |
@@ -1005,7 +1005,7 @@ Halimah (48-52) dan Nazri (18-22) telah mengalami beberapa momen intim — sentu
 | **Tunjuk-bukan-beritahu** | Tiada kata "menolak," "bersalah," "takut." Hanya tindakan: pinggan, tangan, jarak, air |
 | **Konflik dalaman** | Ditunjukkan melalui jari kelingking yang menggeletar (tubuh mahu), "jangan" (mulut menolak), tangan di pinggang selepas Nazri pergi (keinginan kekal) |
 | **Kesan kepada Nazri** | Nazri tidak bertindak seperti watak yang ditolak — dia faham bahawa "jangan" bukan "tidak mahu." Dia pergi tanpa perlawanan, tetapi pemahamannya mengubah dinamik |
-| **Kesan kepada skor** | Dahaga turun sederhana (−8), Pencetus turun (−5), Dosa naik (+5 — Halimah mengakui ada sesuatu untuk ditolak), Malu naik (+4). Skor baru: kira-kira 35 (Rintangan) |
+| **Kesan kepada skor** | Dahaga turun sederhana (−8), Pencetus turun (−5), Dosa naik (+5 — Halimah mengakui ada sesuatu untuk ditolak), Malu naik (+4). Skor baru: kira-kira 35 (Brek) |
 | **Pusingan plot?** | Ya — Nazri kini tahu bahawa "jangan" Halimah bukan "tidak mahu." Pengetahuan ini mengubah cara dia akan mendekati selepas ini |
 | **Akibat** | Halimah seorang dirai, tangan di pinggang, haba masih ada — penolakan tidak mematikan keinginan, dan itu adalah enjin bab seterusnya |
 
@@ -1066,7 +1066,7 @@ Konflik yang baik bukan sekadar halangan — ia adalah **pilihan yang tidak memp
 
 Terdapat tiga jenis konflik utama yang beroperasi dalam novel ini, dan ketiga-tiganya wujud serentak pada setiap masa.
 
-### 2.1 Konflik Dalaman: BREK vs DORONGAN
+### 2.1 Konflik Dalaman: BREK vs GAS
 
 Konflik dalaman ialah pertempuran di dalam watak — antara keinginan (DORONGAN/Dahaga) dan halangan (BREK/Dosa + Malu + Risiko). Ini adalah konflik yang paling kerap dan paling mendalam dalam novel ini.
 
@@ -1074,13 +1074,13 @@ Konflik dalaman ialah pertempuran di dalam watak — antara keinginan (DORONGAN/
 
 | Daya | Komponen Formula | Maksud | Bentuk |
 |------|------------------|--------|--------|
-| DORONGAN (Dahaga) | Dahaga + Pencetus | "Aku mahu" | Keinginan fizikal dan emosi |
+| GAS (Dahaga) | Dahaga + Pencetus | "Aku mahu" | Keinginan fizikal dan emosi |
 | BREK (Halangan) | Dosa + Malu + Risiko | "Aku tidak sepatutnya" | Halangan moral, psikologi, dan praktikal |
 
 **Cara konflik dalaman beroperasi:**
-- Halimah mahu Nazri (DORONGAN) tetapi berasa bersalah kerana dia ibunya (Dosa/BREK)
-- Halimah mahu kedekatan (DORONGAN) tetapi malu kerana menginginkan anak sendiri (Malu/BREK)
-- Halimah mahu intimasi (DORONGAN) tetapi takut ditangkap (Risiko/BREK)
+- Halimah mahu Nazri (GAS) tetapi berasa bersalah kerana dia ibunya (Dosa/BREK)
+- Halimah mahu kedekatan (GAS) tetapi malu kerana menginginkan anak sendiri (Malu/BREK)
+- Halimah mahu intimasi (GAS) tetapi takut ditangkap (Risiko/BREK)
 - Konflik ini tidak pernah selesai — ia berubah, bergerak, naik dan turun, tetapi tidak pernah hilang
 
 **Cara menulis konflik dalaman dengan tunjuk-bukan-beritahu:**
@@ -1136,7 +1136,7 @@ Konflik moral ialah pertempuran antara sistem nilai watak dan keinginannya. Ini 
 | Daya | Sumber | Bentuk |
 |------|--------|--------|
 | Dosa/Nilai | Agama, masyarakat, peranan sebagai ibu | "Ini salah. Tuhan tahu. Masyarakat tahu. Aku tahu." |
-| Keinginan | Kedesaan, DORONGAN, keperluan emosi | "Tetapi aku mahu. Dan kenapa aku mahu jika ia salah?" |
+| Keinginan | Kedesaan, GAS, keperluan emosi | "Tetapi aku mahu. Dan kenapa aku mahu jika ia salah?" |
 
 **Cara konflik moral beroperasi:**
 - Halimah berdoa — tetapi dalam doa, dia tidak boleh berhenti memikirkan Nazri
@@ -1316,7 +1316,7 @@ Penyelesaian penuh ialah apabila konflik diselesaikan — watak membuat pilihan,
 - Hubungan bergerak ke fasa baru
 - Skor Penerimaan stabil pada tahap baru
 
-**Contoh:** Halimah memilih untuk menerima hubungan sepenuhnya — skor melebihi 100, Dosa dan Malu hampir sifar, dan konflik dalaman (BREK vs DORONGAN) selesai kerana BREK tidak lagi menghalang.
+**Contoh:** Halimah memilih untuk menerima hubungan sepenuhnya — skor melebihi 100, Dosa dan Malu hampir sifar, dan konflik dalaman (BREK vs GAS) selesai kerana BREK tidak lagi menghalang.
 
 ### 5.2 Penyelesaian Separa (Kompromi)
 
@@ -1360,8 +1360,8 @@ Konflik yang ditulis dengan tunjuk-bukan-beritahu lebih kuat kerana pembaca meny
 
 | Jenis Konflik | Tindakan Fizikal | Bukan Kata |
 |--------------|------------------|------------|
-| Dalaman (DORONGAN vs BREK) | Tangan yang hampir menyentuh tetapi tidak | Jari yang bergerak ke arah, kemudian mundur |
-| Dalaman (DORONGAN vs BREK) | Mencuci objek yang sudah bersih | Tindakan berulang untuk elak fikir |
+| Dalaman (GAS vs BREK) | Tangan yang hampir menyentuh tetapi tidak | Jari yang bergerak ke arah, kemudian mundur |
+| Dalaman (GAS vs BREK) | Mencuci objek yang sudah bersih | Tindakan berulang untuk elak fikir |
 | Luaran (penemuan) | Memeriksa pintu, tingkap, telefon | Tingkah laku pengesanan keselamatan |
 | Luaran (penemuan) | Menyusun semula peraboh selepas adegan | Memadam jejak |
 | Moral (dosa vs keinginan) | Berhenti di tengah ritual agama | Ketidakmampuan menyelesaikan ritual |
@@ -1377,9 +1377,9 @@ Konflik yang ditulis dengan tunjuk-bukan-beritahu lebih kuat kerana pembaca meny
 
 Setiap konflik mengubah skor Penerimaan. Berikut ialah panduan kesan:
 
-| Jenis Konflik | Kesan kepada DORONGAN | Kesan kepada BREK | Kesan Bersih |
+| Jenis Konflik | Kesan kepada GAS | Kesan kepada BREK | Kesan Bersih |
 |---------------|------------------|-------------------|--------------|
-| Dalaman (DORONGAN vs BREK) | Boleh naik (keinginan diperkuat) atau turun (desair ditolak) | Boleh naik (rasa bersalah diperkuat) atau turun (penerimaan) | Bergantung kepada hasil |
+| Dalaman (GAS vs BREK) | Boleh naik (keinginan diperkuat) atau turun (desair ditolak) | Boleh naik (rasa bersalah diperkuat) atau turun (penerimaan) | Bergantung kepada hasil |
 | Luaran (penemuan) | Turun (kepanikan membunuh keinginan) | Naik mendadak (Risiko naik) | Negatif — skor turun |
 | Moral (dosa vs keinginan) | Boleh meningkat (paradoks: rasa bersalah meningkatkan hasrat) atau menurun | Naik (Dosa naik) | Biasanya negatif, tetapi paradoks boleh menaikkan |
 | Ringan (dialog) | Sedikit perubahan | Sedikit perubahan | Minimum — skor stabil |
@@ -1408,7 +1408,7 @@ Gunakan templat ini untuk menjejaki setiap konflik dalam novel:
 ### Struktur
 | Medan | Nilai |
 |-------|-------|
-| **Daya 1** | [DORONGAN / keinginan / apa yang watak mahu] |
+| **Daya 1** | [GAS / keinginan / apa yang watak mahu] |
 | **Daya 2** | [BREK / halangan / apa yang menghalang] |
 | **Pencetus** | [apa yang mencetuskan konflik ini] |
 | **Eskalasi** | [bagaimana konflik meningkat] |
@@ -1431,7 +1431,7 @@ Gunakan templat ini untuk menjejaki setiap konflik dalam novel:
 
 ### Konteks
 
-Halimah (48-52) dan Nazri (18-22). Bab 8. Skor Penerimaan Halimah: 55 (Bergelut). Konflik dalaman: Halimah mahu kedekatan dengan Nazri (DORONGAN) tetapi berasa bersalah sebagai ibu (BREK). Konflik luaran: kakak Halimah datang melawat hujung minggu.
+Halimah (48-52) dan Nazri (18-22). Bab 8. Skor Penerimaan Halimah: 55 (Bergelut). Konflik dalaman: Halimah mahu kedekatan dengan Nazri (GAS) tetapi berasa bersalah sebagai ibu (BREK). Konflik luaran: kakak Halimah datang melawat hujung minggu.
 
 ### Adegan
 
@@ -1501,9 +1501,9 @@ Halimah (48-52) dan Nazri (18-22). Bab 8. Skor Penerimaan Halimah: 55 (Bergelut)
 
 | Unsur | Penerangan |
 |-------|------------|
-| **Jenis konflik** | Dalaman (DORONGAN vs BREK) + Luaran (kakak datang) |
+| **Jenis konflik** | Dalaman (GAS vs BREK) + Luaran (kakak datang) |
 | **Peringkat** | Sederhana (tindakan) |
-| **Daya 1 (DORONGAN)** | Halimah mahu tangan Nazri di pinggang — keinginan |
+| **Daya 1 (GAS)** | Halimah mahu tangan Nazri di pinggang — keinginan |
 | **Daya 2 (BREK)** | Kakak datang Jumaat — Risiko naik, Malu naik |
 | **Pencetus** | Kakak menelefon (konflik luaran) + Nazri turun (konflik dalaman) |
 | **Eskalasi** | Nazri mendekat → tangan di pinggang → Halimah menarik diri |
@@ -1519,7 +1519,7 @@ Halimah (48-52) dan Nazri (18-22). Bab 8. Skor Penerimaan Halimah: 55 (Bergelut)
 
 - [ ] Apakah jenis konflik? (Dalaman / Luaran / Moral)
 - [ ] Apakah peringkat? (Ringan / Sederhana / Berat / Krisis)
-- [ ] Apakah dua daya yang bertentang? (DORONGAN vs BREK / keinginan vs halangan)
+- [ ] Apakah dua daya yang bertentang? (GAS vs BREK / keinginan vs halangan)
 - [ ] Adakah konflik konsisten dengan skor Penerimaan?
 - [ ] Adakah eskalasi berperingkat? (Tidak melompat)
 - [ ] Apakah jenis penyelesaian yang dirancang? (Penuh / Separa / Tiada)

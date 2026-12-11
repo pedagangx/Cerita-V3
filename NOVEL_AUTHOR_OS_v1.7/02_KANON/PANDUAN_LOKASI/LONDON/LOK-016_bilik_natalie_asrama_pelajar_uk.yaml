@@ -200,11 +200,17 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        per_watak:
-                          natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan
-                            dara, tempat dendam bermula
-                          nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat
-                            dia ambil dara Natalie, tempat dia mula berkuasa
+                        jalan_cerita:
+                          jalan_cerita:
+                            per_watak:
+                              natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan
+                                dara, tempat dendam bermula
+                              nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat
+                                dia ambil dara Natalie, tempat dia mula berkuasa
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

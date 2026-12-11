@@ -304,8 +304,14 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri
-                          (IM1)
+                        jalan_cerita:
+                          jalan_cerita:
+                            jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri
+                              (IM1)
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

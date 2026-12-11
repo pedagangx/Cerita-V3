@@ -48,6 +48,7 @@ panggilan_dialog:
     intim: panggilan berdua sahaja
   peraturan:
   - "Nazri menyebut dirinya 'Rie' dengan semua orang. 'Aku' hanya dalam fikiran, bukan dalam dialog."
+  - "Panggilan orang kepada Nazri: keluarga 'Ayie', rakan/luar 'Rie', adik muda 'Abang Rie'. Rujuk 00_KAWALAN/MATRIKS_PANGGILAN.yaml."
   - "Adik-adik memanggil Nazri 'Abang Rie'."
   - "Jangan tukar panggilan dalam satu adegan tanpa sebab naratif yang jelas."
   larangan:

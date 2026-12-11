@@ -191,10 +191,16 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
-                          polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang)
-                          = GAS ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang
-                          kenal mereka
+                        jalan_cerita:
+                          jalan_cerita:
+                            jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
+                              polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang)
+                              = GAS ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang
+                              yang kenal mereka
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

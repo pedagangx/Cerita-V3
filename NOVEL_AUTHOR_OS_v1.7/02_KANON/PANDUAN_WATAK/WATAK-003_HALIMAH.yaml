@@ -70,5 +70,18 @@ watak:
   nota_pelabuhan_cerita: Dilabuhkan dari ruang kerja 'Cerita' (WATAK_GABUNGAN.md). Umur rujukan 44 pada garis masa
     'Cerita' (mula 28 Feb 1996; pengarang menetapkan 44, bukan 36); status nikah dirujuk 'janda / suami jauh (belum
     diputuskan)' — OS mengekalkan 'berkahwin dengan Megat (berasingan)'. Perlu keputusan pengarang.
+  psikologi_madu:
+    isteri_pertama: true
+    status_rasmi: isteri pertama, sah
+    sikap_terhadap_madu: menerima dengan berat hati; tidak membantah di depan orang
+    kerisauan:
+    - masa Megat terbahagi
+    - kelebihan Faridah dari segi usia
+    - kedudukan anak-anak
+    sumber_kuasa:
+    - status isteri pertama
+    - anak lelaki (Nazri, Najmuddin, Najmi)
+    - rumah R132
+    nota_adegan: Sikap tidak dijelaskan melalui narasi, tetapi melalui jamuan, gelas yang tidak diisi, dan diam.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan dan dorongan_potensi dikemas kini (Megat poligami,
   corak bermalam)'

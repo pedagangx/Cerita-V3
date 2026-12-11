@@ -1,6 +1,6 @@
 ---
 nama: skor-tabu
-keterangan: Sistem skor penerimaan berkekuatan — formula DORONGAN-BREK, lapisan tabu, kunci pecah, skor benih semua watak, pengubahsuai keadaan, dinamik penerimaan. Satu sumber kebenaran untuk skor.
+keterangan: Sistem skor penerimaan berkekuatan — formula GAS-BREK, lapisan tabu, kunci pecah, skor benih semua watak, pengubahsuai keadaan, dinamik penerimaan. Satu sumber kebenaran untuk skor.
 ---
 
 # Skor Tabu & Penerimaan — Segitiga Larangan
@@ -10,19 +10,19 @@ keterangan: Sistem skor penerimaan berkekuatan — formula DORONGAN-BREK, lapisa
 
 ## Formula
 
-**Skor = f(DORONGAN terkumpul − BREK aktif) × (1 − %tabu aktif)**
+**Skor = f(GAS terkumpul − BREK aktif) × (1 − %tabu aktif)**
 
-- DORONGAN↑ (peristiwa positif) → skor naik
+- GAS↑ (peristiwa positif) → skor naik
 - BREK↑ (ugutan/negatif) → skor turun
-- DEBARAN = DORONGAN↑ + BREK↑ serentak (arah tak jelas)
-- Kejutan = DORONGAN↑↑ BREK↓↓ (lonjak)
-- RESIDU: DORONGAN terkumpul tidak turun ke 0 — BREK naik-turun ikut ancaman
+- DEBARAN = GAS↑ + BREK↑ serentak (arah tak jelas)
+- Kejutan = GAS↑↑ BREK↓↓ (lonjak)
+- RESIDU: GAS terkumpul tidak turun ke 0 — BREK naik-turun ikut ancaman
 - Amplitud ayunan mengecil sepanjang cerita
-- Trend perlahan naik sehingga suis terbuka (DORONGAN kumpul > BREK)
+- Trend perlahan naik sehingga suis terbuka (GAS kumpul > BREK)
 
 ## Fasa Penerimaan
 
-| Fasa | DORONGAN | Tabu %pecah | Skor | Perilaku |
+| Fasa | GAS | Tabu %pecah | Skor | Perilaku |
 |------|-----|------------|------|----------|
 | Rintang | 10 | 0% | ~5 | Jaga jarak, elak mata |
 | Bergelut | 40 | 20% | ~25 | Sentuh "tak sengaja", pujian tersipu |
@@ -184,7 +184,7 @@ keterangan: Sistem skor penerimaan berkekuatan — formula DORONGAN-BREK, lapisa
 ## Sejarah Skor per Watak
 
 > Kosong — diisi selepas setiap unit prosa diluluskan.
-> Format: `Unit: skor (DORONGAN+X|BREK+Y|Skor→Z) — peristiwa`
+> Format: `Unit: skor (GAS+X|BREK+Y|Skor→Z) — peristiwa`
 
 ### Rozita (templat: suis mati→hidup→mati semula)
 > Dirancang: P1: 3 (kering 4 tahun) → P2: 8 (suis dibuka) → P3: 2 (suis mati semula)
@@ -199,11 +199,11 @@ keterangan: Sistem skor penerimaan berkekuatan — formula DORONGAN-BREK, lapisa
 
 ## Pengubahsuai Keadaan
 
-DORONGAN = asas + [ekonomi + lokasi + emosi]
+GAS = asas + [ekonomi + lokasi + emosi]
 BREK = asas + [risiko − tabu]
 
 ### Ekonomi sebagai peristiwa besar
-- Nazri kaya (saham/kereta sukan Bab 01) → DORONGAN↑ + BREK berubah (berani tempat, takut iri)
+- Nazri kaya (saham/kereta sukan Bab 01) → GAS↑ + BREK berubah (berani tempat, takut iri)
 
 ### Kereta/lokasi baru = risiko+debaran baru
 - Peta keberanian lokasi ikut skor

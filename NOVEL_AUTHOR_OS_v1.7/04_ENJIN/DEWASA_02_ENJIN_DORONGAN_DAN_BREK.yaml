@@ -1,7 +1,7 @@
-id_enjin: ENJIN-DEWASA-DORONGAN-BREK
+id_enjin: ENJIN-DEWASA-GAS-BREK
 versi: 1.2.0
 tugas_kelas: dewasa
-tujuan: "Jejaki dorongan dan halangan secara berasingan bagi setiap watak, kegiatan dan detik cerita."
+tujuan: "Jejaki gas dan halangan secara berasingan bagi setiap watak, kegiatan dan detik cerita."
 senarai_masukan:
 - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
 - 05_KEADAAN/KEADAAN_WATAK.yaml
@@ -17,7 +17,7 @@ syarat_wajib:
 - "persetujuan tetap aktif"
 proses:
 - "Baca keadaan asal dan faktor konteks."
-- "Hitung DORONGAN dan BREK secara berasingan."
+- "Hitung GAS dan BREK secara berasingan."
 - "Simpan persetujuan sebagai keadaan tersendiri."
 - "Periksa isyarat yang digunakan untuk menanyakan keadaan pasangan."
 - "Hentikan tindakan atau kurangkan keamatan apabila isyarat brek timbul."

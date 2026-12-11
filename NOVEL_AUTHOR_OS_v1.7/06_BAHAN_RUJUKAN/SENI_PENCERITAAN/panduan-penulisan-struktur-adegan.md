@@ -1,6 +1,6 @@
 ---
 nama: panduan-penulisan-struktur-adegan
-keterangan: Panduan struktur adegan — adegan intim pertama, pencetus, rintangan, keinginan, sentuhan, reaksi, tamat.
+keterangan: Panduan struktur adegan — adegan intim pertama, pencetus, brek, keinginan, sentuhan, reaksi, tamat.
 ---
 
 # Panduan Penulisan — Struktur Adegan
@@ -33,7 +33,7 @@ Adegan pertama ialah tonggak seluruh hubungan kerana:
 
 ### 2.1 Menetapkan Ton
 
-Adegan pertama menetapkan ton untuk semua adegan intim yang seterusnya. Jika adegan pertama ditulis dengan kelembutan dan kerentanan, pembaca akan mengharapkan kelembutan dan kerentanan dalam adegan seterusnya. Jika adegan pertama ditulis dengan ketegangan dan rintangan, pembaca akan mengharapkan ketegangan dan rintangan.
+Adegan pertama menetapkan ton untuk semua adegan intim yang seterusnya. Jika adegan pertama ditulis dengan kelembutan dan kerentanan, pembaca akan mengharapkan kelembutan dan kerentanan dalam adegan seterusnya. Jika adegan pertama ditulis dengan ketegangan dan brek, pembaca akan mengharapkan ketegangan dan brek.
 
 ### 2.2 Menetapkan Irama
 
@@ -92,40 +92,40 @@ Adegan bermula dengan pencetus — sesuatu yang mencetuskan momen. Pencetus bole
 - **Pencetus fizikal** — sentuhan tidak sengaja, dekatan, sentuhan yang berbeza dari keibuan
 - **Pencetus emosi** — momen kerentanan, pengakuan, konflik yang pecah
 - **Pencetus situasi** — ruang kosong, masa lapang, privasi yang tidak biasa
-- **Pencetus dalaman** — keinginan yang akhirnya pecah, rintangan yang akhirnya runtuh
+- **Pencetus dalaman** — keinginan yang akhirnya pecah, brek yang akhirnya runtuh
 
 **Contoh pencetus:**
 > Nazri berdiri di pintu dapur. Dan berdiri itu — berdiri itu biasa. Biasa. Tetapi — tetapi Halimah memandang, dan memandang itu bukan biasa. Bukan — bukan kerana Nazri berdiri berbeza. Kerana Halimah memandang berbeza. Memandang dan — dan memandang itu mahu. Dan "mahu" itu — "mahu" itu bukan keibuan. Dan bukan keibuan itu — bukan keibuan itu pencetus. Pencetus yang — pencetus yang tidak sepatutnya. Pencetus yang — pencetus yang berlaku.
 
-### 4.2 Rintangan
+### 4.2 Brek
 
-Selepas pencetus, watak menolak. Rintangan boleh berupa:
+Selepas pencetus, watak menolak. Brek boleh berupa:
 
-- **Rintangan fizikal** — menarik diri, mengelak, menutup tubuh
-- **Rintangan emosi** — "tidak," "jangan," dinding, topeng kembali
-- **Rintangan dalaman** — perang batin antara keinginan dan dosa
-- **Rintangan luaran** — bunyi, panggilan, gangguan
+- **Brek fizikal** — menarik diri, mengelak, menutup tubuh
+- **Brek emosi** — "tidak," "jangan," dinding, topeng kembali
+- **Brek dalaman** — perang batin antara keinginan dan dosa
+- **Brek luaran** — bunyi, panggilan, gangguan
 
-Rintangan mesti ada — tanpa rintangan, adegan pertama terasa terlalu mudah, terlalu cepat, tidak layan berat momen.
+Brek mesti ada — tanpa brek, adegan pertama terasa terlalu mudah, terlalu cepat, tidak layan berat momen.
 
-**Contoh rintangan:**
+**Contoh brek:**
 > "Nazri." Dan nama itu — nama itu dinding. Dinding yang Halimah bina. Dinding yang — dinding yang "tidak." Dan "tidak" itu — "tidak" itu keibuan. "Tidak" itu ibu kepada anak. "Tidak" itu — "tidak" itu selamat. Dan selamat itu — selamat itu "sebelum." Dan "sebelum" itu — "sebelum" itu yang Halimah mahu kembali. Kembali kepada — kembali kepada "tidak." Kembali kepada dinding. Kembali kepada — kembali kepada ibu.
 
 ### 4.3 Keinginan
 
-Rintangan runtuh kerana keinginan. Keinginan muncul dari:
+Brek runtuh kerana keinginan. Keinginan muncul dari:
 
 - **Keinginan fizikal** — tubuh mahu, tubuh tidak boleh menafikan
 - **Keinginan emosi** — rasa lapang, rasa ingin disayangi sebagai wanita, bukan sebagai ibu
 - **Keinginan yang diakui** — watak mengaku bahawa dia mahu
-- **Keinginan yang menang** — keinginan mengatasi rintangan
+- **Keinginan yang menang** — keinginan mengatasi brek
 
 **Contoh keinginan:**
-> Dan rintangan runtuh. Bukan — bukan mendadak. Perlahan. Perlahan seperti — perlahan seperti air yang meresap. Air yang — air yang melalui retak. Retak yang — retak yang sentiasa ada, retak yang Halimah tutup dengan "tidak" dan "jangan" dan dinding, tetapi retak itu — retak itu tidak hilang. Retak itu menunggu. Dan kini — kini air meresap. Melalui retak. Melalui — melalui "tidak" yang tidak cukup. Melalui "jangan" yang tidak — yang tidak bermaksud "tidak." Melalui dinding yang — dinding yang retak. Dan air itu — air itu keinginan. Keinginan yang — keinginan yang meresap. Dan meresap itu — meresap itu "mahu." Dan "mahu" itu — "mahu" itu tidak keibuan. Dan tidak keibuan itu — tidak keibuan itu berlaku.
+> Dan brek runtuh. Bukan — bukan mendadak. Perlahan. Perlahan seperti — perlahan seperti air yang meresap. Air yang — air yang melalui retak. Retak yang — retak yang sentiasa ada, retak yang Halimah tutup dengan "tidak" dan "jangan" dan dinding, tetapi retak itu — retak itu tidak hilang. Retak itu menunggu. Dan kini — kini air meresap. Melalui retak. Melalui — melalui "tidak" yang tidak cukup. Melalui "jangan" yang tidak — yang tidak bermaksud "tidak." Melalui dinding yang — dinding yang retak. Dan air itu — air itu keinginan. Keinginan yang — keinginan yang meresap. Dan meresap itu — meresap itu "mahu." Dan "mahu" itu — "mahu" itu tidak keibuan. Dan tidak keibuan itu — tidak keibuan itu berlaku.
 
 ### 4.4 Sentuhan Pertama (Pertama Sentuhan)
 
-Sentuhan pertama ialah momen di mana rintangan runtuh dan keinginan menjadi tindakan. Sentuhan pertama mesti:
+Sentuhan pertama ialah momen di mana brek runtuh dan keinginan menjadi tindakan. Sentuhan pertama mesti:
 
 - **Spesifik** — bukan sentuhan generik, tetapi sentuhan yang spesifik kepada watak ini
 - **Bermakna** — sentuhan yang mendedahkan sesuatu tentang hubungan
@@ -182,14 +182,14 @@ Adegan pertama secara langsung mempengaruhi Formula Penerimaan kerana ia mencipt
 
 ### 6.2 Trajektori Selepas Adegan Pertama
 
-Selepas adegan pertama, skor Penerimaan biasanya melompat dari "Rintangan" (0–39) kepada "Bergelut" (40–69). Ini kerana:
+Selepas adegan pertama, skor Penerimaan biasanya melompat dari "Brek" (0–39) kepada "Bergelut" (40–69). Ini kerana:
 - Pencetus pertama menambah Pencetus biasa secara kekal
 - Keinginan yang diakui menambah Dahaga/DORONGAN semasa
 - Debaran Dilarang naik kerana garis telah dilintasi
 - Tetapi Dosa dan Malu juga naik kerana watak sedar bahawa dia telah melakukan sesuatu yang salah
 
 **Trajektori yang dijangka:**
-- Sebelum adegan pertama: Skor 15–35 (Rintangan)
+- Sebelum adegan pertama: Skor 15–35 (Brek)
 - Selepas adegan pertama: Skor 40–60 (Bergelut)
 - Adegan seterusnya: Bergantung kepada jagaan selepas dan peristiwa selepas
 
@@ -203,13 +203,13 @@ Adegan pertama berbeza dari adegan intim kemudian dalam beberapa cara penting:
 |-------|----------------|-----------------|
 | Irama | Sangat perlahan | Boleh lebih cepat |
 | Fokus | Emosi, persepsi berubah | Boleh fokus fizikal atau emosi |
-| Rintangan | Kuat — watak menolak | Lemah — watak mungkin mahu |
+| Brek | Kuat — watak menolak | Lemah — watak mungkin mahu |
 | Kejutan | Tinggi — semua baru | Rendah — watak tahu apa yang akan berlaku |
 | Dosa | Sangat tinggi — pertama kali | Boleh turun jika menormalkan |
 | Malu | Sangat tinggi — tubuh dilihat pertama kali | Boleh turun jika diterima |
 | Jagaan Selepas | Sangat penting — menetapkan ton | Masih penting tetapi tidak sekritikal |
 | Pencetus | Pencetus pertama — nilai besar | Pencetus berulang — nilai lebih kecil |
-| Struktur | Pencetus → Rintangan → Keinginan → Sentuhan → Reaksi → Tamat | Boleh lebih fleksibel |
+| Struktur | Pencetus → Brek → Keinginan → Sentuhan → Reaksi → Tamat | Boleh lebih fleksibel |
 
 > **Peraturan:** Adegan pertama mesti lebih perlahan, lebih terkawal, lebih fokus emosi dari adegan kemudian. Adegan kemudian boleh lebih cepat, lebih fizikal, lebih bebas — tetapi adegan pertama menanggung berat memperkenalkan hubungan intim kepada pembaca.
 
@@ -220,8 +220,8 @@ Adegan pertama berbeza dari adegan intim kemudian dalam beberapa cara penting:
 ### Sebelum Menulis
 
 - [ ] Adakah pencetus dikenal pasti? (Apa yang mencetuskan momen ini?)
-- [ ] Adakah rintangan dirancang? (Bagaimana watak menolak?)
-- [ ] Adakah keinginan diwujudkan? (Bagaimana rintangan runtuh?)
+- [ ] Adakah brek dirancang? (Bagaimana watak menolak?)
+- [ ] Adakah keinginan diwujudkan? (Bagaimana brek runtuh?)
 - [ ] Adakah sentuhan pertama spesifik dan bermakna?
 - [ ] Adakah reaksi dirancang? (Bagaimana watak bertindak balas?)
 - [ ] Adakah tamat dirancang? (Bagaimana adegan berakhir?)
@@ -234,7 +234,7 @@ Adegan pertama berbeza dari adegan intim kemudian dalam beberapa cara penting:
 - [ ] Adakah fokus emosi, bukan fizikal? (Fizikal melayan emosi)
 - [ ] Adakah tunjuk-bukan-beritahu diamalkan? (Emosi melalui tubuh)
 - [ ] Adakah persepsi berubah ditunjukkan melalui butiran?
-- [ ] Adakah rintangan ditunjukkan melalui percanggahan?
+- [ ] Adakah brek ditunjukkan melalui percanggahan?
 - [ ] Adakah sentuhan pertama spesifik kepada watak ini?
 - [ ] Adakah irama ayat sesuai? (Perlahan, ayat panjang untuk membina; fragmen untuk momen puncak)
 
@@ -293,8 +293,8 @@ Adegan pertama berbeza dari adegan intim kemudian dalam beberapa cara penting:
 
 Perhatikan:
 - **Pencetus:** Halimah memandang Nazri dan memandang itu "mahu" — persepsi berubah
-- **Rintangan:** "Ya" sebagai dinding, "sebelum" yang tidak ada
-- **Keinginan:** Rintangan runtuh kerana Halimah tidak menolak, tidak berkata "jangan"
+- **Brek:** "Ya" sebagai dinding, "sebelum" yang tidak ada
+- **Keinginan:** Brek runtuh kerana Halimah tidak menolak, tidak berkata "jangan"
 - **Sentuhan pertama:** Tangan di pipi — spesifik, bukan keibuan, elektrik
 - **Reaksi:** Halimah tidak menolak, memegang tangan — "tinggal" bukan "tolak"
 - **Tamat:** "Cukup untuk kini" — adegan berakhir tanpa seks penuh, hanya sentuhan, tetapi sentuhan itu mengubah segalanya

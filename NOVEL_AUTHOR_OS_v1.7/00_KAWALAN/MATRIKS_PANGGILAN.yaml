@@ -1,0 +1,52 @@
+id_matriks: MATRIKS-PANGGILAN-001
+versi: 1.0.0
+masa: '2026-12-11'
+kuasa_rujukan: KANUN
+kuasa: DISEMBER-PENUNGGU-002v3 WP4
+asas: >-
+  Keputusan pengarang DISEMBER-PANGGILAN-035/038 dalam 01_PROJEK/KEPUTUSAN_PENGARANG.yaml.
+  Cadangan dalam SEMAKAN_PANGGILAN_WATAK.md (Ayie = zaman kanak-kanak, Rie = sekarang)
+  TIDAK mengatasi keputusan ini.
+peraturan_teras:
+  - Ayie = panggilan KELUARGA. Menang atas D38, menang atas D12.
+  - Rie = rakan dan orang luar.
+  - Abang Rie = adik muda memanggil Nazri.
+  - Gelaran kekal semasa intim (Ustazah, Mak, Mak Ngah, Cikgu Hani).
+  - Nazri memanggil Megat = Abah (gantian D8).
+penutur:
+  keluarga:
+    - WATAK-002 Saodah (Nek Odah)
+    - WATAK-003 Halimah (Mak)
+    - WATAK-006 Naimah
+    - WATAK-023 Hashimah (Mak Ngah)
+    - WATAK-024 Najmuddin (Abang Long)
+    - WATAK-025 Najmi (Abang Ngah)
+    - WATAK-032 Megat (Abah)
+    - WATAK-033 Faridah (Mak Cik)
+    - WATAK-038 Aisyah
+    - WATAK-040 Balqis
+    - WATAK-012 Normah
+    - WATAK-005 Habibah (selepas intim pertama)
+    - WATAK-004 Rozita (selepas intim pertama)
+  rakan_dan_luar:
+    - WATAK-007 Wahida
+    - WATAK-008 Rohani (Cikgu Hani dalam kelas)
+    - WATAK-009 Aminah (Ustazah dalam kelas)
+    - WATAK-010 Farah
+    - WATAK-011 Salina (Abang Rie)
+    - WATAK-026 Suraya
+    - WATAK-027 Salim
+    - WATAK-028 Lokman
+    - WATAK-039 Zamri
+    - WATAK-013
+    - WATAK-014
+    - WATAK-017
+    - WATAK-018
+    - WATAK-019
+    - WATAK-020
+    - WATAK-031
+    - WATAK-036
+catatan_pembetulan:
+  - >-
+    Nota 'dibuang sepenuhnya' dalam PANDUAN_WATAK merujuk gelaran 'Bang' umum,
+    bukan Ayie. Ayie kekal dan mengatasi.

@@ -1,5 +1,5 @@
 id_laporan: SISTEM-PENGESAHAN-TERKINI
-masa_dijana: '2026-12-11T04:28:49.820938+00:00'
+masa_dijana: '2026-12-11T04:58:58.574467+00:00'
 status: LULUS
 lulus: 49
 amaran: 1
@@ -19,7 +19,7 @@ ujian:
   butiran: Setiap fail mempunyai sekurang-kurangnya satu pengguna.
 - id_uji: masa_pelaksanaan.senarai_keluaran_ditadbir
   status: LULUS
-  butiran: semua 212 keluaran masa larian kitar_hayat/jalankan ditadbir
+  butiran: semua 210 keluaran masa larian kitar_hayat/jalankan ditadbir
 - id_uji: masa_pelaksanaan.kawalan_versi
   status: LULUS
   butiran: 1.7.0
@@ -57,42 +57,42 @@ ujian:
 - id_uji: rujukan.tiada_seksyen_yatim
   status: AMARAN
   butiran:
-  - '27 fail, 1,348,732 aksara (~337,183 token) tidak sampai ke meja penulis. Ini
+  - '27 fail, 1,346,767 aksara (~336,691 token) tidak sampai ke meja penulis. Ini
     inventori keputusan pengarang: tarik seksyen melalui `rujukan_tambahan`, pecahkan
     fail, atau buang. Bukan kecacatan yang menghalang penjanaan.'
-  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md: 159/160 seksyen, 100,296/103,867
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md: 159/160 seksyen, 100,061/103,632
     aksara tidak dipilih — cth: "seks [pencetus: #s]"; 1. Pengenalan: Apa Itu Debaran
     Dilarang?; Prinsip Asas; Perbezaan Debaran Dilarang vs Risiko'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-konflik.md: 122/123
-    seksyen, 96,586/102,259 aksara tidak dipilih — cth: Panduan Penulisan — Struktur
+    seksyen, 96,481/102,154 aksara tidak dipilih — cth: Panduan Penulisan — Struktur
     Konflik; Panduan Momen Rapuh: Kerentanan Emosi sebagai Pusingan Kekal; 1. Definisi:
     Apa Itu Momen Rapuh; Prinsip Asas'
-  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-klasik.md: 399/400 seksyen, 90,952/97,003
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-klasik.md: 399/400 seksyen, 90,872/96,918
     aksara tidak dipilih — cth: Rujukan Klasik; RUJUKAN KLASIK & PENYELIDIKAN MODEN;
     Indeks Rujukan untuk Novel-Kita; PENGENALAN'
-  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md: 145/146 seksyen, 85,454/88,309
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md: 145/146 seksyen, 85,449/88,289
     aksara tidak dipilih — cth: Panduan Fisiologi; Bahasa Tubuh Seksual: Sebelum,
     Ketika, Selepas; PENGENALAN; FASA 1: SEBELUM (Antisipasi & Tarikan)'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-ilmu-tradisional.md: 147/148 seksyen,
-    82,814/90,781 aksara tidak dipilih — cth: § ilmu [pencetus: #i]; 1. Pengenalan:
+    82,594/90,536 aksara tidak dipilih — cth: § ilmu [pencetus: #i]; 1. Pengenalan:
     Apa Itu Ilmu Pemanis?; Kedudukan dalam Formula Penerimaan; 2. Sumber Rujukan Tradisional'
-  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md: 122/123 seksyen, 79,407/82,256
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md: 122/123 seksyen, 78,787/81,431
     aksara tidak dipilih — cth: "gas-brek [pencetus: #g]"; 1. Pengenalan: Mengapa
-    DORONGAN dan BREK?; Kaitan dengan Formula Penerimaan; 2. Sistem DORONGAN: Gairah
-    Seksual (Skala 1-10)'
+    GAS dan BREK?; Kaitan dengan Formula Penerimaan; 2. Sistem GAS: Gairah Seksual
+    (Skala 1-10)'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-akibat.md: 90/91
     seksyen, 77,297/79,639 aksara tidak dipilih — cth: Panduan Penulisan — Struktur
     Akibat; Panduan Akibat: Selepas Adegan — Perubahan Kuasa, Emosi, dan Dinamik;
     1. Definisi: Apa Itu Akibat; Prinsip Asas'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md: 42/43 seksyen,
-    73,221/78,820 aksara tidak dipilih — cth: Katalog Akta Seks — Rujukan Spesifik
+    73,081/78,665 aksara tidak dipilih — cth: Katalog Akta Seks — Rujukan Spesifik
     Per Akta; A. AKTA FARAJ; 1. Faraj — Mubalik (Pelabuhan); 2. Faraj — Perempuan
     atas (Gadis lelaki)'
-  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md: 111/114 seksyen, 66,277/73,664
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md: 111/114 seksyen, 66,237/73,624
     aksara tidak dipilih — cth: Panduan Deria & Ruang — Segitiga Larangan; 1. Profil
     Sensorik per Watak; Nek Odah; Rozita'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-struktur-tiga-babak.md: 137/140 seksyen,
-    56,126/62,678 aksara tidak dipilih — cth: Premis & Struktur Novel; Premis; 1.
+    56,116/62,668 aksara tidak dipilih — cth: Premis & Struktur Novel; Premis; 1.
     Apa Itu Premis?; 1.1 Perbezaan: Premis vs. Logline vs. Sinopsis'
 - id_uji: capaian_semula.pengguna_sahaja
   status: LULUS

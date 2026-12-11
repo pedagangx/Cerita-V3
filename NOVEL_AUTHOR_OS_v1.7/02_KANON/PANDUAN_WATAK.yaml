@@ -292,7 +292,7 @@ senarai_watak:
     kelas: TAMBAHAN
     peranan:
     - bapa Wahida (WATAK-007; tinggal bersama)
-    - Imam Surau Felda
+    - Imam Masjid Al-Awab (LOK-005), pengerusi masjid
     - sumber tekanan moral/agama kampung
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_HAJI_OSMAN.yaml
   WATAK-036:
@@ -393,7 +393,7 @@ skema_watak:
   psikologi_intim:
     dorongan_potensi: pendorong spesifik (ilmu penunduk/pemanis/aura, rasa dilarang, nikmat melihat...)
     dorongan_yang_membuka: pencetus spesifik (sentuhan + bau, pengalaman pertama memuaskan...)
-    brek_asas: rintangan berakar (umur & malu, 'nenek tak patut', status keluarga...)
+    brek_asas: brek berakar (umur & malu, 'nenek tak patut', status keluarga...)
     tabu: senarai tabu watak
     moral_dilema: dua nilai yang berlanggar
     peraturan_seks: kesuburan/risiko kehamilan, pancut dalam/luar'Berbilang pusingan, penjagaan selepas'

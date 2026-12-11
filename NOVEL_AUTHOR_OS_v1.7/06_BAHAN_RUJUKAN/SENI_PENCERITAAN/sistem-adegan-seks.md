@@ -645,7 +645,7 @@ Kama Sutra menekankan bahawa afrodiziak semula jadi lebih baik dari ubat buatan,
 - [ ] Adakah bahan afrodiziak yang digunakan konsisten dengan latar budaya?
 - [ ] Adakah kesen afrodiziak ditunjukkan melalui deria, bukan diberitahu?
 - [ ] Adakah niat penyediaan/pegunaan afrodiziak mempunyai ambiguiti yang mencipta ketegangan?
-- [ ] Adakah afrodiziak menaikkan dahaga tetapi tidak menghapuskan rintangan (Dosa, Malu, Risiko)?
+- [ ] Adakah afrodiziak menaikkan dahaga tetapi tidak menghapuskan brek (Dosa, Malu, Risiko)?
 - [ ] Adakah Formula Penerimaan dikemas kini untuk memasukkan kesan afrodiziak?
 - [ ] Adakah penyediaan afrodiziak menjadi adegan tersendiri dengan ketegangan naratif?
 
@@ -657,7 +657,7 @@ Kama Sutra menekankan bahawa afrodiziak semula jadi lebih baik dari ubat buatan,
 
 1. **Jangan terlalu bergantung kepada afrodiziak sebagai pendorong plot** — afrodiziak ialah lapisan, bukan enjin. Jika keinginan watak hanya datang dari afrodiziak, hubungan menjadi mekanikal dan tidak meyakinkan.
 2. **Jangan terlau butiran sehingga menjadi ensiklopedia** — penyediaan afrodiziak mesti berfungsi sebagai adegan, bukan sebagai resepi. Berikan cukup butiran untuk mencipta tekstur deria, tetapi jangan berikan resipi penuh kecuali jika ia berfungsi sebagai plot titik.
-3. **Jangan jadikan afrodiziak sebagai pemusnah rintangan** — afrodiziak tidak boleh menghapuskan Dosa, Malu, atau Risiko. Ia hanya menaikkan Dahaga. Watak yang dipenuhi rasa bersalah tidak akan kehilangan rasa bersalah kerana minum jamu.
+3. **Jangan jadikan afrodiziak sebagai pemusnah brek** — afrodiziak tidak boleh menghapuskan Dosa, Malu, atau Risiko. Ia hanya menaikkan Dahaga. Watak yang dipenuhi rasa bersalah tidak akan kehilangan rasa bersalah kerana minum jamu.
 
 ### 8.2 Dalam Realiti
 
@@ -684,7 +684,7 @@ Kama Sutra menekankan bahawa afrodiziak semula jadi lebih baik dari ubat buatan,
 *Sebahagian daripada Novel-Penulisan Rangka kerja*
 
 
-> **Tujuan dokumen:** Memberi rujukan terperinci tentang zon erogen lelaki dan wanita, respons fisiologi setiap zon, dan cara menulis rangsangan setiap zon dengan tunjuk-bukan-beritahu (perikan-jangan-ceritakan). Dokumen ini juga menerangkan urutan rangsangan yang betul dan kaitan dengan sistem DORONGAN dan Formula Penerimaan.
+> **Tujuan dokumen:** Memberi rujukan terperinci tentang zon erogen lelaki dan wanita, respons fisiologi setiap zon, dan cara menulis rangsangan setiap zon dengan tunjuk-bukan-beritahu (perikan-jangan-ceritakan). Dokumen ini juga menerangkan urutan rangsangan yang betul dan kaitan dengan sistem GAS dan Formula Penerimaan.
 
 ---
 
@@ -700,7 +700,7 @@ Zon erogen ialah kawasan tubuh yang apabila dirangsang, menghasilkan respons sek
 - **Respons berperingkat** — rangsangan menghasilkan respons yang berperingkat, bukan sekaligus
 - **Tunjuk, bukan beritahu** — respons fisiologi ditunjukkan melalui tingkah laku dan sensasi, bukan label klinikal
 
-### Kaitan dengan DORONGAN dan Formula Penerimaan
+### Kaitan dengan GAS dan Formula Penerimaan
 
 Pengetahuan tentang zon erogen menyumbang kepada komponen Kaedah/Ilmu dalam Formula Penerimaan:
 
@@ -709,10 +709,10 @@ Pengetahuan tentang zon erogen menyumbang kepada komponen Kaedah/Ilmu dalam Form
 | Kaedah (teknik fizikal) | 0-10 | Cara Protagonis merangsang zon — teknik, tekanan, irama |
 | Ilmu (pengetahuan tubuh) | 0-8 | Pengetahuan Protagonis tentang zon dan responsnya |
 
-Selain itu, rangsangan zon erogen yang baik meningkatkan DORONGAN watak wanita:
-- Rangsangan zon sekunder → DORONGAN +1-3
-- Rangsangan zon utama → DORONGAN +3-6
-- Rangsangan kemaluan → DORONGAN +5-8
+Selain itu, rangsangan zon erogen yang baik meningkatkan GAS watak wanita:
+- Rangsangan zon sekunder → GAS +1-3
+- Rangsangan zon utama → GAS +3-6
+- Rangsangan kemaluan → GAS +5-8
 - Rangsangan berurutan (luar ke dalam) → bonus +1-2
 
 ---
@@ -721,7 +721,7 @@ Selain itu, rangsangan zon erogen yang baik meningkatkan DORONGAN watak wanita:
 
 ### 2.1 Zon Utama
 
-Zon utama ialah zon yang menghasilkan respons seksual paling kuat. Rangsangan zon ini secara langsung meningkatkan DORONGAN dan menyumbang kepada klimaks.
+Zon utama ialah zon yang menghasilkan respons seksual paling kuat. Rangsangan zon ini secara langsung meningkatkan GAS dan menyumbang kepada klimaks.
 
 #### 2.1.1 Bibir
 
@@ -821,7 +821,7 @@ Perhatikan:
 
 ### 2.2 Zon Sekunder
 
-Zon sekunder ialah zon yang menghasilkan respons seksual apabila dirangsang, tetapi tidak sekuat zon utama. Rangsangan zon sekunder berfungsi sebagai **persediaan** — meningkatkan DORONGAN secara berperingkat sebelum rangsangan zon utama.
+Zon sekunder ialah zon yang menghasilkan respons seksual apabila dirangsang, tetapi tidak sekuat zon utama. Rangsangan zon sekunder berfungsi sebagai **persediaan** — meningkatkan GAS secara berperingkat sebelum rangsangan zon utama.
 
 #### 2.2.1 Telinga
 
@@ -1029,11 +1029,11 @@ Rangsangan yang baik mengikut urutan **dari luar ke dalam, dari ringan ke berat*
 5. **Zon sekunder dalam** — paha dalam, pinggang ke bawah
 6. **Zon utama bawah** — kemaluan luar, kemaluan dalam
 
-### 5.2 Urutan dan DORONGAN
+### 5.2 Urutan dan GAS
 
-Setiap peringkat dalam urutan meningkatkan DORONGAN secara berperingkat:
+Setiap peringkat dalam urutan meningkatkan GAS secara berperingkat:
 
-| Peringkat | Zon | Kenaikan DORONGAN | DORONGAN Total (anggaran) |
+| Peringkat | Zon | Kenaikan GAS | GAS Total (anggaran) |
 |-----------|-----|-------------|---------------------|
 | 1 | Tangan, tapak tangan | +1-2 | 2-3 |
 | 2 | Telinga, leher, tengkuk | +2-3 | 4-6 |
@@ -1059,27 +1059,27 @@ Urutan rangsangan yang betul juga menurunkan BREK secara berperingkat:
 
 ### 5.4 Contoh Urutan dalam Adegan
 
-> Pertama: tangan. Nazri memegang tangan Halimah — jari di jari, dan Halimah rasa kehangatan, dan jarinya mengeras, dan dia tidak menarik balik. [DORONGAN +2, BREK -1]
+> Pertama: tangan. Nazri memegang tangan Halimah — jari di jari, dan Halimah rasa kehangatan, dan jarinya mengeras, dan dia tidak menarik balik. [GAS +2, BREK -1]
 >
-> Kedua: telinga. Nazri berbisik di telinga Halimah — bukan kata, tetapi nafas, dan bulu romanya meremang, dan kepalanya miring. [DORONGAN +2, BREK -1]
+> Kedua: telinga. Nazri berbisik di telinga Halimah — bukan kata, tetapi nafas, dan bulu romanya meremang, dan kepalanya miring. [GAS +2, BREK -1]
 >
-> Ketiga: leher. Bibir Nazri di leher Halimah — bukan ciuman, bibir di kulit, dan haba masuk, dan nafasnya tertahan. [DORONGAN +3, BREK -1]
+> Ketiga: leher. Bibir Nazri di leher Halimah — bukan ciuman, bibir di kulit, dan haba masuk, dan nafasnya tertahan. [GAS +3, BREK -1]
 >
-> Keempat: dada. Tangan Nazri naik ke dada — berhenti di rusuk, belum ke payudara, dan Halimah rasa putingnya mengeras tanpa sentuhan. [DORONGAN +3, BREK -1]
+> Keempat: dada. Tangan Nazri naik ke dada — berhenti di rusuk, belum ke payudara, dan Halimah rasa putingnya mengeras tanpa sentuhan. [GAS +3, BREK -1]
 >
-> Kelima: paha. Tangan Nazri turun ke paha — dari lutut ke atas, perlahan, dan otot pahanya mengeras, dan dia tidak menutup, dan dia tidak membuka. [DORONGAN +2, BREK -1]
+> Kelima: paha. Tangan Nazri turun ke paha — dari lutut ke atas, perlahan, dan otot pahanya mengeras, dan dia tidak menutup, dan dia tidak membuka. [GAS +2, BREK -1]
 >
-> Keenam: kemaluan. Tangan Nazri bergerak ke atas — ke kemaluan luar, dan kelembapan — kelembapan yang datang sebelum sentuhan, kelembapan yang tubuhnya hasilkan tanpa kebenaran — itu yang memberitahu bahawa dia siap. [DORONGAN +4, BREK -2]
+> Keenam: kemaluan. Tangan Nazri bergerak ke atas — ke kemaluan luar, dan kelembapan — kelembapan yang datang sebelum sentuhan, kelembapan yang tubuhnya hasilkan tanpa kebenaran — itu yang memberitahu bahawa dia siap. [GAS +4, BREK -2]
 
 ---
 
-## 6. Kaitan dengan DORONGAN dan Formula Penerimaan
+## 6. Kaitan dengan GAS dan Formula Penerimaan
 
-### 6.1 Rangsangan dan DORONGAN
+### 6.1 Rangsangan dan GAS
 
-Setiap zon yang dirangsang meningkatkan DORONGAN:
+Setiap zon yang dirangsang meningkatkan GAS:
 
-| Zon | Kenaikan DORONGAN | Keterangan |
+| Zon | Kenaikan GAS | Keterangan |
 |-----|-------------|------------|
 | Zon sekunder luar (tangan, tapak tangan) | +1-2 | Rangsangan paling ringan |
 | Zon sekunder tengah (telinga, leher, pinggang) | +2-3 | Rangsangan ringan-sederhana |
@@ -1089,11 +1089,11 @@ Setiap zon yang dirangsang meningkatkan DORONGAN:
 | Zon utama bawah (kemaluan) | +4-6 | Rangsangan tinggi-maksimum |
 | Penetrasi | +3-5 | Rangsangan maksimum |
 
-### 6.2 Urutan dan Bonus DORONGAN
+### 6.2 Urutan dan Bonus GAS
 
 Rangsangan yang mengikut urutan (dari luar ke dalam) mendapat bonus:
 
-| Urutan | Bonus DORONGAN | Keterangan |
+| Urutan | Bonus GAS | Keterangan |
 |--------|-----------|------------|
 | Urutan betul (luar ke dalam) | +1-2 | Bonus kerana rangsangan berperingkat |
 | Urutan sebahagian (beberapa langkah dilangkau) | 0 | Tiada bonus |
@@ -1131,12 +1131,12 @@ Sebelum menulis adegan intim, semak:
 - [ ] Adakah setiap zon dirangsang sebelum bergerak ke zon seterusnya?
 - [ ] Adakah respons fisiologi ditunjukkan dengan tunjuk-bukan-beritahu?
 - [ ] Adakah tiada label klinikal? ("teraroused," "pelincir," "ereksi" — elakkan)
-- [ ] Adakah DORONGAN naik secara berperingkat?
+- [ ] Adakah GAS naik secara berperingkat?
 - [ ] Adakah BREK turun secara berperingkat?
 - [ ] Adakah pengetahuan Protagonis tentang zon dikira dalam komponen Ilmu?
 - [ ] Adakah teknik Protagonis dikira dalam komponen Kaedah?
 - [ ] Adakah rangsangan sesuai dengan tahap tabu adegan?
-- [ ] Adakah watak wanita menunjukkan respons yang konsisten dengan DORONGAN?
+- [ ] Adakah watak wanita menunjukkan respons yang konsisten dengan GAS?
 
 ---
 
@@ -1144,7 +1144,7 @@ Sebelum menulis adegan intim, semak:
 
 ### Wanita
 
-| Zon | Jenis | Kenaikan DORONGAN | Respons Utama | Urutan |
+| Zon | Jenis | Kenaikan GAS | Respons Utama | Urutan |
 |-----|-------|-------------|---------------|--------|
 | Tapak tangan | Sekunder luar | +1-2 | Kebas, haba | 1 |
 | Telinga | Sekunder tengah | +2-3 | Kebas, merinding | 2 |
@@ -1161,7 +1161,7 @@ Sebelum menulis adegan intim, semak:
 
 ### Lelaki
 
-| Zon | Jenis | Kenaikan DORONGAN | Respons Utama | Urutan |
+| Zon | Jenis | Kenaikan GAS | Respons Utama | Urutan |
 |-----|-------|-------------|---------------|--------|
 | Tapak tangan | Sekunder luar | +1-2 | Kebas, haba | 1 |
 | Telinga | Sekunder tengah | +1-2 | Kebas, merinding | 2 |
@@ -1742,7 +1742,7 @@ Adegan kumpulan mesti ada **hierarki yang jelas** — siapa pemimpin, siapa peng
 
 ### 1. Gangguan Luar: Telefon, Pintu, Bunyi
 
-Gangguan luar ialah **gangguan yang datang dari dunia luar** — bunyi yang memecah adegan, kehadiran yang mengancam. Ia menyebabkan BREK naik mendadak dan DORONGAN turun dengan serta-merta.
+Gangguan luar ialah **gangguan yang datang dari dunia luar** — bunyi yang memecah adegan, kehadiran yang mengancam. Ia menyebabkan BREK naik mendadak dan GAS turun dengan serta-merta.
 
 **Jenis gangguan luar:**
 - **Telefon berbunyi:** Bunyi yang paling biasa — ringtone memecah senyap. Kedua-dua watak membeku. Siapa angkat? Siapa tidak? Selepas: adakah mereka sambung, atau adakah momen hilang?
@@ -1755,10 +1755,10 @@ Gangguan luar ialah **gangguan yang datang dari dunia luar** — bunyi yang meme
 - Reaksi watak mesti **fizikal** — bukan "mereka terkejut," tetapi "tangan Halimah mengeras di bahu Nazri, dan mengeras itu bukan berahi, itu ketakutan, dan ketakutan menggantikan berahi seperti lampu menggantikan gelap."
 - Selepas gangguan — **momen penangguhan** — adakah mereka sambung? Adakah momen hilang? Adakah ketakutan tinggal? Ini ialah naratif, bukan sekadar jeda.
 
-**DORONGAN selepas gangguan luar:**
-- DORONGAN turun mendadak — dari 60+ ke 20-30. Tubuh tidak boleh kekal teraroused selepas ancaman.
-- Tetapi DORONGAN tidak ke 0 — sisa rangsangan tinggal, dan sisa itu ialah frustrasi. Frustrasi ialah bahan bakar untuk bab seterusnya.
-- Jika gangguan berlalu dan mereka sambung — DORONGAN naik semula, tetapi lebih perlahan, kerana ketakutan tinggal di latar.
+**GAS selepas gangguan luar:**
+- GAS turun mendadak — dari 60+ ke 20-30. Tubuh tidak boleh kekal teraroused selepas ancaman.
+- Tetapi GAS tidak ke 0 — sisa rangsangan tinggal, dan sisa itu ialah frustrasi. Frustrasi ialah bahan bakar untuk bab seterusnya.
+- Jika gangguan berlalu dan mereka sambung — GAS naik semula, tetapi lebih perlahan, kerana ketakutan tinggal di latar.
 
 ### 2. Gangguan Dalaman: Satu Pihak Berhenti
 
@@ -1775,11 +1775,11 @@ Gangguan dalaman ialah **gangguan yang datang dari dalam** — satu pihak berhen
 - Reaksi pasangan mesti **spesifik** — bukan "dia kecewa," tetapi "Halimah menunggu, dan menunggu itu bukan marah, bukan kecewa, tetapi sesuatu yang lebih berat — sesuatu yang berkata 'aku tahu, aku faham, dan aku tidak tahu apa nak buat kini.'"
 - Senyap selepas berhenti ialah **senyap yang berbeza** dari senyap selepas klimaks. Senyap selepas klimaks ialah senyap pelepasan. Senyap selepas berhenti ialah senyap yang tertinggal — senyap yang penuh dengan apa yang tidak berlaku.
 
-**DORONGAN selepas gangguan dalaman:**
-- DORONGAN turun, tetapi **tidak ke 0** — sisa rangsangan tinggal, tetapi sisa itu bercampur dengan rasa bersalah, ketakutan, atau kecewa. Sisa ini bukan frustrasi semata-mata — ia ialah kompleks.
-- Jika watak berhenti kerana rasa bersalah — DORONGAN turun ke 10-20, tetapi BREK naik ke 40-50 (rasa bersalah = beban).
-- Jika watak berhenti kerana takut — DORONGAN turun ke 15-25, BREK naik ke 30-40 (ketakutan = ancaman dalaman).
-- Jika tubuh tidak respons — DORONGAN turun ke 5-15, BREK sederhana, tetapi SES (rasa malu) mungkin naik tinggi.
+**GAS selepas gangguan dalaman:**
+- GAS turun, tetapi **tidak ke 0** — sisa rangsangan tinggal, tetapi sisa itu bercampur dengan rasa bersalah, ketakutan, atau kecewa. Sisa ini bukan frustrasi semata-mata — ia ialah kompleks.
+- Jika watak berhenti kerana rasa bersalah — GAS turun ke 10-20, tetapi BREK naik ke 40-50 (rasa bersalah = beban).
+- Jika watak berhenti kerana takut — GAS turun ke 15-25, BREK naik ke 30-40 (ketakutan = ancaman dalaman).
+- Jika tubuh tidak respons — GAS turun ke 5-15, BREK sederhana, tetapi SES (rasa malu) mungkin naik tinggi.
 
 ### 3. Selepas Gangguan: Apa Yang Berlaku?
 
@@ -1791,24 +1791,24 @@ Selepas gangguan — sama ada luar atau dalaman — **apa yang berlaku seterusny
 - **Adakah mereka bercakap tentang apa yang hampir berlaku?** Atau adakah mereka berpura-pura ia tidak berlaku? Pura-pura ialah naratif — ia mendedamat ketakutan, rasa bersalah, keinginan yang tidak hilang.
 - **Adakah mereka cuba lagi?** Jika ya — bila? Segera? Kemudian? Hari seterusnya? Bila mereka cuba lagi mendedamat berapa kuat keinginan — segera = keinginan tinggi, kemudian = keinginan terkawal.
 
-### 4. DORONGAN Selepas Gangguan: Turun, Tetapi Tidak Ke Sifar
+### 4. GAS Selepas Gangguan: Turun, Tetapi Tidak Ke Sifar
 
-**Prinsip:** DORONGAN selepas gangguan turun, tetapi **tidak ke sifar** — sisa rangsangan tinggal, dan sisa itu ialah bahan bakar naratif.
+**Prinsip:** GAS selepas gangguan turun, tetapi **tidak ke sifar** — sisa rangsangan tinggal, dan sisa itu ialah bahan bakar naratif.
 
-**Cara guna sisa DORONGAN:**
+**Cara guna sisa GAS:**
 - **Frustrasi:** Sisa rangsangan yang tidak dilepaskan menjadi frustrasi — dan frustrasi memacu watak untuk mencari pelepasan (mimpi, masturbasi, adegan seterusnya).
 - **Obsesi:** Sisa rangsangan yang berterusan menjadi obsesi — watak tidak boleh berhenti fikir tentang apa yang hampir berlaku, dan obsesi itu memacu keinginan untuk mencuba lagi.
 - **Pecah:** Sisa rangsangan yang tertahan boleh pecah di momen tidak dijangka — mimpi erotis, sentuhan tidak sengaja yang mencetuskan respons berlebihan, kerana tubuh masih "cas" dari adegan yang tidak selesai.
 
-**Peraturan:** Adegan terganggu mesti ada **akibat** dalam bab seterusnya. Jangan biarkan frustrasi hilang — biarkan ia memacu. Sisa DORONGAN ialah janji kepada pembaca bahawa adegan akan kembali, dan apabila ia kembali, ia akan lebih kuat.
+**Peraturan:** Adegan terganggu mesti ada **akibat** dalam bab seterusnya. Jangan biarkan frustrasi hilang — biarkan ia memacu. Sisa GAS ialah janji kepada pembaca bahawa adegan akan kembali, dan apabila ia kembali, ia akan lebih kuat.
 
 ### 5. Senarai Semak Adegan Terganggu
 
 - [ ] Jenis gangguan — adakah ia luar (ancaman fizikal) atau dalaman (emosi/tubuh)?
 - [ ] Reaksi fizikal — adakah watak membeku, menolak, menjauh? Adakah reaksi spesifik, bukan generik?
-- [ ] DORONGAN — adakah DORONGAN turun tetapi tidak ke sifar? Adakah ia diakui secara semula jadi?
+- [ ] GAS — adakah GAS turun tetapi tidak ke sifar? Adakah ia diakui secara semula jadi?
 - [ ] BREK — adakah BREK naik selepas gangguan? Adakah ketakutan/rasa bersalah diakui?
 - [ ] Selepas — adakah siapa cakap dulu, siapa pergi, siapa tunggu mendedahkan naratif?
-- [ ] Akibat — adakah adegan terganggu mempunyai akibat dalam bab seterusnya? Adakah sisa DORONGAN memacu plot?
+- [ ] Akibat — adakah adegan terganggu mempunyai akibat dalam bab seterusnya? Adakah sisa GAS memacu plot?
 - [ ] Senyap — adakah senyap selepas gangguan berbeza dari senyap selepas klimaks? Adakah beratnya dirasai?
 

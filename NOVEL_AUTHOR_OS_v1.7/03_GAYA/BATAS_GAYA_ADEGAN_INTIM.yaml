@@ -13,10 +13,14 @@ istilah_pilihan:
   kelentit: Kekalkan istilah pilihan pengarang, kelentit.
   orgasma: Kekalkan istilah pilihan pengarang, orgasma.
   jagaan_selepas: Kekalkan istilah jagaan selepas.
-istilah_yang_dielakkan: {}
+istilah_yang_dielakkan:
+  pepek: diganti faraj (baku DBP)
+  puki: diganti faraj (baku DBP)
+  kote: diganti zakar (baku DBP)
+  batang: masih dibenarkan sebagai variasi ghairah, bukan istilah asas
 kamera_jarak_oleh_tahap_keterperincian:
-  peraturan: Jarak pemerian boleh ditentukan secara berasingan dalam had kandungan. Penghampiran tidak
-    berlaku secara automatik.
+  peraturan: Jarak pemerian boleh ditentukan secara berasingan dalam had kandungan. Penghampiran tidak berlaku secara
+    automatik.
   E0:
   - 0
   E1:
@@ -61,8 +65,8 @@ perikan_ceritakan:
   keputusan: FUNGSI_DAN_RENTAK
   tetap_nisbah: DILARANG
   hibrid_dibenarkan: true
-tahap_keterperincian: 'adegan seks diperincikan penuh dalam naratif dekat — tubuh, sentuhan, sensasi,
-  keadaan sebenar; intensiti: perlahan-ke-ekstrem (adegan penting), perlahan-ke-sederhana (adegan berulang)'
+tahap_keterperincian: 'adegan seks diperincikan penuh dalam naratif dekat — tubuh, sentuhan, sensasi, keadaan sebenar;
+  intensiti: perlahan-ke-ekstrem (adegan penting), perlahan-ke-sederhana (adegan berulang)'
 tarikh_kelulusan: '2026-11-28'
 diluluskan_oleh: pengarang
 ketetapan_intim_pengarang_2026_11_28:
@@ -75,7 +79,8 @@ ketetapan_intim_pengarang_2026_11_28:
     - wanita — tubuh, wajah, reaksi, kepuasan
     peraturan_putaran: hanya pada sempadan detik; tidak pernah di tengah ayat
   deria_nazri: DIBUKA — sekurang-kurangnya satu ayat deria dari dalam badan Nazri setiap adegan intim
-  motif_nazri: TERTUTUP — sebab tidak dijelaskan; kejayaan dan rasa bersalah ditunjuk melalui tubuh dan kesan pada wanita
+  motif_nazri: TERTUTUP — sebab tidak dijelaskan; kejayaan dan rasa bersalah ditunjuk melalui tubuh dan kesan pada
+    wanita
   kehendak_nazri: AKTIF — memulakan, memilih, mengambil; sekurang-kurangnya satu detik keputusan per adegan
   wajib_dimasukkan:
   - elemen pakaian
@@ -89,7 +94,6 @@ ketetapan_intim_pengarang_2026_11_28:
   klimaks_wanita: semua wanita dewasa klimaks BERKALI-KALI
   pertukaran_posisi: WAJIB bertukar posisi — melambatkan klimaks protagonis supaya adegan panjang
   elemen_deria_ruang: digunakan untuk MEMBANTU JALAN CERITA, bukan hiasan
-
 ilmu_pemanis:
   sumber: arahan pengarang 29 Nov 2026 (DISEMBER-ILMU-018)
   sifat: daya AUTONOMI — bukan teknik Nazri, bukan keputusan Nazri, bukan sesuatu yang dia kawal sepenuhnya
@@ -107,3 +111,6 @@ ilmu_pemanis:
   - Nazri tidak boleh ditulis sebagai punca tunggal tarikan — sebahagian tarikan bukan kerja dia
   - Nazri boleh keliru, tidak pasti, atau berhenti bertanya; itu mekanik cerita, bukan kelemahan penulisan
   rujukan: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md (LONJAKAN ILMU)
+aturan_pengatasan:
+  keutamaan: KONTRAK_NARATIF menang atas fail ini bila bercanggah
+  skop: satu aturan untuk CLI, penulisan manual dan suntingan

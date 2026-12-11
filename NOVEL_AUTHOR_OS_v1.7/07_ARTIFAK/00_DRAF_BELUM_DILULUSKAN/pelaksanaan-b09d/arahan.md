@@ -353,7 +353,7 @@ Pertimbangkan kepercayaan, hasrat dan niat watak bersama-sama sumber, tekanan, h
 
 Periksa umur setiap watak pada waktu adegan, keupayaan membuat keputusan, persetujuan aktif bagi kegiatan tertentu dan kebebasan menarik balik persetujuan. Tolak paksaan, ugutan, eksploitasi kuasa dan kategori yang dilarang. Patuhi had mutlak. Apabila brek mencapai 4 atau lebih, atau terdapat isyarat berhenti, hentikan tindakan, pastikan keadaan watak dan kurangkan keamatan mengikut keperluan.
 
-Had dewasa projek ialah **18 tahun**, tanpa pengecualian tema. Panduan induk versi terdahulu menyebut **21 tahun**; angka itu tidak lagi terpakai (keputusan pengarang 28 Nov 2026, DISEMBER-UMUR-006). Tiada tema — termasuk hubungan sedarah konsensual — memerlukan 21 tahun. Bezakan dorongan, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan persetujuan.
+Had dewasa projek ialah **18 tahun**, tanpa pengecualian tema. Panduan induk versi terdahulu menyebut **21 tahun**; angka itu tidak lagi terpakai (keputusan pengarang 28 Nov 2026, DISEMBER-UMUR-006). Tiada tema — termasuk hubungan sedarah konsensual — memerlukan 21 tahun. Bezakan gas, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan persetujuan.
 
 Bagi setiap detik, semak kedudukan tubuh, ruang dan kebolehlaksanaan peralihan. Selepas adegan, rekodkan kesan emosi, perubahan hubungan, keadaan tubuh dan pakaian, risiko, pengetahuan baharu dan kesan jangka panjang.
 

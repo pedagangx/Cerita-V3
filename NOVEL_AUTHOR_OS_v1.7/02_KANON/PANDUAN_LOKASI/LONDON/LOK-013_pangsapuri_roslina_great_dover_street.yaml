@@ -243,11 +243,17 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        per_watak:
-                          roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan,
-                            satu bilik
-                          nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang
-                            - pelajar di bawah jagaan rasmi
+                        jalan_cerita:
+                          jalan_cerita:
+                            per_watak:
+                              roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan,
+                                satu bilik
+                              nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang
+                                - pelajar di bawah jagaan rasmi
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

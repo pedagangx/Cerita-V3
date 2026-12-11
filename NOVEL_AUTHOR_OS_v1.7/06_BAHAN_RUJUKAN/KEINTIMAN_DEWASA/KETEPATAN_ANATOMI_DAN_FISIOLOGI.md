@@ -46,7 +46,7 @@ Fasa paling pendek (saat). Tanda fizikal:
 - Kontraksi otot tanpa sedar pada faraj/sfinkter; kontraksi berirama awal ~0.8 saat
   selangnya, kemudian melambat dan melemah — sama bagi kedua-dua jantina.
 - Pancutan mani bagi lelaki (ejakulasi); kadar jantung boleh mencapai ~180; pernafasan 40+/minit.
-- Dorongan pelvis tanpa sedar; euforia.; pelepasan ketegangan; kemerahan seluruh tubuh mungkin.
+- Gas pelvis tanpa sedar; euforia.; pelepasan ketegangan; kemerahan seluruh tubuh mungkin.
 - Fisiologi orgasma sama sama ada rangsangan klitoris atau faraj (tiada "orgasma faraj"
   berbeza secara fisiologi).
 

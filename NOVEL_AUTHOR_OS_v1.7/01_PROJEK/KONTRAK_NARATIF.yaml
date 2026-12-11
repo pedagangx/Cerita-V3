@@ -1,23 +1,37 @@
 id_dokumen: KONTRAK-NARATIF
 status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: PENGGUNA
-sudut_pandangan_model: 'orang ketiga pada naratif (KETETAPAN PENGARANG 28 Nov 2026; dikemas kini 29 Nov 2026 —
-  DISEMBER-KAMERA-017). KAMERA BERPUTAR: di luar adegan intim, kamera boleh fokus pada watak bab. KETIKA ADEGAN
-  SEKS/INTIM, kamera mempunyai DUA STESEN dan berpusing antara keduanya — (A) stesen NAZRI: apa yang dia rasa dalam
-  badan, apa yang dia lakukan, apa yang dia lihat; (B) stesen WANITA: tubuh, wajah, reaksi dan kepuasan wanita.
-  Kamera berpusing HANYA pada sempadan detik, TIDAK PERNAH di tengah ayat. DERIA NAZRI DIBUKA: setiap adegan intim
-  wajib mengandungi sekurang-kurangnya satu ayat deria dari dalam badan Nazri (panas, ketat, tarikan, kerja menahan
-  diri, rasa, bau). MOTIF NAZRI TERTUTUP: sebab dan maksud tindakan Nazri tidak pernah dijelaskan; kejayaan, rasa
-  bersalah dan konfliknya ditunjuk melalui tubuh dan melalui kesannya pada wanita. KEHENDAK NAZRI AKTIF: Nazri
-  memulakan, memilih dan mengambil — sekurang-kurangnya satu detik keputusan per adegan; dia bukan penyahut pasif.
-  Wacana tidak langsung bebas untuk Nazri dibenarkan HANYA pada detik keputusan, maksimum dua ayat. Nazri kekal
-  misteri melalui SEBAB yang tidak diberitahu, bukan melalui ketiadaan rasa. Setiap wanita mendapat bab dalaman
-  sendiri di luar adegan intim.'
+sudut_pandangan_model: 'orang ketiga pada naratif (KETETAPAN PENGARANG 28 Nov 2026; dikemas kini 29 Nov 2026 — DISEMBER-KAMERA-017).
+  KAMERA BERPUTAR: di luar adegan intim, kamera boleh fokus pada watak bab. KETIKA ADEGAN SEKS/INTIM, kamera mempunyai
+  DUA STESEN dan berpusing antara keduanya — (A) stesen NAZRI: apa yang dia rasa dalam badan, apa yang dia lakukan,
+  apa yang dia lihat; (B) stesen WANITA: tubuh, wajah, reaksi dan kepuasan wanita. Kamera berpusing HANYA pada sempadan
+  detik, TIDAK PERNAH di tengah ayat. DERIA NAZRI DIBUKA: setiap adegan intim wajib mengandungi sekurang-kurangnya
+  satu ayat deria dari dalam badan Nazri (panas, ketat, tarikan, kerja menahan diri, rasa, bau). MOTIF NAZRI TERTUTUP:
+  sebab dan maksud tindakan Nazri tidak pernah dijelaskan; kejayaan, rasa bersalah dan konfliknya ditunjuk melalui
+  tubuh dan melalui kesannya pada wanita. KEHENDAK NAZRI AKTIF: Nazri memulakan, memilih dan mengambil — sekurang-kurangnya
+  satu detik keputusan per adegan; dia bukan penyahut pasif. Wacana tidak langsung bebas untuk Nazri dibenarkan
+  HANYA pada detik keputusan, maksimum dua ayat. Nazri kekal misteri melalui SEBAB yang tidak diberitahu, bukan
+  melalui ketiadaan rasa. Setiap wanita mendapat bab dalaman sendiri di luar adegan intim.'
 kala: lampau
 kronologi_model: berterusan_peristiwa_sumber
-tema_hipotesis: []
-motif: []
-diinginkan_emosi_lengkung: []
+tema_hipotesis:
+- Harga dibayar dengan wang.
+- Harga dibayar dengan kasih sayang.
+- Harga dibayar dengan maruah dan tubuh.
+- Harga dibayar dengan taubat yang gagal.
+- Harga dibayar dengan kesepian yang diabaikan.
+- Harga mewarisi ilmu sendiri.
+- Harga paling mahal dibayar tanpa disedari.
+motif:
+- Invois.
+- Beban diturunkan, bukan diberi makan.
+- Jaga bayang tu.
+- 'Tangga Nazri: naif, mula faham, faham, fasih, menguasai.'
+- Ilmu sebagai hutang.
+diinginkan_emosi_lengkung:
+  ayat_tema: opsyen A — ayat tema tunggal, bukan senarai
+  payoff: detik sedar, dipegang sehingga bab akhir
+  motif_invois: diperumum tanpa menamakan watak
 keintiman_fungsi: 'E5 penuh bagi semua adegan intim. Fungsi naratif: ilmu pemanis/aura sebagai enjin hasrat dan
   kuasa; adegan intim memeteraikan hubungan, mendedahkan kos ilmu, dan membina risiko perhubungan terlarang (hubungan
   sedarah konsensual (watak 18+) dan pasangan milik orang — diluluskan pengarang; keghairahan terlarang dilarang).'
@@ -74,7 +88,8 @@ peraturan_adegan_intim_tambahan:
     - wanita — tubuh, wajah, reaksi, kepuasan
     peraturan_putaran: hanya pada sempadan detik; tidak pernah di tengah ayat
   deria_nazri: DIBUKA — sekurang-kurangnya satu ayat deria dari dalam badan Nazri setiap adegan intim
-  motif_nazri: TERTUTUP — sebab tidak dijelaskan; kejayaan dan rasa bersalah ditunjuk melalui tubuh dan kesan pada wanita
+  motif_nazri: TERTUTUP — sebab tidak dijelaskan; kejayaan dan rasa bersalah ditunjuk melalui tubuh dan kesan pada
+    wanita
   kehendak_nazri: AKTIF — memulakan, memilih, mengambil; sekurang-kurangnya satu detik keputusan per adegan
   wajib_dimasukkan:
   - elemen pakaian (apa dipakai, cara dibuka/ditanggalkan, apa yang tersingkap)
@@ -98,13 +113,14 @@ cadangan_panjang_bab:
   sasaran: 4000
   maks: 5000
   adegan_maks: 800
-  nota: 'KETETAPAN pengarang (28 Nov 2026; pembetulan maksima 30 Nov 2026, DISEMBER-PANJANG-008): 3,200 minimum /
-    4,000 had tengah / 5,000 sasaran biasa patah perkataan per bab — arahan, bukan cadangan; 3,200 LANTAI keras
-    (jangan potong prosa ke bawah); 5,000 BUKAN siling keras — melebihi dibenarkan bila adegan menuntut
-    perincian (DISEMBER-PANJANG-009, 30 Nov 2026: jangan hadkan jumlah ayat; minimum 3,200 kekal). Perkataan ''ayat'' dalam arahan pengarang merujuk unit yang sama —
-    enjin memakai patah perkataan. Setiap adegan/segmen janaan maksimum 800 patah perkataan (had keras respons enjin,
-    selaras PROFIL_KEUPAYAAN_MODEL LUARAN_MANUAL_800_PERKATAAN). Adegan PERLAHAN-KE-EKSTREM dibahagikan kepada
-    beberapa segmen adegan bersambung, bukan melebihi 800 patah dalam satu segmen.'
+  nota: 'KETETAPAN pengarang (28 Nov 2026; pembetulan maksima 30 Nov 2026, DISEMBER-PANJANG-008): 3,200 minimum
+    / 4,000 had tengah / 5,000 sasaran biasa patah perkataan per bab — arahan, bukan cadangan; 3,200 LANTAI keras
+    (jangan potong prosa ke bawah); 5,000 BUKAN siling keras — melebihi dibenarkan bila adegan menuntut perincian
+    (DISEMBER-PANJANG-009, 30 Nov 2026: jangan hadkan jumlah ayat; minimum 3,200 kekal). Perkataan ''ayat'' dalam
+    arahan pengarang merujuk unit yang sama — enjin memakai patah perkataan. Setiap adegan/segmen janaan maksimum
+    800 patah perkataan (had keras respons enjin, selaras PROFIL_KEUPAYAAN_MODEL LUARAN_MANUAL_800_PERKATAAN). Adegan
+    PERLAHAN-KE-EKSTREM dibahagikan kepada beberapa segmen adegan bersambung, bukan melebihi 800 patah dalam satu
+    segmen.'
 tarikh_kelulusan: '2026-11-28'
 diluluskan_oleh: pengarang (N N) — kemas kini peraturan intim, sembang 28 Nov 2026
 peraturan_perkenalan: 'Setiap watak ada proses perkenalan sebelum hubungan: sama ada diperkenalkan oleh orang lain
@@ -119,3 +135,41 @@ peraturan_panggilan_dan_ganti: 'Panggilan watak: Nazri memanggil Saodah ''Nek'' 
   hanya dalam fikiran dalaman (wacana tidak langsung bebas) Nazri sendiri. Dialek Kedah dalam dialog: kolokial tetapi
   ejaan piawai DBP — elakkan ejaan fonetik berlebihan (lengaiq/lamaq/macak dilarang); loghat dibawa oleh pilihan
   kata dan binaan ayat, bukan ejaan songsang'
+register_bahasa:
+  naratif: baku DBP; nama watak baku
+  dialog: ikut lidah watak; PROFIL_DIALEK 15 negeri + Tamil + Cina-Malaysia
+  watak_inggeris: menjawab dalam bahasa Inggeris kolokial masing-masing
+nombor:
+  tarikh_jam_wang: numeral
+  kuantiti_urutan_umur: dieja
+cecair:
+  medan_wajib_rancangan_adegan:
+  - dalam
+  - luar
+  - bercampur
+  - tak-disebut
+  lalai: dalam
+kontraseptif:
+  lalai: tiada perlindungan melainkan kondom dinyatakan
+  wajib: kitar haid dan ovulasi ialah medan wajib fail watak
+sudut_pandangan_tambahan:
+  epistemik: termasuk larangan bocor arc masa depan
+  fokus: satu watak
+  kilas_balik: daripada MEMORI_EPISOD sahaja
+  keutamaan_medan: KONTRAK menang; satu aturan pengatasan untuk CLI, manual dan suntingan
+panjang_bab:
+  min: 3200
+  sasaran: 4000
+  tindakan_lebihan: belah di sempadan detik; jangan paksa maks
+  nota: tiada maks_mutlak
+pov_hibrid_intim:
+  suara_dalaman_wanita: hanya pada detik dinding runtuh dan detik klimaks
+  maks_ayat: 2
+  format: italik
+resolusi_persetujuan: BREK dilangkau bermaksud larangan dalaman kalah kepada RASA; keupayaan berhenti tidak pernah
+  hilang. Setiap adegan intim mengandungi satu detik jelas di mana watak boleh berhenti dan tidak berhenti — itu
+  persetujuannya.
+kecenderungan_amirah:
+  nikah: Nazri berkahwin sekali sahaja; Amirah isteri pertama dan tunggal; tiada madu sah
+  wanita_lain: seks tanpa nikah
+  amirah_dan_ilmu: tidak kebal ilmu — campuran ilmu, potensi dan keyakinan provider

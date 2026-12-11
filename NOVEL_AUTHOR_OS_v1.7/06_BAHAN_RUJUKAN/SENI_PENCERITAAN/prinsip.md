@@ -27,7 +27,7 @@ keterangan: Peraturan teras bahasa Segitiga Larangan — proses menulis dialog, 
 
 ## Istilah Teknikal Kekal (ditetapkan pengguna)
 
-Sudut pandangan, cerita, orgasma, PENGHANTAR, DORONGAN, BREK, Jagaan selepas, cerita, intensiti, puncak, kegugupan, blaus, penggerak getar, pertukaran
+Sudut pandangan, cerita, orgasma, PENGHANTAR, GAS, BREK, Jagaan selepas, cerita, intensiti, puncak, kegugupan, blaus, penggerak getar, pertukaran
 
 ## Istilah Kemaluan (variasi ikut nada)
 

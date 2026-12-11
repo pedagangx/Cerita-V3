@@ -322,7 +322,7 @@ senarai_sumber:
 
     Had dewasa projek ialah **18 tahun**, tanpa pengecualian tema. Panduan induk versi terdahulu menyebut **21 tahun**; angka
     itu tidak lagi terpakai (keputusan pengarang 28 Nov 2026, DISEMBER-UMUR-006). Tiada tema — termasuk hubungan sedarah konsensual
-    — memerlukan 21 tahun. Bezakan dorongan, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan
+    — memerlukan 21 tahun. Bezakan gas, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan
     persetujuan.
 
 
@@ -788,7 +788,7 @@ senarai_sumber:
       psikologi_intim:
         dorongan_potensi: pendorong spesifik (ilmu penunduk/pemanis/aura, rasa dilarang, nikmat melihat...)
         dorongan_yang_membuka: pencetus spesifik (sentuhan + bau, pengalaman pertama memuaskan...)
-        brek_asas: rintangan berakar (umur & malu, 'nenek tak patut', status keluarga...)
+        brek_asas: brek berakar (umur & malu, 'nenek tak patut', status keluarga...)
         tabu: senarai tabu watak
         moral_dilema: dua nilai yang berlanggar
         peraturan_seks: kesuburan/risiko kehamilan, pancut dalam/luar'Berbilang pusingan, penjagaan selepas'
@@ -1006,7 +1006,7 @@ senarai_sumber:
       rekaan: true
       keupayaan_membuat_keputusan_jelas: false
       keadaan_persetujuan: TIDAK_DIKETAHUI
-      dorongan: 0
+      gas: 0
       brek: 5
     aktiviti_persetujuan_keadaan:
     - TIDAK_DIKETAHUI
@@ -1133,10 +1133,10 @@ senarai_sumber:
   aksara: 1321
   perkataan: 174
   kandungan:
-    id_enjin: ENJIN-DEWASA-DORONGAN-BREK
+    id_enjin: ENJIN-DEWASA-GAS-BREK
     versi: 1.2.0
     tugas_kelas: dewasa
-    tujuan: Jejaki dorongan dan halangan secara berasingan bagi setiap watak, kegiatan dan detik cerita.
+    tujuan: Jejaki gas dan halangan secara berasingan bagi setiap watak, kegiatan dan detik cerita.
     senarai_masukan:
     - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
     - 05_KEADAAN/KEADAAN_WATAK.yaml
@@ -1152,7 +1152,7 @@ senarai_sumber:
     - persetujuan tetap aktif
     proses:
     - Baca keadaan asal dan faktor konteks.
-    - Hitung DORONGAN dan BREK secara berasingan.
+    - Hitung GAS dan BREK secara berasingan.
     - Simpan persetujuan sebagai keadaan tersendiri.
     - Periksa isyarat yang digunakan untuk menanyakan keadaan pasangan.
     - Hentikan tindakan atau kurangkan keamatan apabila isyarat brek timbul.

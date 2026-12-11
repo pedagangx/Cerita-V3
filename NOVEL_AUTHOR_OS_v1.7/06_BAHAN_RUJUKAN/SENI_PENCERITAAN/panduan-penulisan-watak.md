@@ -237,30 +237,30 @@ Kata-kata yang mengurangkan rasa risiko — bukan dengan menafikan risiko, tetap
 
 ---
 
-## 7. Dialog yang Menaikkan DORONGAN
+## 7. Dialog yang Menaikkan GAS
 
-DORONGAN ialah Dahaga/ghairah semasa. Dialog intim boleh menaikkan DORONGAN dengan:
+GAS ialah Dahaga/ghairah semasa. Dialog intim boleh menaikkan GAS dengan:
 
 ### 7.1 Pujian yang Spesifik
 
-Pujian yang spesifik — bukan generik — menaikkan DORONGAN kerana watak berasa dilihat, diperhatikan, diingini secara peribadi.
+Pujian yang spesifik — bukan generik — menaikkan GAS kerana watak berasa dilihat, diperhatikan, diingini secara peribadi.
 
 **Contoh:**
-> "Ma, tengok — tengok tangan kau. Tangan ni — I — I tahu tangan ni. I tahu tangan ni sejak I kecil. Tangan ni yang masak, yang jahit, yang — tapi kini — kini tangan ni di I, dan di I itu — di I itu berbeza, dan berbeza itu — berbeza itu I nak, dan I nak itu — I nak itu DORONGAN, dan DORONGAN itu — DORONGAN itu naik, dan naik itu — naik itu "lagi," dan "lagi" itu — "lagi" itu semua."
+> "Ma, tengok — tengok tangan kau. Tangan ni — I — I tahu tangan ni. I tahu tangan ni sejak I kecil. Tangan ni yang masak, yang jahit, yang — tapi kini — kini tangan ni di I, dan di I itu — di I itu berbeza, dan berbeza itu — berbeza itu I nak, dan I nak itu — I nak itu GAS, dan GAS itu — GAS itu naik, dan naik itu — naik itu "lagi," dan "lagi" itu — "lagi" itu semua."
 
 ### 7.2 Pengakuan Keinginan
 
-Watak mengaku bahawa dia mahu — ini menaikkan DORONGAN kerana pengakuan keinginan sendiri menambah keinginan.
+Watak mengaku bahawa dia mahu — ini menaikkan GAS kerana pengakuan keinginan sendiri menambah keinginan.
 
 **Contoh:**
-> "Ma, I nak — I nak kau. Bukan — bukan secara biasa. Bukan — I nak kau macam — macam sesuatu yang I patut tak nak, dan patut tak nak itu — patut tak nak itu buat I nak lagi, dan lagi itu — lagi itu DORONGAN, dan DORONGAN itu — DORONGAN itu memanggil DORONGAN, dan memanggil itu — memanggil itu "lagi," dan "lagi" itu — "lagi" itu tidak berhenti."
+> "Ma, I nak — I nak kau. Bukan — bukan secara biasa. Bukan — I nak kau macam — macam sesuatu yang I patut tak nak, dan patut tak nak itu — patut tak nak itu buat I nak lagi, dan lagi itu — lagi itu GAS, dan GAS itu — GAS itu memanggil GAS, dan memanggil itu — memanggil itu "lagi," dan "lagi" itu — "lagi" itu tidak berhenti."
 
 ### 7.3 Arahan yang Membina
 
-Arahan yang membina — bukan mengarah berhenti, tetapi mengarah meneruskan, mengubah, menambah — menaikkan DORONGAN kerana arahan menunjukkan keinginan yang aktif.
+Arahan yang membina — bukan mengarah berhenti, tetapi mengarah meneruskan, mengubah, menambah — menaikkan GAS kerana arahan menunjukkan keinginan yang aktif.
 
 **Contoh:**
-> "Pelan. Pelan — pelan sikit. Macam — macam tu. Ya. Macam tu." Dan setiap arahan — setiap arahan itu DORONGAN, kerana arahan bermaksud "I nak," bermaksud "I tahu apa I nak," bermaksud "I perhati," dan "I perhati" itu — "I perhati" itu keinginan yang paling dalam, keinginan yang — keinginan yang bukan sekadar tubuh, tetapi tubuh yang diperhati, tubuh yang diingini secara spesifik.
+> "Pelan. Pelan — pelan sikit. Macam — macam tu. Ya. Macam tu." Dan setiap arahan — setiap arahan itu GAS, kerana arahan bermaksud "I nak," bermaksud "I tahu apa I nak," bermaksud "I perhati," dan "I perhati" itu — "I perhati" itu keinginan yang paling dalam, keinginan yang — keinginan yang bukan sekadar tubuh, tetapi tubuh yang diperhati, tubuh yang diingini secara spesifik.
 
 ---
 
@@ -281,7 +281,7 @@ Dialog intim secara langsung mempengaruhi beberapa komponen Formula Penerimaan:
 | Bisikan "sayang" (pengakuan cinta) | Pencetus/Dahaga | Naik | +8 hingga +12 |
 | Diam selepas adegan (tiada dialog) | Jagaan Selepas | Turun | −5 hingga −10 |
 
-> **Peraturan penting:** Dialog intim yang menurunkan BREK dan menaikkan DORONGAN akan meningkatkan skor Penerimaan secara keseluruhan. Tetapi jika dialog intim diikuti oleh diam selepas adegan (tiada jagaan selepas lisan), komponen Jagaan Selepas akan turun, dan skor mungkin jatuh semula.
+> **Peraturan penting:** Dialog intim yang menurunkan BREK dan menaikkan GAS akan meningkatkan skor Penerimaan secara keseluruhan. Tetapi jika dialog intim diikuti oleh diam selepas adegan (tiada jagaan selepas lisan), komponen Jagaan Selepas akan turun, dan skor mungkin jatuh semula.
 
 ---
 
@@ -328,7 +328,7 @@ Perhatikan:
 - **Pengakuan terputus:** "Jangan —" yang tidak selesai, kemudian "jangan pergi" yang selesai
 - **Perintah penyerahan:** "Sini" dan "dekat sini" — bukan meminta, bukan menyerah secara pasif, tetapi menyerah dengan mengarah
 - **Bisikan/rintihan:** "Shh" sebagai komunikasi bukan kata
-- **DORONGAN naik:** Setiap pengakuan keinginan menambah DORONGAN
+- **GAS naik:** Setiap pengakuan keinginan menambah GAS
 - **BREK turun:** "Jangan pergi" menurunkan Dosa (penyerahan mengurangkan rasa bersalah) dan Malu (pengakuan mengurangkan rasa malu)
 
 ---
@@ -345,7 +345,7 @@ Perhatikan:
 ### Semasa Menulis
 
 - [ ] Adakah dialog menambah ketegangan, bukan mengurangkan?
-- [ ] Adakah dialog menurunkan BREK atau menaikkan DORONGAN (atau kedua-duanya)?
+- [ ] Adakah dialog menurunkan BREK atau menaikkan GAS (atau kedua-duanya)?
 - [ ] Adakah dialog konsisten dengan suara watak?
 - [ ] Adakah dialog menunjukkan kerentanan, bukan sekadar keinginan?
 - [ ] Adakah ada keseimbangan antara kata dan diam?
@@ -713,7 +713,7 @@ Suara watak juga berubah mengikut tahap penerimaan mereka terhadap hubungan inti
 
 | Julat Skor | Status | Perubahan Suara | Tanda |
 |------------|--------|------------------|-------|
-| 0–39 | Rintangan | Suara sangat terkawal, formal, berdinding. "Tidak" dan "jangan" kerap. Berpura biasa. | "Nazri, jangan. Jangan pegang tangan Mak." |
+| 0–39 | Brek | Suara sangat terkawal, formal, berdinding. "Tidak" dan "jangan" kerap. Berpura biasa. | "Nazri, jangan. Jangan pegang tangan Mak." |
 | 40–69 | Bergelut | Suara mula pecah. "Tidak" menjadi "jangan" (lebih lembut). Berhenti seketika lebih kerap. Pengakuan samar. | "Nazri... Mak tak tahu... Macam ni... Macam ni tak boleh..." |
 | 70–99 | Hampir terima | Suara lebih lembut, lebih rapuh. "Jangan" menjadi "jangan berhenti." Pengakuan lebih jelas. | "Nazri... Jangan pergi... Jangan pergi..." |
 | 100 | Penerimaan penuh | Suara mentah, terbuka. Tiada dinding. Boleh memulakan. | "Nazri. Sini. Dekat Mak." |
@@ -763,7 +763,7 @@ Skor Penerimaan diukur pada watak wanita (Halimah), tetapi suara Nazri juga beru
 
 ## 9. Contoh Dialog
 
-### 9.1 Adegan Harian (Skor Penerimaan: 25 — Rintangan)
+### 9.1 Adegan Harian (Skor Penerimaan: 25 — Brek)
 
 > "Nazri, makan dulu sebelum keluar."
 >

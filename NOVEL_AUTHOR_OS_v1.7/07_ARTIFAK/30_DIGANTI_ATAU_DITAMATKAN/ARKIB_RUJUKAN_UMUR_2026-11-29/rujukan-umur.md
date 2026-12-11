@@ -928,7 +928,7 @@ Watak 30–50 telah mengalami kehilangan. Ini mungkin tidak *mendominasi* adegan
    ↓
 2. Pencetus (Picu — boleh dalaman atau luaran)
    ↓
-3. Rintangan (Watak menentang atau menahan)
+3. Brek (Watak menentang atau menahan)
    ↓
 4. Titik pecah (Detik pelepasan dari kawalan)
    ↓
@@ -1332,7 +1332,7 @@ Karakter 50+ memiliki *emosi kosa kata* yang jauh lebih kaya daripada watak-wata
 
 ### 5.1 Sifat Keinginan
 
-Keinginan pada usia 50+ bukan kurang — ia *berubah bentuk*. Ia tidak lagi didorong semata-mata oleh dorongan biologis, tetapi oleh gabungan keinginan emosi, keperluan fizikal, dan kesedaran eksistensial
+Keinginan pada usia 50+ bukan kurang — ia *berubah bentuk*. Ia tidak lagi didorong semata-mata oleh gas biologis, tetapi oleh gabungan keinginan emosi, keperluan fizikal, dan kesedaran eksistensial
 
 **Perbezaan utama berbanding usia muda:**
 - Kurang kegawatdaruratan — tidak ada keperluan untuk membuktikan sesuatu

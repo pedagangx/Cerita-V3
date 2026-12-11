@@ -70,10 +70,10 @@ Benih Halimah tidak bangun mendadak. Tidak ada malam di mana Halimah tiba-tiba m
 - Tetapi doa tidak buang bau. Doa tidak buang memori tangan. Doa tidak buang faraj basah.
 - Halimah marah pada diri sendiri. Marah pada Nazri (tidak adil — Nazri tidak buat apa-apa). Marah pada Allah (kemudian rasa bersalah kerana marah pada Allah).
 
-**Tahap 5: Rintangan (Bab 04-05)**
+**Tahap 5: Brek (Bab 04-05)**
 - Nazri mula dekati — bukan seksual, tetapi keintiman domestik. Bantu masak, bantu cuci, duduk sebelah, baca Quran bersama.
 - Halimah rintang. "Jangan duduk terlalu dekat." "Jangan sentuh tangan Mak." "Pakai baju."
-- Tetapi rintangan itu sendiri ialah pengakuan — kalau tidak ada apa-apa, kenapa perlu rintang?
+- Tetapi brek itu sendiri ialah pengakuan — kalau tidak ada apa-apa, kenapa perlu rintang?
 
 **Tahap 6: Bergelut (Bab 05-06)**
 - Sesuatu berlaku — bukan seks, tetapi momen keintiman yang tidak boleh ditolak. Mungkin Nazri jatuh sakit dan Halimah jaga. Mungkin hujan lebat dan mereka terperangkap. Mungkin Halimah menangis dan Nazri peluk.
@@ -89,7 +89,7 @@ Benih Halimah tidak bangun mendadak. Tidak ada malam di mana Halimah tiba-tiba m
 1. **Halimah TIDAK boleh dibuka dengan teknik yang sama seperti Nek Odah/Rozita/Habibah.** Tiada ilmu pemanis. Tiada ilmu penunduk. Tiada "ubat." Halimah ialah ibu — setiap sentuhan ada makna keibuan yang tidak boleh dilucutkan.
 2. **Keintinan domestik datang sebelum seks.** Memasak bersama, mencuci bersama, duduk di anjung — ini ialah rangsangan awal Halimah. Bukan permainan persiapan seksual, tetapi persiapan emosi.
 3. **Bau ialah pencetus utama.** Bau Nazri yang berubah (dari budak ke lelaki) ialah pencetus yang Halimah tidak boleh halang. Bau masuk ke hidung, masuk ke otak, masuk ke tempat yang solat tidak sampai.
-4. **Halimah menangis sebelum Halimah mahu.** Tangisan ialah pelepasan rintangan. Bukan tangisan kesedihan — tangisan kekalahan. Tangisan orang yang tahu dia kalah sebelum mula.
+4. **Halimah menangis sebelum Halimah mahu.** Tangisan ialah pelepasan brek. Bukan tangisan kesedihan — tangisan kekalahan. Tangisan orang yang tahu dia kalah sebelum mula.
 5. **Nazri perlu belajar semula.** Di London, dia mahir. Dengan Halimah, dia perlu perlahan — perlahan dari perlahan. Tangan yang cekap jilat faraj perlu belajar pegang tangan ibu. Mulut yang fasih merangsang perlu belajar cium dahi.
 6. **Tilam bukan tilam Nek Odah.** Tilam Halimah ialah tilam perkahwinan, tilam yang Megat tidur di atas, tilam yang Halimah tidur seorang diri selama 4 tahun. Tilam ini ada berat yang berbeza.
 
@@ -118,7 +118,7 @@ Benih Halimah tidak bangun mendadak. Tidak ada malam di mana Halimah tiba-tiba m
 
 **Peraturan penulisan:**
 - Naimah tidak akan mula. Dia terlalu warak, terlalu "isteri baik." Nazri perlu tidak sedar buat — sentuhan yang kelihatan tidak sengaja tetapi sebenarnya ilmu.
-- Salina (18) hadir sebagai rintangan — Naimah tidak akan buat apa-apa kalau anak tiri mungkin nampak.
+- Salina (18) hadir sebagai brek — Naimah tidak akan buat apa-apa kalau anak tiri mungkin nampak.
 - Rasa bersalah Naimah berbeza dari Halimah — Naimah rasa khianat pada Salim, tetapi Salim tidak layan, jadi rasa bersalah bercampur marah. "Dia tak layan, tapi aku tetap isteri dia."
 
 ---
@@ -170,7 +170,7 @@ Benih Halimah tidak bangun mendadak. Tidak ada malam di mana Halimah tiba-tiba m
 
 **Peraturan penulisan:**
 - Wahida ialah watak yang paling tidak akan mula. Dia terlalu letih, terlalu bersalah. Nazri perlu sangat sabar.
-- Najmuddin hadir sebagai rintangan fizikal — dia di rumah, di bilik, di katil. Apa-apa yang berlaku berlaku berdekatan dengan suami yang lumpuh.
+- Najmuddin hadir sebagai brek fizikal — dia di rumah, di bilik, di katil. Apa-apa yang berlaku berlaku berdekatan dengan suami yang lumpuh.
 - Rasa bersalah Wahida berbeza dari semua watak lain — dia khianat orang yang tidak boleh pertahankan diri. Ini ialah rasa bersalah yang paling berat, lebih berat dari Halimah.
 - Jangan jadikan Wahida tragedi. Dia bukan mangsa. Dia ialah wanita yang buat pilihan yang sangat sukar, bukan wanita yang dipaksa.
 
@@ -274,7 +274,7 @@ Nek Odah meninggal semasa Nazri di London — kemungkinan besar semasa Selingan 
 |--------|-----------|-------------|-----------|
 | Naimah | 0 | Bergelut (40-60) | Keintinan domestik |
 | Suraya | 0 | Bergelut (40-60) | Berkongsi sunyi |
-| Wahida | 0 | Rintangan → Bergelut (30-50) | Kelelahan → keintinan |
+| Wahida | 0 | Brek → Bergelut (30-50) | Kelelahan → keintinan |
 
 ### 6.3 Faktor yang Mengubah Skor di Bab 01+
 

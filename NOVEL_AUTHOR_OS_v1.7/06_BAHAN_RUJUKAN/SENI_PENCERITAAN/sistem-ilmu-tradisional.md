@@ -11,7 +11,7 @@ keterangan: Ilmu tradisional — pemanis, penunduk, doa mantera, bau-minyak. Sum
 
 ## 1. Pengenalan: Apa Itu Ilmu Pemanis?
 
-Ilmu pemanis ialah cabang ilmu perkasihan tradisional Melayu yang berfokus kepada **mempermanis dan menarik** — menjadikan seseorang lebih menarik, lebih harum, lebih memikat melalui penggunaan bahan semula jadi, amalan ritual, dan pengetahuan tentang tubuh serta deria. Berbeza dengan ilmu penunduk yang berfokus kepada menundukkan rintangan emosi, ilmu pemanis berfokus kepada **meningkatkan dahaga dan keinginan** dalam pihak yang menjadi sasaran.
+Ilmu pemanis ialah cabang ilmu perkasihan tradisional Melayu yang berfokus kepada **mempermanis dan menarik** — menjadikan seseorang lebih menarik, lebih harum, lebih memikat melalui penggunaan bahan semula jadi, amalan ritual, dan pengetahuan tentang tubuh serta deria. Berbeza dengan ilmu penunduk yang berfokus kepada menundukkan brek emosi, ilmu pemanis berfokus kepada **meningkatkan dahaga dan keinginan** dalam pihak yang menjadi sasaran.
 
 Dalam konteks novel, ilmu pemanis bukan sekadar prop — ia ialah alat naratif yang:
 - Memberikan Protagonis kaedah konkrit untuk meningkatkan tarikan fizikal dan emosional
@@ -25,11 +25,11 @@ Ilmu pemanis menyumbang kepada dua komponen positif dalam Formula Penerimaan:
 
 | Komponen | Kesan Ilmu Pemanis | Nilai |
 |----------|-------------------|-------|
-| **Dahaga** | Amalan pemanis meningkatkan tarikan fizikal Protagonis, menyebabkan DORONGAN sasaran naik | +2 hingga +8 (bergantung kepada keberkesanan) |
+| **Dahaga** | Amalan pemanis meningkatkan tarikan fizikal Protagonis, menyebabkan GAS sasaran naik | +2 hingga +8 (bergantung kepada keberkesanan) |
 | **Kaedah/Ilmu** | Pengetahuan tentang bahan dan teknik pemanis dikira sebagai sebahagian komponen Ilmu | +3 hingga +5 (sebahagian daripada +5 Ilmu Pemanis permanen) |
 | **Aura + Ilmu Pemanis (permanen)** | Komponen tetap +5 yang sentiasa wujud dalam setiap interaksi | +5 (permanen, tidak berubah) |
 
-> **Peraturan:** Ilmu pemanis yang permanen (+5) wujud dalam setiap interaksi Protagonis — ia ialah sebahagian daripada aura semula jadi yang telah dipertingkat oleh pengetahuan tradisional. Kenaikan DORONGAN melalui amalan pemanis dalam adegan tertentu dikira secara berasingan sebagai peningkatan Dahaga.
+> **Peraturan:** Ilmu pemanis yang permanen (+5) wujud dalam setiap interaksi Protagonis — ia ialah sebahagian daripada aura semula jadi yang telah dipertingkat oleh pengetahuan tradisional. Kenaikan GAS melalui amalan pemanis dalam adegan tertentu dikira secara berasingan sebagai peningkatan Dahaga.
 
 ---
 
@@ -55,7 +55,7 @@ Dalam novel, Kitab Jimak boleh dijadikan:
 
 Ilmu perkasihan ialah cabang ilmu tradisional yang merangkumi keseluruhan seni memikat dan mengekalkan kasih. Ia terbahagi kepada:
 - **Pemanis** — menarik dan memikat
-- **Penunduk** — menundukkan rintangan (rujuk `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-ilmu-tradisional.md` §ilmu-penunduk)
+- **Penunduk** — menundukkan brek (rujuk `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-ilmu-tradisional.md` §ilmu-penunduk)
 - **Pengasih** — menanam kasih yang mendalam dan kekal
 - **Penjauh** — menjauhkan saingan atau gangguan
 
@@ -142,7 +142,7 @@ Minyak urut ialah medium utama ilmu pemanis. Ia berfungsi sebagai:
 | Pandan | Menyegarkan, membersihkan | Hijau, segar, rumput | Ringan |
 | Serai | Membangkitkan, menghangatkan | Tajam, segar, sitrus | Sederhana |
 | Bunga cengkih | Menghangatkan, merangsang | Pedas, manis, hangat | Kuat |
-| Halia | Membangkitkan DORONGAN | Tajam, hangat, pedas | Kuat |
+| Halia | Membangkitkan GAS | Tajam, hangat, pedas | Kuat |
 
 **Cara aplikasi minyak dalam novel:**
 
@@ -150,7 +150,7 @@ Minyak pemanis boleh digunakan dalam pelbagai konteks adegan:
 - Sebelum adegan intim — Protagonis mengurut sasaran dengan minyak pemanis
 - Sebagai amalan harian — watak memakai minyak selepas mandi
 - Sebagai elemen plot — minyak tertentu diberi sebagai hadiah atau warisan
-- Sebagai pencetus deria — bau minyak menjadi pencetus DORONGAN
+- Sebagai pencetus deria — bau minyak menjadi pencetus GAS
 
 **Contoh penulisan:**
 
@@ -179,7 +179,7 @@ Makanan afrodisiak berfungsi sebagai:
 - **Pencetus halus** — Halimah sedar Nazri sentiasa masak dengan halia dan cengkih, tetapi tidak sedar sebabnya
 - **Persediaan** — Nazri menyediakan makanan tertentu sebelum adegan intim (sengaja atau tidak)
 - **Simbol budaya** — makanan sebagai bahasa kasih yang tidak diucap
-- **Ketagihan deria** — bau dan rasa makanan menjadi pencetus DORONGAN melalui perkaitan klasik
+- **Ketagihan deria** — bau dan rasa makanan menjadi pencetus GAS melalui perkaitan klasik
 
 **Contoh penulisan:**
 
@@ -195,7 +195,7 @@ Selain bahan fizikal, ilmu pemanis merangkumi amalan ritual yang memperkuat kesa
 |--------|--------|-------|------|
 | Mandi bunga penuh | Mempermanis seluruh tubuh | 7 jenis bunga | Sebelum subuh atau selepas maghrib |
 | Urut minyak pemanis | Membuka liang roma, menyerap minyak pati | Minyak + herba | 30 minit sebelum |
-| Makan makanan afrodisiak | Meningkatkan DORONGAN dari dalam | Halia, madu, susu | 1-2 jam sebelum |
+| Makan makanan afrodisiak | Meningkatkan GAS dari dalam | Halia, madu, susu | 1-2 jam sebelum |
 | Bakar kemenyan | Membersihkan ruang, menarik tuah | Kemenyan, gaharu | Sebelum masuk bilik |
 | Baca mantera pemanis | Menetapkan niat, memperkuat ilmu | Mantera khusus | Selepas mandi, sebelum bersama |
 
@@ -205,7 +205,7 @@ Selain bahan fizikal, ilmu pemanis merangkumi amalan ritual yang memperkuat kesa
 |--------|--------|-----------|
 | Minum air rendaman bunga | Mempermanis dari dalam | Setiap pagi |
 | Pakai minyak harian | Mengekalkan bau pemanis | Setiap selepas mandi |
-| Makan rempah pemanis | Mengekalkan DORONGAN asas | Setiap hari dalam masakan |
+| Makan rempah pemanis | Mengekalkan GAS asas | Setiap hari dalam masakan |
 | Zikir atau doa penarik | Mengekalkan aura pemanis | Setiap malam |
 
 ---
@@ -254,13 +254,13 @@ Selain bahan fizikal, ilmu pemanis merangkumi amalan ritual yang memperkuat kesa
 
 ## 5. Cara Aplikasi Ilmu Pemanis dalam Novel
 
-### 5.1 Sebagai Pencetus DORONGAN
+### 5.1 Sebagai Pencetus GAS
 
-Ilmu pemanis paling berkesan sebagai **pencetus DORONGAN yang halus dan berterusan**. Berbeza dengan pencetus langsung (sentuhan, ciuman), pemanis berfungsi secara tidak sedar — sasaran tidak tahu mengapa dia teraroused, hanya tahu bahawa kehadiran Protagonis membuat tubuhnya berubah.
+Ilmu pemanis paling berkesan sebagai **pencetus GAS yang halus dan berterusan**. Berbeza dengan pencetus langsung (sentuhan, ciuman), pemanis berfungsi secara tidak sedar — sasaran tidak tahu mengapa dia teraroused, hanya tahu bahawa kehadiran Protagonis membuat tubuhnya berubah.
 
 **Kaedah naratif:**
 
-1. **Bau sebagai pencetus klasik** — Nazri memakai minyak tertentu, dan bau itu menjadi pencetus DORONGAN Halimah melalui perkaitan klasik. Selepas beberapa kali, bau sahaja sudah cukup.
+1. **Bau sebagai pencetus klasik** — Nazri memakai minyak tertentu, dan bau itu menjadi pencetus GAS Halimah melalui perkaitan klasik. Selepas beberapa kali, bau sahaja sudah cukup.
 2. **Makanan sebagai pencetus halus** — Halimah tidak sedar bahawa masakannya (dengan rempah pemanis) membuat tubuhnya sendiri teraroused apabila Nazri makan di sisinya.
 3. **Mandi bunga sebagai persediaan** — Halimah mandi bunga sebelum Nazri pulang, dan dia tidak mengaku kepada diri sendiri mengapa dia berbuat demikian.
 4. **Minyak urut sebagai pintu intim** — urut menjadi alasan untuk sentuhan yang melangkaui batas ibu-anak.
@@ -269,7 +269,7 @@ Ilmu pemanis paling berkesan sebagai **pencetus DORONGAN yang halus dan berterus
 
 Ilmu pemanis membolehkan eskalasi yang **berperingkat dan boleh dipercayai**:
 
-| Tahap | Amalan Pemanis | Kesan DORONGAN | Kesan BREK | Konteks Naratif |
+| Tahap | Amalan Pemanis | Kesan GAS | Kesan BREK | Konteks Naratif |
 |-------|---------------|-----------|------------|-----------------|
 | 1 | Nazri masak dengan rempah pemanis | +1-2 | Tiada kesan | Adegan harian, tidak sedar |
 | 2 | Nazri pakai minyak harian | +2-3 | -1 (bau menenangkan) | Adegan harian, mula sedar bau |
@@ -322,7 +322,7 @@ Setiap adegan yang melibatkan ilmu pemanis sepatutnya mempunyai:
 Perhatikan:
 - **Warisan** ("belajar dari mak tok") — ilmu sebagai pusaka
 - **Penafian** ("Dia tidak mandi bunga untuk Nazri. Dia tidak.") — kedwian
-- **Respons tubuh Nazri** (nafas lebih dalam, tangan berhenti) — DORONGAN naik melalui bau
+- **Respons tubuh Nazri** (nafas lebih dalam, tangan berhenti) — GAS naik melalui bau
 - **Kedwian Halimah** ("Dia tahu. Dan dia tidak tahu.") — sedar dan tidak sedar
 - **Tidak ada label** — tiada kata "berahi" atau "teraroused"
 
@@ -342,20 +342,20 @@ Perhatikan:
 - **Objek warisan** (botol nenek) — ilmu sebagai pusaka fizikal
 - **Nazri tidak bertanya, dia tahu** — pengetahuan diam
 - **Deria berlapis** (sentuhan + bau + interoseptif) — kehangatan yang meresap
-- **Respons tubuh Halimah** (kehangatan di tempat yang lebih bawah) — DORONGAN naik
+- **Respons tubuh Halimah** (kehangatan di tempat yang lebih bawah) — GAS naik
 - **Dialog akhir** ("bukan pembohongan, bukan kebenaran") — kedwian
 
 ---
 
 ## 7. Kaitan dengan Formula Penerimaan
 
-### 7.1 Peningkatan Dahaga (DORONGAN)
+### 7.1 Peningkatan Dahaga (GAS)
 
-Ilmu pemanis meningkatkan DORONGAN sasaran melalui tiga laluan:
+Ilmu pemanis meningkatkan GAS sasaran melalui tiga laluan:
 
-| Laluan | Mekanisme | Contoh | Kenaikan DORONGAN |
+| Laluan | Mekanisme | Contoh | Kenaikan GAS |
 |--------|-----------|--------|-------------|
-| **Klasik (Pavlovian)** | Bau dikaitkan dengan kehadiran Protagonis, menjadi pencetus automatik | Bau minyak melur = Nazri = DORONGAN naik | +2-4 |
+| **Klasik (Pavlovian)** | Bau dikaitkan dengan kehadiran Protagonis, menjadi pencetus automatik | Bau minyak melur = Nazri = GAS naik | +2-4 |
 | Tanpa persetujuan | Penggunaan bahan secara sembunyi menjejaskan kepercayaan dan membatalkan persetujuan. | Bahan tersebut menjadi punca pertikaian dalam cerita. | Hentikan adegan intim. |
 
 | **Sedar (Persediaan)** | Sasaran sedar menggunakan pemanis untuk persediaan | Halimah mandi bunga sebelum Nazri pulang | +3-6 |
@@ -380,7 +380,7 @@ Komponen permanen +15 terbahagi kepada:
 | Ilmu Penunduk | +5 | Permanen |
 | **Jumlah** | **+15** | **Sentiasa ditambah** |
 
-> **Peraturan:** Ilmu pemanis yang permanen (+5) tidak berubah merentas adegan. Ia mewakili pengetahuan asas Protagonis yang wujud dalam setiap interaksi. Kenaikan DORONGAN dalam adegan tertentu (melalui penggunaan bahan pemanis) dikira secara berasingan.
+> **Peraturan:** Ilmu pemanis yang permanen (+5) tidak berubah merentas adegan. Ia mewakili pengetahuan asas Protagonis yang wujud dalam setiap interaksi. Kenaikan GAS dalam adegan tertentu (melalui penggunaan bahan pemanis) dikira secara berasingan.
 
 ---
 
@@ -393,8 +393,8 @@ Sebelum menulis adegan yang melibatkan ilmu pemanis, semak:
 - [ ] Adakah respons tubuh sasaran ditunjukkan, bukan diberitahu?
 - [ ] Adakah kedwian watak hadir? (sedar dan tidak sedar secara serentak)
 - [ ] Adakah warisan ilmu ditunjukkan? (dari siapa dipelajari)
-- [ ] Adakah DORONGAN naik dengan cara yang boleh dijejak?
-- [ ] Adakah peningkatan DORONGAN dikira dalam kemas kini lejar?
+- [ ] Adakah GAS naik dengan cara yang boleh dijejak?
+- [ ] Adakah peningkatan GAS dikira dalam kemas kini lejar?
 - [ ] Adakah bahan pemanis bukan sekadar prop, tetapi berfungsi sebagai alat naratif?
 - [ ] Adakah tiada label klinikal digunakan? ("berahi," "teraroused" — elakkan)
 - [ ] Adakah adegan berfungsi walaupun tanpa ilmu pemanis? (pemanis menambah, bukan menggantikan)
@@ -403,7 +403,7 @@ Sebelum menulis adegan yang melibatkan ilmu pemanis, semak:
 
 ## 9. Jadual Rujukan Pantas: Bahan Pemanis dan Kesan Naratif
 
-| Bahan | Deria Aktif | Kesan DORONGAN | Kesan BREK | Konteks Naratif Terbaik |
+| Bahan | Deria Aktif | Kesan GAS | Kesan BREK | Konteks Naratif Terbaik |
 |------|-------------|-----------|------------|------------------------|
 | Mandi bunga melur | Bau + sentuhan | +3-5 | -1 | Adegan persediaan, kedwian Halimah |
 | Minyak mawar + cendana | Bau + sentuhan | +4-6 | -2 | Urut, pintu intim |
@@ -442,23 +442,23 @@ Ilmu pemanis bukan alat yang menjadikan segalanya mudah. Ia juga mencipta konfli
 *Sebahagian daripada Novel-Penulisan Rangka kerja*
 
 
-> **Tujuan dokumen:** Memberi rujukan komprehensif tentang ilmu penunduk dan pengasih tradisional Melayu, serta cara mengaplikasikannya dalam penulisan novel dewasa. Ilmu penunduk berfokus kepada **menundukkan rintangan emosi dan ketakutan** — menurunkan BREK (Benteng Rintangan Emosi & Ketakutan) sasaran supaya keinginan yang telah wujud boleh muncul tanpa halangan.
+> **Tujuan dokumen:** Memberi rujukan komprehensif tentang ilmu penunduk dan pengasih tradisional Melayu, serta cara mengaplikasikannya dalam penulisan novel dewasa. Ilmu penunduk berfokus kepada **menundukkan brek emosi dan ketakutan** — menurunkan BREK (Benteng Brek Emosi & Ketakutan) sasaran supaya keinginan yang telah wujud boleh muncul tanpa halangan.
 
 ---
 
 ## 1. Pengenalan: Apa Itu Ilmu Penunduk?
 
-Ilmu penunduk ialah cabang ilmu perkasihan tradisional Melayu yang berfokus kepada **menundukkan dan melembutkan rintangan** — bukan memaksa, bukan menghipnotis, tetapi menghilangkan halangan emosi yang menahan seseorang daripada menerima keinginan yang sudah wujud di dalam dirinya. Berbeza dengan ilmu pemanis yang menambah tarikan dan dahaga, ilmu penunduk **menurunkan breke** — menurunkan rasa dosa, malu, dan ketakutan.
+Ilmu penunduk ialah cabang ilmu perkasihan tradisional Melayu yang berfokus kepada **menundukkan dan melembutkan brek** — bukan memaksa, bukan menghipnotis, tetapi menghilangkan halangan emosi yang menahan seseorang daripada menerima keinginan yang sudah wujud di dalam dirinya. Berbeza dengan ilmu pemanis yang menambah tarikan dan dahaga, ilmu penunduk **menurunkan breke** — menurunkan rasa dosa, malu, dan ketakutan.
 
 Dalam konteks novel, ilmu penunduk bukan alat yang menjadikan sasaran tidak berdaya — ia ialah alat naratif yang:
-- Memberikan Protagonis kaedah konkrit untuk melembutkan rintangan emosi sasaran
+- Memberikan Protagonis kaedah konkrit untuk melembutkan brek emosi sasaran
 - Mewujudkan ketegangan moral — adakah apa yang Protagonis laku ini manipulasi atau kasih?
-- Menjelaskan bagaimana rintangan yang kuat boleh runtuh secara berperingkat
+- Menjelaskan bagaimana brek yang kuat boleh runtuh secara berperingkat
 - Menambah lapisan budaya dan psikologi kepada dinamik kuasa
 
 ### Prinsip Asas Penunduk
 
-Ilmu penunduk beroperasi pada prinsip bahawa **rintangan emosi bukan dinding tetapi pintu** — ia boleh dibuka dengan kunci yang betul, bukan dipecahkan dengan kekerasan. Kunci-kunci ini ialah:
+Ilmu penunduk beroperasi pada prinsip bahawa **brek emosi bukan dinding tetapi pintu** — ia boleh dibuka dengan kunci yang betul, bukan dipecahkan dengan kekerasan. Kunci-kunci ini ialah:
 - **Perkataan yang betul** — jampi dan mantera yang beresonan dengan ketakutan sasaran
 - **Masa yang betul** — apabila sasaran paling lemah (selepas mandi, sebelum tidur, selepas menangis)
 - **Niat yang betul** — penunduk tidak berfungsi jika niat tidak ikhlas (dalam tradisi, ini penting)
@@ -472,7 +472,7 @@ Ilmu penunduk menyumbang kepada komponen negatif Formula Penerimaan dengan **men
 |------------------|---------------------|-----------|
 | **Dosa (sin/rasa_bersalah)** | Penunduk melembutkan rasa bersalah dengan menormalisasi keinginan | -2 hingga -8 |
 | **Malu (rasa malu)** | Penunduk mengurangkan rasa malu dengan mengubah perspektif identiti | -3 hingga -10 |
-| **Risiko** | Penunduk tidak menjejaskan risiko secara langsung — ia berfungsi pada rintangan dalaman, bukan luaran | 0 |
+| **Risiko** | Penunduk tidak menjejaskan risiko secara langsung — ia berfungsi pada brek dalaman, bukan luaran | 0 |
 
 Selain itu, ilmu penunduk menyumbang kepada komponen permanen:
 
@@ -488,19 +488,19 @@ Selain itu, ilmu penunduk menyumbang kepada komponen permanen:
 
 ### 2.1 Sains-Nisa
 
-Ilmu satu-Nisa, selain memuatkan pengetahuan tentang tubuh wanita, juga mengandungi bahagian tentang **menundukkan hati wanita** — kaedah untuk melembutkan rintangan emosi wanita supaya dia menerima keinginannya sendiri. Kandungan termasuk:
+Ilmu satu-Nisa, selain memuatkan pengetahuan tentang tubuh wanita, juga mengandungi bahagian tentang **menundukkan hati wanita** — kaedah untuk melembutkan brek emosi wanita supaya dia menerima keinginannya sendiri. Kandungan termasuk:
 - Jampi dan doa untuk melembutkan hati wanita
-- Kaedah membaca tanda rintangan wanita (bahasa tubuh, ekspresi mikro)
+- Kaedah membaca tanda brek wanita (bahasa tubuh, ekspresi mikro)
 - Urutan dan sentuhan yang menenangkan ketakutan
 - Amalan yang menormalkan kedekatan secara berperingkat
 
 ### 2.2 Bahr Satu-Nisa
 
 Bahr satu-Nisa (Lautan Wanita) ialah teks yang lebih mendalam daripada satu-Nisa, mengandungi:
-- Pengetahuan tentang lapisan rintangan emosi wanita (takut, malu, dosa, trauma)
+- Pengetahuan tentang lapisan brek emosi wanita (takut, malu, dosa, trauma)
 - Kaedah menundukkan setiap lapisan secara berasingan
 - Amalan ritual yang menyelaraskan tenaga penunduk dengan kitaran emosi wanita
-- Doa-doa khusus untuk setiap jenis rintangan
+- Doa-doa khusus untuk setiap jenis brek
 
 ### 2.3 Rukun Jimak
 
@@ -539,7 +539,7 @@ Jampi ialah perkataan-perkataan yang dipercayai mempunyai kuasa untuk menundukka
 
 | Jenis Jampi | Tujuan | Masa Terbaik | Kedekatan |
 |-------------|--------|--------------|-----------|
-| Jampi pelembut hati | Melembutkan rintangan emosi umum | Malam, selepas maghrib | Dekat — berbisik |
+| Jampi pelembut hati | Melembutkan brek emosi umum | Malam, selepas maghrib | Dekat — berbisik |
 | Jampi penunduk takut | Menundukkan ketakutan khusus | Sebelum tidur | Sangat dekat — telinga |
 | Jampi penunduk malu | Mengurangkan rasa malu | Selepas mandi | Dekat — berbisik |
 | Jampi penunduk dosa | Melembutkan rasa bersalah | Subuh, selepas solat | Sederhana — dalam hati |
@@ -579,7 +579,7 @@ Susuk ialah objek kecil yang dipasang atau dipakai pada tubuh untuk memberikan k
 | Susuk | Khasiat | Cara Pasang | Kesan |
 |-------|---------|-------------|------|
 | Susuk penunduk hati | Melembutkan hati sasaran terhadap pengucap | Dipasang di gigi atau di bawah kulit | BREK -2 (permanen) |
-| Susuk pemanis tubuh | Mempermanis tubuh pengucap | Dipasang di lengan atau belakang | DORONGAN sasaran +1 (permanen) |
+| Susuk pemanis tubuh | Mempermanis tubuh pengucap | Dipasang di lengan atau belakang | GAS sasaran +1 (permanen) |
 | Susuk pelindung | Melindungi pengucap daripada kesan balik | Dipasang di pinggang atau dada | Perlindungan |
 | Susuk pengasih | Menanam kasih mendalam | Dipasang di leher atau tengkuk | BREK -3 (permanen, kuat) |
 
@@ -625,7 +625,7 @@ BREK ialah gabungan Dosa + Malu + Risiko. Ilmu penunduk menurunkan komponen Dosa
 
 ### 6.2 BREK Lantai
 
-Setiap watak mempunyai **BREK lantai** — rintangan minimum mutlak yang tidak boleh ditundukkan lagi. Ilmu penunduk boleh menurunkan BREK sehingga lantai, tetapi tidak di bawahnya.
+Setiap watak mempunyai **BREK lantai** — brek minimum mutlak yang tidak boleh ditundukkan lagi. Ilmu penunduk boleh menurunkan BREK sehingga lantai, tetapi tidak di bawahnya.
 
 | Watak | BREK Lantai | Sebab |
 |-------|-----------|-------|
@@ -661,7 +661,7 @@ Ilmu penunduk menyumbang +5 kepada komponen permanen Aura + Ilmu Pemanis + Ilmu 
 | Risiko | 5 | 0 | Tidak berubah |
 | **BREK semasa** | **25** | **-13** | |
 
-> **Nota:** Penurunan BREK sebanyak 13 adalah besar tetapi masih meninggalkan 25 — di atas lantai Halimah (15-20). Rintangan masih wujud, tetapi lebih lemah. Keinginan kini mempunyai ruang untuk muncul.
+> **Nota:** Penurunan BREK sebanyak 13 adalah besar tetapi masih meninggalkan 25 — di atas lantai Halimah (15-20). Brek masih wujud, tetapi lebih lemah. Keinginan kini mempunyai ruang untuk muncul.
 
 ---
 
@@ -672,8 +672,8 @@ Ilmu penunduk menyumbang +5 kepada komponen permanen Aura + Ilmu Pemanis + Ilmu 
 Soalan moral yang paling penting tentang ilmu penunduk: adakah Protagonis memanipulasi sasaran? Jawapan dalam tradisi Melayu ialah: **bergantung kepada niat**.
 
 - Jika niat untuk memaksa sasaran melakukan sesuatu yang dia tidak mahu — ya, ini manipulasi
-- Jika niat untuk melembutkan rintangan supaya sasaran boleh menerima keinginannya sendiri — ini bukan manipulasi, tetapi penjagaan
-- Jika sasaran telahpun mahu tetapi tidak boleh kerana rintangan emosi — penunduk berfungsi sebagai kunci, bukan paksaan
+- Jika niat untuk melembutkan brek supaya sasaran boleh menerima keinginannya sendiri — ini bukan manipulasi, tetapi penjagaan
+- Jika sasaran telahpun mahu tetapi tidak boleh kerana brek emosi — penunduk berfungsi sebagai kunci, bukan paksaan
 
 Dalam novel, konflik ini mesti wujud:
 - **Nazri bergelut** — adakah apa yang dia buat ini kasih atau kawalan?
@@ -692,9 +692,9 @@ Ilmu penunduk mempunyai kos:
 
 | Aspek | Penunduk | Persetujuan |
 |-------|----------|------------|
-| Sifat | Melembutkan rintangan | Pilihan sedar |
+| Sifat | Melembutkan brek | Pilihan sedar |
 | Mekanisme | Tindakan pada emosi | Tindakan pada minda |
-| Hasil | Rintangan berkurang | Kebenaran diberi |
+| Hasil | Brek berkurang | Kebenaran diberi |
 | Etika | Bergantung kepada niat | Sentiasa diperlukan |
 | Boleh diganti? | Tidak — penunduk tidak menggantikan persetujuan | Tidak — persetujuan tidak boleh dipaksa |
 
@@ -706,8 +706,8 @@ Ilmu penunduk mempunyai kos:
 
 Sebelum menulis adegan yang melibatkan ilmu penunduk, semak:
 
-- [ ] Adakah rintangan awal (BREK) sasaran ditunjukkan dengan jelas?
-- [ ] Adakah kaedah penunduk yang digunakan sesuai dengan lapisan rintangan?
+- [ ] Adakah brek awal (BREK) sasaran ditunjukkan dengan jelas?
+- [ ] Adakah kaedah penunduk yang digunakan sesuai dengan lapisan brek?
 - [ ] Adakah penundukan berperingkat, bukan sekaligus?
 - [ ] Adakah perubahan fizikal sasaran ditunjukkan (bahu mengendur, nafas panjang)?
 - [ ] Adakah kedwian sasaran hadir? (sedar sesuatu berubah, tidak pasti apa)
@@ -715,7 +715,7 @@ Sebelum menulis adegan yang melibatkan ilmu penunduk, semak:
 - [ ] Adakah BREK tidak turun di bawah lantai watak?
 - [ ] Adakah penunduk tidak menggantikan persetujuan?
 - [ ] Adakah penurunan BREK dikira dalam kemas kini lejar?
-- [ ] Adakah tiada label klinikal? ("BREK turun," "rintangan berkurang" — elakkan)
+- [ ] Adakah tiada label klinikal? ("BREK turun," "brek berkurang" — elakkan)
 
 ---
 
@@ -736,9 +736,9 @@ Setiap kali Protagonis menggunakan ilmu penunduk, ia mesti ada kos:
 - Halimah sedar bahawa sesuatu berubah, dan dia tidak pasti adakah dia mahu ia berubah
 - Pembaca mesti menilai sendiri — tiada jawapan mudah
 
-### 10.3 Jangan Hapuskan Rintangan Sepenuhnya
+### 10.3 Jangan Hapuskan Brek Sepenuhnya
 
-Ilmu penunduk menurunkan BREK, tetapi tidak menghapuskan. Rintangan yang wujud — walaupun lemah — ialah apa yang membuat hubungan ini **terlarang** dan bukan sekadar hubungan biasa. Jika BREK menjadi sifar, hubungan kehilangan debaran dilarang dan menjadi membosankan.
+Ilmu penunduk menurunkan BREK, tetapi tidak menghapuskan. Brek yang wujud — walaupun lemah — ialah apa yang membuat hubungan ini **terlarang** dan bukan sekadar hubungan biasa. Jika BREK menjadi sifar, hubungan kehilangan debaran dilarang dan menjadi membosankan.
 
 ---
 
@@ -1242,11 +1242,11 @@ Gaharu ialah kayu resin yang paling mahal dan paling kompleks dalam dunia pewang
 | Bau | Kesan Dominan | Kesan Sekunder | Kesan kepada Watak Wanita | Kesan kepada Watak Lelaki |
 |-----|---------------|----------------|--------------------------|---------------------------|
 | **Mawar** | Kelembutan, kefemininan | Keinginan, keintiman | Meningkatkan rasa feminin dan diingini | Menghidu kefemininan, teraroused oleh kelembutan |
-| **Melati** | Keintiman, malam | Keinginan, sedatif | Meningkatkan keinginan, menenangkan rintangan | Menghidu keintiman, teraroused oleh kehalusan |
+| **Melati** | Keintiman, malam | Keinginan, sedatif | Meningkatkan keinginan, menenangkan brek | Menghidu keintiman, teraroused oleh kehalusan |
 | **Cendana** | Kerohanian, kestabilan | Maskuliniti, kehangatan | Teraroused oleh maskuliniti matang | Meningkatkan rasa maskulin dan stabil |
 | **Misik** | Keinginan, tarikan | Haiwan, primitif | Teraroused secara primitif, di luar kawalan rasional | Teraroused oleh bau wanita yang "memanggil" |
 | **Gaharu** | Kuasa, kemewahan | Keinginan, status | Teraroused oleh kuasa dan status | Meningkatkan rasa kuasa dan diingini |
-| **Zaitun** | Penjagaan, keselamatan | Kelembutan, kehangatan | Merasa dijaga, rintangan berkurangan | Merasa dijaga, teraroused oleh kelembutan ibu |
+| **Zaitun** | Penjagaan, keselamatan | Kelembutan, kehangatan | Merasa dijaga, brek berkurangan | Merasa dijaga, teraroused oleh kelembutan ibu |
 | **Kasturi** | Tarikan, keinginan | Haiwan, maskulin | Teraroused secara primitif oleh bau lelaki | Meningkatkan rasa maskulin dan menarik |
 
 ### 3.2 Lapisan Bau

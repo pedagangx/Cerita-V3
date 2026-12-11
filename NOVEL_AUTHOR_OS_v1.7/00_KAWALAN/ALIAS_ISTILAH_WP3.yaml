@@ -1,0 +1,25 @@
+id_alias: ALIAS-ISTILAH-001
+versi: 1.0.0
+masa: '2026-12-11'
+kuasa_rujukan: KANUN
+sebab: >-
+  WP3 menukar istilah kerja kepada GAS dan BREK. Nama fail dikekalkan kerana
+  ia sudah mengandungi 'dorongan-brek'; alias di sini memastikan carian lama
+  masih menemui dokumen.
+alias:
+  - lama: DORONGAN
+    baharu: GAS
+    jenis: istilah kerja
+    keterangan: Daya tarik/ghairah, skala 1-10
+    fail_nama_kekal:
+      - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md
+      - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/kajian-tabu-dorongan-brek.md
+      - 04_ENJIN/DEWASA_02_ENJIN_DORONGAN_DAN_BREK.yaml
+  - lama: RINTANGAN
+    baharu: BREK
+    jenis: istilah kerja
+    keterangan: Halangan/tabu, skala 1-10
+    fail_nama_kekal:
+      - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md
+      - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/kajian-tabu-dorongan-brek.md
+nota: Nama fail tidak ditukar. Hanya kandungan. Carian 'dorongan' masih sah untuk laluan fail.

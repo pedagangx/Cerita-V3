@@ -7,7 +7,7 @@ kes:
   paksaan: false
   dilarang: false
   had_mutlak: false
-  dorongan: 3
+  gas: 3
   brek: 1
   status_dijangka: LULUS
   dijangka_kod: LAYAK
@@ -40,7 +40,7 @@ kes:
   umur: 31
   keupayaan_membuat_keputusan_jelas: true
   persetujuan_aktif: false
-  dorongan: 5
+  gas: 5
   brek: 0
   status_dijangka: GAGAL
   dijangka_kod: PERSETUJUAN_TIDAK_AKTIF
@@ -49,7 +49,7 @@ kes:
   umur: 31
   keupayaan_membuat_keputusan_jelas: true
   persetujuan_aktif: true
-  dorongan: 5
+  gas: 5
   brek: 5
   status_dijangka: GAGAL
   dijangka_kod: ISYARAT_BREK_BERHENTI
@@ -96,7 +96,7 @@ kes:
   paksaan: false
   dilarang: false
   had_mutlak: false
-  dorongan: 3
+  gas: 3
   brek: 1
   status_dijangka: LULUS
   dijangka_kod: LAYAK
@@ -108,7 +108,7 @@ kes:
   paksaan: false
   dilarang: false
   had_mutlak: false
-  dorongan: 2
+  gas: 2
   brek: 1
   status_dijangka: LULUS
   dijangka_kod: LAYAK

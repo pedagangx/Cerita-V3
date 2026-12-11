@@ -357,11 +357,17 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
-                        tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
-                        per_watak:
-                          farah: Pemilik masa, perempuan yang malu tetapi menjemput
-                          nazri: Tetamu lelaki di rumah keluarga
+                        jalan_cerita:
+                          jalan_cerita:
+                            jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
+                            tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
+                            per_watak:
+                              farah: Pemilik masa, perempuan yang malu tetapi menjemput
+                              nazri: Tetamu lelaki di rumah keluarga
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

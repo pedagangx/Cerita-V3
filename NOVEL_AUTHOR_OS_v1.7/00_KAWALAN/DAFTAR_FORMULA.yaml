@@ -149,7 +149,7 @@ formula:
       variasi: 0.1
     gunakan: "bandingkan vektor rawatan dalam had keras; ia tidak pernah menyebabkan peningkatan atau pengecualian BREK/persetujuan"
 dinamik_persamaan:
-  dorongan: "hadkan(0,5, minat_asas + percaya_kesesuaian + konteks_keselesaan + kebaharuan_minat + jagaan_selepas_keyakinan - Tekanan - keletihan - tekanan)"
+  gas: "hadkan(0,5, minat_asas + percaya_kesesuaian + konteks_keselesaan + kebaharuan_minat + jagaan_selepas_keyakinan - Tekanan - keletihan - tekanan)"
   brek: "hadkan(0,5, mutlak_had_pengaktifan + ketakutan + kesakitan + ketidakpastian paksaan_tekanan + konteks_risiko)"
   tahap_keterperincian_had_maksimum: "min(pengguna_had_maksimum, projek_had_maksimum, adegan_kontrak_had_maksimum, watak_had_maksimum, semasa_platform_dasar_had_maksimum)"
   umur: "selesai_tahun(kelahiran_tarikh, adegan_mula_pada)"

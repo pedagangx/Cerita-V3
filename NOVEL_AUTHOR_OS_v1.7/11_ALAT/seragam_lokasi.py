@@ -61,6 +61,13 @@ def pisah_gasting(baris: list[str]) -> dict:
     return hasil
 
 
+def _jalan(v):
+    """Ambil teks jalan_cerita; terima bentuk teks atau dict lama."""
+    if isinstance(v, dict):
+        return v.get("jalan_cerita")
+    return v
+
+
 def _prop(lk: dict) -> dict:
     """Kekalkan prop sedia ada; terima nama medan lama sebagai sandaran."""
     sedia = lk.get("prop") or {}
@@ -138,7 +145,7 @@ def penukar(fail: Path, peta: dict) -> dict:
             "zon": (lk.get("zon") or "").lower() or None,
             "privasi": lk.get("privasi"),
             "era": lk.get("era") or None,
-            "penerangan_fizikal": (lk.get("penerangan_fizikal") or [])[:6],
+            "penerangan_fizikal": lk.get("penerangan_fizikal") or [],
             "pelan_lantai": pelan or None,
             "prop": _prop(lk),
             "ciri_sensori": lk.get("ciri_sensori") or {},
@@ -151,11 +158,12 @@ def penukar(fail: Path, peta: dict) -> dict:
             "garis_pandang": lk.get("garis_pandang"),
             "risiko_intim": _risiko(lk, tahap, pecah["risiko_faktor"]),
             "fungsi_naratif": {
-                "jalan_cerita": lk.get("fungsi_naratif"),
-                "tema": None,
+                "jalan_cerita": _jalan(lk.get("fungsi_naratif")),
+                "tema": (lk.get("fungsi_naratif") or {}).get("tema")
+                if isinstance(lk.get("fungsi_naratif"), dict) else None,
                 "per_watak": pecah["perwatakan"],
             } if (lk.get("fungsi_naratif") or pecah["perwatakan"]) else None,
-            "nota_penulisan": (lk.get("nota_penulisan") or pecah["nota"])[:8],
+            "nota_penulisan": lk.get("nota_penulisan") or pecah["nota"],
             "sejarah_kenangan": lk.get("sejarah_kenangan") or [],
             "nota_penulisan_jangan": lk.get("nota_penulisan_jangan") or [],
             "status_migrasi": lk.get("status_migrasi"),
@@ -176,19 +184,26 @@ def utama() -> int:
 
     peta = yaml.safe_load(PETA.read_text(encoding="utf-8")) if PETA.exists() else {}
     diubah = 0
+    beza = []
     for fail in sorted(DIR.rglob("LOK-*.yaml")):
         if args.hanya and not fail.name.startswith(args.hanya):
             continue
-        asal = fail.stat().st_size
+        asal_teks = fail.read_text(encoding="utf-8")
+        asal = len(asal_teks.encode())
         baru = penukar(fail, peta)
         teks = yaml.safe_dump(baru, sort_keys=False, allow_unicode=True, width=110)
         baharu = len(teks.encode())
-        tanda = "" if baharu <= asal else "  (BESAR)"
+        tanda = "  (BESAR)" if baharu > asal else ""
+        if teks != asal_teks:
+            beza.append(fail.name)
         print(f"{fail.name[:46]:48} {asal:>6} -> {baharu:>5}{tanda}")
-        if not args.semak and baharu <= asal * 1.05:
+        # Selalu tulis bila berubah; tiada lagi langkauan senyap kerana saiz.
+        if not args.semak and teks != asal_teks:
             fail.write_text(teks, encoding="utf-8")
             diubah += 1
-    print(f"\n{diubah} fail ditulis" + (" (semakan sahaja)" if args.semak else ""))
+    print(f"\n{diubah} fail ditulis, {len(beza)} berbeza")
+    if beza:
+        print("Berbeza: " + ", ".join(beza[:10]) + (" ..." if len(beza) > 10 else ""))
     return 0
 
 

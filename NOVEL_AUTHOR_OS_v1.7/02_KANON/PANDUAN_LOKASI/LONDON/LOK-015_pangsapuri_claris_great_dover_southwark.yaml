@@ -183,12 +183,18 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        per_watak:
-                          marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
-                          claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding
-                            nipis, Marcus mungkin datang
-                          nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang
-                            pelajar; bau parfum mahal di bantal
+                        jalan_cerita:
+                          jalan_cerita:
+                            per_watak:
+                              marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
+                              claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding
+                                nipis, Marcus mungkin datang
+                              nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat
+                                di ruang pelajar; bau parfum mahal di bantal
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

@@ -1,0 +1,48 @@
+id_arc: ARC-001
+id_watak: WATAK-001
+nama: Nazri
+versi: 1.0.0
+masa: '2026-12-11'
+kuasa_rujukan: KANON
+fasa:
+  B1:
+    zon: 1996 Apr–Sep, Felda Jitra
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+  B2:
+    zon: 1996 Sep–2000 Jun, London
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+  B3:
+    zon: 2000–2002, Jitra
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+  B4:
+    zon: 2002–2006/07, tunang dan rumah baharu
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+  B5:
+    zon: 2007+, politik akar umbi
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+nota: Enjin memuat HANYA fasa semasa. Larangan bocor arc.

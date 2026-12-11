@@ -10,7 +10,7 @@ semakan:
 - "Tindakan berhenti apabila persetujuan ditarik balik."
 - "Tiada paksaan atau unsur yang termasuk dalam kategori terlarang."
 - "Semua had mutlak dihormati."
-- "Skor dorongan, tindak balas tubuh dan debaran tidak membuktikan persetujuan."
+- "Skor gas, tindak balas tubuh dan debaran tidak membuktikan persetujuan."
 - "Apabila BREK mencapai ambang, hentikan tindakan atau kurangkan keamatan mengikut keadaan."
 kegagalan_kod:
 - PESERTA_BUKAN_REKAAN

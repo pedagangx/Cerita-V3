@@ -1,6 +1,6 @@
 ---
-nama: sistem-dorongan-brek
-keterangan: Sistem DORONGAN (Gairah Seksual) dan BREK (Benteng Rintangan Emosi & Ketakutan) — skala 1-10, interaksi, transisi, kaitan formula penerimaan.
+nama: sistem-gas-brek
+keterangan: Sistem GAS (Gairah Seksual) dan BREK (Benteng Brek Emosi & Ketakutan) — skala 1-10, interaksi, transisi, kaitan formula penerimaan.
 ---
 
 ## "gas-brek [pencetus: #g]"
@@ -9,41 +9,41 @@ keterangan: Sistem DORONGAN (Gairah Seksual) dan BREK (Benteng Rintangan Emosi &
 > **RUJUK:** `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md`, `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md`, `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md`, `05_KEADAAN/KEADAAN_WATAK.yaml`
 > **JANGAN BACA:** dialog biasa (#d), perihal lokasi (#l), plot politik
 
-> **Tujuan dokumen:** Memberi rujukan terperinci tentang sistem DORONGAN (Gairah Seksual) dan BREK (Benteng Rintangan Emosi & Ketakutan), dua metrik terpenting yang menggerakkan dinamik hubungan terlarang dalam novel. Dokumen ini menerangkan setiap tahap, cara kedua-dua sistem berinteraksi, dan cara menulis transisi dengan tunjuk-bukan-beritahu (perikan-jangan-ceritakan).
+> **Tujuan dokumen:** Memberi rujukan terperinci tentang sistem GAS (Gairah Seksual) dan BREK (Benteng Brek Emosi & Ketakutan), dua metrik terpenting yang menggerakkan dinamik hubungan terlarang dalam novel. Dokumen ini menerangkan setiap tahap, cara kedua-dua sistem berinteraksi, dan cara menulis transisi dengan tunjuk-bukan-beritahu (perikan-jangan-ceritakan).
 
 ---
 
-## 1. Pengenalan: Mengapa DORONGAN dan BREK?
+## 1. Pengenalan: Mengapa GAS dan BREK?
 
-Dalam novel hubungan terlarang, setiap adegan intim ialah pertarungan antara dua daya: **keinginan yang menarik ke hadapan** dan **rintangan yang menahan ke belakang**. DORONGAN dan BREK ialah metrik kuantitatif yang membantu penulis mengesan kedua-dua daya ini secara konsisten.
+Dalam novel hubungan terlarang, setiap adegan intim ialah pertarungan antara dua daya: **keinginan yang menarik ke hadapan** dan **brek yang menahan ke belakang**. GAS dan BREK ialah metrik kuantitatif yang membantu penulis mengesan kedua-dua daya ini secara konsisten.
 
-- **DORONGAN (Gairah Seksual)** — skala 1-10 yang mengukur tahap gairah seksual semasa watak wanita. DORONGAN ialah daya yang menarik watak ke arah Protagonis.
-- **BREK (Benteng Rintangan Emosi & Ketakutan)** — skala 1-10 yang mengukur tahap rintangan emosi dan ketakutan semasa watak wanita. BREK ialah daya yang menahan watak dari Protagonis.
+- **GAS (Gairah Seksual)** — skala 1-10 yang mengukur tahap gairah seksual semasa watak wanita. GAS ialah daya yang menarik watak ke arah Protagonis.
+- **BREK (Benteng Brek Emosi & Ketakutan)** — skala 1-10 yang mengukur tahap brek emosi dan ketakutan semasa watak wanita. BREK ialah daya yang menahan watak dari Protagonis.
 
-> **Prinsip asas:** DORONGAN dan BREK bukan lawan yang saling membatalkan — mereka adalah daya yang wujud serentak. Watak boleh mempunyai DORONGAN tinggi dan BREK tinggi pada masa yang sama (ingin tetapi takut), atau DORONGAN rendah dan BREK rendah (tidak mahu dan tidak takut). Pertarungan antara keduanya menentukan tingkah laku watak.
+> **Prinsip asas:** GAS dan BREK bukan lawan yang saling membatalkan — mereka adalah daya yang wujud serentak. Watak boleh mempunyai GAS tinggi dan BREK tinggi pada masa yang sama (ingin tetapi takut), atau GAS rendah dan BREK rendah (tidak mahu dan tidak takut). Pertarungan antara keduanya menentukan tingkah laku watak.
 
 ### Kaitan dengan Formula Penerimaan
 
-DORONGAN dan BREK bukan komponen langsung dalam Formula Penerimaan, tetapi mereka **menggerakkan komponen**:
+GAS dan BREK bukan komponen langsung dalam Formula Penerimaan, tetapi mereka **menggerakkan komponen**:
 
 | Metrik | Komponen Formula yang Dijejaskan |
 |--------|----------------------------------|
-| **DORONGAN** | Dahaga/DORONGAN semasa (0-30) — DORONGAN skala 1-10 didarabkan dengan 3 untuk mendapat nilai Dahaga |
+| **GAS** | Dahaga/DORONGAN semasa (0-30) — GAS skala 1-10 didarabkan dengan 3 untuk mendapat nilai Dahaga |
 | **BREK** | Dosa (0-25) + Malu (0-20) + Risiko (0-20) — BREK skala 1-10 didarabkan dengan 6.5 untuk mendapat jumlah negatif |
 
-> **Nota:** Penukaran ini adalah panduan, bukan formula kaku. DORONGAN 7 (skala 1-10) bersamaan dengan Dahaga 21 (skala 0-30), tetapi konteks adegan boleh mengubah nilai sebenar. Gunakan jadual di bawah sebagai rujukan, bukan peraturan mutlak.
+> **Nota:** Penukaran ini adalah panduan, bukan formula kaku. GAS 7 (skala 1-10) bersamaan dengan Dahaga 21 (skala 0-30), tetapi konteks adegan boleh mengubah nilai sebenar. Gunakan jadual di bawah sebagai rujukan, bukan peraturan mutlak.
 
 ---
 
-## 2. Sistem DORONGAN: Gairah Seksual (Skala 1-10)
+## 2. Sistem GAS: Gairah Seksual (Skala 1-10)
 
 ### 2.1 Definisi
 
-DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertentu dalam naratif. Ia bukan keinginan jangka panjang atau keinginan umum — ia adalah keadaan tubuh dan minda pada masa kini. DORONGAN boleh berubah dengan cepat — naik kerana pencetus (sentuhan, bau, pandangan) dan turun kerana gangguan (telefon berdering, pintu terbuka, rasa bersalah).
+GAS mengukur tahap gairah seksual **semasa** watak wanita pada saat tertentu dalam naratif. Ia bukan keinginan jangka panjang atau keinginan umum — ia adalah keadaan tubuh dan minda pada masa kini. GAS boleh berubah dengan cepat — naik kerana pencetus (sentuhan, bau, pandangan) dan turun kerana gangguan (telefon berdering, pintu terbuka, rasa bersalah).
 
-### 2.2 Tahap DORONGAN dan Penerangan
+### 2.2 Tahap GAS dan Penerangan
 
-#### DORONGAN 1: Neutral — Tiada Gairah
+#### GAS 1: Neutral — Tiada Gairah
 
 **Penerangan:** Watak tidak merasakan sebarang gairah seksual. Tubuh neutral, minda tidak terganggu oleh keinginan.
 
@@ -65,7 +65,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 2: Samaran — Gairah Tidak Sedar
+#### GAS 2: Samaran — Gairah Tidak Sedar
 
 **Penerangan:** Tubuh mula bertindak balas, tetapi minda belum sedar. Tanda halus yang boleh diattributkan kepada sebab lain.
 
@@ -87,7 +87,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 3: Kebangkitan — Tubuh Sedar, Minda Menafikan
+#### GAS 3: Kebangkitan — Tubuh Sedar, Minda Menafikan
 
 **Penerangan:** Tubuh jelas bertindak balas, dan sebahagian kecil minda mula sedar, tetapi watak menafikan atau menepis.
 
@@ -109,7 +109,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 4: Pengecaman — Sedar dan Bergelut
+#### GAS 4: Pengecaman — Sedar dan Bergelut
 
 **Penerangan:** Watak sedar bahawa dia teraroused dan bergelut dengan kesedaran tersebut. Tubuh dan minda dalam konflik.
 
@@ -133,7 +133,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 5: Kegelisahan — Gairah Mengganggu Fungsi
+#### GAS 5: Kegelisahan — Gairah Mengganggu Fungsi
 
 **Penerangan:** Gairah cukup kuat untuk mengganggu fungsi normal. Watak tidak boleh mengabaikan, tetapi masih cuba mengawal.
 
@@ -157,7 +157,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 6: Kehilangan Kawalan Separuh — Tubuh Mengatasi Minda
+#### GAS 6: Kehilangan Kawalan Separuh — Tubuh Mengatasi Minda
 
 **Penerangan:** Tubuh mula mengatasi minda. Watak masih sedar, tetapi kawalan berkurang. Keinginan mula muncul dalam tingkah laku.
 
@@ -182,9 +182,9 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 7: Penerimaan Tubuh — Tubuh Menerima Sepenuhnya
+#### GAS 7: Penerimaan Tubuh — Tubuh Menerima Sepenuhnya
 
-**Penerangan:** Tubuh menerima Protagonis sepenuhnya. Minda masih ada rintangan, tetapi tubuh tidak lagi menolak. Keinginan jelas dalam setiap gerakan.
+**Penerangan:** Tubuh menerima Protagonis sepenuhnya. Minda masih ada brek, tetapi tubuh tidak lagi menolak. Keinginan jelas dalam setiap gerakan.
 
 **Tanda fizikal:**
 - Pernafasan berat dan dalam
@@ -207,7 +207,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 8: Desakan — Keinginan Mendesak
+#### GAS 8: Desakan — Keinginan Mendesak
 
 **Penerangan:** Keinginan menjadi mendesak. Watak tidak boleh menafikan atau mengabaikan. Tubuh mengatasi minda sepenuhnya.
 
@@ -233,7 +233,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 9: Kehilangan Diri — Hanya Tubuh dan Keinginan
+#### GAS 9: Kehilangan Diri — Hanya Tubuh dan Keinginan
 
 **Penerangan:** Watak hilang kesedaran diri. Tiada lagi pertarangan antara minda dan tubuh — tubuh sepenuhnya mengawal. Keinginan adalah segalanya.
 
@@ -248,8 +248,8 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 - Suara — erangan, bunyi tanpa kata
 
 **Tingkah laku:**
-- Minda hampir kosong — tiada fikiran, tiada rintangan
-- Tingkah laku sepenuhnya dorongan
+- Minda hampir kosong — tiada fikiran, tiada brek
+- Tingkah laku sepenuhnya gas
 - Mungkin mengeluarkan bunyi tanpa sedar
 - Bergerak mengikut keinginan tubuh
 - Tiada konsep masa atau ruang — hanya sensasi
@@ -259,7 +259,7 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-#### DORONGAN 10: Klimaks dan Kepuasan Puncak
+#### GAS 10: Klimaks dan Kepuasan Puncak
 
 **Penerangan:** Tahap maksimum gairah — klimaks fisiologi. Tubuh mencapai puncak dan kemudian pelepasan.
 
@@ -284,17 +284,17 @@ DORONGAN mengukur tahap gairah seksual **semasa** watak wanita pada saat tertent
 
 ---
 
-## 3. Sistem BREK: Benteng Rintangan Emosi & Ketakutan (Skala 1-10)
+## 3. Sistem BREK: Benteng Brek Emosi & Ketakutan (Skala 1-10)
 
 ### 3.1 Definisi
 
-BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada saat tertentu. BREK ialah gabungan tiga komponen negatif Formula Penerimaan: Dosa, Malu, dan Risiko. BREK boleh berubah dengan cepat — naik kerana ancaman (hampir ketahuan, rasa bersalah, peringatan agama) dan turun kerapa penunduk (jampi, validasi, masa).
+BREK mengukur tahap brek emosi dan ketakutan **semasa** watak wanita pada saat tertentu. BREK ialah gabungan tiga komponen negatif Formula Penerimaan: Dosa, Malu, dan Risiko. BREK boleh berubah dengan cepat — naik kerana ancaman (hampir ketahuan, rasa bersalah, peringatan agama) dan turun kerapa penunduk (jampi, validasi, masa).
 
 ### 3.2 Tahap BREK dan Penerangan
 
-#### BREK 1: Terbuka — Tiada Rintangan
+#### BREK 1: Terbuka — Tiada Brek
 
-**Penerangan:** Watak tidak merasakan sebarang rintangan emosi atau ketakutan. Tiada rasa bersalah, tiada malu, tiada risiko. Keinginan bebas untuk muncul tanpa halangan.
+**Penerangan:** Watak tidak merasakan sebarang brek emosi atau ketakutan. Tiada rasa bersalah, tiada malu, tiada risiko. Keinginan bebas untuk muncul tanpa halangan.
 
 **Tanda:**
 - Tubuh santai, tiada ketegangan defensif
@@ -307,9 +307,9 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 ---
 
-#### BREK 2: Hampir Tiada — Rintangan Samar
+#### BREK 2: Hampir Tiada — Brek Samar
 
-**Penerangan:** Rintangan wujud tetapi sangat lemah. Watak sedar sesuatu tetapi boleh menepis dengan mudah.
+**Penerangan:** Brek wujud tetapi sangat lemah. Watak sedar sesuatu tetapi boleh menepis dengan mudah.
 
 **Tanda:**
 - Kadang-kadang berhenti seketika sebelum bertindak
@@ -317,13 +317,13 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 - Mungkin membetulkan pakaian tanpa sebab
 - Tetapi secara keseluruhan, santai dan terbuka
 
-**Konteks:** Watak hampir menerima, tetapi ada sisa rintangan yang kecil.
+**Konteks:** Watak hampir menerima, tetapi ada sisa brek yang kecil.
 
 ---
 
-#### BREK 3: Ringan — Rintangan Sedar Tetapi Lemah
+#### BREK 3: Ringan — Brek Sedar Tetapi Lemah
 
-**Penerangan:** Watak sedar ada rintangan, tetapi rintangan itu lemah dan mudah diatasi. "Saya tahu ini tidak betul, tetapi..."
+**Penerangan:** Watak sedar ada brek, tetapi brek itu lemah dan mudah diatasi. "Saya tahu ini tidak betul, tetapi..."
 
 **Tanda:**
 - Mungkin berkata "kita tidak patut..." tetapi tidak menolak
@@ -336,9 +336,9 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 ---
 
-#### BREK 4: Sederhana Ringan — Rintangan Aktif Tetapi Boleh Diatasi
+#### BREK 4: Sederhana Ringan — Brek Aktif Tetapi Boleh Diatasi
 
-**Penerangan:** Rintangan aktif dan watak sedar, tetapi masih boleh diatasi dengan rangsangan yang cukup.
+**Penerangan:** Brek aktif dan watak sedar, tetapi masih boleh diatasi dengan rangsangan yang cukup.
 
 **Tanda:**
 - Menolak lembut, tetapi tidak dengan kuasa
@@ -353,7 +353,7 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 #### BREK 5: Sederhana — Pertarangan Sebenar
 
-**Penerangan:** Rintangan dan keinginan hampir seimbang. Watak benar-benar bergelut. Hasil tidak pasti.
+**Penerangan:** Brek dan keinginan hampir seimbang. Watak benar-benar bergelut. Hasil tidak pasti.
 
 **Tanda:**
 - Menolak dengan kuasa sederhana
@@ -363,13 +363,13 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 - Mungkin berdiri dan duduk semula, tidak pasti
 - Minda jelas — "ini salah" dan "saya mahu" bergelut dengan sama kuat
 
-**Konteks:** Titik pertemuan — keinginan dan rintangan sama kuat. Apa yang Protagonis buat seterusnya menentukan hasil.
+**Konteks:** Titik pertemuan — keinginan dan brek sama kuat. Apa yang Protagonis buat seterusnya menentukan hasil.
 
 ---
 
-#### BREK 6: Sederhana Tinggi — Rintangan Mengatasi
+#### BREK 6: Sederhana Tinggi — Brek Mengatasi
 
-**Penerangan:** Rintangan mula mengatasi keinginan. Watak lebih cenderung untuk menolak daripada menerima.
+**Penerangan:** Brek mula mengatasi keinginan. Watak lebih cenderung untuk menolak daripada menerima.
 
 **Tanda:**
 - Menolak dengan kuasa
@@ -383,9 +383,9 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 ---
 
-#### BREK 7: Tinggi — Rintangan Kuat
+#### BREK 7: Tinggi — Brek Kuat
 
-**Penerangan:** Rintangan kuat dan watak hampir tidak boleh dipengaruhi. Keinginan hampir hilang.
+**Penerangan:** Brek kuat dan watak hampir tidak boleh dipengaruhi. Keinginan hampir hilang.
 
 **Tanda:**
 - Menolak dengan kuasa penuh
@@ -402,7 +402,7 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 #### BREK 8: Sangat Tinggi — Panik dan Ketakutan
 
-**Penerangan:** Rintangan menjadi panik. Watak takut — bukan hanya takut akibat, tetapi takut kepada diri sendiri.
+**Penerangan:** Brek menjadi panik. Watak takut — bukan hanya takut akibat, tetapi takut kepada diri sendiri.
 
 **Tanda:**
 - Menolak dengan panik, mungkin menolak secara fizikal
@@ -418,7 +418,7 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 #### BREK 9: Ekstrem — Pemutusan
 
-**Penerangan:** Rintangan menjadi pemutusan. Watak memutuskan hubungan fizikal dan emosi sepenuhnya.
+**Penerangan:** Brek menjadi pemutusan. Watak memutuskan hubungan fizikal dan emosi sepenuhnya.
 
 **Tanda:**
 - Meninggalkan bilik, mungkin meninggalkan rumah
@@ -434,7 +434,7 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 #### BREK 10: Maksimum — Kemusnahan
 
-**Penerangan:** Rintangan maksimum. Watak hancur oleh rasa bersalah, malu, dan ketakutan. Mungkin tidak boleh berfungsi.
+**Penerangan:** Brek maksimum. Watak hancur oleh rasa bersalah, malu, dan ketakutan. Mungkin tidak boleh berfungsi.
 
 **Tanda:**
 - Tidak boleh bergerak, tidak boleh bercakap
@@ -448,40 +448,40 @@ BREK mengukur tahap rintangan emosi dan ketakutan **semasa** watak wanita pada s
 
 ---
 
-## 4. Interaksi DORONGAN dan BREK
+## 4. Interaksi GAS dan BREK
 
-### 4.1 Matriks DORONGAN-BREK
+### 4.1 Matriks GAS-BREK
 
-DORONGAN dan BREK berinteraksi untuk menghasilkan tingkah laku yang berbeza. Berikut ialah matriks kombinasi:
+GAS dan BREK berinteraksi untuk menghasilkan tingkah laku yang berbeza. Berikut ialah matriks kombinasi:
 
 | | BREK 1-2 (Terbuka) | BREK 3-4 (Ringan) | BREK 5-6 (Sederhana) | BREK 7-8 (Tinggi) | BREK 9-10 (Ekstrem) |
 |---|---|---|---|---|---|
-| **DORONGAN 1-2 (Neutral)** | Neutral — tiada keinginan, tiada rintangan | Rintangan tanpa keinginan — watak tidak mahu dan tahu tidak patut | Rintangan tanpa keinginan — watak menolak | Rintangan kuat tanpa keinginan — watak menjauh | Pemutusan tanpa keinginan — watak lari |
-| **DORONGAN 3-4 (Samaran)** | Keinginan samar, tiada rintangan — watak mula sedar | Keinginan samar, rintangan ringan — watak bergelut halus | Keinginan samar, rintangan sederhana — watak ragu | Keinginan samar, rintangan kuat — watak menolak | Keinginan samar, rintangan ekstrem — watak lari |
-| **DORONGAN 5-6 (Kebangkitan)** | Keinginan jelas, tiada rintangan — watak mahu dan bebas | Keinginan jelas, rintangan ringan — watak mahu tetapi ragu | Keinganan jelas, rintangan sederhana — pertarangan sebenar | Keinginan jelas, rintangan kuat — watak mahu tetapi menolak | Keinginan jelas, rintangan ekstrem — watak menolak dengan panik |
-| **DORONGAN 7-8 (Desakan)** | Desakan, tiada rintangan — watak mendesak dan bebas | Desakan, rintangan ringan — watak mendesak, rintangan lemah | Desakan, rintangan sederhana — watak mendesak tetapi bergelut | Desakan, rintangan kuat — watak mendesak tetapi menolak (konflik kuat) | Desakan, rintangan ekstrem — watak hancur oleh konflik |
-| **DORONGAN 9-10 (Kehilangan)** | Kehilangan diri, tiada rintangan — watak menyerah sepenuhnya | Kehilangan diri, rintangan ringan — watak menyerah, rintangan runtuh | Kehilangan diri, rintangan sederhana — watak menyerah, rintangan mungkin kembali selepas | Kehilangan diri, rintangan kuat — watak menyerah tetapi akan menyesal selepas | Kehilangan diri, rintangan ekstrem — watak menyerah tetapi akan hancur selepas |
+| **GAS 1-2 (Neutral)** | Neutral — tiada keinginan, tiada brek | Brek tanpa keinginan — watak tidak mahu dan tahu tidak patut | Brek tanpa keinginan — watak menolak | Brek kuat tanpa keinginan — watak menjauh | Pemutusan tanpa keinginan — watak lari |
+| **GAS 3-4 (Samaran)** | Keinginan samar, tiada brek — watak mula sedar | Keinginan samar, brek ringan — watak bergelut halus | Keinginan samar, brek sederhana — watak ragu | Keinginan samar, brek kuat — watak menolak | Keinginan samar, brek ekstrem — watak lari |
+| **GAS 5-6 (Kebangkitan)** | Keinginan jelas, tiada brek — watak mahu dan bebas | Keinginan jelas, brek ringan — watak mahu tetapi ragu | Keinganan jelas, brek sederhana — pertarangan sebenar | Keinginan jelas, brek kuat — watak mahu tetapi menolak | Keinginan jelas, brek ekstrem — watak menolak dengan panik |
+| **GAS 7-8 (Desakan)** | Desakan, tiada brek — watak mendesak dan bebas | Desakan, brek ringan — watak mendesak, brek lemah | Desakan, brek sederhana — watak mendesak tetapi bergelut | Desakan, brek kuat — watak mendesak tetapi menolak (konflik kuat) | Desakan, brek ekstrem — watak hancur oleh konflik |
+| **GAS 9-10 (Kehilangan)** | Kehilangan diri, tiada brek — watak menyerah sepenuhnya | Kehilangan diri, brek ringan — watak menyerah, brek runtuh | Kehilangan diri, brek sederhana — watak menyerah, brek mungkin kembali selepas | Kehilangan diri, brek kuat — watak menyerah tetapi akan menyesal selepas | Kehilangan diri, brek ekstrem — watak menyerah tetapi akan hancur selepas |
 
 ### 4.2 Kombinasi Paling Menarik untuk Novel
 
 | Kombinasi | Nama | Kesan Naratif |
 |-----------|------|---------------|
-| DORONGAN tinggi + BREK tinggi | **Konfrik Puncak** | Adegan paling sastera — watak mahu dan takut secara serentak. Tunjuk bukan beritahu. |
-| DORONGAN rendah + BREK rendah | **Keamanan** | Adegan harian, tiada ketegangan. Berguna sebagai kontras. |
-| DORONGAN tinggi + BREK rendah | **Penyerahan** | Watak mahu dan tidak takut. Adegan intim penuh. |
-| DORONGAN rendah + BREK tinggi | **Penolakan** | Watak tidak mahu dan takut. Adegan konflik, kemungkinan pemutusan. |
-| DORONGAN menaik + BREK menurun | **Eskalasi** | Transisi paling penting — dari bergelut kepada menyerah. |
-| DORONGAN menurun + BREK menaik | **Penghijaban** | Transisi terbalik — dari menyerah kepada menolak. Selepas klimaks atau selepas hampir ketahuan. |
+| GAS tinggi + BREK tinggi | **Konfrik Puncak** | Adegan paling sastera — watak mahu dan takut secara serentak. Tunjuk bukan beritahu. |
+| GAS rendah + BREK rendah | **Keamanan** | Adegan harian, tiada ketegangan. Berguna sebagai kontras. |
+| GAS tinggi + BREK rendah | **Penyerahan** | Watak mahu dan tidak takut. Adegan intim penuh. |
+| GAS rendah + BREK tinggi | **Penolakan** | Watak tidak mahu dan takut. Adegan konflik, kemungkinan pemutusan. |
+| GAS menaik + BREK menurun | **Eskalasi** | Transisi paling penting — dari bergelut kepada menyerah. |
+| GAS menurun + BREK menaik | **Penghijaban** | Transisi terbalik — dari menyerah kepada menolak. Selepas klimaks atau selepas hampir ketahuan. |
 
 ---
 
-## 5. Cara Menulis Transisi DORONGAN dan BREK
+## 5. Cara Menulis Transisi GAS dan BREK
 
-### 5.1 Transisi DORONGAN Naik
+### 5.1 Transisi GAS Naik
 
-DORONGAN naik secara berperingkat. Setiap kenaikan mesti dipicu oleh sesuatu — sentuhan, bau, pandangan, kata-kata.
+GAS naik secara berperingkat. Setiap kenaikan mesti dipicu oleh sesuatu — sentuhan, bau, pandangan, kata-kata.
 
-**Kerangka transisi DORONGAN naik:**
+**Kerangka transisi GAS naik:**
 
 1. **Pencetus** — sesuatu berlaku yang mencetuskan kenaikan (sentuhan, bau, kata)
 2. **Respons tubuh** — tubuh bertindak balas sebelum minda sedar
@@ -489,7 +489,7 @@ DORONGAN naik secara berperingkat. Setiap kenaikan mesti dipicu oleh sesuatu —
 4. **Gelut** — minda cuba kawal, tubuh cuba lepas
 5. **Penerimaan separuh** — minda kalah sebahagian, tubuh menang sebahagian
 
-**Contoh transisi DORONGAN 3 → DORONGAN 6:**
+**Contoh transisi GAS 3 → GAS 6:**
 
 > Nazri mengambil tangan Halimah. [Pencetus]
 >
@@ -507,15 +507,15 @@ BREK turun secara berperingkat. Setiap penurunan mesti dipicu oleh sesuatu — v
 
 **Kerangka transisi BREK turun:**
 
-1. **Rintangan awal** — tunjukkan BREK pada permulaan
+1. **Brek awal** — tunjukkan BREK pada permulaan
 2. **Kaedah penunduk** — apa yang Protagonis buat (jampi, validasi, urut, masa)
-3. **Pelembutan** — rintangan mula berkurang secara berperingkat
-4. **Kedwian** — watak sedar rintangan berkurang, tidak pasti adakah dia mahu
-5. **Rintangan akhir** — BREK pada akhir adegan
+3. **Pelembutan** — brek mula berkurang secara berperingkat
+4. **Kedwian** — watak sedar brek berkurang, tidak pasti adakah dia mahu
+5. **Brek akhir** — BREK pada akhir adegan
 
 **Contoh transisi BREK 6 → BREK 3:**
 
-> Halimah menolak tangan Nazri. "Kita tidak patut," katanya, dan suaranya tegas, dan bahunya mengeras, dan dia hampir berdiri. [BREK 6 — Rintangan kuat]
+> Halimah menolak tangan Nazri. "Kita tidak patut," katanya, dan suaranya tegas, dan bahunya mengeras, dan dia hampir berdiri. [BREK 6 — Brek kuat]
 >
 > Nazri tidak menarik balik tangan. Dia tidak membantah. Dia hanya duduk, dan selepas beberapa minit, dia berkata, "Saya tahu, Mak. Saya tahu kamu rasa berat." [Kaedah penunduk — validasi]
 >
@@ -525,29 +525,29 @@ BREK turun secara berperingkat. Setiap penurunan mesti dipicu oleh sesuatu — v
 >
 > Nazri meletakkan tangannya di tengkuk Halimah. Tidak mengurut. Tidak menekan. Hanya meletakkan. Haba dari tangannya masuk, dan Halimah merasakan ketegangan di bahunya — ketegangan yang dia bawa sejak pagi — mula mengendur, dan dia tidak mahu ia mengendur, tetapi ia mengendur. [Kedwian — BREK 3]
 
-### 5.3 Transisi Serentak: DORONGAN Naik + BREK Turun
+### 5.3 Transisi Serentak: GAS Naik + BREK Turun
 
-Transisi paling berkesan ialah apabila DORONGAN naik dan BREK turun secara serentak. Ini menghasilkan **titik ambang** — momen di mana watak menyeberang dari bergelut kepada menyerah.
+Transisi paling berkesan ialah apabila GAS naik dan BREK turun secara serentak. Ini menghasilkan **titik ambang** — momen di mana watak menyeberang dari bergelut kepada menyerah.
 
 **Kerangka transisi serentak:**
 
-1. **Keadaan awal** — DORONGAN sederhana, BREK sederhana (pertarangan)
-2. **Pencetus ganda** — sesuatu yang meningkatkan DORONGAN dan menurunkan BREK serentak
-3. **Pertarangan akhir** — DORONGAN hampir menang, BREK hampir kalah, tetapi kedua-duanya masih ada
-4. **Ambang** — momen di mana BREK runtuh dan DORONGAN mengambil alih
-5. **Penyerahan** — DORONGAN tinggi, BREK rendah
+1. **Keadaan awal** — GAS sederhana, BREK sederhana (pertarangan)
+2. **Pencetus ganda** — sesuatu yang meningkatkan GAS dan menurunkan BREK serentak
+3. **Pertarangan akhir** — GAS hampir menang, BREK hampir kalah, tetapi kedua-duanya masih ada
+4. **Ambang** — momen di mana BREK runtuh dan GAS mengambil alih
+5. **Penyerahan** — GAS tinggi, BREK rendah
 
-**Contoh transisi serentak (DORONGAN 5/BREK 5 → DORONGAN 8/BREK 2):**
+**Contoh transisi serentak (GAS 5/BREK 5 → GAS 8/BREK 2):**
 
-> Halimah duduk di tepi katil. Tangan di pangkuan. Bahu mengeras. Nafas pendek. Dia tidak mahu berada di sini. [DORONGAN 5/BREK 5 — Pertarangan]
+> Halimah duduk di tepi katil. Tangan di pangkuan. Bahu mengeras. Nafas pendek. Dia tidak mahu berada di sini. [GAS 5/BREK 5 — Pertarangan]
 >
-> Nazri duduk di sebelahnya. Tidak menyentuh. Bau minyak cendana naik dari kulitnya, dan bau itu — bau yang Halimah kenali dari nenek, dari kecil — masuk ke dalam nafasnya dan buat nafasnya lebih panjang. [Pencetus ganda — DORONGAN naik, BREK turun]
+> Nazri duduk di sebelahnya. Tidak menyentuh. Bau minyak cendana naik dari kulitnya, dan bau itu — bau yang Halimah kenali dari nenek, dari kecil — masuk ke dalam nafasnya dan buat nafasnya lebih panjang. [Pencetus ganda — GAS naik, BREK turun]
 >
-> "Mak," kata Nazri, dan suaranya rendah, dan Halimah merasakan kehangatan dari suara itu bukan di telinga, tetapi di dada, dan ketegangan di bahunya mula mengendur, dan dia tidak mahu ia mengendur, tetapi ia mengendur. [DORONGAN 6/BREK 4]
+> "Mak," kata Nazri, dan suaranya rendah, dan Halimah merasakan kehangatan dari suara itu bukan di telinga, tetapi di dada, dan ketegangan di bahunya mula mengendur, dan dia tidak mahu ia mengendur, tetapi ia mengendur. [GAS 6/BREK 4]
 >
-> Nazri meletakkan tapak tangan di tengkuk Halimah. Haba masuk. Ketegangan runtuh. Dan serentak — serentak — bau cendana dan kehangatan tangan dan suara rendah dan kehadiran dan kesemuanya bercampur jadi satu, dan Halimah merasakan keinginan naik dari tempat yang dia tidak mahu ia naik, dan rintangan runtuh dari tempat yang dia mahu ia kekal. [DORONGAN 7/BREK 3]
+> Nazri meletakkan tapak tangan di tengkuk Halimah. Haba masuk. Ketegangan runtuh. Dan serentak — serentak — bau cendana dan kehangatan tangan dan suara rendah dan kehadiran dan kesemuanya bercampur jadi satu, dan Halimah merasakan keinginan naik dari tempat yang dia tidak mahu ia naik, dan brek runtuh dari tempat yang dia mahu ia kekal. [GAS 7/BREK 3]
 >
-> "Kita patut berhenti," bisik Halimah, tetapi tangannya — tangannya naik ke lengan Nazri, bukan menolak, bukan menarik, tetapi memegang, dan bahunya bersandar, dan matanya tertutup. [Ambang — DORONGAN 8/BREK 2]
+> "Kita patut berhenti," bisik Halimah, tetapi tangannya — tangannya naik ke lengan Nazri, bukan menolak, bukan menarik, tetapi memegang, dan bahunya bersandar, dan matanya tertutup. [Ambang — GAS 8/BREK 2]
 >
 > Dan dia tidak berkata berhenti lagi.
 
@@ -555,9 +555,9 @@ Transisi paling berkesan ialah apabila DORONGAN naik dan BREK turun secara seren
 
 ## 6. Kaitan dengan Formula Penerimaan
 
-### 6.1 Penukaran DORONGAN ke Dahaga
+### 6.1 Penukaran GAS ke Dahaga
 
-| DORONGAN (1-10) | Dahaga (0-30) | Penerangan |
+| GAS (1-10) | Dahaga (0-30) | Penerangan |
 |-------------|---------------|------------|
 | 1 | 3 | Neutral |
 | 2 | 6 | Samaran |
@@ -585,15 +585,15 @@ Transisi paling berkesan ialah apabila DORONGAN naik dan BREK turun secara seren
 | 9 | 59 | Ekstrem |
 | 10 | 65 | Maksimum |
 
-### 6.3 DORONGAN dan BREK sebagai Alat Naratif
+### 6.3 GAS dan BREK sebagai Alat Naratif
 
-DORONGAN dan BREK bukan nombor yang ditulis dalam novel — ia ialah **alat untuk penulis**:
-- Sebelum menulis adegan, tentukan DORONGAN dan BREK watak pada permulaan
-- Tentukan DORONGAN dan BREK pada akhir adegan
+GAS dan BREK bukan nombor yang ditulis dalam novel — ia ialah **alat untuk penulis**:
+- Sebelum menulis adegan, tentukan GAS dan BREK watak pada permulaan
+- Tentukan GAS dan BREK pada akhir adegan
 - Tulis transisi antara kedua-dua titik
 - Semak konsistensi: adakah tingkah laku watak konsisten dengan DORONGAN/BREK?
 
-> **Peraturan:** Jangan sekali-kali menulis nombor DORONGAN atau BREK dalam naratif. Tunjukkan melalui tingkah laku, tubuh, dan percakapan. Nombor hanya wujud dalam lejar dan nota penulis.
+> **Peraturan:** Jangan sekali-kali menulis nombor GAS atau BREK dalam naratif. Tunjukkan melalui tingkah laku, tubuh, dan percakapan. Nombor hanya wujud dalam lejar dan nota penulis.
 
 ---
 
@@ -601,15 +601,15 @@ DORONGAN dan BREK bukan nombor yang ditulis dalam novel — ia ialah **alat untu
 
 Sebelum menulis adegan intim, semak:
 
-- [ ] Adakah DORONGAN awal watak ditentukan?
+- [ ] Adakah GAS awal watak ditentukan?
 - [ ] Adakah BREK awal watak ditentukan?
-- [ ] Adakah setiap perubahan DORONGAN ada pencetus yang jelas?
+- [ ] Adakah setiap perubahan GAS ada pencetus yang jelas?
 - [ ] Adakah setiap perubahan BREK ada sebab yang jelas?
 - [ ] Adakah transisi berperingkat, bukan sekaligus?
 - [ ] Adakah tingkah laku watak konsisten dengan kombinasi DORONGAN/BREK?
 - [ ] Adakah tiada nombor DORONGAN/BREK dalam naratif?
 - [ ] Adakah jagaan selepas dirancang (jika adegan intim berlaku)?
-- [ ] Adakah DORONGAN dan BREK dikemas kini dalam lejar selepas adegan?
+- [ ] Adakah GAS dan BREK dikemas kini dalam lejar selepas adegan?
 
 ---
 
@@ -687,7 +687,7 @@ Penerimaan = (Dahaga + Pencetus + Debaran Dilarang + Peluang + Kaedah/Ilmu + Aur
 |-----------|------------|
 | **Minimum 0** | Skor tidak boleh negatif. Jika kiraan menghasilkan nilai negatif, skorkan sebagai 0. |
 | **Tiada had atas** | Skor boleh melebihi 100. Nilai 101+ menunjukkan ketagihan atau *berakhir-penerimaan* — watak tidak lagi menimbang sama ada untuk terima, dia terima secara automatik. |
-| **Ambang 100** | Skor 100 = penerimaan penuh. Pada tahap ini, watak tidak lagi menolak atau berbaki. Dia menerima Protagonis secara seksual tanpa rintangan bermakna. |
+| **Ambang 100** | Skor 100 = penerimaan penuh. Pada tahap ini, watak tidak lagi menolak atau berbaki. Dia menerima Protagonis secara seksual tanpa brek bermakna. |
 | **101+ = ketagihan** | Skor melebihi 100 masih dikira sebagai penerimaan penuh, tetapi menunjukkan watak telah melangkaui penerimaan ke tahap ketagihan — dia *memerlukan* Protagonis, bukan sekadar mahu. |
 | **Skor boleh turun** | Peristiwa semasa (hampir ketahuan, rasa bersalah kuat, suami muncul, peringatan agama) menurunkan skor. Skor bukan terkumpul — ia mencerminkan keadaan kini. |
 | **Setiap watak wanita mempunyai skor** | Setiap watak wanita yang berinteraksi secara intim dengan Protagonis mesti mempunyai skor semasa dalam `05_KEADAAN/KEADAAN_WATAK.yaml`. Skor dikemas kini selepas setiap adegan. |
@@ -698,7 +698,7 @@ Penerimaan = (Dahaga + Pencetus + Debaran Dilarang + Peluang + Kaedah/Ilmu + Aur
 
 ### 4.1 Sisi Positif
 
-#### Dahaga / DORONGAN Semasa (0–30)
+#### Dahaga / GAS Semasa (0–30)
 
 Tahap dahaga/ghairah semasa watak wanita pada masa kini. Ini ialah *rangsangan keadaan* dia — bukan keinginan jangka panjang, tetapi keadaan tubuh dan minda pada saat ini.
 
@@ -941,7 +941,7 @@ Setiap mimpi mesti lulus kedua-dua penapis. Jika watak bermimpi tentang seks yan
 | **Jumlah Negatif** | **23** | |
 | **Penerimaan** | **39** | 62 − 23 = 39 |
 
-**Tafsiran:** Skor 39 — Halimah belum mencapai penerimaan penuh. Dia masih bergelut. Mahu ada, tetapi rasa bersalah dan malu menghalang. Hubungan boleh berlaku, tetapi dengan rintangan emosi yang ketara.
+**Tafsiran:** Skor 39 — Halimah belum mencapai penerimaan penuh. Dia masih bergelut. Mahu ada, tetapi rasa bersalah dan malu menghalang. Hubungan boleh berlaku, tetapi dengan brek emosi yang ketara.
 
 ### 7.2 Contoh 2: Selepas Klimaks Pertama
 
@@ -1026,9 +1026,9 @@ Sebelum menulis adegan intim baru:
 
 1. **Semak skor semasa** watak wanita yang terlibat.
 2. **Tanya:** Adakah skor ini konsisten dengan tingkah laku yang saya rancang untuk adegan?
-   - Jika skor < 40, watak harus menunjukkan rintangan bermakna — menolak, menahan, menafikan.
+   - Jika skor < 40, watak harus menunjukkan brek bermakna — menolak, menahan, menafikan.
    - Jika skor 40–70, watak bergelut — keinginan ada, tetapi rasa_bersalah/rasa_malu menahan. Dia mungkin bersetuju tetapi dengan keraguan.
-   - Jika skor 70–100, watak hampir menerima — rintangan lemah, keinginan dominan.
+   - Jika skor 70–100, watak hampir menerima — brek lemah, keinginan dominan.
    - Jika skor 100+, watak telah menerima sepenuhnya — dia mungkin yang memulakan.
 3. **Jika tingkah laku yang anda rancang tidak konsisten dengan skor**, sama ada ubah tingkah laku atau tambah peristiwa yang menjelaskan perubahan skor.
 
@@ -1105,26 +1105,26 @@ Gunakan rekod sejarah skor untuk mengesan pergerakan setiap watak:
 
 ## TRAJEKTORI SKOR PENERIMAAN
 
-### Laluan Rintangan (Menurunkan Skor ke 0)
+### Laluan Brek (Menurunkan Skor ke 0)
 
-Untuk setiap tahap skor, ini nilai rintangan dan peristiwa yang diperlukan untuk menurunkan skor ke 0:
+Untuk setiap tahap skor, ini nilai brek dan peristiwa yang diperlukan untuk menurunkan skor ke 0:
 
-**Tahap 0-19 (Rintangan Kuat)**
+**Tahap 0-19 (Brek Kuat)**
 - BREK diperlukan: 18-20 (kekalkan)
 - Dosa: 20-25
 - Malu: 18-20
 - Risiko: 15-20
 - Peristiwa penurun: Hampir ketahuan, peringatan agama, pasangan muncul, tiada jagaan selepas, rasa bersalah kuat
-- DORONGAN semula jadi: 1-3
+- GAS semula jadi: 1-3
 - Syarat kekal di 0: BREK melebihi 18, Dosa melebihi 20, tiada Peluang, tiada Pencetus
 
-**Tahap 20-39 (Rintangan Sederhana)**
+**Tahap 20-39 (Brek Sederhana)**
 - BREK diperlukan: 16-18
 - Dosa: 18-22
 - Malu: 15-18
 - Risiko: 12-18
 - Peristiwa penurun: Rasa bersalah kuat, pasangan muncul, tiada jagaan selepas, penolakan tegas, jangka lama tanpa interaksi
-- DORONGAN semula jadi: 3-5
+- GAS semula jadi: 3-5
 - Syarat turun ke 0: BREK naik ke 18+, Dosa naik ke 20+, hilang semua Peluang
 
 **Tahap 40-69 (Bergelut)**
@@ -1133,7 +1133,7 @@ Untuk setiap tahap skor, ini nilai rintangan dan peristiwa yang diperlukan untuk
 - Malu: 10-15
 - Risiko: 8-15
 - Peristiwa penurun: Hampir ketahuan (-12 hingga -25), jangka lama tanpa interaksi, penolakan dengan maruah, peringatan moral
-- DORONGAN semula jadi: 5-10
+- GAS semula jadi: 5-10
 - Syarat turun ke 0: BREK naik ke 16+, Dosa naik ke 18+, Malu naik ke 15+, hilang Peluang dan Kaedah
 
 **Tahap 70-99 (Hampir Terima)**
@@ -1142,7 +1142,7 @@ Untuk setiap tahap skor, ini nilai rintangan dan peristiwa yang diperlukan untuk
 - Malu: 8-12
 - Risiko: 6-12
 - Peristiwa penurun: Penemuan/proses undang-undang, pendedahan, kecederaan emosi, pengkhianatan, pasangan muncul dengan bukti
-- DORONGAN semula jadi: 10-15
+- GAS semula jadi: 10-15
 - Syarat turun ke 0: Sangat sukar — perlukan beberapa peristiwa negatif berturut-turut, BREK naik ke 14+, Dosa naik ke 16+
 
 **Tahap 100 (Penerimaan Penuh)**
@@ -1151,7 +1151,7 @@ Untuk setiap tahap skor, ini nilai rintangan dan peristiwa yang diperlukan untuk
 - Malu: 5-8
 - Risiko: 5-10
 - Peristiwa penurun: Pendedahan umum, kehilangan orang disayangi, trauma besar, ancaman undang-undang
-- DORONGAN semula jadi: 15-20
+- GAS semula jadi: 15-20
 - Syarat turun ke 0: Hampir mustahil — perlukan tetapan semula watak sepenuhnya
 
 **Tahap 101+ (Ketagihan)**
@@ -1160,7 +1160,7 @@ Untuk setiap tahap skor, ini nilai rintangan dan peristiwa yang diperlukan untuk
 - Malu: 3-5
 - Risiko: 3-8
 - Peristiwa penurun: Hampir mustahil — perlukan trauma katastropik, pendedahan umum, atau kematian
-- DORONGAN semula jadi: 20-30
+- GAS semula jadi: 20-30
 - Syarat turun ke 0: Mustahil tanpa tetapan semula watak sepenuhnya
 
 ### Laluan Penerimaan (Menaikkan Skor ke 100+)
@@ -1168,7 +1168,7 @@ Untuk setiap tahap skor, ini nilai rintangan dan peristiwa yang diperlukan untuk
 Untuk setiap tahap skor, ini nilai penerimaan dan peristiwa yang diperlukan untuk menaikkan skor ke 100+:
 
 **Tahap 0-19 ke 20-39**
-- DORONGAN diperlukan: 5-10
+- GAS diperlukan: 5-10
 - Pencetus: Sentuhan "tidak sengaja" (lengan bersentuh, bahu tersepak)
 - Debaran Dilarang: 0-8 (Ringan — pandangan, kesian, senyum)
 - Kaedah/Jagaan selepas: Jagaan selepas minimum (sentuhan ringkas, kata-kata lembut)
@@ -1176,7 +1176,7 @@ Untuk setiap tahap skor, ini nilai penerimaan dan peristiwa yang diperlukan untu
 - Syarat naik: BREK mesti turun di bawah 18, Peluang mesti wujud
 
 **Tahap 20-39 ke 40-69**
-- DORONGAN diperlukan: 10-15
+- GAS diperlukan: 10-15
 - Pencetus: Ciuman/hampir ciuman, sentuhan berpanjangan
 - Debaran Dilarang: 8-15 (Sederhana — sentuhan sengaja, pelukan)
 - Kaedah/Jagaan selepas: Jagaan selepas penuh (pelukan, minuman, pujian, kehangatan)
@@ -1184,7 +1184,7 @@ Untuk setiap tahap skor, ini nilai penerimaan dan peristiwa yang diperlukan untu
 - Syarat naik: BREK mesti turun di bawah 16, Dosa mesti turun di bawah 18
 
 **Tahap 40-69 ke 70-99**
-- DORONGAN diperlukan: 15-20
+- GAS diperlukan: 15-20
 - Pencetus: Rangsangan awal fokus, rangsangan zon erogen
 - Debaran Dilarang: 9-15 (Sederhana hingga Tinggi — rangsangan awal, rangsangan)
 - Kaedah/Jagaan selepas: Jagaan selepas penuh (semua komponen, dialog intim)
@@ -1192,7 +1192,7 @@ Untuk setiap tahap skor, ini nilai penerimaan dan peristiwa yang diperlukan untu
 - Syarat naik: BREK mesti turun di bawah 12, Malu mesti turun di bawah 12
 
 **Tahap 70-99 ke 100**
-- DORONGAN diperlukan: 20-25
+- GAS diperlukan: 20-25
 - Pencetus: Klimaks, pengakuan keinginan
 - Debaran Dilarang: 16-22 (Tinggi — hubungan penuh, pelbagai posisi)
 - Kaedah/Jagaan selepas: Jagaan selepas penuh + "nak lagi" (komponen penuh + dialog keinginan)
@@ -1200,7 +1200,7 @@ Untuk setiap tahap skor, ini nilai penerimaan dan peristiwa yang diperlukan untu
 - Syarat naik: BREK mesti turun di bawah 8, Dosa mesti turun di bawah 12
 
 **Tahap 100 ke 101+**
-- DORONGAN diperlukan: 25-30
+- GAS diperlukan: 25-30
 - Pencetus: Pelbagai pusingan, pengakuan ketagihan
 - Debaran Dilarang: 23-25 (Ekstrem — pelbagai pusingan, pelbagai lokasi, pelbagai posisi)
 - Kaedah/Jagaan selepas: Jagaan selepas penuh + "nak lagi" + kehangatan berpanjangan
@@ -1214,16 +1214,16 @@ Untuk kekal pada tahap ketagihan (101+):
 - Dosa mesti kekal di bawah 8
 - Malu mesti kekal di bawah 5
 - Risiko mesti kekal di bawah 8
-- DORONGAN mesti kekal di atas 25
+- GAS mesti kekal di atas 25
 - Debaran Dilarang mesti kekal di atas 20
 - Jagaan selepas mesti penuh selepas setiap adegan
 - Peluang mesti wujud secara aktif (watak mencari peluang, bukan menunggu)
 
-### Jadual Interaksi DORONGAN-BREK-Penerimaan
+### Jadual Interaksi GAS-BREK-Penerimaan
 
-| DORONGAN | BREK | Keadaan Watak | Skor Kecenderungan |
+| GAS | BREK | Keadaan Watak | Skor Kecenderungan |
 |-----|------|---------------|---------------------|
-| 1-3 | 18-20 | Rintangan kuat, menolak | 0-19 |
+| 1-3 | 18-20 | Brek kuat, menolak | 0-19 |
 | 4-6 | 14-17 | Bergelut, ragu-ragu | 20-39 |
 | 7-10 | 10-13 | Terbuka tetapi berhati-hati | 40-69 |
 | 11-15 | 6-9 | Terbuka, mencari | 70-99 |
@@ -1232,7 +1232,7 @@ Untuk kekal pada tahap ketagihan (101+):
 
 ### Cadangan Peristiwa untuk Setiap Peralihan
 
-**Peralihan Rintangan ke Bergelut (0-19 ke 20-39):**
+**Peralihan Brek ke Bergelut (0-19 ke 20-39):**
 - Sentuhan "tidak sengaja" yang berpanjangan
 - Pujian yang tidak dijangka
 - Momen rapuh (menangis, pengakuan)
@@ -1327,7 +1327,7 @@ Keadaan emosi watak dan tahap kepercayaan terhadap pasangan. Ini menentukan sama
 
 ### Kesan kepada Penerimaan
 - **Emosi & kepercayaan TINGGI** → BREK turun, Jagaan Selepas berkesan, watak menyerah dengan selesa. Penerimaan fizikal menjadi bermakna.
-- **Emosi & kepercayaan RENDAH** → Walaupun DORONGAN tinggi, watak tidak benar-benar "terima" — dia menyerah badan tetapi menahan hati. Ini mencipta konflik dalaman.
+- **Emosi & kepercayaan RENDAH** → Walaupun GAS tinggi, watak tidak benar-benar "terima" — dia menyerah badan tetapi menahan hati. Ini mencipta konflik dalaman.
 
 ### Cara Tulis (Tunjuk Bukan Beritahu)
 - *Dia membiarkan dirinya jatuh — bukan ke tilam, tetapi ke dalam kepercayaan bahawa tangan-tangan ini tidak akan melepaskannya. Itu yang lebih menakutkan daripada sentuhan itu sendiri.*
@@ -1384,13 +1384,13 @@ Keadaan fizikal dan biologi yang mempengaruhi pengalaman seksual watak — umur,
 | Umur & fasa hidup | Respons fisiologi mengikut umur | `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-18-30.md`, `rujukan-umur-30-50.md`, `rujukan-umur-50-plus.md` |
 | Kitaran hormon | Fasa haid, ovulasi, menopaus. | `rujukan lama yang tidak dibekalkan (sistem lain)` |
 | Kesihatan & stamina | Tenaga fizikal, keletihan, sakit | `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md` |
-| Respons seksual | DORONGAN (Gairah Aktif Seksual) | `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md` |
+| Respons seksual | GAS (Gairah Aktif Seksual) | `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md` |
 | Zon erogen | Katalog zon erogen | `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-bahasa-tubuh.md` |
 | Pelinciran & keselesaan | Ketepatan fisiologi | `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md` |
 
 ### Kesan kepada Penerimaan
-- **Fisiologi menyokong** → Dahaga mudah naik, DORONGAN tinggi, penerimaan fizikal lancar.
-- **Fisiologi menghalang** → Dahaga rendah, DORONGAN rendah, kesakitan/ketidakselesaan mencipta rintangan. Ini REALISTIK untuk watak matang (30-50+) — lihat `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-18-30.md`, `rujukan-umur-30-50.md`, `rujukan-umur-50-plus.md` §dewasa-matang-30-50.
+- **Fisiologi menyokong** → Dahaga mudah naik, GAS tinggi, penerimaan fizikal lancar.
+- **Fisiologi menghalang** → Dahaga rendah, GAS rendah, kesakitan/ketidakselesaan mencipta brek. Ini REALISTIK untuk watak matang (30-50+) — lihat `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-umur-18-30.md`, `rujukan-umur-30-50.md`, `rujukan-umur-50-plus.md` §dewasa-matang-30-50.
 
 ### Cara Tulis (Tunjuk Bukan Beritahu)
 - *Badannya bertindak balas sebelum fikirannya memberi kebenaran. Kulitnya mengingati — walaupun fikirannya cuba melupakan.*
@@ -1442,7 +1442,7 @@ Keadaan fizikal dan biologi yang mempengaruhi pengalaman seksual watak — umur,
 | Kognitif & Literasi | Kaedah/Ilmu, Dahaga | Literasi tinggi → Kaedah/Ilmu berkesan |
 | Emosi & Kepercayaan | BREK, Jagaan Selepas | Kepercayaan tinggi → BREK turun, Jagaan Selepas berkesan |
 | Norma & Nilai | Dosa, Malu | Nilai kuat → Dosa/Malu tinggi |
-| Fisiologi & Biologi | Dahaga, DORONGAN | Fisiologi baik → Dahaga naik |
+| Fisiologi & Biologi | Dahaga, GAS | Fisiologi baik → Dahaga naik |
 | Stigma & Malu Toksik | Malu, Risiko | Stigma tinggi → Malu/Risiko tinggi |
 
 ### Cara Guna dalam Penulisan

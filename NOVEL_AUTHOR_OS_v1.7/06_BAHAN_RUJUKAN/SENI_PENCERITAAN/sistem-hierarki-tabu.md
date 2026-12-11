@@ -327,19 +327,19 @@ Eskalasi dari Tahap 1 ke Tahap 5 mesti **berperingkat dan boleh dipercayai**:
 
 ---
 
-## 6. Kaitan dengan DORONGAN dan BREK
+## 6. Kaitan dengan GAS dan BREK
 
-### 6.1 Tahap Tabu dan DORONGAN
+### 6.1 Tahap Tabu dan GAS
 
-Tahap tabu yang lebih tinggi cenderung meningkatkan DORONGAN:
+Tahap tabu yang lebih tinggi cenderung meningkatkan GAS:
 
-| Tahap | DORONGAN Biasa | Sebab |
+| Tahap | GAS Biasa | Sebab |
 |-------|-----------|-------|
-| 1 | 1-3 | Sentuhan ringan — DORONGAN samar |
-| 2 | 2-4 | Pandangan bermakna — DORONGAN kebangkitan |
-| 3 | 4-6 | Sentuhan sengaja — DORONGAN kegelisahan |
-| 4 | 6-8 | Adegan intim — DORONGAN desakan |
-| 5 | 8-10 | Hubungan penuh — DORONGAN maksimum |
+| 1 | 1-3 | Sentuhan ringan — GAS samar |
+| 2 | 2-4 | Pandangan bermakna — GAS kebangkitan |
+| 3 | 4-6 | Sentuhan sengaja — GAS kegelisahan |
+| 4 | 6-8 | Adegan intim — GAS desakan |
+| 5 | 8-10 | Hubungan penuh — GAS maksimum |
 
 ### 6.2 Tahap Tabu dan BREK
 
@@ -366,7 +366,7 @@ Sebelum menulis adegan, semak:
 - [ ] Adakah Debaran Dilarang dikemas kini berdasarkan tahap tabu?
 - [ ] Adakah Dosa dan Malu dikemas kini berdasarkan tahap tabu?
 - [ ] Adakah adegan ditulis dengan teknik yang sesuai untuk tahap tabu?
-- [ ] Adakah DORONGAN dan BREK konsisten dengan tahap tabu?
+- [ ] Adakah GAS dan BREK konsisten dengan tahap tabu?
 - [ ] Adakah jagaan selepas dirancang (jika Tahap 4 atau 5)?
 - [ ] Adakah tiada lompatan tahap yang tidak boleh dipercayai?
 
@@ -374,7 +374,7 @@ Sebelum menulis adegan, semak:
 
 ## 8. Jadual Rujukan Pantas: Tahap Tabu
 
-| Tahap | Nama | Contoh Tindakan | Debaran | Dosa | Malu | DORONGAN | BREK |
+| Tahap | Nama | Contoh Tindakan | Debaran | Dosa | Malu | GAS | BREK |
 |-------|------|----------------|--------|------|------|-----|------|
 | 1 | Ringan | Sentuhan tidak sengaja | +1-2 | +0-1 | +0-1 | 1-3 | 2-4 |
 | 2 | Sederhana | Pandangan bermakna | +3-5 | +1-3 | +1-3 | 2-4 | 3-5 |
@@ -686,7 +686,7 @@ Perhatikan:
 
 > Halimah tahu rumah kosong sehingga petang. Nazri balik kerja tengah hari. Mereka berdua sahaja. Pintu tertutup, langsung tertarik. Tiada siapa. Tiada bunyi. Dan Halimah — Halimah yang biasanya berhati-hati, Halimah yang biasanya menolak — hari ini tidak menolak, kerana hari ini dia tahu tiada siapa boleh tahu, dan pengetahuan itu buat dia lebih berani, dan keberanian itu buat dia mendekat, dan dia mendekat.
 
-**Kesan:** Risiko sangat rendah → BREK rendah → DORONGAN boleh naik tanpa halangan → Adegan intim berlaku dengan lebih mudah.
+**Kesan:** Risiko sangat rendah → BREK rendah → GAS boleh naik tanpa halangan → Adegan intim berlaku dengan lebih mudah.
 
 ### 6.2 Senario 2: Rumah, Malam, Orang di Bilik Sebelah (Tidur)
 
@@ -696,7 +696,7 @@ Perhatikan:
 
 > TV di bilik sebelah masih berbunyi, tetapi perlahan — bukan berita lagi, mungkin wayang, mungkin sesuatu yang orang tonton sebelum tidur. Halimah mendengar. Nazri mendengar. Kedua-duanya tahu orang di bilik sebelah masih sedar, masih bangun, masih mungkin dengar. Dan pengetahuan itu — pengetahuan bahawa mereka tidak seorang — buat Halimah lebih berhati-hati, buat nafasnya lebih senyap, buat tangannya lebih perlahan, dan ketakutan itu — ketakutan kecil yang tidak dia akui — itu yang buat tubuhnya lebih responsif, lebih sensitif, lebih... dan dia tidak tahu mengapa ketakutan buat dia lebih teraroused, dan dia tidak mahu tahu.
 
-**Kesan:** Risiko sederhana → BREK sederhana → Debaran Dilarang tinggi → Ketakutan meningkatkan DORONGAN (paradoks) → Adegan lebih sastera.
+**Kesan:** Risiko sederhana → BREK sederhana → Debaran Dilarang tinggi → Ketakutan meningkatkan GAS (paradoks) → Adegan lebih sastera.
 
 ### 6.3 Senario 3: Rumah, Tengah Malam, Orang Tidur Berdekatan
 
@@ -726,7 +726,7 @@ Perhatikan:
 
 > Telefon berbunyi. Di meja sisi katil. Di sebelah Halimah. Dan Halimah — Halimah yang tadi hilang dunia, Halimah yang tadi hanya tubuh dan keinginan — kembali, dan kembali dengan sepenuhnya, dan kembali dengan sepenuhnya bermakna kembali dengan sepenuhnya: dengan rasa bersalah, dengan malu, dengan ketakutan, dengan realiti, dan di skrin telefon — nama yang dia kenali, nama yang bermakna bahawa seseorang di hujung talian tahu di mana dia sepatutnya, dan tahu bahawa dia tidak di tempat dia sepatutnya, dan mungkin — mungkin — tahu dengan siapa dia.
 
-**Kesan:** Risiko maksimum → BREK melonjak → DORONGAN turun mendadak → Skor Penerimaan jatuh → Krisis.
+**Kesan:** Risiko maksimum → BREK melonjak → GAS turun mendadak → Skor Penerimaan jatuh → Krisis.
 
 ---
 
@@ -758,18 +758,18 @@ Risiko mempengaruhi BREK melalui komponen Risiko:
 | Tinggi | 11-15 | Watak panik, BREK tinggi |
 | Sangat Tinggi | 16-20 | Watak sangat panik, BREK sangat tinggi |
 
-### 7.3 Risiko dan DORONGAN
+### 7.3 Risiko dan GAS
 
-Risiko mempengaruhi DORONGAN melalui mekanisme paradoks:
+Risiko mempengaruhi GAS melalui mekanisme paradoks:
 
-| Risiko | Kesan kepada DORONGAN | Mekanisme |
+| Risiko | Kesan kepada GAS | Mekanisme |
 |--------|----------------|-----------|
-| Sangat Rendah | DORONGAN naik normal | Tiada halangan, keinginan bebas |
-| Rendah-Sederhana | DORONGAN naik lebih tinggi | Ketakutan kecil meningkatkan ketegangan (paradoks) |
-| Tinggi | DORONGAN mungkin naik atau turun | Ketakutan dan keinginan bergelut — hasil tidak pasti |
-| Sangat Tinggi | DORONGAN turun mendadak | Ketakutan mengatasi keinginan |
+| Sangat Rendah | GAS naik normal | Tiada halangan, keinginan bebas |
+| Rendah-Sederhana | GAS naik lebih tinggi | Ketakutan kecil meningkatkan ketegangan (paradoks) |
+| Tinggi | GAS mungkin naik atau turun | Ketakutan dan keinginan bergelut — hasil tidak pasti |
+| Sangat Tinggi | GAS turun mendadak | Ketakutan mengatasi keinginan |
 
-> **Paradoks Risiko:** Risiko sederhana hingga tinggi boleh meningkatkan DORONGAN kerana adrenalin dari ketakutan meningkatkan rangsangan. Ini bukan kesalahan — ia adalah respons fisiologi sebenar. Tetapi risiko sangat tinggi (panik) mengatasi kesan ini, dan DORONGAN turun.
+> **Paradoks Risiko:** Risiko sederhana hingga tinggi boleh meningkatkan GAS kerana adrenalin dari ketakutan meningkatkan rangsangan. Ini bukan kesalahan — ia adalah respons fisiologi sebenar. Tetapi risiko sangat tinggi (panik) mengatasi kesan ini, dan GAS turun.
 
 ---
 
@@ -784,7 +784,7 @@ Sebelum menulis adegan, semak:
 - [ ] Adakah skor Risiko ditentukan?
 - [ ] Adakah Debaran Dilarang dikemas kini berdasarkan risiko?
 - [ ] Adakah risiko subjektif watak diambil kira?
-- [ ] Adakah kesan risiko kepada DORONGAN dan BREK diambil kira?
+- [ ] Adakah kesan risiko kepada GAS dan BREK diambil kira?
 - [ ] Adakah adegan ditulis dengan teknik yang sesuai untuk tahap risiko?
 - [ ] Adakah risiko dikira dalam kemas kini lejar?
 
@@ -792,7 +792,7 @@ Sebelum menulis adegan, semak:
 
 ## 9. Jadual Rujukan Pantas: Risiko
 
-| Kebarangkalian | Skor Risiko | Debaran Dilarang | Kesan DORONGAN | Kesan BREK | Teknik Penulisan |
+| Kebarangkalian | Skor Risiko | Debaran Dilarang | Kesan GAS | Kesan BREK | Teknik Penulisan |
 |-------------|-------------|----------------|-----------|------------|------------------|
 | Sangat Rendah | 0-2 | 3-8 | Naik normal | Rendah | Fokus keinginan, tiada ketakutan |
 | Rendah | 3-6 | 8-12 | Naik lebih tinggi | Rendah-Sederhana | Berhati-hati, bisikan, kunci pintu |

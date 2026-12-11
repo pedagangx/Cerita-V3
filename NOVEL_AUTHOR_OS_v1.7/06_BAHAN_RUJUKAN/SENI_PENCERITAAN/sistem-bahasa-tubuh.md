@@ -1,11 +1,11 @@
 ---
 nama: sistem-bahasa-tubuh
-keterangan: Bahasa tubuh seksual — zon errogen wanita dan lelaki, respons fisiologi, urutan rangsangan, kaitan dengan DORONGAN.
+keterangan: Bahasa tubuh seksual — zon errogen wanita dan lelaki, respons fisiologi, urutan rangsangan, kaitan dengan GAS.
 ---
 
 ## "Bahasa [pencetus: #bts]"
 
-> **Tujuan dokumen:** Memberi rujukan terperinci tentang zon erogen lelaki dan wanita, respons fisiologi setiap zon, dan cara menulis rangsangan setiap zon dengan tunjuk-bukan-beritahu (perikan-jangan-ceritakan). Dokumen ini juga menerangkan urutan rangsangan yang betul dan kaitan dengan sistem DORONGAN dan Formula Penerimaan.
+> **Tujuan dokumen:** Memberi rujukan terperinci tentang zon erogen lelaki dan wanita, respons fisiologi setiap zon, dan cara menulis rangsangan setiap zon dengan tunjuk-bukan-beritahu (perikan-jangan-ceritakan). Dokumen ini juga menerangkan urutan rangsangan yang betul dan kaitan dengan sistem GAS dan Formula Penerimaan.
 
 ---
 
@@ -21,7 +21,7 @@ Zon erogen ialah kawasan tubuh yang apabila dirangsang, menghasilkan respons sek
 - **Respons berperingkat** — rangsangan menghasilkan respons yang berperingkat, bukan sekaligus
 - **Tunjuk, bukan beritahu** — respons fisiologi ditunjukkan melalui tingkah laku dan sensasi, bukan label klinikal
 
-### Kaitan dengan DORONGAN dan Formula Penerimaan
+### Kaitan dengan GAS dan Formula Penerimaan
 
 Pengetahuan tentang zon erogen menyumbang kepada komponen Kaedah/Ilmu dalam Formula Penerimaan:
 
@@ -30,10 +30,10 @@ Pengetahuan tentang zon erogen menyumbang kepada komponen Kaedah/Ilmu dalam Form
 | Kaedah (teknik fizikal) | 0-10 | Cara Protagonis merangsang zon — teknik, tekanan, irama |
 | Ilmu (pengetahuan tubuh) | 0-8 | Pengetahuan Protagonis tentang zon dan responsnya |
 
-Selain itu, rangsangan zon erogen yang baik meningkatkan DORONGAN watak wanita:
-- Rangsangan zon sekunder → DORONGAN +1-3
-- Rangsangan zon utama → DORONGAN +3-6
-- Rangsangan kemaluan → DORONGAN +5-8
+Selain itu, rangsangan zon erogen yang baik meningkatkan GAS watak wanita:
+- Rangsangan zon sekunder → GAS +1-3
+- Rangsangan zon utama → GAS +3-6
+- Rangsangan kemaluan → GAS +5-8
 - Rangsangan berurutan (luar ke dalam) → bonus +1-2
 
 ---
@@ -42,7 +42,7 @@ Selain itu, rangsangan zon erogen yang baik meningkatkan DORONGAN watak wanita:
 
 ### 2.1 Zon Utama
 
-Zon utama ialah zon yang menghasilkan respons seksual paling kuat. Rangsangan zon ini secara langsung meningkatkan DORONGAN dan menyumbang kepada klimaks.
+Zon utama ialah zon yang menghasilkan respons seksual paling kuat. Rangsangan zon ini secara langsung meningkatkan GAS dan menyumbang kepada klimaks.
 
 #### 2.1.1 Bibir
 
@@ -144,7 +144,7 @@ Perhatikan:
 
 ### 2.2 Zon Sekunder
 
-Zon sekunder ialah zon yang menghasilkan respons seksual apabila dirangsang, tetapi tidak sekuat zon utama. Rangsangan zon sekunder berfungsi sebagai **persediaan** — meningkatkan DORONGAN secara berperingkat sebelum rangsangan zon utama.
+Zon sekunder ialah zon yang menghasilkan respons seksual apabila dirangsang, tetapi tidak sekuat zon utama. Rangsangan zon sekunder berfungsi sebagai **persediaan** — meningkatkan GAS secara berperingkat sebelum rangsangan zon utama.
 
 #### 2.2.1 Telinga
 
@@ -352,11 +352,11 @@ Rangsangan yang baik mengikut urutan **dari luar ke dalam, dari ringan ke berat*
 5. **Zon sekunder dalam** — paha dalam, pinggang ke bawah
 6. **Zon utama bawah** — kemaluan luar, kemaluan dalam
 
-### 5.2 Urutan dan DORONGAN
+### 5.2 Urutan dan GAS
 
-Setiap peringkat dalam urutan meningkatkan DORONGAN secara berperingkat:
+Setiap peringkat dalam urutan meningkatkan GAS secara berperingkat:
 
-| Peringkat | Zon | Kenaikan DORONGAN | DORONGAN Total (anggaran) |
+| Peringkat | Zon | Kenaikan GAS | GAS Total (anggaran) |
 |-----------|-----|-------------|---------------------|
 | 1 | Tangan, tapak tangan | +1-2 | 2-3 |
 | 2 | Telinga, leher, tengkuk | +2-3 | 4-6 |
@@ -382,27 +382,27 @@ Urutan rangsangan yang betul juga menurunkan BREK secara berperingkat:
 
 ### 5.4 Contoh Urutan dalam Adegan
 
-> Pertama: tangan. Nazri memegang tangan Halimah — jari di jari, dan Halimah rasa kehangatan, dan jarinya mengeras, dan dia tidak menarik balik. [DORONGAN +2, BREK -1]
+> Pertama: tangan. Nazri memegang tangan Halimah — jari di jari, dan Halimah rasa kehangatan, dan jarinya mengeras, dan dia tidak menarik balik. [GAS +2, BREK -1]
 >
-> Kedua: telinga. Nazri berbisik di telinga Halimah — bukan kata, tetapi nafas, dan bulu romanya meremang, dan kepalanya miring. [DORONGAN +2, BREK -1]
+> Kedua: telinga. Nazri berbisik di telinga Halimah — bukan kata, tetapi nafas, dan bulu romanya meremang, dan kepalanya miring. [GAS +2, BREK -1]
 >
-> Ketiga: leher. Bibir Nazri di leher Halimah — bukan ciuman, bibir di kulit, dan haba masuk, dan nafasnya tertahan. [DORONGAN +3, BREK -1]
+> Ketiga: leher. Bibir Nazri di leher Halimah — bukan ciuman, bibir di kulit, dan haba masuk, dan nafasnya tertahan. [GAS +3, BREK -1]
 >
-> Keempat: dada. Tangan Nazri naik ke dada — berhenti di rusuk, belum ke payudara, dan Halimah rasa putingnya mengeras tanpa sentuhan. [DORONGAN +3, BREK -1]
+> Keempat: dada. Tangan Nazri naik ke dada — berhenti di rusuk, belum ke payudara, dan Halimah rasa putingnya mengeras tanpa sentuhan. [GAS +3, BREK -1]
 >
-> Kelima: paha. Tangan Nazri turun ke paha — dari lutut ke atas, perlahan, dan otot pahanya mengeras, dan dia tidak menutup, dan dia tidak membuka. [DORONGAN +2, BREK -1]
+> Kelima: paha. Tangan Nazri turun ke paha — dari lutut ke atas, perlahan, dan otot pahanya mengeras, dan dia tidak menutup, dan dia tidak membuka. [GAS +2, BREK -1]
 >
-> Keenam: kemaluan. Tangan Nazri bergerak ke atas — ke kemaluan luar, dan kelembapan — kelembapan yang datang sebelum sentuhan, kelembapan yang tubuhnya hasilkan tanpa kebenaran — itu yang memberitahu bahawa dia siap. [DORONGAN +4, BREK -2]
+> Keenam: kemaluan. Tangan Nazri bergerak ke atas — ke kemaluan luar, dan kelembapan — kelembapan yang datang sebelum sentuhan, kelembapan yang tubuhnya hasilkan tanpa kebenaran — itu yang memberitahu bahawa dia siap. [GAS +4, BREK -2]
 
 ---
 
-## 6. Kaitan dengan DORONGAN dan Formula Penerimaan
+## 6. Kaitan dengan GAS dan Formula Penerimaan
 
-### 6.1 Rangsangan dan DORONGAN
+### 6.1 Rangsangan dan GAS
 
-Setiap zon yang dirangsang meningkatkan DORONGAN:
+Setiap zon yang dirangsang meningkatkan GAS:
 
-| Zon | Kenaikan DORONGAN | Keterangan |
+| Zon | Kenaikan GAS | Keterangan |
 |-----|-------------|------------|
 | Zon sekunder luar (tangan, tapak tangan) | +1-2 | Rangsangan paling ringan |
 | Zon sekunder tengah (telinga, leher, pinggang) | +2-3 | Rangsangan ringan-sederhana |
@@ -412,11 +412,11 @@ Setiap zon yang dirangsang meningkatkan DORONGAN:
 | Zon utama bawah (kemaluan) | +4-6 | Rangsangan tinggi-maksimum |
 | Penetrasi | +3-5 | Rangsangan maksimum |
 
-### 6.2 Urutan dan Bonus DORONGAN
+### 6.2 Urutan dan Bonus GAS
 
 Rangsangan yang mengikut urutan (dari luar ke dalam) mendapat bonus:
 
-| Urutan | Bonus DORONGAN | Keterangan |
+| Urutan | Bonus GAS | Keterangan |
 |--------|-----------|------------|
 | Urutan betul (luar ke dalam) | +1-2 | Bonus kerana rangsangan berperingkat |
 | Urutan sebahagian (beberapa langkah dilangkau) | 0 | Tiada bonus |
@@ -454,12 +454,12 @@ Sebelum menulis adegan intim, semak:
 - [ ] Adakah setiap zon dirangsang sebelum bergerak ke zon seterusnya?
 - [ ] Adakah respons fisiologi ditunjukkan dengan tunjuk-bukan-beritahu?
 - [ ] Adakah tiada label klinikal? ("teraroused," "pelincir," "ereksi" — elakkan)
-- [ ] Adakah DORONGAN naik secara berperingkat?
+- [ ] Adakah GAS naik secara berperingkat?
 - [ ] Adakah BREK turun secara berperingkat?
 - [ ] Adakah pengetahuan Protagonis tentang zon dikira dalam komponen Ilmu?
 - [ ] Adakah teknik Protagonis dikira dalam komponen Kaedah?
 - [ ] Adakah rangsangan sesuai dengan tahap tabu adegan?
-- [ ] Adakah watak wanita menunjukkan respons yang konsisten dengan DORONGAN?
+- [ ] Adakah watak wanita menunjukkan respons yang konsisten dengan GAS?
 
 ---
 
@@ -467,7 +467,7 @@ Sebelum menulis adegan intim, semak:
 
 ### Wanita
 
-| Zon | Jenis | Kenaikan DORONGAN | Respons Utama | Urutan |
+| Zon | Jenis | Kenaikan GAS | Respons Utama | Urutan |
 |-----|-------|-------------|---------------|--------|
 | Tapak tangan | Sekunder luar | +1-2 | Kebas, haba | 1 |
 | Telinga | Sekunder tengah | +2-3 | Kebas, merinding | 2 |
@@ -484,7 +484,7 @@ Sebelum menulis adegan intim, semak:
 
 ### Lelaki
 
-| Zon | Jenis | Kenaikan DORONGAN | Respons Utama | Urutan |
+| Zon | Jenis | Kenaikan GAS | Respons Utama | Urutan |
 |-----|-------|-------------|---------------|--------|
 | Tapak tangan | Sekunder luar | +1-2 | Kebas, haba | 1 |
 | Telinga | Sekunder tengah | +1-2 | Kebas, merinding | 2 |
@@ -634,7 +634,7 @@ Peristiwa positif menambah nilai kepada Formula Penerimaan. Setiap peristiwa ini
 **Syarat:**
 - Perangsangan Awal telah berlaku
 - Skor Penerimaan melebihi 70
-- Kedua-dua watak telah melepasi rintangan akhir
+- Kedua-dua watak telah melepasi brek akhir
 - Ada ruang privasi yang selamat (atau risiko yang telah diterima)
 
 **Kesan kepada Formula:**
@@ -713,7 +713,7 @@ Peristiwa positif menambah nilai kepada Formula Penerimaan. Setiap peristiwa ini
 **Nilai Mata:** +5
 
 **Syarat:**
-- Kedua-dua watak telah melepasi sekurang-kurangnya peringkat Rintangan
+- Kedua-dua watak telah melepasi sekurang-kurangnya peringkat Brek
 - Ada keperluan atau sebab untuk tidur bersama
 - Tiada aktiviti seksual dalam adegan ini
 
@@ -749,7 +749,7 @@ Peristiwa positif menambah nilai kepada Formula Penerimaan. Setiap peristiwa ini
 **Nilai Mata:** +4
 
 **Syarat:**
-- Kedua-dua watak telah melepasi peringkat Rintangan
+- Kedua-dua watak telah melepasi peringkat Brek
 - Ada sebab logik untuk meminjam (pakaian basah, terlupa, dsb.)
 
 **Kesan kepada Formula:**
@@ -799,7 +799,7 @@ Peristiwa positif menambah nilai kepada Formula Penerimaan. Setiap peristiwa ini
 
 **Syarat:**
 - Ada orang ketiga berdekatan (atau risiko ada)
-- Kedua-dua watak telah melepasi peringkat Rintangan
+- Kedua-dua watak telah melepasi peringkat Brek
 - Kedua-dua watak sedar akan risiko
 
 **Kesan kepada Formula:**
@@ -811,7 +811,7 @@ Peristiwa positif menambah nilai kepada Formula Penerimaan. Setiap peristiwa ini
 
 ## Bahagian B: Peristiwa Negatif
 
-Peristiwa negatif menolak nilai daripada Formula Penerimaan. Setiap peristiwa ini menghampirkan watak kepada penolakan, rintangan, atau pengakhiran. Semakin rendah nilai mata, semakin kuat tolakan.
+Peristiwa negatif menolak nilai daripada Formula Penerimaan. Setiap peristiwa ini menghampirkan watak kepada penolakan, brek, atau pengakhiran. Semakin rendah nilai mata, semakin kuat tolakan.
 
 ### B1. Hampir Ketahuan (−12)
 
@@ -912,7 +912,7 @@ Peristiwa negatif menolak nilai daripada Formula Penerimaan. Setiap peristiwa in
 **Nilai Mata:** −7
 
 **Syarat:**
-- Kedua-dua watak telah melepasi peringkat Rintangan
+- Kedua-dua watak telah melepasi peringkat Brek
 - Ada isu yang belum selesai antara mereka
 
 **Kesan kepada Formula:**

@@ -8,6 +8,24 @@ peraturan:
 - Fail baru bermula yatim piatu sehingga ditugaskan.
 - storan sejuk hanya jelas
 senarai_fail:
+- id_dokumen: FAIL-00-KAWALAN-ALIAS-ISTILAH-WP3-YAML
+  laluan_fail: 00_KAWALAN/ALIAS_ISTILAH_WP3.yaml
+  kelas_kandungan: KAWALAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/DAFTAR_FAIL.yaml
+- id_dokumen: FAIL-00-KAWALAN-ALIAS-WATAK-YAML
+  laluan_fail: 00_KAWALAN/ALIAS_WATAK.yaml
+  kelas_kandungan: KAWALAN
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-00-KAWALAN-PENYEDIA-PENYESUAI-ANTARA-MUKA-YAML
   laluan_fail: 00_KAWALAN/ANTARA_MUKA_PENYESUAI_PENYEDIA.yaml
   kelas_kandungan: KAWALAN
@@ -241,6 +259,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - PENGARANG-SISTEM-TERAS
+- id_dokumen: FAIL-00-KAWALAN-MATRIKS-PANGGILAN-YAML
+  laluan_fail: 00_KAWALAN/MATRIKS_PANGGILAN.yaml
+  kelas_kandungan: KAWALAN
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-00-KAWALAN-MUTU-SYARAT-MATRIKS-YAML
   laluan_fail: 00_KAWALAN/MATRIKS_SYARAT_MUTU.yaml
   kelas_kandungan: KAWALAN
@@ -569,6 +596,15 @@ senarai_fail:
   - 01_PROJEK/RINGKASAN_PROJEK.yaml
   - 08_PENGESAH/sahkan_sistem.py
   - 10_UJIAN/jalankan_ujian.py
+- id_dokumen: FAIL-01-PROJEK-NOTA-KERJA-LIMA-BAHAGIAN-YAML
+  laluan_fail: 01_PROJEK/NOTA_KERJA_LIMA_BAHAGIAN.yaml
+  kelas_kandungan: PROJEK
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
 - id_dokumen: FAIL-01-PROJEK-MODEL-PELAKSANAAN-PROFIL-YAML
   laluan_fail: 01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml
   kelas_kandungan: PROJEK
@@ -628,6 +664,159 @@ senarai_fail:
   dirujuk_oleh:
   - 01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml
   - BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-001-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-001.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-002-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-002.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-003-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-003.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-004-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-004.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-005-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-005.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-006-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-006.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-007-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-007.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-008-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-008.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-009-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-009.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-010-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-010.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-012-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-012.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-015-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-015.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-021-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-021.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-023-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-023.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-032-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-032.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-033-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-033.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ARC-WATAK-ARC-HABIBAH-NORMAH-YAML
+  laluan_fail: 02_KANON/ARC_WATAK/ARC-HABIBAH-NORMAH.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-02-KANON-OBJEK-PROP-DAFTAR-YAML
   laluan_fail: 02_KANON/DAFTAR_OBJEK_DAN_PROP.yaml
   kelas_kandungan: KANON
@@ -638,6 +827,15 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
+- id_dokumen: FAIL-02-KANON-KANON-SIGNATURE-SEKS-WATAK-MD
+  laluan_fail: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-02-KANON-KANON-SPONSOR-NAZRI-MD
   laluan_fail: 02_KANON/KANON_SPONSOR_NAZRI.md
   kelas_kandungan: TIDAK_DIKELASKAN

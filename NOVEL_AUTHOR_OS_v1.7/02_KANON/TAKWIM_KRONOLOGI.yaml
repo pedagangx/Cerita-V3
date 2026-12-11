@@ -1,7 +1,8 @@
 id_dokumen: KANON-KRONOLOGI
 status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
-epok: 'Garis masa eksplisit: Oktober 1988 (latar belakang) → 1996-2000 (cerita; fasa lokasi seterusnya melangkaui 2000 — garis masa menunggu pengarang). Mula cerita: 28 Februari 1996. Struktur fasa lokasi — 02_KANON/PETA_FASA_LOKASI.yaml.'
+epok: 'Garis masa eksplisit: Oktober 1988 (latar belakang) → 1996-2000 (cerita; fasa lokasi seterusnya melangkaui
+  2000 — garis masa menunggu pengarang). Mula cerita: 28 Februari 1996. Struktur fasa lokasi — 02_KANON/PETA_FASA_LOKASI.yaml.'
 zon_waktu: Asia/Kuala_Lumpur
 takwim: gregory
 tetap_peristiwa:
@@ -9,92 +10,109 @@ tetap_peristiwa:
   peristiwa: Haji Nordin (suami Saodah, datuk Nazri) meninggal dunia
   sumber: arahan pengarang 2 Okt 2026
 - tarikh: 1988-10
-  peristiwa: Halimah membawa Nazri (10 tahun — lahir 28 Feb 1978) tinggal menemani Saodah di Felda Jitra; Nazri menjadi peneman
-    dan pembantu bidan
+  peristiwa: Halimah membawa Nazri (10 tahun — lahir 28 Feb 1978) tinggal menemani Saodah di Felda Jitra; Nazri
+    menjadi peneman dan pembantu bidan
   sumber: arahan pengarang
 - tarikh: '1995-09-29'
-  peristiwa: Nazri berumur 17 tahun (lahir 28 Feb 1978); pelajar Tingkatan 5, SMK Rancangan
-    Felda (menduduki SPM Okt-Nov 1995)
-  sumber: pembetulan 29 Nov 2026 — sistem lama 1996, Tingkatan 6 Bawah hanya bermula
-    Mei (penggal kedua); tarikh lahir disemak DISEMBER-T6-MARA-026
-- tarikh: '1996-02 (awal)'
-  peristiwa: Iklan MARA Skim Pelajar Cemerlang (A-Level luar negara) di akhbar — kitaran biasa sebulan
-    sebelum keputusan SPM; Nazri memohon berdasarkan keputusan percubaan SPM
-  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); kitaran iklan MARA — arkib rasmi MARA BPP
-- tarikh: '1996-03-07 (Khamis)'
-  peristiwa: Keputusan SPM 1995 diumumkan (Bernama 6 Mac 1996 — "SPM results out tomorrow").
-    Nazri CEMERLANG — 9A, agregat 9 (kanun-rekaan) — layak Tingkatan 6 dan pasti layak MARA
-    Skim Pelajar Cemerlang
-  sumber: sumber primer Bernama 06/03/1996, Perdana Library; gred ditetapkan pengarang 29 Nov 2026
-- tarikh: '1996-04'
-  peristiwa: Temuduga MARA Skim Pelajar Cemerlang (Alor Setar) — Nazri dipanggil
-  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); tarikh kanun-rekaan ikut kitaran era
-- tarikh: '1996-05 (awal)'
-  peristiwa: Nek Odah mengajar ilmu pengasih serta mengukuhkan amalan aura/pemanis — seminggu sebelum
-    Nazri masuk Tingkatan 6, supaya dia menjadi lelaki dewasa yang dihormati dan disegani semua orang
-  sumber: arahan pengarang 29 Nov 2026
-- tarikh: '1996-05'
-  peristiwa: Tingkatan 6 Bawah bermula (penggal kedua tahun persekolahan) — Nazri masuk
-    Tingkatan 6, SMK Rancangan Felda. Guru kelas Rohani; Pendidikan Islam kelasnya Ustazah
-    Aminah. Semua pelajar T6 18+ menjelang Jun 1996
-  sumber: MPM — sistem lama STPM; guru kelas arahan pengarang 29 Nov 2026
+  peristiwa: Nazri berumur 17 tahun (lahir 28 Feb 1978); pelajar Tingkatan 5, SMK Rancangan Felda (menduduki SPM
+    Okt-Nov 1995)
+  sumber: pembetulan 29 Nov 2026 — sistem lama 1996, Tingkatan 6 Bawah hanya bermula Mei (penggal kedua); tarikh
+    lahir disemak DISEMBER-T6-MARA-026
 - tarikh: 1995-10
   peristiwa: Saodah mula mengurut zakar Nazri (rawatan membesar) — hasil akhirnya hampir 7 inci, tebal
   sumber: arahan pengarang
+- tarikh: 1996-02 (awal)
+  peristiwa: Iklan MARA Skim Pelajar Cemerlang (A-Level luar negara) di akhbar — kitaran biasa sebulan sebelum keputusan
+    SPM; Nazri memohon berdasarkan keputusan percubaan SPM
+  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); kitaran iklan MARA — arkib rasmi MARA BPP
 - tarikh: 1996-02-28 (Rabu)
-  peristiwa: Harijadi ke-18 Nazri; permulaan cuti sekolah; Saodah yakin Nazri pewaris yang layak — ilmu
-    inti (penunduk, pemanis, penaik aura) diturunkan (ilmu urut dll sudah diajar lebih awal)
+  peristiwa: Harijadi ke-18 Nazri; permulaan cuti sekolah; Saodah yakin Nazri pewaris yang layak — ilmu inti (penunduk,
+    pemanis, penaik aura) diturunkan (ilmu urut dll sudah diajar lebih awal)
   sumber: arahan pengarang
+- tarikh: 1996-03-07 (Khamis)
+  peristiwa: Keputusan SPM 1995 diumumkan (Bernama 6 Mac 1996 — "SPM results out tomorrow"). Nazri CEMERLANG — 9A,
+    agregat 9 (kanun-rekaan) — layak Tingkatan 6 dan pasti layak MARA Skim Pelajar Cemerlang
+  sumber: sumber primer Bernama 06/03/1996, Perdana Library; gred ditetapkan pengarang 29 Nov 2026
 - tarikh: 1996-03-10 (Ahad)
-  peristiwa: Nazri amalkan ilmu 2 minggu — Saodah mula terangsang setiap kali berselisih dengannya (menopaus
-    terganggu ilmu)
+  peristiwa: Nazri amalkan ilmu 2 minggu — Saodah mula terangsang setiap kali berselisih dengannya (menopaus terganggu
+    ilmu)
   sumber: arahan pengarang
 - tarikh: 1996-03-12 (Selasa)
-  peristiwa: 'Malam pertama: Saodah, atas alasan mengajar teknik bersetubuh, membenarkan dirinya disetubuhi
-    Nazri (perlahan-ke-ekstrem). Sejak itu tidur bersama setiap malam di bilik utama — tempat Haji Nordin
-    terbiar 7+ tahun'
+  peristiwa: 'Malam pertama: Saodah, atas alasan mengajar teknik bersetubuh, membenarkan dirinya disetubuhi Nazri
+    (perlahan-ke-ekstrem). Sejak itu tidur bersama setiap malam di bilik utama — tempat Haji Nordin terbiar 7+ tahun'
   sumber: arahan pengarang
+- tarikh: 1996-03-28 (Khamis) pagi/tengah hari
+  peristiwa: 'PENUTUP Bab 1: lebih dua minggu selepas malam pertama — Saodah memikirkan cara mengurangkan aktiviti
+    seks mereka; tenaga/nafsunya jauh berbeza dengan Nazri yang mahu hampir setiap hari, zakar sentiasa tegang dalam
+    seluar; tenaga Saodah berkurangan'
+  sumber: arahan pengarang 3 Okt 2026 (penutup Bab 1)
+- tarikh: 1996-03-28 (Khamis) selepas maghrib
+  peristiwa: 'Bab 2 bermula terus: Rozita datang berubat (nafsu terkunci); suis nafsunya dibuka malam itu'
+  sumber: arahan pengarang 3 Okt 2026 — Bab 2 terus masuk Rozita, tiada perenggan peralihan
+- tarikh: 1996-04
+  peristiwa: Temuduga MARA Skim Pelajar Cemerlang (Alor Setar) — Nazri dipanggil
+  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); tarikh kanun-rekaan ikut kitaran era
+- tarikh: 1996-04-28 (Ahad) subuh
+  peristiwa: PROLOG DIBUKA. Nazri berumur 18 tahun 2 bulan. JAM_INDUK bermula di sini.
+  sumber: DISEMBER-KRONOLOGI-110 melalui WP5
+  kanun: true
+- tarikh: 1996-05
+  peristiwa: Tingkatan 6 Bawah bermula (penggal kedua tahun persekolahan) — Nazri masuk Tingkatan 6, SMK Rancangan
+    Felda. Guru kelas Rohani; Pendidikan Islam kelasnya Ustazah Aminah. Semua pelajar T6 18+ menjelang Jun 1996
+  sumber: MPM — sistem lama STPM; guru kelas arahan pengarang 29 Nov 2026
+- tarikh: 1996-05 (awal)
+  peristiwa: Nek Odah mengajar ilmu pengasih serta mengukuhkan amalan aura/pemanis — seminggu sebelum Nazri masuk
+    Tingkatan 6, supaya dia menjadi lelaki dewasa yang dihormati dan disegani semua orang
+  sumber: arahan pengarang 29 Nov 2026
+- tarikh: 1996-05-05 (Ahad)
+  peristiwa: T6 — sesi ilmu berperingkat bermula (urut, bacaan, amalan, praktikal) selama satu minggu.
+  sumber: DISEMBER-KRONOLOGI-110 melalui WP5
+  kanun: true
+- tarikh: 1996-06
+  peristiwa: Tawaran MARA Skim Pelajar Cemerlang diterima — penajaan A-Level luar negara (London). Nazri berhenti
+    Tingkatan 6
+  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); tarikh kanun-rekaan (kitaran era — tawaran kira-kira 2-3
+    bulan selepas keputusan)
+- tarikh: 1996-06-18 (Selasa)
+  peristiwa: Harijadi Rohani (genap 32) — Nazri memberi sejambak bunga (duit minta dari Nek Odah); Rohani mengajaknya
+    menyambut harijadi bersama, membawa Nazri balik ke rumahnya — malam pertama mereka
+  sumber: arahan pengarang 29 Nov 2026; tarikh lahir Rohani sedia ada (1964-06-18)
+- tarikh: 1996-09 (awal)
+  peristiwa: Nazri bertolak ke London — program A-Level intensif SATU TAHUN tajaan MARA (Sept 1996-Jun 1997); dunia
+    kampung ditinggalkan
+  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); penggal kolej UK bermula awal September — kanun-rekaan
+- tarikh: 1996-09 (awal)
+  peristiwa: Pertemuan pertama Nazri dengan keluarga Dato' Razali di lapangan terbang — Amirah berangkat ke London
+    tahun sama (mula LLB King's College); bersama Dato' Razali, Datin Mariana dan kakaknya Nur Alia
+  sumber: arahan pengarang 29 Nov 2026 (DISEMBER-LONDON-029)
+- tarikh: 1996-09 (pertengahan)
+  peristiwa: B1 tamat. Nazri berlepas ke London.
+  sumber: DISEMBER-KRONOLOGI-110 melalui WP5
+  kanun: true
+- tarikh: 1996-11
+  peristiwa: Nikah Wahida (WATAK-007) dengan Najmuddin (WATAK-024). LOK-007 mula dihuni selepas nikah.
+  sumber: DISEMBER-KRONOLOGI-110 melalui WP5
+  kanun: true
+- tarikh: '1996-12-15'
+  peristiwa: UCAS tutup (skim utama) — Nazri memohon ijazah Perakaunan King's College London untuk kemasukan Sept
+    1997
+  sumber: keputusan pengarang 29 Nov 2026 (DISEMBER-LONDON-028); tarikh tutup skim utama UCAS 15 Dis tahun sebelum
+    kemasukan
 - tarikh: 1996-2001
   peristiwa: 'Fasa seterusnya: harem terbina, KL, London (Nazri bertolak Sept 1996)'
   sumber: premis
-- tarikh: 1996-03-28 (Khamis) pagi/tengah hari
-  peristiwa: 'PENUTUP Bab 1: lebih dua minggu selepas malam pertama — Saodah memikirkan cara mengurangkan
-    aktiviti seks mereka; tenaga/nafsunya jauh berbeza dengan Nazri yang mahu hampir setiap hari, zakar
-    sentiasa tegang dalam seluar; tenaga Saodah berkurangan'
-  sumber: arahan pengarang 3 Okt 2026 (penutup Bab 1)
-- tarikh: 1996-03-28 (Khamis) selepas maghrib
-  peristiwa: 'Bab 2 bermula terus: Rozita datang berubat (nafsu terkunci); suis nafsunya dibuka malam
-    itu'
-  sumber: arahan pengarang 3 Okt 2026 — Bab 2 terus masuk Rozita, tiada perenggan peralihan
-- tarikh: '1996-06'
-  peristiwa: Tawaran MARA Skim Pelajar Cemerlang diterima — penajaan A-Level luar negara (London).
-    Nazri berhenti Tingkatan 6
-  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); tarikh kanun-rekaan (kitaran era — tawaran
-    kira-kira 2-3 bulan selepas keputusan)
-- tarikh: '1996-06-18 (Selasa)'
-  peristiwa: Harijadi Rohani (genap 32) — Nazri memberi sejambak bunga (duit minta dari Nek Odah); Rohani
-    mengajaknya menyambut harijadi bersama, membawa Nazri balik ke rumahnya — malam pertama mereka
-  sumber: arahan pengarang 29 Nov 2026; tarikh lahir Rohani sedia ada (1964-06-18)
-- tarikh: '1996-09 (awal)'
-  peristiwa: Nazri bertolak ke London — program A-Level intensif SATU TAHUN tajaan MARA (Sept 1996-Jun 1997); dunia kampung ditinggalkan
-  sumber: arahan pengarang 29 Nov 2026 (laluan hibrid); penggal kolej UK bermula awal September —
-    kanun-rekaan
-- tarikh: '1996-09 (awal)'
-  peristiwa: Pertemuan pertama Nazri dengan keluarga Dato' Razali di lapangan terbang — Amirah berangkat ke London tahun sama (mula LLB King's College); bersama Dato' Razali, Datin Mariana dan kakaknya Nur Alia
-  sumber: arahan pengarang 29 Nov 2026 (DISEMBER-LONDON-029)
-- tarikh: '1996-12-15'
-  peristiwa: UCAS tutup (skim utama) — Nazri memohon ijazah Perakaunan King's College London untuk kemasukan Sept 1997
-  sumber: keputusan pengarang 29 Nov 2026 (DISEMBER-LONDON-028); tarikh tutup skim utama UCAS 15 Dis tahun sebelum kemasukan
-- tarikh: '1997-06 (pertengahan)'
-  peristiwa: Peperiksaan A-Level Nazri tamat — kursus intensif satu tahun; cuti panjang Jun-Sept 1997 (window pulang kampung pertama)
+- tarikh: 1997-06 (pertengahan)
+  peristiwa: Peperiksaan A-Level Nazri tamat — kursus intensif satu tahun; cuti panjang Jun-Sept 1997 (window pulang
+    kampung pertama)
   sumber: keputusan pengarang 29 Nov 2026 (DISEMBER-LONDON-028)
-- tarikh: '1997-08'
+- tarikh: 1997-08
   peristiwa: Keputusan A-Level keluar — tempat Perakaunan King's College London disahkan
   sumber: keputusan pengarang 29 Nov 2026; keputusan A-Level keluar pertengahan Ogos (kitaran UK)
-- tarikh: '1997-09 (hujung)'
-  peristiwa: Nazri mula ijazah Perakaunan King's College London (Sept 1997-Jun 2000); Amirah (WATAK-015) juga di King's — jurusan Law
+- tarikh: 1997-09 (hujung)
+  peristiwa: Nazri mula ijazah Perakaunan King's College London (Sept 1997-Jun 2000); Amirah (WATAK-015) juga di
+    King's — jurusan Law
   sumber: keputusan pengarang 29 Nov 2026 (DISEMBER-LONDON-028); penggal universiti UK bermula hujung September
-- tarikh: '2000-06'
+- tarikh: 2000-06
   peristiwa: Nazri tamat ijazah — pulang ke Malaysia (Fasa 3; garis masa Fasa 3 menunggu pengarang)
   sumber: keputusan pengarang 29 Nov 2026; peperiksaan akhir tahun akhir Mei-Jun
 kekangan: []

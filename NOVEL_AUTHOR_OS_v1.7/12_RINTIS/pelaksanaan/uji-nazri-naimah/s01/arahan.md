@@ -148,7 +148,7 @@ Simpanan khas pengguna dikecualikan daripada carian, pengindeksan dan ringkasan 
 
 Periksa umur setiap watak pada waktu adegan, keupayaan membuat keputusan, persetujuan aktif bagi kegiatan tertentu dan kebebasan menarik balik persetujuan. Tolak paksaan, ugutan, eksploitasi kuasa dan kategori yang dilarang. Patuhi had mutlak. Apabila brek mencapai 4 atau lebih, atau terdapat isyarat berhenti, hentikan tindakan, pastikan keadaan watak dan kurangkan keamatan mengikut keperluan.
 
-Panduan induk versi terdahulu menyebut sekurang-kurangnya **21 tahun**. Kontrak projek menyebut had umum **18 tahun** dan menetapkan **21 tahun** untuk tema tertentu. Hentikan tugas yang bergantung pada tafsiran bercanggah dan rujuk pengarang. Bezakan dorongan, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan persetujuan.
+Panduan induk versi terdahulu menyebut sekurang-kurangnya **21 tahun**. Kontrak projek menyebut had umum **18 tahun** dan menetapkan **21 tahun** untuk tema tertentu. Hentikan tugas yang bergantung pada tafsiran bercanggah dan rujuk pengarang. Bezakan gas, respons tubuh, keinginan dan persetujuan. Diam atau reaksi fisiologi tidak membuktikan persetujuan.
 
 Bagi setiap detik, semak kedudukan tubuh, ruang dan kebolehlaksanaan peralihan. Selepas adegan, rekodkan kesan emosi, perubahan hubungan, keadaan tubuh dan pakaian, risiko, pengetahuan baharu dan kesan jangka panjang.
 
@@ -805,7 +805,7 @@ skema_watak:
     orientasi_seks: orientasi watak
     seks_dibuka: 'umur pembukaan adegan intim (mesti >=18; watak muda: ''SEKS DIBUKA 18+'')'
   psikologi_intim:
-    brek_asas: rintangan berakar (umur & malu, 'nenek tak patut', status keluarga...)
+    brek_asas: brek berakar (umur & malu, 'nenek tak patut', status keluarga...)
     dorongan_potensi: pendorong spesifik (ilmu penunduk/pemanis/aura, rasa dilarang, nikmat melihat...)
     dorongan_yang_membuka: pencetus spesifik (sentuhan + bau, pengalaman pertama memuaskan...)
     keperluan_batin: 'keperluan emosi berbeza daripada hasrat (cth: ''ingin rasa diingini walaupun badan tua'')'
@@ -1222,8 +1222,8 @@ Keutamaan: P2_KETONJOLAN | Pemilihan: PENUH_MARKDOWN | SHA256: 014e3a9f4ce5b2783
 # Tangga Progresi Intim — 12 Peringkat (Panduan BM)
 
 **Autoriti:** model 12 peringkat kemaraan intim (teknik penulisan standard romantik/erotik;
-penulis Nilai cincangan, Bercerita DB) digabungkan dengan enjin DORONGAN-BREK v1.4. Tangga ini
-memberi *susunan semula jadi* kemaraan; enjin DORONGAN-BREK memberi *kelajuan dan kebenaran*
+penulis Nilai cincangan, Bercerita DB) digabungkan dengan enjin GAS-BREK v1.4. Tangga ini
+memberi *susunan semula jadi* kemaraan; enjin GAS-BREK memberi *kelajuan dan kebenaran*
 setiap langkah. Peringkat boleh dilangkau (pasangan berpengalaman, terlampau terangsang)
 atau ditarik balik (BREK) — tetapi lompatan mesti disedari oleh sudut pandangan sebagai lompatan.
 

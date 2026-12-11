@@ -501,11 +501,17 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        per_watak:
-                          rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita
-                            yang hidup semula
-                          nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran =
-                            risiko tinggi
+                        jalan_cerita:
+                          jalan_cerita:
+                            per_watak:
+                              rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah
+                                = wanita yang hidup semula
+                              nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran
+                                = risiko tinggi
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

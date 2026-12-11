@@ -42,8 +42,8 @@ watak:
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   slot_seks: OFF sehingga 18 — tiada petak seks, tiada thrill tubuh, tiada "lihat" sebagai nafsu
-  peranan_cerita: anak perempuan Habibah; 15 tahun; tinggal di rumah Habibah (rumah Habibah) bersama ibu dan dua adik-beradik
-    lelaki; jiran belakang rumah Nek Odah
+  peranan_cerita: anak perempuan Habibah; 15 tahun; tinggal di rumah Habibah (rumah Habibah) bersama ibu dan dua
+    adik-beradik lelaki; jiran belakang rumah Nek Odah
   nota_pelabuhan_cerita: 'Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Hashimah.
     Nama Hashimah kini dipakai oleh adik Halimah (WATAK-003). Watak ini kekal sebagai anak Habibah, 15 tahun, kelahiran
     1980-09-25. Baris lama "adik perempuan Halimah" dalam WATAK_GABUNGAN.md ialah percanggahan yang kini selesai.'
@@ -55,4 +55,8 @@ watak:
     tubuh REMAJA dilarang seksual (gate 18+)'
   keluarga:
     ibu: Habibah (WATAK-005)
+  arc_habibah_normah:
+    rujuk: ARC-HABIBAH-NORMAH
+    status: DITANGGUH_KE_B3
+    jangan_aktif_sebelum: B3
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'

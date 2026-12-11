@@ -16,7 +16,7 @@ rujukan:
   label:
   - keintiman.anatomi
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -59,7 +59,7 @@ rujukan:
   - keintiman.anatomi
   - bahasa.baku
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   - ENJIN-MELAYU-DIALOG
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
@@ -133,7 +133,7 @@ rujukan:
   label:
   - keintiman.sentuhan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -478,7 +478,7 @@ rujukan:
   - keintiman.perkembangan
   - keintiman.persetujuan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   - ENJIN-DEWASA-SUSUNAN-GERAK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
@@ -488,7 +488,7 @@ rujukan:
   label:
   - seni_penceritaan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -506,7 +506,7 @@ rujukan:
   label:
   - seni_penceritaan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -515,7 +515,7 @@ rujukan:
   label:
   - seni_penceritaan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -534,7 +534,7 @@ rujukan:
   label:
   - seni_penceritaan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -730,7 +730,7 @@ rujukan:
   label:
   - seni_penceritaan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -748,7 +748,7 @@ rujukan:
   label:
   - seni_penceritaan
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
@@ -767,7 +767,7 @@ rujukan:
   - seni_penceritaan
   - kajian
   memakan_enjin:
-  - ENJIN-DEWASA-DORONGAN-BREK
+  - ENJIN-DEWASA-GAS-BREK
   laluan:
   - LALUAN-KEINTIMAN-ADEGAN
   dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL

@@ -414,7 +414,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 **Tengah malam — paling rahsia, paling debaran:**
 - Gelap, senyap sepenuhnya. Hanya nafas dan katil berdecit.
 - Risiko maksimum: masuk mengejut, anak terjaga, suami balik.
-- Debaran tertinggi: DORONGAN↑ BREK↑ — arah tak jelas.
+- Debaran tertinggi: GAS↑ BREK↑ — arah tak jelas.
 - Irama: berhenti-sekejap, elipsis, ruang kosong.
 
 **Subuh — selepas, jujur, selepas penjagaan:**
@@ -540,7 +540,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 - Basah: paling sukar — menopaus, kekeringan; "kurang basah" awal; perlu sabar, perlahan, ilmu
 - Faraj: "kurang basah & mati" → boleh dibangkitkan dengan sabar; bila basah, emosional (bukan hanya tubuh)
 - Berpeluh: sedikit — masa menopaus; tetapi peluh sejuk (panas kulit menopaus berbeza dengan peluh berahi — perlu dibedakan!)
-- Tegang/mengkar: puting besar menegang bila DORONGAN cukup; kelentit lambat membengkak
+- Tegang/mengkar: puting besar menegang bila GAS cukup; kelentit lambat membengkak
 - Kemerahan: kulit sawo matang; kemerahan di dada, leher — tetapi Halimah malu (tutup dengan tangan)
 - Selepas: basah sedikit tetapi cukup; tubuh lembik; menangis senyap; tanda dosa
 - Khas: kulit berkedut (menopaus + umur) — buah dada penuh dan kendur selepas empat anak, puting besar
@@ -704,7 +704,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 - Tingkap: risiko nampak (cermin sisi, orang lalu)
 - Bunyi: kerusi berdecit, enjiang — boleh kedengaran
 - Polis: sekatan jalan, pemeriksaan
-- DORONGAN↑ (kereta = kebebasan + status), BREK↑ (orang lalu, polis)
+- GAS↑ (kereta = kebebasan + status), BREK↑ (orang lalu, polis)
 
 **Tanda deria:**
 - Bau: bau kulit kerusi (Jaguar = kulit mahal; kereta biasa = vinil), bau baru, parfum di kerusi
@@ -750,7 +750,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 - Meter berjalan = masa (tekanan)
 - Bunyi: bahagian tipis, erangan kedengaran
 - Orang di lalu (lampu merah, jalan sesak)
-- DORONGAN↑ (transgresi), BREK↑↑ (pemandu = saksi terdekat)
+- GAS↑ (transgresi), BREK↑↑ (pemandu = saksi terdekat)
 
 **Tanda deria:**
 - Bau: vinil murah, penghawa dingin, bau pemandu (makanan, rokok), parfum penumpang sebelum
@@ -797,7 +797,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 - Pemandang — nampak cermin
 - Lampu bas hidup tiba-tiba (pemandang buka)
 - Berhenti (orang naik/turun = risiko masuk mengejut)
-- DORONGAN↑ (debaran tertinggi), BREK↑↑ (saksi paling banyak)
+- GAS↑ (debaran tertinggi), BREK↑↑ (saksi paling banyak)
 
 **Tanda deria:**
 - Bau: kerusi kain (menyerap bau), penghawa dingin, bau penumpang, bau bas
@@ -843,7 +843,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 - ORANG LALU — siapa saja boleh nampak (jalan, kaki lima)
 - Kereta lalu — lampu sorot, nampak bayang
 - CCTV bandar — kamera di tiang lampu
-- DORONGAN naik (luar, mentah), BREK naik naik (terbuka sepenuhnya)
+- GAS naik (luar, mentah), BREK naik naik (terbuka sepenuhnya)
 
 **Tanda deria:**
 - Sentuh: logam sejuk di belakang (tunggul, punggung), keras, tak bergerak
@@ -891,7 +891,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 - CCTV mungkin (lorong bandar)
 - Bunyi langkah — dengar sebelum nampak
 - Gelap = tak nampak siapa (tanpa nama)
-- DORONGAN naik (mentah, anonim), BREK naik (risiko masuk, tetapi gelap = tersembunyi)
+- GAS naik (mentah, anonim), BREK naik (risiko masuk, tetapi gelap = tersembunyi)
 
 **Tanda deria:**
 - Sentuh: dinding kasar (bata, konkrit) di belakang, sejuk, mungkin lembap
@@ -939,7 +939,7 @@ Waktu mengubah segalanya: cahaya, bunyi, risiko, emosi, irama, jenis adegan yang
 - Bot lain lalu — risiko nampak (di laut)
 - Orang di dek lain (jika bukan peribadi)
 - Kapal layar peribadi = privasi penuh (risiko rendah)
-- DORONGAN naik (kebebasan, ombak, luar), BREK = rendah (peribadi) / tinggi (umum)
+- GAS naik (kebebasan, ombak, luar), BREK = rendah (peribadi) / tinggi (umum)
 
 **Tanda deria:**
 - Sentuh: geladak kayu (kasar, hangat), tiang (logam, sejuk), tali (kasar)

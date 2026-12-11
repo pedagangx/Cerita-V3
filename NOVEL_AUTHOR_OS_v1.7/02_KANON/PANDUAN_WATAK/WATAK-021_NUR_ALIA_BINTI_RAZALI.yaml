@@ -60,11 +60,22 @@ watak:
   suara_penanda:
   - KL + Bahasa Inggeris lancar
   - tenang, menilai, sedikit memerintah — suara kakak yang biasa ditaati
-  status_hubungan: Bertunang — pilihan keluarga (lelaki pilihan Dato' Razali; nama belum ditetapkan)
+  status_hubungan: Bertunang dengan Asyraf bin Dato' Sufian — pilihan keluarga, urusan perniagaan, bukan cinta.
+    Pertunangan kekal.
   proses_perkenalan: pertemuan pertama lapangan terbang Sept 1996 (plot) — diisi semasa prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   keluarga:
     bapa: Dato' Razali (WATAK-037)
     ibu: Datin Mariana (WATAK-022)
     adik: Amirah (WATAK-015)
+  tunang:
+    nama: Asyraf bin Dato' Sufian
+    keluarga: perniagaan borong; rapat dengan Dato' Razali
+    asas: urusan niaga, bukan cinta
+    sumber: WP8 DISEMBER-PENUNGGU-002v3
+  arc_ringkas:
+  - Mengejar Nazri untuk memisahkan Nazri daripada Farah.
+  - Pemberontak terhadap kebenaran keluarga.
+  - Mahu Amirah tahu dia boleh dapatkan Nazri kerana lebih cantik.
+  - Pertunangan kekal walaupun dia mengejar.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (bapa, ibu, adik Amirah)'

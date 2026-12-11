@@ -155,7 +155,7 @@ Harem UK mempunyai dinamik yang berbeza daripada harem kampung. Tiada Nek Odah s
 | 3 (Pelajar) | Amirah | Anak Dato' Razali, manja, mengada-ngada | Rendah — baru kenal, belum terbuka sepenuhnya |
 | 4 (Akademik) | Angela | Pensyarah, tajam, dominan, transaksi | Sederhana — kuasa profesional, bukan emosi |
 | 5 (Rakan) | Yuki | Rakan sekuliah, senyap, observatif, minimalis | Rendah — senyap tetapi sedar segalanya |
-| 6 (Pelajar) | Claris | Tajam, status-sedar, benci Nazri pada awal | Rendah — mula dengan rintangan |
+| 6 (Pelajar) | Claris | Tajam, status-sedar, benci Nazri pada awal | Rendah — mula dengan brek |
 | 7 (Antagonis) | Natalie | Anak Tan Sri Goh, pendiam, pemerhati, sabar | Tiada — datang lewat, motif tersembunyi |
 | 8 (Doktor) | Roslina | Doktor, tegas rasmi, lembut Kelantan bila pecah | Sederhana — kuasa profesional + loghat |
 
@@ -267,7 +267,7 @@ Penemuan ialah bila satu watak sedar tentang watak lain. Garis masa ini merangku
 | Sophia | Maggie | Selingan awal | Sedar Maggie ada dahulu | Puitis — Sophia tidak cemburu, dia sedih |
 | Angela | (lain-lain) | Selingan tengah | Observasi profesional | Pragmatik — Angela guna pengetahuan sebagai kuasa |
 | Yuki | Semua | Selingan tengah | Senyap, observatif — dia perhati segalanya | Diam — Yuki tahu tetapi tidak sebut |
-| Claris | (pilih-pilih) | Selingan lewat | Status-sedar — cari tahu untuk senjata | Rintangan — Claris guna pengetahuan untuk menilai |
+| Claris | (pilih-pilih) | Selingan lewat | Status-sedar — cari tahu untuk senjata | Brek — Claris guna pengetahuan untuk menilai |
 | Natalie | (lain-lain) | Selingan lewat | Pemerhati — dia perhati dari jauh | Strategi — Natalie guna pengetahuan untuk motif ekonomi |
 | Roslina | (terhad) | Selingan lewat | Profesional — tahu dari pemeriksaan | Tegas — Roslina ingatkan risiko profesional |
 

@@ -37,6 +37,32 @@ def umur(lahir: str | None, pada: str | None) -> int | None:
     return a.year - l.year - ((a.month, a.day) < (l.month, l.day))
 
 
+def masa_lerai(nilai: str | None) -> datetime | None:
+    """Lerai 'YYYY', 'YYYY-MM', 'YYYY-MM-DD' kepada datetime. None jika gagal."""
+    if not nilai:
+        return None
+    teks = str(nilai).strip()[:10]
+    for corak in ("%Y-%m-%d", "%Y-%m", "%Y"):
+        try:
+            return datetime.strptime(teks[: len(corak)], corak)
+        except ValueError:
+            continue
+    return None
+
+
+def _masa_tercapai(diperoleh: str | None, masa_adegan: str | None) -> bool:
+    """Benar jika diperoleh sudah berlaku pada masa adegan.
+
+    Jika mana-mana tidak dapat dilerai, anggap tercapai supaya tiada fakta hilang
+    secara senyap.
+    """
+    a = masa_lerai(diperoleh)
+    b = masa_lerai(masa_adegan)
+    if a is None or b is None:
+        return True
+    return a <= b
+
+
 def watak(wid: str, masa: str | None, peranan: str) -> dict | None:
     p = AKAR / "02_KANON" / "PANDUAN_WATAK" / f"{wid}.yaml"
     if not p.exists():
@@ -52,11 +78,15 @@ def watak(wid: str, masa: str | None, peranan: str) -> dict | None:
         for fakta, butir in (baca(mk).get("fakta") or {}).items():
             teks = (butir or {}).get("fakta") or fakta
             pemilik = (butir or {}).get("knowers") or {}
-            if wid in pemilik:
-                kapan = (pemilik[wid] or {}).get("diperoleh_pada")
-                tahu.append(f"{teks} (diperoleh {kapan})" if kapan else teks)
-            else:
+            if wid not in pemilik:
                 tak.append(teks)
+                continue
+            kapan = (pemilik[wid] or {}).get("diperoleh_pada")
+            # Penapis masa: fakta yang diperoleh selepas masa adegan belum diketahui.
+            if kapan and masa and not _masa_tercapai(kapan, masa):
+                tak.append(f"{teks} (diperoleh kemudian: {kapan})")
+                continue
+            tahu.append(f"{teks} (diperoleh {kapan})" if kapan else teks)
     return {
         "id": wid,
         "nama": w.get("nama_penuh"),

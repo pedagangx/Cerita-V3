@@ -298,4 +298,4 @@ for k in sorted(laporan):
         print(f'    ... dan {len(laporan[k]) - 14} lagi')
     print()
 
-sys.exit(0 if not laporan else 0)
+sys.exit(0 if not laporan else 1)

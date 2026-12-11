@@ -1,0 +1,58 @@
+id_arc: ARC-021
+id_watak: WATAK-021
+nama: Nur Alia binti Razali
+versi: 1.0.0
+masa: '2026-12-11'
+kuasa_rujukan: KANON
+fasa:
+  B1:
+    zon: 1996 Apr–Sep, Felda Jitra
+    status: tiada
+    peranan: tiada
+    objektif: null
+    hubungan_semasa: null
+    jendela_risiko: null
+    provenance: WP4 kerangka; prosa belum
+  B2:
+    zon: 1996 Sep–2000 Jun, London
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+  B3:
+    zon: 2000–2002, Jitra
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+  B4:
+    zon: 2002–2006/07, tunang dan rumah baharu
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+  B5:
+    zon: 2007+, politik akar umbi
+    status: hadir
+    peranan: utama
+    objektif: BELUM_DIISI
+    hubungan_semasa: BELUM_DIISI
+    jendela_risiko: BELUM_DIISI
+    provenance: WP4 kerangka; prosa belum
+nota: Enjin memuat HANYA fasa semasa. Larangan bocor arc.
+arc_ringkas:
+- Mengejar Nazri untuk memisahkan Nazri daripada Farah.
+- Pemberontak terhadap kebenaran keluarga.
+- Mahu Amirah tahu dia boleh dapatkan Nazri kerana lebih cantik.
+- Pertunangan kekal walaupun dia mengejar.
+tunang:
+  nama: Asyraf bin Dato' Sufian
+  keluarga: perniagaan borong; rapat dengan Dato' Razali
+  asas: urusan niaga, bukan cinta
+  sumber: WP8 DISEMBER-PENUNGGU-002v3

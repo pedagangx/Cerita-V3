@@ -1,8 +1,8 @@
 # Tangga Progresi Intim — 12 Peringkat (Panduan BM)
 
 **Autoriti:** model 12 peringkat kemaraan intim (teknik penulisan standard romantik/erotik;
-penulis Nilai cincangan, Bercerita DB) digabungkan dengan enjin DORONGAN-BREK v1.4. Tangga ini
-memberi *susunan semula jadi* kemaraan; enjin DORONGAN-BREK memberi *kelajuan dan kebenaran*
+penulis Nilai cincangan, Bercerita DB) digabungkan dengan enjin GAS-BREK v1.4. Tangga ini
+memberi *susunan semula jadi* kemaraan; enjin GAS-BREK memberi *kelajuan dan kebenaran*
 setiap langkah. Peringkat boleh dilangkau (pasangan berpengalaman, terlampau terangsang)
 atau ditarik balik (BREK) — tetapi lompatan mesti disedari oleh sudut pandangan sebagai lompatan.
 

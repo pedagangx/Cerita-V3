@@ -1065,7 +1065,7 @@ Ada sesuatu yang menghalang (menghalang) watak dari mencapai tujuan. Konflik bol
 - **Dalam diri:** Watak ingin mencapai tujuan tetapi takut kesan, menyerah.
 - **Kombinasi:** Watak mulai berbicara, ibu menjadi ketegangan, watak merasakan ketegangan itu dan mundur.
 
-**Prinsip:** Konflik bukan sekadar perdebatan. Ini adalah rintangan — apa-apa yang menghalang watak daripada mencapai tujuan.
+**Prinsip:** Konflik bukan sekadar perdebatan. Ini adalah brek — apa-apa yang menghalang watak daripada mencapai tujuan.
 
 ### Bencana (Bencana)
 
@@ -2181,7 +2181,7 @@ Perhatikan:
 > Tangan di dada. Bukan tangannya — tangannya di sisi. Tetapi perasaan — tekanan, ringan, kuat — masih ada, seperti hantu.
 
 Perhatikan:
-- Penolakan dinyatakan melalui kekhususan fizikal: bukan dorongan — penempatan. Perbezaan itu penting.
+- Penolakan dinyatakan melalui kekhususan fizikal: bukan gas — penempatan. Perbezaan itu penting.
 - Kecemasan dinyatakan melalui tubuh: kembali ke dinding, bernapas seperti berlari, rasa hantu di dada.
 - Kebencian tidak ditunjukkan secara langsung — tetapi kekecewaan itu ada dalam soalan wacana tidak langsung bebas: "kenapa berdiri merasa seperti berlari?"
 

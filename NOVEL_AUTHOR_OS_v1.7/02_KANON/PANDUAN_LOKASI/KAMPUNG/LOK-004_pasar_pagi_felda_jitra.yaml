@@ -77,7 +77,6 @@ lokasi:
     ruang_intim:
     - stor gerai
     - lorong sisi
-    intim: []
   ciri_sensori:
     visual:
     - Kanopi terpal biru, cahaya matahari tembus di tepi
@@ -141,13 +140,20 @@ lokasi:
                   jalan_cerita:
                     jalan_cerita:
                       jalan_cerita:
-                        per_watak:
-                          rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
-                          halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
-                          habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
-                          lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
-                        jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa
-                          rancang; jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+                        jalan_cerita:
+                          jalan_cerita:
+                            per_watak:
+                              rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
+                              halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
+                              habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
+                              lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
+                            jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu
+                              tanpa rancang; jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada
+                              Halimah
+                          tema: null
+                          per_watak: {}
+                        tema: null
+                        per_watak: {}
                       tema: null
                       per_watak: {}
                     tema: null

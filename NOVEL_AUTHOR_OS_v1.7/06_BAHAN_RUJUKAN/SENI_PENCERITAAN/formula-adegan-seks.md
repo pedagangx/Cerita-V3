@@ -35,7 +35,7 @@ keterangan: "Formula preskriptif 18 langkah untuk adegan seks dinamik — mengga
 - Risiko: anak terjaga, suami balik, masuk mengejut
 
 ### 5. Debaran
-- Debaran = DORONGAN↑ + BREK↑ serentak (arah tak jelas)
+- Debaran = GAS↑ + BREK↑ serentak (arah tak jelas)
 - Kesan kegembiraan meningkatkan ketegangan + BREK bergetar
 
 ### 6. Cara Mula
@@ -50,7 +50,7 @@ keterangan: "Formula preskriptif 18 langkah untuk adegan seks dinamik — mengga
 - **Siapa buka pintu** — siapa yang memberi izin pertama (watak itu sendiri, atau tubuh dia dulu, atau keadaan)
 - **Izin lisan vs badan** — kata ("jangan berhenti") atau tindakan (peha buka sendiri, tangan tarik); watak BREK tinggi (Halimah, Claris awal, Amirah dara) = izin lebih halus, perlu dibaca dari badan
 - **Batasan ditolak adegan ni** — apa yang TIDAK berlaku adegan ini (cth: Halimah awal — sentuhan ya, penetrasi belum; Claris awal — maruah dipegang, tak boleh dipujuk)
-- **Tanda tarik balik** — bila watak menarik diri (tangan beku, berpaling, "jangan dulu") — tarik balik BUKAN kegagalan adegan; ia detik naratif yang menaikkan DORONGAN untuk adegan seterusnya
+- **Tanda tarik balik** — bila watak menarik diri (tangan beku, berpaling, "jangan dulu") — tarik balik BUKAN kegagalan adegan; ia detik naratif yang menaikkan GAS untuk adegan seterusnya
 - **Nazri tak pecahkan tabu untuk watak** — dia sediakan panggung (selamat ruang, izin, sabar); watak sendiri yang pilih melangkah (jaga moral cerita)
 
 ### 7. Pendekatan/Eskalasi (7 Tahap)
@@ -73,7 +73,7 @@ Setiap tahap: reaksi watak dicatat, DORONGAN/BREK diterjemah, kata/bisikan per t
 ### 9. Irama
 - Perlahan = ayat panjang, dalam
 - Pantas = ayat pendek, tindakan
-- Berhenti-sekejap = DORONGAN melonjak
+- Berhenti-sekejap = GAS melonjak
 - Gelombang = berbilang pusingan
 
 ### 10. Dialog/Kata Intim per Fasa
@@ -173,7 +173,7 @@ Kamera tidak boleh tertinggal pada Nazri sahaja. Apa yang watak penerima rasa ia
 - Lihat: panduan-peralihan.md
 
 ### 18. Rekod Adegan
-- Skor sebelum/selepas + ayunan (DORONGAN+X|BREK+Y|Skor→Z)
+- Skor sebelum/selepas + ayunan (GAS+X|BREK+Y|Skor→Z)
 - Tabu pecah: lapisan mana, sebab, %
 - Panggilan fasa + dialog intim (≥2 contoh)
 - Posisi + peta anggota + perubahan
@@ -400,7 +400,7 @@ Laras diksi seks TIDAK bebas — ia ditentukan oleh skor penerimaan watak + taha
 | **Rozita** | Tinggi (zina + anal) | Nazri mesti sabar, minyak, pelan | Takut → terima | Gegas — cuci cepat, "jangan cakap" |
 | **Habibah** | Tinggi (5 tahun + anal) | Nazri sabar, banyak minyak | Emosional — "sakit... tapi jangan berhenti" | Menangis — peluk, "saya tak tahu..." |
 | **Halimah** | Tabu tertinggi | Jika berlaku: lambat sekali, banyak hentian | Bersalah teruk — "ini salah" | Menangis jauh, pergi bilik air lama |
-| **Claris** | Sederhana (status) | Awal: "aku buat sebab aku nak" | Rintangan → menyerah | Awal: pura-pura tak jadi → kemudian: tinggal |
+| **Claris** | Sederhana (status) | Awal: "aku buat sebab aku nak" | Brek → menyerah | Awal: pura-pura tak jadi → kemudian: tinggal |
 
 **Peraturan**: anal bukan sekadar posisi — ia cerita paling dalam tentang percaya. Zakar di faraj = milik; zakar di punggung = menyerah sepenuhnya. Per-watak: Nek Odah = ilmu (dia ajar), Maggie = pilihan (dia kawal), Rozita = percaya (dia benarkan), Halimah = dosa tertinggi (jika berlaku, ia detik naratif besar).
 
@@ -443,7 +443,7 @@ Laras diksi seks TIDAK bebas — ia ditentukan oleh skor penerimaan watak + taha
 | **Halimah** | Tabu — buah dada ibu | Jika berlaku: bersalah teruk | Lambat, banyak hentian | Menangis jauh |
 | **Maggie** | Terkawal, cekap | Kuasa — dia kawal posisi | Maggie pegang, gerak, kawal irama | Kemas, senyum kawal |
 | **Sophia** | Bersemangat, suka | Dahaga | Kuat, bersepah, nikmati | Rapuh, senyum lebar |
-| **Claris** | Awal: "ini untuk aku, bukan untuk hang" | Rintangan → menyerah | Awal: kasar → kemudian: mahu | Awal: pura-pura → kemudian: tinggal |
+| **Claris** | Awal: "ini untuk aku, bukan untuk hang" | Brek → menyerah | Awal: kasar → kemudian: mahu | Awal: pura-pura → kemudian: tinggal |
 
 **Peraturan**: titfuck bukan tindakan neutral — ia cerita buah dada sebagai milik. Siapa pegang? Siapa gerak? Maggie pegang dan gerak = kuasa. Nazri pegang dan gerak = milik. Rozita biar = terima.
 

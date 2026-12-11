@@ -28,7 +28,7 @@ Semak setiap padanan mengikut konteks. Sebahagian pilihan di bawah ialah gaya kh
 
 Gunakan “melalui” atau “meresap melalui” bagi pergerakan merentas sesuatu, “senaman” bagi kegiatan bersenam, “sepersalinan sut” bagi pakaian sedondon, “sweter”, “membeli-belah”, “kekasih”, “tuan rumah”, “gosip”, “kilas balik” serta “terakhir” atau “akhir sekali”. Gunakan “puting” bagi anggota tubuh dan “zink” bagi unsur kimia.
 
-Gunakan padanan projek berikut apabila merujuk konsep yang dahulu diberi nama asing: sudut pandangan, plot, klimaks, pencetus, dorongan, brek, jagaan selepas, naratif, keamatan, kemuncak, rangsangan, blaus, alat penggetar, urus niaga, blazer dan skirt.
+Gunakan padanan projek berikut apabila merujuk konsep yang dahulu diberi nama asing: sudut pandangan, plot, klimaks, pencetus, gas, brek, jagaan selepas, naratif, keamatan, kemuncak, rangsangan, blaus, alat penggetar, urus niaga, blazer dan skirt.
 
 ## C. Ejaan dalam semua konteks
 

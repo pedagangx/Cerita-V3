@@ -38,5 +38,18 @@ watak:
     adegan_kunci_dirancang: BELUM_DIPUTUSKAN (dewasa — 30 pada P1)
     lokasi_seks: BELUM_DIPUTUSKAN (dewasa — 30 pada P1)
     cara_pendekatan: BELUM_DIPUTUSKAN (dewasa — 30 pada P1)
+  psikologi_madu:
+    isteri_kedua: true
+    status_rasmi: isteri muda, sah
+    sikap_terhadap_madu: bersaing secara senyap; menonjolkan kelebihan sendiri
+    kerisauan:
+    - tarikh Megat pulang
+    - pandangan Halimah
+    - kedudukan anak
+    sumber_kuasa:
+    - usia lebih muda
+    - rumah R042 yang lebih besar
+    - perhatian Megat
+    nota_adegan: Faridah mengira malam. Kiraan itu tidak pernah disebut, tetapi menentukan nada dialognya.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

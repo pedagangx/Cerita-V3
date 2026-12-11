@@ -110,7 +110,7 @@ Logline yang baik mengandungi:
 
 1. **Watak Utama** (dengan *adjektif* yang menunjukkan *keadaan dalaman*)
 2. **Peristiwa pencetus** (peristiwa pencetus)
-3. **Konflik** (rintangan/kesukaran)
+3. **Konflik** (brek/kesukaran)
 4. **Taruhan** (apa yang dipertaruhkan)
 
 ### Templat:
@@ -530,7 +530,7 @@ Struktur tiga babak ialah kerangka naratif yang paling lazim digunakan dalam nov
 | **Buka Imejan** | 0% – 2% | Imej/adatain Pertama yang menentukan nada dan suasana novel |
 | **Status Quo** | 2% – 10% | Dunia watak sebelum perubahan; rutin, kebiasaan, kekosongan |
 | **Pencetus Insiden** | 10% – 15% | Peristiwa yang memecahkan status quo |
-| **Reaksi** | 15% – 20% | Watak bertindak balas kepada insiden; rintangan, penafian, cubaan kembali ke normal |
+| **Reaksi** | 15% – 20% | Watak bertindak balas kepada insiden; brek, penafian, cubaan kembali ke normal |
 | **Plot Titik 1** | 20% – 25% | Peristiwa yang mendorong watak ke Bertindak II; tiada kembali |
 
 #### Khusus untuk Novel Hubungan Terlarang

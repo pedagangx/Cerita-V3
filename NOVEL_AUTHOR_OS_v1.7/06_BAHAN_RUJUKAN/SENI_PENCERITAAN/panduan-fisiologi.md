@@ -55,7 +55,7 @@ Bahasa tubuh seksual ialah **bahasa yang tidak boleh dipalsukan** — ia mendeda
 
 | Tanda | Penerangan |
 |-------|-----------|
-| Nafas lebih cepat / tertahan | Keinginan mula menaikkan DORONGAN |
+| Nafas lebih cepat / tertahan | Keinginan mula menaikkan GAS |
 | Pupil membesar | Tarikan tidak sedar (autonomik) |
 | Kulit memerah | Darah mengalir ke permukaan — pipi, dada, leher |
 | Bibir kering / dijilat | Tanda keinginan / gementar |
@@ -125,9 +125,9 @@ Konflik sebelum seks sentiasanya paling kuat — watak mahu tetapi menarik diri.
 
 > **Fokus reaksi wanita** (EJEN.md 3.6): puting, faraj, pinggang melengkung, peha, rambut, tangan mencengkam.
 
-### 2.3 Eskalasi Bahasa Tubuh (DORONGAN Naik)
+### 2.3 Eskalasi Bahasa Tubuh (GAS Naik)
 
-| Peringkat DORONGAN | Bahasa Tubuh |
+| Peringkat GAS | Bahasa Tubuh |
 |---------------|--------------|
 | 1-3 (Awal) | Sentuhan ringan, nafas berubah, kulit meremang |
 | 4-6 (Meningkat) | Nafas kasar, badan menekan, tangan mula genggam |
@@ -157,7 +157,7 @@ Bahasa tubuh yang bercanggah mencipta drama terbaik — watak menyerah tetapi ma
 | Pinggang melengkung, mulut berkata "jangan" | Tubuh bercakap lebih jujur dari kata-kata |
 | Genggaman kuat, bahu menggeletar | Keinginan yang menakutkan |
 
-> Ini selari dengan DORONGAN tinggi + BREK tinggi = konflik dalaman. Rujuk `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md`.
+> Ini selari dengan GAS tinggi + BREK tinggi = konflik dalaman. Rujuk `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md`.
 
 ---
 
