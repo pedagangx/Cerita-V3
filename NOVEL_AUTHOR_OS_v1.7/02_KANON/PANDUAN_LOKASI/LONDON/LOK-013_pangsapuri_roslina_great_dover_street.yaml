@@ -31,41 +31,53 @@ lokasi:
       tingkap: tingkap besar
       pintu: koridor
       perabot:
-      - sofa
-      - meja
-      - TV
-      - rak buku
-      - kipas siling
+      - nama: sofa
+      - nama: meja
+        ciri: Kayu komposit, permukaan keras - tempat kerja, bukan tempat mewah
+        keadaan: terpakai
+      - nama: TV
+      - nama: rak buku
+      - nama: kipas siling
     - id: B1
       fungsi: bilik
       kedudukan: unit
       tingkap: tingkap
       pintu: pintu
       perabot:
-      - katil bujang 91x190
-      - meja
-      - almari pakaian
-      - katil single
-      - meja belajar
+      - nama: katil bujang 91x190
+      - nama: meja
+        ciri: Kayu komposit, permukaan keras - tempat kerja, bukan tempat mewah
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: meja belajar
     - id: BA1
       fungsi: bilik air ensuite
       kedudukan: unit
       pintu: dalam bilik
       perabot:
-      - pancuran
-      - cucibasin
-      - tandas
-      - cermin dinding
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+      - nama: cucibasin
+      - nama: tandas
+      - nama: cermin dinding
     - id: D1
       fungsi: dapur kongsi
       kedudukan: kongruen
       pintu: koridor
       perabot:
-      - dapur memasak
-      - meja
-      - sinki
-      - peti sejuk
-      - meja makan
+      - nama: dapur memasak
+      - nama: meja
+        ciri: Kayu komposit, permukaan keras - tempat kerja, bukan tempat mewah
+        keadaan: terpakai
+      - nama: sinki
+      - nama: peti sejuk
+      - nama: meja makan
   prop:
     ada:
     - nama: meja belajar
@@ -164,10 +176,14 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu bilik
-              nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar di
-                bawah jagaan rasmi
+            jalan_cerita:
+              per_watak:
+                roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu
+                  bilik
+                nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar
+                  di bawah jagaan rasmi
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

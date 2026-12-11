@@ -27,77 +27,105 @@ lokasi:
       tingkap: depan
       pintu: hadapan
       perabot:
-      - sofa kulit keras
-      - meja
-      - TV
-      - sofa
-      - meja kayu
-      - radio
-      - rak buku
-      - alas meja bersulam
-      - gambar keluarga di dinding
-      - kipas meja
+      - nama: sofa kulit keras
+      - nama: meja
+      - nama: TV
+      - nama: sofa
+        ciri: keras
+        keadaan: terpakai
+      - nama: meja kayu
+        ciri: kayu berderit bila ditekan
+        keadaan: terpakai
+      - nama: radio
+      - nama: rak buku
+      - nama: alas meja bersulam
+      - nama: gambar keluarga di dinding
+      - nama: kipas meja
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
       tingkap: tiada
       pintu: koridor
       perabot:
-      - katil kahwin
-      - almari pakaian
-      - katil
-      - meja solek
-      - cermin meja solek
-      - kerusi kayu
-      - tilam
-      - bantal
-      - selimut lipat
-      - cadar berlapis
-      - rak
+      - nama: katil kahwin
+        ciri: spring tua, berderak kuat
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: katil
+        ciri: spring berderak bila ditekan
+        keadaan: terpakai
+      - nama: meja solek
+        ciri: cermin kecil, kayu nipis
+        keadaan: terpakai
+      - nama: cermin meja solek
+      - nama: kerusi kayu
+      - nama: tilam
+        ciri: kapok padat, penyek di tengah
+        keadaan: terpakai
+      - nama: bantal
+        ciri: kapok keras, berbau matahari
+        keadaan: terpakai
+      - nama: selimut lipat
+      - nama: cadar berlapis
+      - nama: rak
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
       tingkap: tiada
       pintu: koridor
       perabot:
-      - katil
-      - rak
-      - katil single
-      - almari pakaian
-      - meja belajar
-      - kerusi kayu
+      - nama: katil
+        ciri: spring berderak bila ditekan
+        keadaan: terpakai
+      - nama: rak
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja belajar
+      - nama: kerusi kayu
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: belakang
       pintu: belakang
       perabot:
-      - meja makan
-      - peti ais
-      - sinki
-      - dapur memasak
-      - kerusi makan
-      - almari kabinet
-      - para pinggan
-      - periuk dan para
-      - kuali
-      - cerek
-      - tong beras
+      - nama: meja makan
+      - nama: peti ais
+      - nama: sinki
+      - nama: dapur memasak
+      - nama: kerusi makan
+      - nama: almari kabinet
+        ciri: pintu kayu, berderit
+        keadaan: terpakai
+      - nama: para pinggan
+      - nama: periuk dan para
+      - nama: kuali
+      - nama: cerek
+      - nama: tong beras
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
       tingkap: tiada
       pintu: dapur
       perabot:
-      - kolah
-      - pancuran
-      - tandas
-      - cermin dinding
-      - para sabun
-      - penyidai tuala
-      - tuala
-      - baldi
-      - gayung
+      - nama: kolah
+        ciri: air sejuk, gayung plastik
+        keadaan: terpakai
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+      - nama: tandas
+      - nama: cermin dinding
+      - nama: para sabun
+      - nama: penyidai tuala
+      - nama: tuala
+      - nama: baldi
+      - nama: gayung
     had_akses: Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095
   prop:
     ada:
@@ -198,11 +226,14 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
-            tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
-            per_watak:
-              aminah: pemilik ruang, guru yang tidur dengan murid
-              nazri: tetamu lelaki di rumah guru
+            jalan_cerita:
+              jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
+              tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
+              per_watak:
+                aminah: pemilik ruang, guru yang tidur dengan murid
+                nazri: tetamu lelaki di rumah guru
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

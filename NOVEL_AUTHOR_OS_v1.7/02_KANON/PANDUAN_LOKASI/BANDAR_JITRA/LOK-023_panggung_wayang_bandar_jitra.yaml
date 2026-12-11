@@ -28,26 +28,26 @@ lokasi:
       kedudukan: tengah
       pintu: pintu depan
       perabot:
-      - kerusi kayu berlapik
+      - nama: kerusi kayu berlapik
     - id: BR
       fungsi: baris belakang
       kedudukan: belakang
       pintu: lorong
       perabot:
-      - kerusi gelap
+      - nama: kerusi gelap
     - id: BL
       fungsi: bilik projektor
       kedudukan: atas
       tingkap: kecil
       pintu: tangga
       perabot:
-      - projektor 35mm
+      - nama: projektor 35mm
     - id: BC
       fungsi: bilik air dan belakang
       kedudukan: belakang
       pintu: pintu belakang
       perabot:
-      - sinki
+      - nama: sinki
     jumlah_bilik: 1
   prop:
     ada:
@@ -117,12 +117,15 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            jalan_cerita: Ruang gelap awam di bandar — tempat duduk bersebelahan memaksa jarak dekat tanpa perlu
-              bercakap; filem menutup bunyi dan muka
-            tema: Kegelapan yang memberi keberanian dan menyembunyikan muka
-            per_watak:
-              nazri: Panggung = dunia luar kampung, kebebasan bandar yang belum dia kenal
-              faridah: Panggung = tempat keluar dari rumah; alasan sah untuk berdua
+            jalan_cerita:
+              jalan_cerita: Ruang gelap awam di bandar — tempat duduk bersebelahan memaksa jarak dekat tanpa perlu
+                bercakap; filem menutup bunyi dan muka
+              tema: Kegelapan yang memberi keberanian dan menyembunyikan muka
+              per_watak:
+                nazri: Panggung = dunia luar kampung, kebebasan bandar yang belum dia kenal
+                faridah: Panggung = tempat keluar dari rumah; alasan sah untuk berdua
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

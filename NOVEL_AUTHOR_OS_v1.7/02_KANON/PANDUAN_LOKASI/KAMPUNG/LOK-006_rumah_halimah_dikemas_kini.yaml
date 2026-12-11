@@ -340,10 +340,14 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi;
-                sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
-              nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
+            jalan_cerita:
+              per_watak:
+                halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi;
+                  sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
+                nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu
+                  tertinggi
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

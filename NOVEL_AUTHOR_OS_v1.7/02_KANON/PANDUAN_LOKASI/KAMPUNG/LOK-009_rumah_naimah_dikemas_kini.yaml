@@ -312,10 +312,13 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
-              nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada,
-                Salina mungkin sedar
+            jalan_cerita:
+              per_watak:
+                naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
+                nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin
+                  ada, Salina mungkin sedar
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

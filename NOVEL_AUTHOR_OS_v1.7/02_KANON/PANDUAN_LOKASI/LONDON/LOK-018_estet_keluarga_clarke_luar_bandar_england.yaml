@@ -29,89 +29,121 @@ lokasi:
       tingkap: tinggi
       pintu: hadapan
       perabot:
-      - sofa antik
-      - perapian
-      - sofa
-      - meja kayu
-      - TV
-      - radio
-      - rak buku
-      - alas meja bersulam
-      - gambar keluarga di dinding
-      - kipas meja
+      - nama: sofa antik
+      - nama: perapian
+      - nama: sofa
+        ciri: Kulit antik — lembut, dalam, sejuk — penanda estet
+        keadaan: terpakai
+      - nama: meja kayu
+        ciri: kayu berderit bila ditekan
+        keadaan: terpakai
+      - nama: TV
+      - nama: radio
+      - nama: rak buku
+      - nama: alas meja bersulam
+      - nama: gambar keluarga di dinding
+      - nama: kipas meja
     - id: B1
       fungsi: bilik utama
       kedudukan: atas
       tingkap: taman
       pintu: koridor
       perabot:
-      - katil empat tiang
-      - almari antik
-      - katil
-      - almari pakaian
-      - meja solek
-      - cermin meja solek
-      - kerusi kayu
-      - tilam
-      - bantal
-      - selimut lipat
-      - cadar berlapis
-      - rak
+      - nama: katil empat tiang
+      - nama: almari antik
+      - nama: katil
+        ciri: Tilam mahal, linen bersih, spring senyap — penanda bangsawan
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja solek
+        ciri: cermin kecil, kayu nipis
+        keadaan: terpakai
+      - nama: cermin meja solek
+      - nama: kerusi kayu
+      - nama: tilam
+        ciri: kapok padat, penyek di tengah
+        keadaan: terpakai
+      - nama: bantal
+        ciri: kapok keras, berbau matahari
+        keadaan: terpakai
+      - nama: selimut lipat
+      - nama: cadar berlapis
+      - nama: rak
     - id: B2
       fungsi: bilik
       kedudukan: atas
       tingkap: taman
       pintu: koridor
       perabot:
-      - katil queen
-      - katil single
-      - almari pakaian
-      - meja belajar
-      - kerusi kayu
-      - rak
+      - nama: katil queen
+        ciri: spring berderak bila berat berpindah
+        keadaan: terpakai
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja belajar
+      - nama: kerusi kayu
+      - nama: rak
     - id: B3
       fungsi: bilik
       kedudukan: atas
       tingkap: belakang
       pintu: koridor
       perabot:
-      - katil single
-      - almari pakaian
-      - meja belajar
-      - kerusi kayu
-      - rak
-      - tilam
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja belajar
+      - nama: kerusi kayu
+      - nama: rak
+      - nama: tilam
+        ciri: kapok padat, penyek di tengah
+        keadaan: terpakai
     - id: D1
       fungsi: dapur
       kedudukan: bawah belakang
       tingkap: belakang
       pintu: belakang
       perabot:
-      - dapur besar
-      - meja panjang
-      - sinki
-      - dapur memasak
-      - meja makan
-      - kerusi makan
-      - almari kabinet
-      - para pinggan
-      - periuk dan para
-      - kuali
-      - cerek
+      - nama: dapur besar
+      - nama: meja panjang
+      - nama: sinki
+      - nama: dapur memasak
+      - nama: meja makan
+      - nama: kerusi makan
+      - nama: almari kabinet
+        ciri: pintu kayu, berderit
+        keadaan: terpakai
+      - nama: para pinggan
+      - nama: periuk dan para
+      - nama: kuali
+      - nama: cerek
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
       pintu: koridor
       perabot:
-      - tab mandi berkaki
-      - pancuran
-      - kolah
-      - tandas
-      - cermin dinding
-      - para sabun
-      - penyidai tuala
-      - tuala
-      - baldi
+      - nama: tab mandi berkaki
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+      - nama: kolah
+        ciri: air sejuk, gayung plastik
+        keadaan: terpakai
+      - nama: tandas
+      - nama: cermin dinding
+      - nama: para sabun
+      - nama: penyidai tuala
+      - nama: tuala
+      - nama: baldi
   prop:
     ada:
     - nama: perapian
@@ -218,11 +250,14 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet
-                = beban dan kasih
-              nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta
-                dan kehilangan
+            jalan_cerita:
+              per_watak:
+                sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet
+                  = beban dan kasih
+                nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta
+                  dan kehilangan
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

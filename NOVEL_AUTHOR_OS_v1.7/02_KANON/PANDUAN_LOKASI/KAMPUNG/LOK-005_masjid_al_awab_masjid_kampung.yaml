@@ -26,23 +26,25 @@ lokasi:
       tingkap: tingkap tinggi
       pintu: hadapan
       perabot:
-      - tikar getah
-      - mimbar
-      - rehal
+      - nama: tikar getah
+        ciri: licin, sedikit melekit
+        keadaan: terpakai
+      - nama: mimbar
+      - nama: rehal
     - id: TW
       fungsi: tempat wuduk
       kedudukan: sisi
       pintu: pintu sisi
       perabot:
-      - paip
-      - simen
+      - nama: paip
+      - nama: simen
     - id: HL
       fungsi: halaman
       kedudukan: hadapan
       pintu: pintu hadapan
       perabot:
-      - pokok ketapang
-      - kerusi batu
+      - nama: pokok ketapang
+      - nama: kerusi batu
   prop:
     ada:
     - nama: sejadah
@@ -123,11 +125,14 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun
-                yang tidak ikhlas
-              nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
-              halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+            jalan_cerita:
+              per_watak:
+                nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun
+                  yang tidak ikhlas
+                nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
+                halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

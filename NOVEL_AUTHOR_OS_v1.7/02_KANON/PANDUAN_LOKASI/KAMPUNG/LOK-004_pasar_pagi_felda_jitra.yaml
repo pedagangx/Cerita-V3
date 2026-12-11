@@ -31,22 +31,22 @@ lokasi:
       kedudukan: tengah
       pintu: lorong
       perabot:
-      - gerai kayu
-      - kanopi terpal
+      - nama: gerai kayu
+      - nama: kanopi terpal
     - id: G2
       fungsi: gerai ikan
       kedudukan: hujung
       pintu: lorong
       perabot:
-      - tong ikan
-      - timbang
-      - pisau
+      - nama: tong ikan
+      - nama: timbang
+      - nama: pisau
     - id: G3
       fungsi: kawasan parkir
       kedudukan: belakang
       pintu: pintu belakang
       perabot:
-      - lori ikan
+      - nama: lori ikan
   prop:
     ada:
     - nama: dacing
@@ -147,13 +147,16 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
-              halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
-              habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
-              lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
-            jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang;
-              jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+            jalan_cerita:
+              per_watak:
+                rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
+                halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
+                habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
+                lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
+              jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang;
+                jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

@@ -32,83 +32,111 @@ lokasi:
       tingkap: jalan
       pintu: hadapan
       perabot:
-      - meja jahit Singer
-      - mesin overlock
-      - manekin
+      - nama: meja jahit Singer
+      - nama: mesin overlock
+      - nama: manekin
     - id: RT
       fungsi: ruang tamu
       kedudukan: bawah tengah
       pintu: koridor
       perabot:
-      - sofa tebal
-      - TV
-      - sofa
-      - meja kayu
-      - radio
-      - rak buku
-      - alas meja bersulam
-      - gambar keluarga di dinding
-      - kipas meja
-      - tikar
+      - nama: sofa tebal
+      - nama: TV
+      - nama: sofa
+      - nama: meja kayu
+        ciri: kayu berderit bila ditekan
+        keadaan: terpakai
+      - nama: radio
+      - nama: rak buku
+      - nama: alas meja bersulam
+      - nama: gambar keluarga di dinding
+      - nama: kipas meja
+      - nama: tikar
+        ciri: anyaman kasar bila digeser
+        keadaan: terpakai
     - id: B1
       fungsi: bilik utama
       kedudukan: atas
       tingkap: jalan
       pintu: koridor
       perabot:
-      - katil queen
-      - almari pakaian
-      - katil
-      - meja solek
-      - cermin meja solek
-      - kerusi kayu
-      - tilam
-      - bantal
-      - selimut lipat
-      - cadar berlapis
-      - rak
+      - nama: katil queen
+        ciri: spring berderak bila berat berpindah
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: katil
+        ciri: spring berderak bila ditekan
+        keadaan: terpakai
+      - nama: meja solek
+        ciri: cermin kecil, kayu nipis
+        keadaan: terpakai
+      - nama: cermin meja solek
+      - nama: kerusi kayu
+      - nama: tilam
+        ciri: kapok padat, penyek di tengah
+        keadaan: terpakai
+      - nama: bantal
+        ciri: kapok keras, berbau matahari
+        keadaan: terpakai
+      - nama: selimut lipat
+      - nama: cadar berlapis
+      - nama: rak
     - id: B2
       fungsi: bilik
       kedudukan: atas
       tingkap: belakang
       pintu: koridor
       perabot:
-      - katil single
-      - almari pakaian
-      - meja belajar
-      - kerusi kayu
-      - rak
-      - tilam
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja belajar
+      - nama: kerusi kayu
+      - nama: rak
+      - nama: tilam
+        ciri: kapok padat, penyek di tengah
+        keadaan: terpakai
     - id: D1
       fungsi: dapur
       kedudukan: bawah belakang
       tingkap: belakang
       pintu: belakang
       perabot:
-      - dapur memasak
-      - meja bulat
-      - sinki
-      - meja makan
-      - kerusi makan
-      - almari kabinet
-      - para pinggan
-      - periuk dan para
-      - kuali
-      - cerek
+      - nama: dapur memasak
+      - nama: meja bulat
+      - nama: sinki
+      - nama: meja makan
+      - nama: kerusi makan
+      - nama: almari kabinet
+        ciri: pintu kayu, berderit
+        keadaan: terpakai
+      - nama: para pinggan
+      - nama: periuk dan para
+      - nama: kuali
+      - nama: cerek
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
       pintu: koridor
       perabot:
-      - pancuran
-      - kolah
-      - tandas
-      - cermin dinding
-      - para sabun
-      - penyidai tuala
-      - tuala
-      - baldi
-      - gayung
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+      - nama: kolah
+        ciri: air sejuk, gayung plastik
+        keadaan: terpakai
+      - nama: tandas
+      - nama: cermin dinding
+      - nama: para sabun
+      - nama: penyidai tuala
+      - nama: tuala
+      - nama: baldi
+      - nama: gayung
   prop:
     ada:
     - nama: mesin jahit
@@ -204,9 +232,12 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang
-              jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari
-              dunia luar
+            jalan_cerita:
+              jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang
+                jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan
+                dari dunia luar
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

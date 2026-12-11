@@ -310,10 +310,14 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik
-                kemenyan
-              nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi
+            jalan_cerita:
+              per_watak:
+                habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik
+                  kemenyan
+                nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai
+                  saksi
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

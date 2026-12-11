@@ -36,45 +36,51 @@ lokasi:
       tingkap: tingkap
       pintu: boleh dikunci
       perabot:
-      - katil
-      - langsir pemisah
+      - nama: katil
+        ciri: bilik sakit — tilam nipis, cadar kanji, sejuk pada kulit
+        keadaan: terpakai
+      - nama: langsir pemisah
     - id: BP
       fungsi: bilik persalinan sukan
       kedudukan: Blok C
       tingkap: tinggi
       pintu: selak
       perabot:
-      - bangku
-      - penyangkut
+      - nama: bangku
+      - nama: penyangkut
     - id: ST
       fungsi: stor sukan
       kedudukan: Blok C
       pintu: berkunci
       perabot:
-      - rak
-      - peralatan
+      - nama: rak
+      - nama: peralatan
     - id: SA
       fungsi: stor am bawah tangga
       kedudukan: Blok B
       pintu: selak longgar
       perabot:
-      - kotak
+      - nama: kotak
     - id: PR
       fungsi: perpustakaan
       kedudukan: Blok C
       tingkap: tingkap
       pintu: pintu
       perabot:
-      - rak buku
-      - meja
+      - nama: rak buku
+      - nama: meja
+        ciri: guru — kayu, keras, tepi tajam
+        keadaan: terpakai
     - id: BG
       fungsi: bilik guru
       kedudukan: Blok A atas
       tingkap: kaca
       pintu: berkunci
       perabot:
-      - meja
-      - kerusi
+      - nama: meja
+        ciri: guru — kayu, keras, tepi tajam
+        keadaan: terpakai
+      - nama: kerusi
     jumlah_bilik: 3
   prop:
     ada:
@@ -209,16 +215,19 @@ lokasi:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-            - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru yang
-              juga kerabatnya'
-            - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
-            - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan berwibawa
-            - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor bawah tangga,
-              bilik persalinan — ruang sunyi di dalam institusi awam'
-            - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
-            - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang tidak
-              berkunci — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
-            - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
+              jalan_cerita:
+              - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru yang
+                juga kerabatnya'
+              - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
+              - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan berwibawa
+              - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor bawah
+                tangga, bilik persalinan — ruang sunyi di dalam institusi awam'
+              - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
+              - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang tidak
+                berkunci — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
+              - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

@@ -28,22 +28,28 @@ lokasi:
       tingkap: tinggi
       pintu: lorong
       perabot:
-      - rak logam
+      - nama: rak logam
     - id: MEJA
       fungsi: meja belajar
       kedudukan: sisi
       tingkap: tingkap
       pintu: lorong
       perabot:
-      - meja panjang
-      - kerusi
+      - nama: meja panjang
+      - nama: kerusi
+        ciri: Kayu atau plastik — keras, biasa, bukan selesa
+        keadaan: terpakai
     - id: KAREL
       fungsi: karel individu
       kedudukan: belakang
       pintu: pintu
       perabot:
-      - meja
-      - kerusi
+      - nama: meja
+        ciri: 'kayu: Permukaan keras, licin — tempat belajar, tempat keintinan potensi'
+        keadaan: terpakai
+      - nama: kerusi
+        ciri: Kayu atau plastik — keras, biasa, bukan selesa
+        keadaan: terpakai
   prop:
     ada:
     - nama: rak buku
@@ -137,13 +143,16 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
-                intelek dan fizikal
-              natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
-                terlarang
-              nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden,
-                bukan jiran kampung
+            jalan_cerita:
+              per_watak:
+                angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
+                  intelek dan fizikal
+                natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
+                  terlarang
+                nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden,
+                  bukan jiran kampung
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

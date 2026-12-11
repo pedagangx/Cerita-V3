@@ -33,23 +33,29 @@ lokasi:
       tingkap: tingkap
       pintu: pintu
       perabot:
-      - katil queen
-      - meja kecil
-      - TV
+      - nama: katil queen
+        ciri: spring berderak bila berat berpindah
+        keadaan: terpakai
+      - nama: meja kecil
+      - nama: TV
     - id: BA1
       fungsi: bilik air
       kedudukan: unit
       pintu: dalam bilik
       perabot:
-      - pancuran
-      - mangkuk tandas
-      - kolah
-      - tandas
-      - cermin dinding
-      - para sabun
-      - penyidai tuala
-      - tuala
-      - baldi
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+      - nama: mangkuk tandas
+      - nama: kolah
+        ciri: air sejuk, gayung plastik
+        keadaan: terpakai
+      - nama: tandas
+      - nama: cermin dinding
+      - nama: para sabun
+      - nama: penyidai tuala
+      - nama: tuala
+      - nama: baldi
   prop:
     ada:
     - nama: TV
@@ -128,9 +134,12 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid
-              (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan
-              ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+            jalan_cerita:
+              jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
+                polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang
+                awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null

@@ -29,21 +29,29 @@ lokasi:
       tingkap: tingkap
       pintu: pintu
       perabot:
-      - katil bujang
-      - meja belajar
-      - rak buku
-      - katil single
-      - almari pakaian
-      - kerusi kayu
+      - nama: katil bujang
+        ciri: Tilam nipis, spring bunyi — penanda aktiviti, penanda murah
+        keadaan: terpakai
+      - nama: meja belajar
+      - nama: rak buku
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: kerusi kayu
     - id: BA1
       fungsi: bilik air kongsi
       kedudukan: luar
       pintu: koridor
       perabot:
-      - pancuran
-      - tandas
-      - cermin dinding
-      - para sabun
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+      - nama: tandas
+      - nama: cermin dinding
+      - nama: para sabun
   prop:
     ada:
     - nama: komputer riba
@@ -138,11 +146,14 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            per_watak:
-              natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat
-                dendam bermula
-              nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil dara
-                Natalie, tempat dia mula berkuasa
+            jalan_cerita:
+              per_watak:
+                natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat
+                  dendam bermula
+                nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil
+                  dara Natalie, tempat dia mula berkuasa
+            tema: null
+            per_watak: {}
           tema: null
           per_watak: {}
         tema: null
