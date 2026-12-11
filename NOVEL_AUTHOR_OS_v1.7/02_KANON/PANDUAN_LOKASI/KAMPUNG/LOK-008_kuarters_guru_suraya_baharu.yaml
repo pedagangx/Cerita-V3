@@ -170,10 +170,13 @@ lokasi:
     faktor: []
   fungsi_naratif:
     jalan_cerita:
-      per_watak:
-        suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat rancang
-          pengajaran, tempat privasi malam
-        nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat pembukaan,
-          tempat dekati guru
+      jalan_cerita:
+        per_watak:
+          suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat rancang
+            pengajaran, tempat privasi malam
+          nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat pembukaan,
+            tempat dekati guru
+      tema: null
+      per_watak: {}
     tema: null
     per_watak: {}

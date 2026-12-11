@@ -29,105 +29,145 @@ lokasi:
       tingkap: timur
       pintu: koridor
       perabot:
-      - tilam
-      - rak
-      - katil single
-      - almari pakaian
-      - meja belajar
-      - kerusi kayu
+      - nama: tilam
+        ciri: lembut tengah cekung; suhu sejuk malam
+        keadaan: terpakai
+      - nama: rak
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja belajar
+      - nama: kerusi kayu
     - id: RT
       fungsi: ruang tamu
       kedudukan: hadapan
       tingkap: timur
       pintu: hadapan
       perabot:
-      - sofa
-      - meja kayu
-      - TV
-      - radio
-      - rak buku
-      - alas meja bersulam
-      - gambar keluarga di dinding
-      - kipas meja
-      - tikar
-      - langsir
+      - nama: sofa
+      - nama: meja kayu
+        ciri: kayu berderit bila ditekan
+        keadaan: terpakai
+      - nama: TV
+      - nama: radio
+      - nama: rak buku
+      - nama: alas meja bersulam
+      - nama: gambar keluarga di dinding
+      - nama: kipas meja
+      - nama: tikar
+        ciri: anyaman kasar bila digeser
+        keadaan: terpakai
+      - nama: langsir
+        ciri: kain nipis, boleh dilaraskan
+        keadaan: terpakai
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
       pintu: koridor
       perabot:
-      - katil
-      - almari pakaian
-      - meja solek
-      - cermin meja solek
-      - kerusi kayu
-      - rak
-      - tilam
-      - bantal
-      - selimut lipat
-      - cadar berlapis
-      - kipas siling
+      - nama: katil
+        ciri: spring berderak bila ditekan
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja solek
+        ciri: cermin kecil, kayu nipis
+        keadaan: terpakai
+      - nama: cermin meja solek
+      - nama: kerusi kayu
+      - nama: rak
+      - nama: tilam
+        ciri: lembut tengah cekung; suhu sejuk malam
+        keadaan: terpakai
+      - nama: bantal
+        ciri: kapok keras, berbau matahari
+        keadaan: terpakai
+      - nama: selimut lipat
+      - nama: cadar berlapis
+      - nama: kipas siling
     - id: B3
       fungsi: bilik tetamu
       kedudukan: kiri tengah
       pintu: koridor
       perabot:
-      - tilam
-      - rak
-      - bantal
-      - selimut lipat
-      - kerusi lipat
+      - nama: tilam
+        ciri: lembut tengah cekung; suhu sejuk malam
+        keadaan: terpakai
+      - nama: rak
+      - nama: bantal
+        ciri: kapok keras, berbau matahari
+        keadaan: terpakai
+      - nama: selimut lipat
+      - nama: kerusi lipat
     - id: B2
       fungsi: bilik
       kedudukan: kiri belakang
       tingkap: barat
       pintu: koridor
       perabot:
-      - tilam
-      - rak
-      - katil single
-      - almari pakaian
-      - meja belajar
-      - kerusi kayu
+      - nama: tilam
+        ciri: lembut tengah cekung; suhu sejuk malam
+        keadaan: terpakai
+      - nama: rak
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+      - nama: meja belajar
+      - nama: kerusi kayu
     - id: D1
       fungsi: dapur
       kedudukan: belakang
       tingkap: barat
       pintu: belakang
       perabot:
-      - dapur memasak
-      - periuk dan para
-      - sinki
-      - meja makan
-      - kerusi makan
-      - almari kabinet
-      - para pinggan
-      - kuali
-      - cerek
+      - nama: dapur memasak
+      - nama: periuk dan para
+      - nama: sinki
+      - nama: meja makan
+      - nama: kerusi makan
+      - nama: almari kabinet
+        ciri: pintu kayu, berderit
+        keadaan: terpakai
+      - nama: para pinggan
+      - nama: kuali
+      - nama: cerek
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
       tingkap: barat
       pintu: dapur
       perabot:
-      - pancuran
-      - kolah
-      - tandas
-      - cermin dinding
-      - para sabun
-      - penyidai tuala
-      - tuala
-      - baldi
-      - gayung
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+      - nama: kolah
+        ciri: air sejuk, gayung plastik
+        keadaan: terpakai
+      - nama: tandas
+      - nama: cermin dinding
+      - nama: para sabun
+      - nama: penyidai tuala
+      - nama: tuala
+      - nama: baldi
+      - nama: gayung
     - id: AN
       fungsi: anjung
       kedudukan: kiri hadapan
       tingkap: timur
       pintu: hadapan
       perabot:
-      - kerusi rotan
-      - buaian
-      - tikar
+      - nama: kerusi rotan
+      - nama: buaian
+      - nama: tikar
+        ciri: anyaman kasar bila digeser
+        keadaan: terpakai
     had_akses: Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003
   prop:
     ada: []
@@ -228,12 +268,15 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
-        tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
-        per_watak:
-          nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
-          nazri: Murid yang kini mengajar; pusat novel
-          rozita: Tempat hidup semula, bukan rumah suami
-          habibah: Tempat bayar dengan tubuh, bukan rumah warak
+        jalan_cerita:
+          jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
+          tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
+          per_watak:
+            nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
+            nazri: Murid yang kini mengajar; pusat novel
+            rozita: Tempat hidup semula, bukan rumah suami
+            habibah: Tempat bayar dengan tubuh, bukan rumah warak
+      tema: null
+      per_watak: {}
     tema: null
     per_watak: {}

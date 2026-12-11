@@ -110,15 +110,26 @@ lokasi:
     - belakang kanopi dari lorong
   risiko_intim:
     tahap: TINGGI
-    faktor: []
+    faktor:
+    - awam sepenuhnya
+    - jiran nampak dan dengar
+    - bau ikan kuat
+    - lorong sempit
+    - subuh hingga tengah hari sahaja
+    sengaja: true
+    nota: Privasi 1 disengajakan. Objek intim di sini hanya untuk aksi cepat dan berdiri, bukan adegan panjang;
+      stor gerai dan lorong sisi terlalu sempit dan berbau.
   fungsi_naratif:
     jalan_cerita:
-      per_watak:
-        rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
-        halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
-        habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
-        lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
-      jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang; jendela
-        awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+      jalan_cerita:
+        per_watak:
+          rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
+          halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
+          habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
+          lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
+        jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang; jendela
+          awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+      tema: null
+      per_watak: {}
     tema: null
     per_watak: {}

@@ -49,6 +49,13 @@ def kunci(n):
     return re.sub(r'[^a-z]', '', str(n).lower())
 
 
+def _nama_perabot(y) -> str:
+    """Terima perabot bentuk teks lama atau objek v2."""
+    if isinstance(y, dict):
+        return str(y.get('nama') or '').lower()
+    return str(y).lower()
+
+
 # ---------- indeks ----------
 dosier = {}
 nama_sah = {}
@@ -169,7 +176,7 @@ for p in fail:
             laporan['D_BILIK_PENGHUNI_TIDAK_WUJUD'].append(f'{nf}: {bilik}')
             continue
         orang = [x.strip() for x in re.split(r'[,;]| dan ', isi) if x.strip()]
-        perabot = [str(y).lower() for x in susun if x.get('id') == bilik
+        perabot = [_nama_perabot(y) for x in susun if x.get('id') == bilik
                    for y in (x.get('perabot') or [])]
         tempat = [f for f in perabot if 'katil' in f or 'tilam' in f]
         utama = 'utama' in fungsi.get(bilik, '')

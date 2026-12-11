@@ -178,10 +178,13 @@ lokasi:
     faktor: []
   fungsi_naratif:
     jalan_cerita:
-      jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
-      tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
-      per_watak:
-        aminah: pemilik ruang, guru yang tidur dengan murid
-        nazri: tetamu lelaki di rumah guru
+      jalan_cerita:
+        jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
+        tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
+        per_watak:
+          aminah: pemilik ruang, guru yang tidur dengan murid
+          nazri: tetamu lelaki di rumah guru
+      tema: null
+      per_watak: {}
     tema: null
     per_watak: {}

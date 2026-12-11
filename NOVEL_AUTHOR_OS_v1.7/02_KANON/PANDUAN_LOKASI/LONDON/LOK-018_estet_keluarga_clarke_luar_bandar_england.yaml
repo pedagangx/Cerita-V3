@@ -200,9 +200,13 @@ lokasi:
     faktor: []
   fungsi_naratif:
     jalan_cerita:
-      per_watak:
-        sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet = beban
-          dan kasih
-        nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta dan kehilangan
+      jalan_cerita:
+        per_watak:
+          sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet =
+            beban dan kasih
+          nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta dan
+            kehilangan
+      tema: null
+      per_watak: {}
     tema: null
     per_watak: {}

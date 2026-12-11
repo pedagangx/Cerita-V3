@@ -61,6 +61,21 @@ def pisah_gasting(baris: list[str]) -> dict:
     return hasil
 
 
+def _risiko(lk: dict, tahap, faktor_gasting: list[str]):
+    """Kekalkan medan risiko_intim sedia ada; faktor gasting hanya pelengkap."""
+    lama = lk.get("risiko_intim") or {}
+    if not isinstance(lama, dict):
+        lama = {}
+    faktor = list(lama.get("faktor") or [])
+    for f in faktor_gasting:
+        if f and f not in faktor:
+            faktor.append(f)
+    hasil = dict(lama)
+    hasil["tahap"] = tahap or lama.get("tahap")
+    hasil["faktor"] = faktor
+    return hasil if (hasil["tahap"] or faktor) else None
+
+
 def penukar(fail: Path, peta: dict) -> dict:
     d = yaml.safe_load(fail.read_text(encoding="utf-8"))
     lk = d.get("lokasi") or {}
@@ -117,7 +132,7 @@ def penukar(fail: Path, peta: dict) -> dict:
             "pemetaan_lot": lk.get("pemetaan_lot"),
             "bilik_dan_penghuni": lk.get("bilik_dan_penghuni") or [],
             "garis_pandang": lk.get("garis_pandang"),
-            "risiko_intim": {"tahap": tahap, "faktor": pecah["risiko_faktor"]} if (tahap or pecah["risiko_faktor"]) else None,
+            "risiko_intim": _risiko(lk, tahap, pecah["risiko_faktor"]),
             "fungsi_naratif": {
                 "jalan_cerita": lk.get("fungsi_naratif"),
                 "tema": None,
