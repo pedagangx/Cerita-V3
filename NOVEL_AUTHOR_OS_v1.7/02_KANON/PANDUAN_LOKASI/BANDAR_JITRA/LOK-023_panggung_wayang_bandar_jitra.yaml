@@ -50,8 +50,22 @@ lokasi:
       - sinki
     jumlah_bilik: 1
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: kerusi berlapik
+      simpan: PH
+      guna: duduk
+      ruang: PH
+    - nama: kipas berdiri
+      simpan: lorong
+      guna: sejuk dan bunyi
+      ruang: PH
+    - nama: selimut sewa
+      simpan: kaunter
+      guna: hangat
+      ruang: PH
+    boleh_ditambah:
+    - selimut
+    - tuala
   objek_seks:
     sedia:
     - nama: kerusi baris belakang
@@ -101,12 +115,15 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        jalan_cerita: Ruang gelap awam di bandar — tempat duduk bersebelahan memaksa jarak dekat tanpa perlu bercakap;
-          filem menutup bunyi dan muka
-        tema: Kegelapan yang memberi keberanian dan menyembunyikan muka
-        per_watak:
-          nazri: Panggung = dunia luar kampung, kebebasan bandar yang belum dia kenal
-          faridah: Panggung = tempat keluar dari rumah; alasan sah untuk berdua
+        jalan_cerita:
+          jalan_cerita: Ruang gelap awam di bandar — tempat duduk bersebelahan memaksa jarak dekat tanpa perlu bercakap;
+            filem menutup bunyi dan muka
+          tema: Kegelapan yang memberi keberanian dan menyembunyikan muka
+          per_watak:
+            nazri: Panggung = dunia luar kampung, kebebasan bandar yang belum dia kenal
+            faridah: Panggung = tempat keluar dari rumah; alasan sah untuk berdua
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

@@ -111,8 +111,23 @@ lokasi:
       - tuala
       - baldi
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: kamera keselamatan
+      simpan: pagar
+      guna: pemantauan
+      ruang: RT
+    - nama: TV besar
+      simpan: ruang tamu
+      guna: status
+      ruang: RT
+    - nama: peti sejuk dua pintu
+      simpan: dapur
+      guna: kemewahan
+      ruang: D1
+    boleh_ditambah:
+    - robe mandi
+    - selimut tebal
+    - bantal satin
   objek_seks:
     sedia:
     - nama: katil king
@@ -198,9 +213,12 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie;
-            tempat dia berhadapan dengan kuasa ekonomi dan status
+        jalan_cerita:
+          per_watak:
+            nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie;
+              tempat dia berhadapan dengan kuasa ekonomi dan status
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

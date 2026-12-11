@@ -170,8 +170,36 @@ lokasi:
         keadaan: terpakai
     had_akses: Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: botol minyak urut
+      simpan: meja ruang tamu
+      guna: urut di ruang tamu
+      ruang: RT
+    - nama: kerusi rotan
+      simpan: anjung
+      guna: Nek Odah mengawasi dan memberi ruang
+      ruang: AN
+    - nama: buaian lama
+      simpan: anjung
+      guna: menunggu, berbual
+      ruang: AN
+    - nama: kain batik gelap
+      simpan: almari
+      guna: selimut, tutup, buka
+      ruang: B1
+    - nama: cawan porselin
+      simpan: dapur
+      guna: jamu
+      ruang: D1
+    - nama: mentol kuning 40W
+      simpan: siling
+      guna: cahaya malap, penutup muka
+      ruang: LUAR
+    boleh_ditambah:
+    - tuala
+    - baldi
+    - lampu minyak
+    - tikar mengkuang
   objek_seks:
     sedia:
     - nama: tilam
@@ -269,13 +297,16 @@ lokasi:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
-          jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
-          tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
-          per_watak:
-            nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
-            nazri: Murid yang kini mengajar; pusat novel
-            rozita: Tempat hidup semula, bukan rumah suami
-            habibah: Tempat bayar dengan tubuh, bukan rumah warak
+          jalan_cerita:
+            jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
+            tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
+            per_watak:
+              nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
+              nazri: Murid yang kini mengajar; pusat novel
+              rozita: Tempat hidup semula, bukan rumah suami
+              habibah: Tempat bayar dengan tubuh, bukan rumah warak
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

@@ -61,6 +61,25 @@ def pisah_gasting(baris: list[str]) -> dict:
     return hasil
 
 
+def _prop(lk: dict) -> dict:
+    """Kekalkan prop sedia ada; terima nama medan lama sebagai sandaran."""
+    sedia = lk.get("prop") or {}
+    if not isinstance(sedia, dict):
+        sedia = {}
+    ada = sedia.get("ada")
+    if ada is None:
+        ada = lk.get("prop_sedia")
+    boleh = sedia.get("boleh_ditambah")
+    if boleh is None:
+        boleh = lk.get("prop_boleh_ditambah")
+    hasil = {"ada": ada or [], "boleh_ditambah": boleh or []}
+    # sub-blok v2 yang mungkin sudah ada
+    for k in ("intim", "cadangan", "kanun_era"):
+        if sedia.get(k) not in (None, [], {}):
+            hasil[k] = sedia[k]
+    return hasil
+
+
 def _risiko(lk: dict, tahap, faktor_gasting: list[str]):
     """Kekalkan medan risiko_intim sedia ada; faktor gasting hanya pelengkap."""
     lama = lk.get("risiko_intim") or {}
@@ -119,10 +138,7 @@ def penukar(fail: Path, peta: dict) -> dict:
             "era": lk.get("era") or None,
             "penerangan_fizikal": (lk.get("penerangan_fizikal") or [])[:6],
             "pelan_lantai": pelan or None,
-            "prop": {
-                "ada": lk.get("prop_sedia") or [],
-                "boleh_ditambah": lk.get("prop_boleh_ditambah") or [],
-            },
+            "prop": _prop(lk),
             "objek_seks": lk.get("objek_seks") or {"sedia": [], "cadangan": [], "risiko_utama": None},
             "ciri_sensori": lk.get("ciri_sensori") or {},
             "akses": lk.get("akses") or {},

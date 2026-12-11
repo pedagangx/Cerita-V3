@@ -162,8 +162,31 @@ lokasi:
       - nama: baldi
       - nama: gayung
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: katil bujang
+      simpan: B1
+      guna: spring berbunyi, penanda aktiviti
+      ruang: B1
+    - nama: peti sejuk satu pintu
+      simpan: dapur
+      guna: bunyi malam
+      ruang: D1
+    - nama: dapur gas tabung
+      simpan: dapur
+      guna: kerja pagi
+      ruang: D1
+    - nama: tuala kerja
+      simpan: dapur
+      guna: lap ikan dan badan
+      ruang: D1
+    - nama: langsir nipis
+      simpan: tingkap
+      guna: bayang boleh nampak dari luar
+      ruang: LUAR
+    boleh_ditambah:
+    - tikar
+    - kain batik
+    - bantal tambahan
   objek_seks:
     sedia:
     - nama: katil queen
@@ -274,10 +297,13 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang hidup
-            semula
-          nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi
+        jalan_cerita:
+          per_watak:
+            rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang hidup
+              semula
+            nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

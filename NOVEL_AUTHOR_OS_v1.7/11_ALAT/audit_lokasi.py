@@ -256,6 +256,10 @@ for p in fail:
         if ruj != lid and ruj not in id_wujud and not glob.glob(os.path.join(ARKIB, '**', ruj + '_*'), recursive=True):
             laporan['P_RUJUKAN_LOK_MATI'].append(f'{nf} -> {ruj}')
 
+    # R: prop.ada kosong (kerosakan senyap seragam_lokasi, DISEMBER-LOK-001)
+    if not ((lk.get('prop') or {}).get('ada')):
+        laporan['R_PROP_KOSONG'].append(nf)
+
     # Q: medan warisan yang sepatutnya sudah tiada (DISEMBER-LOK-001 §5a)
     for medan in ('gasting_alias', 'lapuk', 'had_akses'):
         if medan in lk:

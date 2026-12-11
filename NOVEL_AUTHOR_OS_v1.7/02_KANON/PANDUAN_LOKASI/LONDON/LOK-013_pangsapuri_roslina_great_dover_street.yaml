@@ -67,8 +67,23 @@ lokasi:
       - peti sejuk
       - meja makan
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: meja belajar
+      simpan: B1
+      guna: ruang kerja
+      ruang: B1
+    - nama: cucibasin
+      simpan: BA1
+      guna: rutin
+      ruang: BA1
+    - nama: komputer riba
+      simpan: B1
+      guna: komunikasi
+      ruang: B1
+    boleh_ditambah:
+    - bantal
+    - tuala
+    - selimut nipis
   objek_seks:
     sedia:
     - nama: katil bujang
@@ -147,10 +162,13 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu bilik
-          nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar di bawah
-            jagaan rasmi
+        jalan_cerita:
+          per_watak:
+            roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu bilik
+            nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar di bawah
+              jagaan rasmi
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

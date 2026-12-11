@@ -83,8 +83,23 @@ lokasi:
       - tuala
       - baldi
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: permaidani tebal
+      simpan: ruang tamu
+      guna: penebat bunyi
+      ruang: RT
+    - nama: cermin
+      simpan: bilik air
+      guna: pandang
+      ruang: BA1
+    - nama: teko
+      simpan: dapur
+      guna: jamu
+      ruang: D1
+    boleh_ditambah:
+    - tuala besar
+    - selimut
+    - bantal tambahan
   objek_seks:
     sedia:
     - nama: katil besar
@@ -138,7 +153,10 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+        jalan_cerita:
+          jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

@@ -162,8 +162,31 @@ lokasi:
       - nama: baldi
       - nama: gayung
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: katil queen
+      simpan: B1
+      guna: tapak, tilam tebal
+      ruang: B1
+    - nama: kain batik di kerusi
+      simpan: ruang tamu
+      guna: alas dan penutup
+      ruang: RT
+    - nama: Quran di meja
+      simpan: ruang tamu
+      guna: penanda warak
+      ruang: RT
+    - nama: kemenyan
+      simpan: dapur
+      guna: bau Jumaat
+      ruang: D1
+    - nama: peti sejuk
+      simpan: dapur
+      guna: simpanan
+      ruang: D1
+    boleh_ditambah:
+    - sejadah
+    - tuala
+    - bantal tambahan
   objek_seks:
     sedia:
     - nama: katil
@@ -285,9 +308,12 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan
-          nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi
+        jalan_cerita:
+          per_watak:
+            habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan
+            nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

@@ -164,8 +164,31 @@ lokasi:
       - nama: baldi
       - nama: gayung
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: TV kecil
+      simpan: ruang tamu
+      guna: bunyi latar, penanda ada orang
+      ruang: RT
+    - nama: katil queen
+      simpan: B1
+      guna: tapak, spring bunyi
+      ruang: B1
+    - nama: peti sejuk kecil
+      simpan: dapur
+      guna: rutin
+      ruang: D1
+    - nama: kain kering
+      simpan: halaman belakang
+      guna: penutup pandangan
+      ruang: LUAR
+    - nama: dinding zink bilik air
+      simpan: bilik air
+      guna: sejuk, bunyi
+      ruang: BA1
+    boleh_ditambah:
+    - tikar
+    - tuala
+    - bantal tambahan
   objek_seks:
     sedia:
     - nama: katil queen
@@ -277,13 +300,16 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat palsu;
-          isteri muda menunggu suami yang jarang ada
-        tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
-        per_watak:
-          wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
-          najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
-          nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+        jalan_cerita:
+          jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat
+            palsu; isteri muda menunggu suami yang jarang ada
+          tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
+          per_watak:
+            wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
+            najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
+            nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

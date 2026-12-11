@@ -51,8 +51,22 @@ lokasi:
       - tuala
       - baldi
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: TV
+      simpan: B1
+      guna: bunyi latar
+      ruang: B1
+    - nama: cerek
+      simpan: meja
+      guna: jamu
+      ruang: B1
+    - nama: tuala hotel
+      simpan: BA1
+      guna: rutin
+      ruang: BA1
+    boleh_ditambah:
+    - tuala tambahan
+    - selimut
   objek_seks:
     sedia:
     - nama: katil queen
@@ -112,9 +126,12 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid
-          (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan
-          ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+        jalan_cerita:
+          jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid
+            (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan
+            ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

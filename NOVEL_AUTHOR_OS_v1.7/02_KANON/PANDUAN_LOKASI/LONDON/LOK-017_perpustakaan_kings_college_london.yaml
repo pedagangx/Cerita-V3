@@ -45,8 +45,18 @@ lokasi:
       - meja
       - kerusi
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: rak buku
+      simpan: RAK
+      guna: tutup pandangan
+      ruang: RAK
+    - nama: meja panjang
+      simpan: MEJA
+      guna: kerja
+      ruang: MEJA
+    boleh_ditambah:
+    - tuala
+    - selimut nipis
   objek_seks:
     sedia:
     - nama: karel individu
@@ -125,13 +135,16 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
-            intelek dan fizikal
-          natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
-            terlarang
-          nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden,
-            bukan jiran kampung
+        jalan_cerita:
+          per_watak:
+            angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
+              intelek dan fizikal
+            natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
+              terlarang
+            nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden,
+              bukan jiran kampung
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

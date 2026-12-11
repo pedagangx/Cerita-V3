@@ -44,8 +44,22 @@ lokasi:
       - pokok ketapang
       - kerusi batu
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: sejadah
+      simpan: RS
+      guna: solat
+      ruang: RS
+    - nama: telekung
+      simpan: rak
+      guna: solat wanita
+      ruang: RS
+    - nama: Quran
+      simpan: rehal
+      guna: bacaan
+      ruang: RS
+    boleh_ditambah:
+    - tuala
+    - selimut nipis
   objek_seks:
     sedia:
     - nama: sejadah
@@ -107,11 +121,14 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang
-            tidak ikhlas
-          nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
-          halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+        jalan_cerita:
+          per_watak:
+            nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang
+              tidak ikhlas
+            nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
+            halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

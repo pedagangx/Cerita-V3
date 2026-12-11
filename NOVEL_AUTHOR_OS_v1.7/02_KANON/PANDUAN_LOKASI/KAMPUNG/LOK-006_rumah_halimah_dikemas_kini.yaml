@@ -183,8 +183,31 @@ lokasi:
       - nama: baldi
       - nama: gayung
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: katil queen
+      simpan: B1
+      guna: tapak, spring
+      ruang: B1
+    - nama: kipas siling
+      simpan: B1
+      guna: sejuk dan bunyi
+      ruang: B1
+    - nama: periuk dan kuali
+      simpan: dapur
+      guna: rutin
+      ruang: D1
+    - nama: kain kering
+      simpan: halaman
+      guna: penutup pandangan
+      ruang: LUAR
+    - nama: almari dua pintu
+      simpan: B1
+      guna: simpanan pakaian
+      ruang: B1
+    boleh_ditambah:
+    - tikar mengkuang
+    - tuala
+    - selimut lipat
   objek_seks:
     sedia:
     - nama: katil queen
@@ -315,10 +338,13 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
-            sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
-          nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
+        jalan_cerita:
+          per_watak:
+            halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi;
+              sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
+            nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

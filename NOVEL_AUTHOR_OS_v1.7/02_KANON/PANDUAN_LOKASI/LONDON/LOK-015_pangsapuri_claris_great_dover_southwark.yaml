@@ -48,8 +48,18 @@ lokasi:
       - tandas
       - cermin dinding
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: meja
+      simpan: B1
+      guna: ruang kerja
+      ruang: B1
+    - nama: rak
+      simpan: B1
+      guna: simpanan
+      ruang: B1
+    boleh_ditambah:
+    - bantal
+    - tuala
   objek_seks:
     sedia:
     - nama: katil bujang
@@ -122,12 +132,15 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
-          claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin
-            datang
-          nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar; bau
-            parfum mahal di bantal
+        jalan_cerita:
+          per_watak:
+            marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
+            claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus
+              mungkin datang
+            nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar;
+              bau parfum mahal di bantal
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

@@ -110,8 +110,27 @@ lokasi:
       - baldi
       - gayung
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: mesin jahit
+      simpan: JD
+      guna: bunyi dan kerja
+      ruang: JD
+    - nama: langsir kain
+      simpan: RT
+      guna: privasi berlapis
+      ruang: RT
+    - nama: cermin penuh badan
+      simpan: JD
+      guna: pandang diri
+      ruang: JD
+    - nama: manekin
+      simpan: JD
+      guna: bentuk badan
+      ruang: JD
+    boleh_ditambah:
+    - kain batik
+    - bantal
+    - selimut
   objek_seks:
     sedia:
     - nama: katil queen
@@ -183,8 +202,12 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang jahitan
-          malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar
+        jalan_cerita:
+          jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang
+            jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari
+            dunia luar
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

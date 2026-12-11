@@ -113,8 +113,23 @@ lokasi:
       - tuala
       - baldi
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: perapian
+      simpan: ruang tamu
+      guna: haba dan cahaya
+      ruang: RT
+    - nama: tangga kayu
+      simpan: tengah
+      guna: bunyi
+      ruang: LUAR
+    - nama: tab mandi berkaki
+      simpan: BA1
+      guna: rendam
+      ruang: BA1
+    boleh_ditambah:
+    - selimut bulu
+    - lilin
+    - robe
   objek_seks:
     sedia:
     - nama: katil empat tiang
@@ -201,11 +216,14 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        per_watak:
-          sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet =
-            beban dan kasih
-          nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta dan
-            kehilangan
+        jalan_cerita:
+          per_watak:
+            sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet
+              = beban dan kasih
+            nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta dan
+              kehilangan
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

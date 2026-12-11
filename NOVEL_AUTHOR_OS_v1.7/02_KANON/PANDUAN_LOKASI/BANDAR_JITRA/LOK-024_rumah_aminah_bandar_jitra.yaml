@@ -100,8 +100,25 @@ lokasi:
       - gayung
     had_akses: Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: sejadah
+      simpan: almari ruang tamu
+      guna: solat jemaah
+      ruang: B1
+    - nama: langsir belakang
+      simpan: tingkap dapur
+      guna: penutup, kawalan cahaya
+      had: nipis
+      ruang: D1
+    - nama: meja makan
+      simpan: dapur
+      guna: sarapan, tempat duduk
+      ruang: D1
+    boleh_ditambah:
+    - tuala kecil
+    - cerek
+    - cawan
+    - kain sembahyang
   objek_seks:
     sedia:
     - nama: sofa kulit keras
@@ -179,11 +196,14 @@ lokasi:
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
-        jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
-        tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
-        per_watak:
-          aminah: pemilik ruang, guru yang tidur dengan murid
-          nazri: tetamu lelaki di rumah guru
+        jalan_cerita:
+          jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
+          tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
+          per_watak:
+            aminah: pemilik ruang, guru yang tidur dengan murid
+            nazri: tetamu lelaki di rumah guru
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null

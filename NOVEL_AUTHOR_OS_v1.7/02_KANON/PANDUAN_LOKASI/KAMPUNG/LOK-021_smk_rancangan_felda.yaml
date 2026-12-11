@@ -77,8 +77,23 @@ lokasi:
       - kerusi
     jumlah_bilik: 3
   prop:
-    ada: []
-    boleh_ditambah: []
+    ada:
+    - nama: langsir pemisah
+      simpan: BS
+      guna: privasi
+      ruang: BS
+    - nama: bangku
+      simpan: BP
+      guna: duduk dan sandar
+      ruang: BP
+    - nama: katil bilik sakit
+      simpan: BS
+      guna: baring
+      ruang: BS
+    boleh_ditambah:
+    - tuala
+    - selimut
+    - tikar
   objek_seks:
     sedia:
     - nama: katil bilik sakit
@@ -192,16 +207,19 @@ lokasi:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
-        - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru yang juga
-          kerabatnya'
-        - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
-        - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan berwibawa
-        - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor bawah tangga,
-          bilik persalinan — ruang sunyi di dalam institusi awam'
-        - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
-        - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang tidak berkunci
-          — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
-        - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
+          jalan_cerita:
+          - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru yang juga
+            kerabatnya'
+          - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
+          - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan berwibawa
+          - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor bawah tangga,
+            bilik persalinan — ruang sunyi di dalam institusi awam'
+          - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
+          - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang tidak
+            berkunci — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
+          - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
+        tema: null
+        per_watak: {}
       tema: null
       per_watak: {}
     tema: null
