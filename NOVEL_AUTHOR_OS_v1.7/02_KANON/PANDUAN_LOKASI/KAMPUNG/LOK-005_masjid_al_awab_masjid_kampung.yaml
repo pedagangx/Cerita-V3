@@ -7,7 +7,7 @@ lokasi:
   pencetus: '#masjidakwah'
   nama_lain:
   - '#masjid'
-  - '#surau_kampung'
+  - '#masjid_kampung'
   nama_lokasi: Masjid Al-Awab, Felda Jitra
   jenis: Awam (suci)
   zon: kampung
@@ -176,3 +176,6 @@ lokasi:
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (RS, TW) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
+  tokoh_rasmi:
+    Haji Osman (WATAK-035): imam dan pengerusi masjid
+    asas: C1 DISEMBER-PENUNGGU-003

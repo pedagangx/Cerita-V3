@@ -11,7 +11,9 @@ watak:
   kata_ganti_nama:
   - dia
   peranan:
-  - suami Nek Odah (meninggal ketika Nazri 10 tahun)
+  - arwah suami Nek Odah
+  - petani
+  - meninggal September 1988
   panggilan:
     naratif: Haji Nordin
     umum: Haji Nordin / Pak Haji
@@ -31,6 +33,7 @@ watak:
     anak:
     - Halimah (WATAK-003)
     - Hashimah (WATAK-023)
-  kematian_tarikh: '1988'
-  kematian_nota: Nazri berumur 10 tahun. Sumber kronologi DISEMBER-KRONOLOGI-110 melalui WP4.
+  kematian_tarikh: 1988-09
+  kematian_nota: September 1988. Nazri berumur 10 tahun dan pindah ke rumah Nek Odah Oktober 1988 kerana kematian
+    ini. Suami Nek Odah.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (anak Halimah dan Hashimah)'
