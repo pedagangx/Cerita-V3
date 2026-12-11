@@ -30,8 +30,7 @@ kapsul bersumber, keadaan sejarah dan saringan bahasa.
 
 ## Batas
 
-- `PENILAIAN_MODEL`: BELUM_DILAKSANAKAN. Rintis neutral menguji struktur, bukan
-  mutu prosa.
+- `PENILAIAN_MODEL`: LULUS 3/3 (rintis neutral, sha kanun abfb5742). Menguji struktur, bukan mutu prosa.
 - `ASAS_KEADAAN` belum ditandatangan; pengesah melaporkannya.
 - Rename lokasi (§3/§4) belum dijalankan.
 

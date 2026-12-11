@@ -1,8 +1,8 @@
 {
   "versi": "1.7.0",
   "label": "SEJARAH-1.6-RC2",
-  "masa": "2026-12-11T12:05:04.349341+00:00",
-  "bilangan": 530,
+  "masa": "2026-12-11T12:16:01.607936+00:00",
+  "bilangan": 532,
   "fail": [
     {
       "laluan": "00_KAWALAN/ALIAS_ISTILAH_WP3.yaml",
@@ -26,8 +26,8 @@
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FAIL.yaml",
-      "bait": 200407,
-      "sha256": "834db67d8fddbe8dae7a12d6d0cd7578d15018d5149796f0cadfc30ff9834b0d"
+      "bait": 200998,
+      "sha256": "0fcba0a17f42d0f9e5213fdc8e750f68adc9b86568878a0e70217f6727536f90"
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FORMULA.yaml",
@@ -245,6 +245,11 @@
       "sha256": "bf6fc0f23b895ac19ea28a9241034c81a270948d7751e911e97835e602a86ee9"
     },
     {
+      "laluan": "00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.5.md",
+      "bait": 101308,
+      "sha256": "9d40a93dc26936e73bea0c1aff722d0e5056e2af06b2a30adf52af3de815500f"
+    },
+    {
       "laluan": "00_KAWALAN/TAKSONOMI_LABEL_RUJUKAN.yaml",
       "bait": 4720,
       "sha256": "c43191fd763e403ce7e93defbb92e9ec4a92c6b51b3ec6ee6d1b820c9cbf5e31"
@@ -256,8 +261,8 @@
     },
     {
       "laluan": "01_PROJEK/KEPUTUSAN_PENGARANG.yaml",
-      "bait": 6532,
-      "sha256": "8ad02763f8e30ff6c916d2720c0af19aa1c258ea68dac2ce7d319b211f6b7e04"
+      "bait": 7773,
+      "sha256": "2936468c6b3394266fdbbb9a451cf02ce1603b4d390f93f18cd3322d15526044"
     },
     {
       "laluan": "01_PROJEK/KONTRAK_KANDUNGAN.yaml",
@@ -1900,9 +1905,14 @@
       "sha256": "a481d84c3ec43aa2129d3b40a8b65613f1e490bf7bc537d16cf72e40e0aa6368"
     },
     {
+      "laluan": "09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml",
+      "bait": 1610,
+      "sha256": "94d674f8ed6dc6072bd16ad79ba059ec5d13476faa503d71802664e7a0e51d5b"
+    },
+    {
       "laluan": "09_REKOD/LAPORAN_KELUARAN_V16.json",
       "bait": 2122,
-      "sha256": "cac241c5f27aef733c8b2228d8435894f4c9e711502364603d680db7b6a61d3e"
+      "sha256": "ba0e29102a8bd7c562cfd2ff2dad016b9e57a57e75e58690060d6cf413089057"
     },
     {
       "laluan": "09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md",
@@ -1912,27 +1922,27 @@
     {
       "laluan": "09_REKOD/LAPORAN_PENGESAHAN.yaml",
       "bait": 9036,
-      "sha256": "1c812adf10db7c66bf65be2f0fb3831d681a3992404d4a654c3855eaeec0795f"
+      "sha256": "6a119ac0af7e6b34379fa11c406d103cdad4ed6e3ac454f48869520407548561"
     },
     {
       "laluan": "09_REKOD/LAPORAN_REGRESI_V16.json",
       "bait": 8689,
-      "sha256": "aa2db3ea73a2ec3714b6c8c5c2a9ddaacb94b6398e740537d3e94ae35b1c9c51"
+      "sha256": "044c05791631594ed29f54ddd96628c9f4d85c02fb09485a81b8492b690fadcb"
     },
     {
       "laluan": "09_REKOD/LAPORAN_STRUKTUR_WARISAN.yaml",
       "bait": 17902,
-      "sha256": "6d354f8748622b7494fcdd9fbf85b3912ffbdbf9742ead0a1a5bbed12ca6eb5d"
+      "sha256": "a4716db7a7ab4f5b66cdf12d784154bfbf5a03476bedf2bf07da6b6899bded13"
     },
     {
       "laluan": "09_REKOD/LAPORAN_UJIAN.yaml",
       "bait": 501,
-      "sha256": "e87944c5f43d16cb2eef2f4293f081745a5e71850f68f7b0e300b68e76fd3ef7"
+      "sha256": "6e1b0876cc95b3f38f249ec18cf963b3a1b4bbb07e2bdabee95d53c06eeb0668"
     },
     {
       "laluan": "09_REKOD/LAPORAN_WP10.yaml",
-      "bait": 2099,
-      "sha256": "c6fe5cc60e780edbd01cd62820ce0dfc45d44e1d99ea4afd1c5ed74c7c02b860"
+      "bait": 2206,
+      "sha256": "b605596c16b3b03a32f8a8f5c8d9758f1ca97a98b11294e3239d89527eb20998"
     },
     {
       "laluan": "09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml",
@@ -2161,8 +2171,8 @@
     },
     {
       "laluan": "11_ALAT/bina_semula_daftar.py",
-      "bait": 20662,
-      "sha256": "75a61c9eee54e8a202564e5e13fa34be7bc927d0365ec0ad95c622f382bd5a77"
+      "bait": 20863,
+      "sha256": "f397b26834a097d39cece47ea1c445f0155a4a459543d7628b2a48e239142bfa"
     },
     {
       "laluan": "11_ALAT/cadang_prop.py",
@@ -2626,18 +2636,18 @@
     },
     {
       "laluan": "REKOD_PEMBINAAN_DAN_UJIAN.md",
-      "bait": 4007,
-      "sha256": "7dcfec6f40e56cb51f97a6fdd3d8ad3e894849e9c443ebe5a11abb8d05802bb7"
+      "bait": 4074,
+      "sha256": "717b4a345c1638260dbb2a1bf9b9635285659777657c869eb87836a1af7ba69d"
     },
     {
       "laluan": "SEJARAH_PERUBAHAN.md",
-      "bait": 4132,
-      "sha256": "a86ebc5adf77e69d8844789d3e61d491c6088b82ec9fffc0a615270707e21bb6"
+      "bait": 4199,
+      "sha256": "7f67b2df5b84381b400bfdd892ffd70aa665ded13d833a23384eac644efb90ed"
     },
     {
       "laluan": "STATUS_PELAKSANAAN.md",
-      "bait": 1423,
-      "sha256": "265914f8dac2fc6948ed1b0ca34e1b355997f78c1634a35279123997ad5bb3e1"
+      "bait": 1434,
+      "sha256": "2e9d810c206b656b48b9db1c1c26a7985eb8afd7fd9c4a47713aacd86ad2dfcd"
     },
     {
       "laluan": "VERSI",

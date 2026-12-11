@@ -47,7 +47,7 @@ Cache penghurai dibatasi kepada 8 MiB bait sumber/64 entri, membaca hash kandung
 4. **F19 disekat secara sengaja sehingga pengaktifan.** Keadaan awal dan kunci sebenar memerlukan semakan pengarang. Tiada persetujuan pengguna dicipta. Artifak warisan perlu melalui migrasi kelulusan.
 5. Linux/Python 3.12 digunakan dalam ujian. Windows, macOS, storan rangkaian, kuasa terputus fizikal dan kerosakan perkakasan belum diuji.
 
-Baca [PANDUAN_PENGGUNAAN_v1.6.md](PANDUAN_PENGGUNAAN_v1.6.md) sebelum penggunaan kanun. Rancangan ujian model berada dalam [PENILAIAN_MODEL_V16.md](10_UJIAN/PENILAIAN_MODEL_V16.md).
+Baca [PANDUAN_PENGGUNAAN_v1.6.md](PANDUAN_PENGGUNAAN_v1.6.md) sebelum penggunaan kanun. Rancangan ujian model berada dalam [PENILAIAN_MODEL_V16.md](../../../../10_UJIAN/PENILAIAN_MODEL_V16.md).
 
 ## Rujukan teknik
 

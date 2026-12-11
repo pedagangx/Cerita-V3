@@ -1,8 +1,8 @@
 {
   "versi": "1.7.0",
   "label": "AKTIF-1.7",
-  "masa": "2026-12-11T12:08:40.265200+00:00",
-  "bilangan": 531,
+  "masa": "2026-12-11T12:22:41.626953+00:00",
+  "bilangan": 532,
   "fail": [
     {
       "laluan": "00_KAWALAN/ALIAS_ISTILAH_WP3.yaml",
@@ -26,8 +26,8 @@
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FAIL.yaml",
-      "bait": 200998,
-      "sha256": "0fcba0a17f42d0f9e5213fdc8e750f68adc9b86568878a0e70217f6727536f90"
+      "bait": 201292,
+      "sha256": "7cf26450b4a202f7cc6c44d4e4e1b1e2df0015cf84a65775ae27a51b16d63411"
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FORMULA.yaml",
@@ -261,8 +261,8 @@
     },
     {
       "laluan": "01_PROJEK/KEPUTUSAN_PENGARANG.yaml",
-      "bait": 6532,
-      "sha256": "8ad02763f8e30ff6c916d2720c0af19aa1c258ea68dac2ce7d319b211f6b7e04"
+      "bait": 7773,
+      "sha256": "2936468c6b3394266fdbbb9a451cf02ce1603b4d390f93f18cd3322d15526044"
     },
     {
       "laluan": "01_PROJEK/KONTRAK_KANDUNGAN.yaml",
@@ -1905,9 +1905,14 @@
       "sha256": "a481d84c3ec43aa2129d3b40a8b65613f1e490bf7bc537d16cf72e40e0aa6368"
     },
     {
+      "laluan": "09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml",
+      "bait": 1626,
+      "sha256": "a819c6d91f11f37f1d17b6b6b03ebe4cd31f7e8d4c5c21717254fb592b4c7d5d"
+    },
+    {
       "laluan": "09_REKOD/LAPORAN_KELUARAN_V16.json",
       "bait": 2122,
-      "sha256": "cac241c5f27aef733c8b2228d8435894f4c9e711502364603d680db7b6a61d3e"
+      "sha256": "09f017a04e69c973a4cbd006bfb2a010d7d2a05883e9ed42973c9f05e67232ae"
     },
     {
       "laluan": "09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md",
@@ -1917,27 +1922,27 @@
     {
       "laluan": "09_REKOD/LAPORAN_PENGESAHAN.yaml",
       "bait": 9036,
-      "sha256": "3ea15b47f1043e7612f14e9b80b6e1668455f676c27a334a64bec4c4bbc2eafd"
+      "sha256": "3e87f688a289ccb9b5164c332b2ce39895fd24a4b32c5387aaf67601341b9986"
     },
     {
       "laluan": "09_REKOD/LAPORAN_REGRESI_V16.json",
       "bait": 8689,
-      "sha256": "aa2db3ea73a2ec3714b6c8c5c2a9ddaacb94b6398e740537d3e94ae35b1c9c51"
+      "sha256": "57f113773bf9b00293d21ed9b0e15994ad4ebe2a97597d787c73d92aaa914bb0"
     },
     {
       "laluan": "09_REKOD/LAPORAN_STRUKTUR_WARISAN.yaml",
       "bait": 17902,
-      "sha256": "6d354f8748622b7494fcdd9fbf85b3912ffbdbf9742ead0a1a5bbed12ca6eb5d"
+      "sha256": "66564a230fdcae60a407bc377baf6fe14c5ab3c2428e0eb426392746b3a00129"
     },
     {
       "laluan": "09_REKOD/LAPORAN_UJIAN.yaml",
       "bait": 501,
-      "sha256": "e87944c5f43d16cb2eef2f4293f081745a5e71850f68f7b0e300b68e76fd3ef7"
+      "sha256": "256a0cbf33c2f7123be9a23fc15ab92519c4ee203480c8f111b261a62bdf1eff"
     },
     {
       "laluan": "09_REKOD/LAPORAN_WP10.yaml",
-      "bait": 2099,
-      "sha256": "c6fe5cc60e780edbd01cd62820ce0dfc45d44e1d99ea4afd1c5ed74c7c02b860"
+      "bait": 2206,
+      "sha256": "b605596c16b3b03a32f8a8f5c8d9758f1ca97a98b11294e3239d89527eb20998"
     },
     {
       "laluan": "09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml",
@@ -2166,8 +2171,8 @@
     },
     {
       "laluan": "11_ALAT/bina_semula_daftar.py",
-      "bait": 20754,
-      "sha256": "ae7c24d67b23c277ec98bc47e442423950320d9e0d3515ac1ad80678c9cfbf91"
+      "bait": 20863,
+      "sha256": "f397b26834a097d39cece47ea1c445f0155a4a459543d7628b2a48e239142bfa"
     },
     {
       "laluan": "11_ALAT/cadang_prop.py",
@@ -2631,18 +2636,18 @@
     },
     {
       "laluan": "REKOD_PEMBINAAN_DAN_UJIAN.md",
-      "bait": 4007,
-      "sha256": "7dcfec6f40e56cb51f97a6fdd3d8ad3e894849e9c443ebe5a11abb8d05802bb7"
+      "bait": 4074,
+      "sha256": "717b4a345c1638260dbb2a1bf9b9635285659777657c869eb87836a1af7ba69d"
     },
     {
       "laluan": "SEJARAH_PERUBAHAN.md",
-      "bait": 4132,
-      "sha256": "a86ebc5adf77e69d8844789d3e61d491c6088b82ec9fffc0a615270707e21bb6"
+      "bait": 4199,
+      "sha256": "7f67b2df5b84381b400bfdd892ffd70aa665ded13d833a23384eac644efb90ed"
     },
     {
       "laluan": "STATUS_PELAKSANAAN.md",
-      "bait": 1423,
-      "sha256": "265914f8dac2fc6948ed1b0ca34e1b355997f78c1634a35279123997ad5bb3e1"
+      "bait": 1434,
+      "sha256": "2e9d810c206b656b48b9db1c1c26a7985eb8afd7fd9c4a47713aacd86ad2dfcd"
     },
     {
       "laluan": "VERSI",

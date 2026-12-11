@@ -32,10 +32,10 @@ Gunakan direktori dan ID pakej baharu bagi cubaan baharu. Fail sedia ada tidak d
 |---|---|
 | Penggunaan, kelulusan dan pemulihan | [PANDUAN_PENGGUNAAN_v1.6.md](PANDUAN_PENGGUNAAN_v1.6.md) |
 | Arahan ringkas kepada AI | [ARAHAN_AI_v1.6.md](ARAHAN_AI_v1.6.md) |
-| Pilihan fail mengikut tugas | [PROFIL_BACAAN_TUGAS_V16.yaml](00_KAWALAN/PROFIL_BACAAN_TUGAS_V16.yaml) |
-| Kontrak keluaran setiap peringkat | [KONTRAK_KELUARAN_V16.yaml](00_KAWALAN/KONTRAK_KELUARAN_V16.yaml) |
+| Pilihan fail mengikut tugas | [PROFIL_BACAAN_TUGAS_V16.yaml](../../../../00_KAWALAN/PROFIL_BACAAN_TUGAS_V16.yaml) |
+| Kontrak keluaran setiap peringkat | [KONTRAK_KELUARAN_V16.yaml](../../../../00_KAWALAN/KONTRAK_KELUARAN_V16.yaml) |
 | Apa yang berubah dan batas bukti ujian | [NOTA_KELUARAN_v1.6.md](NOTA_KELUARAN_v1.6.md) |
-| Penutupan 23 dapatan audit | [DAFTAR_PEMBETULAN_V16.yaml](09_REKOD/DAFTAR_PEMBETULAN_V16.yaml) |
+| Penutupan 23 dapatan audit | [DAFTAR_PEMBETULAN_V16.yaml](../../../../09_REKOD/DAFTAR_PEMBETULAN_V16.yaml) |
 
 **Batas utama:** penggunaan fail dalam chat sahaja masih bergantung pada pematuhan model. Pengesahan hash, tandatangan, kunci proses dan transaksi hanya dikuatkuasakan apabila kod Python dijalankan melalui perintah yang disediakan. Mutu sastera, ketepatan semua fakta dan keaslian dialek masih memerlukan semakan pengarang.
 

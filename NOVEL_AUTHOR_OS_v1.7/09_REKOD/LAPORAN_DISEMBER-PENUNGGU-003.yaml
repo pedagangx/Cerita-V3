@@ -1,0 +1,47 @@
+id_laporan: LAPORAN_DISEMBER-PENUNGGU-003
+versi: DISEMBER-PENUNGGU-003
+masa: '2026-12-11'
+status: SELESAI
+kuasa: pengarang N N
+sha_kanun: abfb5742c87ea6c7
+ringkasan: Sembilan arahan C1-C9 dilaksanakan mengikut urutan wajib. Tiada arahan dilangkau. Setiap satu dikomit
+  berasingan dengan audit dan uji.
+komit:
+  C1: aa7bf48
+  C2: bc99678
+  C3: cf52fb3
+  C4: bac6f5e
+  C5: 319b3eb
+  C6: dd6e13e
+  C7: 45977c6
+  C8: 7f902eb
+  C9: 51ee793
+rekod_keputusan:
+- DISEMBER-KRONOLOGI-111
+- DISEMBER-LOK-112
+- DISEMBER-PEMBERSIHAN-116
+- DISEMBER-WATAK-118
+- DISEMBER-WATAK-119v2
+- DISEMBER-PLOT-120
+- DISEMBER-BAHAGIAN-121
+- DISEMBER-SEKS-041v2
+pengesahan_akhir:
+  audit_lokasi: 0 isu, kod keluar 0
+  sahkan_identiti: 0 gagal
+  uji_formula_klimaks: 5/5 betul
+  uji_jadual_faridah: 0 gagal
+  rintis_neutral: 3/3 lulus
+  suite_penuh: 269 lulus, 0 gagal
+  pautan_tempatan: 57 diperiksa, 0 rosak
+kawalan_khas:
+  C6: contoh 4 posisi menghasilkan 6 klimaks; semak_klimaks menolak kiraan salah, 3 posisi dan Nazri dalam jadual
+    wanita
+  C7: tiada rekod keadaan atau takwim menetapkan Nazri bermalam rumah Faridah sebagai fakta pra-intim pertama; semua
+    jadual berfasa
+konflik:
+- SPESIFIKASI_PERMULAAN_v1.5 diminta diarkib oleh C3 tetapi pengesah membacanya secara terus; dikekalkan di 00_KAWALAN
+  dan SEBAB diperbetulkan.
+- KANON_SIGNATURE_SEKS_WATAK ialah fail sasaran C6 dan C7; signature Faridah masuk dalam komit C6 kerana fail sama.
+- Tiga komit awal menyapu fail WP lain kerana git add -A; dibetulkan dengan reset lembut dan komit semula mengikut
+  item (C1 aa7bf48, C2 bc99678).
+batas: Struktur dan kod. Bukan jaminan mutu prosa.

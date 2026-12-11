@@ -1,6 +1,6 @@
 # Keluaran 1.6.0 — 6 Disember 2026
 
-Kawalan kelulusan, transaksi berjurnal, lima jenis keluaran, profil bacaan tugas dan keadaan sejarah ditambah. 259 semakan/ujian lulus (157 struktur warisan, 91 regresi baharu, 11 semakan keluaran). Penilaian model langsung belum dijalankan. Lihat [NOTA_KELUARAN_v1.6.md](NOTA_KELUARAN_v1.6.md).
+Kawalan kelulusan, transaksi berjurnal, lima jenis keluaran, profil bacaan tugas dan keadaan sejarah ditambah. 259 semakan/ujian lulus (157 struktur warisan, 91 regresi baharu, 11 semakan keluaran). Penilaian model langsung belum dijalankan. Lihat [NOTA_KELUARAN_v1.6.md](07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN/ORFANI_2026-12-11/akar_enjin/NOTA_KELUARAN_v1.6.md).
 
 ---
 

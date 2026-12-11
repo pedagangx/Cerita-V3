@@ -1,4 +1,4 @@
-> Rekod sejarah sebelum v1.6. Keputusan aktif ialah `09_REKOD/LAPORAN_UJIAN.yaml`; nota keluaran semasa ialah [NOTA_KELUARAN_v1.6.md](NOTA_KELUARAN_v1.6.md).
+> Rekod sejarah sebelum v1.6. Keputusan aktif ialah `09_REKOD/LAPORAN_UJIAN.yaml`; nota keluaran semasa ialah [NOTA_KELUARAN_v1.6.md](07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN/ORFANI_2026-12-11/akar_enjin/NOTA_KELUARAN_v1.6.md).
 
 # Rekod pembinaan dan ujian
 
