@@ -826,6 +826,24 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ATURAN-PENUTUP-BAB-YAML
+  laluan_fail: 02_KANON/ATURAN_PENUTUP_BAB.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 03_GAYA/PANDUAN_PROSA_V170.md
+- id_dokumen: FAIL-02-KANON-ATURAN-TAHAP-PANAS-YAML
+  laluan_fail: 02_KANON/ATURAN_TAHAP_PANAS.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
 - id_dokumen: FAIL-02-KANON-OBJEK-PROP-DAFTAR-YAML
   laluan_fail: 02_KANON/DAFTAR_OBJEK_DAN_PROP.yaml
   kelas_kandungan: KANON
@@ -863,6 +881,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-KOSA-DWIMAKNA-INTIM-YAML
+  laluan_fail: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/TANGGA_KEINTIMAN.yaml
 - id_dokumen: FAIL-02-KANON-PENYELIDIKAN-BUKTI-LEJAR-YAML
   laluan_fail: 02_KANON/LEJAR_BUKTI_PENYELIDIKAN.yaml
   kelas_kandungan: KANON
@@ -874,6 +901,15 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 00_KAWALAN/MATRIKS_KEUPAYAAN_SISTEM.yaml
   - 08_PENGESAH/sahkan_sistem.py
+- id_dokumen: FAIL-02-KANON-MATRIKS-PENGETAHUAN-BERFASA-YAML
+  laluan_fail: 02_KANON/MATRIKS_PENGETAHUAN_BERFASA.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
 - id_dokumen: FAIL-02-KANON-DUNIA-PANDUAN-YAML
   laluan_fail: 02_KANON/PANDUAN_DUNIA_CERITA.yaml
   kelas_kandungan: KANON
@@ -1538,6 +1574,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-PERINGKAT-HUBUNGAN-YAML
+  laluan_fail: 02_KANON/PERINGKAT_HUBUNGAN.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/TANGGA_KEINTIMAN.yaml
 - id_dokumen: FAIL-02-KANON-PETA-FASA-LOKASI-YAML
   laluan_fail: 02_KANON/PETA_FASA_LOKASI.yaml
   kelas_kandungan: KANON
@@ -1579,6 +1624,24 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
   - 11_ALAT/pembina_pakej_konteks.py
+- id_dokumen: FAIL-02-KANON-RENTETAN-KEJANGGALAN-YAML
+  laluan_fail: 02_KANON/RENTETAN_KEJANGGALAN.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 03_GAYA/PANDUAN_PROSA_V170.md
+- id_dokumen: FAIL-02-KANON-SKEMA-LEJAR-FIZIKAL-YAML
+  laluan_fail: 02_KANON/SKEMA_LEJAR_FIZIKAL.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/TANGGA_KEINTIMAN.yaml
 - id_dokumen: FAIL-02-KANON-IKLIM-MUSIM-TAKWIM-YAML
   laluan_fail: 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
   kelas_kandungan: KANON
@@ -1615,6 +1678,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-TANGGA-PSIKOLOGI-YAML
+  laluan_fail: 02_KANON/TANGGA_PSIKOLOGI.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/TANGGA_KEINTIMAN.yaml
 - id_dokumen: FAIL-02-KANON-ARKIB-BACA-DAHULU-MD
   laluan_fail: 02_KANON/_ARKIB/BACA_DAHULU.md
   kelas_kandungan: DOKUMENTASI

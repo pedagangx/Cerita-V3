@@ -1,0 +1,59 @@
+id_dokumen: KANON-MATRIKS-PENGETAHUAN-BERFASA
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4f
+tujuan: >-
+  Skeleton matriks pengetahuan berfasa. Setiap sel mencatat siapa tahu, bila berubah,
+  cara mengetahui dan risiko pendedahan. Sel tanpa kanun dibiarkan kosong.
+nota: >-
+  Skeleton sahaja. Isian penuh ialah item Bahagian C; jangan isi dengan tekaan.
+
+skema_sel:
+  status: [TAHU, SYAK, TIDAK_TAHU]
+  bila_berubah: tarikh atau id peristiwa
+  cara_mengetahui: [nampak, dengar, diberitahu, tafsir_sendiri]
+  risiko_pendedahan: apa yang boleh menutupnya
+
+baris_rahsia:
+  - id: R01
+    rahsia: Ilmu Nazri
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R02
+    rahsia: Hubungan intim Nazri-Saodah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R03
+    rahsia: Hubungan intim Nazri-Rozita
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R04
+    rahsia: Hubungan intim Nazri-Habibah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R05
+    rahsia: Hubungan intim Nazri-Farah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R06
+    rahsia: Hubungan intim Nazri-Aminah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R07
+    rahsia: Hubungan intim Nazri-Faridah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R08
+    rahsia: Syak Normah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R09
+    rahsia: Syak Hashimah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R10
+    rahsia: Kekayaan Nazri
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R11
+    rahsia: Jadual malam
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+  - id: R12
+    rahsia: Arc Alia dan Amirah
+    fasa: {prolog: '', B1: '', london: '', B3: '', B4: '', B5: ''}
+
+peraturan:
+  - Satu baris satu rahsia; jangan gabung.
+  - Sel kosong bermaksud belum berkanun, bukan TIDAK_TAHU.
+  - Setiap perubahan sel mesti merujuk peristiwa berkanun.

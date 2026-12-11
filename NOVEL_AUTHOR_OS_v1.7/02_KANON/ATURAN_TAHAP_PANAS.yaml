@@ -1,0 +1,29 @@
+id_dokumen: ATURAN-TAHAP-PANAS
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4g
+tujuan: Menetapkan aras panas setiap adegan dan pintunya, tanpa melebihi janji novel.
+
+medan_adegan:
+  - aras_panas
+  - pintu
+  - sebab_kraf
+
+skala_aras:
+  1: tiada sentuhan; kehadiran sahaja
+  2: sentuhan tidak intim; perhatian tubuh
+  3: separuh intim; berhenti sebelum puncak
+  4: intim penuh; satu puncak
+  5: intim penuh; formula klimaks penuh (SEKS-041v2)
+
+pintu:
+  terbuka: adegan boleh berlanjut ke aras lebih tinggi
+  separa: ada halangan separa; berhenti di tengah
+  tertutup: adegan tamat pada aras ini
+
+peraturan:
+  - aras_panas <= janji_panas novel (KONTRAK_NARATIF)
+  - Setiap adegan mesti ada sebab_kraf, bukan sekadar nombor
+  - Aras 5 memakai formula SEKS-041v2 penuh
+  - Pintu separa mesti ada jagaan selepas

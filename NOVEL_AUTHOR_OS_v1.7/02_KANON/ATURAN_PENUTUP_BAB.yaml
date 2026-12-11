@@ -1,0 +1,20 @@
+id_dokumen: ATURAN-PENUTUP-BAB
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4g
+tujuan: Tiga cara sah menutup bab. Setiap bab mesti memilih sekurang-kurangnya satu.
+
+cara_sah:
+  - nama: Pergolakan baharu
+    maksud: sesuatu tercetus pada detik akhir
+  - nama: Soalan tergantung
+    maksud: pembaca tahu ada yang belum dijawab
+  - nama: Janji
+    maksud: watak berjanji atau pembaca dijanjikan peristiwa
+
+peraturan:
+  - Satu bab boleh memakai lebih daripada satu cara; tidak boleh sifar.
+  - Callback kepada bab terdahulu: sekurang-kurangnya sekali setiap dua hingga tiga bab.
+  - Penutup tidak boleh menjadi ringkasan.
+  - Bab terakhir bahagian boleh menutup dengan jeda, bukan resolusi.

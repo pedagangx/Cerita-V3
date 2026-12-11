@@ -1,0 +1,40 @@
+id_dokumen: SKEMA-LEJAR-FIZIKAL
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4e
+tujuan: >-
+  Jejak fizikal setiap sesi intim yang boleh dijumpai orang lain. MELANJUTKAN
+  KEADAAN_BUSANA_DAN_TUBUH dan KEADAAN_KESINAMBUNGAN_ADEGAN_INTIM, bukan mendua.
+pemilahan:
+  kesinambungan: sambungan antara adegan (pakaian, objek, posisi akhir)
+  lejar_fizikal: jejak yang boleh dijumpai orang luar dan risiko pengesanan
+
+sesi:
+  - id_sesi
+  - pasangan
+  - tarikh
+  - id_adegan
+  - kontraseptif:
+      nilai: [diguna, tiada, tiada_sebab_tergesa]
+      nota: tiga nilai sahaja; tiada nilai lain
+  - jejak_tubuh:
+      medan: [jenis, siapa, berapa_lama]
+      contoh: lebam, cakar, keletihan
+  - jejak_rumah:
+      medan: [jenis, siapa_boleh_jumpa, bila_boleh_jumpa]
+      contoh: lipatan cadar, bau, rambut, tisu, cawan
+  - item_C7:
+      medan: [item, tindakan, kiraan_kumulatif, tabung_risiko]
+      tindakan: [dipakai, ditinggal]
+      nota: item terkumpul di rumah Faridah ialah risiko fizikal yang direkod
+  - objek_kekal:
+      medan: [objek, masuk, keluar]
+      contoh: gelang Rohani, subang Habibah
+  - pakaian:
+      medan: [susunan_buka, keadaan_selepas]
+
+peraturan:
+  - Satu rekod per sesi; jangan gabung dua sesi.
+  - Tabung risiko naik dengan bilangan item terkumpul; Megat boleh mengesyaki jika jenis berulang.
+  - Jejak rumah hanya direkod jika ada orang lain yang boleh jumpa.

@@ -1,0 +1,60 @@
+id_dokumen: KANON-TANGGA-PSIKOLOGI
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4c
+tujuan: >-
+  Lima belas tahap psikologi wanita merentas tiga fasa. Fasa dikira dari sisi wanita;
+  bukan dari sisi Nazri.
+nota: Tangga ini menerangkan pengalaman dalaman. Ia tidak mengubah tangga keintiman.
+
+fasa:
+  pra:
+    - tahap: 1
+      nama: Benih
+      maksud: perhatian pertama, belum dinamai
+    - tahap: 2
+      nama: Terpikat sangsi
+      maksud: mula mencari alasan untuk hadir
+    - tahap: 3
+      nama: Khayalan dalaman
+      maksud: membayangkan tanpa bukti
+    - tahap: 4
+      nama: Keizinan dalaman
+      maksud: membenarkan diri sendiri
+    - tahap: 5
+      nama: Persediaan harian
+      maksud: pakaian, wangi, masa diatur tanpa diakui
+  semasa:
+    - tahap: 6
+      nama: Penyerahan berperingkat
+      maksud: melepaskan kawalan satu lapis demi satu
+    - tahap: 7
+      nama: Pemantau dalaman
+      maksud: memerhati sendiri semasa berlaku
+  selepas:
+    - tahap: 8
+      nama: Jagaan fizikal
+      maksud: membersihkan, memakai semula, menyusun ruang
+    - tahap: 9
+      nama: Guncangan selepas
+      maksud: kesunyian berdampingan, tangis tanpa sebab, mati rasa — bentuk berbeza per watak
+    - tahap: 10
+      nama: Penapisan cerita
+      maksud: memilih apa yang diceritakan kepada siapa
+    - tahap: 11
+      nama: Kesinambungan harian pertama
+      maksud: kembali kepada rutin dengan perubahan kecil
+  jangka:
+    - tahap: 12
+      nama: Tabiat
+      maksud: corak berulang menjadi jangkaan
+    - tahap: 13
+      nama: Ketagihan atau keseimbangan
+      maksud: sama ada bergantung atau stabil
+    - tahap: 14
+      nama: Penerimaan diri
+      maksud: berhenti berdebat dengan diri
+    - tahap: 15
+      nama: Transformasi identiti
+      maksud: diri yang baharu diakui

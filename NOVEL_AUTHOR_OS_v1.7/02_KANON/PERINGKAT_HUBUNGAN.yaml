@@ -1,0 +1,51 @@
+id_dokumen: KANON-PERINGKAT-HUBUNGAN
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4b
+tujuan: >-
+  Tujuh peringkat hubungan. Perubahan panggilan ialah penanda, bukan hiasan: ia mesti
+  seiring peringkat. P1 satu pihak sahaja dan panggilan TIDAK berubah.
+prinsip:
+  - Keluarga memanggil Ayie dari P0 dan kekal.
+  - Bukan keluarga: Nazri menjadi Rie hanya pada P2, bukan lebih awal.
+  - Nama intim dibuka pada P4.
+  - P4 dan P5 tiada undur.
+  - Pengecualian diisytiharkan satu-satu, dengan sebab.
+
+peringkat:
+  P0:
+    nama: Pra-kenal
+    maksud: layanan kewargaan; tiada nama peribadi
+    panggilan: keluarga=Ayie; bukan keluarga=Nazri
+  P1:
+    nama: Benih disemai
+    maksud: satu pihak sahaja; perubahan dalaman (mata, cari alasan)
+    panggilan: TIADA perubahan
+  P2:
+    nama: Rapat dua hala
+    maksud: kopi dua gelas, duduk dekat
+    panggilan: bukan keluarga Nazri -> Rie
+  P3:
+    nama: Terpikat penuh
+    maksud: isyarat senyap dan dwimakna; brek puncak; tiada pengakuan
+    panggilan: kekal
+  P4:
+    nama: Intim pertama
+    maksud: nama intim dibuka; larangan dilepas
+    undur: TIADA
+  P5:
+    nama: Tetap atau tabiat
+    maksud: rutin; corak selepas-adegan
+    undur: TIADA
+  P6:
+    nama: Penerimaan atau transformasi
+    maksud: hubungan menjadi keadaan kekal
+
+pemetaan_tangga:
+  P1: T1-T2
+  P2: T3-T4
+  P3: T5-T7
+  P4: T8-T9
+  P5: T9 berterusan
+  P6: pasca-T10

@@ -1,0 +1,53 @@
+id_dokumen: KANON-KOSA-DWIMAKNA-INTIM
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4d
+tujuan: >-
+  Daftar kosa dwimakna untuk dialog intim. Naratif kekal BM baku; hanya dialog memakai
+  kosa daripada daftar ini. Kosa per-watak kekal; perubahan kosa ialah peristiwa.
+skema_entri:
+  - istilah
+  - makna_rujukan
+  - tahap_kias
+  - lidah
+  - siapa_wajar
+  - siapa_tidak
+  - arah_penutur
+  - jantina_penutur_wajar
+  - hierarki_umur
+  - khalayak
+  - contoh
+  - sumber
+
+entri:
+  - istilah: makan buah
+    makna_rujukan: tetek
+    tahap_kias: 1
+    lidah: kampung
+    siapa_wajar: wanita kepada lelaki
+    siapa_tidak: anak kepada ibu bapa
+    arah_penutur: tubuh-pasangan
+    jantina_penutur_wajar: perempuan
+    hierarki_umur: sebaya atau lelaki lebih muda
+    khalayak: berdua
+    contoh: '"Nak makan buah?"'
+    sumber: DISEMBER-PENUNGGU-005 A4d
+  - istilah: kerang
+    makna_rujukan: faraj
+    tahap_kias: 2
+    lidah: kampung
+    siapa_wajar: lelaki dan perempuan
+    siapa_tidak: —
+    arah_penutur: tubuh-pasangan
+    jantina_penutur_wajar: kedua-dua
+    hierarki_umur: —
+    khalayak: berdua
+    contoh: '"Kerang Bibah nak?"'
+    sumber: DISEMBER-PENUNGGU-005 A4d
+
+peraturan:
+  - Kosa per-watak tidak berubah tanpa peristiwa.
+  - Naratif tidak memakai kosa; ia kekal baku DBP.
+  - Dialog hanya memakai istilah yang ada dalam daftar.
+  - Bisik Habibah "nanti Nazri kena tolong Bibah lagi" (KEPUTUSAN-057) ialah contoh nada, bukan kosa.
