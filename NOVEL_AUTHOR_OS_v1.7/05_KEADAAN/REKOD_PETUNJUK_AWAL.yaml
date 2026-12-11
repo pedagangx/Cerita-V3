@@ -1,43 +1,9 @@
-id_keadaan: KEADAAN-PETUNJUK-AWAL-PENJEJAK
+id_keadaan: KEADAAN-PENUNJUK
 versi_skema: 1.0.0
-sumber_kraf: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/daftar-petunjuk-awal.md
-status_aliran:
-- ditanam
-- diakui
-- dituntun
-- selesai
-benih:
-  BENIH-001:
-    nama: Ilmu tak kenal guru/murid — macam sungai cari jalan turun
-    status: DITANAM
-    adegan: Bab 1 adegan 4
-    dituntun: fasa seterusnya — setiap penggunaan ilmu
-  BENIH-002:
-    nama: '''Sekali sahaja'' — bohong paling lama dipercayai manusia'
-    status: DIAKUI
-    adegan: Bab 1 adegan 6 (Saodah sedar dalam diam)
-    dituntun: berulang setiap malam
-  BENIH-003:
-    nama: Senarai perempuan pesakit — niat menebal tanpa disedari
-    status: DITANAM
-    adegan: Bab 1 adegan 7 (penutup)
-    dituntun: Bab 2 — Rozita pesakit pertama
-  BENIH-004:
-    nama: Ilmu mengambil bayaran dari penciptanya
-    status: DITANAM
-    adegan: Bab 1 adegan 7 (ayat akhir)
-    dituntun: novel penuh — pewaris pula dimakan
-  BENIH-005:
-    nama: Doa yang tidak selesai tidak berpaut ke mana-mana
-    status: DITANAM
-    adegan: Bab 1 adegan 4
-    dituntun: detik sedar Saodah akan datang
-  BENIH-006:
-    nama: Sisi tilam Haji Nordin — 7 tahun kosong akhirnya diisi
-    status: DIAKUI
-    adegan: Bab 1 adegan 5-6
-    dituntun: kematian Saodah fasa Pulang (ruang kosong kembali)
-peraturan:
-- setiap benih mesti dituntun sebelum novel tamat
-- benih ditinggalkan tanpa sebab = audit FAIL
-- kemas kini selepas setiap unit diluluskan
+penunjuk:
+  jumlah_watak: 41
+  jumlah_lokasi: 24
+  lokasi_kanun: 24
+  prosa_diluluskan: 0
+masa: '1996-04-28T05:30:00+08:00'
+provenance: dibina semula daripada dosier (WP2, DISEMBER-PENUNGGU-002v3)

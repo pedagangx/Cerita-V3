@@ -9,7 +9,7 @@ skema_peserta:
   rekaan: true
   keupayaan_membuat_keputusan_jelas: false
   keadaan_persetujuan: TIDAK_DIKETAHUI
-  dorongan: 0
+  gas: 0
   brek: 5
   senarai_had_mutlak: []
   senarai_had_anjal: []

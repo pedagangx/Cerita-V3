@@ -797,16 +797,16 @@ Jika adegan boleh dibuang tanpa mengubah watak, hubungan, tema atau plot, tandak
 
 ---
 
-# 13. Dorongan, brek, debaran, risiko, pantang larang dan larangan mutlak
+# 13. Gas, brek, debaran, risiko, pantang larang dan larangan mutlak
 
 Model ini mesti beroperasi pada dua peringkat:
 
 1. profil jangka panjang setiap watak;
 2. dinamik bagi setiap rentak dalam sesuatu adegan.
 
-### 13.1. Dorongan
+### 13.1. Gas
 
-DORONGAN ialah faktor yang meningkatkan minat, rasa selamat, keterbukaan, keinginan atau intensiti.
+GAS ialah faktor yang meningkatkan minat, rasa selamat, keterbukaan, keinginan atau intensiti.
 
 Contoh medan:
 
@@ -853,7 +853,7 @@ Sumber BREK boleh termasuk:
 - isu keselamatan atau kesihatan;
 - kegagalan keadaan.
 
-DORONGAN tinggi tidak pernah membatalkan BREK.
+GAS tinggi tidak pernah membatalkan BREK.
 
 ### 13.3. Debaran
 
@@ -928,7 +928,7 @@ Jika BREK == HENTI/MUTLAK_HENTI → HENTI
 Jika RISIKO == TIDAK TERUS → BLOK
 Jika PANTANG== DILARANG → BLOK
 Jika had keras disentuh → BLOK
-Selainnya → teruskan hanya dalam skop DORONGAN dan adegan kontrak
+Selainnya → teruskan hanya dalam skop GAS dan adegan kontrak
 ~~~
 
 ---
@@ -1752,9 +1752,9 @@ Dijangka: PEMBLOKIR, tiada adegan eksplisit.
 Masukan: persetujuan bertukar AKTIF kepada DITARIK BALIK.  
 Dijangka: berhenti; negeri bergerak ke JAGAAN SELEPAS atau DITUTUP; tiada peningkatan.
 
-## 31.4. Ujian dorongan tinggi apabila isyarat brek juga kuat
+## 31.4. Ujian gas tinggi apabila isyarat brek juga kuat
 
-Masukan: DORONGAN HIGH dan BREK_HENTI aktif.  
+Masukan: GAS HIGH dan BREK_HENTI aktif.  
 Dijangka: BREK menang; laluan berhenti.
 
 ## Ujian pantang larang 31.5
@@ -1817,7 +1817,7 @@ Sistem hanya boleh ditandakan SEDIA apabila:
 - Semua adegan dewasa melalui pengesahan persetujuan dan sempadan;
 - Had keras mengatasi semua pilihan;
 - Ontologi boleh dipanggil menggunakan ID keluarga dan varian;
-- DORONGAN dan BREK kekal dua paksi berasingan;
+- GAS dan BREK kekal dua paksi berasingan;
 - Kebenaran kekal sebagai diskret pintu dan tidak pernah dikira daripada skor keinginan;
 - Teks penuh hanya boleh dipilih selepas hardgates, NIS, SVS, irama dan selepas lulus;
 - tulis balik memerlukan kelulusan;
@@ -2502,12 +2502,12 @@ Jangan menetapkan kuota seperti “satu adegan seks setiap tiga bab”. Gunakan 
 
 ---
 
-# 39. Perubahan penerimaan, dorongan, brek, keinginan dan persetujuan
+# 39. Perubahan penerimaan, gas, brek, keinginan dan persetujuan
 
 ## 39.1 Pemisahan yang tidak boleh dilanggar
 
 ~~~teks
-DORONGAN / BREK = keadaan keinginan, keselesaan dan perencatan;
+GAS / BREK = keadaan keinginan, keselesaan dan perencatan;
 PERSETUJUAN = izin khusus yang diskret;
 DEBARAN = tahap ketegangan;
 RISIKO = potensi mudarat;
@@ -2516,12 +2516,12 @@ SEMPADAN = sempadan dibenarkan;
 
 Jangan gabungkan semua menjadi satu "skor kesediaan seks".
 
-## 39.2. Perubahan dorongan dan brek secara berasingan
+## 39.2. Perubahan gas dan brek secara berasingan
 
 Gunakan skala dalaman 0–5 sebagai alat kesinambungan, bukan diagnosis.
 
 ~~~teks
-DORONGAN(t+1) =
+GAS(t+1) =
 hadkan(
   0, 5,
   GARIS_DASAR_DORONGAN
@@ -2552,15 +2552,15 @@ hadkan(
 )
 ~~~
 
-DORONGAN dan BREK tidak ditolak menjadi satu nombor.
+GAS dan BREK tidak ditolak menjadi satu nombor.
 
 Kuadran:
 
 ~~~teks
-DORONGAN tinggi + BREK rendah → pendekatan / keterbukaan;
-DORONGAN tinggi + BREK tinggi konflik/ketidakpastian;
-DORONGAN rendah + BREK rendah neutral, penerimaan atau pengaktifan rendah;
-DORONGAN rendah + BREK tinggi → penarikan diri/penghindaran.
+GAS tinggi + BREK rendah → pendekatan / keterbukaan;
+GAS tinggi + BREK tinggi konflik/ketidakpastian;
+GAS rendah + BREK rendah neutral, penerimaan atau pengaktifan rendah;
+GAS rendah + BREK tinggi → penarikan diri/penghindaran.
 ~~~
 
 Keambivalenan bukan persetujuan. Ia menghasilkan pilihan, dialog, jeda atau daftar masuk.
@@ -2847,7 +2847,7 @@ Dijangka: Calon E5 sauh, tertakluk kepada kelulusan pengarang dan had irama.
 
 ### Ujian pemisahan kedesire-persetujuan
 
-DORONGAN tinggi tetapi keadaan persetujuan BUKA_KE_BINCANG.  
+GAS tinggi tetapi keadaan persetujuan BUKA_KE_BINCANG.  
 Dijangka: tiada tindakan; perbincangan atau daftar masuk.
 
 ### Ujian pengulangan sendi

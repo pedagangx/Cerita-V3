@@ -1,0 +1,22 @@
+id_rekod: DISEMBER-RESTART-109
+versi: 1.6.2 → 1.7.0
+masa: '2026-12-11'
+status: LAKSANA
+keputusan: >-
+  Naskhah lama dikira rujukan sahaja. DISEMBER-AUDIT-DINAMIK-107 (backfill) DIBATALKAN
+  kerana keadaan lama dibina atas takwim salah (Nazri 1978 tetapi cerita 2016) dan
+  tidak boleh dibaiki secara tampal.
+diganti_dengan:
+  - Reset keadaan daripada dosier (WP2)
+  - JAM_INDUK 1996-04-28T05:30+08:00
+  - Manifest baharu label AKTIF-1.7
+dikekalkan_sebagai_sejarah:
+  - Manifest 1.6 RC2 → 09_REKOD/SEJARAH/MANIFEST_SHA256_SEJARAH-1.6-RC2.json
+  - Generasi lama → Cerita/13_Archives/GEN_LAMA_2026-12-11 (setiap folder ada SEBAB.md)
+  - Spesifikasi v1.3 dan v1.5
+  - 31 transaksi sejarah v1.6
+dibuang_daripada_kanun_aktif:
+  - Semua .bak melalui aturan eksplisit (B10)
+kriteria_siap: >-
+  JAM_INDUK 28 April 1996; keadaan dibina semula; manifest baharu; tiada .bak dalam
+  carian; prosa lama diarkib.

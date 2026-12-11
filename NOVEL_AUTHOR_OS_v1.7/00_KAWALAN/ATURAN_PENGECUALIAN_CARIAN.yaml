@@ -1,0 +1,21 @@
+id_dasar: ATURAN_PENGECUALIAN_CARIAN
+versi: 1.0.0
+kuasa_rujukan: KANON
+tujuan: >-
+  Menyatakan secara eksplisit apa yang TIDAK dikira sebagai sumber kanun aktif,
+  supaya carian dan pengesah tidak memuatkan sisa generasi lama.
+dikecualikan:
+  - corak: '*.bak'
+    sebab: Salinan sandaran manual. Mengelirukan carian kanun dan tidak berversi.
+    tindakan: dipindah ke 02_KANON/_ARKIB/BAK_2026-12-11
+  - corak: '09_REKOD/TRANSAKSI_V16/**'
+    sebab: Jurnal transaksi 1.6. Enjin v1.7 tidak membacanya.
+  - corak: '07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN/**'
+    sebab: Artifak yang sudah diganti. Rujukan sahaja.
+  - corak: '__pycache__/**'
+    sebab: Kesan kompil.
+  - corak: '09_REKOD/SEJARAH/**'
+    sebab: Rekod sejarah. Dibaca hanya bila pengarang menyebutnya.
+dasar_umum: >-
+  Hanya fail yang disenaraikan dalam DAFTAR_FAIL.yaml dan lulus pengesah dikira
+  sumber aktif. Fail di luar daftar ialah rujukan.

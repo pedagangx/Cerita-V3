@@ -18,6 +18,15 @@ senarai_fail:
   dirujuk_oleh:
   - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
   - 11_ALAT/penyesuai_luaran_manual.py
+- id_dokumen: FAIL-00-KAWALAN-ATURAN-PENGECUALIAN-CARIAN-YAML
+  laluan_fail: 00_KAWALAN/ATURAN_PENGECUALIAN_CARIAN.yaml
+  kelas_kandungan: KAWALAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/DAFTAR_FAIL.yaml
 - id_dokumen: FAIL-00-KAWALAN-FAIL-DAFTAR-YAML
   laluan_fail: 00_KAWALAN/DAFTAR_FAIL.yaml
   kelas_kandungan: KAWALAN
@@ -482,16 +491,7 @@ senarai_fail:
   dirujuk_oleh:
   - 11_ALAT/pembina_pakej_konteks.py
   - 11_ALAT/penyusun_arahan.py
-- id_dokumen: FAIL-00-KAWALAN-PERMULAAN-SPESIFIKASI-V1-3-MD
-  laluan_fail: 00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.3.md
-  kelas_kandungan: KAWALAN
-  kuasa_rujukan: SISTEM
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: TERTAKLUK_PADA_LALUAN
-  boleh_diubah: false
-  dirujuk_oleh:
-  - PENGARANG-SISTEM-TERAS
-- id_dokumen: FAIL-00-KAWALAN-PERMULAAN-SPESIFIKASI-V1-4-MD
+- id_dokumen: FAIL-00-KAWALAN-SPESIFIKASI-PERMULAAN-V1-5-MD
   laluan_fail: 00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.5.md
   kelas_kandungan: KAWALAN
   kuasa_rujukan: SISTEM
@@ -638,6 +638,24 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
+- id_dokumen: FAIL-02-KANON-KANON-SPONSOR-NAZRI-MD
+  laluan_fail: 02_KANON/KANON_SPONSOR_NAZRI.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-KANON-TANGGA-NAZRI-MD
+  laluan_fail: 02_KANON/KANON_TANGGA_NAZRI.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-02-KANON-PENYELIDIKAN-BUKTI-LEJAR-YAML
   laluan_fail: 02_KANON/LEJAR_BUKTI_PENYELIDIKAN.yaml
   kelas_kandungan: KANON
@@ -1981,7 +1999,7 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 00_KAWALAN/MATRIKS_KEUPAYAAN_SISTEM.yaml
-- id_dokumen: FAIL-04-ENJIN-DEWASA-02-DORONGAN-BREK-ENJIN-YAML
+- id_dokumen: FAIL-04-ENJIN-DEWASA-02-GAS-BREK-ENJIN-YAML
   laluan_fail: 04_ENJIN/DEWASA_02_ENJIN_DORONGAN_DAN_BREK.yaml
   kelas_kandungan: ENJIN
   kuasa_rujukan: SISTEM
@@ -2074,6 +2092,7 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/SKEMA_KEADAAN.yaml
   - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
   - 04_ENJIN/05_ENJIN_EKONOMI.yaml
   - 04_ENJIN/07_ENJIN_PLOT_TERPERINCI.yaml
@@ -2149,6 +2168,7 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/SKEMA_KEADAAN.yaml
   - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
   - 04_ENJIN/08_ENJIN_REKA_BENTUK_ADEGAN.yaml
   - 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
@@ -2161,6 +2181,7 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/SKEMA_KEADAAN.yaml
   - 04_ENJIN/03_ENJIN_KEPERCAYAAN_HASRAT_DAN_NIAT_WATAK.yaml
   - 04_ENJIN/05_ENJIN_EKONOMI.yaml
 - id_dokumen: FAIL-05-KEADAAN-NARATIF-GRAF-KEADAAN-YAML
@@ -2182,6 +2203,7 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/SKEMA_KEADAAN.yaml
   - 04_ENJIN/03_ENJIN_KEPERCAYAAN_HASRAT_DAN_NIAT_WATAK.yaml
   - 04_ENJIN/04_ENJIN_HUBUNGAN.yaml
   - 04_ENJIN/08_ENJIN_REKA_BENTUK_ADEGAN.yaml
@@ -2418,6 +2440,7 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/SKEMA_KEADAAN.yaml
   - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
   - 04_ENJIN/04_ENJIN_HUBUNGAN.yaml
   - 04_ENJIN/05_ENJIN_EKONOMI.yaml
@@ -2453,8 +2476,18 @@ senarai_fail:
   dasar_bacaan: KEADAAN_MASA_PELAKSANAAN
   boleh_diubah: true
   dirujuk_oleh:
+  - 00_KAWALAN/SKEMA_KEADAAN.yaml
   - 08_PENGESAH/sahkan_sistem.py
   - 11_ALAT/pengurus_urus_niaga_perubahan.py
+- id_dokumen: FAIL-05-KEADAAN-TAKWIM-YAML
+  laluan_fail: 05_KEADAAN/TAKWIM.yaml
+  kelas_kandungan: KEADAAN
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/SKEMA_KEADAAN.yaml
 - id_dokumen: FAIL-06-RUJUKAN-PEK-BAHASA-DIALOG-FUNGSI-GILIRAN-DINAMIKA-MD
   laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
   kelas_kandungan: RUJUKAN
@@ -2966,7 +2999,7 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/LEJAR_PENGGUNAAN_RUJUKAN.yaml
   - 05_KEADAAN/
-- id_dokumen: FAIL-06-CERITA-TEKNIK-PENULISAN-KAJIAN-TABU-DORONGAN-BREK
+- id_dokumen: FAIL-06-CERITA-TEKNIK-PENULISAN-KAJIAN-TABU-GAS-BREK
   laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/kajian-tabu-dorongan-brek.md
   kelas_kandungan: RUJUKAN
   kuasa_rujukan: RUJUKAN
@@ -3848,15 +3881,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/autoriti_kelulusan.py
-- id_dokumen: FAIL-09-REKOD-LEJAR-KELULUSAN-DIGUNAKAN-YAML-BAK
-  laluan_fail: 09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml.bak
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml
 - id_dokumen: FAIL-09-REKOD-TETAPAN-SEMULA-LEJAR-YAML
   laluan_fail: 09_REKOD/LEJAR_PENETAPAN_SEMULA.yaml
   kelas_kandungan: REKOD
@@ -4139,6 +4163,24 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - AUDIT-ALIRAN-KERJA
+- id_dokumen: FAIL-09-REKOD-SEJARAH-DISEMBER-RESTART-109-YAML
+  laluan_fail: 09_REKOD/SEJARAH/DISEMBER-RESTART-109.yaml
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/kitar_hayat_artifak.py
+- id_dokumen: FAIL-09-REKOD-SEJARAH-MANIFEST-SHA256-SEJARAH-1-6-RC2-JSON
+  laluan_fail: 09_REKOD/SEJARAH/MANIFEST_SHA256_SEJARAH-1.6-RC2.json
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/kitar_hayat_artifak.py
 - id_dokumen: FAIL-09-REKOD-URUS-NIAGA-TX-KELULUSAN-SPESIFIKASI
   laluan_fail: 09_REKOD/URUS_NIAGA/TX_KELULUSAN_2026-09-29_SPESIFIKASI.yaml
   kelas_kandungan: URUS_NIAGA_SPESIFIKASI

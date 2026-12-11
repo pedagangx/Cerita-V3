@@ -1,29 +1,11 @@
-awam_peristiwa:
-- peristiwa: Zaman gemilang Malaysia — ringgit kira-kira RM2.50/USD, inflasi rendah, ekonomi pesat sebelum krisis
-  tarikh: '1996'
-- peristiwa: KRISIS KEWANGAN ASIA bermula — spekulasi mata wang; ringgit jatuh daripada kira-kira RM2.50 kepada kira-kira
-    RM4.88/USD pada Jan 1998
-  tarikh: 1997-07
-- peristiwa: Kawalan modal Malaysia — ringgit dipegang RM3.80/USD; pemulahan bermula 1999
-  tarikh: 1998-09
-- peristiwa: Pemulahan beransur — Nazri pulang Jun 2000 ke ekonomi yang baru stabil
-  tarikh: 1999-2000
-cuaca: {}
-di_luar_pentas_pelakon:
-- Keluarga Dato' Razali — kekayaan terasa krisis 1997-98; gaya hidup Datin Mariana dipotong (arc diluluskan pengarang 29 Nov
-  2026)
 id_keadaan: KEADAAN-DUNIA
-infrastruktur: {}
-institusi:
-  MARA: Penaja Nazri (Skim Pelajar Cemerlang) — berkuasa atas biasiswa; tekanan kewangan krisis 1997-98 mungkin dirasa (butiran
-    cerita menunggu arc)
-  malaysia_hall_london: Pusat komuniti pelajar Malaysia di London — perjumpaan pelajar Malaysia (rujukan kraf London)
-lokasi: {}
-nota_pengisian: SEPARA. Keadaan dunia luar yang tidak dikuasai watak tetapi mempengaruhi hidup mereka — peristiwa awam, institusi,
-  riak sebab-kesan merentas bab. Hanya apa yang cerita perlukan disemai; selain itu kosong sehingga bab memerlukannya.
+versi_skema: 1.0.0
+awam_peristiwa: []
+cuaca: cerah, panas lembap
+infrastruktur: elektrik, telefon rumah, jalan tanah
+institusi: masjid, sekolah, pejabat Felda
+lokasi: Felda Jitra, Kedah
+di_luar_pentas_pelakon: Malaysia 1996; tiada internet awam, tiada telefon bimbit
 peristiwa_beratur: []
-sebab_riak:
-- Krisis 1997-98 memotong kemampuan kewangan Dato' Razali dan menghalang keseronokan Datin Mariana seperti sebelum ini — dia
-  mengalihkan keseronokan kepada Nazri kelak (WATAK-019, dirancang kemudian)
-sebagai_bagi: '1996-02-28'
-versi_skema: 1.2.0
+sebab_riak: null
+provenance: dibina semula daripada dosier (WP2, DISEMBER-PENUNGGU-002v3)
