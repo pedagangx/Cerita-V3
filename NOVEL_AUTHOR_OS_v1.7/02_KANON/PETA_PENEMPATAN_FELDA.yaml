@@ -330,13 +330,15 @@ peraturan_penghuni:
 jadual_bermalam_megat:
   sumber: DISEMBER-PENUNGGU-002v3 WP4
   tetap:
-    - Selasa malam: R132 / B1 (rumah Halimah)
-    - Khamis malam: R132 / B1 (rumah Halimah)
-    - Rabu dan Sabtu: rutin tetap Halimah melawat
+  - Selasa malam: R132 / B1 (rumah Halimah)
+  - Khamis malam: R132 / B1 (rumah Halimah)
+  - Rabu dan Sabtu: rutin tetap Halimah melawat
   lalai:
-    - Malam lain termasuk Ahad: rumah Faridah (R042)
+  - Malam lain termasuk Ahad: rumah Faridah (R042)
   pengecualian:
-    - Majlis dan kenduri mengatasi jadual
-  catatan: >-
-    Megat suami Halimah dan Faridah. Jadual ini kanun; kehadiran malam lain mesti
-    disahkan oleh adegan, bukan diandaikan.
+  - Majlis dan kenduri mengatasi jadual
+  catatan: Megat suami Halimah dan Faridah. Jadual ini kanun; kehadiran malam lain mesti disahkan oleh adegan, bukan
+    diandaikan.
+  catatan_nazri_faridah: TIADA entri tetap Nazri bermalam rumah Faridah sebelum intim pertama. Jadual penuh hanya
+    berkuat kuasa selepas intim pertama (B3); sebelum itu malam Nazri di Nek Odah. Rujuk WATAK-001 jadual_malam
+    dan WATAK-033 signature_seks.

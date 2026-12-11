@@ -18,9 +18,10 @@ watak:
     naratif: Faridah
     umum: Mak Cik Faridah
     oleh_protagonis: Mak Cik Faridah → Faridah
-    kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
+    kepada_protagonis: Rie (semasa intim sahaja; umumnya Mak Cik Faridah)
     intim: Faridah
-    intim_daripada: Mak Cik Faridah
+    intim_daripada: Rie
+    larangan_intim: Mak Cik
   nota: sampingan; ibu tiri Nazri melalui perkahwinan dengan Megat
   peranan_seks: tiada
   status_hubungan: Berkahwin dengan Megat (isteri muda); ibu tiri Nazri
@@ -51,5 +52,59 @@ watak:
     - rumah R042 yang lebih besar
     - perhatian Megat
     nota_adegan: Faridah mengira malam. Kiraan itu tidak pernah disebut, tetapi menentukan nada dialognya.
+  psikologi_rampasan_status:
+    asas: C5 DISEMBER-PENUNGGU-003
+    perbandingan_megat: 'Semasa bersama Faridah, Megat SENTIASA membandingkan Halimah dengan Faridah. Dalam fikiran
+      Faridah sahaja: dia yakin Megat masih sayang Halimah dan yakin Halimah mampu memuaskan nafsu Megat.'
+    objek_cemburu: 'Nazri ialah anak Megat yang paling bijak — tetapi anak Halimah. Faridah mahu rampas apa yang
+      Halimah miliki sebagai balas dendam: perabot, pakaian, dapur, rumah, apa-apa yang terbaik dalam hidup Halimah,
+      termasuk Nazri.'
+    kaedah: Satu-satunya cara mendapatkan Nazri ialah melalui TAWARAN TUBUHNYA SENDIRI. Dia yakin tubuhnya akan
+      menjadikan Nazri miliknya, bukan milik Halimah.
+    motif_wang: Faridah TAHU Nazri ada banyak duit — lebih daripada Megat — dan mampu memberi kemewahan pada masa
+      depan. Nazri bukan sekadar tubuh; dia calon pembekal kemewahan yang lebih hebat daripada suaminya. Persepsi
+      berkembang mengikut fasa; kekayaan Nazri mula nampak melalui perniagaan B3.
+    ilmu: 'Dia TIDAK TAHU tentang ilmu Nazri. Ilmu dan nafsu Nazri hanya membantu Halimah membalas dendam, menjadikan
+      Faridah perempuan sundal — dengan harapan tersembunyi Faridah sendiri: supaya Megat ceraikan dia jika tahu.
+      Kebebasan yang dia mahukan, dalam fikirannya sahaja.'
+    megat_tidak_tahu: Megat tidak tahu dan tidak peduli pada Faridah sebenarnya. Mengahwini Faridah ialah kesilapan
+      Megat kerana Faridah terlalu meminta barangan mewah atau lebih daripada Halimah.
+    lapisan: di atas psikologi_madu sedia ada; psikologi_madu kekal
+  signature_seks:
+    asas: C7 DISEMBER-WATAK-119v2
+    formula_am: SEKS-041v2 dipakai penuh; tiada formula khas
+    jendela_risiko:
+      bila: hanya apabila Megat bermalam di rumah Halimah — Selasa dan Khamis malam
+      mitigasi: Nazri keluar rumah Faridah sebelum Megat pulang tengah hari Rabu atau Jumaat, melalui pintu dapur
+        belakang (cermin protokol)
+    jadual_bersyarat:
+      syarat: jadual malam penuh HANYA berkuat kuasa selepas intim pertama Nazri-Faridah
+      sebelum_intim: malam Nazri = Nek Odah (lalai); rutin melawat rumah Halimah Rabu dan Sabtu sebagai kebiasaan
+        keluarga, bukan jadual intim
+      intim_pertama: satu malam dalam jendela, Selasa atau Khamis, dengan mitigasi; adegan itu menubuhkan corak
+        malam baharu (satu ayat janji Faridah atau satu keputusan senyap Nazri)
+      selepas_intim: 'corak tetap: Selasa dan Khamis di rumah Faridah; Rabu dan Sabtu rutin Halimah atau melawat
+        Nek Odah; malam lain Nek Odah; berkuat kuasa sejak B3 lepas-intim pertama dan kekal ke B4'
+      penyampaian: nota kerja enjin sahaja; masuk prosa hanya melalui pergerakan, alasan, masa datang dan pulang
+    kedudukan: katil perkahwinan Faridah-Megat di rumah Faridah, semasa Megat bermalam rumah Halimah; Nazri menggantikan
+      suami di katil isteri kedua — rampasan ruang
+    pakaian_dan_emas: 'gaun tidur sutera pemberian Megat, dibuka separuh atau selepasnya; emas Faridah dipakai semasa
+      intim dan TIDAK ditanggal (cermin Rohani: kasut dan cermin mata kekal)'
+    gelaran: Nazri dilarang panggil Mak Cik semasa intim, hanya Faridah; Faridah panggil Nazri Rie semasa intim
+    ritual_selepas:
+      setiap_sesi: satu item baharu dipilih secara rawak
+      pilihan:
+      - jam
+      - gelang tangan
+      - rantai
+      - pakaian
+      - pakaian dalam (bra atau underwear)
+      sebab: item bertambah setiap sesi; jika satu jenis berulang, Megat boleh mengesyaki; rawak menyembunyikan
+        pola
+      pemilihan: enjin memilih rawak semasa jana, bukan ditetap awal dalam plot; hasil direkod dalam kanun adegan
+        selepas jana
+      fungsi: item terkumpul = risiko fizikal yang direkod di rumah Faridah
+    motif_kewangan: kemewahan dan harapan pada Nazri hadir melalui barangan dan rumah — ikut C5
+  jadual_malam_nota: lihat signature_seks.jadual_bersyarat; jadual fasa dalam WATAK-001
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

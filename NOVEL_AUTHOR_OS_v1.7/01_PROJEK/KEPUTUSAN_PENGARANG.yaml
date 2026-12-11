@@ -42,6 +42,22 @@ keputusan:
   - 04_ENJIN/DEWASA_02_ENJIN_DORONGAN_DAN_BREK.yaml
   - 00_KAWALAN/SKEMA_ARTIFAK/skema_rancangan_adegan_intim.yaml
   - 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
+- id_keputusan: DISEMBER-WATAK-119v2
+  tarikh: '2026-12-11'
+  keputusan: 'SIGNATURE SEKS FARIDAH + JENDELA BERSYARAT. Peraturan am C6 dipakai penuh; tiada formula khas. Jendela
+    risiko hanya bila Megat bermalam rumah Halimah (Selasa dan Khamis); mitigasi: Nazri keluar sebelum Megat pulang
+    tengah hari Rabu/Jumaat melalui pintu dapur belakang. Jadual malam penuh HANYA berkuat kuasa selepas intim pertama;
+    sebelum itu malam Nazri di Nek Odah dan rutin Rabu/Sabtu keluarga bukan jadual intim. Intim pertama pada satu
+    malam dalam jendela, menubuhkan corak. Kedudukan: katil perkahwinan Faridah-Megat semasa Megat di rumah Halimah.
+    Gaun sutera pemberian Megat dibuka separuh atau selepasnya; emas kekal dipakai. Gelaran dua arah: Nazri hanya
+    Faridah, Faridah hanya Rie; Mak Cik dilarang semasa intim. Ritual selepas: satu item rawak setiap sesi daripada
+    jam, gelang, rantai, pakaian, pakaian dalam; enjin memilih semasa jana, hasil direkod selepas jana.'
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C7
+  mempengaruhi:
+  - 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
+  - 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+  - 00_KAWALAN/MATRIKS_PANGGILAN.yaml
 skema:
   id_keputusan: DISEMBER-000
   soalan: ''
