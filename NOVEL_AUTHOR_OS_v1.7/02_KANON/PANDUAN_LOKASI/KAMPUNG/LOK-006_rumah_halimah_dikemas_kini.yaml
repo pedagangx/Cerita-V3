@@ -208,27 +208,31 @@ lokasi:
     - tikar mengkuang
     - tuala
     - selimut lipat
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil queen
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: spring
-      ruang: B1
+      keadaan: terpakai
     - nama: tikar mengkuang
+      ruang: RT
       simpan: ruang tamu
       fungsi: alas
       had: kesat
-      ruang: RT
+      keadaan: terpakai
     - nama: tuala
+      ruang: BA1
       simpan: bilik air
       fungsi: lap
       had: kecil
-      ruang: BA1
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut
     - tuala bersih
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding papan kayu gelap, kusam — peneroka asal, cat pudar
@@ -341,11 +345,14 @@ lokasi:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi;
-                  sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
-                nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu
-                  tertinggi
+              jalan_cerita:
+                per_watak:
+                  halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi;
+                    sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
+                  nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu
+                    tertinggi
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

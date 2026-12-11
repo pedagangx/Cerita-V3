@@ -73,23 +73,25 @@ lokasi:
     - tikar
     - tuala
     - surat khabar lama
-  objek_seks:
-    sedia:
+    intim:
     - nama: stor gerai
+      ruang: G3
       simpan: belakang
       fungsi: ruang tertutup sementara
       had: sempit, gelap
-      ruang: G3
+      keadaan: terpakai
     - nama: lorong sisi
+      ruang: G1
       simpan: G1
       fungsi: berdiri
       had: sempit, laluan orang
-      ruang: G1
+      keadaan: terpakai
     cadangan:
     - tikar
     - guni
     - tuala
-    risiko_utama: Awam sepenuhnya; jiran nampak dan dengar; bau ikan; lorong sempit
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Kanopi terpal biru, cahaya matahari tembus di tepi
@@ -148,13 +150,16 @@ lokasi:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
-                halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
-                habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
-                lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
-              jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang;
-                jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+              jalan_cerita:
+                per_watak:
+                  rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
+                  halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
+                  habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
+                  lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
+                jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang;
+                  jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

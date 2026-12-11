@@ -134,33 +134,37 @@ lokasi:
     - tikar
     - lilin
     - air minuman
-  objek_seks:
-    sedia:
+    intim:
     - nama: sofa kulit keras
+      ruang: RT
       simpan: ruang tamu
       fungsi: duduk rapat, sokongan
       had: keras, berkeriut
-      ruang: RT
+      keadaan: terpakai
     - nama: kerusi panjang
+      ruang: RT
       simpan: ruang tamu
       fungsi: baring, sandaran
       had: sempit untuk dua
-      ruang: RT
+      keadaan: terpakai
     - nama: kain batik
+      ruang: RT
       simpan: sofa
       fungsi: alas dan penutup
       had: nipis
-      ruang: RT
+      keadaan: terpakai
     - nama: tirai
+      ruang: LUAR
       simpan: tingkap
       fungsi: privasi
       had: tidak penuh
-      ruang: LUAR
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut
     - tuala
-    risiko_utama: Rumah keluarga — ahli keluarga boleh pulang; gerai ikan sebelah berbunyi; tirai nipis
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - TV berbunyi
@@ -210,17 +214,21 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor: []
+    nota: Rumah keluarga — ahli keluarga boleh pulang; gerai ikan sebelah berbunyi; tirai nipis
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
-              tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
-              per_watak:
-                farah: Pemilik masa, perempuan yang malu tetapi menjemput
-                nazri: Tetamu lelaki di rumah keluarga
+              jalan_cerita:
+                jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
+                tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
+                per_watak:
+                  farah: Pemilik masa, perempuan yang malu tetapi menjemput
+                  nazri: Tetamu lelaki di rumah keluarga
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

@@ -189,27 +189,31 @@ lokasi:
     - tikar
     - tuala
     - bantal tambahan
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil queen
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: spring, bunyi
-      ruang: B1
+      keadaan: terpakai
     - nama: tikar
+      ruang: B3
       simpan: B3
       fungsi: alas
       had: nipis
-      ruang: B3
+      keadaan: terpakai
     - nama: tuala
+      ruang: BA1
       simpan: bilik air
       fungsi: lap
       had: kecil
-      ruang: BA1
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut
     - tuala bersih
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding papan, cat pudar — peneroka asal
@@ -303,13 +307,16 @@ lokasi:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat
-                palsu; isteri muda menunggu suami yang jarang ada
-              tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
-              per_watak:
-                wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
-                najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
-                nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+              jalan_cerita:
+                jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat
+                  palsu; isteri muda menunggu suami yang jarang ada
+                tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
+                per_watak:
+                  wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
+                  najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
+                  nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

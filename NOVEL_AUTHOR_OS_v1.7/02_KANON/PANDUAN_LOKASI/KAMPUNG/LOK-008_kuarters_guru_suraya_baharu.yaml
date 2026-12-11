@@ -128,22 +128,24 @@ lokasi:
     boleh_ditambah:
     - bantal tambahan
     - selimut lipat
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil single
+      ruang: B1
       simpan: B1
       fungsi: tapak sempit
       had: single, berkeriut
-      ruang: B1
+      keadaan: terpakai
     - nama: tikar
+      ruang: RT
       simpan: ruang tamu
       fungsi: alas lantai
       had: nipis
-      ruang: RT
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut lipat
-    risiko_utama: Kuarters berkembar — guru sebelah boleh nampak; jauh dari pekan; tiada saksi melainkan jiran guru
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding batu/konkrit, cat putih/pic — kuarters kerajaan, lebih moden dari rumah peneroka
@@ -208,17 +210,21 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Kuarters berkembar — guru sebelah boleh nampak; jauh dari pekan; tiada saksi melainkan jiran guru
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat
-                  rancang pengajaran, tempat privasi malam
-                nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat
-                  pembukaan, tempat dekati guru
+              jalan_cerita:
+                per_watak:
+                  suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat
+                    rancang pengajaran, tempat privasi malam
+                  nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat
+                    pembukaan, tempat dekati guru
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

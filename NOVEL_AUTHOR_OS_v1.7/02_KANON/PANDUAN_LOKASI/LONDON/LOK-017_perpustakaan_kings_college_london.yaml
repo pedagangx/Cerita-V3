@@ -63,22 +63,24 @@ lokasi:
     boleh_ditambah:
     - tuala
     - selimut nipis
-  objek_seks:
-    sedia:
+    intim:
     - nama: karel individu
+      ruang: KAREL
       simpan: KAREL
       fungsi: ruang separa tertutup
       had: sempit, meja keras
-      ruang: KAREL
+      keadaan: terpakai
     - nama: lorong rak
+      ruang: RAK
       simpan: RAK
       fungsi: berdiri
       had: laluan orang
-      ruang: RAK
+      keadaan: terpakai
     cadangan:
     - tuala
     - selimut nipis
-    risiko_utama: Semi-awam; pelajar lain; CCTV; bunyi bergema
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Rak buku tinggi — kayu, logam, buku bersusun — penanda akademik
@@ -138,19 +140,23 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Semi-awam; pelajar lain; CCTV; bunyi bergema
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
-                  intelek dan fizikal
-                natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
-                  terlarang
-                nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden,
-                  bukan jiran kampung
+              jalan_cerita:
+                per_watak:
+                  angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
+                    intelek dan fizikal
+                  natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang,
+                    keghairahan terlarang
+                  nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko
+                    moden, bukan jiran kampung
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

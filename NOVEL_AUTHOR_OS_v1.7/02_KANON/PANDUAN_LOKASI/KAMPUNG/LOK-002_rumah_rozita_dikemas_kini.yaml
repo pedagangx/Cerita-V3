@@ -187,27 +187,31 @@ lokasi:
     - tikar
     - kain batik
     - bantal tambahan
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil queen
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: spring, berkeriut
-      ruang: B1
+      keadaan: terpakai
     - nama: tikar
+      ruang: RT
       simpan: ruang tamu
       fungsi: alas lantai
       had: nipis
-      ruang: RT
+      keadaan: terpakai
     - nama: kain batik
+      ruang: B1
       simpan: almari
       fungsi: penutup
       had: pendek
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut
     - tuala bersih
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding cat hijau pudar, kusam — cat ubah suai
@@ -300,10 +304,14 @@ lokasi:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang
-                  hidup semula
-                nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi
+              jalan_cerita:
+                per_watak:
+                  rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang
+                    hidup semula
+                  nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko
+                    tinggi
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

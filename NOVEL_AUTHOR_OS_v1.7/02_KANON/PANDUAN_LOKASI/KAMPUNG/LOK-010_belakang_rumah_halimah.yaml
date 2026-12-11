@@ -57,23 +57,25 @@ lokasi:
     - tikar
     - kain
     - tuala
-  objek_seks:
-    sedia:
+    intim:
     - nama: bawah pokok rambutan
+      ruang: RB
       simpan: RB
       fungsi: berdiri atau bersandar
       had: dahan rendah, akar
-      ruang: RB
+      keadaan: terpakai
     - nama: tikar halaman
+      ruang: HB
       simpan: HB
       fungsi: alas
       had: tanah lembap
-      ruang: HB
+      keadaan: terpakai
     cadangan:
     - tikar
     - kain
     - tuala
-    risiko_utama: Luar terbuka; pagar rendah tidak menghalang pandangan; jiran boleh lalu; tanah lembap
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Pokok rambutan tua — dahan rendah, rimbun, buah merah bergantung (musim)
@@ -144,19 +146,23 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Luar terbuka; pagar rendah tidak menghalang pandangan; jiran boleh lalu; tanah lembap
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat
-                  dia cari kelembaman; kini tempat transgresi
-                nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan
-                  terlarang luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
-                naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku
-                  di bawah rambutan malam
+              jalan_cerita:
+                per_watak:
+                  halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat
+                    dia cari kelembaman; kini tempat transgresi
+                  nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan
+                    terlarang luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
+                  naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku
+                    di bawah rambutan malam
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

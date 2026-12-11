@@ -159,28 +159,30 @@ lokasi:
     - kain batik
     - bantal
     - selimut
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil queen
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: spring
-      ruang: B1
+      keadaan: terpakai
     - nama: sofa tebal
+      ruang: RT
       simpan: RT
       fungsi: alternatif
       had: tebal, rendah
-      ruang: RT
+      keadaan: terpakai
     - nama: langsir kain
+      ruang: RT
       simpan: RT
       fungsi: privasi
       had: boleh ditarik
-      ruang: RT
+      keadaan: terpakai
     cadangan:
     - kain batik
     - bantal
     - selimut
-    risiko_utama: Kedai jahitan di depan — pelanggan boleh datang; langsir berlapis tetapi nipis; jalan utama
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - cahaya neon putih ruang jahitan (siang + malam)
@@ -227,15 +229,19 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Kedai jahitan di depan — pelanggan boleh datang; langsir berlapis tetapi nipis; jalan utama
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang
-                jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan
-                dari dunia luar
+              jalan_cerita:
+                jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu);
+                  ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan
+                  dari dunia luar
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

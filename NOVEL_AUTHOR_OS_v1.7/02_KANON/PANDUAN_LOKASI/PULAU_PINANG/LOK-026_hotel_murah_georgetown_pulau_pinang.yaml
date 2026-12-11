@@ -73,22 +73,23 @@ lokasi:
     boleh_ditambah:
     - tuala tambahan
     - selimut
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil queen
+      ruang: B1
       simpan: B1
       fungsi: tapak
       had: spring hotel
-      ruang: B1
+      keadaan: terpakai
     - nama: lantai
+      ruang: B1
       simpan: B1
       fungsi: alas
       had: jubin sejuk
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - tuala tambahan
     - selimut
-    risiko_utama: Hotel 2 bintang — dinding nipis; koridor lalu; resepsi bawah; bilik berkunci kad
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - Lampu neon + lampu jalan oren melintasi tingkap (atas dinding, atas kulit)
@@ -129,15 +130,19 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Hotel 2 bintang — dinding nipis; koridor lalu; resepsi bawah; bilik berkunci kad
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
-                polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang
-                awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+              jalan_cerita:
+                jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
+                  polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang
+                  awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

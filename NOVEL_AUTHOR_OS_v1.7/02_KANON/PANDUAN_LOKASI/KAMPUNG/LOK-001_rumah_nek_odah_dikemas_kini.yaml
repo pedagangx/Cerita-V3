@@ -200,27 +200,31 @@ lokasi:
     - baldi
     - lampu minyak
     - tikar mengkuang
-  objek_seks:
-    sedia:
+    intim:
     - nama: tilam
+      ruang: B3
       simpan: B2 dan B3
       fungsi: tapak utama
       had: nipis, papan berderak
-      ruang: B3
+      keadaan: terpakai
     - nama: kain batik
+      ruang: B1
       simpan: almari
       fungsi: penutup dan alas
       had: pendek, mudah terheret
-      ruang: B1
+      keadaan: terpakai
     - nama: minyak urut
+      ruang: RT
       simpan: meja ruang tamu
       fungsi: pelincir dan wangian
       had: melekit, perlu dilap
-      ruang: RT
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut
     - tuala bersih
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding kayu gelap berkilat minyak, mentol kuning 40W
@@ -300,13 +304,16 @@ lokasi:
           jalan_cerita:
             jalan_cerita:
               jalan_cerita:
-                jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
-                tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
-                per_watak:
-                  nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
-                  nazri: Murid yang kini mengajar; pusat novel
-                  rozita: Tempat hidup semula, bukan rumah suami
-                  habibah: Tempat bayar dengan tubuh, bukan rumah warak
+                jalan_cerita:
+                  jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
+                  tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
+                  per_watak:
+                    nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
+                    nazri: Murid yang kini mengajar; pusat novel
+                    rozita: Tempat hidup semula, bukan rumah suami
+                    habibah: Tempat bayar dengan tubuh, bukan rumah warak
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

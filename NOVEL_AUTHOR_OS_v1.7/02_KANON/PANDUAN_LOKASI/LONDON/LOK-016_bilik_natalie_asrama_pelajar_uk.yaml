@@ -70,23 +70,25 @@ lokasi:
     - bantal
     - tuala
     - selimut
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil bujang
+      ruang: B1
       simpan: B1
       fungsi: tapak sempit
       had: tilam nipis, spring bunyi
-      ruang: B1
+      keadaan: terpakai
     - nama: lantai
+      ruang: B1
       simpan: B1
       fungsi: alas
       had: keras
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - bantal
     - tuala
     - selimut
-    risiko_utama: Bilik ~10 m2; jiran dinding; bilik air kongsi
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Bilik kecil, sesak — katil bujang, meja, rak buku, tiada ruang lapang
@@ -141,17 +143,21 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor: []
+    nota: Bilik ~10 m2; jiran dinding; bilik air kongsi
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat
-                  dendam bermula
-                nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil
-                  dara Natalie, tempat dia mula berkuasa
+              jalan_cerita:
+                per_watak:
+                  natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat
+                    dendam bermula
+                  nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil
+                    dara Natalie, tempat dia mula berkuasa
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

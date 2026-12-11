@@ -66,22 +66,24 @@ lokasi:
     boleh_ditambah:
     - bantal
     - tuala
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil bujang
+      ruang: B1
       simpan: B1
       fungsi: tapak sempit
       had: single
-      ruang: B1
+      keadaan: terpakai
     - nama: lantai
+      ruang: B1
       simpan: B1
       fungsi: alas
       had: keras
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - bantal
     - tuala
-    risiko_utama: Bangunan sama LOK-013; jiran; koridor awam
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak
@@ -135,18 +137,22 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor: []
+    nota: Bangunan sama LOK-013; jiran; koridor awam
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
-                claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus
-                  mungkin datang
-                nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar;
-                  bau parfum mahal di bantal
+              jalan_cerita:
+                per_watak:
+                  marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
+                  claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus
+                    mungkin datang
+                  nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar;
+                    bau parfum mahal di bantal
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

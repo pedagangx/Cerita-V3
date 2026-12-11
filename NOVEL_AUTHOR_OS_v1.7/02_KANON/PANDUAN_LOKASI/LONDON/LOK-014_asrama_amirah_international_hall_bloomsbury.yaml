@@ -88,22 +88,24 @@ lokasi:
     boleh_ditambah:
     - bantal
     - tuala
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil bujang
+      ruang: B1
       simpan: B1
       fungsi: tapak sempit
       had: single
-      ruang: B1
+      keadaan: terpakai
     - nama: lantai
+      ruang: B1
       simpan: B1
       fungsi: alas
       had: keras
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - bantal
     - tuala
-    risiko_utama: 850 pelajar; koridor sibuk; dinding nipis
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - 'Bloomsbury: Daerah sastera dan akademik - seni bina Georgian, taman dataran, pintu batu'
@@ -164,15 +166,19 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor: []
+    nota: 850 pelajar; koridor sibuk; dinding nipis
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak
-                  Dato' di ruang biasa
+              jalan_cerita:
+                per_watak:
+                  nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak
+                    Dato' di ruang biasa
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

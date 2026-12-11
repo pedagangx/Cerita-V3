@@ -160,28 +160,30 @@ lokasi:
     - robe mandi
     - selimut tebal
     - bantal satin
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil king
+      ruang: B1
       simpan: B1
       fungsi: tapak luas
       had: spring lembut
-      ruang: B1
+      keadaan: terpakai
     - nama: sofa mewah
+      ruang: RT
       simpan: ruang tamu
       fungsi: ruang alternatif
       had: luas, rendah
-      ruang: RT
+      keadaan: terpakai
     - nama: tab mandi
+      ruang: BA1
       simpan: BA1
       fungsi: rendam
       had: licin bila basah
-      ruang: BA1
+      keadaan: terpakai
     cadangan:
     - robe mandi
     - selimut tebal
     - bantal satin
-    risiko_utama: Kamera pagar; ibu bapa di rumah; pembantu rumah; kawasan elit bermata
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - Rumah besar mewah — seni bina moden, kemas, penanda status
@@ -242,15 +244,19 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Kamera pagar; ibu bapa di rumah; pembantu rumah; kawasan elit bermata
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie;
-                  tempat dia berhadapan dengan kuasa ekonomi dan status
+              jalan_cerita:
+                per_watak:
+                  nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan
+                    Maggie; tempat dia berhadapan dengan kuasa ekonomi dan status
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

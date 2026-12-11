@@ -62,22 +62,24 @@ lokasi:
     boleh_ditambah:
     - tuala
     - selimut nipis
-  objek_seks:
-    sedia:
+    intim:
     - nama: sejadah
+      ruang: RS
       simpan: RS
       fungsi: alas
       had: nipis, lantai simen sejuk
-      ruang: RS
+      keadaan: terpakai
     - nama: bilik air wuduk
+      ruang: TW
       simpan: TW
       fungsi: ruang basah
       had: sempit, licin
-      ruang: TW
+      keadaan: terpakai
     cadangan:
     - tuala
     - selimut nipis
-    risiko_utama: Suci — perlu wuduk; azan boleh memutuskan; jemaah subuh; pintu tidak berkunci
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding batu kelabu, bumbung biru tua
@@ -120,17 +122,21 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor: []
+    nota: Suci — perlu wuduk; azan boleh memutuskan; jemaah subuh; pintu tidak berkunci
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun
-                  yang tidak ikhlas
-                nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
-                halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+              jalan_cerita:
+                per_watak:
+                  nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun
+                    yang tidak ikhlas
+                  nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
+                  halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

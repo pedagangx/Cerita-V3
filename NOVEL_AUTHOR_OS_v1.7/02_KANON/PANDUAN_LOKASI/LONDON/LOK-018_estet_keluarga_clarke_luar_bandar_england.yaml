@@ -162,28 +162,31 @@ lokasi:
     - selimut bulu
     - lilin
     - robe
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil empat tiang
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: tinggi, tirai katil
-      ruang: B1
+      keadaan: terpakai
     - nama: permaidani
+      ruang: RT
       simpan: ruang tamu
       fungsi: alas
       had: tebal
-      ruang: RT
+      keadaan: terpakai
     - nama: tab mandi
+      ruang: BA1
       simpan: BA1
       fungsi: rendam
       had: logam, licin
-      ruang: BA1
+      keadaan: terpakai
     cadangan:
     - selimut bulu
     - lilin
     - robe
-    risiko_utama: Estet besar — bunyi bergema; tangga berbunyi; keluarga lain boleh ada; jauh dari bantuan
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Rumah besar batu — Georgian/Victorian, tingkap tinggi, cerobong — penanda bangsawan
@@ -245,17 +248,21 @@ lokasi:
   risiko_intim:
     tahap: RENDAH
     faktor: []
+    nota: Estet besar — bunyi bergema; tangga berbunyi; keluarga lain boleh ada; jauh dari bantuan
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet
-                  = beban dan kasih
-                nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta
-                  dan kehilangan
+              jalan_cerita:
+                per_watak:
+                  sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak;
+                    estet = beban dan kasih
+                  nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta
+                    dan kehilangan
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

@@ -66,22 +66,23 @@ lokasi:
     boleh_ditambah:
     - selimut
     - tuala
-  objek_seks:
-    sedia:
+    intim:
     - nama: kerusi baris belakang
+      ruang: BR
       simpan: BR
       fungsi: duduk gelap
       had: sempit, lengan tetap
-      ruang: BR
+      keadaan: terpakai
     - nama: bilik air belakang
+      ruang: BC
       simpan: BC
       fungsi: berdiri
       had: sempit
-      ruang: BC
+      keadaan: terpakai
     cadangan:
     - selimut
     - tuala
-    risiko_utama: Gelap tetapi ada penonton lain; kipas dan projektor menutup bunyi; lorong orang lalu
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - cahaya skrin kelip-kelip atas muka penonton; beam projektor dengan habuk
@@ -112,18 +113,22 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Gelap tetapi ada penonton lain; kipas dan projektor menutup bunyi; lorong orang lalu
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              jalan_cerita: Ruang gelap awam di bandar — tempat duduk bersebelahan memaksa jarak dekat tanpa perlu
-                bercakap; filem menutup bunyi dan muka
-              tema: Kegelapan yang memberi keberanian dan menyembunyikan muka
-              per_watak:
-                nazri: Panggung = dunia luar kampung, kebebasan bandar yang belum dia kenal
-                faridah: Panggung = tempat keluar dari rumah; alasan sah untuk berdua
+              jalan_cerita:
+                jalan_cerita: Ruang gelap awam di bandar — tempat duduk bersebelahan memaksa jarak dekat tanpa perlu
+                  bercakap; filem menutup bunyi dan muka
+                tema: Kegelapan yang memberi keberanian dan menyembunyikan muka
+                per_watak:
+                  nazri: Panggung = dunia luar kampung, kebebasan bandar yang belum dia kenal
+                  faridah: Panggung = tempat keluar dari rumah; alasan sah untuk berdua
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

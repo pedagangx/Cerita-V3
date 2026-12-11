@@ -190,27 +190,31 @@ lokasi:
     - tikar
     - kain batik
     - tuala
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: single, rendah
-      ruang: B1
+      keadaan: terpakai
     - nama: tikar
+      ruang: RT
       simpan: ruang tamu
       fungsi: alas
       had: nipis
-      ruang: RT
+      keadaan: terpakai
     - nama: kain batik
+      ruang: B1
       simpan: almari
       fungsi: penutup
       had: pendek
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut
     - tuala bersih
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding papan, cat pudar — peneroka asal
@@ -313,10 +317,13 @@ lokasi:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
-                nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin
-                  ada, Salina mungkin sedar
+              jalan_cerita:
+                per_watak:
+                  naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
+                  nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin
+                    ada, Salina mungkin sedar
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

@@ -118,28 +118,31 @@ lokasi:
     - tuala besar
     - selimut
     - bantal tambahan
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil besar
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: cadar putih, spring
-      ruang: B1
+      keadaan: terpakai
     - nama: permaidani
+      ruang: RT
       simpan: ruang tamu
       fungsi: alas lantai
       had: tebal, kesat
-      ruang: RT
+      keadaan: terpakai
     - nama: tab mandi
+      ruang: BA1
       simpan: BA1
       fungsi: rendam
       had: dalam, licin
-      ruang: BA1
+      keadaan: terpakai
     cadangan:
     - tuala besar
     - selimut
     - bantal tambahan
-    risiko_utama: Tuan rumah di lantai bawah; dinding lama; jalan senyap tetapi berhampiran kampus
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     bau:
     - kayu gelap
@@ -168,13 +171,17 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor: []
+    nota: Tuan rumah di lantai bawah; dinding lama; jalan senyap tetapi berhampiran kampus
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+              jalan_cerita:
+                jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

@@ -187,27 +187,31 @@ lokasi:
     - sejadah
     - tuala
     - bantal tambahan
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil
+      ruang: B1
       simpan: B1
       fungsi: tapak utama
       had: single, rendah
-      ruang: B1
+      keadaan: terpakai
     - nama: sejadah
+      ruang: B1
       simpan: almari
       fungsi: alas
       had: nipis
-      ruang: B1
+      keadaan: terpakai
     - nama: kain sembahyang
+      ruang: B1
       simpan: almari
       fungsi: penutup
       had: labuh
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - bantal tambahan
     - selimut
     - tuala bersih
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding cat putih bersih, kemas — cat ubah suai
@@ -311,11 +315,14 @@ lokasi:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik
-                  kemenyan
-                nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai
-                  saksi
+              jalan_cerita:
+                per_watak:
+                  habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik
+                    kemenyan
+                  nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai
+                    saksi
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

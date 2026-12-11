@@ -114,8 +114,8 @@ def bahagian_kanon_adegan(pakej: dict) -> str:
             teks.append(f"- risiko {r.get('tahap')}: {', '.join(map(str, r.get('faktor') or []))}")
         if lok.get('prop_sedia'):
             teks.append(f"- prop: {', '.join(map(str, lok['prop_sedia']))}")
-        if lok.get('objek_seks'):
-            teks.append(f"- objek seks: {', '.join(map(str, lok['objek_seks']))}")
+        if (lok.get('prop') or {}).get('intim'):
+            teks.append(f"- objek intim: {', '.join(map(str, (x.get('nama') for x in lok['prop']['intim'])))}")
 
     if b:
         teks.append('\n### Benih tertangguh\n')

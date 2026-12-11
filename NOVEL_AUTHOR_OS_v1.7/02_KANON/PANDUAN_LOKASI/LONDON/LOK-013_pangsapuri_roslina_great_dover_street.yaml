@@ -96,23 +96,25 @@ lokasi:
     - bantal
     - tuala
     - selimut nipis
-  objek_seks:
-    sedia:
+    intim:
     - nama: katil bujang
+      ruang: B1
       simpan: B1
       fungsi: tapak sempit
       had: single, spring bunyi
-      ruang: B1
+      keadaan: terpakai
     - nama: lantai
+      ruang: B1
       simpan: B1
       fungsi: ruang tambahan
       had: keras
-      ruang: B1
+      keadaan: terpakai
     cadangan:
     - bantal
     - tuala
     - selimut nipis
-    risiko_utama: Asrama 769 bilik; jiran sebelah dinding nipis; kunci kad; bunyi koridor
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak tetapi bersih
@@ -171,17 +173,21 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor: []
+    nota: Asrama 769 bilik; jiran sebelah dinding nipis; kunci kad; bunyi koridor
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              per_watak:
-                roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu
-                  bilik
-                nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar
-                  di bawah jagaan rasmi
+              jalan_cerita:
+                per_watak:
+                  roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu
+                    bilik
+                  nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar
+                    di bawah jagaan rasmi
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null

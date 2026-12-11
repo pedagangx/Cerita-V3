@@ -139,7 +139,6 @@ def penukar(fail: Path, peta: dict) -> dict:
             "penerangan_fizikal": (lk.get("penerangan_fizikal") or [])[:6],
             "pelan_lantai": pelan or None,
             "prop": _prop(lk),
-            "objek_seks": lk.get("objek_seks") or {"sedia": [], "cadangan": [], "risiko_utama": None},
             "ciri_sensori": lk.get("ciri_sensori") or {},
             "akses": lk.get("akses") or {},
             "pintu_keluar": lk.get("pintu_keluar") or [],

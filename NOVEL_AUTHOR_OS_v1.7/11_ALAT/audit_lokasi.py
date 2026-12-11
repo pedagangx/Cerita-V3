@@ -130,7 +130,7 @@ for p in fail:
 
     # L
     wajib = ['pencetus', 'nama_lokasi', 'jenis', 'zon', 'privasi', 'penerangan_fizikal',
-             'pelan_lantai', 'prop', 'objek_seks', 'ciri_sensori', 'akses',
+             'pelan_lantai', 'prop', 'ciri_sensori', 'akses',
              'pintu_keluar', 'garis_pandang', 'risiko_intim', 'fungsi_naratif']
     hilang = [k for k in wajib if not lk.get(k)]
     if hilang:
@@ -161,7 +161,7 @@ for p in fail:
 
     # M
     for o in list((lk.get('prop') or {}).get('ada') or []) + \
-             list((lk.get('objek_seks') or {}).get('sedia') or []):
+             list((lk.get('prop') or {}).get('intim') or []):
         r = o.get('ruang')
         if r and r != 'LUAR' and r not in ids:
             laporan['M_PROP_RUANG_TIDAK_WUJUD'].append(f'{nf}: {o.get("nama")} di {r}')
@@ -226,7 +226,7 @@ for p in fail:
     # J
     ris = lk.get('risiko_intim') or {}
     if lk.get('privasi') is not None and int(lk['privasi']) <= 2 and \
-            (lk.get('objek_seks') or {}).get('sedia') and not ris.get('sengaja'):
+            (lk.get('prop') or {}).get('intim') and not ris.get('sengaja'):
         laporan['J_OBJEK_INTIM_PRIVASI_RENDAH'].append(f'{nf}: privasi {lk["privasi"]}')
 
     # N

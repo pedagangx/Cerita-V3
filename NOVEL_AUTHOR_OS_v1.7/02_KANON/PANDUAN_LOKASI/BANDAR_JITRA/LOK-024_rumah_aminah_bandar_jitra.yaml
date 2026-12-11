@@ -147,28 +147,30 @@ lokasi:
     - cerek
     - cawan
     - kain sembahyang
-  objek_seks:
-    sedia:
+    intim:
     - nama: sofa kulit keras
+      ruang: RT
       simpan: ruang tamu
       fungsi: duduk rapat, sokongan badan
       had: keras, berkeriut
-      ruang: RT
+      keadaan: terpakai
     - nama: sejadah
+      ruang: B1
       simpan: almari
       fungsi: alas lantai
       had: nipis, mudah berkedut
-      ruang: B1
+      keadaan: terpakai
     - nama: langsir
+      ruang: LUAR
       simpan: tingkap
       fungsi: penutup pandangan
       had: nipis, tidak penuh
-      ruang: LUAR
+      keadaan: terpakai
     cadangan:
     - bantal kecil
     - selimut lipat
     - tuala besar
-    risiko_utama: Rumah bertingkap depan terus ke jalan; suami ustaz boleh pulang; jiran guru mengenal kereta
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - cat berkeping
@@ -221,17 +223,21 @@ lokasi:
   risiko_intim:
     tahap: TINGGI
     faktor: []
+    nota: Rumah bertingkap depan terus ke jalan; suami ustaz boleh pulang; jiran guru mengenal kereta
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
             jalan_cerita:
-              jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
-              tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
-              per_watak:
-                aminah: pemilik ruang, guru yang tidur dengan murid
-                nazri: tetamu lelaki di rumah guru
+              jalan_cerita:
+                jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
+                tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
+                per_watak:
+                  aminah: pemilik ruang, guru yang tidur dengan murid
+                  nazri: tetamu lelaki di rumah guru
+              tema: null
+              per_watak: {}
             tema: null
             per_watak: {}
           tema: null
