@@ -208,3 +208,52 @@ dewasa_keintiman_minimum: 18
 dasar_tidak_diketahui_umur: BLOK_DEWASA_ADEGAN
 nota_seeding: Diisi 29 Nov 2026 daripada `kelahiran_tarikh` dalam 02_KANON/PANDUAN_WATAK/. Umur dikira pada tarikh
   sauh cerita 1996-02-28. Jangan tulis umur secara manual — ubah `kelahiran_tarikh` dan jalankan semula pengiraan.
+penyesuai_versi:
+  versi_skema: 1.0.0
+  nota: Rekod di bawah kekal bertandatangan. Kunci memakai penomboran LAMA. Baca melalui peta_baharu. Jangan tulis
+    semula rekod.
+  asas: A13 DISEMBER-PENUNGGU-005-C
+  ganti_dengan: Peta ini hanya bacaan; bila pengarang meluluskan, tulis semula bolehlah dibuat.
+  peta_baharu:
+    WATAK-001: WATAK-001
+    WATAK-002: WATAK-002
+    WATAK-003: WATAK-004
+    WATAK-004: WATAK-005
+    WATAK-005: WATAK-003
+    WATAK-006: WATAK-006
+    WATAK-007: WATAK-026
+    WATAK-008: WATAK-007
+    WATAK-009: WATAK-011
+    WATAK-010: WATAK-012
+    WATAK-011: WATAK-013
+    WATAK-012: WATAK-014
+    WATAK-013: WATAK-017
+    WATAK-014: WATAK-018
+    WATAK-015: WATAK-019
+    WATAK-016: WATAK-020
+    WATAK-017: WATAK-016
+    WATAK-018: WATAK-015
+    WATAK-019: WATAK-022
+    WATAK-020: WATAK-032
+    WATAK-021: WATAK-034
+    WATAK-022: WATAK-037
+    WATAK-023: WATAK-027
+    WATAK-024: WATAK-024
+    WATAK-025: WATAK-025
+    WATAK-026: WATAK-028
+    WATAK-027: WATAK-036
+    WATAK-028: WATAK-033
+    WATAK-029: WATAK-031
+    WATAK-030: WATAK-029
+    WATAK-031: WATAK-023
+    WATAK-032: WATAK-038
+    WATAK-033: WATAK-040
+    WATAK-034: WATAK-030
+    WATAK-035: WATAK-009
+    WATAK-036: WATAK-010
+    WATAK-037: WATAK-008
+    WATAK-038: WATAK-041
+    WATAK-039: WATAK-039
+  hilang_dalam_rekod_lama:
+  - WATAK-040
+  - WATAK-041

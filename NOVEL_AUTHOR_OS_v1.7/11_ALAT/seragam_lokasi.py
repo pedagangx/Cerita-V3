@@ -1,3 +1,7 @@
+"""Pukal DIBEKUKAN sehingga pemotongan dibaiki (A14c DISEMBER-PENUNGGU-005-C).
+
+Jangan jalankan mod pukal pada peta v6 sebelum pemotongan dibaiki.
+"""
 #!/usr/bin/env python3
 """Seragamkan fail lokasi kepada SKEMA_LOKASI_V2.
 

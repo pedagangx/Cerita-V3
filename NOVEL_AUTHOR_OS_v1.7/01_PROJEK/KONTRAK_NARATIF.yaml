@@ -166,9 +166,9 @@ pov_hibrid_intim:
   suara_dalaman_wanita: hanya pada detik dinding runtuh dan detik klimaks
   maks_ayat: 2
   format: italik
-resolusi_persetujuan: BREK dilangkau bermaksud larangan dalaman kalah kepada RASA; keupayaan berhenti tidak pernah
-  hilang. Setiap adegan intim mengandungi satu detik jelas di mana watak boleh berhenti dan tidak berhenti — itu
-  persetujuannya.
+resolusi_persetujuan: 'Lalai: BREK dilangkau bermaksud larangan dalaman kalah kepada RASA; keupayaan berhenti tidak
+  pernah hilang. Setiap adegan intim mengandungi satu detik jelas di mana watak boleh berhenti dan tidak berhenti
+  — itu persetujuannya.'
 kecenderungan_amirah:
   nikah: Nazri berkahwin sekali sahaja; Amirah isteri pertama dan tunggal; tiada madu sah
   wanita_lain: seks tanpa nikah
@@ -182,3 +182,10 @@ formula_klimaks_wanita:
   kuasa: SEKS-041v2
 janji_panas: 5
 janji_panas_nota: Aras panas tertinggi yang dijanjikan novel. Setiap adegan mesti <= nilai ini. 1-5 ikut ATURAN_TAHAP_PANAS.
+kategori_persetujuan:
+  lalai: PERSETUJUAN_AKTIF
+  kategori_khas: KEHILANGAN_AGENSI
+  syarat_khas: Brek dilangkau sepenuhnya (tubuh mendahului keputusan, tanpa detik berhenti) HANYA dibenarkan bagi
+    adegan berkategori KEHILANGAN_AGENSI yang diluluskan pengarang satu-satu.
+  daftar_adegan_diluluskan: []
+  kuasa: P1(c) DISEMBER-PENUNGGU-005-C

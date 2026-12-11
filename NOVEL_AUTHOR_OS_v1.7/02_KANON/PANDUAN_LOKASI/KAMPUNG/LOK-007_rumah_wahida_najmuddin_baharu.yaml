@@ -463,12 +463,14 @@ lokasi:
     varian_rumah: 3
     id_lot: R151
     sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+    fasa_1_1996: Wahida dan ayahnya; Najmuddin belum menetap (nikah November 1996)
   bilik_dan_penghuni:
   - ruang: B1
-    fasa_1_1996: Wahida dan Najmuddin
+    fasa_1_1996: Wahida (Najmuddin RANCANGAN sahaja — nikah November 1996)
     nota_kerja_london_belum_bermula: Wahida; suami bersyarat
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Suami isteri tanpa cinta; berkahwin untuk menutup malu
+    nota: Bilik Wahida. Najmuddin belum menetap sebelum nikah Nov 1996; selepas nikah barulah suami isteri tanpa
+      cinta.
   - ruang: B2
     fasa_1_1996: Ayah Wahida
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
@@ -545,3 +547,7 @@ lokasi:
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, B3, BA1) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
+  geometri_jiran:
+    R132_ke_R151: 30.0 m barat-timur, belakang-ke-belakang, pertindih y penuh 20.12 m
+    status_label: SAH — disahkan daripada sempadan peta v6
+    asas: B16 / A9 / DISEMBER-PETA-FELDA-108

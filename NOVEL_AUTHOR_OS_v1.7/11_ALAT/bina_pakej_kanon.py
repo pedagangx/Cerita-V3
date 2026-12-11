@@ -17,6 +17,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 import yaml
+from penyelesai_keadaan import pengetahuan
 
 AKAR = Path(__file__).resolve().parents[1]
 CERTA = AKAR.parent / "Cerita"
@@ -42,9 +43,12 @@ def masa_lerai(nilai: str | None) -> datetime | None:
     if not nilai:
         return None
     teks = str(nilai).strip()[:10]
-    for corak in ("%Y-%m-%d", "%Y-%m", "%Y"):
+    # Panjang sasaran mengikut format, bukan len(corak): "%Y-%m" hanya 5 aksara.
+    for corak, panjang in (("%Y-%m-%d", 10), ("%Y-%m", 7), ("%Y", 4)):
+        if len(teks) < panjang:
+            continue
         try:
-            return datetime.strptime(teks[: len(corak)], corak)
+            return datetime.strptime(teks[:panjang], corak)
         except ValueError:
             continue
     return None
@@ -81,11 +85,11 @@ def watak(wid: str, masa: str | None, peranan: str) -> dict | None:
             if wid not in pemilik:
                 tak.append(teks)
                 continue
-            kapan = (pemilik[wid] or {}).get("diperoleh_pada")
-            # Penapis masa: fakta yang diperoleh selepas masa adegan belum diketahui.
-            if kapan and masa and not _masa_tercapai(kapan, masa):
-                tak.append(f"{teks} (diperoleh kemudian: {kapan})")
+            status, sebab = pengetahuan(butir, wid, masa)
+            if status != "TAHU":
+                tak.append(f"{teks} ({sebab})")
                 continue
+            kapan = (pemilik[wid] or {}).get("diperoleh_pada")
             tahu.append(f"{teks} (diperoleh {kapan})" if kapan else teks)
     return {
         "id": wid,
