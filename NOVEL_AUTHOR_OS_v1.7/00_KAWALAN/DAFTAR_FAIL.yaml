@@ -1,6 +1,6 @@
 id_daftar: FAIL-DAFTAR-1
 versi: 1.7.0
-masa_dijana: '2026-12-11'
+masa_dijana: '2026-12-12'
 dijana_oleh: 11_ALAT/bina_semula_daftar.py
 peraturan:
 - setiap fail fizikal muncul tepat sekali
@@ -3991,6 +3991,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - sistem_pengarang.py
+- id_dokumen: FAIL-09-REKOD-AUDIT-SILANG-2026-12-12-YAML
+  laluan_fail: 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+  kelas_kandungan: REKOD
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 08_PENGESAH/sahkan_sistem.py
 - id_dokumen: FAIL-09-REKOD-BENCHMARK-KONTEKS-V16-JSON
   laluan_fail: 09_REKOD/BENCHMARK_KONTEKS_V16.json
   kelas_kandungan: MODUL_V16

@@ -82,6 +82,7 @@ LALAI_METADATA = {
     '10_UJIAN/uji_jadual_faridah.py': ('UJIAN', 'KANON', ['02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml']),
     '09_REKOD/SEJARAH/': ('REKOD', 'PROJEK', ['11_ALAT/kitar_hayat_artifak.py']),
     '09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml': ('REKOD', 'PROJEK', ['10_UJIAN/rintis_neutral_wp10.py']),
+    '09_REKOD/AUDIT-SILANG-2026-12-12.yaml': ('REKOD', 'SISTEM', ['08_PENGESAH/sahkan_sistem.py']),
     '09_REKOD/WP0_SEMAKAN_TANDA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/audit_lokasi.py']),
     '09_REKOD/semak_bahasa_bab09_v16.yaml': ('REKOD', 'PROJEK', ['11_ALAT/penyemak_bahasa_melayu.py']),
     '02_KANON/PETA_FASA_LOKASI.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_NOVEL.yaml', '02_KANON/TAKWIM_KRONOLOGI.yaml']),
