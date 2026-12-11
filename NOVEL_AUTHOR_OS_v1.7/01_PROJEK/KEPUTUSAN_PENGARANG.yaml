@@ -79,6 +79,21 @@ keputusan:
   sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C9
   mempengaruhi:
   - 01_PROJEK/NOTA_KERJA_LIMA_BAHAGIAN.yaml
+- id_keputusan: DISEMBER-WATAK-118
+  tarikh: '2026-12-11'
+  keputusan: 'KANUN PSIKOLOGI FARIDAH + MEGAT. Faridah: Megat sentiasa membandingkan Halimah dengan Faridah semasa
+    bersama Faridah; dalam fikiran Faridah sahaja dia yakin Megat masih sayang Halimah dan Halimah mampu memuaskan
+    nafsu Megat. Nazri anak Megat yang paling bijak tetapi anak Halimah; Faridah mahu rampas apa yang Halimah miliki
+    sebagai balas dendam, termasuk Nazri. Satu-satunya cara mendapatkan Nazri ialah melalui tawaran tubuhnya sendiri.
+    Faridah tahu Nazri ada banyak duit, lebih daripada Megat, dan mampu memberi kemewahan. Dia tidak tahu tentang
+    ilmu Nazri; ilmu dan nafsu hanya membantu Halimah membalas dendam, dengan harapan tersembunyi Faridah sendiri
+    supaya Megat ceraikan dia. Megat tidak tahu dan tidak peduli; perkahwinan kedua ialah kesilapan kerana Faridah
+    terlalu meminta barangan mewah. Lapisan rampasan-status diletak di atas psikologi_madu sedia ada. Megat: perbandingan
+    sebagai tabiat cakar ulit; kesilapan diakui dalam fikiran sahaja, motif tertutup.'
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C5
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml
 skema:
   id_keputusan: DISEMBER-000
   soalan: ''
