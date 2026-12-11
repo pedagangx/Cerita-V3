@@ -1,6 +1,6 @@
 id_dokumen: PEMETAAN-LOKASI
 versi: DISEMBER-LOK-001
-status: DILULUSKAN
+status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
 keputusan_pengarang:
@@ -8,6 +8,7 @@ keputusan_pengarang:
   nombor: kekal kod yang tidak bercanggah band; hanya yang bercanggah dipindah
   diluluskan_pada: '2026-12-11'
   kuasa: DISEMBER-PENUNGGU-002v3
+  id_keputusan: DISEMBER-LOK-112
 nota: Kod LOK-xxx ialah id teknikal sahaja — tidak muncul dalam prosa atau rujukan silang.
 pemetaan:
   '011':
