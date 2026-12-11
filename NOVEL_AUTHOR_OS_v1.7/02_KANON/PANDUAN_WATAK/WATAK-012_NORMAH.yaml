@@ -59,4 +59,10 @@ watak:
     rujuk: ARC-HABIBAH-NORMAH
     status: DITANGGUH_KE_B3
     jangan_aktif_sebelum: B3
+  syak_kebenaran:
+    status: mengesyaki, bukan tahu
+    objek: adik bongsunya mungkin anak Nazri
+    tindakan: berdepan Nazri dan Habibah
+    hasil: kedua-duanya berdalih; tiada jawapan
+    kesan: syak kekal seumur hidup
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'
