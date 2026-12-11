@@ -298,13 +298,16 @@ lokasi:
       jalan_cerita:
         jalan_cerita:
           jalan_cerita:
-            jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
-            tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
-            per_watak:
-              nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
-              nazri: Murid yang kini mengajar; pusat novel
-              rozita: Tempat hidup semula, bukan rumah suami
-              habibah: Tempat bayar dengan tubuh, bukan rumah warak
+            jalan_cerita:
+              jalan_cerita: Pusat novel — penurunan ilmu, rawatan, intim pertama
+              tema: Rumah sebagai sekolah dan bilik tidur serentak; siang sembuh, malam berdosa
+              per_watak:
+                nek_odah: Pemilik ruang, penjaga rahsia, mengawasi dari kerusi rotan
+                nazri: Murid yang kini mengajar; pusat novel
+                rozita: Tempat hidup semula, bukan rumah suami
+                habibah: Tempat bayar dengan tubuh, bukan rumah warak
+          tema: null
+          per_watak: {}
         tema: null
         per_watak: {}
       tema: null

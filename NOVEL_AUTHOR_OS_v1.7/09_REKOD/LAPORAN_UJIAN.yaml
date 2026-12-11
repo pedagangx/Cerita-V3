@@ -1,8 +1,8 @@
 id_laporan: UJI-V16-GABUNGAN
 versi: 1.7.0
-masa: '2026-12-11T02:56:23.275161+00:00'
+masa: '2026-12-11T03:14:50.751294+00:00'
 status: LULUS
-lulus: 267
+lulus: 269
 gagal: 0
 kumpulan:
 - fail: LAPORAN_STRUKTUR_WARISAN.yaml
@@ -11,7 +11,7 @@ kumpulan:
   gagal: 0
 - fail: LAPORAN_REGRESI_V16.json
   status: LULUS
-  lulus: 99
+  lulus: 101
   gagal: 0
 - fail: LAPORAN_KELUARAN_V16.json
   status: LULUS

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Regresi neutral dalam salinan sementara; tidak meminda kanun projek sebenar."""
-import copy,json,os,shutil,subprocess,sys,tempfile,unittest,uuid,zipfile
+import copy,glob,json,os,shutil,subprocess,sys,tempfile,unittest,uuid,zipfile
 from pathlib import Path
 from datetime import datetime,timedelta,timezone
 ROOT=Path(__file__).resolve().parents[1]
@@ -360,6 +360,32 @@ s.urus_fail({'12_RINTIS/pelaksanaan/UT-V16/a.txt':'NEW-A','12_RINTIS/pelaksanaan
   pulihkan();pair=tuple((ROOT/f'{TEST}/{x}.txt').read_text() for x in ('a','b'));self.assertIn(pair,[('OLD-A','OLD-B'),('NEW-A','NEW-B')]);pulihkan();self.assertEqual(pair,tuple((ROOT/f'{TEST}/{x}.txt').read_text() for x in ('a','b')))
  setattr(Regresi,'test_F14_crash_boundary_'+str(boundary),run)
 
+class PengawalProp(unittest.TestCase):
+ """Prop lokasi mesti sampai ke pakej konteks.
+
+ DISEMBER-LOK-001: seragam_lokasi pernah membaca nama medan lama (prop_sedia)
+ dan menulis prop kosong pada semua fail tanpa satu pun ujian gagal.
+ """
+
+ def _fail(self):
+  return sorted(glob.glob(str(ROOT/'02_KANON/PANDUAN_LOKASI/**/LOK-*.yaml'),recursive=True))
+
+ def test_prop_ada_tidak_kosong(self):
+  kosong=[]
+  for p in self._fail():
+   d=a.baca_yaml(Path(p))
+   if not ((d.get('lokasi') or {}).get('prop') or {}).get('ada'):
+    kosong.append(Path(p).name)
+  self.assertEqual(kosong,[],f'prop.ada kosong: {kosong}')
+
+ def test_pakej_membawa_prop(self):
+  import bina_pakej_kanon as bpk
+  lid=Path(self._fail()[0]).name[:7]
+  data=bpk.lokasi(lid)
+  self.assertIsNotNone(data)
+  self.assertTrue(data['prop_sedia'],f'prop_sedia kosong dalam pakej untuk {lid}')
+
+
 class Results(unittest.TextTestResult):
  def __init__(self,*args,**kwargs):super().__init__(*args,**kwargs);self.records=[]
  def addSuccess(self,test):super().addSuccess(test);self.records.append({'id_uji':test._testMethodName,'status':'LULUS'})
@@ -384,7 +410,7 @@ def main():
    report=target/'09_REKOD/LAPORAN_REGRESI_V16.json'
    if report.exists():shutil.copy2(report,ROOT/'09_REKOD/LAPORAN_REGRESI_V16.json')
    return proc.returncode
- suite=unittest.defaultTestLoader.loadTestsFromTestCase(Regresi)
+ suite=unittest.TestSuite([unittest.defaultTestLoader.loadTestsFromTestCase(Regresi),unittest.defaultTestLoader.loadTestsFromTestCase(PengawalProp)])
  runner=unittest.TextTestRunner(verbosity=2,resultclass=Results);result=runner.run(suite)
  data={'versi':(ROOT/'VERSI').read_text().strip(),'masa':datetime.now(timezone.utc).isoformat(),'status':'LULUS' if result.wasSuccessful() else 'GAGAL','lulus':len([x for x in result.records if x['status']=='LULUS']),'gagal':len(result.failures)+len(result.errors),'ujian':result.records,'mod':'DETERMINISTIK_NEUTRAL_DALAM_SALINAN','ujian_model_langsung':False}
  write('09_REKOD/LAPORAN_REGRESI_V16.json',json.dumps(data,ensure_ascii=False,indent=2));return 0 if result.wasSuccessful() else 1

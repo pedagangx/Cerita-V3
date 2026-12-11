@@ -1,8 +1,8 @@
 {
   "versi": "1.7.0",
-  "masa": "2026-12-11T02:56:06.607161+00:00",
+  "masa": "2026-12-11T03:14:35.898087+00:00",
   "status": "LULUS",
-  "lulus": 99,
+  "lulus": 101,
   "gagal": 0,
   "ujian": [
     {
@@ -399,6 +399,14 @@
     },
     {
       "id_uji": "test_lifecycle_resit_protected",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_pakej_membawa_prop",
+      "status": "LULUS"
+    },
+    {
+      "id_uji": "test_prop_ada_tidak_kosong",
       "status": "LULUS"
     }
   ],

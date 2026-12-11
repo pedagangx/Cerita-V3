@@ -214,9 +214,12 @@ lokasi:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
-          per_watak:
-            nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie;
-              tempat dia berhadapan dengan kuasa ekonomi dan status
+          jalan_cerita:
+            per_watak:
+              nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan Maggie;
+                tempat dia berhadapan dengan kuasa ekonomi dan status
+          tema: null
+          per_watak: {}
         tema: null
         per_watak: {}
       tema: null

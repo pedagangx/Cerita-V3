@@ -83,6 +83,7 @@ LALAI_METADATA = {
     '09_REKOD/REKOD_PELAKSANAAN_MODEL.yaml': ('REKOD', 'PROJEK', ['11_ALAT/penyesuai_luaran_manual.py']),
     '09_REKOD/JURNAL_URUS_NIAGA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/pengurus_urus_niaga_perubahan.py']),
     '10_UJIAN/uji_pelaksanaan_v15.py': ('UJI', 'SISTEM', ['10_UJIAN/jalankan_ujian.py']),
+    '10_UJIAN/uji_prop_pakej.py': ('UJI', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py', '02_KANON/PANDUAN_LOKASI.yaml']),
     '11_ALAT/pencari_artifak.py': ('ALAT', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
     '11_ALAT/kitar_hayat_artifak.py': ('ALAT', 'SISTEM', ['00_KAWALAN/DASAR_KITAR_HAYAT.yaml', 'sistem_pengarang.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
     '11_ALAT/pembina_pakej_konteks.py': ('ALAT', 'SISTEM', ['sistem_pengarang.py', '04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml', '10_UJIAN/uji_pelaksanaan_v15.py']),

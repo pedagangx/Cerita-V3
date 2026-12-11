@@ -156,9 +156,12 @@ lokasi:
     jalan_cerita:
       jalan_cerita:
         jalan_cerita:
-          per_watak:
-            nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato'
-              di ruang biasa
+          jalan_cerita:
+            per_watak:
+              nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato'
+                di ruang biasa
+          tema: null
+          per_watak: {}
         tema: null
         per_watak: {}
       tema: null
