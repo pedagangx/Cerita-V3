@@ -58,6 +58,17 @@ keputusan:
   - 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
   - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
   - 00_KAWALAN/MATRIKS_PANGGILAN.yaml
+- id_keputusan: DISEMBER-PLOT-120
+  tarikh: '2026-12-11'
+  keputusan: 'ARC B3 FARIDAH — PERTELANGKAHAN MEMUNCAK DAN AMBIL KESEMPATAN (nota kerja). Urutan: kemunculan semula
+    pertama di majlis keluarga tanpa kontak intim; pertelingkahan Halimah-Faridah memuncak; Halimah memberitahu
+    Nazri dan Nazri berjanji melakukan sesuatu; Nazri ambil kesempatan, hubungan dan seks berulang, intim pertama
+    dalam jendela Selasa/Khamis, corak malam tetap terbentuk. Motif: janji kepada ibu menjadi topeng bagi keseronokan.
+    Nota kerja sahaja — dilarang dinyatakan dalam prosa.'
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C8
+  mempengaruhi:
+  - 02_KANON/ARC_WATAK/ARC-033.yaml
+  - 01_PROJEK/NOTA_KERJA_LIMA_BAHAGIAN.yaml
 skema:
   id_keputusan: DISEMBER-000
   soalan: ''
