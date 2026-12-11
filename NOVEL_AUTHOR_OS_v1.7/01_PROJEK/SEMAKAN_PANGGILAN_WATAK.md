@@ -1,7 +1,8 @@
 # SEMAKAN NAMA PANGGILAN WATAK — Segitiga Larangan
 
 Tarikh: 29 Nov 2026
-Status: **MENUNGGU KEPUTUSAN PENGARANG**
+Status: **SELESAI** (D1–D28 diputuskan 29 Nov 2026; dikemas oleh DISEMBER-PENUNGGU-002/003)
+Nota: fail ini dokumen SEJARAH keputusan. Kanun aktif = 02_KANON/PANDUAN_WATAK.
 Skop: 39 watak (WATAK-001 … WATAK-039)
 
 ---
@@ -135,6 +136,8 @@ panggilan:
 
 ## 4. Peraturan "Ayie → Rie" (cadangan)
 
+> **NOTA:** Peraturan Ayie→Rie di sini ialah CADANGAN pra-1988. Ia diatasi oleh DISEMBER-PANGGILAN-038 (Ayie = panggilan keluarga, bukan penanda masa). Rujuk `00_KAWALAN/MATRIKS_PANGGILAN.yaml`.
+
 Sekarang 12 watak menulis "Ayie → Rie" tanpa peraturan. Cadangan:
 
 - **"Ayie"** = nama zaman kanak-kanak Nazri — sebelum Okt 1988, sebelum dia pindah ke rumah Nek Odah.
@@ -151,6 +154,8 @@ Sekarang 12 watak menulis "Ayie → Rie" tanpa peraturan. Cadangan:
 kekal untuk semua orang, atau "aku" digunakan dengan sebaya dan orang luar?
 
 ---
+
+> **NOTA PENOMBORAN:** Nombor watak dalam jadual §5 dan §8 ialah penomboran LAMA (pr-10 Dis). Skema muktamad = `02_KANON/PANDUAN_WATAK.yaml` (PENOMBORAN BAHARU). Rujuk `00_KAWALAN/ALIAS_WATAK.yaml` untuk pemetaan lama→baharu.
 
 ## 5. Cadangan per watak
 
