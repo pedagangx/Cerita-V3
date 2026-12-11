@@ -96,3 +96,17 @@ B13:
   kunci_dikongsi: Megat 5, Nordin 3, Nur 2, Osman 2, Razali 3, Salim 2
   pembetulan: nama_penuh Saodah ialah ayat, bukan nama; dibersihkan
   liputan: 41/41 watak, 89 kunci
+B14:
+  kueri: grep tepat "Lim" pada WATAK-027_SALIM.yaml
+  bukti: 'baris 22: ''    - Lim'' di bawah panggilan.larangan'
+  penilaian: SAH — Salim dilarang dipanggil Lim. Bukan pencemaran. Kekal.
+B15:
+  lokasi_betul: 02_KANON/PANDUAN_WATAK.yaml:350 syarat_naik WATAK-041
+  tindakan: DIBETULKAN Bahagian 6 -> Bahagian 5
+  bukti: 'kini: "syariat_naik" era Bahagian 5'
+B16:
+  R132: blok 2 lorong 2, baris genap, pintu barat, belakang timur, x [193.07, 243.36]
+  R151: blok 1 lorong 2, baris ganjil, pintu timur, belakang barat, x [273.36, 323.65]
+  jurang: 30.0 m jurang kosong antara sempadan; pertindih y penuh 20.12 m
+  peta_menggelar: belakang ke belakang
+  penilaian: SAH, tetapi 30 m ialah jurang kosong, bukan jarak rumah ke rumah

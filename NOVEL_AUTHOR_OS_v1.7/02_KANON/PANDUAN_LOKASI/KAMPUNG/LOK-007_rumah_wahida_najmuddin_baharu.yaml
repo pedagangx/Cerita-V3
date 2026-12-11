@@ -548,6 +548,9 @@ lokasi:
   - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, B3, BA1) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
   geometri_jiran:
-    R132_ke_R151: 30.0 m barat-timur, belakang-ke-belakang, pertindih y penuh 20.12 m
-    status_label: SAH — disahkan daripada sempadan peta v6
+    R132_ke_R151: 'jurang kosong 30.0 m antara sempadan lot: belakang R132 (timur) ke belakang R151 (barat); pertindih
+      y penuh 20.12 m'
+    jenis: belakang ke belakang
+    status_label: SAH — peta sendiri menggelar belakang-ke-belakang; disahkan daripada sempadan
     asas: B16 / A9 / DISEMBER-PETA-FELDA-108
+    amaran: jarak 30 m ialah jurang kosong, bukan jarak rumah ke rumah; jangan tulis lebih rapat

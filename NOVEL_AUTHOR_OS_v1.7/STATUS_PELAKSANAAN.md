@@ -1,28 +1,40 @@
 # Status pelaksanaan — v1.7.0
 
-Keluaran: v1.7.0, 11 Disember 2026. Pintu masuk: [BACA_DAHULU.md](BACA_DAHULU.md) dan
-`../Cerita/AUTHOR-OS.md`.
+Keluaran: v1.7.0, 12 Disember 2026. Pintu masuk: [BACA_DAHULU.md](BACA_DAHULU.md).
 
-Keadaan projek: **PENGHASILAN**. Kanun dibina semula daripada dosier; prosa generasi lama
+Keadaan projek: **PENYEDIAAN**, bukan penghasilan. Kanun dibina semula; prosa generasi lama
 diarkib dan akan ditulis semula. JAM_INDUK `1996-04-28T05:30+08:00`, hari 1.
 
-Semua WP (0–10) dan C1–C9 serta V1–V3 selesai dan disahkan:
+## Selesai
+
+WP0–WP10, C1–C9, V1–V3, audit silang 21 penemuan, A1–A18, B1–B16.
 
 | Semakan | Hasil |
 |---|---|
-| Suite penuh | 269 lulus, 0 gagal |
-| Audit lokasi | 0 isu, kod keluar 0 |
+| Invarian | 12/12 |
+| Ujian baharu (gagal-dahulu) | masa_lerai 6/6, penyelesai_keadaan 6/6 |
 | Pengesah sistem | 49 lulus, 0 gagal |
-| Ujian khas (5 skrip) | 5/5 kod 0, output penuh dalam LAPORAN_PENGESAHAN.yaml |
-| Semakan pautan tempatan | 57 diperiksa, 0 rosak |
-| Lejar keputusan | dipulihkan: 138 SEJARAH + 12 AKTIF, tiada padam |
+| Pautan tempatan | 0 rosak |
 | Daftar fail | 0 yatim |
+
+## Tiga pembaikan besar
+
+**Penapis pengetahuan lumpuh.** `masa_lerai` memotong mengikut panjang format, bukan teks;
+ketiga-tiga format gagal, jadi setiap fakta masa depan sentiasa dianggap diketahui.
+Kini 0 fakta pada 1 Mac, 2 fakta pada 1 Jun untuk Rozita.
+
+**Lejar keputusan pernah susut** 148,370 → 7,773 bait. Dipulihkan daripada `aa7bf48`;
+138 entri ke arkib, 12 kekal aktif.
+
+**Takwim bercanggah dengan dosier** untuk hari jadi. Kini dijana daripada dosier.
 
 ## Batas
 
-- `PENILAIAN_MODEL`: BELUM_DIJALANKAN. Protokol `10_UJIAN/PENILAIAN_MODEL_V16.md` menetapkan
-  status tidak boleh ditukar berdasarkan ujian struktur; rintis neutral hanya bukti struktur.
-- `ASAS_KEADAAN` belum ditandatangan; pengesah melaporkannya sebagai amaran.
-- Rename lokasi (§3/§4) belum dijalankan.
+- `PENILAIAN_MODEL` BELUM_DIJALANKAN — protokol menghalang perubahan status tanpa respons model.
+- `ASAS_KEADAAN` belum ditandatangan; pengesah melaporkan amaran.
+- `seragam_lokasi` pukal DIBEKUKAN.
+- Set emas mutu BELUM_DIISI; menunggu pengarang.
+- Ramadan: tarikh TIDAK_DISAHKAN di luar Julai 1996.
+- Rename lokasi §3/§4 belum.
 
-Keputusan ujian: `09_REKOD/LAPORAN_UJIAN.yaml`. Laporan V: `09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml`.
+Keputusan ujian: `09_REKOD/LAPORAN_UJIAN.yaml`.
