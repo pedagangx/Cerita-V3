@@ -17,7 +17,7 @@ watak:
   - isteri Zamri (suami pegawai kerajaan, ditukarkan ke Sabah)
   profil_dialek: kedah
   pekerjaan: pekerja kedai kain Alor Setar (diploma); menetap di rumah Hashimah, Bandar Jitra
-  lokasi: LOK-020
+  lokasi: rumah jahitan Hashimah
   stabil_rupa:
     buah_dada: sederhana, kencang; puting sederhana
     punggung: sederhana
@@ -77,7 +77,7 @@ watak:
     seks_dibuka: 23
     orientasi_seks: heteroseksual
     adegan_kunci_dirancang: dia yang mendekati dahulu (pembeza — kebanyakan watak menunggu)
-    lokasi_seks: LOK-020 bilik tidurnya sendiri (rumah kosong siang; Hashimah di ruang jahitan depan)
+    lokasi_seks: rumah jahitan Hashimah bilik tidurnya sendiri (rumah kosong siang; Hashimah di ruang jahitan depan)
     cara_pendekatan: dia memulakan
   suara_penanda:
   - loghat Kedah

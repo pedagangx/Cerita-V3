@@ -13,8 +13,17 @@ lokasi:
   jenis: Hotel (separa privat — bilik privat, koridor/lobi awam)
   zon: pulau_pinang
   privasi: 5
-  pemilik:
-  - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
+  penerangan_fizikal:
+  - Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel
+    generik)
+  - 'Lobi: kaunter kayu, kipas siling besar, kunci gantung di papan belakang kaunter, lif kecil era 70-an (lambat,
+    bunyi logam bila bergerak)'
+  - 'Bilik berkembar (2 katil bujang sebilik — pelajar berkongsi): dua katil bujang berjarak, cadar putih hotel
+    — kaku, licin, bau sabun cucian komersial (bukan sabun kampung)'
+  - Selimut nipis kelabu di hujung setiap katil (hotel murah — selimut satu lapis)
+  - Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)
+  - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan
+    oren, neon kedai, orang lalu lalang'
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -27,8 +36,26 @@ lokasi:
       - nama: katil queen
         ciri: spring berderak bila berat berpindah
         keadaan: terpakai
+        ruang: B1
+        simpan: B1
+        fungsi: tapak
+        had: spring hotel
       - nama: meja kecil
+        ruang: B1
       - nama: TV
+        ruang: B1
+        simpan: B1
+        guna: bunyi latar
+      - nama: cerek
+        simpan: meja
+        guna: jamu
+        ruang: B1
+      - nama: lantai
+        keadaan: terpakai
+        simpan: B1
+        fungsi: alas
+        had: jubin sejuk
+        ruang: B1
     - id: BA1
       fungsi: bilik air
       kedudukan: unit
@@ -37,27 +64,78 @@ lokasi:
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: mangkuk tandas
+        ruang: BA1
       - nama: kolah
         ciri: air sejuk, gayung plastik
         keadaan: terpakai
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
+        ruang: BA1
       - nama: para sabun
+        ruang: BA1
       - nama: penyidai tuala
+        ruang: BA1
       - nama: tuala
+        ruang: BA1
+        simpan: BA1
+        guna: rutin
       - nama: baldi
-  penerangan_fizikal:
-  - Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama kanun (hotel
-    generik)
-  - 'Lobi: kaunter kayu, kipas siling besar, kunci gantung di papan belakang kaunter, lif kecil era 70-an (lambat,
-    bunyi logam bila bergerak)'
-  - 'Bilik berkembar (2 katil bujang sebilik — pelajar berkongsi): dua katil bujang berjarak, cadar putih hotel
-    — kaku, licin, bau sabun cucian komersial (bukan sabun kampung)'
-  - Selimut nipis kelabu di hujung setiap katil (hotel murah — selimut satu lapis)
-  - Satu set meja + kerusi kayu tepi tingkap (kerusi keras, tanpa lengan — dipakai adegan seks P5)
-  - 'Tingkap tinggi pinggang dengan rail langsir nipis — pemandangan jalan Georgetown terus ke bawah: lampu jalan
-    oren, neon kedai, orang lalu lalang'
+        ruang: BA1
+  prop:
+    ada:
+    - nama: katil queen
+      ruang: B1
+    - nama: meja kecil
+      ruang: B1
+    - nama: TV
+      ruang: B1
+    - nama: pancuran
+      ruang: BA1
+    - nama: mangkuk tandas
+      ruang: BA1
+    - nama: kolah
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: penyidai tuala
+      ruang: BA1
+    - nama: tuala
+      ruang: BA1
+    - nama: baldi
+      ruang: BA1
+    - nama: cerek
+      ruang: B1
+    - nama: lantai
+      ruang: B1
+    boleh_ditambah:
+    - tuala tambahan
+    - selimut
+    intim:
+    - nama: katil queen
+      ciri: spring berderak bila berat berpindah
+      keadaan: terpakai
+      ruang: B1
+      simpan: B1
+      fungsi: tapak
+      had: spring hotel
+    - nama: lantai
+      keadaan: terpakai
+      simpan: B1
+      fungsi: alas
+      had: jubin sejuk
+      ruang: B1
+    cadangan:
+    - tuala tambahan
+    - selimut
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - Lampu neon + lampu jalan oren melintasi tingkap (atas dinding, atas kulit)
@@ -77,40 +155,6 @@ lokasi:
     - Kerusi kayu keras (P5)
     suhu:
     - Sejuk AC berlawan panas badan (dua-dua peluh walau bilik sejuk)
-  prop:
-    ada:
-    - nama: TV
-      simpan: B1
-      guna: bunyi latar
-      ruang: B1
-    - nama: cerek
-      simpan: meja
-      guna: jamu
-      ruang: B1
-    - nama: tuala hotel
-      simpan: BA1
-      guna: rutin
-      ruang: BA1
-    boleh_ditambah:
-    - tuala tambahan
-    - selimut
-    intim:
-    - nama: katil queen
-      ruang: B1
-      simpan: B1
-      fungsi: tapak
-      had: spring hotel
-      keadaan: terpakai
-    - nama: lantai
-      ruang: B1
-      simpan: B1
-      fungsi: alas
-      had: jubin sejuk
-      keadaan: terpakai
-    cadangan:
-    - tuala tambahan
-    - selimut
-    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   akses:
   - Tetamu berdaftar sahaja (kunci bilik)
   - Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)
@@ -122,6 +166,8 @@ lokasi:
   ruang_bersebelahan:
   - Koridor hotel — dinding nipis: langkah + suara pelajar lalu JELAS kedengaran dalam bilik
   - Jalan Georgetown di bawah tingkap — bunyi bandar malam (laju, tak kenal siapa mereka)
+  pemilik:
+  - Pengurusan hotel tempatan (tanpa nama — latar sahaja)
   garis_pandang:
     nampak:
     - koridor dari pintu
@@ -139,9 +185,19 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
-                    polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS
-                    ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang kenal mereka
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
+                          polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang)
+                          = GAS ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang yang
+                          kenal mereka
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

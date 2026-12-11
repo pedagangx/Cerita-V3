@@ -13,122 +13,6 @@ lokasi:
   jenis: Rumah teres dua tingkat (privat)
   zon: bandar_jitra
   privasi: 6
-  pemilik:
-  - Hashimah (milik sendiri — beli hasil simpanan jahitan + wang Rashid dari kerja lori jarak jauh)
-  pelan_lantai:
-    jumlah_bilik: 2
-    susun_atur:
-    - id: JD
-      fungsi: ruang jahitan
-      kedudukan: bawah hadapan
-      tingkap: jalan
-      pintu: hadapan
-      perabot:
-      - nama: meja jahit Singer
-      - nama: mesin overlock
-      - nama: manekin
-    - id: RT
-      fungsi: ruang tamu
-      kedudukan: bawah tengah
-      pintu: koridor
-      perabot:
-      - nama: sofa tebal
-      - nama: TV
-      - nama: sofa
-      - nama: meja kayu
-        ciri: kayu berderit bila ditekan
-        keadaan: terpakai
-      - nama: radio
-      - nama: rak buku
-      - nama: alas meja bersulam
-      - nama: gambar keluarga di dinding
-      - nama: kipas meja
-      - nama: tikar
-        ciri: anyaman kasar bila digeser
-        keadaan: terpakai
-    - id: B1
-      fungsi: bilik utama
-      kedudukan: atas
-      tingkap: jalan
-      pintu: koridor
-      perabot:
-      - nama: katil queen
-        ciri: spring berderak bila berat berpindah
-        keadaan: terpakai
-      - nama: almari pakaian
-        ciri: pintu kayu, berderit bila dibuka
-        keadaan: terpakai
-      - nama: katil
-        ciri: spring berderak bila ditekan
-        keadaan: terpakai
-      - nama: meja solek
-        ciri: cermin kecil, kayu nipis
-        keadaan: terpakai
-      - nama: cermin meja solek
-      - nama: kerusi kayu
-      - nama: tilam
-        ciri: kapok padat, penyek di tengah
-        keadaan: terpakai
-      - nama: bantal
-        ciri: kapok keras, berbau matahari
-        keadaan: terpakai
-      - nama: selimut lipat
-      - nama: cadar berlapis
-      - nama: rak
-    - id: B2
-      fungsi: bilik
-      kedudukan: atas
-      tingkap: belakang
-      pintu: koridor
-      perabot:
-      - nama: katil single
-        ciri: spring berderak, sempit untuk dua
-        keadaan: terpakai
-      - nama: almari pakaian
-        ciri: pintu kayu, berderit bila dibuka
-        keadaan: terpakai
-      - nama: meja belajar
-      - nama: kerusi kayu
-      - nama: rak
-      - nama: tilam
-        ciri: kapok padat, penyek di tengah
-        keadaan: terpakai
-    - id: D1
-      fungsi: dapur
-      kedudukan: bawah belakang
-      tingkap: belakang
-      pintu: belakang
-      perabot:
-      - nama: dapur memasak
-      - nama: meja bulat
-      - nama: sinki
-      - nama: meja makan
-      - nama: kerusi makan
-      - nama: almari kabinet
-        ciri: pintu kayu, berderit
-        keadaan: terpakai
-      - nama: para pinggan
-      - nama: periuk dan para
-      - nama: kuali
-      - nama: cerek
-    - id: BA1
-      fungsi: bilik air
-      kedudukan: atas
-      pintu: koridor
-      perabot:
-      - nama: pancuran
-        ciri: air paip sejuk, tekanan rendah
-        keadaan: terpakai
-      - nama: kolah
-        ciri: air sejuk, gayung plastik
-        keadaan: terpakai
-      - nama: tandas
-      - nama: cermin dinding
-      - nama: para sabun
-      - nama: penyidai tuala
-      - nama: tuala
-      - nama: baldi
-      - nama: gayung
   penerangan_fizikal:
   - Rumah teres dua tingkat tepi jalan utama Bandar Jitra — bukan Felda; dinding bata simen, bumbung genting
   - 'Tingkat bawah, ruang depan = kedai jahitan separa terbuka: meja jahit Singer lama + mesin overlock, manekin
@@ -139,6 +23,315 @@ lokasi:
   - 'Tingkat bawah, dapur belakang: dapur gas, meja makan bulat, pintu belakang ke laman simen kecil dengan tali
     baju'
   - Tingkat bawah, bilik air tetamu kecil di bawah tangga
+  pelan_lantai:
+    jumlah_bilik: 2
+    susun_atur:
+    - id: JD
+      fungsi: ruang jahitan
+      kedudukan: bawah hadapan
+      tingkap: jalan
+      pintu: hadapan
+      perabot:
+      - nama: meja jahit Singer
+        ruang: JD
+      - nama: mesin overlock
+        ruang: JD
+      - nama: manekin
+        ruang: JD
+        simpan: JD
+        guna: bentuk badan
+      - nama: mesin jahit
+        simpan: JD
+        guna: bunyi dan kerja
+        ruang: JD
+      - nama: cermin penuh badan
+        simpan: JD
+        guna: pandang diri
+        ruang: JD
+    - id: RT
+      fungsi: ruang tamu
+      kedudukan: bawah tengah
+      pintu: koridor
+      perabot:
+      - nama: sofa tebal
+        ruang: RT
+        keadaan: terpakai
+        simpan: RT
+        fungsi: alternatif
+        had: tebal, rendah
+      - nama: TV
+        ruang: RT
+      - nama: meja kayu
+        ciri: kayu berderit bila ditekan
+        keadaan: terpakai
+        ruang: RT
+      - nama: radio
+        ruang: RT
+      - nama: rak buku
+        ruang: RT
+      - nama: alas meja bersulam
+        ruang: RT
+      - nama: gambar keluarga di dinding
+        ruang: RT
+      - nama: kipas meja
+        ruang: RT
+      - nama: tikar
+        ciri: anyaman kasar bila digeser
+        keadaan: terpakai
+        ruang: RT
+      - nama: langsir kain
+        simpan: RT
+        guna: privasi berlapis
+        ruang: RT
+        keadaan: terpakai
+        fungsi: privasi
+        had: boleh ditarik
+    - id: B1
+      fungsi: bilik utama
+      kedudukan: atas
+      tingkap: jalan
+      pintu: koridor
+      perabot:
+      - nama: katil queen
+        ciri: spring berderak bila berat berpindah
+        keadaan: terpakai
+        ruang: B1
+        simpan: B1
+        fungsi: tapak utama
+        had: spring
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+        ruang: B1
+      - nama: meja solek
+        ciri: cermin kecil, kayu nipis
+        keadaan: terpakai
+        ruang: B1
+      - nama: cermin meja solek
+        ruang: B1
+      - nama: kerusi kayu
+        ruang: B1
+      - nama: tilam
+        ciri: kapok padat, penyek di tengah
+        keadaan: terpakai
+        ruang: B1
+      - nama: bantal
+        ciri: kapok keras, berbau matahari
+        keadaan: terpakai
+        ruang: B1
+      - nama: selimut lipat
+        ruang: B1
+      - nama: cadar berlapis
+        ruang: B1
+      - nama: rak
+        ruang: B1
+    - id: B2
+      fungsi: bilik
+      kedudukan: atas
+      tingkap: belakang
+      pintu: koridor
+      perabot:
+      - nama: katil single
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+        ruang: B2
+      - nama: almari pakaian
+        ciri: pintu kayu, berderit bila dibuka
+        keadaan: terpakai
+        ruang: B2
+      - nama: meja belajar
+        ruang: B2
+      - nama: kerusi kayu
+        ruang: B2
+      - nama: rak
+        ruang: B2
+      - nama: tilam
+        ciri: kapok padat, penyek di tengah
+        keadaan: terpakai
+        ruang: B2
+    - id: D1
+      fungsi: dapur
+      kedudukan: bawah belakang
+      tingkap: belakang
+      pintu: belakang
+      perabot:
+      - nama: dapur memasak
+        ruang: D1
+      - nama: meja bulat
+        ruang: D1
+      - nama: sinki
+        ruang: D1
+      - nama: kerusi makan
+        ruang: D1
+      - nama: almari kabinet
+        ciri: pintu kayu, berderit
+        keadaan: terpakai
+        ruang: D1
+      - nama: para pinggan
+        ruang: D1
+      - nama: periuk dan para
+        ruang: D1
+      - nama: kuali
+        ruang: D1
+      - nama: cerek
+        ruang: D1
+    - id: BA1
+      fungsi: bilik air
+      kedudukan: atas
+      pintu: koridor
+      perabot:
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+        ruang: BA1
+      - nama: kolah
+        ciri: air sejuk, gayung plastik
+        keadaan: terpakai
+        ruang: BA1
+      - nama: tandas
+        ruang: BA1
+      - nama: cermin dinding
+        ruang: BA1
+      - nama: para sabun
+        ruang: BA1
+      - nama: penyidai tuala
+        ruang: BA1
+      - nama: tuala
+        ruang: BA1
+      - nama: baldi
+        ruang: BA1
+      - nama: gayung
+        ruang: BA1
+  prop:
+    ada:
+    - nama: meja jahit Singer
+      ruang: JD
+    - nama: mesin overlock
+      ruang: JD
+    - nama: manekin
+      ruang: JD
+    - nama: sofa tebal
+      ruang: RT
+    - nama: TV
+      ruang: RT
+    - nama: meja kayu
+      ruang: RT
+    - nama: radio
+      ruang: RT
+    - nama: rak buku
+      ruang: RT
+    - nama: alas meja bersulam
+      ruang: RT
+    - nama: gambar keluarga di dinding
+      ruang: RT
+    - nama: kipas meja
+      ruang: RT
+    - nama: tikar
+      ruang: RT
+    - nama: katil queen
+      ruang: B1
+    - nama: almari pakaian
+      ruang: B1
+    - nama: meja solek
+      ruang: B1
+    - nama: cermin meja solek
+      ruang: B1
+    - nama: kerusi kayu
+      ruang: B1
+    - nama: tilam
+      ruang: B1
+    - nama: bantal
+      ruang: B1
+    - nama: selimut lipat
+      ruang: B1
+    - nama: cadar berlapis
+      ruang: B1
+    - nama: rak
+      ruang: B1
+    - nama: katil single
+      ruang: B2
+    - nama: almari pakaian
+      ruang: B2
+    - nama: meja belajar
+      ruang: B2
+    - nama: kerusi kayu
+      ruang: B2
+    - nama: rak
+      ruang: B2
+    - nama: tilam
+      ruang: B2
+    - nama: dapur memasak
+      ruang: D1
+    - nama: meja bulat
+      ruang: D1
+    - nama: sinki
+      ruang: D1
+    - nama: kerusi makan
+      ruang: D1
+    - nama: almari kabinet
+      ruang: D1
+    - nama: para pinggan
+      ruang: D1
+    - nama: periuk dan para
+      ruang: D1
+    - nama: kuali
+      ruang: D1
+    - nama: cerek
+      ruang: D1
+    - nama: pancuran
+      ruang: BA1
+    - nama: kolah
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: penyidai tuala
+      ruang: BA1
+    - nama: tuala
+      ruang: BA1
+    - nama: baldi
+      ruang: BA1
+    - nama: gayung
+      ruang: BA1
+    - nama: mesin jahit
+      ruang: JD
+    - nama: langsir kain
+      ruang: RT
+    - nama: cermin penuh badan
+      ruang: JD
+    boleh_ditambah:
+    - kain batik
+    - bantal
+    - selimut
+    intim:
+    - nama: sofa tebal
+      ruang: RT
+      keadaan: terpakai
+      simpan: RT
+      fungsi: alternatif
+      had: tebal, rendah
+    - nama: katil queen
+      ciri: spring berderak bila berat berpindah
+      keadaan: terpakai
+      ruang: B1
+      simpan: B1
+      fungsi: tapak utama
+      had: spring
+    - nama: langsir kain
+      simpan: RT
+      guna: privasi berlapis
+      ruang: RT
+      keadaan: terpakai
+      fungsi: privasi
+      had: boleh ditarik
+    cadangan:
+    - kain batik
+    - bantal
+    - selimut
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - cahaya neon putih ruang jahitan (siang + malam)
@@ -159,52 +352,6 @@ lokasi:
     - kain urutan licin di meja jahit
     - baju belum siap berpin jarum
     - susur tangan tangga kayu licin
-  prop:
-    ada:
-    - nama: mesin jahit
-      simpan: JD
-      guna: bunyi dan kerja
-      ruang: JD
-    - nama: langsir kain
-      simpan: RT
-      guna: privasi berlapis
-      ruang: RT
-    - nama: cermin penuh badan
-      simpan: JD
-      guna: pandang diri
-      ruang: JD
-    - nama: manekin
-      simpan: JD
-      guna: bentuk badan
-      ruang: JD
-    boleh_ditambah:
-    - kain batik
-    - bantal
-    - selimut
-    intim:
-    - nama: katil queen
-      ruang: B1
-      simpan: B1
-      fungsi: tapak utama
-      had: spring
-      keadaan: terpakai
-    - nama: sofa tebal
-      ruang: RT
-      simpan: RT
-      fungsi: alternatif
-      had: tebal, rendah
-      keadaan: terpakai
-    - nama: langsir kain
-      ruang: RT
-      simpan: RT
-      fungsi: privasi
-      had: boleh ditarik
-      keadaan: terpakai
-    cadangan:
-    - kain batik
-    - bantal
-    - selimut
-    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   akses:
   - Hashimah, Aisyah, Balqis (penuh)
   - Zamri (menantu — jarang, hanya bila pulang dari Sabah)
@@ -220,6 +367,8 @@ lokasi:
   - 'Rumah teres sebelah (kiri): keluarga Cina kedai runcit — bunyi radio + motor penghantaran pagi'
   - 'Rumah teres sebelah (kanan): kosong (kedai tutup) — senyap'
   - 'Jalan utama: kenderaan lalu-lalang, bunyi bas Jitra-Kuala Kedah'
+  pemilik:
+  - Hashimah (milik sendiri — beli hasil simpanan jahitan + wang Rashid dari kerja lori jarak jauh)
   garis_pandang:
     nampak:
     - jalan utama dari JD
@@ -238,9 +387,18 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu);
-                    ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan
-                    dari dunia luar
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya,
+                          ilmu); ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang
+                          sunyi yang berasingan dari dunia luar
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

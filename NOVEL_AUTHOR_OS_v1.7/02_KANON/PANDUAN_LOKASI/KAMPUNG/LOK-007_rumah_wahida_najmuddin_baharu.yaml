@@ -14,27 +14,14 @@ lokasi:
   jenis: Rumah (privat — keluarga)
   zon: kampung
   privasi: 6
-  pemilik:
-  - Keluarga Wahida; pemilik berdaftar belum diputuskan dalam pemetaan ini.
-  pemetaan_lot:
-    blok: 1
-    lorong: 2
-    baris: ganjil
-    lot_ke: 6
-    sempadan_x_m:
-    - 273.36
-    - 323.65
-    sempadan_y_m:
-    - 381.8
-    - 401.92
-    pusat_m:
-    - 298.51
-    - 391.86
-    pintu_hadapan: timur
-    belakang: barat
-    varian_rumah: 3
-    id_lot: R151
-    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+  penerangan_fizikal:
+  - Lot R151; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
+  - Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1 bilik, ubah
+    suai 4 bilik
+  - 'Ruang tamu: Kecil, kerusi, TV — ruang sempit, mudah'
+  - 'Dapur: dapur gas tabung, peti sejuk kecil — dapur Wahida, mudah'
+  - 'Halaman depan: Menghadap Lorong 2; akses kaki ke R132 melalui halaman belakang'
+  - 'Halaman belakang: Kain kering, pokok pisang'
   pelan_lantai:
     varian_rumah: 3
     jumlah_bilik: 4
@@ -48,15 +35,21 @@ lokasi:
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B4
       - nama: rak
+        ruang: B4
       - nama: katil single
         ciri: spring berderak, sempit untuk dua
         keadaan: terpakai
+        ruang: B4
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B4
       - nama: meja belajar
+        ruang: B4
       - nama: kerusi kayu
+        ruang: B4
     - id: B3
       fungsi: bilik
       kedudukan: kiri hadapan
@@ -66,41 +59,68 @@ lokasi:
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B3
       - nama: rak
+        ruang: B3
       - nama: katil single
         ciri: spring berderak, sempit untuk dua
         keadaan: terpakai
+        ruang: B3
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B3
       - nama: meja belajar
+        ruang: B3
       - nama: kerusi kayu
+        ruang: B3
+      - nama: tikar
+        keadaan: terpakai
+        simpan: B3
+        fungsi: alas
+        had: nipis
+        ruang: B3
     - id: B1
       fungsi: bilik utama
       kedudukan: kanan tengah
       pintu: koridor
       perabot:
-      - nama: katil
+      - nama: katil queen
         ciri: 'queen: Tilam biasa, spring bunyi'
         keadaan: terpakai
+        ruang: B1
+        simpan: B1
+        guna: tapak, spring bunyi
+        fungsi: tapak utama
+        had: spring, bunyi
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B1
       - nama: meja solek
         ciri: cermin kecil, kayu nipis
         keadaan: terpakai
+        ruang: B1
       - nama: cermin meja solek
+        ruang: B1
       - nama: kerusi kayu
+        ruang: B1
       - nama: rak
+        ruang: B1
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B1
       - nama: bantal
         ciri: kapok keras, berbau matahari
         keadaan: terpakai
+        ruang: B1
       - nama: selimut lipat
+        ruang: B1
       - nama: cadar berlapis
+        ruang: B1
       - nama: kipas siling
+        ruang: B1
     - id: B2
       fungsi: bilik
       kedudukan: kiri tengah
@@ -109,15 +129,21 @@ lokasi:
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B2
       - nama: rak
+        ruang: B2
       - nama: katil single
         ciri: spring berderak, sempit untuk dua
         keadaan: terpakai
+        ruang: B2
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B2
       - nama: meja belajar
+        ruang: B2
       - nama: kerusi kayu
+        ruang: B2
     - id: RT
       fungsi: ruang tamu
       kedudukan: hadapan
@@ -125,21 +151,35 @@ lokasi:
       pintu: hadapan
       perabot:
       - nama: sofa
+        ruang: RT
       - nama: meja kayu
         ciri: kayu berderit bila ditekan
         keadaan: terpakai
+        ruang: RT
       - nama: TV
+        ruang: RT
       - nama: radio
+        ruang: RT
       - nama: rak buku
+        ruang: RT
       - nama: alas meja bersulam
+        ruang: RT
       - nama: gambar keluarga di dinding
+        ruang: RT
       - nama: kipas meja
+        ruang: RT
       - nama: tikar
         ciri: anyaman kasar bila digeser
         keadaan: terpakai
+        ruang: RT
       - nama: langsir
         ciri: kain nipis, boleh dilaraskan
         keadaan: terpakai
+        ruang: RT
+      - nama: TV kecil
+        simpan: ruang tamu
+        guna: bunyi latar, penanda ada orang
+        ruang: RT
     - id: D1
       fungsi: dapur
       kedudukan: belakang
@@ -147,16 +187,29 @@ lokasi:
       pintu: belakang
       perabot:
       - nama: dapur memasak
+        ruang: D1
       - nama: periuk dan para
+        ruang: D1
       - nama: sinki
+        ruang: D1
       - nama: meja makan
+        ruang: D1
       - nama: kerusi makan
+        ruang: D1
       - nama: almari kabinet
         ciri: pintu kayu, berderit
         keadaan: terpakai
+        ruang: D1
       - nama: para pinggan
+        ruang: D1
       - nama: kuali
+        ruang: D1
       - nama: cerek
+        ruang: D1
+      - nama: peti sejuk kecil
+        simpan: dapur
+        guna: rutin
+        ruang: D1
     - id: BA1
       fungsi: bilik air
       kedudukan: belakang
@@ -166,43 +219,194 @@ lokasi:
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: kolah
         ciri: air sejuk, gayung plastik
         keadaan: terpakai
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
+        ruang: BA1
       - nama: para sabun
+        ruang: BA1
       - nama: penyidai tuala
+        ruang: BA1
       - nama: tuala
+        ruang: BA1
+        keadaan: terpakai
+        simpan: bilik air
+        fungsi: lap
+        had: kecil
       - nama: baldi
+        ruang: BA1
       - nama: gayung
-  bilik_dan_penghuni:
-  - ruang: B1
-    fasa_1_1996: Wahida dan Najmuddin
-    nota_kerja_london_belum_bermula: Wahida; suami bersyarat
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Suami isteri tanpa cinta; berkahwin untuk menutup malu
-  - ruang: B2
-    fasa_1_1996: Ayah Wahida
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Ayah Wahida; masih hidup menurut cadangan
-  - ruang: B3
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-  - ruang: B4
-    fasa_1_1996: Kosong
-    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
-    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-  penerangan_fizikal:
-  - Lot R151; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1 bilik, ubah
-    suai 4 bilik
-  - 'Ruang tamu: Kecil, kerusi, TV — ruang sempit, mudah'
-  - 'Dapur: dapur gas tabung, peti sejuk kecil — dapur Wahida, mudah'
-  - 'Halaman depan: Menghadap Lorong 2; akses kaki ke R132 melalui halaman belakang'
-  - 'Halaman belakang: Kain kering, pokok pisang'
+        ruang: BA1
+      - nama: dinding zink bilik air
+        simpan: bilik air
+        guna: sejuk, bunyi
+        ruang: BA1
+  prop:
+    ada:
+    - nama: tilam
+      ruang: B4
+    - nama: rak
+      ruang: B4
+    - nama: katil single
+      ruang: B4
+    - nama: almari pakaian
+      ruang: B4
+    - nama: meja belajar
+      ruang: B4
+    - nama: kerusi kayu
+      ruang: B4
+    - nama: tilam
+      ruang: B3
+    - nama: rak
+      ruang: B3
+    - nama: katil single
+      ruang: B3
+    - nama: almari pakaian
+      ruang: B3
+    - nama: meja belajar
+      ruang: B3
+    - nama: kerusi kayu
+      ruang: B3
+    - nama: katil queen
+      ruang: B1
+    - nama: almari pakaian
+      ruang: B1
+    - nama: meja solek
+      ruang: B1
+    - nama: cermin meja solek
+      ruang: B1
+    - nama: kerusi kayu
+      ruang: B1
+    - nama: rak
+      ruang: B1
+    - nama: tilam
+      ruang: B1
+    - nama: bantal
+      ruang: B1
+    - nama: selimut lipat
+      ruang: B1
+    - nama: cadar berlapis
+      ruang: B1
+    - nama: kipas siling
+      ruang: B1
+    - nama: tilam
+      ruang: B2
+    - nama: rak
+      ruang: B2
+    - nama: katil single
+      ruang: B2
+    - nama: almari pakaian
+      ruang: B2
+    - nama: meja belajar
+      ruang: B2
+    - nama: kerusi kayu
+      ruang: B2
+    - nama: sofa
+      ruang: RT
+    - nama: meja kayu
+      ruang: RT
+    - nama: TV
+      ruang: RT
+    - nama: radio
+      ruang: RT
+    - nama: rak buku
+      ruang: RT
+    - nama: alas meja bersulam
+      ruang: RT
+    - nama: gambar keluarga di dinding
+      ruang: RT
+    - nama: kipas meja
+      ruang: RT
+    - nama: tikar
+      ruang: RT
+    - nama: langsir
+      ruang: RT
+    - nama: dapur memasak
+      ruang: D1
+    - nama: periuk dan para
+      ruang: D1
+    - nama: sinki
+      ruang: D1
+    - nama: meja makan
+      ruang: D1
+    - nama: kerusi makan
+      ruang: D1
+    - nama: almari kabinet
+      ruang: D1
+    - nama: para pinggan
+      ruang: D1
+    - nama: kuali
+      ruang: D1
+    - nama: cerek
+      ruang: D1
+    - nama: pancuran
+      ruang: BA1
+    - nama: kolah
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: penyidai tuala
+      ruang: BA1
+    - nama: tuala
+      ruang: BA1
+    - nama: baldi
+      ruang: BA1
+    - nama: gayung
+      ruang: BA1
+    - nama: TV kecil
+      ruang: RT
+    - nama: peti sejuk kecil
+      ruang: D1
+    - nama: kain kering
+      ruang: LUAR
+    - nama: dinding zink bilik air
+      ruang: BA1
+    - nama: tikar
+      ruang: B3
+    boleh_ditambah:
+    - tikar
+    - tuala
+    - bantal tambahan
+    intim:
+    - nama: katil queen
+      ciri: 'queen: Tilam biasa, spring bunyi'
+      keadaan: terpakai
+      ruang: B1
+      simpan: B1
+      guna: tapak, spring bunyi
+      fungsi: tapak utama
+      had: spring, bunyi
+    - nama: tikar
+      ciri: anyaman kasar bila digeser
+      keadaan: terpakai
+      ruang: RT
+    - nama: tuala
+      ruang: BA1
+      keadaan: terpakai
+      simpan: bilik air
+      fungsi: lap
+      had: kecil
+    - nama: tikar
+      keadaan: terpakai
+      simpan: B3
+      fungsi: alas
+      had: nipis
+      ruang: B3
+    cadangan:
+    - bantal tambahan
+    - selimut
+    - tuala bersih
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Dinding papan, cat pudar — peneroka asal
@@ -228,57 +432,6 @@ lokasi:
     rasa:
     - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
     - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
-  prop:
-    ada:
-    - nama: TV kecil
-      simpan: ruang tamu
-      guna: bunyi latar, penanda ada orang
-      ruang: RT
-    - nama: katil queen
-      simpan: B1
-      guna: tapak, spring bunyi
-      ruang: B1
-    - nama: peti sejuk kecil
-      simpan: dapur
-      guna: rutin
-      ruang: D1
-    - nama: kain kering
-      simpan: halaman belakang
-      guna: penutup pandangan
-      ruang: LUAR
-    - nama: dinding zink bilik air
-      simpan: bilik air
-      guna: sejuk, bunyi
-      ruang: BA1
-    boleh_ditambah:
-    - tikar
-    - tuala
-    - bantal tambahan
-    intim:
-    - nama: katil queen
-      ruang: B1
-      simpan: B1
-      fungsi: tapak utama
-      had: spring, bunyi
-      keadaan: terpakai
-    - nama: tikar
-      ruang: B3
-      simpan: B3
-      fungsi: alas
-      had: nipis
-      keadaan: terpakai
-    - nama: tuala
-      ruang: BA1
-      simpan: bilik air
-      fungsi: lap
-      had: kecil
-      keadaan: terpakai
-    cadangan:
-    - bantal tambahan
-    - selimut
-    - tuala bersih
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
   akses:
   - 'Akses penuh: #wahida dan #najmuddin (penghuni); ayah Wahida'
   - 'Akses terhad: #halimah, #nazri dengan keizinan penghuni'
@@ -290,6 +443,46 @@ lokasi:
   ruang_bersebelahan:
   - 'Hadapan timur: Lorong 2 Blok 1'
   - 'Belakang barat: jurang 30 m ke R132, rambutan, perigi, semak; laluan kaki sahaja'
+  pemilik:
+  - Keluarga Wahida; pemilik berdaftar belum diputuskan dalam pemetaan ini.
+  pemetaan_lot:
+    blok: 1
+    lorong: 2
+    baris: ganjil
+    lot_ke: 6
+    sempadan_x_m:
+    - 273.36
+    - 323.65
+    sempadan_y_m:
+    - 381.8
+    - 401.92
+    pusat_m:
+    - 298.51
+    - 391.86
+    pintu_hadapan: timur
+    belakang: barat
+    varian_rumah: 3
+    id_lot: R151
+    sumber_kanon: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: Wahida dan Najmuddin
+    nota_kerja_london_belum_bermula: Wahida; suami bersyarat
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Suami isteri tanpa cinta; berkahwin untuk menutup malu
+  - ruang: B2
+    fasa_1_1996: Ayah Wahida
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+    nota: Ayah Wahida; masih hidup menurut cadangan
+  - ruang: B3
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
+  - ruang: B4
+    fasa_1_1996: Kosong
+    nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
+    nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
   garis_pandang:
     nampak:
     - pintu hadapan dari lorong
@@ -309,13 +502,22 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan
-                    khalwat palsu; isteri muda menunggu suami yang jarang ada
-                  tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
-                  per_watak:
-                    wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
-                    najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
-                    nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan
+                          khalwat palsu; isteri muda menunggu suami yang jarang ada
+                        tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
+                        per_watak:
+                          wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
+                          najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
+                          nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

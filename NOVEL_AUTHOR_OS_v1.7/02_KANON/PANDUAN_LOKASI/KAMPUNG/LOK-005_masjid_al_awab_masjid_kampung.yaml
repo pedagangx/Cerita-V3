@@ -12,8 +12,12 @@ lokasi:
   jenis: Awam (suci)
   zon: kampung
   privasi: 5
-  pemilik:
-  - '- Status: Wakaf'
+  penerangan_fizikal:
+  - Masjid kampung kecil, satu tingkat, dinding batu, bumbung biru
+  - 'Ruang solat: saff kecil, tikar getah, kipas siling'
+  - 'Tempat wuduk: paip, simen basah'
+  - 'Halaman: pokok ketapang, kerusi batu, tapak kasut'
+  - Mimbar kayu, papan kenyataan
   pelan_lantai:
     susun_atur:
     - id: RS
@@ -27,6 +31,11 @@ lokasi:
         keadaan: terpakai
       - nama: mimbar
       - nama: rehal
+      - nama: sejadah
+        keadaan: terpakai
+        simpan: RS
+        fungsi: alas
+        had: nipis, lantai simen sejuk
     - id: TW
       fungsi: tempat wuduk
       kedudukan: sisi
@@ -41,12 +50,41 @@ lokasi:
       perabot:
       - nama: pokok ketapang
       - nama: kerusi batu
-  penerangan_fizikal:
-  - Masjid kampung kecil, satu tingkat, dinding batu, bumbung biru
-  - 'Ruang solat: saff kecil, tikar getah, kipas siling'
-  - 'Tempat wuduk: paip, simen basah'
-  - 'Halaman: pokok ketapang, kerusi batu, tapak kasut'
-  - Mimbar kayu, papan kenyataan
+  prop:
+    ada:
+    - nama: tikar getah
+      ruang: RS
+    - nama: mimbar
+      ruang: RS
+    - nama: rehal
+      ruang: RS
+    - nama: sejadah
+      ruang: RS
+    - nama: paip
+      ruang: TW
+    - nama: simen
+      ruang: TW
+    - nama: pokok ketapang
+      ruang: HL
+    - nama: kerusi batu
+      ruang: HL
+    boleh_ditambah:
+    - tuala
+    - selimut nipis
+    intim:
+    - nama: sejadah
+      ruang: RS
+      simpan: RS
+      fungsi: alas
+      had: nipis, lantai simen sejuk
+      keadaan: terpakai
+    cadangan:
+    - tuala
+    - selimut nipis
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
+    ruang_intim:
+    - bilik air wuduk
   ciri_sensori:
     visual:
     - Dinding batu kelabu, bumbung biru tua
@@ -71,41 +109,6 @@ lokasi:
     - 'Air wuduk: Rasa air paip sejuk - kesegahan sebelum solat'
     - 'Air zam-zam: Sesekali disediakan selepas solat Jumaat - rasa suci, rasa berkat'
     - 'Kuih kenduri: Selepas solat Jumaat/ramadan - kuih muih jemaah, rasa komuniti'
-  prop:
-    ada:
-    - nama: sejadah
-      simpan: RS
-      guna: solat
-      ruang: RS
-    - nama: telekung
-      simpan: rak
-      guna: solat wanita
-      ruang: RS
-    - nama: Quran
-      simpan: rehal
-      guna: bacaan
-      ruang: RS
-    boleh_ditambah:
-    - tuala
-    - selimut nipis
-    intim:
-    - nama: sejadah
-      ruang: RS
-      simpan: RS
-      fungsi: alas
-      had: nipis, lantai simen sejuk
-      keadaan: terpakai
-    - nama: bilik air wuduk
-      ruang: TW
-      simpan: TW
-      fungsi: ruang basah
-      had: sempit, licin
-      keadaan: terpakai
-    cadangan:
-    - tuala
-    - selimut nipis
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
   akses:
   - 'Akses penuh: Awam'
   - 'Waktu: Sepanjang masa (solat 5 waktu, Tadarus, Kuliah)'
@@ -113,6 +116,8 @@ lokasi:
   - 1. Pintu hadapan — pintu kayu besar, masuk ke ruang solat
   - 2. Pintu sisi — ke tempat wuduk
   - 3. Pintu belakang — ke tanah perkuburan kecil di belakang
+  pemilik:
+  - '- Status: Wakaf'
   garis_pandang:
     nampak:
     - halaman dari jalan
@@ -131,11 +136,20 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari
-                      ampun yang tidak ikhlas
-                    nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
-                    halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari
+                            ampun yang tidak ikhlas
+                          nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
+                          halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

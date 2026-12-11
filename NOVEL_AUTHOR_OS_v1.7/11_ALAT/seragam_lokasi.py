@@ -73,8 +73,10 @@ def _prop(lk: dict) -> dict:
     if boleh is None:
         boleh = lk.get("prop_boleh_ditambah")
     hasil = {"ada": ada or [], "boleh_ditambah": boleh or []}
+    if lk.get("ruang_intim"):
+        hasil["ruang_intim"] = lk["ruang_intim"]
     # sub-blok v2 yang mungkin sudah ada
-    for k in ("intim", "cadangan", "kanun_era"):
+    for k in ("intim", "cadangan", "kanun_era", "ruang_intim"):
         if sedia.get(k) not in (None, [], {}):
             hasil[k] = sedia[k]
     return hasil

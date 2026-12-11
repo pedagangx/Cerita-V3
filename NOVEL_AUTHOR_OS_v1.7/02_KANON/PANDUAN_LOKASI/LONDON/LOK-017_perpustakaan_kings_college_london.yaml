@@ -13,8 +13,13 @@ lokasi:
   jenis: Awam (akademik, semi-awam)
   zon: london
   privasi: 3
-  pemilik:
-  - '- Status: Institusi (perpustakaan universiti)'
+  penerangan_fizikal:
+  - Perpustakaan akademik King's College London — ruang awam, akses pelajar dan kakitangan
+  - Rak buku tinggi — kayu, logam, buku akademik bersusun
+  - Meja belajar panjang — kayu, kerusi, lampu meja — ruang belajar berstruktur
+  - Sudut sunyi — di celah rak, di sudut terpencil, di tingkat atas — ruang semi-privat dalam ruang awam
+  - Bilik kumpulan — bilik kaca atau bilik tertutup — ruang kongsi, bunyi terhad
+  - CCTV — di ruang awam, koridor, pintu masuk — pemantauan berterusan
   pelan_lantai:
     susun_atur:
     - id: RAK
@@ -24,6 +29,15 @@ lokasi:
       pintu: lorong
       perabot:
       - nama: rak logam
+        ruang: RAK
+        simpan: RAK
+        guna: tutup pandangan
+      - nama: lorong rak
+        keadaan: terpakai
+        simpan: RAK
+        fungsi: berdiri
+        had: laluan orang
+        ruang: RAK
     - id: MEJA
       fungsi: meja belajar
       kedudukan: sisi
@@ -31,9 +45,13 @@ lokasi:
       pintu: lorong
       perabot:
       - nama: meja panjang
+        ruang: MEJA
+        simpan: MEJA
+        guna: kerja
       - nama: kerusi
         ciri: Kayu atau plastik — keras, biasa, bukan selesa
         keadaan: terpakai
+        ruang: MEJA
     - id: KAREL
       fungsi: karel individu
       kedudukan: belakang
@@ -42,16 +60,54 @@ lokasi:
       - nama: meja
         ciri: 'kayu: Permukaan keras, licin — tempat belajar, tempat keintinan potensi'
         keadaan: terpakai
+        ruang: KAREL
       - nama: kerusi
         ciri: Kayu atau plastik — keras, biasa, bukan selesa
         keadaan: terpakai
-  penerangan_fizikal:
-  - Perpustakaan akademik King's College London — ruang awam, akses pelajar dan kakitangan
-  - Rak buku tinggi — kayu, logam, buku akademik bersusun
-  - Meja belajar panjang — kayu, kerusi, lampu meja — ruang belajar berstruktur
-  - Sudut sunyi — di celah rak, di sudut terpencil, di tingkat atas — ruang semi-privat dalam ruang awam
-  - Bilik kumpulan — bilik kaca atau bilik tertutup — ruang kongsi, bunyi terhad
-  - CCTV — di ruang awam, koridor, pintu masuk — pemantauan berterusan
+        ruang: KAREL
+      - nama: karel individu
+        keadaan: terpakai
+        simpan: KAREL
+        fungsi: ruang separa tertutup
+        had: sempit, meja keras
+        ruang: KAREL
+  prop:
+    ada:
+    - nama: rak logam
+      ruang: RAK
+    - nama: meja panjang
+      ruang: MEJA
+    - nama: kerusi
+      ruang: MEJA
+    - nama: meja
+      ruang: KAREL
+    - nama: kerusi
+      ruang: KAREL
+    - nama: karel individu
+      ruang: KAREL
+    - nama: lorong rak
+      ruang: RAK
+    boleh_ditambah:
+    - tuala
+    - selimut nipis
+    intim:
+    - nama: karel individu
+      keadaan: terpakai
+      simpan: KAREL
+      fungsi: ruang separa tertutup
+      had: sempit, meja keras
+      ruang: KAREL
+    - nama: lorong rak
+      keadaan: terpakai
+      simpan: RAK
+      fungsi: berdiri
+      had: laluan orang
+      ruang: RAK
+    cadangan:
+    - tuala
+    - selimut nipis
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Rak buku tinggi — kayu, logam, buku bersusun — penanda akademik
@@ -85,37 +141,6 @@ lokasi:
     rasa:
     - 'Kopi: Dari kafe perpustakaan atau dibawa — pahit, sejuk — penanda mahasiswa'
     - 'Air paip: Dari air pancut — besi, sedikit klorin — air bandar'
-  prop:
-    ada:
-    - nama: rak buku
-      simpan: RAK
-      guna: tutup pandangan
-      ruang: RAK
-    - nama: meja panjang
-      simpan: MEJA
-      guna: kerja
-      ruang: MEJA
-    boleh_ditambah:
-    - tuala
-    - selimut nipis
-    intim:
-    - nama: karel individu
-      ruang: KAREL
-      simpan: KAREL
-      fungsi: ruang separa tertutup
-      had: sempit, meja keras
-      keadaan: terpakai
-    - nama: lorong rak
-      ruang: RAK
-      simpan: RAK
-      fungsi: berdiri
-      had: laluan orang
-      keadaan: terpakai
-    cadangan:
-    - tuala
-    - selimut nipis
-    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
-      pintar, tiada WhatsApp.
   akses:
   - 'Akses penuh: Pelajar King''s College London (kad kunci), kakitangan'
   - 'Akses terhad: #nazri (pelajar King''s — akses penuh sebagai pelajar), #natalie, #angela, watak UK lain'
@@ -131,6 +156,8 @@ lokasi:
   - 'Ruang belajar utama: Meja panjang, kerusi, pelajar — awam, terbuka'
   - 'Bilik kumpulan: Bilik kaca — bunyi terhad, tetapi boleh nampak'
   - 'Rak buku: Celah rak — sudut sunyi, semi-privat, tiada CCTV langsung'
+  pemilik:
+  - '- Status: Institusi (perpustakaan universiti)'
   garis_pandang:
     nampak:
     - lorong utama dari pintu
@@ -149,13 +176,22 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi
-                      intelek dan fizikal
-                    natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang,
-                      keghairahan terlarang
-                    nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko
-                      moden, bukan jiran kampung
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang
+                            transgresi intelek dan fizikal
+                          natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi =
+                            peluang, keghairahan terlarang
+                          nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV
+                            = risiko moden, bukan jiran kampung
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

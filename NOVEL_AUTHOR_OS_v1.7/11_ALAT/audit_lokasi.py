@@ -217,11 +217,12 @@ for p in fail:
     if tahun and tahun_kron and (min(tahun) < min(tahun_kron) - 60 or max(tahun) > max(tahun_kron) + 20):
         laporan['H_ERA_LUAR_TAKWIM'].append(f'{nf}: {era}')
 
-    # I
-    nama_prop = [kunci(o.get('nama')) for o in (lk.get('prop') or {}).get('ada') or []]
+    # I — pendua dikira mengikut nama + ruang; nama sama di ruang berbeza sah.
+    nama_prop = [(kunci(o.get('nama')), str(o.get('ruang') or ''))
+                 for o in (lk.get('prop') or {}).get('ada') or []]
     for x in set(nama_prop):
         if nama_prop.count(x) > 1:
-            laporan['I_PROP_PENDUA'].append(f'{nf}: {x}')
+            laporan['I_PROP_PENDUA'].append(f'{nf}: {x[0]} di {x[1]}')
 
     # J
     ris = lk.get('risiko_intim') or {}

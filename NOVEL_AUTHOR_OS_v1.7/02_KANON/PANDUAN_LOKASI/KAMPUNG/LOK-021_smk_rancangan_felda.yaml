@@ -14,63 +14,6 @@ lokasi:
   jenis: Sekolah menengah kebangsaan luar bandar (awam pada waktu sekolah; sunyi selepas waktu)
   zon: kampung
   privasi: 4
-  pemilik:
-  - 'Status: Sekolah kebangsaan bantuan penuh kerajaan (Kementerian Pendidikan Malaysia)'
-  - 'Tanah: Rancangan Felda Jitra — tanah kerajaan/Felda, bukan tanah persendirian'
-  pelan_lantai:
-    susun_atur:
-    - id: BS
-      fungsi: bilik sakit
-      kedudukan: Blok A
-      tingkap: tingkap
-      pintu: boleh dikunci
-      perabot:
-      - nama: katil
-        ciri: bilik sakit — tilam nipis, cadar kanji, sejuk pada kulit
-        keadaan: terpakai
-      - nama: langsir pemisah
-    - id: BP
-      fungsi: bilik persalinan sukan
-      kedudukan: Blok C
-      tingkap: tinggi
-      pintu: selak
-      perabot:
-      - nama: bangku
-      - nama: penyangkut
-    - id: ST
-      fungsi: stor sukan
-      kedudukan: Blok C
-      pintu: berkunci
-      perabot:
-      - nama: rak
-      - nama: peralatan
-    - id: SA
-      fungsi: stor am bawah tangga
-      kedudukan: Blok B
-      pintu: selak longgar
-      perabot:
-      - nama: kotak
-    - id: PR
-      fungsi: perpustakaan
-      kedudukan: Blok C
-      tingkap: tingkap
-      pintu: pintu
-      perabot:
-      - nama: rak buku
-      - nama: meja
-        ciri: guru — kayu, keras, tepi tajam
-        keadaan: terpakai
-    - id: BG
-      fungsi: bilik guru
-      kedudukan: Blok A atas
-      tingkap: kaca
-      pintu: berkunci
-      perabot:
-      - nama: meja
-        ciri: guru — kayu, keras, tepi tajam
-        keadaan: terpakai
-      - nama: kerusi
-    jumlah_bilik: 3
   penerangan_fizikal:
   - Sekolah menengah kebangsaan luar bandar Felda — dibina awal 1980-an, tiga blok dua tingkat, bumbung zink/asbestos,
     cat putih dan kuning pudar
@@ -85,6 +28,146 @@ lokasi:
     lompat tinggi'
   - 'Bilik sukan (hujung Blok C tingkat bawah): stor peralatan (bola, jaring, tiang, raket, jersi), bilik persalinan
     lelaki dan perempuan, bilik air pancuran untuk atlet, bilik simpan jersi dan kasut'
+  pelan_lantai:
+    susun_atur:
+    - id: BS
+      fungsi: bilik sakit
+      kedudukan: Blok A
+      tingkap: tingkap
+      pintu: boleh dikunci
+      perabot:
+      - nama: katil bilik sakit
+        ciri: bilik sakit — tilam nipis, cadar kanji, sejuk pada kulit
+        keadaan: terpakai
+        ruang: BS
+        simpan: BS
+        guna: baring
+        fungsi: tapak
+        had: single, tinggi
+      - nama: langsir pemisah
+        ruang: BS
+        simpan: BS
+        guna: privasi
+    - id: BP
+      fungsi: bilik persalinan sukan
+      kedudukan: Blok C
+      tingkap: tinggi
+      pintu: selak
+      perabot:
+      - nama: bangku persalinan
+        ruang: BP
+        simpan: BP
+        guna: duduk dan sandar
+        keadaan: terpakai
+        fungsi: duduk
+        had: keras, sempit
+      - nama: penyangkut
+        ruang: BP
+    - id: ST
+      fungsi: stor sukan
+      kedudukan: Blok C
+      pintu: berkunci
+      perabot:
+      - nama: rak
+        ruang: ST
+      - nama: peralatan
+        ruang: ST
+    - id: SA
+      fungsi: stor am bawah tangga
+      kedudukan: Blok B
+      pintu: selak longgar
+      perabot:
+      - nama: kotak
+        ruang: SA
+      - nama: lantai stor
+        keadaan: terpakai
+        simpan: SA
+        fungsi: berdiri atau alas
+        had: simen, berhabuk
+        ruang: SA
+    - id: PR
+      fungsi: perpustakaan
+      kedudukan: Blok C
+      tingkap: tingkap
+      pintu: pintu
+      perabot:
+      - nama: rak buku
+        ruang: PR
+      - nama: meja
+        ciri: guru — kayu, keras, tepi tajam
+        keadaan: terpakai
+        ruang: PR
+    - id: BG
+      fungsi: bilik guru
+      kedudukan: Blok A atas
+      tingkap: kaca
+      pintu: berkunci
+      perabot:
+      - nama: meja
+        ciri: guru — kayu, keras, tepi tajam
+        keadaan: terpakai
+        ruang: BG
+      - nama: kerusi
+        ruang: BG
+    jumlah_bilik: 3
+  prop:
+    ada:
+    - nama: katil bilik sakit
+      ruang: BS
+    - nama: langsir pemisah
+      ruang: BS
+    - nama: bangku persalinan
+      ruang: BP
+    - nama: penyangkut
+      ruang: BP
+    - nama: rak
+      ruang: ST
+    - nama: peralatan
+      ruang: ST
+    - nama: kotak
+      ruang: SA
+    - nama: rak buku
+      ruang: PR
+    - nama: meja
+      ruang: PR
+    - nama: meja
+      ruang: BG
+    - nama: kerusi
+      ruang: BG
+    - nama: lantai stor
+      ruang: SA
+    boleh_ditambah:
+    - tuala
+    - selimut
+    - tikar
+    intim:
+    - nama: katil bilik sakit
+      ciri: bilik sakit — tilam nipis, cadar kanji, sejuk pada kulit
+      keadaan: terpakai
+      ruang: BS
+      simpan: BS
+      guna: baring
+      fungsi: tapak
+      had: single, tinggi
+    - nama: bangku persalinan
+      ruang: BP
+      simpan: BP
+      guna: duduk dan sandar
+      keadaan: terpakai
+      fungsi: duduk
+      had: keras, sempit
+    - nama: lantai stor
+      keadaan: terpakai
+      simpan: SA
+      fungsi: berdiri atau alas
+      had: simen, berhabuk
+      ruang: SA
+    cadangan:
+    - tuala
+    - selimut
+    - tikar
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
   ciri_sensori:
     visual:
     - Tiga blok dua tingkat, cat putih dan kuning pudar, bumbung zink berkarat di tepi
@@ -129,49 +212,6 @@ lokasi:
     - Air paip bilik air — rasa besi dan karat
     - Kopi bilik guru — pahit, manis, susu pekat
     - Kuih kantin — manis, berminyak, hangat
-  prop:
-    ada:
-    - nama: langsir pemisah
-      simpan: BS
-      guna: privasi
-      ruang: BS
-    - nama: bangku
-      simpan: BP
-      guna: duduk dan sandar
-      ruang: BP
-    - nama: katil bilik sakit
-      simpan: BS
-      guna: baring
-      ruang: BS
-    boleh_ditambah:
-    - tuala
-    - selimut
-    - tikar
-    intim:
-    - nama: katil bilik sakit
-      ruang: BS
-      simpan: BS
-      fungsi: tapak
-      had: single, tinggi
-      keadaan: terpakai
-    - nama: bangku persalinan
-      ruang: BP
-      simpan: BP
-      fungsi: duduk
-      had: keras, sempit
-      keadaan: terpakai
-    - nama: lantai stor
-      ruang: SA
-      simpan: SA
-      fungsi: berdiri atau alas
-      had: simen, berhabuk
-      keadaan: terpakai
-    cadangan:
-    - tuala
-    - selimut
-    - tikar
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
   akses:
   - 'Akses penuh (waktu sekolah 7.30 pagi – 2.30 petang): murid, guru, kakitangan sokongan'
   - 'Akses terhad: ibu bapa (pejabat sahaja, perlu daftar), orang luar (kebenaran pengetua)'
@@ -202,6 +242,9 @@ lokasi:
   - 'Kanan: kawasan Felda, rumah peneroka, kedai kecil'
   - 'Bunyi dari luar: motorsikal dan trak Felda, kanak-kanak bermain, azan masjid kampung (jauh, samar), anjing
     menyalak'
+  pemilik:
+  - 'Status: Sekolah kebangsaan bantuan penuh kerajaan (Kementerian Pendidikan Malaysia)'
+  - 'Tanah: Rancangan Felda Jitra — tanah kerajaan/Felda, bukan tanah persendirian'
   garis_pandang:
     nampak:
     - koridor dari pintu bilik
@@ -222,16 +265,27 @@ lokasi:
               jalan_cerita:
                 jalan_cerita:
                   jalan_cerita:
-                  - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru
-                    yang juga kerabatnya'
-                  - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
-                  - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan berwibawa
-                  - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor bawah
-                    tangga, bilik persalinan — ruang sunyi di dalam institusi awam'
-                  - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
-                  - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu yang
-                    tidak berkunci — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
-                  - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di sebaliknya'
+                    jalan_cerita:
+                      jalan_cerita:
+                        jalan_cerita:
+                        - 'Sekolah ialah dunia awam Nazri: tempat dia menjadi murid biasa, tempat dia bertemu guru-guru
+                          yang juga kerabatnya'
+                        - 'Kontras: sekolah (tertib, peraturan, loceng, jadual) vs rumah (kekacauan, ilmu, tabu)'
+                        - Rohani, Aminah dan Suraya mengajar di sini — kerabat Nazri berada dalam ruang rasmi dan
+                          berwibawa
+                        - 'Potensi adegan: bilik sakit, stor sukan, bilik cetak, bilik arkib, tangga belakang, stor
+                          bawah tangga, bilik persalinan — ruang sunyi di dalam institusi awam'
+                        - 'Fungsi tema: institusi yang mengajar peraturan menjadi tempat peraturan dilanggar'
+                        - 'Fungsi watak Nazri: bekas murid yang tahu setiap sudut, setiap waktu sunyi, setiap pintu
+                          yang tidak berkunci — pengetahuannya kini tanpa hak, dan itu yang menjadikannya berbahaya'
+                        - 'Fungsi watak guru: kuasa guru (markah, disiplin, kebenaran) vs kerentanan manusia di
+                          sebaliknya'
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

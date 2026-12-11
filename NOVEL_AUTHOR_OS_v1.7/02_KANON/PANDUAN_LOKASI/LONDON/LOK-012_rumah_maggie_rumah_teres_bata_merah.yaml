@@ -12,8 +12,10 @@ lokasi:
   jenis: Rumah teres dua tingkat (privat)
   zon: london
   privasi: 7
-  pemilik:
-  - Maggie (tuan rumah wanita)
+  penerangan_fizikal:
+  - Fasad bata merah kemas, lantai berkilat, permaidani tebal, perabot kayu gelap
+  - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap jalan senyap
+  - Maggie tinggal lantai bawah; Nazri sewa bilik atas
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -24,17 +26,30 @@ lokasi:
       pintu: hadapan
       perabot:
       - nama: sofa kulit
+        ruang: RT
       - nama: permaidani
-      - nama: sofa
+        ruang: RT
+        simpan: ruang tamu
+        guna: penebat bunyi
+        keadaan: terpakai
+        fungsi: alas lantai
+        had: tebal, kesat
       - nama: meja kayu
         ciri: kayu berderit bila ditekan
         keadaan: terpakai
+        ruang: RT
       - nama: TV
+        ruang: RT
       - nama: radio
+        ruang: RT
       - nama: rak buku
+        ruang: RT
       - nama: alas meja bersulam
+        ruang: RT
       - nama: gambar keluarga di dinding
+        ruang: RT
       - nama: kipas meja
+        ruang: RT
     - id: D1
       fungsi: dapur
       kedudukan: bawah belakang
@@ -42,17 +57,29 @@ lokasi:
       pintu: belakang
       perabot:
       - nama: dapur memasak
+        ruang: D1
       - nama: meja
+        ruang: D1
       - nama: sinki
-      - nama: meja makan
+        ruang: D1
       - nama: kerusi makan
+        ruang: D1
       - nama: almari kabinet
         ciri: pintu kayu, berderit
         keadaan: terpakai
+        ruang: D1
       - nama: para pinggan
+        ruang: D1
       - nama: periuk dan para
+        ruang: D1
       - nama: kuali
+        ruang: D1
       - nama: cerek
+        ruang: D1
+      - nama: teko
+        simpan: dapur
+        guna: jamu
+        ruang: D1
     - id: B1
       fungsi: bilik utama
       kedudukan: atas hadapan
@@ -60,48 +87,180 @@ lokasi:
       pintu: koridor
       perabot:
       - nama: katil besar
+        ruang: B1
+        ciri: spring berderak bila ditekan
+        keadaan: terpakai
+        simpan: B1
+        fungsi: tapak utama
+        had: cadar putih, spring
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
-      - nama: katil
-        ciri: spring berderak bila ditekan
-        keadaan: terpakai
+        ruang: B1
       - nama: meja solek
         ciri: cermin kecil, kayu nipis
         keadaan: terpakai
+        ruang: B1
       - nama: cermin meja solek
+        ruang: B1
       - nama: kerusi kayu
+        ruang: B1
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B1
       - nama: bantal
         ciri: kapok keras, berbau matahari
         keadaan: terpakai
+        ruang: B1
       - nama: selimut lipat
+        ruang: B1
       - nama: cadar berlapis
+        ruang: B1
       - nama: rak
+        ruang: B1
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
       pintu: dalam bilik
       perabot:
       - nama: tab mandi
+        ruang: BA1
+        keadaan: terpakai
+        simpan: BA1
+        fungsi: rendam
+        had: dalam, licin
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: kolah
         ciri: air sejuk, gayung plastik
         keadaan: terpakai
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
+        ruang: BA1
+        simpan: bilik air
+        guna: pandang
       - nama: para sabun
+        ruang: BA1
       - nama: penyidai tuala
+        ruang: BA1
       - nama: tuala
+        ruang: BA1
       - nama: baldi
-  penerangan_fizikal:
-  - Fasad bata merah kemas, lantai berkilat, permaidani tebal, perabot kayu gelap
-  - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap jalan senyap
-  - Maggie tinggal lantai bawah; Nazri sewa bilik atas
+        ruang: BA1
+  prop:
+    ada:
+    - nama: sofa kulit
+      ruang: RT
+    - nama: permaidani
+      ruang: RT
+    - nama: meja kayu
+      ruang: RT
+    - nama: TV
+      ruang: RT
+    - nama: radio
+      ruang: RT
+    - nama: rak buku
+      ruang: RT
+    - nama: alas meja bersulam
+      ruang: RT
+    - nama: gambar keluarga di dinding
+      ruang: RT
+    - nama: kipas meja
+      ruang: RT
+    - nama: dapur memasak
+      ruang: D1
+    - nama: meja
+      ruang: D1
+    - nama: sinki
+      ruang: D1
+    - nama: kerusi makan
+      ruang: D1
+    - nama: almari kabinet
+      ruang: D1
+    - nama: para pinggan
+      ruang: D1
+    - nama: periuk dan para
+      ruang: D1
+    - nama: kuali
+      ruang: D1
+    - nama: cerek
+      ruang: D1
+    - nama: katil besar
+      ruang: B1
+    - nama: almari pakaian
+      ruang: B1
+    - nama: meja solek
+      ruang: B1
+    - nama: cermin meja solek
+      ruang: B1
+    - nama: kerusi kayu
+      ruang: B1
+    - nama: tilam
+      ruang: B1
+    - nama: bantal
+      ruang: B1
+    - nama: selimut lipat
+      ruang: B1
+    - nama: cadar berlapis
+      ruang: B1
+    - nama: rak
+      ruang: B1
+    - nama: tab mandi
+      ruang: BA1
+    - nama: pancuran
+      ruang: BA1
+    - nama: kolah
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: penyidai tuala
+      ruang: BA1
+    - nama: tuala
+      ruang: BA1
+    - nama: baldi
+      ruang: BA1
+    - nama: teko
+      ruang: D1
+    boleh_ditambah:
+    - tuala besar
+    - selimut
+    - bantal tambahan
+    intim:
+    - nama: permaidani
+      ruang: RT
+      simpan: ruang tamu
+      guna: penebat bunyi
+      keadaan: terpakai
+      fungsi: alas lantai
+      had: tebal, kesat
+    - nama: katil besar
+      ruang: B1
+      ciri: spring berderak bila ditekan
+      keadaan: terpakai
+      simpan: B1
+      fungsi: tapak utama
+      had: cadar putih, spring
+    - nama: tab mandi
+      ruang: BA1
+      keadaan: terpakai
+      simpan: BA1
+      fungsi: rendam
+      had: dalam, licin
+    cadangan:
+    - tuala besar
+    - selimut
+    - bantal tambahan
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     bau:
     - kayu gelap
@@ -111,49 +270,6 @@ lokasi:
     - langkah Maggie atas lantai kayu
     - hujan atas tingkap
     - kereta jauh
-  prop:
-    ada:
-    - nama: permaidani tebal
-      simpan: ruang tamu
-      guna: penebat bunyi
-      ruang: RT
-    - nama: cermin
-      simpan: bilik air
-      guna: pandang
-      ruang: BA1
-    - nama: teko
-      simpan: dapur
-      guna: jamu
-      ruang: D1
-    boleh_ditambah:
-    - tuala besar
-    - selimut
-    - bantal tambahan
-    intim:
-    - nama: katil besar
-      ruang: B1
-      simpan: B1
-      fungsi: tapak utama
-      had: cadar putih, spring
-      keadaan: terpakai
-    - nama: permaidani
-      ruang: RT
-      simpan: ruang tamu
-      fungsi: alas lantai
-      had: tebal, kesat
-      keadaan: terpakai
-    - nama: tab mandi
-      ruang: BA1
-      simpan: BA1
-      fungsi: rendam
-      had: dalam, licin
-      keadaan: terpakai
-    cadangan:
-    - tuala besar
-    - selimut
-    - bantal tambahan
-    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
-      pintar, tiada WhatsApp.
   akses:
   - Maggie, Nazri (penyewa)
   - Sophia (pasangan Maggie — penggunaan bebas)
@@ -162,6 +278,8 @@ lokasi:
   - 1. Pintu hadapan bawah — pintu bata merah, ke jalan senyap
   - 2. Pintu belakang dapur — ke halaman belakang kecil
   - 3. Tangga dalam — naik ke bilik atas, satu-satunya laluan
+  pemilik:
+  - Maggie (tuan rumah wanita)
   garis_pandang:
     nampak:
     - jalan senyap dari bilik atas
@@ -180,7 +298,17 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri (IM1)
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri
+                          (IM1)
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

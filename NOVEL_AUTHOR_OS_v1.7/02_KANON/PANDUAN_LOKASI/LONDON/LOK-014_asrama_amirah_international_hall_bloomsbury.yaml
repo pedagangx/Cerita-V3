@@ -13,8 +13,14 @@ lokasi:
   jenis: Asrama interkolegiat Universiti London (separa-privat)
   zon: london
   privasi: 4
-  pemilik:
-  - '- Status: Sewa (Amirah sebagai pelajar UoL - UCL/KCL)'
+  penerangan_fizikal:
+  - Asrama interkolegiat Universiti London - 850 pelajar, pasangan, dan keluarga
+  - 'Tiga jenis penginapan: bilik tidur belajar tunggal (paling biasa), studio (postgrad), pangsapuri keluarga (Georgian
+    Terrace)'
+  - 'Bilik tidur belajar tunggal: cuci dalam bilik, tandas/mandi kongsi; ~10-12 m2'
+  - 'Studio: dapur kecil + bilik air persendirian'
+  - 'Tiga sayap: Sayap Utara (1963), Sayap Barat (1968), Georgian Terrace (sambungan)'
+  - Direnovasi 2002-03, dibuka semula 2003
   pelan_lantai:
     susun_atur:
     - id: B1
@@ -26,12 +32,30 @@ lokasi:
       - nama: katil bujang
         ciri: Tilam biasa, spring bunyi - asrama pelajar
         keadaan: terpakai
+        ruang: B1
+        simpan: B1
+        fungsi: tapak sempit
+        had: single
       - nama: meja
         ciri: Kayu komposit - tempat belajar, bukan mewah
         keadaan: terpakai
+        ruang: B1
+        simpan: B1
+        guna: kerja
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B1
+      - nama: komputer riba
+        simpan: B1
+        guna: komunikasi
+        ruang: B1
+      - nama: lantai
+        keadaan: terpakai
+        simpan: B1
+        fungsi: alas
+        had: keras
+        ruang: B1
     - id: BA1
       fungsi: bilik air kongsi
       kedudukan: koridor
@@ -40,9 +64,13 @@ lokasi:
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
+        ruang: BA1
       - nama: para sabun
+        ruang: BA1
     - id: RT
       fungsi: ruang bersama
       kedudukan: bawah
@@ -50,33 +78,93 @@ lokasi:
       pintu: pintu utama
       perabot:
       - nama: sofa
+        ruang: RT
       - nama: meja
         ciri: Kayu komposit - tempat belajar, bukan mewah
         keadaan: terpakai
+        ruang: RT
       - nama: TV
+        ruang: RT
       - nama: rak buku
+        ruang: RT
       - nama: kipas siling
+        ruang: RT
     - id: DK
       fungsi: dapur kongsi
       kedudukan: bawah
       pintu: koridor
       perabot:
       - nama: dapur memasak
+        ruang: DK
       - nama: meja
         ciri: Kayu komposit - tempat belajar, bukan mewah
         keadaan: terpakai
+        ruang: DK
       - nama: sinki
+        ruang: DK
       - nama: peti sejuk
-      - nama: meja makan
+        ruang: DK
     jumlah_bilik: 1
-  penerangan_fizikal:
-  - Asrama interkolegiat Universiti London - 850 pelajar, pasangan, dan keluarga
-  - 'Tiga jenis penginapan: bilik tidur belajar tunggal (paling biasa), studio (postgrad), pangsapuri keluarga (Georgian
-    Terrace)'
-  - 'Bilik tidur belajar tunggal: cuci dalam bilik, tandas/mandi kongsi; ~10-12 m2'
-  - 'Studio: dapur kecil + bilik air persendirian'
-  - 'Tiga sayap: Sayap Utara (1963), Sayap Barat (1968), Georgian Terrace (sambungan)'
-  - Direnovasi 2002-03, dibuka semula 2003
+  prop:
+    ada:
+    - nama: katil bujang
+      ruang: B1
+    - nama: meja
+      ruang: B1
+    - nama: almari pakaian
+      ruang: B1
+    - nama: pancuran
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: sofa
+      ruang: RT
+    - nama: meja
+      ruang: RT
+    - nama: TV
+      ruang: RT
+    - nama: rak buku
+      ruang: RT
+    - nama: kipas siling
+      ruang: RT
+    - nama: dapur memasak
+      ruang: DK
+    - nama: meja
+      ruang: DK
+    - nama: sinki
+      ruang: DK
+    - nama: peti sejuk
+      ruang: DK
+    - nama: komputer riba
+      ruang: B1
+    - nama: lantai
+      ruang: B1
+    boleh_ditambah:
+    - bantal
+    - tuala
+    intim:
+    - nama: katil bujang
+      ciri: Tilam biasa, spring bunyi - asrama pelajar
+      keadaan: terpakai
+      ruang: B1
+      simpan: B1
+      fungsi: tapak sempit
+      had: single
+    - nama: lantai
+      keadaan: terpakai
+      simpan: B1
+      fungsi: alas
+      had: keras
+      ruang: B1
+    cadangan:
+    - bantal
+    - tuala
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - 'Bloomsbury: Daerah sastera dan akademik - seni bina Georgian, taman dataran, pintu batu'
@@ -110,37 +198,6 @@ lokasi:
     rasa:
     - 'Kopi/teh: Mesin disediakan - rasa sarapan cepat sebelum kelas'
     - 'Selepas intim: Rasa peluh muda, syampu bandar - rasa asrama, bukan mewah'
-  prop:
-    ada:
-    - nama: meja belajar
-      simpan: B1
-      guna: kerja
-      ruang: B1
-    - nama: komputer riba
-      simpan: B1
-      guna: komunikasi
-      ruang: B1
-    boleh_ditambah:
-    - bantal
-    - tuala
-    intim:
-    - nama: katil bujang
-      ruang: B1
-      simpan: B1
-      fungsi: tapak sempit
-      had: single
-      keadaan: terpakai
-    - nama: lantai
-      ruang: B1
-      simpan: B1
-      fungsi: alas
-      had: keras
-      keadaan: terpakai
-    cadangan:
-    - bantal
-    - tuala
-    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
-      pintar, tiada WhatsApp.
   akses:
   - 'Akses penuh: #amirah (bilik persendirian)'
   - 'Akses terhad: #nazri (pelajar King''s College - sesetengah ruang kongsi)'
@@ -158,6 +215,8 @@ lokasi:
   - 'Selatan: Holborn (~8 minit) - Pusat/Piccadilly Baris'
   - 'Barat: British Muzium (~7 minit), British Perpustakaan (~12 minit)'
   - 'Berdekatan: UCL Bloomsbury (~18 minit berjalan), SOAS, LSE, Tavistock Square, Gordon Square'
+  pemilik:
+  - '- Status: Sewa (Amirah sebagai pelajar UoL - UCL/KCL)'
   garis_pandang:
     nampak:
     - koridor dari pintu
@@ -175,9 +234,18 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak
-                      Dato' di ruang biasa
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah;
+                            anak Dato' di ruang biasa
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

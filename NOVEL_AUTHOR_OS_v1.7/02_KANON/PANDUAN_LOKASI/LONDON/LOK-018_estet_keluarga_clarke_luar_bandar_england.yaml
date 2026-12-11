@@ -13,8 +13,13 @@ lokasi:
   jenis: Rumah besar (privat, keluarga bangsawan)
   zon: london
   privasi: 9
-  pemilik:
-  - '- Status: Milik warisan (estet keluarga, turun-temurun)'
+  penerangan_fizikal:
+  - Rumah besar luar bandar England — estet keluarga Clarke, bangsawan / tuan tanah
+  - Seni bina Georgia atau Victoria — batu, batu kapur, tingkap tinggi, cerobong batu.
+  - Taman luas — rumput terjaga, pokok oak tua, taman berbunga, laluan kerikil
+  - Pagar batu rendah — sempadan estet, gerbang besi tempa — penanda bangsawan
+  - Bilik tetamu — bilik besar, katil queen, perabot antik, langsir tebal — penanda estet
+  - Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan
   pelan_lantai:
     jumlah_bilik: 3
     susun_atur:
@@ -25,19 +30,35 @@ lokasi:
       pintu: hadapan
       perabot:
       - nama: sofa antik
-      - nama: perapian
-      - nama: sofa
+        ruang: RT
         ciri: Kulit antik — lembut, dalam, sejuk — penanda estet
         keadaan: terpakai
+      - nama: perapian
+        ruang: RT
+        simpan: ruang tamu
+        guna: haba dan cahaya
       - nama: meja kayu
         ciri: kayu berderit bila ditekan
         keadaan: terpakai
+        ruang: RT
       - nama: TV
+        ruang: RT
       - nama: radio
+        ruang: RT
       - nama: rak buku
+        ruang: RT
       - nama: alas meja bersulam
+        ruang: RT
       - nama: gambar keluarga di dinding
+        ruang: RT
       - nama: kipas meja
+        ruang: RT
+      - nama: permaidani
+        keadaan: terpakai
+        simpan: ruang tamu
+        fungsi: alas
+        had: tebal
+        ruang: RT
     - id: B1
       fungsi: bilik utama
       kedudukan: atas
@@ -45,27 +66,38 @@ lokasi:
       pintu: koridor
       perabot:
       - nama: katil empat tiang
-      - nama: almari antik
-      - nama: katil
+        ruang: B1
         ciri: Tilam mahal, linen bersih, spring senyap — penanda bangsawan
         keadaan: terpakai
-      - nama: almari pakaian
+        simpan: B1
+        fungsi: tapak utama
+        had: tinggi, tirai katil
+      - nama: almari antik
+        ruang: B1
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
       - nama: meja solek
         ciri: cermin kecil, kayu nipis
         keadaan: terpakai
+        ruang: B1
       - nama: cermin meja solek
+        ruang: B1
       - nama: kerusi kayu
+        ruang: B1
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B1
       - nama: bantal
         ciri: kapok keras, berbau matahari
         keadaan: terpakai
+        ruang: B1
       - nama: selimut lipat
+        ruang: B1
       - nama: cadar berlapis
+        ruang: B1
       - nama: rak
+        ruang: B1
     - id: B2
       fungsi: bilik
       kedudukan: atas
@@ -75,15 +107,17 @@ lokasi:
       - nama: katil queen
         ciri: spring berderak bila berat berpindah
         keadaan: terpakai
-      - nama: katil single
-        ciri: spring berderak, sempit untuk dua
-        keadaan: terpakai
+        ruang: B2
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B2
       - nama: meja belajar
+        ruang: B2
       - nama: kerusi kayu
+        ruang: B2
       - nama: rak
+        ruang: B2
     - id: B3
       fungsi: bilik
       kedudukan: atas
@@ -93,15 +127,21 @@ lokasi:
       - nama: katil single
         ciri: spring berderak, sempit untuk dua
         keadaan: terpakai
+        ruang: B3
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B3
       - nama: meja belajar
+        ruang: B3
       - nama: kerusi kayu
+        ruang: B3
       - nama: rak
+        ruang: B3
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B3
     - id: D1
       fungsi: dapur
       kedudukan: bawah belakang
@@ -109,43 +149,194 @@ lokasi:
       pintu: belakang
       perabot:
       - nama: dapur besar
+        ruang: D1
       - nama: meja panjang
+        ruang: D1
       - nama: sinki
+        ruang: D1
       - nama: dapur memasak
-      - nama: meja makan
+        ruang: D1
       - nama: kerusi makan
+        ruang: D1
       - nama: almari kabinet
         ciri: pintu kayu, berderit
         keadaan: terpakai
+        ruang: D1
       - nama: para pinggan
+        ruang: D1
       - nama: periuk dan para
+        ruang: D1
       - nama: kuali
+        ruang: D1
       - nama: cerek
+        ruang: D1
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
       pintu: koridor
       perabot:
-      - nama: tab mandi berkaki
+      - nama: tab mandi
+        ruang: BA1
+        simpan: BA1
+        guna: rendam
+        keadaan: terpakai
+        fungsi: rendam
+        had: logam, licin
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: kolah
         ciri: air sejuk, gayung plastik
         keadaan: terpakai
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
+        ruang: BA1
       - nama: para sabun
+        ruang: BA1
       - nama: penyidai tuala
+        ruang: BA1
       - nama: tuala
+        ruang: BA1
       - nama: baldi
-  penerangan_fizikal:
-  - Rumah besar luar bandar England — estet keluarga Clarke, bangsawan / tuan tanah
-  - Seni bina Georgia atau Victoria — batu, batu kapur, tingkap tinggi, cerobong batu.
-  - Taman luas — rumput terjaga, pokok oak tua, taman berbunga, laluan kerikil
-  - Pagar batu rendah — sempadan estet, gerbang besi tempa — penanda bangsawan
-  - Bilik tetamu — bilik besar, katil queen, perabot antik, langsir tebal — penanda estet
-  - Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan
+        ruang: BA1
+  prop:
+    ada:
+    - nama: sofa antik
+      ruang: RT
+    - nama: perapian
+      ruang: RT
+    - nama: meja kayu
+      ruang: RT
+    - nama: TV
+      ruang: RT
+    - nama: radio
+      ruang: RT
+    - nama: rak buku
+      ruang: RT
+    - nama: alas meja bersulam
+      ruang: RT
+    - nama: gambar keluarga di dinding
+      ruang: RT
+    - nama: kipas meja
+      ruang: RT
+    - nama: katil empat tiang
+      ruang: B1
+    - nama: almari antik
+      ruang: B1
+    - nama: meja solek
+      ruang: B1
+    - nama: cermin meja solek
+      ruang: B1
+    - nama: kerusi kayu
+      ruang: B1
+    - nama: tilam
+      ruang: B1
+    - nama: bantal
+      ruang: B1
+    - nama: selimut lipat
+      ruang: B1
+    - nama: cadar berlapis
+      ruang: B1
+    - nama: rak
+      ruang: B1
+    - nama: katil queen
+      ruang: B2
+    - nama: almari pakaian
+      ruang: B2
+    - nama: meja belajar
+      ruang: B2
+    - nama: kerusi kayu
+      ruang: B2
+    - nama: rak
+      ruang: B2
+    - nama: katil single
+      ruang: B3
+    - nama: almari pakaian
+      ruang: B3
+    - nama: meja belajar
+      ruang: B3
+    - nama: kerusi kayu
+      ruang: B3
+    - nama: rak
+      ruang: B3
+    - nama: tilam
+      ruang: B3
+    - nama: dapur besar
+      ruang: D1
+    - nama: meja panjang
+      ruang: D1
+    - nama: sinki
+      ruang: D1
+    - nama: dapur memasak
+      ruang: D1
+    - nama: kerusi makan
+      ruang: D1
+    - nama: almari kabinet
+      ruang: D1
+    - nama: para pinggan
+      ruang: D1
+    - nama: periuk dan para
+      ruang: D1
+    - nama: kuali
+      ruang: D1
+    - nama: cerek
+      ruang: D1
+    - nama: tab mandi
+      ruang: BA1
+    - nama: pancuran
+      ruang: BA1
+    - nama: kolah
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: penyidai tuala
+      ruang: BA1
+    - nama: tuala
+      ruang: BA1
+    - nama: baldi
+      ruang: BA1
+    - nama: tangga kayu
+      ruang: LUAR
+    - nama: permaidani
+      ruang: RT
+    boleh_ditambah:
+    - selimut bulu
+    - lilin
+    - robe
+    intim:
+    - nama: katil empat tiang
+      ruang: B1
+      ciri: Tilam mahal, linen bersih, spring senyap — penanda bangsawan
+      keadaan: terpakai
+      simpan: B1
+      fungsi: tapak utama
+      had: tinggi, tirai katil
+    - nama: tab mandi
+      ruang: BA1
+      simpan: BA1
+      guna: rendam
+      keadaan: terpakai
+      fungsi: rendam
+      had: logam, licin
+    - nama: permaidani
+      keadaan: terpakai
+      simpan: ruang tamu
+      fungsi: alas
+      had: tebal
+      ruang: RT
+    cadangan:
+    - selimut bulu
+    - lilin
+    - robe
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Rumah besar batu — Georgian/Victorian, tingkap tinggi, cerobong — penanda bangsawan
@@ -181,49 +372,6 @@ lokasi:
     - 'Pintu: Kayu oak tebal, berat — bunyi kedap, penanda warisan'
     rasa:
     - 'Kopi: Kopi import — pahit, kaya — penanda status'
-  prop:
-    ada:
-    - nama: perapian
-      simpan: ruang tamu
-      guna: haba dan cahaya
-      ruang: RT
-    - nama: tangga kayu
-      simpan: tengah
-      guna: bunyi
-      ruang: LUAR
-    - nama: tab mandi berkaki
-      simpan: BA1
-      guna: rendam
-      ruang: BA1
-    boleh_ditambah:
-    - selimut bulu
-    - lilin
-    - robe
-    intim:
-    - nama: katil empat tiang
-      ruang: B1
-      simpan: B1
-      fungsi: tapak utama
-      had: tinggi, tirai katil
-      keadaan: terpakai
-    - nama: permaidani
-      ruang: RT
-      simpan: ruang tamu
-      fungsi: alas
-      had: tebal
-      keadaan: terpakai
-    - nama: tab mandi
-      ruang: BA1
-      simpan: BA1
-      fungsi: rendam
-      had: logam, licin
-      keadaan: terpakai
-    cadangan:
-    - selimut bulu
-    - lilin
-    - robe
-    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
-      pintar, tiada WhatsApp.
   akses:
   - 'Akses penuh: #sophia, keluarga Clarke (bapa, ibu, saudara)'
   - 'Akses terhad: #nazri (pelawat — akses sebagai "tetamu Sophia"), kakitangan estet (tukang kebun, pembantu)'
@@ -239,6 +387,8 @@ lokasi:
   - 'Hutan / padang: Di luar estet — luar bandar, senyap, tiada bandar'
   - 'Bilik tetamu: Bersebelahan bilik utama — dinding tebal, bunyi terhad'
   - 'Perpustakaan: Bersebelahan ruang tamu — kayu oak, senyap, privasi tinggi'
+  pemilik:
+  - '- Status: Milik warisan (estet keluarga, turun-temurun)'
   garis_pandang:
     nampak:
     - taman dan laluan kerikil
@@ -257,11 +407,20 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak;
-                      estet = beban dan kasih
-                    nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia
-                      cinta dan kehilangan
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat
+                            anak; estet = beban dan kasih
+                          nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat
+                            dia cinta dan kehilangan
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

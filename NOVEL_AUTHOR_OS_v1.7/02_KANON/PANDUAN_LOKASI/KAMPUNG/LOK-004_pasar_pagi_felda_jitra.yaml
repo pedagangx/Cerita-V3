@@ -16,8 +16,14 @@ lokasi:
   zon: kampung
   privasi: 1
   era: '1996'
-  pemilik:
-  - '- Status: Sewa gerai'
+  penerangan_fizikal:
+  - Tapak pasar terbuka tepi jalan raya utama Felda Jitra — gelanggang tanah padat, bumbung zink satu bahagian
+  - 'Gerai kekal papan dan zink: ikan, sayur, daging dan ayam, kuih, runcit (budu, belacan, ikan masin), pakaian
+    terpakai'
+  - Barisan gerai ikan 4-5 buah di hujung tapak, dekat bekas air dan longkang cuci ikan; gerai Lokman dan Rozita
+    paling awal buka
+  - Lampu jalan satu di tengah tapak; gerai luar guna meja kayu dan payung kain
+  - Beroperasi subuh ~5.30 hingga tengah hari ~12.30; paling rancak Jumaat dan Sabtu
   pelan_lantai:
     susun_atur:
     - id: G1
@@ -41,14 +47,33 @@ lokasi:
       pintu: pintu belakang
       perabot:
       - nama: lori ikan
-  penerangan_fizikal:
-  - Tapak pasar terbuka tepi jalan raya utama Felda Jitra — gelanggang tanah padat, bumbung zink satu bahagian
-  - 'Gerai kekal papan dan zink: ikan, sayur, daging dan ayam, kuih, runcit (budu, belacan, ikan masin), pakaian
-    terpakai'
-  - Barisan gerai ikan 4-5 buah di hujung tapak, dekat bekas air dan longkang cuci ikan; gerai Lokman dan Rozita
-    paling awal buka
-  - Lampu jalan satu di tengah tapak; gerai luar guna meja kayu dan payung kain
-  - Beroperasi subuh ~5.30 hingga tengah hari ~12.30; paling rancak Jumaat dan Sabtu
+  prop:
+    ada:
+    - nama: gerai kayu
+      ruang: G1
+    - nama: kanopi terpal
+      ruang: G1
+    - nama: tong ikan
+      ruang: G2
+    - nama: timbang
+      ruang: G2
+    - nama: pisau
+      ruang: G2
+    - nama: lori ikan
+      ruang: G3
+    boleh_ditambah:
+    - tikar
+    - tuala
+    - surat khabar lama
+    cadangan:
+    - tikar
+    - guni
+    - tuala
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
+    ruang_intim:
+    - stor gerai
+    - lorong sisi
   ciri_sensori:
     visual:
     - Kanopi terpal biru, cahaya matahari tembus di tepi
@@ -74,51 +99,6 @@ lokasi:
     - 'Kopi O: Kopi kampung di gerai kopi - manis pekat, rasa pagi pasar'
     - 'Ikan: Ikan kembung, ikan pari, ikan tenggiri - rasa laut, rasa segar'
     - 'Buah: Buah tempatan di gerai buah - rambutan, langsat, durian (musim) - rasa kampung'
-  prop:
-    ada:
-    - nama: dacing
-      simpan: G2
-      guna: timbang ikan
-      ruang: G2
-    - nama: papan pemotong
-      simpan: G2
-      guna: kerja potong
-      ruang: G2
-    - nama: guni
-      simpan: G3
-      guna: lapik dan pembalut
-      ruang: G3
-    - nama: bekas air dan longkang
-      simpan: hujung gerai ikan
-      guna: cuci ikan
-      ruang: G2
-    - nama: payung kain
-      simpan: gerai luar
-      guna: naung
-      ruang: LUAR
-    boleh_ditambah:
-    - tikar
-    - tuala
-    - surat khabar lama
-    intim:
-    - nama: stor gerai
-      ruang: G3
-      simpan: belakang
-      fungsi: ruang tertutup sementara
-      had: sempit, gelap
-      keadaan: terpakai
-    - nama: lorong sisi
-      ruang: G1
-      simpan: G1
-      fungsi: berdiri
-      had: sempit, laluan orang
-      keadaan: terpakai
-    cadangan:
-    - tikar
-    - guni
-    - tuala
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
   akses:
   - 'Akses penuh: awam (waktu operasi)'
   - 'Akses gerai: #lokman #rozita (gerai sendiri)'
@@ -127,6 +107,8 @@ lokasi:
   - 1. Pintu hadapan — dari jalan utama, masuk ke lorong gerai
   - 2. Pintu belakang — ke kawasan parkir, lori ikan
   - 3. Lorong sisi — antara gerai, sempit
+  pemilik:
+  - '- Status: Sewa gerai'
   garis_pandang:
     nampak:
     - lorong gerai dari jalan
@@ -152,13 +134,22 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
-                    halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
-                    habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
-                    lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
-                  jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa rancang;
-                    jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          rozita: Pasar = tempat kerja dan identiti; juga tempat dengar berita dan bisik rahsia
+                          halimah: Pasar = tempat beli ikan dan jumpa kawan; juga tempat berbisik tentang Nazri
+                          habibah: Pasar = tempat cari ubat dan jumpa Rozita; juga tempat dengar berita kampung
+                          lokman: Pasar = tempat kerja pagi; dunia belum tahu apa yang berlaku malam
+                        jalan_cerita: Ruang awam di mana rahsia bergerak di bawah borak harga — wanita bertemu tanpa
+                          rancang; jendela awal hari dinamik Lokman dan Rozita; tempat hadiah senyap kepada Halimah
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

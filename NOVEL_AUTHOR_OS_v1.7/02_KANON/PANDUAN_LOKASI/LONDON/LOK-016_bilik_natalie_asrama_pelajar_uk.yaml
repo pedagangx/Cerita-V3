@@ -13,8 +13,13 @@ lokasi:
   jenis: Asrama (separa-privat)
   zon: london
   privasi: 4
-  pemilik:
-  - '- Status: Sewa (Natalie sebagai pelajar)'
+  penerangan_fizikal:
+  - Bilik kecil asrama pelajar — ~10 m2, katil bujang, meja, rak buku
+  - Katil bujang — tilam nipis, spring bunyi, cadar murah
+  - Meja belajar — kayu komposit, komputer riba, buku, nota berselerak
+  - Rak buku — buku teks, novel murah, majalah
+  - Poster di dinding — julat, gambar kawan, gambar bandar
+  - Lampu malam — lampu meja kecil, cahaya kuning lembut
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -27,15 +32,38 @@ lokasi:
       - nama: katil bujang
         ciri: Tilam nipis, spring bunyi — penanda aktiviti, penanda murah
         keadaan: terpakai
+        ruang: B1
+        simpan: B1
+        fungsi: tapak sempit
+        had: tilam nipis, spring bunyi
       - nama: meja belajar
+        ruang: B1
       - nama: rak buku
-      - nama: katil single
-        ciri: spring berderak, sempit untuk dua
-        keadaan: terpakai
+        ruang: B1
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B1
       - nama: kerusi kayu
+        ruang: B1
+      - nama: komputer riba
+        simpan: meja
+        guna: kerja
+        ruang: B1
+      - nama: buku dan nota
+        simpan: meja
+        guna: penanda pelajar
+        ruang: B1
+      - nama: cadar murah
+        simpan: katil
+        guna: rutin
+        ruang: B1
+      - nama: lantai
+        keadaan: terpakai
+        simpan: B1
+        fungsi: alas
+        had: keras
+        ruang: B1
     - id: BA1
       fungsi: bilik air kongsi
       kedudukan: luar
@@ -44,16 +72,65 @@ lokasi:
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
+        ruang: BA1
       - nama: para sabun
-  penerangan_fizikal:
-  - Bilik kecil asrama pelajar — ~10 m2, katil bujang, meja, rak buku
-  - Katil bujang — tilam nipis, spring bunyi, cadar murah
-  - Meja belajar — kayu komposit, komputer riba, buku, nota berselerak
-  - Rak buku — buku teks, novel murah, majalah
-  - Poster di dinding — julat, gambar kawan, gambar bandar
-  - Lampu malam — lampu meja kecil, cahaya kuning lembut
+        ruang: BA1
+  prop:
+    ada:
+    - nama: katil bujang
+      ruang: B1
+    - nama: meja belajar
+      ruang: B1
+    - nama: rak buku
+      ruang: B1
+    - nama: almari pakaian
+      ruang: B1
+    - nama: kerusi kayu
+      ruang: B1
+    - nama: pancuran
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: komputer riba
+      ruang: B1
+    - nama: buku dan nota
+      ruang: B1
+    - nama: cadar murah
+      ruang: B1
+    - nama: lantai
+      ruang: B1
+    boleh_ditambah:
+    - bantal
+    - tuala
+    - selimut
+    intim:
+    - nama: katil bujang
+      ciri: Tilam nipis, spring bunyi — penanda aktiviti, penanda murah
+      keadaan: terpakai
+      ruang: B1
+      simpan: B1
+      fungsi: tapak sempit
+      had: tilam nipis, spring bunyi
+    - nama: lantai
+      keadaan: terpakai
+      simpan: B1
+      fungsi: alas
+      had: keras
+      ruang: B1
+    cadangan:
+    - bantal
+    - tuala
+    - selimut
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Bilik kecil, sesak — katil bujang, meja, rak buku, tiada ruang lapang
@@ -85,43 +162,6 @@ lokasi:
     - 'Poster: Kertas, pita — tekstur murah, penanda perempuan muda'
     rasa:
     - 'Kopi sejuk: Bekas kopi dari kedai — murah, pahit, sejuk — penanda mahasiswa terdesak'
-  prop:
-    ada:
-    - nama: komputer riba
-      simpan: meja
-      guna: kerja
-      ruang: B1
-    - nama: buku dan nota
-      simpan: meja
-      guna: penanda pelajar
-      ruang: B1
-    - nama: cadar murah
-      simpan: katil
-      guna: rutin
-      ruang: B1
-    boleh_ditambah:
-    - bantal
-    - tuala
-    - selimut
-    intim:
-    - nama: katil bujang
-      ruang: B1
-      simpan: B1
-      fungsi: tapak sempit
-      had: tilam nipis, spring bunyi
-      keadaan: terpakai
-    - nama: lantai
-      ruang: B1
-      simpan: B1
-      fungsi: alas
-      had: keras
-      keadaan: terpakai
-    cadangan:
-    - bantal
-    - tuala
-    - selimut
-    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
-      pintar, tiada WhatsApp.
   akses:
   - 'Akses penuh: #natalie (bilik persendirian)'
   - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan"), kawan Natalie (sesekali)'
@@ -135,6 +175,8 @@ lokasi:
   - 'Bilik sebelah: Pelajar lain — dinding nipis, bunyi tembus (suara, TV, katil spring)'
   - 'Koridor: Langkah, pintu, lif — bunyi asrama malar'
   - 'Dapur kongsi (jika ada): Pinggan, kuali, perbualan pangsapuri-kawan'
+  pemilik:
+  - '- Status: Sewa (Natalie sebagai pelajar)'
   garis_pandang:
     nampak:
     - pintu dan koridor
@@ -152,11 +194,20 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara,
-                      tempat dendam bermula
-                    nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil
-                      dara Natalie, tempat dia mula berkuasa
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan
+                            dara, tempat dendam bermula
+                          nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat
+                            dia ambil dara Natalie, tempat dia mula berkuasa
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

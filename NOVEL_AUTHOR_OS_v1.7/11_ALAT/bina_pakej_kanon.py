@@ -82,7 +82,10 @@ def lokasi(lid: str) -> dict | None:
         "privasi": lk.get("privasi"),
         "risiko_intim": lk.get("risiko_intim"),
         "prop_sedia": [x.get("nama") for x in (lk.get("prop") or {}).get("ada") or []],
-        "objek_seks": [x.get("nama") for x in (lk.get("prop") or {}).get("intim") or []],
+        "objek_seks": (lk.get("prop") or {}).get("intim") or [],
+        "ruang_intim": (lk.get("prop") or {}).get("ruang_intim") or lk.get("ruang_intim") or [],
+        "prop_cadangan": (lk.get("prop") or {}).get("cadangan") or [],
+        "kanun_era": (lk.get("prop") or {}).get("kanun_era"),
         "garis_pandang": lk.get("garis_pandang"),
     }
 

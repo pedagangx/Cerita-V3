@@ -13,22 +13,25 @@ lokasi:
   jenis: Tersembunyi (luar, separa terbuka)
   zon: kampung
   privasi: 7
-  pemilik:
-  - '- Status: Milik sendiri (rumah peneroka Felda, warisan)'
-  pemetaan_lot:
-    id_lot: R132
-    belakang: timur
-    jiran_di_seberang: R151 Wahida
-    jarak_m: 30
-    akses: laluan kaki melalui rambutan, perigi dan semak; tiada laluan kenderaan
-    sub_lot_kepada: LOK-006
-    nota: Halaman belakang rumah Halimah; lot R132 dikongsi kerana ia bahagian lot yang sama.
+  penerangan_fizikal:
+  - Halaman belakang rumah kayu peneroka Felda Halimah — kawasan tanah berumput, tidak berpagar tinggi
+  - Pokok rambutan tua di sudut halaman — pokok besar, dahan rendah, rimbun
+  - Pagar kayu rendah — sempadan halaman, bukan dinding — tidak halang pandangan
+  - Kawasan sunyi tetapi terbuka — tiada bumbung, tiada dinding, langit terbuka
+  - Dapur luar (tungku kayu) di sudut — tradisi kampung
+  - Tali sidai kain di antara tiang — kain basah menggantung
   pelan_lantai:
     susun_atur:
     - id: HB
       fungsi: halaman belakang
       kedudukan: belakang rumah
       pintu: pintu dapur
+      perabot:
+      - nama: tikar halaman
+        keadaan: terpakai
+        simpan: HB
+        fungsi: alas
+        had: tanah lembap
     - id: RB
       fungsi: bawah pokok rambutan
       kedudukan: sudut
@@ -42,13 +45,33 @@ lokasi:
       pintu: gerbang
       perabot:
       - nama: pagar rendah
-  penerangan_fizikal:
-  - Halaman belakang rumah kayu peneroka Felda Halimah — kawasan tanah berumput, tidak berpagar tinggi
-  - Pokok rambutan tua di sudut halaman — pokok besar, dahan rendah, rimbun
-  - Pagar kayu rendah — sempadan halaman, bukan dinding — tidak halang pandangan
-  - Kawasan sunyi tetapi terbuka — tiada bumbung, tiada dinding, langit terbuka
-  - Dapur luar (tungku kayu) di sudut — tradisi kampung
-  - Tali sidai kain di antara tiang — kain basah menggantung
+  prop:
+    ada:
+    - nama: tikar halaman
+      ruang: HB
+    - nama: dahan rendah
+      ruang: RB
+    - nama: pagar rendah
+      ruang: PG
+    boleh_ditambah:
+    - tikar
+    - kain
+    - tuala
+    intim:
+    - nama: tikar halaman
+      ruang: HB
+      simpan: HB
+      fungsi: alas
+      had: tanah lembap
+      keadaan: terpakai
+    cadangan:
+    - tikar
+    - kain
+    - tuala
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
+      tiada telefon pintar.
+    ruang_intim:
+    - bawah pokok rambutan
   ciri_sensori:
     visual:
     - Pokok rambutan tua — dahan rendah, rimbun, buah merah bergantung (musim)
@@ -85,43 +108,6 @@ lokasi:
     - 'Kuih kampung (jika bawa keluar): Kuih talam, kuih lapis — santan dan gula'
     - Dapur luar digunakan sejak awal — tradisi kampung, memasak dengan tungku kayu
     - 'Dapur luar tungku kayu: Tradisi kampung — asap, periuk besi, api kayu — bau dan bunyi unik'
-  prop:
-    ada:
-    - nama: pokok rambutan
-      simpan: RB
-      guna: naung dan tutup pandangan
-      ruang: RB
-    - nama: tali baju
-      simpan: HB
-      guna: kain kering
-      ruang: HB
-    - nama: pagar kayu
-      simpan: PG
-      guna: sempadan
-      ruang: PG
-    boleh_ditambah:
-    - tikar
-    - kain
-    - tuala
-    intim:
-    - nama: bawah pokok rambutan
-      ruang: RB
-      simpan: RB
-      fungsi: berdiri atau bersandar
-      had: dahan rendah, akar
-      keadaan: terpakai
-    - nama: tikar halaman
-      ruang: HB
-      simpan: HB
-      fungsi: alas
-      had: tanah lembap
-      keadaan: terpakai
-    cadangan:
-    - tikar
-    - kain
-    - tuala
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
   akses:
   - 'Akses penuh: #halimah, #nazri (sebagai anak rumah)'
   - 'Akses terhad: #naimah (kakak — sesekali datang), jiran (berdekatan tetapi berpagar)'
@@ -137,6 +123,16 @@ lokasi:
   - 'Rumah jiran kiri: Berdekatan — tiada dinding tinggi, bunyi dan pandangan tembus'
   - 'Rumah jiran kanan: Berdekatan — pagar kayu rendah, boleh nampak'
   - 'Kebun belakang: Kawasan terbuka — sawah/kebun, tiada perlindungan'
+  pemilik:
+  - '- Status: Milik sendiri (rumah peneroka Felda, warisan)'
+  pemetaan_lot:
+    id_lot: R132
+    belakang: timur
+    jiran_di_seberang: R151 Wahida
+    jarak_m: 30
+    akses: laluan kaki melalui rambutan, perigi dan semak; tiada laluan kenderaan
+    sub_lot_kepada: LOK-006
+    nota: Halaman belakang rumah Halimah; lot R132 dikongsi kerana ia bahagian lot yang sama.
   garis_pandang:
     nampak:
     - halaman jiran dari pagar
@@ -155,13 +151,22 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam,
-                      tempat dia cari kelembaman; kini tempat transgresi
-                    nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan
-                      terlarang luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
-                    naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku
-                      di bawah rambutan malam
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia
+                            tanam, tempat dia cari kelembaman; kini tempat transgresi
+                          nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat
+                            keghairahan terlarang luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
+                          naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang
+                            berlaku di bawah rambutan malam
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

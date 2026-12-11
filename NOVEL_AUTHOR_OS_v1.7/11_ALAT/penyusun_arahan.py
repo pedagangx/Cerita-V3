@@ -114,8 +114,20 @@ def bahagian_kanon_adegan(pakej: dict) -> str:
             teks.append(f"- risiko {r.get('tahap')}: {', '.join(map(str, r.get('faktor') or []))}")
         if lok.get('prop_sedia'):
             teks.append(f"- prop: {', '.join(map(str, lok['prop_sedia']))}")
-        if (lok.get('prop') or {}).get('intim'):
-            teks.append(f"- objek intim: {', '.join(map(str, (x.get('nama') for x in lok['prop']['intim'])))}")
+        intim = lok.get('objek_seks') or []
+        if intim:
+            baris = []
+            for o in intim:
+                if isinstance(o, dict):
+                    ket = ', '.join(str(o[k]) for k in ('ruang', 'fungsi', 'had') if o.get(k))
+                    baris.append(f"{o.get('nama')} ({ket})" if ket else str(o.get('nama')))
+                else:
+                    baris.append(str(o))
+            teks.append(f"- objek intim: {'; '.join(baris)}")
+        if lok.get('ruang_intim'):
+            teks.append(f"- ruang intim: {', '.join(map(str, lok['ruang_intim']))}")
+        if lok.get('kanun_era'):
+            teks.append(f"- era: {lok['kanun_era']}")
 
     if b:
         teks.append('\n### Benih tertangguh\n')

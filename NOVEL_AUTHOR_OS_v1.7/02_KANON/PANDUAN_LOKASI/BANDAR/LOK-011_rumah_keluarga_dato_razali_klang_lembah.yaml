@@ -13,8 +13,13 @@ lokasi:
   jenis: Rumah (privat, keluarga status tinggi)
   zon: bandar
   privasi: 8
-  pemilik:
-  - '- Status: Milik sendiri (rumah mewah, keluarga status tinggi)'
+  penerangan_fizikal:
+  - Rumah besar mewah di kawasan perumahan elit Klang Lembah — bukan kampung, bukan bandar
+  - Rumah berkembar (semi-D) atau banglo — bergantung status, tetapi mewah, luas
+  - Taman luas — pokok hiasan, rumput terjaga, pagar besi tempa — penanda status
+  - Ruang tamu besar — sofa kulit, perabot mahal, ukiran, seni — penanda kekayaan
+  - Ruang makan formal — meja makan besar, kerusi, pinggan mangkuk kristal — penanda status
+  - Bilik tamu tetamu — bilik untuk tetamu, kemas, bersebelahan ruang tamu
   pelan_lantai:
     jumlah_bilik: 3
     susun_atur:
@@ -25,19 +30,36 @@ lokasi:
       pintu: hadapan
       perabot:
       - nama: sofa mewah
-      - nama: meja marmar
-      - nama: sofa
+        ruang: RT
         ciri: Kulit mahal — lembut, dalam, sejuk — bukan sofa kain
         keadaan: terpakai
-      - nama: meja kayu
+        simpan: ruang tamu
+        fungsi: ruang alternatif
+        had: luas, rendah
+      - nama: meja marmar
+        ruang: RT
         ciri: kayu berderit bila ditekan
         keadaan: terpakai
       - nama: TV
+        ruang: RT
       - nama: radio
+        ruang: RT
       - nama: rak buku
+        ruang: RT
       - nama: alas meja bersulam
+        ruang: RT
       - nama: gambar keluarga di dinding
+        ruang: RT
       - nama: kipas meja
+        ruang: RT
+      - nama: kamera keselamatan
+        simpan: pagar
+        guna: pemantauan
+        ruang: RT
+      - nama: TV besar
+        simpan: ruang tamu
+        guna: status
+        ruang: RT
     - id: B1
       fungsi: bilik utama
       kedudukan: atas
@@ -45,27 +67,38 @@ lokasi:
       pintu: koridor
       perabot:
       - nama: katil king
-      - nama: almari besar
-      - nama: katil
+        ruang: B1
         ciri: Tilam mahal, linen bersih, spring senyap — bukan tilam kampung
         keadaan: terpakai
-      - nama: almari pakaian
+        simpan: B1
+        fungsi: tapak luas
+        had: spring lembut
+      - nama: almari besar
+        ruang: B1
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
       - nama: meja solek
         ciri: cermin kecil, kayu nipis
         keadaan: terpakai
+        ruang: B1
       - nama: cermin meja solek
+        ruang: B1
       - nama: kerusi kayu
+        ruang: B1
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B1
       - nama: bantal
         ciri: kapok keras, berbau matahari
         keadaan: terpakai
+        ruang: B1
       - nama: selimut lipat
+        ruang: B1
       - nama: cadar berlapis
+        ruang: B1
       - nama: rak
+        ruang: B1
     - id: B2
       fungsi: bilik
       kedudukan: atas
@@ -75,14 +108,15 @@ lokasi:
       - nama: katil queen
         ciri: spring berderak bila berat berpindah
         keadaan: terpakai
+        ruang: B2
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
-      - nama: katil single
-        ciri: spring berderak, sempit untuk dua
-        keadaan: terpakai
+        ruang: B2
       - nama: meja belajar
+        ruang: B2
       - nama: kerusi kayu
+        ruang: B2
     - id: B3
       fungsi: bilik
       kedudukan: atas
@@ -92,15 +126,21 @@ lokasi:
       - nama: katil single
         ciri: spring berderak, sempit untuk dua
         keadaan: terpakai
+        ruang: B3
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
+        ruang: B3
       - nama: meja belajar
+        ruang: B3
       - nama: kerusi kayu
+        ruang: B3
       - nama: rak
+        ruang: B3
       - nama: tilam
         ciri: kapok padat, penyek di tengah
         keadaan: terpakai
+        ruang: B3
     - id: D1
       fungsi: dapur
       kedudukan: belakang
@@ -108,42 +148,194 @@ lokasi:
       pintu: belakang
       perabot:
       - nama: dapur memasak
+        ruang: D1
       - nama: pulau meja
+        ruang: D1
       - nama: sinki
+        ruang: D1
       - nama: meja makan
+        ruang: D1
       - nama: kerusi makan
+        ruang: D1
       - nama: almari kabinet
         ciri: pintu kayu, berderit
         keadaan: terpakai
+        ruang: D1
       - nama: para pinggan
+        ruang: D1
       - nama: periuk dan para
+        ruang: D1
       - nama: kuali
+        ruang: D1
       - nama: cerek
+        ruang: D1
+      - nama: peti sejuk dua pintu
+        simpan: dapur
+        guna: kemewahan
+        ruang: D1
     - id: BA1
       fungsi: bilik air
       kedudukan: atas
       pintu: koridor
       perabot:
       - nama: tab mandi
+        ruang: BA1
+        keadaan: terpakai
+        simpan: BA1
+        fungsi: rendam
+        had: licin bila basah
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: kolah
         ciri: air sejuk, gayung plastik
         keadaan: terpakai
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
+        ruang: BA1
       - nama: para sabun
+        ruang: BA1
       - nama: penyidai tuala
+        ruang: BA1
       - nama: tuala
+        ruang: BA1
       - nama: baldi
-  penerangan_fizikal:
-  - Rumah besar mewah di kawasan perumahan elit Klang Lembah — bukan kampung, bukan bandar
-  - Rumah berkembar (semi-D) atau banglo — bergantung status, tetapi mewah, luas
-  - Taman luas — pokok hiasan, rumput terjaga, pagar besi tempa — penanda status
-  - Ruang tamu besar — sofa kulit, perabot mahal, ukiran, seni — penanda kekayaan
-  - Ruang makan formal — meja makan besar, kerusi, pinggan mangkuk kristal — penanda status
-  - Bilik tamu tetamu — bilik untuk tetamu, kemas, bersebelahan ruang tamu
+        ruang: BA1
+  prop:
+    ada:
+    - nama: sofa mewah
+      ruang: RT
+    - nama: meja marmar
+      ruang: RT
+    - nama: TV
+      ruang: RT
+    - nama: radio
+      ruang: RT
+    - nama: rak buku
+      ruang: RT
+    - nama: alas meja bersulam
+      ruang: RT
+    - nama: gambar keluarga di dinding
+      ruang: RT
+    - nama: kipas meja
+      ruang: RT
+    - nama: katil king
+      ruang: B1
+    - nama: almari besar
+      ruang: B1
+    - nama: meja solek
+      ruang: B1
+    - nama: cermin meja solek
+      ruang: B1
+    - nama: kerusi kayu
+      ruang: B1
+    - nama: tilam
+      ruang: B1
+    - nama: bantal
+      ruang: B1
+    - nama: selimut lipat
+      ruang: B1
+    - nama: cadar berlapis
+      ruang: B1
+    - nama: rak
+      ruang: B1
+    - nama: katil queen
+      ruang: B2
+    - nama: almari pakaian
+      ruang: B2
+    - nama: meja belajar
+      ruang: B2
+    - nama: kerusi kayu
+      ruang: B2
+    - nama: katil single
+      ruang: B3
+    - nama: almari pakaian
+      ruang: B3
+    - nama: meja belajar
+      ruang: B3
+    - nama: kerusi kayu
+      ruang: B3
+    - nama: rak
+      ruang: B3
+    - nama: tilam
+      ruang: B3
+    - nama: dapur memasak
+      ruang: D1
+    - nama: pulau meja
+      ruang: D1
+    - nama: sinki
+      ruang: D1
+    - nama: meja makan
+      ruang: D1
+    - nama: kerusi makan
+      ruang: D1
+    - nama: almari kabinet
+      ruang: D1
+    - nama: para pinggan
+      ruang: D1
+    - nama: periuk dan para
+      ruang: D1
+    - nama: kuali
+      ruang: D1
+    - nama: cerek
+      ruang: D1
+    - nama: tab mandi
+      ruang: BA1
+    - nama: pancuran
+      ruang: BA1
+    - nama: kolah
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: para sabun
+      ruang: BA1
+    - nama: penyidai tuala
+      ruang: BA1
+    - nama: tuala
+      ruang: BA1
+    - nama: baldi
+      ruang: BA1
+    - nama: kamera keselamatan
+      ruang: RT
+    - nama: TV besar
+      ruang: RT
+    - nama: peti sejuk dua pintu
+      ruang: D1
+    boleh_ditambah:
+    - robe mandi
+    - selimut tebal
+    - bantal satin
+    intim:
+    - nama: sofa mewah
+      ruang: RT
+      ciri: Kulit mahal — lembut, dalam, sejuk — bukan sofa kain
+      keadaan: terpakai
+      simpan: ruang tamu
+      fungsi: ruang alternatif
+      had: luas, rendah
+    - nama: katil king
+      ruang: B1
+      ciri: Tilam mahal, linen bersih, spring senyap — bukan tilam kampung
+      keadaan: terpakai
+      simpan: B1
+      fungsi: tapak luas
+      had: spring lembut
+    - nama: tab mandi
+      ruang: BA1
+      keadaan: terpakai
+      simpan: BA1
+      fungsi: rendam
+      had: licin bila basah
+    cadangan:
+    - robe mandi
+    - selimut tebal
+    - bantal satin
+    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   ciri_sensori:
     visual:
     - Rumah besar mewah — seni bina moden, kemas, penanda status
@@ -178,48 +370,6 @@ lokasi:
     - 'Pintu: Kayu tebal, berat — bunyi kedap, bukan bunyi papan'
     rasa:
     - 'Kopi: Kopi import, bukan kopi kampung — pahit, kaya, penanda status'
-  prop:
-    ada:
-    - nama: kamera keselamatan
-      simpan: pagar
-      guna: pemantauan
-      ruang: RT
-    - nama: TV besar
-      simpan: ruang tamu
-      guna: status
-      ruang: RT
-    - nama: peti sejuk dua pintu
-      simpan: dapur
-      guna: kemewahan
-      ruang: D1
-    boleh_ditambah:
-    - robe mandi
-    - selimut tebal
-    - bantal satin
-    intim:
-    - nama: katil king
-      ruang: B1
-      simpan: B1
-      fungsi: tapak luas
-      had: spring lembut
-      keadaan: terpakai
-    - nama: sofa mewah
-      ruang: RT
-      simpan: ruang tamu
-      fungsi: ruang alternatif
-      had: luas, rendah
-      keadaan: terpakai
-    - nama: tab mandi
-      ruang: BA1
-      simpan: BA1
-      fungsi: rendam
-      had: licin bila basah
-      keadaan: terpakai
-    cadangan:
-    - robe mandi
-    - selimut tebal
-    - bantal satin
-    kanun_era: 1996 Malaysia bandar. Radio, TV, telefon rumah; tiada internet, tiada telefon pintar.
   akses:
   - 'Akses penuh: #datorazali, #datinmariana (Datin Mariana), #amirah (anak perempuan)'
   - 'Akses terhad: #nazri (pelawat — akses sebagai "kenalan Amirah"), kakitangan (pembantu rumah, tukang kebun)'
@@ -235,6 +385,8 @@ lokasi:
   - 'Taman: Luas, terbuka, pokok hiasan — ruang luar, tetapi pagar dan kamera'
   - 'Dapur: Bersebelahan ruang makan — kakitangan, bunyi masak, penanda kehadiran'
   - 'Bilik Amirah: Bersebelahan bilik tetamu — dinding konkrit, bunyi terhad; tetapi Datin Mariana mungkin lalu'
+  pemilik:
+  - '- Status: Milik sendiri (rumah mewah, keluarga status tinggi)'
   garis_pandang:
     nampak:
     - pagar dan laluan masuk dari kamera
@@ -253,9 +405,18 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung, bukan
-                      Maggie; tempat dia berhadapan dengan kuasa ekonomi dan status
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          nazri: Rumah Dato' Razali = dunia berbeza — mewah, konkrit, hawa dingin; bukan kampung,
+                            bukan Maggie; tempat dia berhadapan dengan kuasa ekonomi dan status
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null

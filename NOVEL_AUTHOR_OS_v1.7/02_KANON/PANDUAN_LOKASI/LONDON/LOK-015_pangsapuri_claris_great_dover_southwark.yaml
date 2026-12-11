@@ -17,8 +17,13 @@ lokasi:
   jenis: Asrama/pangsapuri pelajar (separa-privat)
   zon: london
   privasi: 4
-  pemilik:
-  - '- Status: Sewa (Claris sebagai pelajar Tahun 2)'
+  penerangan_fizikal:
+  - Asrama pelajar King's College London - bangunan yang sama dengan pangsapuri Roslina
+  - 769 bilik ensuite, 7 tingkat, panel suria bumbung
+  - 'Bilik: ensuite (~10 m2), katil bujang, meja, kerusi, almari, cucibasin'
+  - 'Dapur: gelombang mikro, ketuhar, peti sejuk/peti_sejuk - setiap pangsapuri ada dapur kongsi'
+  - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
+  - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
   pelan_lantai:
     jumlah_bilik: 1
     susun_atur:
@@ -29,14 +34,30 @@ lokasi:
       pintu: pintu
       perabot:
       - nama: katil bujang
+        ruang: B1
+        ciri: spring berderak, sempit untuk dua
+        keadaan: terpakai
+        simpan: B1
+        fungsi: tapak sempit
+        had: single
       - nama: meja
+        ruang: B1
+        simpan: B1
+        guna: ruang kerja
       - nama: almari pakaian
         ciri: pintu kayu, berderit bila dibuka
         keadaan: terpakai
-      - nama: katil single
-        ciri: spring berderak, sempit untuk dua
+        ruang: B1
+      - nama: rak
+        simpan: B1
+        guna: simpanan
+        ruang: B1
+      - nama: lantai
         keadaan: terpakai
-      - nama: meja belajar
+        simpan: B1
+        fungsi: alas
+        had: keras
+        ruang: B1
     - id: BA1
       fungsi: bilik air ensuite
       kedudukan: unit
@@ -45,16 +66,55 @@ lokasi:
       - nama: pancuran
         ciri: air paip sejuk, tekanan rendah
         keadaan: terpakai
+        ruang: BA1
       - nama: cucibasin
+        ruang: BA1
       - nama: tandas
+        ruang: BA1
       - nama: cermin dinding
-  penerangan_fizikal:
-  - Asrama pelajar King's College London - bangunan yang sama dengan pangsapuri Roslina
-  - 769 bilik ensuite, 7 tingkat, panel suria bumbung
-  - 'Bilik: ensuite (~10 m2), katil bujang, meja, kerusi, almari, cucibasin'
-  - 'Dapur: gelombang mikro, ketuhar, peti sejuk/peti_sejuk - setiap pangsapuri ada dapur kongsi'
-  - 'Bilik air: Persendirian (ensuite) - mandi, tandas, cermin'
-  - 'Ruang komunal: Bilik biasa, bilik muzik, gim, bilik pembelajaran.'
+        ruang: BA1
+  prop:
+    ada:
+    - nama: katil bujang
+      ruang: B1
+    - nama: meja
+      ruang: B1
+    - nama: almari pakaian
+      ruang: B1
+    - nama: pancuran
+      ruang: BA1
+    - nama: cucibasin
+      ruang: BA1
+    - nama: tandas
+      ruang: BA1
+    - nama: cermin dinding
+      ruang: BA1
+    - nama: rak
+      ruang: B1
+    - nama: lantai
+      ruang: B1
+    boleh_ditambah:
+    - bantal
+    - tuala
+    intim:
+    - nama: katil bujang
+      ruang: B1
+      ciri: spring berderak, sempit untuk dua
+      keadaan: terpakai
+      simpan: B1
+      fungsi: tapak sempit
+      had: single
+    - nama: lantai
+      keadaan: terpakai
+      simpan: B1
+      fungsi: alas
+      had: keras
+      ruang: B1
+    cadangan:
+    - bantal
+    - tuala
+    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
+      pintar, tiada WhatsApp.
   ciri_sensori:
     visual:
     - Bilik kecil (~10 m2) - katil bujang, meja, kerusi, almari - sesak
@@ -84,37 +144,6 @@ lokasi:
     rasa:
     - 'Dapur kongsi: Makanan pelajar antarabangsa - kari, pasta, nasi - rasa dapur kongsi'
     - 'Selepas intim: Rasa parfum mahal di bibir - bau melekat, rasa jenama'
-  prop:
-    ada:
-    - nama: meja
-      simpan: B1
-      guna: ruang kerja
-      ruang: B1
-    - nama: rak
-      simpan: B1
-      guna: simpanan
-      ruang: B1
-    boleh_ditambah:
-    - bantal
-    - tuala
-    intim:
-    - nama: katil bujang
-      ruang: B1
-      simpan: B1
-      fungsi: tapak sempit
-      had: single
-      keadaan: terpakai
-    - nama: lantai
-      ruang: B1
-      simpan: B1
-      fungsi: alas
-      had: keras
-      keadaan: terpakai
-    cadangan:
-    - bantal
-    - tuala
-    kanun_era: 1996 London. Radio, TV, telefon awam dan rumah; internet awam hanya di kafe mulai ~1998; tiada telefon
-      pintar, tiada WhatsApp.
   akses:
   - 'Akses penuh: #claris (bilik persendirian)'
   - 'Akses terhad: #marcus (kekasih - akses sebagai pelawat), #nazri (pelajar King''s - akses sebagai "kenalan")'
@@ -129,6 +158,8 @@ lokasi:
   - Daerah Pasaran (~5 minit), Pecahan (~10 minit), London Bridge Stesen (~10 minit)
   - Guy's Campus (~10 minit berjalan)
   - 'Perbezaan daripada Roslina: Tingkat berbeza, rata, rakan kongsi berbeza'
+  pemilik:
+  - '- Status: Sewa (Claris sebagai pelajar Tahun 2)'
   garis_pandang:
     nampak:
     - koridor dari pintu
@@ -146,12 +177,21 @@ lokasi:
             jalan_cerita:
               jalan_cerita:
                 jalan_cerita:
-                  per_watak:
-                    marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
-                    claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis,
-                      Marcus mungkin datang
-                    nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar;
-                      bau parfum mahal di bantal
+                  jalan_cerita:
+                    jalan_cerita:
+                      jalan_cerita:
+                        per_watak:
+                          marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
+                          claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding
+                            nipis, Marcus mungkin datang
+                          nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang
+                            pelajar; bau parfum mahal di bantal
+                      tema: null
+                      per_watak: {}
+                    tema: null
+                    per_watak: {}
+                  tema: null
+                  per_watak: {}
                 tema: null
                 per_watak: {}
               tema: null
