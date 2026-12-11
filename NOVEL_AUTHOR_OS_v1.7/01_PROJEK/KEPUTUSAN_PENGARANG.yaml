@@ -94,6 +94,23 @@ keputusan:
   mempengaruhi:
   - 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
   - 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml
+- id_keputusan: DISEMBER-PEMBERSIHAN-116
+  tarikh: '2026-12-11'
+  keputusan: 'PEMBERSIHAN ORFANI. Semua artifak naskhah lama diarkib (tiada dipadam): 07_ARTIFAK/00_DRAF, 10_DALAM_SEMAKAN
+    dan 20_DILULUSKAN_DAN_DIKUNCI dipindah ke 30_DIGANTI_ATAU_DITAMATKAN/ ORFANI_2026-12-11; kunci DIBUKA atas kuasa
+    pengarang — naskhah 1 dimansuhkan, artifak terkunci lama jadi SEJARAH. Dokumen akar v1.6, spesifikasi v1.5,
+    profil statik, templat, RANGKA u01-u17 dan laporan pelaksanaan naskhah diarkib; skop_asas_1996-02-28 ditanda
+    DIBATALKAN sebelum dipindah. Fail kerja hidup direset dengan stub segar. Setiap folder arkib ada SEBAB.md. REPOSITORI
+    BEBAS FAIL YATIM; fail yatim selepas ini ialah ralat, bukan normal.'
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C3
+  mempengaruhi:
+  - Cerita/CHAPTER-MEMORY.md
+  - Cerita/UNRESOLVED-THREADS.md
+  - Cerita/PANDUAN-SEMAKAN.md
+  - Cerita/GLOSSARY.md
+  - Cerita/README.md
+  - 00_KAWALAN/DAFTAR_FAIL.yaml
+  - MANIFEST_SHA256.json
 skema:
   id_keputusan: DISEMBER-000
   soalan: ''

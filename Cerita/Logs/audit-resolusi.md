@@ -1,3 +1,4 @@
+<!-- SEJARAH — naskhah lama. Bukan rekod aktif sejak reset 2026-12-11 (DISEMBER-PEMBERSIHAN-116). Rujuk 05_KEADAAN dan 09_REKOD untuk rekod aktif. -->
 ---
 name: audit-resolusi
 description: Audit resolusi Segitiga Larangan — 56 isu dilaksanakan.

@@ -1,5 +1,5 @@
 id_laporan: SISTEM-PENGESAHAN-TERKINI
-masa_dijana: '2026-12-11T05:09:52.535321+00:00'
+masa_dijana: '2026-12-11T12:09:44.745826+00:00'
 status: LULUS
 lulus: 49
 amaran: 1
@@ -19,7 +19,7 @@ ujian:
   butiran: Setiap fail mempunyai sekurang-kurangnya satu pengguna.
 - id_uji: masa_pelaksanaan.senarai_keluaran_ditadbir
   status: LULUS
-  butiran: semua 217 keluaran masa larian kitar_hayat/jalankan ditadbir
+  butiran: semua 193 keluaran masa larian kitar_hayat/jalankan ditadbir
 - id_uji: masa_pelaksanaan.kawalan_versi
   status: LULUS
   butiran: 1.7.0
@@ -57,10 +57,10 @@ ujian:
 - id_uji: rujukan.tiada_seksyen_yatim
   status: AMARAN
   butiran:
-  - '27 fail, 1,346,767 aksara (~336,691 token) tidak sampai ke meja penulis. Ini
+  - '27 fail, 1,347,267 aksara (~336,816 token) tidak sampai ke meja penulis. Ini
     inventori keputusan pengarang: tarik seksyen melalui `rujukan_tambahan`, pecahkan
     fail, atau buang. Bukan kecacatan yang menghalang penjanaan.'
-  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md: 159/160 seksyen, 100,061/103,632
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md: 159/160 seksyen, 100,324/103,895
     aksara tidak dipilih — cth: "seks [pencetus: #s]"; 1. Pengenalan: Apa Itu Debaran
     Dilarang?; Prinsip Asas; Perbezaan Debaran Dilarang vs Risiko'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-struktur-konflik.md: 122/123
@@ -84,8 +84,8 @@ ujian:
     seksyen, 77,297/79,639 aksara tidak dipilih — cth: Panduan Penulisan — Struktur
     Akibat; Panduan Akibat: Selepas Adegan — Perubahan Kuasa, Emosi, dan Dinamik;
     1. Definisi: Apa Itu Akibat; Prinsip Asas'
-  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md: 42/43 seksyen,
-    73,081/78,665 aksara tidak dipilih — cth: Katalog Akta Seks — Rujukan Spesifik
+  - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md: 43/44 seksyen,
+    73,318/78,902 aksara tidak dipilih — cth: Katalog Akta Seks — Rujukan Spesifik
     Per Akta; A. AKTA FARAJ; 1. Faraj — Mubalik (Pelabuhan); 2. Faraj — Perempuan
     atas (Gadis lelaki)'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md: 111/114 seksyen, 66,237/73,624

@@ -4126,213 +4126,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - PANDUAN_PENGGUNAAN_v1.6.md
-- id_dokumen: FAIL-09-REKOD-RANGKA-U01-PERM-YAML
-  laluan_fail: 09_REKOD/RANGKA/u01-perm.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U01-YAML
-  laluan_fail: 09_REKOD/RANGKA/u01.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U02-PERM-YAML
-  laluan_fail: 09_REKOD/RANGKA/u02-perm.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U03-PERM-YAML
-  laluan_fail: 09_REKOD/RANGKA/u03-perm.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U03-YAML
-  laluan_fail: 09_REKOD/RANGKA/u03.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U04-PAKEJ-YAML
-  laluan_fail: 09_REKOD/RANGKA/u04-pakej.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U04-PERM-PAKEJ-YAML
-  laluan_fail: 09_REKOD/RANGKA/u04-perm-pakej.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U04-PERM-YAML
-  laluan_fail: 09_REKOD/RANGKA/u04-perm.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U05-PAKEJ-YAML
-  laluan_fail: 09_REKOD/RANGKA/u05-pakej.yaml
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - 11_ALAT/penterjemah_rangka.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U06-PAKEJ-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u06-pakej-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U07-PAKEJ-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u07-pakej-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-  - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U08-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u08-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U09-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u09-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U10-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u10-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U11-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u11-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U12-PAKEJ-YAML
-  laluan_fail: 09_REKOD/RANGKA/u12-pakej.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U13-PAKEJ-YAML
-  laluan_fail: 09_REKOD/RANGKA/u13-pakej.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U14-PAKEJ-YAML
-  laluan_fail: 09_REKOD/RANGKA/u14-pakej.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U15-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u15-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U16-KANON-YAML
-  laluan_fail: 09_REKOD/RANGKA/u16-kanon.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
-- id_dokumen: FAIL-09-REKOD-RANGKA-U17-PAKEJ-YAML
-  laluan_fail: 09_REKOD/RANGKA/u17-pakej.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 11_ALAT/bina_pakej_kanon.py
 - id_dokumen: FAIL-09-REKOD-LALUAN-PELAKSANAAN-REKOD-YAML
   laluan_fail: 09_REKOD/REKOD_PELAKSANAAN_LALUAN.yaml
   kelas_kandungan: REKOD
@@ -4379,6 +4172,15 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - AUDIT-ALIRAN-KERJA
+- id_dokumen: FAIL-09-REKOD-SEJARAH-BACA-DAHULU-MD
+  laluan_fail: 09_REKOD/SEJARAH/BACA_DAHULU.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
 - id_dokumen: FAIL-09-REKOD-SEJARAH-DISEMBER-RESTART-109-YAML
   laluan_fail: 09_REKOD/SEJARAH/DISEMBER-RESTART-109.yaml
   kelas_kandungan: REKOD
@@ -4387,7 +4189,341 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
   - 11_ALAT/kitar_hayat_artifak.py
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RINTIS-KONTEKS-PENYUSUNAN-AUDIT-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/RINTIS-KONTEKS-PENYUSUNAN__audit.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RINTIS-SC01-SEG01-MELAYU-JAMINAN-MUTU-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/RINTIS-SC01-SEG01__melayu-jaminan_mutu.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RINTIS-SC01-SEG01-MELAYU-MUTU-AUDIT-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/RINTIS-SC01-SEG01__melayu-mutu-audit.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RINTIS-SEGMEN-PULANGKAN-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/RINTIS-SEGMEN--pulangkan.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RINTIS-SEGMEN-SERAHKAN-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/RINTIS-SEGMEN--serahkan.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SEBAB-MD
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/SEBAB.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-TX-KELULUSAN-LAKSANAKAN-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/TX_KELULUSAN_LAKSANAKAN.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-TX-KELULUSAN-SIMULASI-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/TX_KELULUSAN_SIMULASI.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-TX-TETAPAN-SEMULA-LAKSANAKAN-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/TX_TETAPAN_SEMULA_LAKSANAKAN.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-TX-TETAPAN-SEMULA-SIMULASI-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/TX_TETAPAN_SEMULA_SIMULASI.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-BAB-02-AUDIT-MUTU-BAB-02-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/bab-02/audit_mutu_bab_02.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-BAB-02-BAHASA-BAB-02-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/bab-02/bahasa_bab_02.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-BAB-02-SYARAT-PROSA-RASMI-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/bab-02/syarat_prosa_rasmi.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-KELULUSAN-ASAS-2026-12-06-JSON
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/kelulusan_asas_2026-12-06.json
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-KELULUSAN-BACKFILL-BAB01-08-JSON
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/kelulusan_backfill_bab01_08.json
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-KELULUSAN-KONTRAK-SUBUH-JSON
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/kelulusan_kontrak_subuh.json
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-KELULUSAN-KONTRAK-SUBUH-V2-JSON
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/kelulusan_kontrak_subuh_v2.json
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-KELULUSAN-KUNCI-PLOT-RINGKAS-JSON
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/kelulusan_kunci_plot_ringkas.json
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-LAKSANA-BACKFILL-BAB01-08-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/laksana_backfill_bab01_08.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-LAPORAN-SEMAK-KONTRAK-SUBUH-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/laporan_semak_kontrak_subuh.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-LAPORAN-SEMAK-KONTRAK-SUBUH-V2-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/laporan_semak_kontrak_subuh_v2.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-LAPORAN-SEMAK-KONTRAK-SUBUH-V3-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/laporan_semak_kontrak_subuh_v3.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-LAPORAN-SEMAK-KONTRAK-SUBUH-V4-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/laporan_semak_kontrak_subuh_v4.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-LAPORAN-SEMAK-PLOT-RINGKAS-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/laporan_semak_plot_ringkas.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-PERMINTAAN-BAB09-UJI-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/permintaan_bab09_uji.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-PERMINTAAN-BAB09-UJI-V2-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/permintaan_bab09_uji_v2.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RESIT-PLOT-RINGKAS-SERAH-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/resit_plot_ringkas_serah.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RESIT-SERAH-KONTRAK-SUBUH-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/resit_serah_kontrak_subuh.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RESIT-SERAH-KONTRAK-SUBUH-V2-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/resit_serah_kontrak_subuh_v2.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SIMULASI-BACKFILL-BAB01-08-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/simulasi_backfill_bab01_08.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SKOP-ASAS-1996-02-28-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/skop_asas_1996-02-28.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SKOP-KUNCI-KONTRAK-SUBUH-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/skop_kunci_kontrak_subuh.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SKOP-KUNCI-KONTRAK-SUBUH-V2-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/skop_kunci_kontrak_subuh_v2.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SKOP-KUNCI-PLOT-RINGKAS-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/skop_kunci_plot_ringkas.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SKOP-TRANSAKSI-BACKFILL-BAB01-08-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/skop_transaksi_backfill_bab01_08.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-SPESIFIKASI-BACKFILL-BAB01-08-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/spesifikasi_backfill_bab01_08.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-WP10-BAHASA-YAML
+  laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/wp10-bahasa.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
 - id_dokumen: FAIL-09-REKOD-SEJARAH-MANIFEST-SHA256-SEJARAH-1-6-RC2-JSON
   laluan_fail: 09_REKOD/SEJARAH/MANIFEST_SHA256_SEJARAH-1.6-RC2.json
   kelas_kandungan: REKOD
@@ -4396,7 +4532,206 @@ senarai_fail:
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
   - 11_ALAT/kitar_hayat_artifak.py
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-SEBAB-MD
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/SEBAB.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U01-PERM-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u01-perm.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U01-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u01.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U02-PERM-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u02-perm.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U03-PERM-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u03-perm.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U03-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u03.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U04-PAKEJ-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u04-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U04-PERM-PAKEJ-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u04-perm-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U04-PERM-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u04-perm.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U05-PAKEJ-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u05-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U06-PAKEJ-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u06-pakej-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U07-PAKEJ-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u07-pakej-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U08-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u08-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U09-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u09-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U10-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u10-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U11-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u11-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U12-PAKEJ-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u12-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U13-PAKEJ-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u13-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U14-PAKEJ-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u14-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U15-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u15-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U16-KANON-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u16-kanon.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
+- id_dokumen: FAIL-09-REKOD-SEJARAH-RANGKA-U17-PAKEJ-YAML
+  laluan_fail: 09_REKOD/SEJARAH/RANGKA/u17-pakej.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
 - id_dokumen: FAIL-09-REKOD-URUS-NIAGA-TX-KELULUSAN-SPESIFIKASI
   laluan_fail: 09_REKOD/URUS_NIAGA/TX_KELULUSAN_2026-09-29_SPESIFIKASI.yaml
   kelas_kandungan: URUS_NIAGA_SPESIFIKASI
@@ -5220,15 +5555,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - MULA_RC2.md
-- id_dokumen: FAIL-ARAHAN-AI-V1-6-MD
-  laluan_fail: ARAHAN_AI_v1.6.md
-  kelas_kandungan: MODUL_V16
-  kuasa_rujukan: SISTEM
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - MULA_DI_SINI_v1.6.md
 - id_dokumen: FAIL-BACA-DAHULU-MD
   laluan_fail: BACA_DAHULU.md
   kelas_kandungan: AKAR
@@ -5247,52 +5573,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - MULA_DI_SINI_v1.6.md
-- id_dokumen: FAIL-MULA-DI-SINI-V1-6-MD
-  laluan_fail: MULA_DI_SINI_v1.6.md
-  kelas_kandungan: MODUL_V16
-  kuasa_rujukan: SISTEM
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - BACA_DAHULU.md
-  - STATUS_PELAKSANAAN.md
-- id_dokumen: FAIL-MULA-RC2-MD
-  laluan_fail: MULA_RC2.md
-  kelas_kandungan: MODUL_V16
-  kuasa_rujukan: SISTEM
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - BACA_DAHULU.md
-- id_dokumen: FAIL-NOTA-KELUARAN-V1-6-MD
-  laluan_fail: NOTA_KELUARAN_v1.6.md
-  kelas_kandungan: MODUL_V16
-  kuasa_rujukan: SISTEM
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - MULA_DI_SINI_v1.6.md
-- id_dokumen: FAIL-PANDUAN-PENGGUNAAN-V1-6-MD
-  laluan_fail: PANDUAN_PENGGUNAAN_v1.6.md
-  kelas_kandungan: MODUL_V16
-  kuasa_rujukan: SISTEM
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - MULA_DI_SINI_v1.6.md
-- id_dokumen: FAIL-PERALIHAN-V1-3-KE-V1-4-MD
-  laluan_fail: PERALIHAN_v1.3_KE_v1.4.md
-  kelas_kandungan: DOKUMENTASI
-  kuasa_rujukan: SISTEM
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - BACA_DAHULU.md
 - id_dokumen: FAIL-BINA-DAN-UJI-REKOD-MD
   laluan_fail: REKOD_PEMBINAAN_DAN_UJIAN.md
   kelas_kandungan: DOKUMENTASI

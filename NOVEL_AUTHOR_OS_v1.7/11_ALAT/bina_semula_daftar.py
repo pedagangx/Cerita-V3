@@ -51,6 +51,7 @@ LALAI_METADATA = {
     '00_KAWALAN/ALIAS_ISTILAH_WP3.yaml': ('KAWALAN', 'SISTEM', ['00_KAWALAN/DAFTAR_FAIL.yaml']),
     '00_KAWALAN/ATURAN_PENGECUALIAN_CARIAN.yaml': ('KAWALAN', 'SISTEM', ['00_KAWALAN/DAFTAR_FAIL.yaml']),
     '00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.5.md': ('DOKUMENTASI', 'SISTEM', ['08_PENGESAH/sahkan_sistem.py']),
+    '09_REKOD/SEJARAH/BACA_DAHULU.md': ('REKOD', 'REKOD', ['00_KAWALAN/DAFTAR_FAIL.yaml']),
     '09_REKOD/SEJARAH/DISEMBER-RESTART-109.yaml': ('REKOD', 'PROJEK', ['11_ALAT/kitar_hayat_artifak.py']),
     '09_REKOD/SEJARAH/MANIFEST_SHA256_SEJARAH-1.6-RC2.json': ('REKOD', 'PROJEK', ['11_ALAT/kitar_hayat_artifak.py']),
     '02_KANON/ARC_WATAK/ARC-001.yaml': ('KANON', 'PROJEK', ['02_KANON/PANDUAN_WATAK.yaml']),
@@ -78,6 +79,7 @@ LALAI_METADATA = {
     '11_ALAT/semak_klimaks.py': ('ALAT', 'SISTEM', ['00_KAWALAN/SKEMA_ARTIFAK/skema_rancangan_adegan_intim.yaml']),
     '10_UJIAN/uji_formula_klimaks.py': ('UJIAN', 'SISTEM', ['11_ALAT/semak_klimaks.py']),
     '10_UJIAN/uji_jadual_faridah.py': ('UJIAN', 'KANON', ['02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml']),
+    '09_REKOD/SEJARAH/': ('REKOD', 'PROJEK', ['11_ALAT/kitar_hayat_artifak.py']),
     '09_REKOD/WP0_SEMAKAN_TANDA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/audit_lokasi.py']),
     '09_REKOD/semak_bahasa_bab09_v16.yaml': ('REKOD', 'PROJEK', ['11_ALAT/penyemak_bahasa_melayu.py']),
     '02_KANON/PETA_FASA_LOKASI.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_NOVEL.yaml', '02_KANON/TAKWIM_KRONOLOGI.yaml']),
@@ -208,6 +210,10 @@ def utama():
         if laluan_fail.startswith('02_KANON/PANDUAN_LOKASI/'):
             lalai_kelas, lalai_kuasa_rujukan = 'KANON', 'KANON'
             lalai_pengguna_fail = ['02_KANON/PANDUAN_LOKASI.yaml']
+        # Rekod sejarah: fail naskhah lama. Dirujuk oleh indeks SEJARAH.
+        if laluan_fail.startswith('09_REKOD/SEJARAH/'):
+            lalai_kelas, lalai_kuasa_rujukan = 'ARKIB', 'REKOD'
+            lalai_pengguna_fail = ['09_REKOD/SEJARAH/BACA_DAHULU.md']
         dibina_semula.append({
             'id_dokumen': lama.get('id_dokumen', 'FAIL-' + re.sub(r"[^A-Z0-9]+", "-", laluan_fail.upper()).strip("-")),
             'laluan_fail': laluan_fail,
