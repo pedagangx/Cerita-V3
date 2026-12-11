@@ -1,0 +1,29 @@
+id_rekod: WP0
+versi: DISEMBER-PENUNGGU-002v3
+masa: '2026-12-11'
+sha_permulaan: 6514b3d
+status: LULUS
+tiga_kecacatan_disahkan:
+  a_bina_pakej_kanon_diperoleh_pada:
+    fail: 11_ALAT/bina_pakej_kanon.py
+    baris: 56
+    dapatan: >-
+      diperoleh_pada hanya dipakai untuk teks paparan. Tiada penapis masa —
+      fakta masa depan tetap masuk pengetahuan_pada_masa. Parameter masa
+      hanya digunakan untuk umur.
+    baiki_dalam: WP7
+  b_audit_kod_keluar_sifar:
+    fail: 11_ALAT/audit_lokasi.py
+    baris: 301
+    dapatan: >-
+      sys.exit(0 if not laporan else 0) — kedua-dua keadaan keluar 0, jadi
+      audit tidak boleh dijadikan pagar automatik.
+    baiki_dalam: WP7
+  c_seragam_potong_enam:
+    fail: 11_ALAT/seragam_lokasi.py
+    baris: 141
+    dapatan: >-
+      penerangan_fizikal dipotong [:6] ketika fail ditulis semula, jadi
+      penerangan ketujuh dan seterusnya hilang setiap larian.
+    baiki_dalam: WP7
+nota: Tiada nombor baris audit lama digunakan; semua baris disemak semula pada --.

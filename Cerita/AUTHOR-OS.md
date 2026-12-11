@@ -1,94 +1,126 @@
 ---
 name: author-os
-description: Pintu masuk tunggal — boot, router, lifecycle, override order. Baca dahulu setiap sesi.
+description: Pintu masuk tunggal. Boot, laluan, lifecyle adegan dan semakan. Baca setiap sesi.
 ---
 
-# AUTHOR-OS — Segitiga Larangan
+# AUTHOR-OS — *Segitiga Larangan*
 
-> **Fail ini ialah satu-satunya pintu masuk.** Setiap tugas bermula di sini, mengikut routing di AGENTS.md, dan kembali ke sini untuk audit. Fail lain ialah rujukan terperinci yang fail ini tunjuk.
+> **Fail ini satu-satunya pintu masuk.** Setiap tugas bermula di sini.
+> Enjin: `../NOVEL_AUTHOR_OS_v1.7/`. Peraturan prosa: `AGENTS.md`.
+> Generasi lama (v1.5/v1.6, Prolog/Intermission, pemicu `#j`/`#k`) sudah diarkib.
 
 ---
 
-## 1. BOOT (Baca Dahulu — Setiap Sesi)
+## 1. BOOT
 
 ```
 1. AUTHOR-OS.md (fail ini)
-2. STATE.md — status semasa setiap unit
-3. UNRESOLVED-THREADS.md — benah gantung
-4. 02_dinamik/event-log.md — peristiwa lepas (sepintas)
-5. 02_dinamik/fakta-kanon.md — semak nama/umur
-6. INDEX.md — peta semua fail (kelas saiz + fungsi); kemas kini bila tambah/buang fail
+2. ../NOVEL_AUTHOR_OS_v1.7/STATUS_PELAKSANAAN.md
+3. ../NOVEL_AUTHOR_OS_v1.7/05_KEADAAN/JAM_INDUK.yaml
+4. ../NOVEL_AUTHOR_OS_v1.7/01_PROJEK/KEPUTUSAN_PENGARANG.yaml
+5. ../NOVEL_AUTHOR_OS_v1.7/05_KEADAAN/ASAS_KEADAAN.yaml
+6. ../NOVEL_AUTHOR_OS_v1.7/00_KAWALAN/INDEKS_PENCETUS.yaml (laluan yang ada)
 ```
+
+Jangan baca `02_dinamik/`, `11_Draft/` atau `13_Archives/` untuk penjanaan baharu. Arkib dibaca hanya bila pengarang menyebutnya.
 
 ---
 
-## 2. FLOW BERFASA (Pipeline dengan Gate)
+## 2. LALUAN
+
+Enjin menggunakan laluan bernama, bukan pemicu pendek. Senarai penuh 66 laluan: `../NOVEL_AUTHOR_OS_v1.7/00_KAWALAN/INDEKS_PENCETUS.yaml`.
 
 ```
-Fasa A: Jana Plot Ringkas → Pengguna LULUS
-    ↓
-Fasa B: Jana Plot Terperinci → Pengguna LULUS
-    ↓
-Fasa C: Kunci Plot (kemas kini semua fail dinamik)
-    ↓
-Fasa D: Jana Prose (per adegan, had ikut jenis adegan, semak per adegan)
-    ↓
-Fasa E2: Semakan Akhir → Pengguna LULUS
-    ↓
-Fasa E: Kunci Prose (pindah ke 00_cerita/, kemas kini sistem)
+python sistem_pengarang.py laluan /plot.ringkas
+python sistem_pengarang.py laluan /plot.butiran
+python sistem_pengarang.py laluan /adegan.rancangan
+python sistem_pengarang.py laluan /adegan.prosa
+python sistem_pengarang.py laluan /adegan.keintiman
+python sistem_pengarang.py konteks <permintaan.yaml>
 ```
 
-**Setiap fasa bermula dan berakhir di AUTHOR-OS.md.** Checklist setiap fasa ada di PANDUAN-SEMAKAN.md.
+`plot.ringkas` → `plot.butiran` → `adegan.rancangan` → `adegan.prosa` → `penyuntingan`. Jangan lompat.
 
-### Router On-Demand (Baca fail RELEVAN ikut fasa)
-
-| Fasa | Baca |
-|------|------|
-| A | arc-spine, seed-tracker, fakta-kanon, creative-bible, kernel (AGENTS.md §2), **garis_masa + unit terkunci sebelum/arkib rujukan unit ni** (pencegah halusinasi — kes IM1 16 Sep: fakta biasiswa P4 hilang sebab tak baca) |
-| B | SEMUA panduan 09_rujukan/ + skor-tabu + cheat-sheet + bible relevan |
-| C | STATE.md, CHAPTER-MEMORY, seed-tracker, arc-spine, skor-tabu, garis_masa, **+ JANA RINGKASAN UNIT** (lihat bawah) |
-| D | **RINGKASAN UNIT** (gantikan 5 bacaan), anchor-style, pov, peralihan, deria-ruang, negative, cheat-sheet, konvensyen (memory), **validator-adegan-intim (jika ada adegan intim)** |
-| E2 | negative-examples, fakta-kanon, PANDUAN-SEMAKAN, **SENARAI-KATA (grep)** |
-| E | 00_cerita/, STATE.md, CHAPTER-MEMORY, logs-kerja, skor-tabu, seed-tracker, **validator-adegan-intim (append adegan intim diluluskan)** |
-
-### RINGKASAN UNIT (Cadangan 16 — wajib semasa Fasa C)
-
-Bila plot terperinci DILULUSKAN, jana SATU fail kecil `11_Draft/Ringkasan-<Unit>.md` yang menggantikan 5 bacaan semasa Fasa D:
-
-1. **Konteks Unit** (musim/waktu/suasana/tubuh semasa/ekonomi/lokasi — dari templat-konteks-unit)
-2. **Fakta kanon kritikal unit ni** — tarikh, umur watak terlibat, fakta dari unit terkunci yang adegan ni berdiri atasnya (cth: biasiswa 6 bulan, elaun penaja, umur, status hubungan)
-3. **Skor semasa watak terlibat** (dari skor-tabu) + ayunan dirancang
-4. **Benih aktif** — ditanam/dituntun/diakui dalam unit ni (S-XX)
-5. **Hujung unit sebelum** — perenggan akhir unit terkunci sebelum ni (untuk kontinuiti + nada)
-6. **Contoh emas** — 1-2 perenggan dari unit terkunci terdekat untuk nada (bukan semua — hanya untuk kalibrasi gaya)
-
-**Peraturan**: Fasa D MULA dengan baca Ringkasan Unit — bukan rekonstruksi fakta dari ingatan. Jika Ringkasan tiada, jana dahulu sebelum prose.
-
-### GELUNG KOREKSI (Cadangan 17 — peraturan aliran kerja)
-
-Setiap kali pengguna koreksi/tolak/marah:
-1. **BERHENTI kerja janaan** — jangan sambung tulis
-2. **Tulis koreksi ke conventions.md / gotchas.md (memory) DAHULU** — satu baris pun cukup; kategorikan (bahasa/format/fakta/gaya)
-3. **Baru sambung kerja** dengan koreksi dahah terpakai
-4. Jika koreksi = fakta kanon salah → kemas kini fail sumber kebenaran + semua rujukan terbitan (PERATURAN KEMAS KINI)
-
-### SENARAI-KATA (Cadangan 13 — semakan mekanikal)
-
-Selepas setiap adegan/output janaan, jalankan grep dari `09_rujukan/SENARAI-KATA.md`. Hit dalam naratif = betul sebelum sambung. Dialog bebas ikut seksyen E fail tu.
+Setiap laluan menyatakan sumber yang dimuatkan, syarat dan destinasi artifak. Jika enjin cetak AMARAN, semak sebelum menulis.
 
 ---
 
-## 3. OVERRIDE ORDER (Bila Konflik)
+## 3. KANUN YANG WAJIB DIPATUHI
 
-```
-1. Arahan pengguna (eksplisit)
-2. conventions.md (memory — sentiasa loaded)
-3. AUTHOR-OS.md (fail ini)
-4. AGENTS.md (peraturan terperinci)
-5. PANDUAN-SEMAKAN.md (checklist)
-6. rujukan (panduan, bible)
-```
+| Sumber | Isi |
+|---|---|
+| `02_KANON/PANDUAN_WATAK/` | Dosier watak — nama, tarikh lahir, suara, tubuh |
+| `02_KANON/PANDUAN_LOKASI/` | Lokasi — pelan, prop, risiko intim |
+| `01_PROJEK/KONTRAK_NARATIF.yaml` | Kamera, POV, kala, tema |
+| `03_GAYA/` | Laras, irama, batas adegan intim |
+
+Umur diterbitkan daripada `kelahiran_tarikh` dosier dan masa adegan. Jangan teka.
+
+Lokasi dirujuk dengan nama, bukan kod `LOK-xxx`.
 
 ---
 
-*Fail ini ialah satu-satunya pintu masuk tunggal.*
+## 4. HAD ADEGAN
+
+Sasaran prosa 680 patah perkataan. Had keras 800 patah termasuk metadata. Pecahkan adegan panjang di sempadan detik cerita dan bawa kapsul sambungan.
+
+Jangan minta semua `fokus` serentak — siling pakej 120,000 aksara dan permintaan penuh menggugurkan fail teras.
+
+---
+
+## 5. GELUNG KOREKSI
+
+Bila pengarang menolak atau mengoreksi:
+
+1. Hentikan penjanaan.
+2. Rekod koreksi dalam `KEPUTUSAN_PENGARANG.yaml` (tambah, jangan tulis semula).
+3. Jika koreksi ialah fakta kanun yang salah, betulkan fail sumber dahulu.
+4. Baru sambung.
+
+---
+
+## 6. SEMAKAN
+
+Selepas setiap segmen:
+
+```
+python sistem_pengarang.py audit
+python sistem_pengarang.py uji
+```
+
+Semakan bahasa mekanikal: `../NOVEL_AUTHOR_OS_v1.7/03_GAYA/PENCEGAHAN_KLISE_DAN_PENGULANGAN.yaml`. Grep `yang ada` dalam prosa.
+
+---
+
+## 7. KELULUSAN DAN PENGUNCIAN
+
+| Langkah | Laluan |
+|---|---|
+| Serah untuk semakan | `ubah-status-artifak` → `10_DALAM_SEMAKAN` |
+| Lulus dan kunci | `/luluskan` kemudian `/kunci` |
+| Buka semula | `ubah-status-artifak` → `00_DRAF_BELUM_DILULUSKAN` |
+
+`/luluskan` memerlukan rekod kelulusan manusia dan laporan pengesah terikat kepada cincangan versi semasa.
+
+---
+
+## 8. ZON ARTIFAK
+
+| Zon | Kegunaan |
+|---|---|
+| `00_DRAF_BELUM_DILULUSKAN` | Hasil baharu |
+| `10_DALAM_SEMAKAN` | Menunggu keputusan |
+| `20_DILULUSKAN_DAN_DIKUNCI` | Terkunci — sah sebagai sumber |
+| `30_DIGANTI_ATAU_DITAMATKAN` | Sejarah |
+| `90_SIMPANAN_KHAS_PENGGUNA` | Hanya dengan `/arkib.buka` dan id dokumen |
+
+---
+
+## 9. JANGAN
+
+1. Jangan campur sistem lama (Prolog/Intermission, `#j`, pemicu pendek) dalam tugasan baharu.
+2. Jangan tulis umur secara manual — terbitkan daripada tarikh lahir.
+3. Jangan guna kod `LOK-` dalam prosa.
+4. Jangan bocorkan arc masa depan.
+5. Jangan minta semua fokus serentak.
+6. Jangan banjirkan sembang dengan kandungan penuh.

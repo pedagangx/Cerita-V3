@@ -31,6 +31,7 @@ def masa_pelaksanaan_dijana(laluan_fail: str) -> bool:
 LALAI_METADATA = {
     '10_UJIAN/fixture_neutral_rc2.zip': ('UJIAN', 'SISTEM', ['10_UJIAN/uji_regresi_v16.py']),
     '03_GAYA/PANDUAN_PROSA_V170.md': ('GAYA', 'SISTEM', ['11_ALAT/penyusun_arahan.py', '00_KAWALAN/PROFIL_BACAAN_TUGAS_V16.yaml']),
+    '09_REKOD/WP0_SEMAKAN_TANDA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/audit_lokasi.py']),
     '09_REKOD/semak_bahasa_bab09_v16.yaml': ('REKOD', 'PROJEK', ['11_ALAT/penyemak_bahasa_melayu.py']),
     '02_KANON/PETA_FASA_LOKASI.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_NOVEL.yaml', '02_KANON/TAKWIM_KRONOLOGI.yaml']),
     '00_KAWALAN/SPESIFIKASI_PERMULAAN_v1.5.md': ('KAWALAN', 'SISTEM', ['00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md', 'BACA_DAHULU.md']),

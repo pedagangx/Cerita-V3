@@ -1,116 +1,134 @@
 id_dokumen: PEMETAAN-LOKASI
 versi: DISEMBER-LOK-001
-status: MENUNGGU_KELULUSAN
+status: DILULUSKAN
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_LOKASI.yaml
 keputusan_pengarang:
-  skop_band: 'B1 = kampung Felda sahaja; B2 = London; B3+ = semua bandar dan lain'
-  nombor: 'kekal kod yang tidak bercanggah band; hanya yang bercanggah dipindah'
-nota: 'Kod LOK-xxx ialah id teknikal sahaja — tidak muncul dalam prosa atau rujukan silang.'
-
+  skop_band: B1 = kampung Felda sahaja; B2 = London; B3+ = semua bandar dan lain
+  nombor: kekal kod yang tidak bercanggah band; hanya yang bercanggah dipindah
+  diluluskan_pada: '2026-12-11'
+  kuasa: DISEMBER-PENUNGGU-002v3
+nota: Kod LOK-xxx ialah id teknikal sahaja — tidak muncul dalam prosa atau rujukan silang.
 pemetaan:
   '011':
     id_baharu: '030'
-    nama_lokasi: "Rumah Dato' Razali, Klang Lembah"
-    pemilik: "Dato' Razali (WATAK-037)"
-    alasan: 'bandar → B3+; sepadan §4 slot 030'
+    nama_lokasi: Rumah Dato' Razali, Klang Lembah
+    pemilik: Dato' Razali (WATAK-037)
+    alasan: bandar → B3+; sepadan §4 slot 030
   '012':
     id_baharu: '020'
-    nama_lokasi: 'Rumah teres Maggie, 190 Strand, London'
-    pemilik: 'Margaret Harrington (WATAK-013)'
-    alasan: 'London → B2'
+    nama_lokasi: Rumah teres Maggie, 190 Strand, London
+    pemilik: Margaret Harrington (WATAK-013)
+    alasan: London → B2
   '013':
     id_baharu: '021'
-    nama_lokasi: 'Bilik Roslina, Great Dover Street Apartments'
-    pemilik: 'Roslina binti Ahmad (WATAK-016)'
-    alasan: 'London → B2'
+    nama_lokasi: Bilik Roslina, Great Dover Street Apartments
+    pemilik: Roslina binti Ahmad (WATAK-016)
+    alasan: London → B2
   '014':
     id_baharu: '023'
-    nama_lokasi: 'International Hall, Bloomsbury, London'
-    pemilik: 'Nur Amirah binti Razali (WATAK-015)'
-    alasan: 'London → B2; 022 ditempah Pejabat MARA'
+    nama_lokasi: International Hall, Bloomsbury, London
+    pemilik: Nur Amirah binti Razali (WATAK-015)
+    alasan: London → B2; 022 ditempah Pejabat MARA
   '015':
     id_baharu: '024'
-    nama_lokasi: 'Bilik Claris, Great Dover Street Apartments'
-    pemilik: 'Clarissa Tan (WATAK-019)'
-    alasan: 'London → B2'
+    nama_lokasi: Bilik Claris, Great Dover Street Apartments
+    pemilik: Clarissa Tan (WATAK-019)
+    alasan: London → B2
   '016':
     id_baharu: '025'
-    nama_lokasi: 'Bilik Natalie, asrama pelajar London'
-    pemilik: 'Natalie Goh (WATAK-020)'
-    alasan: 'London → B2'
+    nama_lokasi: Bilik Natalie, asrama pelajar London
+    pemilik: Natalie Goh (WATAK-020)
+    alasan: London → B2
   '017':
     id_baharu: '026'
-    nama_lokasi: "King's College London"
-    pemilik: 'awam (kampus)'
-    alasan: 'London → B2'
-  '018':
+    nama_lokasi: King's College London
+    pemilik: awam (kampus)
+    alasan: London → B2
+  018:
     id_baharu: '027'
-    nama_lokasi: 'Estet keluarga Clarke, luar bandar England'
-    pemilik: 'Sophia Clarke (WATAK-014)'
-    alasan: 'London → B2'
+    nama_lokasi: Estet keluarga Clarke, luar bandar England
+    pemilik: Sophia Clarke (WATAK-014)
+    alasan: London → B2
   '020':
     id_baharu: '032'
-    nama_lokasi: 'Rumah Jahit Hashimah, Bandar Jitra'
-    pemilik: 'Hashimah (WATAK-023)'
-    alasan: 'bandar → B3+; 030 dan 031 sudah ditempah'
+    nama_lokasi: Rumah Jahit Hashimah, Bandar Jitra
+    pemilik: Hashimah (WATAK-023)
+    alasan: bandar → B3+; 030 dan 031 sudah ditempah
   '021':
     id_baharu: '011'
-    nama_lokasi: 'SMK Rancangan Felda'
-    pemilik: 'awam (sekolah)'
-    alasan: 'kampung tetapi bernombor B2; pindah ke slot kampung kosong'
+    nama_lokasi: SMK Rancangan Felda
+    pemilik: awam (sekolah)
+    alasan: kampung tetapi bernombor B2; pindah ke slot kampung kosong
   '023':
     id_baharu: '033'
-    nama_lokasi: 'Panggung Wayang Bandar Jitra'
-    pemilik: 'awam'
-    alasan: 'bandar → B3+'
+    nama_lokasi: Panggung Wayang Bandar Jitra
+    pemilik: awam
+    alasan: bandar → B3+
   '024':
     id_baharu: '034'
-    nama_lokasi: 'Rumah Aminah, Bandar Jitra'
-    pemilik: 'Aminah binti Ismail (WATAK-009)'
-    alasan: 'bandar → B3+'
+    nama_lokasi: Rumah Aminah, Bandar Jitra
+    pemilik: Aminah binti Ismail (WATAK-009)
+    alasan: bandar → B3+
   '025':
     id_baharu: '015'
-    nama_lokasi: 'Rumah keluarga Farah, Felda Jitra'
-    pemilik: 'Farah binti Razak (WATAK-010)'
-    alasan: 'kampung tetapi bernombor B2; pindah ke slot kampung kosong'
+    nama_lokasi: Rumah keluarga Farah, Felda Jitra
+    pemilik: Farah binti Razak (WATAK-010)
+    alasan: kampung tetapi bernombor B2; pindah ke slot kampung kosong
   '026':
     id_baharu: '036'
-    nama_lokasi: 'Hotel murah Georgetown, Pulau Pinang'
-    pemilik: 'awam'
-    alasan: 'bandar → B3+'
-
+    nama_lokasi: Hotel murah Georgetown, Pulau Pinang
+    pemilik: awam
+    alasan: bandar → B3+
 kekal:
-  '001': 'Rumah Nek Odah — nombor dan band sepadan'
-  '002': 'Rumah Rozita — sepadan'
-  '003': 'Rumah Habibah — sepadan'
-  '004': 'Pasar Pagi Felda Jitra — kampung, sepadan band'
-  '005': 'Masjid Al-Awab — kampung, sepadan band'
-  '006': 'Rumah Halimah — kampung, sepadan band'
-  '007': 'Rumah Wahida & Haji Osman — kampung, sepadan band'
-  '008': 'Kuarters Guru — sepadan'
-  '009': 'Rumah Naimah & Salim — kampung, sepadan band'
-  '010': 'Belakang Rumah Halimah — kampung, sepadan band'
-
+  '001': Rumah Nek Odah — nombor dan band sepadan
+  '002': Rumah Rozita — sepadan
+  '003': Rumah Habibah — sepadan
+  '004': Pasar Pagi Felda Jitra — kampung, sepadan band
+  '005': Masjid Al-Awab — kampung, sepadan band
+  '006': Rumah Halimah — kampung, sepadan band
+  '007': Rumah Wahida & Haji Osman — kampung, sepadan band
+  008: Kuarters Guru — sepadan
+  009: Rumah Naimah & Salim — kampung, sepadan band
+  '010': Belakang Rumah Halimah — kampung, sepadan band
 baharu:
-  '012': {nama_lokasi: 'Rumah Rohani', pemilik: 'Rohani binti Yusuf (WATAK-008)', alasan: '§4 B1'}
-  '013': {nama_lokasi: 'Rumah Faridah', pemilik: 'Faridah (WATAK-033)', alasan: '§4 B1; Megat bermalam 5 malam'}
-  '014': {nama_lokasi: 'Tempat Sunyi Kampung', pemilik: 'awam (tersembunyi)', alasan: '§4 B1'}
-  '022': {nama_lokasi: 'Pejabat MARA London', pemilik: 'MARA (Roslina pengarah)', alasan: '§4 B2; DISEMBER-ROS-001'}
-  '031': {nama_lokasi: 'KL', pemilik: 'awam', alasan: '§4 placeholder Bahagian 5'}
-  '035': {nama_lokasi: 'Hotel Bandar Jitra', pemilik: 'awam', alasan: '§4 B3+'}
-  '037': {nama_lokasi: 'Bandar Jitra (pekan, bas, kedai)', pemilik: 'awam', alasan: '§4 B3+'}
-
+  '012':
+    nama_lokasi: Rumah Rohani
+    pemilik: Rohani binti Yusuf (WATAK-008)
+    alasan: §4 B1
+  '013':
+    nama_lokasi: Rumah Faridah
+    pemilik: Faridah (WATAK-033)
+    alasan: §4 B1; Megat bermalam 5 malam
+  '014':
+    nama_lokasi: Tempat Sunyi Kampung
+    pemilik: awam (tersembunyi)
+    alasan: §4 B1
+  '022':
+    nama_lokasi: Pejabat MARA London
+    pemilik: MARA (Roslina pengarah)
+    alasan: §4 B2; DISEMBER-ROS-001
+  '031':
+    nama_lokasi: KL
+    pemilik: awam
+    alasan: §4 placeholder Bahagian 5
+  '035':
+    nama_lokasi: Hotel Bandar Jitra
+    pemilik: awam
+    alasan: §4 B3+
+  '037':
+    nama_lokasi: Bandar Jitra (pekan, bas, kedai)
+    pemilik: awam
+    alasan: §4 B3+
 folder:
-  'BANDAR_JITRA': 'BANDAR'
-  'PULAU_PINANG': 'BANDAR'
-  'KAMPUNG': 'KAMPUNG'
-  'LONDON': 'LONDON'
-
+  BANDAR_JITRA: BANDAR
+  PULAU_PINANG: BANDAR
+  KAMPUNG: KAMPUNG
+  LONDON: LONDON
 ringkasan:
   jumlah_sedia_ada: 24
-  dipindah: 15
+  dipindah: 14
   kekal: 10
   fail_baharu: 7
   jumlah_akhir: 31
-  julat: 'B1 001-015 | B2 020-027 | B3+ 030-037'
+  julat: B1 001-015 | B2 020-027 | B3+ 030-037

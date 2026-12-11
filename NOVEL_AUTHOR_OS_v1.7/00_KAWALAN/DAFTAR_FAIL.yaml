@@ -4159,6 +4159,15 @@ senarai_fail:
   dirujuk_oleh:
   - 09_REKOD/JURNAL_URUS_NIAGA.yaml
   - 11_ALAT/pengurus_urus_niaga_perubahan.py
+- id_dokumen: FAIL-09-REKOD-WP0-SEMAKAN-TANDA-YAML
+  laluan_fail: 09_REKOD/WP0_SEMAKAN_TANDA.yaml
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/audit_lokasi.py
 - id_dokumen: FAIL-09-REKOD-SEMAK-BAHASA-BAB09-V16-YAML
   laluan_fail: 09_REKOD/semak_bahasa_bab09_v16.yaml
   kelas_kandungan: REKOD
