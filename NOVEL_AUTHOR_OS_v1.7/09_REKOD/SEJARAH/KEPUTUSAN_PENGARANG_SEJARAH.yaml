@@ -1,0 +1,1706 @@
+id_dokumen: KEPUTUSAN-PENGARANG-SEJARAH
+status: ARKIB_SEJARAH
+kuasa_rujukan: PENGGUNA
+nota_kepala: ARKIB SEJARAH — bukan kanun aktif. Entri 021 hingga 106. Dibaca untuk sebab dan rasional sahaja; jangan
+  jadikan asas keputusan baharu tanpa semak LEJAR AKTIF.
+provenance: Dipulihkan daripada Git aa7bf48 (141 entri) dan dipecah pada V1 DISEMBER-PENUNGGU-004; tiada entri dipadam.
+keputusan:
+- id_keputusan: DISEMBER-NAMA-021
+  tarikh: '2026-11-29'
+  keputusan: 'PEMBETULAN NAMA KHAS INGGERIS — DITANGGUHKAN PADA LAPISAN LONDON. Arahan pengarang: "betulkan semua
+    dahulu, nama khas dalam bahasa english kekal", kemudian "saya fikir kita boleh abaikan lokasi london dan lawat
+    semula setelah kita sentuh bab yang melibatkan london kelak". MASALAH: satu laluan penterjemahan automatik dahulu
+    telah menterjemah nama khas Inggeris ke Bahasa Melayu — "Great Dover Street" menjadi "Hebat Dover Street", "King''s
+    College" menjadi "raja College", "Strand" menjadi "Helai", "Lansdowne Terrace" menjadi "Lansdowne Teres", "International
+    Hall" menjadi "Dewan Antarabangsa". SELESAI (bahagian 1): kanun lokasi London — enam fail (PANDUAN_LOKASI.yaml
+    + LOK-012..LOK-018), 65 penggantian. Nama khas Inggeris dipulihkan; perkataan Melayu sah (katil raja, kerajaan,
+    raja sehari) tidak disentuh. DITANGGUHKAN: perpustakaan kraf (rujukan-fasa-uk.md dan lain-lain dalam 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/),
+    nama fail lokasi, dan pakej rintis. SEBAB PENANGGUHAN: pengarang mahu menyentuh lapisan London hanya apabila
+    bab London masuk giliran; tiada bab London dalam kerja semasa. INVENTORI DISIMPAN supaya kerja boleh disambung
+    tanpa mengulang siasatan: rujukan-fasa-uk.md mengandungi nama masjid, restoran, stesen Tiub dan jalan yang masih
+    rosak (Batu bata Lorong, Kapel putih, Charing Salib, Burung guruh, Bungkus Ia Naik, Covent Taman, Malaysia Dewan,
+    Tukang tukul & Bandar, Dryburgh Dewan, Islam Masyarakat, Barat laut, Pusat Masjid, Taman Jalan, Timur London,
+    Jubli, Bulatan, Daerah pentadbiran, Elizabeth Baris, Victoria Baris, Aldgate Timur, Islam Budaya, Pesuruhjaya,
+    SAUDARA, Arked Makanan, Solis Dapur, Terowong Makanan, Tenggara London, Segi empat, Tiub). TIGA NAMA BELUM DISAHKAN
+    PENGARANG: Kedai minuman Mahkota (cadangan: The Crown), Kepustakaan Knight (cadangan: Knight''s Library, rekaan),
+    Aik Sitar (cadangan: kekal).'
+  kesan:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012..LOK-018
+  status: SELESAI — bahagian 2-4 diteruskan 29 Nov 2026 (DISEMBER-LONDON-029)
+- id_keputusan: DISEMBER-TETAPAN-SEMULA-001
+  soalan: Tetapan semula penuh sistem untuk novel baharu?
+  jawapan: 'Ya — arahan pengarang 2026-09-30: tetapan semula sepenuhnya, hala baharu novel erotik sensual dewasa'
+  rasional: Kandungan Hujan Pagi diarkibkan ke 30_DIGANTI_ATAU_DITAMATKAN/ARKIB_HUJAN_PAGI_2026-09-30
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 02_KANON/*
+  - 05_KEADAAN/*
+  - 07_ARTIFAK/*
+- id_keputusan: DISEMBER-PENGAMBILAN-001
+  soalan: Premis novel?
+  jawapan: Ilmu tradisional Melayu — penunduk, pemanis dan penaik aura — diturunkan oleh Nenek Saodah kepada cucunya,
+    Nazri, supaya ilmu itu terus diwarisi turun-temurun. Dari kampung Felda Jitra ke Kuala Lumpur hingga London,
+    Nazri membawa ilmu yang mengubah nasib, hasrat dan hubungan setiap orang yang disentuhnya — dan setiap pemberian
+    ilmu menuntut bayangannya sendiri.
+  rasional: Jawapan pengarang 2026-09-30
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 01_PROJEK/RINGKASAN_PROJEK.yaml
+- id_keputusan: DISEMBER-PENGAMBILAN-002
+  soalan: Skop kandungan dewasa?
+  jawapan: E5 semua adegan; hubungan sedarah konsensual fiksyen (watak 18+) dibenarkan; perhubungan luar dibenarkan;
+    keghairahan terlarang dilarang
+  rasional: 'Kontrak kandungan dikemas kini: hubungan sedarah dialihkan daripada dilarang kepada pantang diluluskan
+    pengarang dengan syarat 21+ dan persetujuan aktif; orang bawah umur dan pemerasan kekal HARAM'
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+- id_keputusan: DISEMBER-PENGAMBILAN-004
+  soalan: Had umur dewasa?
+  jawapan: '"18+ — arahan eksplisit 2026-09-30"'
+  rasional: 'Had diturunkan daripada 21 kepada 18 merentasi kontrak, keadaan persetujuan, pengikatan pintu, pemajak,
+    peperiksaan dan lekapan. Invarian kekal: umur mesti diketahui (UMUR_TIDAK_DIKETAHUI -> FAIL), kandungan minor-dikodkan
+    DILARANG mutlak, persetujuan aktif wajib. BAWAH_18 -> FAIL.'
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+  - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
+  - 00_KAWALAN/PADANAN_SYARAT_PELAKSANAAN.yaml
+  - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
+  - 08_PENGESAH/sahkan_sistem.py
+  - 10_UJIAN/jalankan_ujian.py
+  - 10_UJIAN/bahan_ujian/KES_DEWASA_SYARAT.yaml
+- id_keputusan: DISEMBER-PEMINDAHAN-CERITA-001
+  soalan: Pelabuhan panduan Cerita (Segitiga Larangan) ke v1.4?
+  jawapan: 'PILIHAN 1 — pelabuhan penuh: 29 fail kraf ke 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/ + 3 keadaan baharu (SKOR_TABU,
+    DAFTAR_PETUNJUK_AWAL, KEINTIMAN_KESINAMBUNGAN)'
+  rasional: Panduan Cerita ialah kraf teruji 6 unit prosa sebenar; sistem v1.4 mendapat formula 18 langkah, katalog
+    akta per-akta, sistem 7 orgasma, skor tabu, petunjuk awal penjejak, kesinambungan validator
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/
+  - 05_KEADAAN/KEADAAN_SKOR_TABU.yaml
+  - 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+  - 05_KEADAAN/KEADAAN_KESINAMBUNGAN_ADEGAN_INTIM.yaml
+- id_keputusan: DISEMBER-PEMINDAHAN-CERITA-002
+  soalan: Piawaian istilah tubuh?
+  jawapan: DBP BAKU — faraj, zakar, buah dada, punggung, air mani, orgasma (pemetaan ELEMEN_TUBUH_BM_BAKU.md); istilah
+    dikekal SENARAI-KATA (klimaks, GAS, BREK, jagaan selepas) dikekalkan
+  rasional: Satu piawaian untuk seluruh sistem; 20 fail Cerita ditukar secara automatik semasa pelabuhan; SENARAI-KATA
+    dikekal tanpa tukar (keputusan pengguna 16 Sep)
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/
+  - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+- id_keputusan: DISEMBER-WATAK-001
+  soalan: Watak novel — jana baharu atau pelabuhan Segitiga Larangan?
+  jawapan: PELABUHAN PENUH — 30 watak Segitiga Larangan dilabuhkan ke PANDUAN_WATAK (skema diperkaya C2/G2/D2/I2);
+    medan yang kurang dijana automatik oleh Letta
+  rasional: Panduan watak Cerita ialah data teruji 6 unit prosa; skema v1.4 + medan Cerita digabung; tarikh lahir
+    dijana automatik dari garis dasar Prolog I (Mac 2016)
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 05_KEADAAN/KEADAAN_SKOR_TABU.yaml
+  - 05_KEADAAN/KEADAAN_KESINAMBUNGAN_ADEGAN_INTIM.yaml
+  - 05_KEADAAN/REKOD_PETUNJUK_AWAL.yaml
+- id_keputusan: DISEMBER-WATAK-002
+  soalan: Watak baharu — adik Halimah (anak kedua Nek Odah) + 2 anak perempuan?
+  jawapan: 'DILULUSKAN — adik Halimah (44 pada masa itu, penjahit), Aisyah (23), Balqis (19); tinggal Bandar Jitra
+    rumah teres (LOK-020); Rashid (suami, pemandu lori jarak jauh) sampingan bukan jalan cerita seks. [NAMA DAN
+    UMUR DISEMAK SEMULA 29 Nov 2026 — lihat DISEMBER-WATAK-010: adik Halimah kini HASHIMAH, umur 42, rumah teres
+    DUA tingkat]'
+  rasional: Cadangan Letta diterima pengguna 30 Sep; nama/umur/maklumat dicadangkan Letta, lokasi ditetapkan pengarang
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 05_KEADAAN/KEADAAN_SKOR_TABU.yaml
+- id_keputusan: DISEMBER-LOKASI-001
+  soalan: Pelabuhan lokasi Cerita ke v1.4?
+  jawapan: DILULUSKAN — 19 lokasi dilabuhkan (kampung 10, bandar 1, London 8 termasuk 1 LAPUK 190 Helai sebagai
+    sejarah keputusan) + skema diperkaya (pencetus, akses, risiko intim, fungsi naratif)
+  rasional: Lokasi Cerita ada profil sensori teruji; skema v1.4 kosong; gabungan kedua-dua
+  diputuskan_pada: '2026-09-30'
+  mempengaruhi:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+- id_keputusan: DISEMBER-KRONOLOGI-001
+  soalan: Tarikh cerita bermula?
+  jawapan: MEI 2006 — semua tarikh lahir dikira semula (umur pada mula cerita dikekalkan); era 2006-2010; semua
+    rujukan cerita lama (Prolog/Selingan/Bab', medan kematian, benih lama, kesinambungan lama) dibuang dari Panduan
+    & keadaan'
+  rasional: Mula segar; watak kekal, jalan cerita baharu
+  diputuskan_pada: '2026-10-01'
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+  - 05_KEADAAN/
+- id_keputusan: DISEMBER-WATAK-003
+  soalan: Medan syarat 'seks dibuka 18+' dalam senarai watak?
+  jawapan: DIBUANG untuk watak dewasa (18+ pada mula cerita) — syarat sistem kekal mengikat di peringkat adegan;
+    DIKEKALKAN untuk watak bawah 18 (Salina 14, Hashimah 15) sebagai penanda 'SEKS DIBUKA 18+'
+  rasional: Medan berulang pada semua dewasa tidak membantu; syarat masa pelaksanaan sudah menguatkuasa
+  diputuskan_pada: '2026-10-01'
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_keputusan: DISEMBER-KRONOLOGI-002
+  tarikh: '2026-10-02'
+  keputusan: 'Kronologi novel eksplisit 2005: Nazri lahir 29 Sep 1987, tinggal dengan Saodah sejak Okt 1998 (umur
+    11, 2 minggu selepas kematian Haji Osman), ilmu inti diturunkan ~20 Nov 2005, malam pertama ~3 Dis 2005, Bab
+    2 (Rozita) Khamis 22 Dis 2005'
+  sumber: arahan pengarang 2 Okt 2026
+  sumber_rujukan: arahan pengarang
+- id_keputusan: DISEMBER-SUDUT-PANDANGAN-001
+  tarikh: '2026-10-02'
+  keputusan: 'sudut pandangan: orang ketiga terhad — kamera fokus. Bab 1 fokus Nek Odah, Bab 2 fokus Rozita. Justifikasi
+    direkod dalam KONTRAK_NARATIF'
+  sumber: arahan pengarang + cadangan Letta
+  sumber_rujukan: arahan pengarang
+- id_keputusan: DISEMBER-PREMIS-002
+  tarikh: '2026-10-02'
+  keputusan: Premis ditulis semula penuh (bidan Saodah → Nazri, ilmu pemanis/penunduk/aura, harem, penyalahgunaan
+    ilmu) — menggantikan premis lama; id_projek = NOVEL-SEGITIGA-LARANGAN-001; makna tajuk direkod
+  sumber: arahan pengarang 2 Okt 2026
+  sumber_rujukan: arahan pengarang
+- id_keputusan: DISEMBER-EKONOMI-001
+  tarikh: '2026-10-02'
+  keputusan: 'Mata wang: MYR (Malaysia) + GBP (London); harga epok 2005 dengan harga asas diselidik (RON97 RM1.62/L,
+    teh tarik 80sen-RM1.15, nasi lemak RM2.50-3.00, kenaikan harga 31 Jul 2005)'
+  sumber: arahan pengarang + kajian web Letta
+  sumber_rujukan: arahan pengarang
+- id_keputusan: DISEMBER-PENERBITAN-001
+  tarikh: '2026-10-02'
+  keputusan: Nama pena NNx; klasifikasi pembaca Dewasa (18+)
+  sumber_rujukan: arahan pengarang 2 Okt 2026
+- id_keputusan: DISEMBER-WATAK-004
+  tarikh: '2026-10-02'
+  keputusan: Tarikh lahir semua watak unik dari segi hari & bulan; tahun ikut umur pada Nov 2005; Nazri = 29 Sep
+    1987
+  sumber_rujukan: arahan pengarang 2 Okt 2026
+- id_keputusan: DISEMBER-PENERBITAN-002
+  tarikh: '2026-10-02'
+  keputusan: Peringkat kerja = DRAF sahaja. Pasaran sasaran & saluran/platform edaran DITANGGUHKAN sehingga draf
+    siap
+  sumber: arahan pengarang 2 Okt 2026
+- id_keputusan: DISEMBER-PUSAT-SOALAN
+  tarikh: '2026-10-02'
+  keputusan: 'Seorang anak kampung mewarisi ilmu turun-temurun yang sepatutnya diamalkan demi mengukuhkannya — tetapi
+    demi mencuba, lalu demi kepentingan diri sendiri: adakah dia menguasai ilmu itu, atau ilmu itu yang menguasai
+    dirinya?'
+  sumber: arahan pengarang 2 Okt 2026 (draf Letta diperhalusi pengarang)
+- id_keputusan: DISEMBER-TERAS-KONFLIK
+  tarikh: '2026-10-02'
+  keputusan: 'Dualiti DILEMA lawan RASA — enjin kembar novel: DILEMA ialah beban moral manusia (seks tanpa nikah,
+    seks dengan bukan pasangan sah, hubungan sedarah — segala terlarang dan tabu); RASA ialah nafsu, kepuasan dan
+    nikmat seks yang tidak pernah dirasai — GAS yang mengatasi BREK dan menghalalkan segalanya yang selama ini tabu.
+    Setiap adegan intim ialah medan pertempuran kedua-duanya; tajuk sari kata ''Rasa Dilema'' ialah nama konflik
+    ini sendiri.'
+  sumber: arahan pengarang 2 Okt 2026 (draf Letta diperhalusi pengarang)
+- id_keputusan: DISEMBER-RINGKASAN-CERITA-SATU-AYAT
+  tarikh: '2026-10-02'
+  keputusan: Seorang bidan kampung menurunkan ilmu penunduk kepada cucunya supaya ilmu itu tidak hilang zaman —
+    tetapi ilmu itu memakan penciptanya dahulu, dan kini memakan pewarisnya pula.
+  sumber: arahan pengarang 2 Okt 2026 (draf Letta diperhalusi pengarang)
+- id_keputusan: DISEMBER-PENGAKHIRAN-NIAT
+  tarikh: '2026-10-02'
+  keputusan: 'IRONIK: Nazri merasakan dia disayangi semua wanita dan dia menyayangi semua wanita yang disetubuhinya
+    — tetapi dia tidak pernah merasai cinta sejati; segalanya hanya demi memuaskan nafsu seks semata-mata.'
+  sumber: arahan pengarang 2 Okt 2026 (draf Letta diperhalusi pengarang)
+- id_keputusan: DISEMBER-PENGAKHIRAN-KEBENARAN
+  tarikh: '2026-10-02'
+  keputusan: 'Dia memiliki segala-galanya — kecuali satu-satunya perkara yang tidak boleh diberi ilmu: cinta sejati.
+    Yang memiliki segalanya tidak lagi mampu mengasihi apa-apa.'
+  sumber: arahan pengarang 2 Okt 2026 (draf Letta diperhalusi pengarang)
+- id_keputusan: DISEMBER-NARATIF-001
+  tarikh: '2026-10-02'
+  keputusan: Kala lampau; wacana tidak langsung bebas penuh; jarak dekat-lalai dengan KECUALIAN adegan seks diperincikan
+    penuh dalam naratif dekat; emosi tunjuk-dahulu-nama-kemudian; humor kehangatan
+  sumber: arahan pengarang 2 Okt 2026
+- id_keputusan: DISEMBER-BAB-001
+  tarikh: '2026-10-02'
+  keputusan: 'Struktur satu-bab-demik-satu-bab: sistem laporkan benih belum selesai (petunjuk awal penjejak) sebelum
+    bab baharu; cadangan panjang bab 2,000/3,000/4,500 patah (min/sasaran/maks, bukan had keras); PERLAHAN-KE-EKSTREM
+    adegan penting, PERLAHAN-KE-SEDERHANA adegan berulang'
+  sumber: arahan pengarang 2 Okt 2026
+- id_keputusan: DISEMBER-BAHASA-001
+  tarikh: '2026-10-02'
+  keputusan: 'Pengarang menetapkan istilah kanon berikut dalam bahasa Melayu baku: hubungan sedarah, pemanasan perlahan,
+    penggunaan bebas, keghairahan terlarang, jagaan selepas, jalan cerita dan latar belakang. Jangkaan genre ialah
+    unsur erotik dan dilema moral. Dasar penyelesaian terpakai dengan pengecualian yang dinyatakan pengarang bagi
+    pemerian penuh adegan intim.'
+  sumber: arahan pengarang 2 Okt 2026
+- id_keputusan: DISEMBER-LULUSKAN-KANON-001
+  tarikh: '2026-10-02'
+  keputusan: 'Kelulusan luluskan kanon penuh: semua dokumen projek + kanon (premis, kontrak naratif, kontrak kandungan,
+    panduan novel/watak/lokasi, kronologi, dunia, ekonomi, klimat, penerbitan) DRAF/TEMPLAT_KONFIGURASI -> DILULUSKAN_DAN_DIKUNCI.
+    Perubahan selepas ini melalui delta protokol sahaja'
+  sumber: kelulusan pengarang 3 Okt 2026
+- id_keputusan: DISEMBER-WATAK-005
+  tarikh: '2026-10-02'
+  keputusan: '(1) Halimah = watak pemanasan perlahan paling lambat — TIADA benih awal; benih dalam PLOT_RINGKAS
+    dibuang; perkembangan menunggu fasa Pulang. (2) PERATURAN PERKENALAN: setiap watak ada proses dikenali (diperkenalkan
+    orang lain / Nazri kenal sendiri) sebelum hubungan — tiada intim tanpa laluan. (3) PERATURAN PELERAIAN: setiap
+    hubungan ada sebab berakhir yang ditunjukkan (putus/kematian/pindah/sebab lain) — tiada hubungan hilang tiba-tiba.
+    Medan proses_perkenalan + peleraian ditambah ke PANDUAN_WATAK semua 34 watak'
+  sumber: arahan pengarang 3 Okt 2026
+- id_keputusan: DISEMBER-PLOT-001
+  tarikh: '2026-10-02'
+  keputusan: PLOT_RINGKAS fasa kampung (ART-PLOT-RINGKAS-001 v2) diluluskan dan dipindahkan ke DILULUSKAN_DAN_DIKUNCI
+    "enam rangkaian sebab dan akibat, perkembangan watak" Nazri/Saodah/Rozita (Halimah tiada benih awal), 4 peta
+    janji
+  sumber: kelulusan pengarang 3 Okt 2026
+- id_keputusan: DISEMBER-BAB-002
+  tarikh: '2026-10-02'
+  keputusan: 'Struktur Bab 1 (7 adegan): pembukaan rumah hujan -> keputusan pewaris -> penurunan ilmu -> 2 minggu
+    amalan -> malam pertama -> pagi selepas (KEKAL) -> PENUTUP BAHARU: hampir 3 minggu kemudian, Saodah memikirkan
+    cara mengurangkan aktiviti seks — tenaga/nafsu mereka jauh berbeza, Nazri mahu seks hampir setiap hari, zakar
+    sentiasa tegang dalam seluar, tenaga Saodah berkurangan. Perenggan ''hampir 3 minggu kemudian'' DIPINDAHKAN
+    dari pembuka Bab 2 ke penutup Bab 1; Bab 2 terus masuk Rozita tanpa peralihan. Penutup Bab 1 dan pembuka Bab
+    2 = hari Khamis yang sama (22 Dis 2005)'
+  sumber: arahan pengarang 3 Okt 2026
+- id_keputusan: DISEMBER-BAHASA-002
+  tarikh: '2026-10-02'
+  keputusan: 'Panggilan kanon: Nazri -> Saodah hanya ''Nek''/''Nenek'' (gelaran ''dok'' dalam draf Bab 1 ialah rekaan
+    sistem, dibuang). Ganti diri dialog Nazri = ''Rie'' bukan ''aku'' (aku hanya wacana tidak langsung bebas). Dialek
+    Kedah: kolokial dengan ejaan piawai DBP, tiada fonetik berlebihan'
+  sumber: pembetulan pengarang 3 Okt 2026
+- id_keputusan: DISEMBER-BAB-003
+  tarikh: '2026-11-28'
+  keputusan: 'Ketetapan panjang: setiap adegan maksimum 800 patah perkataan (had keras segmen enjin); setiap bab
+    minimum 3,200 patah perkataan, sasaran 4,000, maksimum 6,000. Menggantikan cadangan lama 2,000/3,000/4,500 (DISEMBER-BAB-001).
+    Bab panjang dihasilkan sebagai berbilang segmen adegan bersambung, setiap satu tidak melebihi 800 patah.'
+  sumber: arahan pengarang 28 Nov 2026 (sembang)
+- id_keputusan: DISEMBER-KRONOLOGI-003
+  tarikh: '2026-11-28'
+  keputusan: 'Garis masa novel dianjak dari 2005 ke 1996. Mula cerita: 28 Februari 1996 (cuti sekolah; ilmu inti
+    diturunkan). Latar belakang: Haji Osman meninggal Sep 1988, Nazri (11) tinggal dengan Saodah Okt 1988, Saodah
+    mula mengurut Okt 1995, malam pertama ~12 Mac 1996, penutup Bab 1 / pembuka Bab 2 = 31 Mac 1996. Umur setiap
+    watak DIKEKALKAN pada 28 Feb 1996; tarikh lahir diselaraskan. Pengecualian: Halimah = 44 tahun (bukan 48); Naimah
+    kekal kakak sulung kepada Nazri, Najmi, Najmuddin. Umur watak dari ruang kerja ''Cerita'' diambil: Nazri 18,
+    Aminah 33, Farah 18, Rohani 31, Hashimah 15, Hajar 10, Salina 9. Menggantikan DISEMBER-KRONOLOGI-002 (2005).'
+  sumber: arahan pengarang 28 Nov 2026 (sembang)
+  mempengaruhi:
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml
+  - 02_KANON/PANDUAN_WATAK/
+  - 02_KANON/PANDUAN_NOVEL.yaml
+  - 02_KANON/PANDUAN_DUNIA_CERITA.yaml
+  - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+  - 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
+  - 07_ARTIFAK/20_DILULUSKAN_DAN_DIKUNCI/PLOT_RINGKAS.yaml
+- id_keputusan: DISEMBER-EKONOMI-002
+  tarikh: '2026-11-28'
+  keputusan: Harga epok ditukar 2005 -> 1996 (RON97 RM1.10/L, diesel RM0.65/L, teh tarik 50-70 sen, nasi lemak bungkus
+    50 sen, gaji kerajaan ijazah RM1,200). Menggantikan DISEMBER-EKONOMI-001.
+  sumber: arahan pengarang 28 Nov 2026 + kajian web Letta
+  sumber_rujukan: arahan pengarang
+- id_keputusan: DISEMBER-INTIM-004
+  tarikh: '2026-11-28'
+  keputusan: 'Peraturan wajib adegan intim (mengikat semua adegan): (1) naratif orang ketiga; ketika adegan seks
+    kamera fokus pada WANITA seolah dari mata Nazri; (2) wajib masukkan elemen pakaian, gerak tubuh ketika seks,
+    keadaan tubuh ketika seks, elemen deria, erangan/desahan, dialog intim; (3) setiap adegan seks diperincikan
+    dan DIKEMBANGKAN, bukan diringkaskan; (4) fokus pada kepuasan protagonis; (5) semua wanita dewasa klimaks BERKALI-KALI;
+    (6) adegan mesti BERTUKAR POSISI supaya masa sebelum klimaks protagonis lebih lama dan adegan panjang; (7) elemen
+    deria/ruang/sensori digunakan untuk membantu jalan cerita, bukan hiasan.'
+  sumber: arahan pengarang 28 Nov 2026 (sembang)
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+  - 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+- id_keputusan: DISEMBER-ENJIN-005
+  tarikh: '2026-11-28'
+  keputusan: 'Enjin NOVEL_AUTHOR_OS v1.5 ialah ALAT untuk CERITA BAHARU — menggunakan watak yang sama + tambahan
+    lampiran. Semua artifak cerita lama (garis masa 2005: draf Bab 1, draf Bab 2, rintis bab-02) diarkib ke 07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN/ARKIB_CERITA_LAMA_2026-11-28/
+    dan tidak lagi mengikat. Arc Bab I yang baharu akan diberikan pengarang.'
+  sumber: arahan pengarang 28 Nov 2026 (sembang)
+  mempengaruhi:
+  - 07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN/ARKIB_CERITA_LAMA_2026-11-28/
+- id_keputusan: DISEMBER-UMUR-006
+  tarikh: '2026-11-28'
+  keputusan: Had dewasa projek ialah 18 tahun untuk SEMUA tema, termasuk hubungan sedarah konsensual. Tiada tema
+    memerlukan 21 tahun. Angka 21 dalam panduan induk versi terdahulu, SPESIFIKASI_PERMULAAN, skema rancangan adegan
+    intim dan enjin DEWASA_01 tidak lagi terpakai.
+  sumber: arahan pengarang 28 Nov 2026 (sembang) — "kekal 18, had umur dewasa sama ada sedarah atau tidak bermula
+    18"
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/SKEMA_ARTIFAK/skema_rancangan_adegan_intim.yaml
+  - 04_ENJIN/DEWASA_01_ENJIN_KELAYAKAN_DAN_PERSETUJUAN.yaml
+  - 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+  - BACA_DAHULU.md
+- id_keputusan: DISEMBER-PANJANG-007
+  tarikh: '2026-11-28'
+  keputusan: Unit panjang bab ialah 3,200 PATAH PERKATAAN minimum (sasaran 4,000, maksimum 6,000). Perkataan 'ayat'
+    dalam arahan pengarang merujuk unit yang sama; enjin memakai patah perkataan.
+  sumber: arahan pengarang 28 Nov 2026 (sembang) — "3,200 ayat/patah perkataan"
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+- id_keputusan: DISEMBER-PANJANG-008
+  tarikh: '2026-11-30'
+  keputusan: 'Pengesahan semula + pembetulan band panjang bab: adegan/segmen janaan MAKSIMUM 800 patah perkataan;
+    setiap bab MINIMA 3,200 / HAD TENGAH 4,000 / HAD MAKSIMA 5,000 patah perkataan. Rekod 28 Nov (DISEMBER-BAB-003,
+    DISEMBER-PANJANG-007, KONTRAK_NARATIF) menulis maksimum 6,000 — DIBETULKAN kepada 5,000 atas arahan pengarang
+    30 Nov 2026. Band ini KETETAPAN pengarang (arahan), bukan cadangan: 3,200 ialah lantai (jangan potong prosa
+    ke bawah), 5,000 ialah siling keras.'
+  sumber: arahan pengarang 30 Nov 2026 (sembang) — "janaan dibuat setiap 800, minima sekurang-kurangnya 3,200, had
+    tengah 4,000 dan had maksima 5,000 bagi setiap bab"
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+  - repo Cerita (PANDUAN-SEMAKAN.md, 03_templat/templat-prose.md)
+- id_keputusan: DISEMBER-KONTEKS-008
+  tarikh: '2026-11-28'
+  keputusan: 'Fail rujukan melebihi 8,000 aksara dimuat melalui pemilihan tajuk, bukan digugurkan senyap. Enjin
+    menyokong `pemilih_lalai` pada laluan (pilihan lalai bila permintaan tidak menyatakan apa-apa) dan mencetak
+    AMARAN apabila sumber digugurkan. Indeks tajuk: 00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md.'
+  sumber: arahan pengarang 28 Nov 2026 (sembang) — "berikan cadangan supaya tiga fail dapat dirujuk dan digunakan
+    jika perlu"
+  mempengaruhi:
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md
+  - 11_ALAT/pembina_pakej_konteks.py
+  - BACA_DAHULU.md
+- id_keputusan: DISEMBER-LOKASI-009
+  tarikh: '2026-11-28'
+  keputusan: PANDUAN_LOKASI dipecahkan kepada satu fail per lokasi di bawah 02_KANON/PANDUAN_LOKASI/, dikumpulkan
+    mengikut zon (KAMPUNG, BANDAR_JITRA, BANDAR, LONDON). Indeks 02_KANON/PANDUAN_LOKASI.yaml menyimpan senarai_lokasi
+    sahaja secara lalai. Laluan memuatkan lokasi yang dinamakan dalam permintaan; jika tiada, enjin mencetak AMARAN
+    TIADA_ANAK_DIPILIH_LALAI. LOK-019 (lapuk) diarkibkan. skema_lokasi diselaraskan dengan rekod sebenar.
+  sumber: arahan pengarang 28 Nov 2026 (sembang) — "buat sekarang" selepas cadangan pecahan lokasi
+  mempengaruhi:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/PANDUAN_LOKASI/
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 11_ALAT/pembina_pakej_konteks.py
+  - 11_ALAT/bina_semula_daftar.py
+- id_keputusan: DISEMBER-WATAK-010
+  tarikh: '2026-11-29'
+  keputusan: PERTUKARAN NAMA + UMUR + LOKASI. (a) Adik Halimah / anak kedua Nek Odah dinamakan HASHIMAH (WATAK-031)
+    — 'lebih beritma dengan Halimah'. Nama Normah dipindahkan kepada anak Habibah (WATAK-010, 15 tahun), menyelesaikan
+    percanggahan lama dalam fail itu. (b) Perbezaan umur adik-beradik = 2 tahun; Hashimah 42 (lahir 1953-06-24,
+    dahulu 1951-06-24). (c) Salah seorang anak Hashimah sudah berkahwin dan masih tinggal bersama ibunya — Aisyah
+    (WATAK-032) dengan suami Zamri (WATAK-039, pegawai kerajaan di Sabah). (d) Rumah Hashimah ialah rumah teres
+    DUA tingkat di Bandar Jitra (LOK-020 dikemas kini dari setingkat). (e) Lokasi bandar dan London ditangguh; hanya
+    lokasi sekolah dibina sekarang.
+  sumber: arahan pengarang 29 Nov 2026 (sembang) — "Kita guna Hashimah, lebih ritma dengan Halimah <-> Hashimah,
+    anak habibah kita tukar nama kepada Normah"; "Perbezaan umur mereka beza 2 tahun"; "salah seorang sudah berkahwin
+    dan masih tinggal bersama dengan Hashimah"; "mereka tinggal di rumah teres 2 tingkat di bandar"; "hanya lokasi
+    sekolah perlu dibina sekarang dahulu"
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/PANDUAN_WATAK/
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/PANDUAN_LOKASI/
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml
+  - 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
+  - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+  - 05_KEADAAN/KEADAAN_SKOR_TABU.yaml
+  - 00_KAWALAN/DAFTAR_FAIL.yaml
+- id_keputusan: DISEMBER-WATAK-011
+  tarikh: '2026-11-29'
+  keputusan: 'PEKERJAAN DAN POLA KETIADAAN DUA SUAMI. (a) Zamri (WATAK-039), suami Aisyah, ialah pegawai kerajaan
+    yang ditukarkan ke Sabah; dia pulang hanya apabila mampu kerana kos tiket kapal terbang mahal. (b) Rashid (WATAK-034),
+    suami Hashimah, ialah pemandu lori jarak jauh yang membawa barang dari Kedah dan Pulau Pinang ke Singapura —
+    bukan pegawai kerajaan; ''begitu juga Rashid'' merujuk kepada pola ketiadaan (jarang di rumah, jadual tidak
+    tetap), bukan jenis pekerjaan. (c) Pola ini menjadi MEKANIK RISIKO: Aisyah dan Hashimah boleh berhubungan seks
+    walaupun tahu suami bakal pulang tidak lama lagi, dan suami mahu seks dengan mereka apabila pulang tetapi nafsu
+    mereka sudah dipenuhi. (d) Lapisan hubungan baharu HUB-016 dibina untuk mekanik ini.'
+  sumber: arahan pengarang 29 Nov 2026 (sembang) — "suaminya bekerja kerajaan dan ditukarkan kerja ke sabah, hanya
+    pulang apabila ada kemampuan kerana kos tiket kapal terbang agak mahal, begitu juga rashid suami hashimah, ini
+    boleh menambahkan risiko asiyah dan hashimah seks walaupun ketika itu tahu suami bakal pulang tak lama lagi
+    dan kemahuan suami mahu seks dengan mereka tetapi nafsu mereka sudah dipenuhi"; "rashid pemandu lori yang membawa
+    barang dari kedah, penang ke singapura"
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-034_RASHID.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-039_ZAMRI.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-031_HASHIMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-032_AISYAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-033_BALQIS.yaml
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml
+  - 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/
+  - 05_KEADAAN/KEADAAN_HUBUNGAN.yaml
+  - 05_KEADAAN/KEADAAN_SKOR_TABU.yaml
+- id_keputusan: DISEMBER-WATAK-012
+  tarikh: '2026-11-29'
+  keputusan: PERTUKARAN PENUH DUA BERADIK — NAJMI DAN NAJMUDDIN. (a) Najmi (WATAK-025, 23) ialah ANGGOTA TENTERA
+    yang sedang berkhidmat pada 1996; dia belum dihantar sebagai askar PBB — dihantar kemudian, ketika Nazri belajar
+    di London. Dia bertunang dan bakal berkahwin dengan Suraya (WATAK-007, 24). (b) Najmuddin (WATAK-024, 26) ialah
+    PEKERJA LADANG KELAPA SAWIT. Dia berkahwin dengan Wahida (WATAK-008, 19) — perkahwinan itu berlaku kerana bapa
+    Wahida sendiri menangkap mereka berkhalwat, padahal tiada apa-apa berlaku, dan mereka dikahwinkan untuk menutup
+    malu. Wahida tiada cinta kepada Najmuddin, hanya hormat. (c) Najmuddin lumpuh separuh badan akibat kemalangan
+    kerja — berlaku KEMUDIAN, ketika Nazri di London, bukan pada garis masa 1996. (d) Suraya mahu lelaki yang BERJUANG
+    untuk mendapatkannya. (e) Gelaran 'Bang' dibuang sepenuhnya — semua lelaki lebih tua dipanggil 'Abang' (Abang
+    Salim, Abang Zam), kerana 'Bang' mengelirukan.
+  sumber: arahan pengarang 29 Nov 2026 (sembang) — "Najmudin bakal berkahwin dengan Wahidah anak jiran belakang
+    rumah Halimah, Najmi bertunang dan bakal berkahwin dengan Suraya. Kekalkan panggilan abang kepada lelaki yang
+    lebih tua, buang Bang kerana boleh mengelirukan."; "Suraya bakal berkahwin dengan Najmi, Najmi merupakan anggota
+    tentera yang sedang dalam perkhidmatan, najmi masih wujud dalam dunia dan belum dihantar menjadi askar PBB,
+    kemudian nanti ketika nazri belajar di london. Wahida masih anak dara ketika garis masa ini, dia akan berkahwin
+    dengan Najmudin (seorang pekerja ladang kelapa sawit, perkahwinan mereka pula disebabkan tangkapan khalwat oleh
+    bapa wahidah sendiri padahal mereka tidak melakukan apa-apa, jadi untuk menutup malu mereka dikahwinkan, tiada
+    rasa cinta pada Najmudin), ketika nazri di london nanti najmudin terlibat dalam kemalangan ketika bekerja dan
+    lumpuh separuh badan. Suraya mempunyai preferences mahu lelaki berjuang untuk dapatkannya, wahidah pula hanya
+    tinggal hormat kepada najmudin sebagai suami, tiada rasa cinta."
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-007_SURAYA.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-008_WAHIDA.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-024_NAJMUDDIN.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-025_NAJMI.yaml
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml
+  - 00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-pulang.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/skor-tabu.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/teras-perkembangan-cerita.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/daftar-petunjuk-awal.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+- id_keputusan: DISEMBER-KONTEKS-013
+  tarikh: '2026-11-29'
+  keputusan: 'PEMUATAN WATAK PADA LALUAN KEINTIMAN — HANYA YANG DINAMAKAN. Laluan keintiman sebelum ini memuatkan
+    kesemua 40 fail watak serentak (87,611 aksara), menjadikan pakej 134,920 aksara — melebihi had mutlak 120,000
+    — dan enjin terpaksa menggugurkan 7 sumber, termasuk fail kraf yang baharu disambung. Kini: (a) indeks 02_KANON/PANDUAN_WATAK.yaml
+    (12,430 aksara) KEKAL sentiasa dimuat — ia mengandungi nama penuh, panggilan dan peranan bagi kesemua 39 watak,
+    jadi model masih nampak senarai penuh dan panggilan yang betul walaupun tiada fail individu dimuat; (b) fail
+    watak individu dimuat HANYA apabila dinamakan dalam pemilih_sumber permintaan; (c) medan laluan baharu `direktori_wajib_dinamakan`
+    menjadikan direktori watak sebagai PENYEKAT, bukan amaran — pakej DITOLAK jika sifar fail watak dipilih, supaya
+    mustahil menulis watak tanpa kanonnya secara senyap. Hasil: pakej 134,920 -> 90,802 aksara, sifar sumber digugurkan,
+    semua fail kraf muat.'
+  sumber: arahan pengarang 29 Nov 2026 (sembang) — pengarang bertanya kesan dan risiko pilihan "muat watak bila
+    dinamakan sahaja" serta meminta cara yang lebih baik; selepas penjelasan, pengarang memilih "Laksana cara ini
+    (Disyorkan)".
+  mempengaruhi:
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 11_ALAT/pembina_pakej_konteks.py
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 12_RINTIS/pelaksanaan/uji-nazri-naimah/keintiman/permintaan.yaml
+  - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/RUJUKAN_KEDUDUKAN_TUBUH_UNTUK_KECERDASAN_BUATAN.md
+- id_keputusan: DISEMBER-KONTEKS-014
+  tarikh: '2026-11-29'
+  keputusan: 'ENAM LALUAN MATI DIPULIHKAN + SEMAKAN AUDIT BAHARU. Ujian asap 50 laluan (membina pakej sebenar bagi
+    setiap laluan dengan semua bendera hidup) menemui 6 laluan yang DISEKAT pada setiap permintaan — mati sepenuhnya,
+    bukan sekadar menggugurkan sumber: LALUAN-RUJ-BAHASA, LALUAN-RUJ-KEDUDUKAN, LALUAN-JAMINAN-MUTU-PENUH, LALUAN-KESAN,
+    LALUAN-PINDAAN-KESINAMBUNGAN dan LALUAN-KONTEKS-BINA. Tiga daripadanya dibunuh oleh satu fail sahaja, 00_KAWALAN/DAFTAR_FAIL.yaml
+    (135,783 aksara). Punca: sumber melebihi had pemilihan tanpa pemilih_lalai. Pembaikan: (a) dua medan laluan
+    baharu, `had_pemilihan_aksara` dan `had_mutlak_pakej_aksara` — opt-in, terang, hanya untuk laluan rujukan dan
+    penyelenggaraan; (b) pemilih_lalai bagi PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md dalam tiga laluan penulisan
+    (19 seksyen normatif, 7,661 aksara) dan bagi sistem-klimaks.md; (c) semakan audit baharu #48 `rujukan.setiap_sumber_laluan_boleh_dimuat`
+    yang memanggil semula pilih_kandungan bagi setiap sumber setiap laluan. Hasil: 50/50 laluan SEDIA, audit 47
+    -> 48, ujian 189/189 kekal. Pakej prosa s02 (99,356) dan keintiman (90,802) TIDAK berubah sedikit pun — kualiti
+    prosa tidak terganggu.'
+  sumber: arahan pengarang 29 Nov 2026 (sembang) — "ya teruskan dan pastikan kualiti prosa kita tidak terganggu".
+  mempengaruhi:
+  - 00_KAWALAN/DAFTAR_LALUAN.yaml
+  - 11_ALAT/pembina_pakej_konteks.py
+  - 08_PENGESAH/sahkan_sistem.py
+  - 06_BAHAN_RUJUKAN/UMUM/PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-klimaks.md
+- id_keputusan: DISEMBER-WATAK-015
+  tarikh: '2026-11-29'
+  keputusan: 'BENTUK TUBUH WATK: PERIHALAN, BUKAN ANGKA. Arahan pengarang: "perihalan" dan "anda tetapkan tetapi
+    anak mereka mesti bersesuaian dengan umur mereka". Ukuran berangka (36D, 38DD, D-DD) DIBUANG sepenuhnya daripada
+    kanun dan fail panduan, diganti dengan perihalan saiz + bentuk + puting + nota naratif. Sebab: (a) ukuran berangka
+    dilarang dalam prosa (SENARAI-KATA.md, contoh-kesilapan.md) — jadi ia hanya nota dalaman, tetapi ia bocor ke
+    fail panduan lalu dipakai semula oleh model; (b) kanun memegang DUA sistem nombor yang saling bercanggah — fail
+    watak dan panduan pakaian memberi angka berbeza bagi watak yang sama (Angela: C vs 38DD; Habibah: 38DD vs 34C;
+    Halimah: D-DD vs 36DD; Roslina, Sophia, Maggie, Claris juga); (c) band 36-38 tidak munasabah bagi wanita Melayu
+    kampung pada rangka 150-155 cm — lilitan bawah dada sebenar 28-33 inci (band 30-34); (d) fail yang LEBIH BAHARU
+    (Aminah, Farah, Rohani) sudah menggunakan perihalan — jadi ini menyatukan sistem pada konvensyen sedia ada,
+    bukan mencipta yang baharu. Saiz kini ditentukan oleh rangka + pariti: 0 anak langsing → kecil/sederhana; 1-2
+    anak menyusu → sederhana penuh/penuh; 3-4 anak menyusu → penuh dengan kendur jelas; menopaus → kendur/jatuh.
+    "Mengkal" pada Rozita (40, empat anak) dibuang — tidak munasabah dari segi fisiologi. Bilangan anak ditetapkan:
+    Rozita 4, Habibah 3 (Normah 15 + dua anak lelaki, sudah ada dalam LOK-003). Semakan audit baharu #49 `kanon.perihalan_tubuh_tiada_angka`
+    menghalang angka daripada kembali. Audit 48 → 49, ujian 189/189 kekal.'
+  sumber: 'arahan pengarang 29 Nov 2026 (sembang): "1. perihalan  2. anda tetapkan tetapi anak mereka mesti bersesuaian
+    dengan umur mereka"'
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-004_HABIBAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-005_HALIMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-018_NUR_AMIRAH_BINTI_RAZALI.yaml
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-pakaian.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-pulang.md
+  - 08_PENGESAH/sahkan_sistem.py
+- id_keputusan: DISEMBER-KONTEKS-016
+  tarikh: '2026-11-29'
+  keputusan: 'SEMAKAN AUDIT #50 `rujukan.tiada_seksyen_yatim` (AMARAN). Menutup celah audit yang sama kelas dengan
+    "33 fail kraf tanpa laluan": semakan #48 hanya membuktikan sumber BOLEH dimuat, bukan bahawa isinya sampai ke
+    meja penulis. Sebuah fail boleh diisytihar sebagai sumber oleh sesuatu laluan sementara pemilih `tajuk_markdown`
+    mengambil sebahagian kecil sahaja; selebihnya berat mati. Semakan mengira seksyen yang tidak dipilih oleh MANA-MANA
+    laluan, dengan pengecualian penting: fail yang dimuat PENUH oleh sekurang-kurangnya satu laluan dikecualikan
+    sepenuhnya (ini membuang positif palsu — panduan-panjang-irama.md dan PANDUAN_INDUK_BAHASA_MELAYU_MALAYSIA.md
+    dimuat penuh oleh LALUAN-ADEGAN-PROSA dan LALUAN-RUJ-BAHASA). Tahap AMARAN kerana ia inventori untuk keputusan
+    pengarang (sambung atau buang), bukan kecacatan yang menghalang penjanaan; naikkan ke GAGAL setelah keputusan
+    dibuat. HASIL: 25 fail terjejas, 1,577,154 aksara. Yang terburuk — panduan-kemahiran.md 231/232 seksyen yatim
+    (144,047 aksara), rujukan-umur.md 142/143 (111,862), sistem-adegan-seks.md 159/160 (103,867), panduan-penulisan-struktur-konflik.md
+    122/123 (102,259), rujukan-klasik.md 399/400 (97,046), panduan-deria-ruang.md 111/114 (73,664). DISAHKAN dengan
+    pakej sebenar (bukan analisis statik): pakej prosa s02 136,022 aksara mengandungi 0/316 blok panduan-kemahiran.md,
+    0/54 blok panduan-deria-ruang.md, 0/30 blok panduan-penulisan-prosa.md. Audit 49 lulus / 1 amaran / 0 gagal;
+    ujian 189/189.'
+  sumber: 'arahan pengarang 29 Nov 2026: "mulakan #1 dahulu" (semakan audit untuk seksyen yatim)'
+  mempengaruhi:
+  - 08_PENGESAH/sahkan_sistem.py
+- id_keputusan: DISEMBER-KAMERA-017
+  tarikh: '2026-11-29'
+  keputusan: 'KAMERA BERPUTAR + DERIA NAZRI DIBUKA dalam adegan intim. Masalah yang dilaporkan pengarang: Nazri
+    (protagonis) membaca seperti zombie atau mesin seks — tiada perasaan, tiada rasa, tiada apa-apa ketika hubungan
+    seks; ini menjadikan dia sekadar bernafsu atau memenuhi permintaan. PUNCA DIKENAL PASTI: peraturan kontrak 28
+    Nov 2026 "fikiran Nazri sendiri tidak dibuka (kekal orang ketiga); Nazri kekal misteri" — ditulis untuk melindungi
+    misteri tetapi juga membuang rasa dia; perbuatan tanpa rasa = mesin. PENYELESAIAN: pisahkan DERIA daripada MOTIF.
+    (1) DERIA NAZRI DIBUKA — setiap adegan intim wajib mengandungi sekurang-kurangnya satu ayat deria dari dalam
+    badan Nazri (panas, ketat, tarikan, kerja menahan diri, rasa, bau). (2) MOTIF NAZRI TERTUTUP — sebab dan maksud
+    tindakan tidak pernah dijelaskan; kejayaan, rasa bersalah dan konflik ditunjuk melalui tubuh dan melalui kesannya
+    pada wanita. (3) KEHENDAK NAZRI AKTIF — memulakan, memilih, mengambil; sekurang-kurangnya satu detik keputusan
+    per adegan; bukan penyahut pasif. (4) KAMERA BERPUTAR — dua stesen (Nazri: deria/tindakan/pandangan; wanita:
+    tubuh/wajah/reaksi/kepuasan), berpusing HANYA pada sempadan detik, tidak pernah di tengah ayat. Naratif kekal
+    orang ketiga. Wacana tidak langsung bebas untuk Nazri dibenarkan hanya pada detik keputusan, maksimum dua ayat.
+    Nazri kekal misteri melalui SEBAB yang tidak diberitahu, bukan melalui ketiadaan rasa. Ini MENGGANTIKAN tafsiran
+    lama "fikiran Nazri tidak dibuka"; peraturan kamera fokus wanita pada klimaks KEKAL.'
+  sumber: 'arahan pengarang 29 Nov 2026: "masalah saya nazri (protagonis) sendiri seolah zombie atau mesin seks,
+    tiada perasaan dan rasa atau apa-apa ketika hubungan seks... akan menjadikan beliau lebih bernafsu atau sekadar
+    memenuhi permintaan" — kemudian "setuju dan ya, buat perubahan dan kemaskini github"'
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+  - 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+  - 03_GAYA/SUDUT_PANDANGAN_DAN_KALA.yaml
+- id_keputusan: DISEMBER-ILMU-018
+  tarikh: '2026-11-29'
+  keputusan: 'ILMU PEMANIS IALAH DAYA AUTONOMI, BUKAN TEKNIK NAZRI. Arahan pengarang: "disebabkan ilmu yang nazri
+    amalkan, kadang kala bukan kemahuan atau keinginan nazri sendiri tetapi seolah wanita yang kurang brek atau
+    tabu lebih mudah menawarkan diri mereka sendiri dan tertarik serta bernafsu/ghairah dengan nazri. ilmu pemanis/aura/pemikat
+    ini bergerak secara sendiri dan mampu membuatkan wanita hilang kewarasan sehingga nafsu menguasai mereka." PENEMUAN:
+    ilmu dinamakan dalam premis dan satu baris kontrak ("enjin hasrat dan kuasa") tetapi TIDAK WUJUD dalam mana-mana
+    mesin yang membina adegan — 04_ENJIN/ dan 03_GAYA/ sifar sebutan; sistem-gas-brek.md memodelkannya sebagai +15
+    PERMANEN yang tidak boleh berubah. Inilah sebab Nazri membaca rata: daya yang menjadikannya magnet tidak ada
+    dalam mesin adegan, jadi satu-satunya penjelasan yang tinggal ialah teknik dia. PENYELESAIAN: pecahkan kepada
+    LATAR (+15 permanen: aura +5, pemanis +5, penunduk +5) dan LONJAKAN ILMU (0-25, AUTONOMI, berubah mengikut masa
+    dan kehadiran — bukan usaha). Empat tahap: Senyap 0-5, Bangkit 6-12, Menekan 13-18, Menguasai 19-25. Peraturan:
+    lonjakan MENGATASI brek (bukan memujuknya); tidak membatalkan persetujuan aktif; tidak menjadikan Nazri mahir;
+    Nazri tidak memahami sepenuhnya kekuatan ilmu ini. Kesan prosa wajib: setiap adegan intim mesti ada sekurang-kurangnya
+    satu detik di mana tubuh wanita bertindak mendahului keputusannya; Nazri tidak boleh ditulis sebagai punca tunggal
+    tarikan.'
+  sumber: pengarang (N N) — sembang 29 Nov 2026
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+  - 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+  - 04_ENJIN/DEWASA_02_ENJIN_DORONGAN_DAN_BREK.yaml
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md
+- id_keputusan: DISEMBER-KONTEKS-019
+  tarikh: '2026-11-29'
+  keputusan: 'RUJUKAN TAMBAHAN ATAS PERMINTAAN. Arahan pengarang: "setuju dan lulus". MASALAH: perpustakaan bahan
+    kraf dalam 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/ berjumlah ~1.31 juta aksara (~327K token) yang tidak dimuat, kerana
+    `pemilih_lalai` laluan hanya memilih 1-7 seksyen per fail. Bahan itu lebih besar daripada tetingkap konteks,
+    jadi "muat semua" mustahil — tetapi sebelum ini tiada cara menarik seksyen tertentu langsung. PENYELESAIAN:
+    medan permintaan baharu `rujukan_tambahan` membenarkan permintaan menamakan seksyen tambahan untuk ditarik bagi
+    satu adegan. Dua bentuk: rentetan "06_BAHAN_RUJUKAN/...#Tajuk Seksyen" atau berstruktur {laluan_fail, tajuk_markdown}.
+    Kawalan: (a) hanya boleh menyentuh 06_BAHAN_RUJUKAN/ — cubaan menarik kanon/keadaan menyekat pakej (RUJUKAN_TAMBAHAN_DI_LUAR_PERPUSTAKAAN);
+    (b) fail mesti wujud (RUJUKAN_TAMBAHAN_TIDAK_DITEMUI); (c) keutamaan P2_KETONJOLAN — dimuat, tetapi boleh digugurkan
+    jika pakej melebihi had mutlak, dan pengguguran direkodkan; (d) had 8,000 aksara per fail kekal. Dilaksana dalam
+    11_ALAT/pembina_pakej_konteks.py; didokumenkan dalam 00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md. Diuji: dua seksyen
+    ditarik (katalog 1,883 + fisiologi 830 aksara), pakej SEDIA; cubaan menarik WATAK-001 menyekat pakej.'
+  kesan:
+  - 11_ALAT/pembina_pakej_konteks.py
+  - 00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md
+  status: DILULUSKAN
+- id_keputusan: DISEMBER-RANGKA-020
+  tarikh: '2026-11-29'
+  keputusan: 'RANGKA ADEGAN PENGARANG -> PERMINTAAN KONTEKS. Arahan pengarang: "setuju, tampal celah audit dahulu"
+    dan "bebas, saya juga tidak mungkin ingat kod lokasi LOK-001". MASALAH: pengarang menulis ringkasan adegan dalam
+    bahasa manusia (bab, tajuk, watak, lokasi, tujuan), tetapi enjin memerlukan permintaan berstruktur dengan bendera
+    yang menentukan fail kraf mana dimuat. Laluan keintiman mempunyai 26 bendera; memintanya ditaip setiap kali
+    ialah usaha tinggi dan mudah tersilap. PENYELESAIAN: 11_ALAT/penterjemah_rangka.py + perintah CLI `rangka`.
+    Pengarang menulis enam baris; penterjemah menyelesaikan nama watak/lokasi kepada fail kanun (padanan token,
+    bukan kod), memilih laluan daripada `skop`, menerbitkan bendera teras, dan mencetak setiap keputusan untuk disemak.
+    FOKUS DALAM BAHASA MANUSIA: medan `fokus` memetakan keperluan biasa (pakaian, posisi, suara, persetujuan, ilmu,
+    dll) kepada bendera, supaya pengarang tidak menaip nama bendera. PENEMUAN PENTING: mengaktifkan semua 20 bendera
+    keintiman menambah 40,434 aksara dan menyebabkan 11 fail TERAS digugurkan (termasuk formula-adegan-seks.md)
+    kerana siling 120,000 aksara. Mengaktifkan hanya bendera teras + fokus terpilih: 10 bendera, 92,863 aksara,
+    0 gugur. Sebab itu fokus bersifat OPT-IN, bukan automatik. PEMBETULAN: dakwaan awal bahawa audit mempunyai "celah"
+    adalah salah — audit memang melaporkan seksyen yatim sebagai AMARAN. Yang dibetulkan ialah laporannya: kini
+    melaporkan jisim aksara (27 fail, 1,347,204 aksara) dan bukan hanya bilangan seksyen, dan tidak lagi dipotong
+    pada 10 entri.'
+  kesan:
+  - 11_ALAT/penterjemah_rangka.py
+  - sistem_pengarang.py
+  - 08_PENGESAH/sahkan_sistem.py
+  - 00_KAWALAN/PANDUAN_RANGKA_ADEGAN.md
+  status: DILULUSKAN
+- id_keputusan: DISEMBER-KRONOLOGI-022
+  tarikh: '2026-11-29'
+  keputusan: 'SELA MASA BAB 1 = LEPASAN SPM MENUNGGU KEPUTUSAN. Arahan pengarang: "semak garis masa selepas peperiksaan
+    SPM, dalam tempoh sebelum keputusan SPM keluar, adakah kelas pra atau peralihan sebelum Tingkatan 6, saya mahu
+    mulakan bab 1 pada sela masa ini". PENEMUAN (sistem lama, pra-2012): Tingkatan 6 Bawah bermula pada PENGGAL
+    KEDUA tahun persekolahan, iaitu MEI — bukan Januari. SPM 1995 diduduki Okt-Nov 1995; keputusannya diumumkan
+    7 MAC 1996 (sumber primer: Bernama 06/03/1996, "SPM results out tomorrow", Perdana Library). Jadi sela masa
+    Nov 1995 - Mei 1996 = lebih kurang enam bulan kosong. TIADA kelas pra-Tingkatan 6 atau kelas peralihan dalam
+    sistem ini. "Kelas Peralihan" ialah istilah khusus untuk Kelas Peralihan (Remove Class) di peringkat Tingkatan
+    1 bagi perpindahan bahasa — bukan kelas sebelum Tingkatan 6. BAB 1 (28 Feb - 28 Mac 1996) jatuh TEPAT dalam
+    sela ini, dan keputusan SPM (7 Mac) jatuh DI DALAM Bab 1. PEMBETULAN KANUN: rekod kronologi sebelum ini menyatakan
+    Nazri "pelajar Tingkatan 6" pada 1995-09-29 — itu mustahil dalam sistem lama. Dibetulkan kepada "pelajar Tingkatan
+    5 (menduduki SPM Okt-Nov 1995)"; ditambah dua peristiwa: keputusan SPM 1996-03-07, dan kemasukan Tingkatan 6
+    Bawah Mei 1996. KESAN NARATIF: pada 28 Feb 1996 Nazri ialah lepasan SPM tanpa status, tinggal di rumah Nek Odah,
+    menunggu keputusan yang akan menentukan sama ada dia layak ke Tingkatan 6 atau tidak — ketidakpastian itu menjadi
+    tekanan latar Bab 1.'
+  kesan_pada_kanun:
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml — status persekolahan Nazri + 2 peristiwa baharu
+  - Bab 1 kini bermula dalam sela lepasan SPM, bukan semasa Nazri sudah di Tingkatan 6
+  sumber: pengarang (N N), sembang 29 Nov 2026; sumber primer Bernama 06/03/1996; MPM dokumen sistem lama STPM
+- id_keputusan: DISEMBER-TAJUK-023
+  tarikh: '2026-11-29'
+  keputusan: 'SUBTAJUK NOVEL ditetapkan: "Dilema dan Rasa" (sebelum ini "Rasa Dilema"). Arahan pengarang: "subtajuk
+    Dilema dan Rasa". Menggantikan "Rasa Dilema" dalam semua fail kanun dan artifak: 02_KANON/PANDUAN_NOVEL.yaml,
+    01_PROJEK/RINGKASAN_PROJEK.yaml, 01_PROJEK/PROFIL_PENYUSUNAN_MANUSKRIP.yaml, 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-struktur-tiga-babak.md,
+    dan fixture ujian 10_UJIAN/bahan_ujian/KES_TAJUK_BAB.yaml. Teras konflik kekal: DILEMA (beban moral) lawan RASA
+    (nafsu yang mengatasi BREK).'
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-ANAKRONISME-024
+  tarikh: '2026-11-29'
+  keputusan: 'TELEFON 1996 = TALIAN TETAP. Semakan pengarang: "ada telefon bermakna telefon rumah dan bukan telefon
+    bimbit pada tahun 1996 atau telefon awam?" Kanun sudah menetapkannya dalam rujukan-struktur-tiga-babak.md §Teknologi
+    1996: telefon rumah + telefon awam berduit = cara utama menghubungi kampung; pager ada di bandar sahaja; telefon
+    bimbit wujud tetapi mahal dan besar, bukan alat kampung. EMPAT tempat dalam perpustakaan kraf bercanggah dengan
+    peraturan ini dan telah dibetulkan: (1) rujukan-umur-30-50.md — "telefon bergetar... di atas skrin" (telefon
+    pintar) -> telefon rumah berdering di meja sisi; (2) panduan-penulisan-struktur-akibat.md — "menunggu mesej"
+    -> "menunggu panggilan"; (3) formula-adegan-seks.md — "letak telefon" -> "tak dengar telefon rumah"; (4) katalog-perlakuan-seksual.md
+    — "gambar di telefon" -> tiada gambar, 1996 belum ada. Dua lagi (rujukan-fasa-uk.md "azan dari telefon", LOK-013
+    "telefon bimbit") berada di lapisan London dan kekal ditangguh di bawah DISEMBER-NAMA-021.'
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-GURU-GANTI-025
+  tarikh: '2026-11-29'
+  keputusan: 'NAZRI GURU GANTI PENDIDIKAN JASMANI, SMK RANCANGAN FELDA. Arahan pengarang: "Cikgu Kamariah cuti bersalin,
+    nazri dilantik berdasarkan percubaan SPM yang mendapat 9 kredit dari 7 matapelajaran dan beliau merupakan atlet
+    olahraga sekolah yang mewakili daerah dan menjadi kebanggaan sekolah, atas dasar itu nama beliau dicadangkan
+    menggantikan sementara Cikgu Kamariah selama sebulan (cikgu kamariah cuti bersalin 90 hari bermula januari)
+    bermula 3 Mac 1996 (ahad)". BUTIRAN DITETAPKAN: (1) hari kerja Ahad–Khamis — Kedah Kumpulan A; Isnin–Jumaat
+    ditolak sebagai anachronisme; (2) waktu 7.30 pagi–1.30 petang; (3) elaun RM18/hari KANUN-REKAAN (tiada rekod
+    kadar 1996 dalam talian; rujukan era 2008 ≈ RM40/hari, anggaran mundur); (4) Cikgu Kamariah = rujukan offstage,
+    tiada fail watak (39 watak kanun kekal); (5) mula 3 Mac 1996 (Ahad, disahkan kalendar), tamat 4 April 1996 (Khamis,
+    sebulan); (6) cuti bersalin Kamariah 90 hari bermula 8 Jan 1996 (kanun-rekaan); (7) lantikan berdasarkan percubaan
+    SPM — nota "sementara menunggu keputusan SPM" (keputusan sebenar 7 Mac 1996 menjadikan lantikan dan kelayakan
+    Tingkatan 6 tergantung pada tarikh yang sama). PENGAKUAN: "9 kredit dari 7 mata pelajaran" direkod sebagaimana
+    arahan — aritmetik menunggu pengesahan pengarang. IDEA PENGAKAP RAJA DIBUANG atas arahan pengarang.'
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-T6-MARA-026
+  tarikh: '2026-11-29'
+  keputusan: 'LALUAN HIBRID DILULUSKAN; GURU GANTI DAN PENGAKAP RAJA DIBATALKAN. Arahan pengarang: "jadi kita tinggalkan
+    cadangan guru ganti berelaun dan pengakap raja, kita boleh masukkan laluan hibrid." DISEMBER-GURU-GANTI-025
+    DIBATALKAN — peristiwa guru ganti dibuang daripada takwim; WATAK-001, LOK-021 dan KEADAAN_EKONOMI dikembalikan.
+    KEPUTUSAN PENUH: (1) LALUAN HIBRID — iklan MARA Feb 1996 (kitaran sebulan sebelum keputusan SPM), Nazri mohon
+    atas percubaan; masuk Tingkatan 6 Mei 1996; tawaran MARA Skim Pelajar Cemerlang Jun 1996; berhenti T6; bertolak
+    ke London Sept 1996 (A-Level tajaan MARA). (2) Keputusan SPM kekal 7 Mac 1996, CEMERLANG — 9A agregat 9 (kanun-rekaan),
+    pasti layak MARA dan peluang luar negara; percubaan 9 kredit. (3) Tarikh lahir Nazri = 28 FEB 1978 (menggantikan
+    29 Sep 1977) — genap 18 tahun pada 28 Feb 1996, hari cerita bermula; umur 17 pada 31 Dis 1995 (dalam syarat
+    umur penajaan). (4) Nek Odah mengajar ilmu pengasih/aura/pemanis seminggu sebelum Nazri masuk T6 (awal Mei 1996)
+    supaya Nazri menjadi lelaki dewasa yang dihormati dan disegani semua orang. (5) Rohani = guru kelas T6 Nazri;
+    Ustazah Aminah = guru Pendidikan Islam kelas Nazri. (6) Semua watak pelajar T6 lain mesti 18+ pada Jun 1996
+    (Farah b. 12 Mei 1977 — sudah 18, dipatuhi). (7) Benih Rohani: selesa mengajar, minta Nazri angkat buku-buku,
+    berjalan bersama ke bilik guru, kadang-kadang minta pulang lewat menemani beliau membuat kerja sekolah. (8)
+    Harijadi Rohani pertengahan Jun (18 Jun — tarikh watak sedia ada): Nazri beri sejambak bunga (duit minta dari
+    Nek Odah), Rohani ajak menyambut harijadi bersama, bawa Nazri balik ke rumah — SEKS PERTAMA mereka (Jun 1996).
+    (9) Tanpa Ustazah dan Rohani sedar, ilmu yang diamalkan Nazri sudah lengkap sepenuhnya. (10) Nazri sejak umur
+    10 tahun tinggal bersama Nek Odah, sentiasa mengikuti Nek Odah merawat/bidan di Jitra (Nek Odah bidan terkenal);
+    Nazri sudah mahir merawat pesakit tetapi tiada peluang kerana hampir semua pesakit Nek Odah wanita.'
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-MINDMAP-027
+  tarikh: '2026-11-29'
+  keputusan: 'MINDMAP FASA LOKASI + PERATURAN PENGENALAN WATAK. Kata pengarang: "setuju dengan yang ditulis, perlu
+    diingatkan bahawa kita belum membuat BAB 1 atau 2 lagi, sekarang kita dalam fasa mengemaskini semua enjin dan
+    maklumat, saya akan berikan arc/jalan cerita dan maklumat yang anda ada berkenaan bab 1 dan 2 jangan bercampur
+    aduk kelak." KEPUTUSAN: (1) Fasa projek = KEMAS KINI ENJIN DAN MAKLUMAT; Bab 1/2 BELUM ditulis; arc jalan cerita
+    bab akan datang daripada pengarang — maklumat Bab 1/2 sedia ada jangan bercampur dengan arc baharu kelak. (2)
+    TIADA jumlah bab tetap — panjang ikut jalan cerita, banyak watak. (3) Bab disusun mengikut FASA LOKASI — mindmap
+    6 fasa direkod dalam 02_KANON/PETA_FASA_LOKASI.yaml: F1 Kampung/Felda Jitra/Sekolah T6 (Mei-Ogos 1996); F2 London
+    A-Level + Bachelor Perakaunan (Sept 1996 - sekitar 2000, 4 tahun — garis masa menunggu semakan); F3 Kampung
+    pulang selepas habis belajar (garis masa nanti); F4 Bandar Jitra tinggal sementara mencari kerja/bekerja (nanti);
+    F5 Kuala Lumpur memulakan perniagaan (nanti); F6 Bandar Jitra beli rumah untuk Halimah (nanti). (4) Watak wanita
+    baharu akan muncul di setiap fasa lokasi — senarai daripada pengarang, belum diberi; untuk perancangan adegan/plot.
+    (5) PERATURAN PENGENALAN — setiap bab dengan watak wanita belum diperkenalkan wajib pengenalan show but don''t
+    tell; pengenalan/bentuk tubuh/usia/ perwatakan masuk dalam naratif mengalir; contoh Nek Odah bidan = ilustrasi
+    sahaja bukan tetapan; direkod dalam panduan-penulisan-watak.md seksyen 11. (6) SEMAKAN LONDON diminta pengarang
+    — A-Level London BUKAN 6 bulan; pilihan sebenar 1 tahun intensif (wujud di kolej tutorial London untuk pelajar
+    sangat cemerlang) atau 2 tahun standard; cuti sebelum bachelor = Jun-September selepas keputusan A-Level (kira-kira
+    3 bulan, window pulang kampung); ijazah 3 tahun; tamat Jun 2000 hanya dengan A-Level 1 tahun, 2 tahun standard
+    menjadi Jun 2001 — MENUNGGU KEPUTUSAN PENGARANG. (7) RISIKO ANACHRONISME — ijazah undergrad perniagaan/perakaunan
+    King''s College belum wujud pada 1997 (sekolah pengurusan King''s 1989, ijazah undergrad perniagaan datang kemudian;
+    LSE sekolah perakaunan London era itu); kekal King''s (kanun-rekaan) atau tukar LSE — MENUNGGU KEPUTUSAN PENGARANG.'
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-LONDON-028
+  tarikh: '2026-11-29'
+  keputusan: 'FASA 2 LONDON DIKUNCI. Kata pengarang: "setuju cadangan 1 tahun intensif, ingatkan saya berkenaan
+    tarikh A Level dan Ijazah Sept 1997 ini. setuju kekal King''s (ianya fiksyen dan tidak perlu tepat, saya mahu
+    amirah mengambil jurusan law di King''s College juga (juga fiksyen sekiranya tiada)." KEPUTUSAN: (1) A-LEVEL
+    SATU TAHUN INTENSIF diluluskan — Sept 1996-Jun 1997; UCAS tutup 15 Dis 1996; keputusan Ogos 1997; cuti Jun-Sept
+    1997 = window pulang kampung pertama. (2) IJAZAH PERAKAUNAN KING''S COLLEGE LONDON Sept 1997-Jun 2000 — tamat
+    Jun 2000, padan mindmap 4 tahun; King''s kekal sebagai kanun-rekaan atas arahan pengarang ("fiksyen, tidak perlu
+    tepat"). (3) AMIRAH (WATAK-018) mengambil jurusan LAW di King''s College juga; catatan semakan — fakulti undang-undang
+    King''s wujud sejak abad ke-19, TIADA flag fiksyen diperlukan; tahun mula LLB belum ditetapkan (tetapkan semasa
+    arc London supaya pertindihan dengan ijazah Nazri Sept 1997-Jun 2000 mencukupi). (4) FASA 2 status TETAP dalam
+    02_KANON/PETA_FASA_LOKASI.yaml; epok takwim dikemas kini kepada 1996-2000.'
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-LONDON-029
+  tarikh: '2026-11-29'
+  keputusan: 'AMIRAH LLB TAHUN SAMA, PERTEMUAN LAPANGAN TERBANG, KAKAK BAHARU (CADANGAN), EKONOMI EMPAT RUMAH, KEADAAN
+    DUNIA DISEMAI, NAMA LONDON BAHAGIAN 2-4 SELESAI, VERSI ENJIN 1.5.1. (1) Amirah mula LLB King''s College London
+    SEPT 1996 — tahun sama Nazri bertolak ke London, tamat Jun 1999 (WATAK-018 dikemas kini). (2) PERTEMUAN PERTAMA
+    Nazri dengan keluarga Dato'' Razali di lapangan terbang Sept 1996 sebelum berangkat ke London bersama ibu, bapa
+    dan kakak Amirah; perjumpaan semula di perjumpaan pelajar Malaysia di London (TAKWIM + WATAK-018 direkod). (3)
+    KAKAK AMIRAH BAHARU — WATAK-040 Nur Alia binti Razali, CADANGAN SUPERVISOR status DRAF menunggu pengesahan pengarang:
+    lahir 15 Ogos 1971 (24 pada mula cerita, 25 di lapangan terbang), graduan, membantu perniagaan keluarga, bentuk
+    fizikal dicadang penuh dalam fail. (4) POTENSI SEKS Nazri dengan ibu (Datin Mariana WATAK-019) dan kakak (Nur
+    Alia WATAK-040) NANTI — benih direkod dalam kedua-dua fail. (5) EKONOMI (arahan pengarang): Nek Odah RM400-500
+    sebulan dibayar ikhlas pesakit, tidak menentu; Halimah nafkah tetap RM400 sebulan (Megat 200 + Najmi 100 + Najmuddin
+    100); Naimah upah jahit sekitar RM500 sebulan; Rozita jual ikan bersama suami (Lokman WATAK-026) mungkin sedikit
+    lebih — KEADAAN_EKONOMI kini empat rumah. (6) KEADAAN_DUNIA disemai separa — Krisis Kewangan Asia 1997-98 MASUK
+    KANUN (diluluskan): memotong kemampuan kewangan Dato'' Razali, menghalang keseronokan Datin Mariana seperti
+    sebelum ini, menyebabkan dia mengalihkan keseronokan kepada Nazri kelak. (7) NAMA INGGERIS LONDON bahagian 2-4
+    DITERUSKAN atas arahan pengarang ("jika dalam keupayaan boleh teruskan"): rujukan-fasa-uk.md + panduan-pakaian.md
+    dibaiki (masjid, stesen Tube, Malaysia Hall, restoran halal); nama fail LOK-013/014/015/017 dipuliharkan; laluan
+    dalam indeks lokasi + pakej rintis dikemas kini. AMARAN ERA: Elizabeth Line tiada pada 1996-2000 — buang daripada
+    prosa bila bab London ditulis. (8) VERSI ENJIN 1.5.0 jadi 1.5.1 — salinan lengkap zip (NOVEL_AUTHOR_OS_v1.5.1.zip)
+    disahkan boleh dibaca dan dilaksana (audit 49 lulus + ujian 189 lulus dari salinan).'
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-LONDON-030
+  tarikh: '2026-11-29'
+  keputusan: WATAK-040 NUR ALIA DILULUSKAN + BERTUNANG PILIHAN KELUARGA. Pengarang meluluskan cadangan kakak Amirah
+    (Nur Alia binti Razali) dan menetapkan beliau SUDAH BERTUNANG dengan pilihan keluarga. Status fail DRAF jadi
+    DILULUSKAN_DAN_DIKUNCI. Tunang = lelaki pilihan keluarga Dato' Razali, nama belum ditetapkan — menunggu pengarang.
+    Brek baharu dalam psikologi intim — tunang sebagai halangan tema "pasangan milik orang".
+  sumber: pengarang (N N), sembang 29 Nov 2026
+- id_keputusan: DISEMBER-WATAK-032
+  tarikh: '2026-11-30'
+  keputusan: 'Rozita (WATAK-003) mempunyai DUA anak sahaja — sulung ~7 tahun, bongsu 3 tahun (lahir ~1993). Bersalin
+    bongsu ialah punca nafsu Rozita mati, ~3 tahun sebelum cerita bermula. Pembetulan rekod lama "empat anak (18/15/11/7)".
+    Baris kanun Bab 02 "Sejak bersalin anak bongsu lapan tahun lalu" dibetulkan kepada "tiga tahun lalu"; baris
+    Prolog 01 "regangan di perut dari tiga anak" dibetulkan kepada "dua anak". WATAK-003 dikemas kini: bilangan_anak,
+    nota_anak, buah_dada ("dua anak"), proses_perkenalan ("rumah Nek Odah (Saodah)").'
+  sumber: pengarang (N N), sembang 30 Nov 2026 — keputusan konflik kanun K1/K2 cadangan adegan Bab 03
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - repo Cerita (kanun Bab 02, Prolog 01, review Bab 02, cadangan adegan Bab 03)
+- id_keputusan: DISEMBER-PANJANG-009
+  tarikh: '2026-11-30'
+  keputusan: 'SILING 5,000 DIBUKA. Arahan pengarang: "jangan risau atau hadkan jumlah ayat, dibenarkan sekiranya
+    melebihi 5,000 ayat cuma had 3,200 adalah minimum kekal" — adegan yang menuntut perincian (cth. adegan seks
+    A5-A8 Bab 03) dibenarkan melebihi 5,000 patah. MIN 3,200 KEKAL KERAS (lantai); 4,000 kekal had tengah bagi bab
+    biasa. KONTRAK_NARATIF nota dikemas kini.'
+  sumber: pengarang (N N), sembang 30 Nov 2026 — arahan perincian adegan Bab 03
+  mempengaruhi:
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+  - repo Cerita (PANDUAN-SEMAKAN.md, templat-prose.md, cadangan adegan Bab 03)
+- id_keputusan: DISEMBER-LOKMAN-033
+  tarikh: '2026-11-30'
+  keputusan: 'PEMBETULAN KANUN RUMAH ROZITA & RUTIN LOKMAN. (1) Anak-anak dihantar ke rumah IBU LOKMAN setiap Jumaat
+    petang, balik Ahad tengahari — tiada nama watak ibu (tidak penting). Malam Jumaat dan Sabtu hanya Rozita dan
+    Lokman di rumah, tetapi Lokman tetap keluar setiap malam membeli ikan dari peraih ikan di jeti. "Ahad = rehat
+    / me time Rozita" DIBATALKAN. (2) Lokman dan Rozita tidur dalam BILIK UTAMA YANG SAMA — bukan bilik berasingan;
+    hanya WAKTU tidur berbeza disebabkan waktu kerja (Lokman tidur petang sebelum ke jeti, Rozita tidur malam).
+    LOB-002 dikemas kini (bilik hadapan jadi bilik anak; bilik tengah 1 jadi bilik utama suami isteri; bilik tengah
+    2 jadi stor). (3) Rumah Rozita ialah jiran NEK ODAH — satu kampung/Felda dengan Halimah tetapi BUKAN sebelah-menyebelah.
+    (4) Motif persetujuan Rozita (Bab 03 A4): mahu SEMBUH dan kembali bersama suami seperti dahulu — bukan sekadar
+    dahaga; WATAK-003 keperluan_batin dikemas kini.'
+  sumber: pengarang (N N), sembang 30 Nov 2026 — pembetulan cadangan adegan Bab 03
+  mempengaruhi:
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - repo Cerita (cadangan adegan Bab 03)
+- id_keputusan: DISEMBER-JENDELA-034
+  tarikh: '2026-11-30'
+  keputusan: 'JENDELA RISIKO MINGGUAN ROZITA–NAZRI (struktur peluang seks). (1) Lokman bekerja selepas Maghrib hingga
+    ~2–3 pagi (bot naik ~1 pagi) — keluar ke jeti Isnin–Sabtu; AHAD malam Lokman TIDAK keluar membeli ikan baru
+    dan ada di rumah (pembetulan kepada DISEMBER-LOKMAN-033 "setiap malam"). (2) Anak-anak Rozita di rumah ibu Lokman
+    setiap Jumaat petang hingga Ahad tengah hari. (3) JENDELA RENDAH: Jumaat & Sabtu malam sahaja — anak-anak tiada
+    + Lokman keluar; satu-satunya jendela selamat Nazri–Rozita. (4) RISIKO TINGGI: Isnin–Khamis malam — anak-anak
+    di rumah (boleh dengar ibu mengerang / nampak Nazri datang) walaupun Lokman keluar. (5) TIADA PELUANG: Ahad
+    malam — anak-anak balik tengah hari + Lokman di rumah. Digunakan: Bab 03 (Jumaat 3 Mei 1996 malam).'
+  sumber: pengarang (N N), sembang 30 Nov 2026 — semasa semakan prosa Bab 03
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+- id_keputusan: DISEMBER-PANGGILAN-035
+  tarikh: '2026-11-30'
+  keputusan: PANGGILAN INTIM ROZITA–NAZRI (pembetulan payoff Bab 03 A8). Selepas hubungan intim pertama, Rozita
+    memanggil Nazri "AYIE" — sama seperti panggilan yang digunakan Nek Odah (BUKAN "Rie"). Nazri memanggil Rozita
+    "Ita" bila berdua sahaja, "Kak Ita" bila ada orang lain. WATAK-001 (intim_daripada) dan WATAK-003 (panggilan)
+    dikemas kini; prosa Bab 03 A8 "Rie..." → "Ayie..." dibetulkan.
+  sumber: pengarang (N N), sembang 30 Nov 2026 — pembetulan prosa Bab 03
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - repo Cerita (prosa + plot Bab 03)
+- id_keputusan: DISEMBER-JENDELA-036
+  tarikh: '2026-11-30'
+  keputusan: 'SAMBUTAN JENDELA-034 — JAM KERJA & MITIGASI. (1) Jam kerja Lokman: keluar selepas Maghrib (andaikan
+    ~jam 8 malam), balik ~3 pagi — "pukul 3 pagi" dalam dialog Bab 03 KEKAL. (2) Pergerakan Rozita (alasan berurut
+    ke rumah Nek Odah): pergi selepas Lokman keluar kerja atau selepas Isyak; mesti pulang sebelum jam 3 pagi —
+    dia pulang JAM 2 PAGI supaya lebih awal dari Lokman, takut Lokman pulang lebih awal dari biasa. (3) PRINSIP:
+    setiap risiko (tinggi atau rendah) mesti ada kaedah pengurangan atau perancangan dalam naratif. Contoh protokol
+    (risiko anak tahu Nazri datang malam ketika ketiadaan bapa): Nazri masuk ikut pintu dapur (Rozita tidak kuncinya
+    untuk dia), terus masuk ke bilik sementara Rozita mengalihkan perhatian anaknya; Rozita memastikan anaknya tidur
+    sebelum hubungan intim. Direkod dalam WATAK-003 (protokol_mitigasi) dan LOK-002.'
+  sumber: pengarang (N N), sembang 30 Nov 2026 — pembetulan prosa Bab 03
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+- id_keputusan: DISEMBER-KALENDAR-037
+  tarikh: '2026-11-30'
+  keputusan: 'KALENDAR SEKOLAH KEDAH (KANUN-REKAAN) + NARATIF MASA. (1) Kanun: Kedah mengamalkan minggu persekolahan
+    AHAD–KHAMIS, hujung minggu Jumaat–Sabtu; T6 Nazri bermula AHAD 5 MEI 1996 (bukan Isnin 6 Mei). NOTA SEJARAH
+    (semakan 30 Nov): sistem semasa Kedah memang Ahad–Khamis (Kumpulan A KPM), tetapi pada 1996 sebenar hujung minggu
+    sektor awam Kedah ialah Khamis–Jumaat — pekeliling JPA PP Bil. 2/1999 (25 Feb 1999) membuktikan perubahan Hari
+    Rehat Khamis → Sabtu hanya berlaku Feb 1999. Kanun novel guna sistem semasa atas prinsip "fiksyen, tidak perlu
+    tepat" + jendela risiko (anak-anak @ rumah ibu Lokman Jumaat petang–Ahad tengah hari) dibina di atas hujung
+    minggu Jumaat–Sabtu. (2) NARATIF MASA: naratif boleh melangkaui garis masa, tidak terikat hari demi hari — ada
+    bab bersambung hari ke hari, ada bab fokus tarikh/jalan cerita penting sahaja. (3) "Seminggu lagi hang masuk
+    Tingkatan Enam" (Bab 01) = AGAKAN MASA ketika bercakap, bukan fakta naratif — tiada pembetulan diperlukan. (4)
+    Bab 02 beli baju sekolah 3 Mei = tepat. DILULUSKAN SEMULA pengarang 1 Dis 2026 — kekal; isu kalendar sekolah
+    Kedah ditutup selepas Bahagian 1.'
+  sumber: pengarang (N N), sembang 30 Nov 2026 + semakan sejarah (JPA PP 2/1999, KPM Kumpulan A)
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-021_sekolah.yaml
+- id_keputusan: DISEMBER-PANGGILAN-038
+  tarikh: '2026-12-01'
+  keputusan: 'PELUASAN PANGGILAN ''AYIE'' (sambutan 035). ''Ayie'' = panggilan KELUARGA: Nek Odah, Rozita (selepas
+    intim pertama), Halimah, Keluarga (Megat, Faridah ibu tiri), Adik Beradik (Naimah, Najmuddin, Najmi), Saudara
+    Mara (Hashimah, Aisyah, Balqis), Habibah. Watak lain guna ''Rie''. KESAN PROSA TERKUNCI: Halimah dalam Bab 01
+    sebut ''Rie'' dua kali (baris 53 flashback ''Mak, biar Rie dok sini'' + baris 111 ''Makan, Rie'') — DIBETULKAN
+    ke ''Ayie'' atas arahan pengarang. Watak sempadan yang KEKAL ''Rie'' buat sementara (menunggu keputusan pengarang):
+    Wahida (isteri Najmuddin — kahwin jarak), Salina (''Abang Rie''), Normah (''Abang Rie''), Aminah (Ustazah),
+    Salim, Lokman. Skema 10 fail watak keluarga dikemas kini; pengesah allowlist diperluas.'
+  sumber: pengarang (N N), sembang 1 Dis 2026
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-0{04,05,06,20,24,25,28,31,32,33}_*.yaml
+  - 08_PENGESAH/sahkan_sistem.py
+  - repo Cerita 00_cerita/BAHAGIAN_1/Bab01_IlmuWarisan.md
+- id_keputusan: DISEMBER-BAB02-AHAD-039
+  tarikh: '2026-12-01'
+  keputusan: 'PEMBETULAN BAB 02 TERKUNCI (bawah kanun DISEMBER-KALENDAR-037: T6 bermula Ahad 5 Mei 1996). (1) Dialog
+    Halimah ''Isnin kan sekolah.'' → ''Ahad kan sekolah.'' (beli baju Jumaat 3 Mei; sekolah esoknya). (2) Fikiran
+    Nek Odah ''Isnin budak itu masuk sekolah'' → ''Ahad budak itu masuk sekolah''. Diluluskan pengarang 1 Dis 2026
+    — ''Ahad kan sekolah sepatutnya''.'
+  sumber: pengarang (N N), sembang 1 Dis 2026
+  mempengaruhi:
+  - repo Cerita 00_cerita/BAHAGIAN_1/Bab02_IlmuSempurna.md
+- id_keputusan: DISEMBER-BAB03-KUNCI-040
+  tarikh: '2026-12-01'
+  keputusan: BAB 03 'ILMU TERBUKA' — PROSA V2 DILULUSKAN PENUH & DIKUNCI ('lulus dan kunci' — pengarang 1 Dis 2026).
+    4,501 patah, median 19.0, 1.5% pendek, semak-bahasa LULUS. Fail kanun dipromosi ke 00_cerita/BAHAGIAN_1/Bab03_IlmuTerbuka.md.
+    Jangan sentuh tanpa arahan pengarang.
+  sumber: pengarang (N N), sembang 1 Dis 2026
+  mempengaruhi:
+  - repo Cerita 00_cerita/BAHAGIAN_1/Bab03_IlmuTerbuka.md
+- id_keputusan: DISEMBER-SEKS-041
+  tarikh: '2026-12-01'
+  keputusan: 'PERATURAN ADEGAN SEKS (kanun am, semua bab): (1) Mestilah terperinci — semua elemen sensory dan fisiologi
+    dimasukkan; sensual dan teliti. (2) Wanita klimaks LEBIH banyak dari Nazri (seperti biasa). (3) Posisi sekurang-kurangnya
+    LEBIH DARI DUA — perubahan posisi berfungsi: Nazri bertukar posisi untuk ELAK klimaks dahulu (berkhidmat sampai
+    wanita puas).'
+  sumber: pengarang (N N), sembang 1 Dis 2026 (T2 'setuju' + peraturan am)
+  mempengaruhi:
+  - semua adegan intim prosa Bab 04 dan seterusnya
+- id_keputusan: DISEMBER-HABIBAH-042
+  tarikh: '2026-12-01'
+  keputusan: 'KANUN HABIBAH-JALIL (K1/K2 selesai + urut sangkak): (1) K1: Arwah suami Habibah meninggal 4 tahun
+    lepas (1992) — BUKAN lima tahun; WATAK-004 dibetulkan. (2) K2: Habibah (47) bakal berkahwin ~Julai 1996 dengan
+    Jalil sebagai ISTERI KEDUA Jalil; restu keluarga semua. Jalil (WATAK-030) = bekas abang ipar = abang kepada
+    arwah suami — LEBIH TUA SEDIKIT dari Habibah; kelahiran dibetulkan 1947-08-20 (umur 49; dahulunya salah rekod
+    1966). Julat umur anak disahkan sesuai: sulung ~18, Normah (WATAK-010) 15, bongsu ~12 — semua lahir sebelum
+    1992. (3) Rawatan Habibah = URUT SENGKAK — istilah SEBENAR, bukan rekaan (pengarang ingat ''sangkak'', ejaan
+    betul SENGKAK — Kamus Dewan; kajian KKM Kelantan 2016 panggil ''angkat peranakan'' juga ''sengkak peranakan''):
+    urutan bidan kampung bahagian bawah perut untuk mengemaskan tubuh dan mengangkat peranakan selepas bersalin
+    — untuk Habibah (janda beranak 3 kahwin semula) ia rawatan ''mengembalikan'' tubuh; mahu Jalil rasa seperti
+    bersama anak dara — hadiah untuk Jalil. Digabung rangkaian rawatan pengantin sebenar: urut pengantin (2 hari-2
+    minggu pra-majlis), bersiram/mandi bunga (naikkan seri), param/bedak sejuk. (4) SUBTEKS Habibah (dengar erangan
+    Rozita) — HOLD: jangan aktifkan dalam prosa sehingga arahan pengarang. Bab 04 berakhir selepas Nek Odah tawar
+    Habibah tidur di rumah Nek Odah sahaja; Bab 05 bermula di sekolah (hari pertama T6) dan sambung Habibah selepas
+    Nazri pulang dari sekolah.'
+  sumber: pengarang (N N), sembang 1 Dis 2026
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-004_HABIBAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-030_JALIL.yaml
+  - repo Cerita review/Bab_04_Cadangan_Adegan.md
+- id_keputusan: DISEMBER-LOK-043
+  tarikh: '2026-12-01'
+  keputusan: 'LOK-022 PASAR PAGI FELDA JITRA DIBINA (K3 — arahan pengarang ''bina butiran dan keperluan pasar pagi
+    felda jitra''). Fokus: gerai ikan Lokman & Rozita (kedudukan, pakaian, kelengkapan, ikan, harga kanun-rekaan
+    epok 1996), gaya orang kampung ke pasar, profil sensori, fungsi naratif Bab 04 A1-A4, tiada anakronisme (ais
+    blok, dacing, tiada plastik/bimbit).'
+  sumber: pengarang (N N), sembang 1 Dis 2026
+  mempengaruhi:
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-022_pasar_pagi_felda_jitra.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
+- id_keputusan: DISEMBER-PSIKOLOGI-044
+  tarikh: '2026-12-01'
+  keputusan: 'PSIKOLOGI KANUN ROZITA/LOKMAN/NEK ODAH (pembetulan adegan Bab 04 v3, arahan pengarang 1 Dis pagi).
+    (1) PERKAHWINAN ROZITA-LOKMAN: luaran tiada masalah — komunikasi baik, mesra dua hala; Lokman percaya isteri
+    sepenuhnya, tidak nampak/tidak peduli perubahan isteri; Rozita sudah khianat (bawa lelaki lain merasai tubuhnya,
+    mahu berulang-ulang) tetapi masih mahu kekal isteri sah Lokman — tiada niat cerai, makin hari makin anggap bukan
+    satu kesalahan (arc rasionalisasi ketagihan). (2) LOKMAN BILIK TIDUR: tidak peduli ''lauk terhidang'' — mahu
+    bila dia perlu sahaja, tak mahu walau isteri berdandan seksi depan mata (A10 dipanjangkan). (3) NEK ODAH TAK
+    CEMBURU: yakin zakar itu mula di farajnya dan pasti pulang semula memenuhinya walau berapa ramai faraj lain
+    — walaupun dia sudah tua, berkedut, tidak seenak hidangan wanita lain. (4) NEK ODAH TAK MINTA SEKS TERANG-TERANG:
+    guna helah cikgu-murid + nenek-cucu supaya Nazri tidak nampak neneknya gelojoh. (5) BILIK UTAMA ROZITA (A7):
+    sempadan terakhir runtuh — Nazri ganti Lokman di katil perkahwinan; tiada seinci ruang yang Nazri tidak boleh
+    masuk kini. (6) ARC ROZITA: ''sayang Ita'' (A8) — dari ketagihan kepada sayang; ungkapan ''sayang'' lama tak
+    pernah diulang sesiapa. (7) MIMPI PICNIC (A2) = impian lama Rozita — romantik yang tak pernah ditunaikan Lokman;
+    intim 10/10 perlahan-ke-eksplisit; pakaian mimpi (cadangan): Rozita gaun bunga, Nazri kemeja putih. (8) ERA
+    1996: seterika elektrik piawai (seterika bara barangan lama sahaja); pakaian T6 lelaki = baju putih + seluar
+    hijau zaitun.'
+  sumber: pengarang (N N), sembang 1 Dis 2026 (pagi)
+  mempengaruhi:
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml
+- id_keputusan: DISEMBER-BAB04-KUNCI-045
+  tarikh: '2026-12-01'
+  keputusan: 'ADEGAN BAB 04 ''ILMU ULANG'' LULUS & DIKUNCI (arahan pengarang 1 Dis: ''buat perubahan, lulus dan
+    kunci selepas itu''). Struktur akhir: A1-A11 sahaja — Sabtu 4 Mei subuh hingga Ahad 5 Mei pagi (Nazri berangkat
+    ke sekolah = penutup). A12 (Habibah sampai ~11 pagi, periksa bilik, urut sengkak sesi 1 + petang sesi 2, rajin
+    bantu rumah Nek Odah, tawaran tidur) DIPINDAHKAN ke Bab 05. BAB 05 BERMULA AHAD PAGI — DUA KEJADIAN SERENTAK:
+    Habibah datang ke rumah Nek Odah dan Nazri di sekolah (hari pertama T6). Jangan sentuh adegan Bab 04 tanpa arahan
+    pengarang.'
+  sumber: pengarang (N N), sembang 1 Dis 2026
+  mempengaruhi:
+  - repo Cerita review/Bab_04_Cadangan_Adegan.md
+- id_keputusan: DISEMBER-BAB04-PLOT-KUNCI-046
+  tarikh: '2026-12-01'
+  keputusan: 'PLOT BAB 04 ''ILMU ULANG'' LULUS & DIKUNCI (arahan pengarang 1 Dis: ''lulus dan kunci''). Keputusan
+    plot muktamad: pakaian mimpi A2 = gaun bunga lengan pendek (Rozita) + kemeja putih lengan panjang (Nazri); arka
+    kain batik kebaya-terselak-kemban; A7 dua pentas empat posisi (sofa cowgirl + doggy; bilik utama missionary
+    + cowgirl ulangan mimpi) — klimaks Rozita >=4, Nazri pancut luar sekali; mimpi A2 klimaks terganggu dekat puncak
+    (selesai di A7, dua kali); A9 helah cikgu + Nazri belajar menahan nafas (MOTIF tertutup); A10 dipanjangkan (suami
+    tak peduli); A11 penutup baju tiga wanita (Mak beli, Ita gosok, Nek berkat); rasionalisasi Rozita interior penuh
+    hanya di A7. Peruntukan ~5,050 patah (min 3,200 keras, tiada siling). Jangan sentuh plot tanpa arahan pengarang.'
+  sumber: pengarang (N N), sembang 1 Dis 2026
+  mempengaruhi:
+  - repo Cerita review/Bab_04_Plot.md
+- id_keputusan: DISEMBER-BAB04-PROSA-KUNCI-047
+  tarikh: '2026-12-01'
+  keputusan: 'PROSA BAB 04 ''ILMU ULANG'' LULUS & DIKUNCI (arahan pengarang 1 Dis: ''lulus dan kunci, mari lihat
+    apa sudah ada dalam bab 05 sebelum ini''). Versi akhir = DRAF v3 (commit 984c293): 28 butir pembetulan pengarang
+    diterap merentasi tiga pusingan semakan; 7,631 patah; median ayat 19; 10.8% pendek; semak-bahasa enjin LULUS.
+    Kanun dipromosi ke 00_cerita/BAHAGIAN_1/Bab04_IlmuUlang.md. Butiran v2/v3: A9 demostrasi seks penuh Nek Odah
+    (dahaga, nikmat sepenuhnya, klimaks tenang); ''Ita sayang Ayie'' Rozita dahulu, Nazri jawab di A8; kamera Nazri
+    sebelum pancut + ''Ita tengah subur ni''; Lokman tak pernah seks di sofa (payoff 10%); adegan membogelkan dua
+    hala; napas→nafas (DBP) merentasi 14 fail. JANGAN sentuh kanun Bab 04 lagi.'
+- id_keputusan: DISEMBER-BAB05-KITEM-048
+  tarikh: '2026-12-01'
+  keputusan: 'KEPUTUSAN K-ITEM ADEGAN BAB 05 ''ILMU MEMANCAR'' (jawapan pengarang 1 Dis malam; adegan masih DRAF
+    menunggu lulus). K1: kelas 6A = 13 pelajar (7 lelaki, 6 wanita); tarikan aura 6 wanita ditunjukkan KOLEKTIF,
+    bukan babak per individu. K2: Rohani KEKAL warna_kulit sawo matang (jangan tukar putih). K3: Farah = sponsor/penaja
+    Nazri sepanjang sesi persekolahan — anak keluarga berada, sayang dan sanggup habiskan wang demi cinta dengan
+    harapan akan dihargai (WATAK-036 dikemas kini). K4: teman lelaki Farah = FAUZI (nama rekaan sekali lalu, BUKAN
+    watak berkanun) — bekas senior sekolah, tua 2 tahun, pelayan kedai makan Bandar Jitra, hasrat kahwin selepas
+    Farah tamat belajar; nama pelajar lain dalam kelas juga rekaan sekali lalu sahaja. K5: Normah (15) bawa motor
+    sendiri hantar Habibah — amalan biasa kawasan kampung. K6: layout LOK-001 TIDAK dikemas kini; Habibah ditempatkan
+    di bilik kosong (bukan bilik Nek Odah / bukan bilik Nazri). K7: kata keadaan bibir bertaut — pilihan dikemukakan
+    (mengulum/menghisap/mengemam/melumat); ''mengulum'' dipakai sementara menunggu pilihan pengarang. K8: NAZRI
+    PANCUT DALAM TAK SEDAR — DISAHKAN. ARC TERTANGGUH — JANGAN masukkan dalam mana-mana cerita sehingga diberitahu
+    pengarang: Habibah berkahwin dengan Jalil ~Julai 1996 (2 bulan lagi) dalam keadaan bunting pelamin — benih Nazri,
+    Jalil tidak tahu; orang ramai ingat bayi lahir pra matang 7 bulan, sebenarnya cukup 9 bulan; selepas Nazri pulang
+    dari London (F3), Habibah buka cerita ini kepada Nazri. K9: bahan baharu menang — Ahad = cuti mingguan, gerai
+    TUTUP; Lokman+Rozita ke rumah ibu Lokman (teman mentua, ambil anak pulang); rekod lama hanya rujukan. K10: pembuka
+    Bab 06 — subuh Isnin: Habibah bangun (zakar Nazri keluar dari pepeknya), kejutkan Nazri, berkemban; Nazri pakai
+    seluar pendek; mandi bersama di bilik air — seks sekali lagi; Nek Odah perhati sambil masak sarapan; sesi urut
+    ketiga berlaku SELEPAS Nazri ke sekolah.'
+- id_keputusan: DISEMBER-BAB05-KITEM-049
+  tarikh: '2026-12-01'
+  keputusan: 'PEMBETULAN ADEGAN BAB 05 ''ILMU MEMANCAR'' (pengarang 1 Dis malam; adegan DRAF v3). (1) B9: Habibah
+    bahasakan diri ''Bibah'' bercakap dengan Nek Odah atau orang rapat — dialog diubah menjadi ''Bibah nak simpan
+    yang tu untuk malam pertama dengan Jalil''; direkod dalam WATAK-004 (bahasa_diri_sendiri). Kanun Bab 04 DIKUNCI
+    dikekalkan — Habibah guna ''aku'' dengan jiran di pasar (konteks berbeza). (2) B10: kata ''mengulum'' DITERIMA
+    pengarang; kedua tapak tangan Nazri menongkat lantai atas bahu Habibah — seolah menongkat, muka memandang Habibah
+    bernafsu. (3) B13 penutup: MONTAJ MALAM ditambah — Cikgu Rohani baru terlelap selepas asyik terbayang wajah
+    Nazri; Farah melukis wajah Nazri dengan pensel seperti yang dia ingat; Rozita di tepi tingkap. Rozita, Rohani
+    dan Farah masing-masing rindu dengan Nazri dengan cara mereka tersendiri.'
+- id_keputusan: DISEMBER-BAB05-ADEGAN-KUNCI-050
+  tarikh: '2026-12-01'
+  keputusan: 'ADEGAN BAB 05 ''ILMU MEMANCAR'' LULUS & DIKUNCI (arahan pengarang 1 Dis: ''buat perubahan dan lulus
+    serta dikunci''). B1–B13 muktamad — 13 adegan, Ahad 5 Mei pagi → Isnin subuh; anggaran ~6,750 patah. Pembetulan
+    akhir pengarang: (a) B7 — Nazri keluar bilik air tidak berbaju kerana dia HANYA BERTUALA dan tidak bawa baju
+    masuk bilik air; dia lalu ke biliknya untuk pakai baju — kalau keluar terus berbaju, pembaca akan fikir ada
+    baju dalam bilik air. (b) Kanun Bab 04 DIKEKALKAN — Rozita/Halimah kawan/jiran sebaya Habibah, ''aku'' sesuai
+    antara sebaya; Nek Odah watak senior dihormati semua orang — ''aku'' oleh mana-mana watak kepada Nek Odah =
+    tidak hormat, tidak sesuai (protokol_hormat direkod WATAK-002). (c) Konteks intim juga guna ''Bibah''. Seterusnya:
+    PLOT Bab 05.'
+- id_keputusan: DISEMBER-BAB05-PLOT-KUNCI-051
+  tarikh: '2026-12-01'
+  keputusan: 'PLOT BAB 05 ''ILMU MEMANCAR'' LULUS & DIKUNCI (arahan pengarang 1 Dis: ''lulus dan kunci plot, sediakan
+    prosa tetapi penggunaan nametag perlu diubah ke bahasa melayu atau diterangkan dengan cara lain''). Plot = distilasi
+    muktamad adegan DIKUNCI B1–B13 (KEPUTUSAN-050): 13 adegan; posisi 3 (missionary tilam rawatan → mengiring/dari
+    belakang → missionary katil besi); klimaks Habibah ~7 vs Nazri 1 (pancut dalam tak sedar — arc tertangguh);
+    montaj penutup tiga wanita rindu; istilah ''nametag'' DIGANTI ''tanda nama'' (BM) merentasi plot + adegan; dialog
+    sekolah ELAK MARA/London. Seterusnya: PROSA (DRAF — menunggu lulus pengarang).'
+- id_keputusan: DISEMBER-BAB05-PROSA-KITEM-052
+  tarikh: '2026-12-02'
+  keputusan: 'PEMBETULAN PROSA BAB 05 B1–B6 (pengarang 2 Dis pagi; semakan bersambung). (1) Bisik-bisik B1: ''Eh,
+    rupanya dia pula'' → ''Eh, bangga sekejap pula''. (2) LOKMAN JETI AHAD (kanun): Ahad nelayan di jeti juga bercuti
+    — ikan Sabtu malam dibeli untuk disimpan jual Isnin; gerai Ahad tutup. (3) Farah di sekolah pakai BAJU KURUNG
+    SEKOLAH (uniform), bukan batik mahal. (4) ''bila bos'' → ''bila bosan''. (5) KANTIN: pertukaran baharu — Farah
+    ''ko nak lawan aku ke?'' / Nazri ''tak nak lawan, nak kawan je'' / Farah ''Kawan je? Kawin tak nak?'' — ketawa
+    kecil berbalas ayat spontan; jauh di sudut hati Farah ia bukan gurauan kosong: HINT PERTAMA Farah kepada Nazri
+    (selari sasaran kahwin, KEPUTUSAN-048; Nazri terima tanpa faham — MOTIF tertutup kekal). (6) ''secacak, sebaik,
+    secemerlang'' → ''kacak, baik hati, cemerlang, semuanya sekali'' (baku). (7) ''memandarkannya'' → ''memandukannya''.
+    (8) Habibah kepada anak Normah: ''Ibu'' (bukan Bibah/mak) — direkod WATAK-004. (9) B5: dialog dewasa baharu
+    — Habibah luah kepada Nek Odah tanpa segan: dah lupa macam mana nak buat seks 4 tahun; Nek Odah ''macam naik
+    basikal, lupa pun separuh saja''; mereka ketawa. (10) Nek Odah: ''Budak aku'' → ''Cucu Nek''; bahasakan diri
+    ''Nek'' kepada semua orang — direkod WATAK-002. Baku tambahan enjin: ''hujung sekali''→''paling hujung''; ''penanya''→''pena
+    di tangannya''. ''Macam'' naratif DIKEKALKAN (kanun Bab 04 guna — suara rumah diluluskan).'
+- id_keputusan: DISEMBER-BAB05-PROSA-KITEM-053
+  tarikh: '2026-12-02'
+  keputusan: 'PEMBETULAN PROSA BAB 05 (pengarang 2 Dis pagi kedua). (1) KATA GANTI NAMA GURU-MURID: ''ko'' TIDAK
+    sesuai antara guru dan murid — guru lebih tua, guna NAMA murid: Cikgu Rohani ''Ko tinggal jauh?'' → ''Nazri
+    tinggal jauh?'' (direkod WATAK-037). (2) PANJANG BAB: TIADA SILING patah perkataan atau ayat — angka 5,000 patah
+    hanyalah SEMAKAN dan PANDUAN, bukan had; lantai 3,200 keras kekal. (3) Pra-B7–B13: kanun pakaian semua watak
+    dibentangkan untuk kemaskini pengarang sebelum prosa B7–B13 ditulis; prosa akhir digabung B1–B13 dalam satu
+    dokumen.'
+- id_keputusan: DISEMBER-BAB05-PAKAIAN-054
+  tarikh: '2026-12-02'
+  keputusan: 'KANUN PAKAIAN BAB 05 (pengarang 2 Dis tengah hari). NAZRI sekolah T6: kemeja putih lengan panjang
+    + seluar panjang BIRU GELAP + tali leher + kasut kulit/PVC hitam (bukan seluar hijau zaitun); rumah B7–B9: baju
+    T putih lama + seluar pendek; intim B10–B13: seluar dalam lusuh BIRU → telanjang dibuka beransur. FARAH sekolah:
+    baju kurung putih + kain sarung navy + tudung senada + court shoes hitam bertumit rendah. HABIBAH datang merawat:
+    ABAYA hitam bertudung labuh (kain berdesir = gas); urut: kemban kain batik. NEK ODAH: kain batik pelbagai corak
+    + baju kurung Kedah lengan panjang (rumah/merawat). ROHANI mengajar: baju kurung moden / kebaya labuh moden
+    (tukar-tukar) + tudung bawal + cermin mata + tanda nama + kasut tumit tinggi MERAH; keluar rumah: blaus + seluar
+    panjang; tidur: gaun kapas / kaftan batik sutera. AMINAH mengajar/keluar: baju kurung labuh tradisional + tudung
+    labuh bulat + kasut hitam bertutup penuh + stokin; tidur: t-shirt longgar + kain batik. NORMAH bawa motor: seluar
+    sukan panjang + t-shirt berwarna. ROZITA B11 tingkap: baju kelawar (kaftan batik). PANGGILAN Nazri→Habibah:
+    biasa ''Kak Habibah'' / intim ''Bibah'' (ganti ''Mak Cik''). FISIOLOGI Habibah: masih ada potongan badan; bontot
+    besar, sedap dari belakang (B12). JARAK RUMAH Rozita–Nek Odah: BERSEBELAHAN (jiran langsung), bukan dua halaman.
+    KRONOLOGI JAM B7–B13: diluluskan (pulang 2:15 ptg; urut1 4:00; Maghrib 7:25; makan 8:00; urut2 9:00; seks 10:00–12:00;
+    montaj 11:30; subuh Isnin 5:45). Gaya rambut semua watak: dibentangkan untuk semakan pengarang seterusnya. KONFLIK
+    Bab 04 (dikunci) menunggu keputusan: ''seluar hijau zaitun'' (2 tempat) + ''dua halaman jauh'' (jarak).'
+- id_keputusan: DISEMBER-BAB05-RAMBUT-055
+  tarikh: '2026-12-02'
+  keputusan: 'RAMBUT, PERHISAN, JARAK & DOGGY (pengarang 2 Dis; cadangan enjin DILULUSKAN PENUH). (1) GAYA RAMBUT
+    kanun: Nazri kekal (hitam pendek kemas); Nek Odah kekal (putih gulung tengkuk) + kerongsang emas waris bidan;
+    Rozita ikal kimono 90-an, sanggul rendah longgar, anting butang emas warisan; Habibah panjang pinggang lurus
+    tebal, tocang rendah bawah tudung, intim tocang lepas, subang emas kahwin 28 tahun (berdenting); Rohani paras
+    bahu layer 90-an + poni belah tengah, cermin mata ditanggalkan + rambut lepas bila intim/montaj, jam kecil +
+    anting titik; Aminah panjang tebal, ikat longgar tinggi rumah, cincin saja; Farah ekor kuda tinggi sekolah (bila
+    buka tudung), lepas berkilat rumah, subang emas kecil; Halimah panjang disanggul rumah, uban pangkal, cincin
+    kahwin. Rambut/perhiasan BOLEH masuk adegan seks. (2) BAB 04 DIBUKA, DIBETULKAN, DIKUNCI SEMULA: ''Dua halaman
+    jauh'' → ''Sebelah rumah sahaja'' (rumah Rozita BERSEBELAHAN rumah Nek Odah); seluar hijau zaitun → biru gelap
+    (3 tempat: dialog Halimah, naratif gosok, subuh Isnin). (3) GARIS PANDANG: tingkap bilik tidur Nazri nampak
+    dari tingkap ruang tamu Rozita (lampu) — direkod LOK-001/002 + WATAK-003. (4) B12 DOGGY: Nazri pegang rambut
+    Habibah seperti menunggang kuda (tali kekang) — direkod plot + WATAK-004. Fail dikunci dibuka → dibetulkan →
+    dikunci semula (kebenaran pengarang).'
+- id_keputusan: DISEMBER-BAB05-PROSA-KUNCI-056
+  tarikh: '2026-12-02'
+  keputusan: 'BAB 05 PROSA LULUS & DIKUNCI (''buat perubahan dan lulus dan kunci'', pengarang 2 Dis). 13 pembetulan
+    drift diterap sebelum kunci: (1) Habibah tiba PAGI bukan malam (''dia mai pagi tadi nak berurut''); (2) menepik
+    → menepis; (3) teguran Nek Odah ''Hang tak pakai baju, Ayie — ada tetamu''; (4) kenderaan keluarga Rozita/Lokman
+    = KERETA PROTON ISWARA HIJAU (bukan ''kereta lori''; lori = kenderaan kerja ikan sahaja) — direkod WATAK-026;
+    (5) ''memerhati mereka dua belakang di sinki''; (6) Nek Odah PANGGIL Habibah ''Bibah'' sahaja — BUKAN ''Mak
+    Cik Bibah'' (B9, B11 dialog, B13 naratif — PERATURAN: ''Mak Cik'' hanya rujukan orang ketiga, bukan panggilan
+    Nek Odah); (7) Nazri keluar bilik BERPAKAIAN LENGKAP (baju T + seluar pendek) — HABIBAH yang buka pakaian Nazri
+    secara tak sedar ketika intim (tangan tarik seluar pendek + seluar dalam lusuh biru jatuh — ILMU-018); (8) ''syarat
+    lima minit tadi''; (9) Rozita ingat bunyi ''dua malam sebelum ini'' (Jumaat + Sabtu); (10) ''Bibah kena urut
+    sesi ketiga''. Enjin jumpa 3 drift tambahan sendiri: B7 ''petang tadi''→''pagi tadi'' (Nazri lalu pagi); B11
+    ''jarak cuma satu halaman''→''sebelah rumah''; B11 ''Mak Cik Bibah ni nak cuba''. Kanun: 00_cerita/BAHAGIAN_1/Bab05_IlmuMemancar.md
+    (6,812 patah, median 20, %pendek 4.2, semak LULUS). ANALISIS DRIFT: janaan panjang satu larian menyebabkan butiran
+    ditetap awal (waktu, panggilan, kenderaan, pakaian) kabur bila jauh dari titik penulisan; audit enjin semak
+    STRUKTUR + BAHASA sahaja — tiada semak fakta kanun. PEMBETULAN SISTEM: PANDUAN_SEMAK_KANUN.md ditambah — semak
+    kanun wajib (panggl/kronologi/kepemilikan/pakaian/ jarak/era) atas setiap prosa baharu SEBELUM dikemukakan.'
+- id_keputusan: DISEMBER-BAB06-ADEGAN-057
+  tarikh: '2026-12-02'
+  keputusan: 'BAB 06 = ''ILMU HARGA'' (tajuk ditetapkan pengarang). Keputusan beat pengarang 2 Dis (cadangan enjin
+    dikemas): C2 BLOWJOB PERTAMA Nazri (bilik air, Habibah telan dengan lazat — Nazri belum klimaks, Habibah dah
+    2x, tak mahu lama dalam bilik air); C3 usikan Nek Odah ''macam pasangan baru bernikah semalam'' + ''Nazri dah
+    jadi anak teruna'' + Nek pura tak tahu/tak nampak (tutup cerita) + Habibah ramas tangan Nazri; C4 Rohani ''lepas
+    perhimpunan jumpa saya di bilik guru ya'' (permintaan bukan arahan) + Farah perhimpunan rindu pelukan (teman
+    lelaki dulu hanya pegang tangan; kalau Nazri minta ciuman/pelukan takkan menolak); C5.1 Rohani ajak KELAB CATUR
+    (penasihat; Rabu 2-5ptg ko-kurikulum) — strategi guna kedudukan guru untuk rapat/kawal; C5.2 Aminah ajak KELAB
+    TADABBUR (penasihat; Isnin lepas Asar-Maghrib, mengaji/bahasa Arab/fardu ain/solat jemaah) — Nazri cuba dulu
+    Isnin hadapan; C6 urutan sesi 3 PERINCIAN PENUH (visual tubuh Habibah melalui jari Nek Odah, perubahan selepas
+    marathon, semak kedudukan organ bidan) + benih ''rasa lagi sebelum jadi milik orang'' — fikiran Bibah ligat;
+    C7 HABIBAH BAYAR RM100 (Nazri, belanja sekolah) + RM200 (Nek Odah) — ''yang semalam tu tak mampu Bibah bayar
+    Nek, Bibah macam kena loteri'' (PAYOFF TEMA: sanggup bayar untuk kepuasan nafsu) + bisik dwimakna ''nanti Nazri
+    kena tolong Bibah lagi''; C8 ''Bibah datang lagi, Nek'' (benih aktif) + NORMAH diperkenalkan cantik bidadari
+    (hidung mancung peranakan Jawi, manis, ayu — Nazri tergoda estetik; UMUR 15 = GATE 18+, tiada pemerian seksual,
+    potensi arc SELEPAS London); C9 Rozita lengkap berpakaian datang tangga depan rumah Nek Odah lepas Maghrib (Lokman
+    ke jeti), nak lepas rindu, rasa inferior (Habibah lebih cantik), Nazri tenangkan dengan BOHONG SUNAT + jaminan
+    zakar hanya untuk Rozita, Rozita nak cium tapi sedar orang lalu lalang, minta diri (adik Rozita akan singgah
+    — kanun baru, nama belum ditetap); C10 malam Nazri + Nek Odah tidur bersama bogel, seks rutin (Nazri serve Nek,
+    buat Nek tak rasa dilupakan). PROSES JANAAN (peraturan pengarang): adegan demi adegan MAKSIMA ~800 patah per
+    larian (bukan 3,200 sekali jana) + semak kanun selepas setiap adegan; lantai bab 3,200 = jumlah bab. Cadangan
+    v2 commit 9a82fb2 — MENUNGGU LULUS PENGARANG sebelum plot.'
+- id_keputusan: DISEMBER-BAB06-ADEGAN-KUNCI-058
+  tarikh: '2026-12-02'
+  keputusan: 'BAB 06 ADEGAN DIKUNCI (''lulus dan kunci'', pengarang 2 Dis). Pembetulan terakhir pengarang diterap:
+    (1) C7 ''mata menjeling NAZRI melalui ekor sambil pandang Nek Odah'' — isyarat dwimakna Habibah ditujukan kepada
+    Nazri, bukan umum; (2) adik Rozita = ''adik'' sahaja dalam prosa, TIADA nama (C9). Adegan C1-C11 kini kanun
+    (beat penuh dalam KEPUTUSAN-057 + review/Bab_06_Cadangan_Adegan.md). Seterusnya: PLOT Bab 06 (menunggu lulus
+    pengarang sebelum prosa; janaan prosa ≤800 patah per adegan).'
+- id_keputusan: DISEMBER-BAB06-PLOT-KUNCI-059
+  tarikh: '2026-12-02'
+  keputusan: 'BAB 06 PLOT DIKUNCI (''lulus dan kunci'', pengarang 2 Dis). Keputusan muktamad plot jadi kanun: struktur
+    11 adegan C1-C11; pakaian per beat; posisi C2 berdiri menghadap dinding + blowjob berlutut (PERTAMA KALI Nazri),
+    C10 missionary rutin (Nazri serve Nek dahulu); klimaks wanita > Nazri; dialog kunci (''anak teruna'', ''kena
+    loteri'', ''Bibah datang lagi''); Normah estetik 18+ gate; peruntukan ~6,000-6,500 (tiada siling). PROSA mula:
+    janaan adegan demi adegan ≤800 patah per larian + semak kanun 6 kategori selepas setiap adegan (PANDUAN_SEMAK_KANUN).'
+- id_keputusan: DISEMBER-BAB06-PROSA-BETUL-060
+  tarikh: '2026-12-02'
+  keputusan: 'PEMBETULAN PROSA BAB 06 KUMPULAN 1 (C1-C3) oleh pengarang 2 Dis malam - 9 butir diterap: (1) dikenainya->dkenalinya;
+    (2) TIGA hari->DUA hari (tiba Ahad pagi + semasa Isnin = dua hari sahaja); (3) urut SAKIT PINGGANG->urut SENGKAK
+    (kanun Bab 05 baris 96 ''urut sengkak, tiga kali'' - enjin hallucinate punca kunjungan); (4) dialog ''Bangun
+    cepat sayang, mandi cepat - lepas ni nak pi sekolah''; (5) C2 tambah adegan sabun: Nazri sabun badan Habibah
+    dari belakang, tangan tiba di tetek, meramas licin sabun, Habibah baru lepas gosok gigi balas keinginan; (6)
+    C2 tambah pujian Nazri ''hisap pandai sangat'' + Habibah rasa zakar penuh di mulut sama macam penuh di faraj
+    - zakar yang mampu menutup sebarang lubang; (7) menyeruput->meneguk; (8) dialog Nek Odah ''hang tidoq dulu satgi,
+    pukul sebelas baru kita urut lagi''; (9) Habibah angguk - perlukan rehat, entah berapa kali klimaks, badan mengejang,
+    usia dia perlukan tenaga untuk menandingi tenaga Nazri. PELAJARAN: PANDUAN_SEMAK_KANUN ditambah kategori 7 PUNCA
+    KUNJUNGAN (grep punca sebelum jana; kira hari nyata). PENJELASAN PROSES (soalan pengarang): janaan <=800 patah
+    per adegan satu-satu = arahan pengarang 2 Dis (KEPUTUSAN-057); pembentangan berkumpulan (C1-C3, C4-C6) = kebiasaan
+    enjin dari Bab 05 untuk kurangkan pusingan semakan - BUKAN arahan pengarang; menunggu keputusan pengarang bentang
+    per adegan atau berkumpulan.'
+- id_keputusan: DISEMBER-ALIRAN-TETAP-061
+  tarikh: '2026-12-02'
+  keputusan: 'ALIRAN SEMAKAN TETAP (arahan pengarang 2 Dis malam): setiap bab = TIGA semakan sahaja - adegan sekali,
+    plot sekali, prosa BAB PENUH sekali. Janaan maksima ~800 patah per adegan = disiplin DALAMAN enjin (elak drift),
+    BUKAN unit pembentangan. Enjin DILARANG mengubah aliran kerja atas inisiatif sendiri (''kebiasaan'') - kekal
+    format Bab 01-04: prosa bab disiapkan sepenuhnya (adegan demi adegan <=800 + semak kanun per adegan) sebelum
+    dibentang sekali untuk semakan penuh. Pelanggaran sejarah (inisiatif enjin, bukan arahan pengarang): Bab 05
+    janaan satu larian 4,000+ patah (13 drift); Bab 06 pembentangan berkumpulan C1-C3. Kedua-duanya tidak berlaku
+    lagi.'
+- id_keputusan: DISEMBER-BENTANG-LINK-062
+  tarikh: '2026-12-02'
+  keputusan: 'FORMAT BENTANG TETAP (arahan pengarang 2 Dis malam, selepas enjin salah tampal prosa penuh 4,500+
+    patah dalam conversation): conversation hanya untuk log/brief/conflict/issue; draf prosa diberi sebagai LINK
+    ke fail dalam repo GitHub. Enjin DILARANG menampal teks prosa dalam conversation untuk semakan - kebiasaan sejak
+    Bab 01, kekal untuk semua bab.'
+- id_keputusan: DISEMBER-PEMBETULAN-063
+  tarikh: '2026-12-02'
+  keputusan: 'PEMBETULAN PROSA BAB 06 (17 item, arahan pengarang 2 Dis): (1) berlagar->tergantung; (2) Pengetuai->pengetua;
+    (3) Farah berdiri di belakang Nazri; (4) ketua kelas = orang kanan Guru Kelas; (5) tambah tugas kedatangan pelajar
+    harian sebelum pukul lapan; (6) catur dikenali Rohani sejak Tingkatan 5 (bukan orientasi - tiada cerita orientasi
+    dalam kanun); (7) ''Kalau cikgu yang mahukan, saya mesti sertai'' + senyum Rohani (dia mampu arahkan Nazri apa
+    sahaja, Nazri taat); (8) Aminah: ''Cuba dulu... saya mahu awak jadi contoh kepada pelajar lain dan saya mahukan
+    awak ada''; (9) ''Rugilah Bibah'' (ganti ''Sayang, Bibah''); (10) jenaka ''Kak Habibah?'' - Habibah usik, bertiga
+    ketawa; (11) Nazri hanya pegang RM100 (bukan RM300 - RM200 untuk Nek Odah); (12) hilus->lenyap/menjauh; (13)
+    ''Habibah semalam tu'' - cemburu mahu KEPASTIAN bukan gaduh; Nazri dah dapat baca maksud; (14) ''rutin sejak
+    Mac'' disahkan kanun (Bab 01 Feb-Mac 1996, malam pertama ~12 Mac); (15) ''pucuk muda lain'' - gurauan perli
+    lucu Nek-Nazri, bukan cemburu; (16) memegut->meramas/memegang; (17) C11 ditulis semula sepenuhnya: montaj wajah
+    sebelum tidur (Rozita bogel cemburu -> Habibah bogel beri wang -> Rohani kebaya seksi moden jaga kepercayaan
+    guru -> Farah t-shirt/jeans bertudung beli keperluan sekolah) - penutup tema ''semuanya ada harga''.'
+- id_keputusan: DISEMBER-SAPUAN-DIALEK-064
+  tarikh: '2026-12-02'
+  keputusan: 'SAPUAN DIALEK/ASING DALAM NARATIF BAB 06 (inisiatif enjin, pengesahan peraturan oleh pengarang 2 Dis:
+    ''naratif BM baku, dialek hanya dalam dialog'' - peraturan sedia, pelanggaran pelaksanaan). 7 kata dibetulkan:
+    terumbul->tertimbun; tersepak->terpaku; bertuala->balik; menongkat->bertopang; mengelupak->menggeliat; kick
+    stand/topi muka->motosikal diletakkan/topi keledar; baju kelawar + ikal kimono (frasa tersasar)->baju tidur
+    longgar + rambut ikal; menegak->berdiri. Dialog kekal loghat Kedah (mai/ja/hang/tidoq/kan). Kaedah bahasa kanun
+    tidak berubah.'
+- id_keputusan: DISEMBER-KUNCI-BAB06-065
+  tarikh: '2026-12-03'
+  keputusan: 'LULUS DAN KUNCI BAB 06 ''ILMU HARGA'' (arahan pengarang 3 Dis: ''sedikit perubahan seperti ayat sendirlah
+    - buat perubahan, lulus dan kunci''). Pembetulan terakhir: ''walaupun jiran dia sendirlah yang punya dengar
+    semalam'' -> ''walaupun jirannya sendiri yang mendengar semalam'' (naratif baku). Kanun: Cerita/00_cerita/BAHAGIAN_1/Bab06_IlmuHarga.md
+    (4,714 patah, 11 adegan). JANGAN SENTUH.'
+- id_keputusan: DISEMBER-KUNCI-BAB07-D8-066
+  tarikh: '2026-12-03'
+  keputusan: 'LULUS DAN KUNCI D8 SAHAJA (Bab 07 ''Ilmu Guru'') — arahan pengarang 3 Dis: ''lulus dan kunci cuma
+    D8''. D8 (Isnin 13 Mei 1996, kelas tadabbur #1, selepas kelas): Aminah cuba memujuk Nazri datang lagi kelas
+    tadabbur minggu hadapan; PEGANG TANGAN NAZRI TANPA AMINAH SEDARI (sentuhan tidak sedar); NAZRI TAHU DINDING
+    AMINAH SUDAH MULA LONGGAR — SEBAB ITU dia minta upah ciuman + berani tindakan cium bibir (buat dia ghairah;
+    lepaskan ketika Aminah mula lupa nama — hasrat bergantung); Aminah terdiam tiada jawapan. D1-D7 + D9 BELUM diluluskan.
+    Adegan: Cerita/review/Bab_07_Cadangan_Adegan.md (v3); kanun intim: Cerita/review/KANON_INTIM_BAB07.md (v4).'
+- id_keputusan: DISEMBER-TANGGA-NAZRI-067
+  tarikh: '2026-12-03'
+  keputusan: 'TANGGA PERKEMBANGAN NAZRI BAHAGIAN 1 (prinsip pengarang 3 Dis): dari Bab 01 Nazri diturunkan ilmu
+    dan masih NAIF; lama-lama dia semakin mahir memanipulasi hati wanita, mengambil peluang, mengambil kesempatan,
+    dan selesa dengan perubahan dalam dunianya. Tangga seks+wanita Bahagian 1: NAIF -> MULA FAHAM -> FASIH, lengkap
+    sebelum Bahagian 2 (London). Pemetaan bab (cadangan enjin, menunggu pengarang): NAIF Bab 01-05; MULA FAHAM Bab
+    06-09 (Bab 06 ''semuanya ada harga''; Bab 07 D8 tindakan dirancang pertama); FAHAM->FASIH Bab 10-17; FASIH Bab
+    18-21. Kanun: Cerita/review/KANON_TANGGA_NAZRI.md.'
+- id_keputusan: DISEMBER-KUNCI-BAB07-ADegan-068
+  tarikh: '2026-12-03'
+  keputusan: 'LULUS DAN KUNCI ADEGAN PENUH BAB 07 ''ILMU GURU'' (arahan pengarang 3 Dis: ''lulus dan kunci''). D1-D9
+    keseluruhan DIKUNCI (D8 terkunci terdahulu via 066). Pemetaan tangga Nazri (067) diterima seperti dicadang (NAIF
+    01-05; MULA FAHAM 06-09; FAHAM->FASIH 10-17; FASIH 18-21). Peringkat seterusnya: PLOT. Adegan: Cerita/review/Bab_07_Cadangan_Adegan.md
+    (v3); kanun intim: Cerita/review/KANON_INTIM_BAB07.md (v4).'
+- id_keputusan: DISEMBER-KUNCI-BAB07-PLOT-069
+  tarikh: '2026-12-03'
+  keputusan: 'LULUS DAN KUNCI PLOT BAB 07 ''ILMU GURU'' (arahan pengarang 3 Dis: ''lulus dan kunci. jana prosa'').
+    Plot: Cerita/review/Bab_07_Plot.md. Peringkat seterusnya: JANA PROSA — satu adegan satu larian <=800 patah +
+    semak kanun selepas setiap adegan; semak-bahasa enjin + imbasan typo DBP sebelum bentang; bentang = BAB PENUH
+    sekali sahaja + LINK (KEPUTUSAN-062).'
+- id_keputusan: DISEMBER-BAB07-KANUN-070
+  tarikh: '2026-12-04'
+  keputusan: 'KANUN TAMBAHAN BAB 07 ''ILMU GURU'' (semakan prosa v3, arahan pengarang 4 Dis): (a) BILIK NAZRI: bilik
+    sendiri sebelah bilik tidur utama Nek Odah; bilik tetamu HANYA untuk pesakit/tetamu bermalam (Nazri tidur di
+    bilik tetamu hanya semasa kejadian Habibah); jika tiada tetamu, Nazri tidur bersama Nek Odah di bilik utama
+    hampir setiap malam. (b) RUTIN INTIM NEK-NAZRI: tidur berbogel berdua = rutin/ritual; Nek tidak berebut zakar
+    Nazri dengan wanita lain (barang dia di rumah dia) tapi mahu Nazri puaskan nafsu dia; tangan Nek menentukan
+    bila dan macam mana, tidak bertanya — Nazri KEKAL BAWAH KUASA Nek. (c) ROHANI = juga guru matematik + perakaunan
+    T6; banyak ajar Nazri matematik+akaun sampai Nazri jadi wizard angka. (d) KELAS TADABBUR Isnin (D8) = KELAS
+    PERTAMA (bukan minggu lepas); Nazri imamkan solat Asar atas permintaan Ustazah Aminah; getaran Asar = jemaah
+    biasa minggu lepas. (e) D3: Rozita keluar berkemban (bukan baju sahaja); tableau = Nazri mengiring sebelah +
+    buka ikatan kemban + main tetek; tangisan Adlina buat Nazri hilang fokus tapi tujahan lagi dalam (protes tanpa
+    suara); dialog ''Sayang — anak nangis—''; Rozita gerak badan semula (bukan dialog) mahu teruskan; Nazri mahu
+    seks lagi tapi Rozita mahu onani dahulu. (f) D6: R5 kerusi = Nazri duduk, Rozita duduk atas paha MENGHADAP dia,
+    tetek depan muka (hisap+ramas), tangan Rozita halakan zakar ke faraj, seks duduk turun-naik. (g) AMINAH D8:
+    Nazri pulang dahulu — sengaja biar tergantung, mahu tengok respons Aminah, tidak gelojoh; Aminah dada berombak,
+    nafas laju, masih mahu ciuman, tidak faham kenapa Nazri tidak teruskan. (h) Ejaan ''tidoq'' (ganti ''tiduq'')
+    dalam prosa Bab 07. (i) Nota buku tadabbur = format italic (tulisan yang dibaca). (j) Tiga guru: Nek = ilmu
+    ghaib dan tradisional; Rohani = ilmu kira-kira dan angka; Aminah = ilmu akhirat; + penutup: Nazri bakal jadi
+    guru satu hari nanti, mengajar nikmat bersetubuh dan menguasai nafsu. Kanun intim: Cerita/review/KANON_INTIM_BAB07.md
+    (v6).'
+- id_keputusan: DISEMBER-BAB07-KEMBAN-071
+  tarikh: '2026-12-04'
+  keputusan: 'KEMBAN HALIMAH D5 BAB 07 = CADANGAN C ''dicuri butiran demi butiran'' (pilihan pengarang 4 Dis): BENIH
+    Halimah disemai pada Nazri — pandangan lelaki terhadap ibu sendiri (ikatan kain menegang bila tarik nafas; buah
+    dada berat sampai kain turun naik; puting menonjol bila kain tersepit; bukit kemaluan tembam; betis putih lembut
+    lebih muda dari umur) — TAPI BATAS IBU-ANAK DIJAGA: tiada tindakan, cuma gambar yang disimpan + rasa ''tidak
+    patut ada'' — SLOW-BURN, padan tangga MULA FAHAM. ARK HABIBAH: keputusan dibuat bila Habibah datang semula dalam
+    bab akan datang (arahan pengarang 4 Dis). DRAF BAB 07 KEKAL DRAF sehingga: (a) masalah tergantung selesai; (b)
+    semakan 3 cadangan letta + 1 versi pengarang bagi setiap pembetulan substantif pusingan 2 selesai (pembetulan
+    mekanikal — tidoq, cengkerik, pinggan biskut — dikecualikan).'
+- id_keputusan: DISEMBER-MEDIAN-SILING-072
+  tarikh: '2026-12-04'
+  keputusan: 'MEDIAN AYAT BUKAN HAD SILING (arahan pengarang 4 Dis): median 17-20 (ujian S02) = RUJUKAN IRAMA sahaja,
+    bukan siling. Jika ayat perlukan irama panjang, JANGAN halang atau pendekkan; tidak perlu tepat 20, boleh lebih.
+    Melengkapkan KEPUTUSAN-053 (tiada siling patah/ayat). BATCH 1 D3 (pilihan pengarang 4 Dis): item 1 pembuka klimaks
+    Rozita #1 = VERSI PENGARANG (''Yang sampai dulu ialah Rozita:''); item 2 peralihan pintu->katil = VERSI PENGARANG;
+    item 3 dialog tangisan = LETTA A (''Sayang—'' sahaja, terus berhenti, anak dulu tanpa kata lagi); item 4 Rozita
+    gerak badan bukan dialog = VERSI PENGARANG; item 5 tangisan = ganggu + tujahan dalam protes tanpa suara = VERSI
+    PENGARANG.'
+- id_keputusan: DISEMBER-BATCH2-D3-073
+  tarikh: '2026-12-04'
+  keputusan: 'BATCH 2 D3 tableau+penutup (pilihan pengarang 4 Dis): SEMUA EMPAT ITEM = VERSI PENGARANG (tiada perubahan):
+    item 6 berkemban keluar; item 7 tableau mengiring+buka kemban+main tetek; item 8 mahu seks lagi tapi Rozita
+    pilih onani dahulu (''Ita tidak tidur lagi''); item 9 beat keluar rumah + rutin Nek (tidur berbogel ritual,
+    Nek tidak berebut zakar, tangan Nek menentukan, Nazri bawah kuasa).'
+- id_keputusan: DISEMBER-BATCH3-D6-074
+  tarikh: '2026-12-04'
+  keputusan: 'BATCH 3 D6 dapur (pilihan pengarang 4 Dis): SEMUA EMPAT ITEM = VERSI PENGARANG (tiada perubahan):
+    R1 ketibaan sinki (pinggan dicuci tiga kali, kain basah, bau sabun); R2 angkat dari sinki (''Hang ni kuat la'',
+    kaki jerat pinggang macam tali); R3 duduk atas meja (pandangan dari hadapan); R5 kain batik dilipat atas kerusi
+    (teliti macam orang rumah).'
+- id_keputusan: DISEMBER-BATCH4-D7D8-075
+  tarikh: '2026-12-04'
+  keputusan: 'BATCH 4 D7-D8 (pilihan pengarang 4 Dis): bilik dia = VERSI PENGARANG. NOTA ITALIC #2 = LETTA C (''Dari
+    belakang. Sekali sahaja. Lepas tu cukup.'' — corak janji kepada diri yang tidak pernah jadi). SILUET DADA =
+    GABUNGAN versi pengarang + Letta B + BARU KANUN: tiada muka (muka paling bahaya dilukis) TAPI Nazri agak Aminah
+    lukis diri dia sendiri — siluet itu tetek Aminah sendiri (diasaskan pada bayang yang dia pernah perasan di sekolah:
+    baju kurung tidak ketat, bentuk bila berpaling ke papan hitam). KRONOLOGI GETARAN = Letta B + PEMBETULAN POV:
+    Nazri IMAM semasa solat Asar minggu lepas — DIA TIDAK NAMPAK apa-apa (dia hadapan, Aminah saf belakang); yang
+    sampai cuma SUARA: satu ''ameen'' yang bergetar halus; lapar Aminah keluar bila dia tidak jaga. DIALOG USTAZAH
+    = GABUNGAN versi pengarang + Letta B (jari Nazri singgah jari Aminah bila terima buku, dua-dua tangan bergerak
+    balik cepat, tiada siapa kata apa-apa).'
+- id_keputusan: DISEMBER-BATCH5-D8D9-076
+  tarikh: '2026-12-04'
+  keputusan: 'BATCH 5 D8-D9 (pilihan pengarang 4 Dis) — SEMAKAN 3+1 PUSINGAN 2 TAMAT (semua 5 batch selesai): (1)
+    Azan Maghrib = VERSI PENGARANG dengan dialog ditukar ''Maghrib dah dekat'' -> ''Dah maghrib'' (azan sudah naik
+    = waktu dah masuk). (2) Aminah berseorangan (kenapa berhenti) = VERSI PENGARANG. (3) Tiga guru = VERSI PENGARANG
+    + dianyam pelajaran Letta A: ''Tiga bahasa yang berbeza — tangan, angka, ayat — dan pelajarannya sama sahaja:
+    kuasa.'' (4) Penutup guru = VERSI PENGARANG. Mekanikal: ''dia ciuman pipi'' -> ''ciuman pipi''. Kanun intim:
+    nota #2 Aminah dikemas kepada ''Dari belakang. Sekali sahaja. Lepas tu cukup.'' (corak janji kepada diri yang
+    tidak pernah jadi).'
+- id_keputusan: DISEMBER-BAB07-KUNCI-077
+  tarikh: '2026-12-04'
+  keputusan: 'BAB 07 PROSA LULUS DAN DIKUNCI (arahan pengarang 4 Dis: ''lulus dan kunci''). Kanun: Cerita/00_cerita/BAHAGIAN_1/Bab07_IlmuGuru.md
+    (6,528 patah, median 21, pendek 2.9%, max 52; 9 adegan D1-D9). Semak-bahasa enjin LULUS; imbasan typo DBP bersih;
+    frontmatter lulus yaml.safe_load. JANGAN SENTUH — kanun akhir. Rantaian kelulusan: 24 pembetulan pusingan 1
+    (a6a2e8b) + 24 pembetulan pusingan 2 (9b7c23a) + KEPUTUSAN-070 (kanon intim v6) + kemban Halimah C (071) + median
+    bukan siling (072) + semakan 3+1 Batch 1-5 (073-076).'
+- id_keputusan: DISEMBER-BAB07-REGISTER-078
+  tarikh: '2026-12-04'
+  keputusan: 'PEMBETULAN REGISTER PASCA-KUNCI BAB 07 (arahan pengarang 4 Dis: ''semak dan betulkan sebelum lulus
+    dan kunci''; prinsip disahkan pengarang: naratif = POV orang ketiga -> baku DBP + NAMA watak; dialog = POV orang
+    pertama -> dialek + panggilan kekeluargaan bebas). 7 pembetulan pada kanun + rekod prosa: (1) ''tumpang tidoq''
+    -> ''tumpang tidur'' (D7 naratif); (2) ''balik tidoq'' -> ''balik tidur'' (D9 naratif); (3) ''bakul maknya''
+    -> ''bakul Halimah''; (4) ''mak dia datang tiap Rabu'' -> ''Halimah datang tiap Rabu''; (5) ''tolong mak angkat
+    kuali'' -> ''tolong Halimah angkat kuali''; (6) ''nampak mak dia balik'' -> ''nampak Halimah balik''; (7) ''rumah
+    nenek Lokman'' -> ''rumah ibu Lokman'' (ikut kanun WATAK-003/026). Dialog ''Mai sini tidoq sebelah Nek'' KEKAL
+    (dialog = POV pertama, sah). Semak-bahasa enjin LULUS semula; patah 6,528 -> 6,526 (median 21, pendek 2.9%,
+    max 52 tidak berubah - gantian kata dalam ayat sedia ada). ALAT BAHARU: 11_ALAT/semak_register_naratif.py (penanda
+    calon pelanggaran dialek/kekeluargaan dalam naratif, bukan gate automatik) - WAJIB larian sebelum setiap kunci
+    prosa seterusnya. Kanun dikunci semula di bawah 077 + pembetulan register ini.'
+- id_keputusan: DISEMBER-SEKS-PERINCIAN-079
+  tarikh: '2026-12-04'
+  keputusan: 'ARAHAN TETAP PERINCIAN ADEGAN SEKS (pengarang 4 Dis, berkuasa untuk SEMUA adegan seks mulai Bab 08):
+    setiap adegan seks — di peringkat CADANGAN adegan lagi, sebelum prosa — mesti diperinci dan diperhalusi dengan
+    lima komponen: (1) SUDUT TUBUH/GERAKAN TUBUH per posisi (peta anggota + stesen kamera berputar pada sempadan
+    detik); (2) PAKAIAN/AKSESORI/ELEMEN SENSORI (beat buka/tanggal/kekal per watak, ikut kanon pakaian + deria Nazri);
+    (3) RUANG (permukaan, cahaya, akustik, risiko, GAS ruang); (4) BUNYI/KEADAAN/PERUBAHAN TUBUH/ERANGAN DAN DESAHAN
+    (tangga vokal per watak, topeng bunyi, jenis orgasma sistem klimaks); (5) CADANGAN TAMBAHAN dari sudut posisi/gerak
+    tubuh/sudut kamera/psikologi/segmen berbeza + semakan anti-repeat merentas bab. Semua ikut panduan seks sedia:
+    formula 18 langkah, katalog akta, GAS/BREK, kamera berputar + deria Nazri dibuka, KEHENDAK aktif, ilmu = daya
+    autonomi, persetujuan aktif, wanita klimaks > Nazri, >2 posisi. Rujuk contoh penuh pertama: review/Bab_08_Cadangan_Adegan.md
+    D7 (meja Aminah).'
+- id_keputusan: DISEMBER-ANTIREPEAT-SIGNATURE-080
+  tarikh: '2026-12-04'
+  keputusan: 'DUA KEPUTUSAN PENGARANG 4 Dis. (A) ANTI-REPEAT = PER-WATAK, BUKAN GLOBAL: larangan ulang berlaku apabila
+    WATAK SAMA + AKTA SAMA + LOKASI SAMA bertemu semula. Akta sama + lokasi BERBEZA = BOLEH (contoh kanun: blowjob
+    Habibah Bab 06 di bilik air -> blowjob Habibah di bilik air lagi = anti-repeat; blowjob Habibah di katil = boleh).
+    Merentas watak tiada larangan (doggy Rozita tidak halang doggy watak lain). Peraturan taburan lokasi merentas
+    bab (pelan mingguan #3) kekal sah di peringkat novel. (B) SIGNATURE ADEGAN SEKS PER WATAK - dua ditetapkan pengarang:
+    AMINAH = bertelekung atas sejadah (telekung putih, tetek terdedah dalam telekung - imej definitif dia, Bab 10;
+    objek agama sentiasa hadir dalam intim dia: attar, telekung, sejadah); ROHANI = masih bertudung + cermin mata
+    + berkasut tumit tinggi, TAPI bogel sepenuhnya tanpa baju/kain/seluar/pakaian dalam lain. Empat lagi (Rozita,
+    Nek Odah, Farah, Habibah) = CADANGAN enjin menunggu pengarang: review/KANON_SIGNATURE_SEKS_WATAK.md. Watak benih
+    sahaja (Naimah, Halimah, Wahida, Mariana, Alia) belum perlu signature.'
+- id_keputusan: DISEMBER-SIGNATURE-AKHIR-081
+  tarikh: '2026-12-04'
+  keputusan: 'SIGNATURE SEKS AKHIR (gabung + muktamadkan 080; menu pilihan dibatalkan — hanya yang dipilih sahaja
+    kanun). Rujukan penuh: review/KANON_SIGNATURE_SEKS_WATAK.md. Ringkasan: AMINAH = telekung atas sejadah (WAJIB
+    missionary+doggy atas sejadah; objek agama hadir; mulut SENTIASA istighfar ketika seks; Bab 17 quickie berdiri
+    baju diselak tetek diramas; Bab 21 tangisan kecil + seks rakus; RM1,000). ROHANI = tudung+cermin mata+kasut
+    tumit tinggi merah, bogel sepenuhnya selain itu (WAJIB doggy+woman on top; rantai+gelang emas kekal = audio
+    signature SETUJU; sponsor transaksi; Bab 21 di rumah sendiri doggy atas sofa menghadap POTRET PERKAHWINAN =
+    balas dendam suami tak peduli; beli pakaian+boxer + RM3,000). ROZITA = baju kebaya moden + lingerie khas dibeli
+    untuk Nazri + THREESOME dengan Nek Odah + MARATHON maghrib->Subuh bergilir (signature; sanggup berkongsi walau
+    kuat cemburu; Nazri ada 10% tiada pada Lokman; dua mod vokal; RM2,000). NEK ODAH = rambut putih kekal gulung
+    kemas + kerongsang emas + minyak angin kapak/urut + baju kurung Kedah kapas; threesome dengan Rozita; TURUN
+    ILMU SEPENUHNYA + seks sehingga Nazri TERKENCING atas katil bilik tidur utama; RM3,000 + RM1,000 kepada Halimah
+    untuk kenduri doa selamat. FARAH = bogel penuh + subang emas; signature #1 BAJU KAHWIN ibu+ayah dipakai berdua
+    (seolah lepas bersanding, rumah Farah); signature #2 UNIFORM PANDU PUTERI lengkap (kawad/tabik hormat); VHS
+    scene study + polaroid (gambar bogar+zakar; BERI gambar tetek kepada Nazri = bekal); TIADA duit. HABIBAH = frame
+    rawatan abaya->kemban->telanjang->dibalut kain; anal SENDIRI diminta + bayangkan JALIL semasa seks + nama Jalil
+    disebut (Nazri suka) + anal selepas faraj setiap sesi (kedua lubang penuh); subang berdenting; BENIH hint menantu
+    (Normah, subtle); RM5,000. BEKAL LONDON JUMLAH RM14,000. Konflik diselesaikan: Rohani-055 cermin mata/rambut
+    DIBATALKAN untuk adegan seks; potret kahwin = Rohani sahaja; nota-2 ''sekali sahaja'' = sesi Bab 09. Butiran
+    terbuka menunggu pengarang: Bab 13 hotel vs rumah; penempatan marathon; penempatan baju pengantin Farah; butiran
+    Farah KL Bab 19; pekerjaan suami Rohani; bila suami Aminah dipin.'
+- id_keputusan: DISEMBER-BUTIRAN-AKHIR-082
+  tarikh: '2026-12-04'
+  keputusan: 'RESOLUSI 5 BUTIRAN TERBUKA 081 (pengarang 4 Dis): (1) BAB 13 HARIJADI ROHANI = HOTEL Bandar Jitra
+    (bukan rumah): 18 Jun hari sukan sekolah, Nazri pingat emas 100m pecut, celebrate di Bandar Jitra, terlepas
+    bas akhir 5ptg, tidur hotel (peluang), seks = balasan ingat harijadi + kemenangan; ROHANI BOGEL TAPI PAKAI PINGAT
+    EMAS NAZRI ketika seks (WATAK-037 dikemas). (2) MARATHON THREESOME Rozita+Nek = WAJIB Jumaat malam ATAU Sabtu
+    malam (jendela kanun: anak-anak + Lokman tiada); tarikh: Jumaat 23 atau Sabtu 24 Ogos 1996 (sebelum kenduri
+    Ahad 25). (3) BAJU KAHWIN ibu+ayah Farah = Bab 15 (SAH). (4) SUAMI ROHANI = KONTRAKTOR BINAAN KELAS F (bina
+    rumah); selalu kerja luar kawasan, jarang di rumah, abaikan isteri kerana kerja. (5) SUAMI AMINAH = USTAZ di
+    SEKOLAH LAIN; percaya Aminah sepenuhnya (dua-dua berpegang kuat agama); seks mereka biasa ikut adab Islam, AMINAH
+    TIDAK PUAS (WATAK-035 dikemas). Semua butiran terbuka 081 kini SELESAI.'
+- id_keputusan: DISEMBER-MARATHON-KENDURI-083
+  tarikh: '2026-12-04'
+  keputusan: 'RESOLUSI LANJUTAN 082 (pengarang 4 Dis): (1) SUAMI AMINAH = WATAK BAYANGAN — tiada kemunculan Bahagian
+    1, latar disebut sahaja; mungkin muncul F3+ bila Nazri pulang ke Jitra selepas Bahagian 2. (2) MARATHON THREESOME
+    = JUMAAT 23 Ogos 1996 malam di RUMAH NEK ODAH (bukan pilihan Sabtu): marathon bertiga maghrib -> tidur sekejap
+    -> sambung seks sehingga hampir Subuh; Rozita pulang sebelum azan Subuh melalui PINTU DAPUR BELAKANG, pura-pura
+    tiada apa berlaku; Lokman pulang dari jeti (beli ikan) TIDAK SEDAR isteri tiada di rumah — tidur terus. (3)
+    KENDURI KESYUKURAN+DOA SELAMAT DIPINDAH dari Ahad 25 pagi ke SABTU 24 Ogos MALAM SELEPAS ISYAK di rumah Halimah
+    (Ahad = hari bekerja kanun-rekaan); duit Nek RM1,000; Rozita hadir DENGAN LOKMAN (malam cuti jeti — kecualian
+    jendela 034/036 direkod); quickie/BJ belakang rumah ketika orang baca doa — LOKMAN dalam rumah turut berdoa.
+    WATAK-035/003/002 dikemas.'
+- id_keputusan: DISEMBER-BAB08-JAWAPAN-084
+  tarikh: '2026-12-04'
+  keputusan: 'JAWAPAN 8 SOALAN BAB 08 v2 (pengarang 4 Dis): (1) Trip Jitra = SATU trip Sabtu 18 Mei (kasut+wayang
+    sama hari). (2) FARAH KLIMAKS DALAM PANGGUNG — seluar jeans KEKAL DIPAKAI, basah tembus; rangsangan TANGAN NAZRI
+    SAHAJA; selepas klimaks Farah ke bilik air panggung bersihkan. (3) FILEM = SEMBILU II (filem cinta Melayu sebenar
+    — tayangan asal 1 Jun 1995, kutipan RM6.1juta rekod; panggung kampung tayangan kedua Mei 1996 era-akurat; carian
+    internet dibuat). (4) BUKU TADABBUR = Aminah AMBIL BALIK selepas Nazri tunjuk nota — rahsia dia tak ditinggalkan.
+    (5) Aminah SEPARA (baju dibuka tak ditanggalkan; stokin+cincin kekal). (6) Pakaian Aminah = BAJU KURUNG LABUH
+    (abaya dibatalkan untuk Aminah; kanun intim dikemas; abaya kekal milik Habibah). (7) CATUR: NAZRI = pelajar
+    wakil sekolah pertandingan daerah/negeri, MENANG SEMUA dengan bergaya + gerakan genius; ROHANI = guru pengiring/guru
+    catur/penjaga pelajar sahaja (bukan peserta). (8) LOK-023 panggung wayang DICIP TA (fail lokasi baharu).'
+- id_keputusan: DISEMBER-BAB08-KUNCI-085
+  tarikh: '2026-12-04'
+  keputusan: 'BAB 08 CADANGAN ADEGAN v3 LULUS DAN DIKUNCI (struktur adegan D1-D8 jadi kanun). Pembetulan confront
+    D7 (ayat pengarang, ganti ''Awak budak. Saya ustazah.''): ''Awak anak murid saya. Saya salah tak halang. Saya
+    dah kahwin. Tapi awak tak patut ambil kesempatan.'' Psikologi: Aminah mengaku salah sendiri (komplisiti), ''anak
+    murid saya'' = pengkhianatan bilik darjah. Seterusnya: plot Bab 08.'
+- id_keputusan: DISEMBER-BAB08-PLOT-KUNCI-086
+  tarikh: '2026-12-04'
+  keputusan: 'BAB 08 PLOT LULUS DAN DIKUNCI (review/Bab_08_Plot.md). Struktur D1-D8, peruntukan ~6,000 patah panduan,
+    janaan prosa satu adegan satu larian <=800 patah + semak kanun selepas setiap adegan. Konsistensi cadangan dikemas
+    ikut 084 (D5 ''belum lagi'' dibuang; D8 penutup = kasut Farah lawan bau attar Aminah - buku dah diambil balik).
+    Seterusnya: prosa.'
+- id_keputusan: DISEMBER-BAB08-PROSA-BETUL-087
+  tarikh: '2026-12-04'
+  keputusan: 'PEMBETULAN PENGARANG PROSA DRAFT BAB 08 (19 item) — mengatasi 086 pada titik bertindih. (1) Rohani
+    "ko"->"awak" + "Cikgu ikut sekali jadi guru pengiring". (2) Dialog tarikh Farah: kasut DIA pretext, wayang disimpan
+    kejapan. (3) Tema "setiap kerja ada harga dan setiap permintaan perlu dibayar upahnya" masuk naratif. (4) Kedai
+    kasut: Farah beli kasut dia dulu, lepas tu kasut Nazri (dia tahu saiz "Sebelas"). (5) Wayang D4: gosok pepek
+    dari luar seluar, Farah biarkan; tetek melekat lengan + gesel. (6) Kronologi Ahad->Isnin = "Esok Isnin". (7)
+    PERATURAN AGAMA-SEX BAHARU: tiada sebutan/ayat Allah DALAM adegan seks ("wallahu akbar" dibuang); istighfar
+    kanun 081 kekal; kelas tadabbur (Al-Baqarah) dibenarkan. (8) Kelas #2: ayat Al-Baqarah suami-isteri "isteri
+    kamu ialah ladang bagi kamu" ganti Ar-Rahman; subjek baca jelas. (9) Baju kurung: selak naik + sangkut bahu
+    (tiada butang). (10) Cium #2: passionate — ghairah dari Aminah, dia buka ruang, benarkan seks diteruskan. (11)
+    PERATURAN PERINCIAN DIPERKUKUH (SEKS-041/079): adegan seks mesti VISUAL — penetrasi eksplisit (zakar/faraj/sudut/kedalaman/pergerakan);
+    tiada label katalog posisi — tubuh watak memacu peralihan. (12) P2 dialog "Nazri...sini —". (13) K2 tahan 15
+    detik = tahan klimaks dengan zakar dalam. (14) Azan penutup D7 = ISYAK — seks sebelum Maghrib hingga Isyak;
+    azan Maghrib lepas tanpa henti. (15) Confront: "Saya cuma nak tunaikan keinginan Ustazah"; "Ini rahsia kita
+    berdua. Tak ada sesiapa boleh tahu..."; "Nazri janji dengan saya. Janji?"'
+  kesan: 'Prosa Bab 08 v2 (6,626 patah, median 25, pendek 12.7%); plot diselaraskan (D7 17:15-20:40 azan Isyak).
+    Status: DRAFT menunggu pembetulan/kelulusan seterusnya.'
+- id_keputusan: DISEMBER-BAB08-PROSA-BETUL-088
+  tarikh: '2026-12-04'
+  keputusan: 'PENAJAMAN PEMBATUAN PROSA BAB 08 (3 item lanjutan 087). (1) TADABBUR AL-BAQARAH = KANUN WATAK-035:
+    Aminah mentafsir ayat dalam kelas — suami datang sebagaimana DUA-DUA mahu — dan dia sedar suami dia tak pernah
+    datang dia sebagaimana DIA mahu (satu posisi, berulang, bosan, tahun demi tahun); nota tadabbur dia = teknik/posisi
+    hasrat yang tak pernah tertunaikan; Nazri (yang hafal nota) faham, kelas tak faham. (2) AZAN MAGHRIB tenggelam
+    sayup-sayup sebagai LATAR ketika seks — lapisan bunyi bawah erangan/kayu/nafas; simbol runtuhnya orang tinggi
+    ilmu agama tewas dengan hawa nafsu; azan Isyak kekal penutup penuh. (3) "takaran" tidak digunakan dalam prosa
+    — guna "saiz kasut" (perkataan jarang).'
+  kesan: 'Prosa Bab 08 v2.1 — tadabbur kelas D7 dikembang (kanun psikologi Aminah: perkahwinan tak bertunaikan hasrat);
+    azan beat ditulis semula. Menunggu pembetulan/kelulusan seterusnya.'
+- id_keputusan: DISEMBER-BAB08-PROSA-KUNCI-089
+  tarikh: '2026-12-04'
+  keputusan: 'BAB 08 PROSA LULUS DAN DIKUNCI (00_cerita/BAHAGIAN_1/Bab08_IlmuBelanja.md; 6,803 patah, median 24,
+    pendek 12.8%). Pembetulan akhir: dialek naratif "pi bilik Nek" -> "pergi bilik Nek" (D8) — loghat dibenarkan
+    dalam dialog sahaja; sapuan penuh: 1 instance naratif dibetul, 3 dialog "pi" kekal. Auto-continue: mula cadangan
+    adegan Bab 09.'
+  kesan: 'Bab 08 = kanun penuh (adegan+plot+prosa). Seterusnya: cadangan Bab 09 (nota 2 Aminah "dari belakang, sekali
+    sahaja" ikut urutan 7 langkah intim v6).'
+- id_keputusan: DISEMBER-BAB09-CADANGAN-090
+  tarikh: '2026-12-04'
+  keputusan: 'CADANGAN ADEGAN BAB 09 "ILMU NOTA" (21-29 Mei 1996) — 8 jawapan pengarang: (1) lokasi Aminah = RUMAH
+    dia (kereta, serba salah tapi kemahuan mengatasi); (2) masa = Isnin 27 malam (pola Isnin); (3) Nazri hadiahkan
+    KERONGSANG cantik ganti peniti hilang — Aminah pakai SETIAP HARI selepas ini termasuk ketika elak (kanun objek:
+    elak ada had); (4) Farah = rumah dia + tape sewa SEMBILU II (bukan pondok; keluarga sewa; dia "tak fokus" kali
+    pertama); (5) akta Farah NAIK LAGI = penetrasi pertama Farah, wanita atas menonton sofa; (6) pertandingan daerah
+    = RABU (kelas catur diganti), 6 wakil, hanya Nazri juara, dipilih ke NEGERI, Rohani pengiring; (7) tajuk = "Ilmu
+    Nota"; (8) D2 = NAZRI SENGAJA KALAH semua pusingan pada Rohani (bukan mudah; jaga air muka dia depan pelajar;
+    tak tuntut hadiah pertaruhan) — Rohani nampak dan faham. D5 AMINAH PENUH: Nazri menuntut+merayu nota 2 -> kereta
+    -> rumah (suami keluar kawasan = PENCERAMAH POLITIK, kanun baharu) -> 3 seks berdiri pintu/dinding (salah satu
+    menghadap dinding, Nazri dari belakang = nota 2; 4 klimaks) -> mandi bersama 2 seks (3 klimaks) -> makan dari
+    peti ais (Aminah beri t-shirt SUAMI kepada Nazri, baju sekolah dalam beg plastik) -> cium -> sofa DOGGY terduduk
+    (Nazri: baju kekal, seluar ke lutut; Aminah: tanpa tudung, baju kurung labuh + kain diselak, seluar dalam ke
+    buku lali) LEDAKAN BESAR -> SEDAR KETAGIHAN zakar Nazri, mahu hari-hari -> TARIK BREK (taubat direserve Bab
+    11 ikut kanun arc; Bab 09 tiada taubat). D1: Farah senyum bangga kasut (Nazri terima dia teman wanita tanpa
+    persetujuan lisan/bertulis); Aminah asyik tersenyum bila pandang Nazri (kepuasan + terima kasih).'
+  kesan: 'Cadangan v2 dikomit (Cerita 053450a). Klimaks flag: Aminah 8 (4 berdiri + 3 mandi + 1 sofa), Farah 2,
+    Nazri 2+1 pancut luar. Suami Aminah = penceramah politik (kemas WATAK-035 semasa plot). "Farah video" garis
+    masa pindah ke 25 Mei. Menunggu lulus pengarang -> plot.'
+- id_keputusan: DISEMBER-BAB09-CADANGAN-091
+  tarikh: '2026-12-04'
+  keputusan: 'FLAG BAB 09 TERJAWAP + SEMAKAN PELAN. (1) Adegan seks Bab 09 SENSUAL + EXPLICIT wajib (perincian 5
+    komponen 079 + visual 087). (2) Keluarga Farah keluar = KENDURI RUMAH SAUDARA (Sabtu 25 petang). (3) SALAH TAPE:
+    bukan salah kedai video — tape video LUCAH tertukar sebab KESILAPAN FARAH; tape ditonton penonton sebelum dia
+    (Farah tak tahu siapa — MUNGKIN AYAH FARAH; benih tergantung) dan TERBIAR BERDEKATAN CASSETTE PLAYER; gabung
+    dengan Pelan draf "bapa lupa sorok". Kanun Pelan dimasukkan D4: NAZRI PEGANG TANGAN — jangan tutup, tengok;
+    JANJI RAHSIA DUA HALA selepas (Farah tak bercakap pasal seks). SEMAKAN PELAN MINGGUAN/GARIS MASA: kalendar 1996
+    semua hari betul; arc Aminah (09 dari belakang -> 10 sejadah -> 11 taubat) — realisasi ketagihan BERPINDAH dari
+    Bab 10 ke Bab 09, Bab 10 mendalamkan + benih taubat kekal; arc Farah (wayang 08 -> salah tape 09 -> PP hotel
+    10 -> rumah 11) — "filem aksi" draf ditukar SEMBILU II; arc Rohani tiada drift (tiada ciuman Bab 09); tangga
+    Nazri MULA FAHAM hujung. KONFLIK DIFLAG: (a) pertandingan daerah — Pelan draf Rabu 12 Jun Bab 12 vs arahan hari
+    ni Rabu 29 Mei Bab 09 (arahan menang; cadangan rework Bab 12 = janji menang NEGERI + bilik persalinan motivasi
+    — MENUNGGU KEPUTUSAN); (b) klimaks Aminah — draf 6x/5 posisi vs arahan 8 klimaks/6 seks (arahan menang).'
+  kesan: 'Cadangan v3 dikomit (Cerita 6792a84). Menunggu: lulus pengarang + keputusan rework Bab 12 -> plot.'
+- id_keputusan: DISEMBER-BAB09-CATUR-092
+  tarikh: '2026-12-04'
+  keputusan: 'PERJELARAN PERTANDINGAN CATUR (selesai konflik 091): RABU 29 MEI (Bab 09 D7) = PERTANDINGAN PILIHAN
+    SEKOLAH — antara 6 pelajar kelab catur; 5 gagal sebelum suku akhir; NAZRI MENANG = wakil tunggal sekolah; Rohani
+    pengiring. PERTANDINGAN DAERAH KECAL RABU 12 JUN (Bab 12 "Ilmu Daerah" — ikut Pelan Mingguan draf): Nazri juara
+    daerah mewakili sekolah, kebanggaan sekolah+daerah, dipilih mewakili daerah ke NEGERI (10 Julai), janji menang
+    daerah + bilik persalinan quickie motivasi kekal. Tiada rework Bab 12.'
+  kesan: 'JADUAL_CATUR_F1.md dikemas (tangga: Pilihan Sekolah -> Daerah -> Negeri -> Kebangsaan); cadangan Bab 09
+    v4 (D2/D7 diperjelar); Pelan Mingguan draf dikemas (baris 09 + nota arc 09). Cerita 5432764.'
+- id_keputusan: DISEMBER-BAB09-CADANGAN-KUNCI-093
+  tarikh: '2026-12-04'
+  keputusan: 'CADANGAN ADEGAN BAB 09 "ILMU NOTA" LULUS DAN DIKUNCI (v4; Cerita/review/Bab_09_Cadangan_Adegan.md).
+    Struktur D1-D7 kanun: D1 kasut+senyum Aminah; D2 Nazri sengaja kalah; D3 Farah rindu+ajak rumah; D4 salah tape
+    (penetrasi pertama Farah); D5 kereta->rumah Aminah 6 seks 8 klimaks + tarik brek; D6 kerongsang elak-ada-had;
+    D7 pilihan sekolah. AUTO-CONTINUE: plot Bab 09 DRAFT dibentang (Cerita/review/Bab_09_Plot.md) — keputusan muktamad
+    + jadual beat + semakan silang; 4 flag kecil: (a) pakaian D4 betul kepada baju harian (cadangan tertulis baju
+    sekolah, Sabtu di rumah); (b) D4 ditambah 2 posisi kecil ikut SEKS-041 >2 posisi (wanita atas kekal utama);
+    (c) agihan klimaks Aminah 4+3+1 dan Nazri 2 pancut luar; (d) azan Maghrib tenggelam + azan Isyak tangan-berhenti-atas-pinggan
+    semasa makan.'
+  kesan: Menunggu lulus plot pengarang -> prosa.
+- id_keputusan: DISEMBER-BAB09-PLOT-FLAG-094
+  tarikh: '2026-12-04'
+  keputusan: 'FLAG PLOT BAB 09 TERJAWAP (4 jawapan): (1) PAKAIAN D4: Farah baju kasual wanita muda + jeans. (2)
+    POSISI D4: 4 ADEGAN SEKS/POSISI MENGIKUT ADEGAN BIASA FILEM LUCAH (oral pada Farah -> blowjob Farah -> missionary
+    -> wanita atas menonton penutup; mereka ikut skrin satu per satu). (3) AGIHAN KLIMAKS D5 OK (Aminah 4+3+1=8;
+    Nazri 2 pancut luar malam + 1 pagi = 3). (4) STRUKTUR MALAM D5 DIBINA SEMULA: BEAT AZAN DIBUANG sepenuhnya;
+    seks sepanjang malam SEHINGGA SUBUH; SOLAT SUBUH BERJEMAAH (Nazri imam, Aminah belakang); SARAPAN bersama; DEEP
+    KISSING + BLOWJOB pagi sebelum PERGI SEKOLAH SAMA-SAMA (kereta Aminah); bila Nazri balik sekolah Selasa: NEK
+    ODAH TANYA "mana pergi semalam" -> NAZRI CERITA JUJUR -> NEK ODAH SENYUM sahaja (ganti line framing lama). Kanun
+    tambahan: bilik tidur/katil kahwin Aminah TIDAK dimasuki Bab 09 (malam berlaku ruang tamu/bilik air/dapur/sofa;
+    katil kahwin kekal tak tersentuh; sejadah signature Bab 10 di sekolah).'
+  kesan: Plot Bab 09 v2 dikomit (Cerita 441c613). Menunggu lulus plot -> prosa.
+- id_keputusan: DISEMBER-BAB09-PLOT-095
+  tarikh: '2026-12-05'
+  keputusan: 'TAMBAHAN KECIL PLOT BAB 09 DILULUSKAN PENGARANG ("setuju dengan tambahan kecil"): BILIK TIDUR / KATIL
+    KAHWIN AMINAH TIDAK DIMASUKI dalam Bab 09 — malam penuh berlaku di ruang tamu, bilik air, dapur + sofa sahaja;
+    katil kahwin kekal tak tersentuh; sejadah signature kekal Bab 10 (di sekolah). Kanun merentasi bab.'
+  kesan: Plot Bab 09 v2 lengkap. Menunggu "lulus" plot pengarang -> prosa.
+- id_keputusan: DISEMBER-BAB09-PLOT-KUNCI-096
+  tarikh: '2026-12-05'
+  keputusan: 'PLOT BAB 09 "ILMU NOTA" LULUS DAN DIKUNCI (v2; Cerita/review/Bab_09_Plot.md). Keputusan muktamad +
+    jadual beat D1-D7 kanun: D1 kasut+senyum; D2 sengaja kalah; D3 rindu+ajak; D4 salah tape 4 posisi ikut filem
+    lucah (penetrasi pertama Farah); D5 malam sehingga subuh (6 seks/8 klimaks + solat Subuh berjemaah Nazri imam
+    + sarapan + blowjob pagi + sekolah sama-sama) + tarik brek; D6 elak+kerongsang + Nek tanya->jujur->senyum; D7
+    pilihan sekolah. Katil kahwin tak tersentuh (095). AUTO-CONTINUE: prosa Bab 09 mula dijana (per adegan <=800
+    patah + semak kanun; bentang bab penuh sekali + LINK).'
+  kesan: Prosa DRAFT dalam 00_cerita/BAHAGIAN_1/Bab09_IlmuNota.md.
+- id_keputusan: DISEMBER-BAB09-PROSA-V2-097
+  tarikh: '2026-12-05'
+  keputusan: 'PEMBETULAN PENGARANG PROSA BAB 09: "banyak adegan seks semakin lama semakin gagal diterangkan secara
+    terperinci, jelas, visual dan sensual... cuba ditutup... banyak kanun tidak dirujuk". D4+D5 DITULIS SEMULA SEPENUHNYA
+    ikut kanun: (087) penetrasi eksplisit — zakar masuk faraj, sudut, kedalaman, basah; (081-signature) Farah BOGEL
+    PENUH + subang emas + rambut lepas + DIA YANG MULA/DIA YANG BERHENTI ("belum lagi") + arahan "macam dalam wayang
+    tadi"; Aminah istighfar SEPANJANG perbuatan bukan klimaks sahaja; 8 klimaks Aminah berbeza-beza (1 pintu, 2
+    dinding, 3+4 dari belakang, 5 pancuran, 6+7 tepi tabung, 8 sofa ledatan besar); Nazri 3 (2 pancut luar + 1 pagi
+    blowjob telan, dibangunkan penuh); beat Farah sentuh diri sendiri semasa tengok tape (arahan 090 yang terlepas)
+    dimasukkan; puki pelakon skrin "mula main puki dia" dimasukkan. PELAJARAN TETAP: WAJIB baca KANON_SIGNATURE_SEKS_WATAK.md
+    + projek/author-os-peraturan-intim.md SEBELUM jana adegan seks.'
+  kesan: 'Prosa v2: 7,113 patah, median 28. Menunggu pembetulan/kelulusan pengarang.'
+- id_keputusan: DISEMBER-MEKANISME-PATUH-098
+  tarikh: '2026-12-05'
+  keputusan: 'MEKANISME PEMATUHAN MEKIK DILULUSKAN PENARANG (3 keputusan): (1) LULUS arahan enjin baharu `pra-prosa
+    <bab>` (gabung SEMUA fail kanun relevan — plot, cadangan, signature seks, watak, lokasi, panduan semak — jadi
+    satu bundle WAJIB dibaca sebelum jana prosa) + `semak-beat <bab> <prosa> --keluaran` (banding dialog verbatim
+    + frasa tebal plot lawan prosa -> LAPORAN TUTUP ADA/TIADA/DIUBAH; laporan WAJIB dilampirkan pada setiap bentang
+    — tiada laporan, tiada bentang). Alat: 11_ALAT/kanun_prosa.py. (2) Ayat Nek Bab 09 = "Ayie pergi mana semalam?"
+    (kanun panggilan mengatasi draf plot; plot dikemas). (3) SEMUA penyelewengan prosa v2 dibetulkan ikut plot:
+    dialog tuntut nota 2 verbatim; D7 5 gagal tak sampai suku akhir; dialog ciptaan dibuang ("menunggu di negeri",
+    pengetua, "Mandi dulu", beat menangis, "Sik", "rendang").'
+  kesan: 'Audit 49/1/0; ujian 189/189. Peraturan bendera: semua tambahan/ubahan dari plot mesti disenaraikan dalam
+    bentang sebagai TAMBAHAN (perlu kelulusan). Protokol pasca-kompaksi: selepas pemampatan konteks, kerja bersambung
+    hanya selepas fail terkunci dibaca semula.'
+- id_keputusan: DISEMBER-ISTIGHFAR-PADAT-099
+  tarikh: '2026-12-05'
+  keputusan: 'PROSA BAB 08 DIPADAT + DIKUNCI SEMULA atas arahan pengarang ("laksana perubahan dan kunci semula selepas
+    perubahan"): ketumpatan istighfar 081 dipadatkan supaya setara v2.1 Bab 09 — istighfar SEPANJANG perbuatan D7
+    (bukan klimaks sahaja). 5 suntingan: P2 thrusting istighfar dalam nafas putus-putus; P3 thrusting ikut rentak
+    hentakan; P4 build serpihan ayat dalam hembusan; K2 dikemas "keluar dengan suara"; K4 dikemas "bukan lagi serpihan
+    dalam nafas". Tangga K1-K4 kekal. 6,805 -> 6,925 patah.'
+  kesan: 'Semak-bahasa AMARAN hanya ayat panjang asal 089 (kanun 072). Semak-beat 33/25 (bendera = label spesifikasi).
+    Audit Bab 08 (mekanisme 098) sebelum ini: LULUS 18/18 dialog. Kanun panggilan: plot Nek framing dikemas ke Ayie
+    (098).'
+- id_keputusan: DISEMBER-BAB09-PEMBETULAN-100
+  tarikh: '2026-12-05'
+  keputusan: 'PEMBETULAN BESAR BAB 09 (adegan+plot+prosa) atas arahan pengarang 5 Dis ("semak dan buat perubahan
+    untuk adegan+plot+prosa") — 6 blok. D2: perlawanan sebelum ini TERTUTUP (hanya berdua, tiada saksi); Rabu 22/5
+    = perlawanan PERTAMA depan pelajar; motivasi Nazri — sebelum ini mahu upah ciuman, kali ini TAK MAHU malukan
+    seorang cikgu (jaga air muka). D3: Farah ajak STUDY sahaja — tiada umum kenduri/tape di sekolah. D4: kenduri
+    didedahkan bila Nazri sampai + tanya keluarga (Guar Chempedak, balik malam); SEMBILU II = tape IBU Farah sewa
+    dari kedai tape SEMALAM; salah tape lucah -> Nazri pegang tangan + CIUM + "Biarkan. Rie nak tengok." -> Farah
+    gelisah -> Nazri tarik rapat + usap (mata atas skrin) + "Rie nak macam tu" -> Farah cium -> seks ikut filem
+    natural + blowjob (Nazri sofa, Farah berlutut) + visual bulu faraj/saiz-kedudukan tetek muda + AFTERCARE (kepala
+    atas bahu, bela rambut) + DAPUR bancuh air sama-sama + balik sebelum maghrib/keluarga. D5: kerongsang SEBELUM
+    kelas tadabbur (tanam benih) + nota tulisan tangan "I Love You" (senyum + tersipu); selepas kelas "Nak kunci
+    pintu?" -> "Tak nak" + pujuk nota belum tertunai + AYAT PANCING "takut nanti Ustazah yang rugi, tau. Saya cuma
+    nak tolong je." + ajak ikut kereta + "Betul-betul sayang Ustazah ke?" -> angguk; seks: makan malam -> sambung
+    -> ~3 PAGI TERTIDUR (ambil tenaga) -> bangun Subuh berjemaah (sedia ada); tambahan adegan kereta/ketibaan/makan
+    malam; seks baharu DITANGGUH ke malam perpisahan. D6: Selasa = AMINAH SEDAR KETAGIHAN (bukan elak); malam Selasa
+    = adegan SUAMI POV Aminah (tak ada perasaan, rasa bersalah, pancut <3 minit, zakar kecil, perbandingan suami
+    vs Nazri, ladang dibajak tak betul); Subuh Rabu = MENANGIS ATAS SEJADAH (mahu taubat, nafsu masih mahu); Rabu
+    = mula cuba ELAK + kerongsang masih dipakai/dijaga (elak ada had). D7: pertandingan sesama pelajar kelab catur
+    di sekolah — semua lawan Nazri, semua kalah setiap pusingan, TIADA suku akhir (daerah+ sahaja); Rohani BELUM
+    pengiring; profil pelajar: wanita bekas wakil sekolah tahun lepas + pemain sejak umur 6; selepas pelajar pulang:
+    kemas bilik catur -> ROHANI CIUM BIBIR (terima kasih jaga air muka + tahniah menang) deep kissing air liur saling
+    bertukar; "Cikgu bangga awak." kekal dalam adegan; van biru + pengiring DI BUANG.'
+  kesan: 'Prosa v2.1 -> v3.0: 7,024 -> 8,583 patah (DRAFT — belum diluluskan; KEDIAMAN BUKAN KELULUSAN). Plot Bab
+    09 dikemas (baris D2-D7 + struktur malam + nota Rohani); cadangan diberi nota Pembetulan-100; KANON_SIGNATURE_SEKS_WATAK:
+    tangga Rohani + ciuman bibir bilik catur (09) — Bab 12 perlu semak semula supaya tiada langkah menurun. Flag
+    4 kekal: TIADA azan dalam bab ini. Nek "Ayie" kekal Selasa malam.'
+- id_keputusan: DISEMBER-BAB09-KUNCI-101
+  tarikh: '2026-12-05'
+  keputusan: 'PROSA BAB 09 DILULUSKAN DENGAN PEMBETULAN + DIKUNCI atas arahan pengarang ("lulus dengan perubahan
+    di atas sebelum dikunci") — semakan pengarang 5 Dis, 12 suntingan: (1) kereta meluncur semakin jauh dari sekolah
+    (bukan "jalan ke rumah sekolah dia"); (2) bercampul -> bercampur; (3) dialog tuntut nota: "Tulis tu" -> "Rie,
+    nota tu…" — Aminah guna "Rie" (panggilan intim baharu, kanun); (4) seluar dalam Aminah sudah terlondeh ketika
+    P3 — "angkat kain labuh tu sekali lagi" sahaja; (5) istighfar triple P3 = KETERANGAN italik (bukan dialog) +
+    BEAT BAHARU: Aminah rasa inilah nikmat sebenar yang dia cari selama ini dari nota — yang tak pernah dia rasa/dapat
+    sebelum ini; P1 dalam nafas turut italik; bisik (P2) / keluar suara (P4, P6) kekal dialog bertanda kutip; (6)
+    "Cikgu tak nak lambat" -> "Ustazah tak nak lambat" (Aminah tentang diri sendiri); (7) anakhronisme dibuang:
+    "sejak dia balik dari UK" (era: masih Tingkatan 6, London belum berlaku) -> "selama ini"; (8) nota produksi
+    suku akhir/separuh akhir DIBUANG dari prosa — maklumat kerja produksi, pembaca tak perlu tahu; (9) format pertandingan
+    D7 = WINNER-STAY: pemenang kekal di meja, pencabar datang satu persatu — Nazri menang perlawanan pertama dan
+    tak pernah bangun dari kerusi; 5 pencabar, semua kalah; (10) frontmatter prosa -> KANUN.'
+  kesan: 'Prosa v3.0 -> v3.1 KANUN (~8,580 patah). KONVENSYEN NOMBOR disahkan (pertanyaan pengarang): nombor dalam
+    naratif DIEJA ("dua belas Jun", "tingkatan enam", "pukul tiga pagi", "dua puluh minit"); numeral kekal untuk
+    tahun (1996) dan frontmatter — prosa sudah patuh sepenuhnya, tiada perubahan diperlukan. Plot dikemas: D7 winner-stay,
+    panggilan Aminah -> "Rie" intim, peraturan italik istighfar, baris elak Rohani (bibir 09, seterusnya bilik persalinan
+    12 SEMAK) + sejadah (rumah D6 dibenarkan vs signature sekolah Bab 10) dikemas. Seterusnya: cadangan Bab 10.'
+- id_keputusan: DISEMBER-BAB10-CADANGAN-102
+  tarikh: '2026-12-05'
+  keputusan: 'KEPUTUSAN PENGENALAN BAB 10 — jawapan pengarang atas 6 soalan cadangan (5 Dis): (Q2) SAH — trip motivasi
+    USM Minden Pulau Pinang 2H1M hujung minggu (Jumaat 31/5 hingga Sabtu 1/6), hotel murah Georgetown, bilik berkembar
+    2 pelajar, dinner kumpulan 19:00-22:00. (Q3) LULUS — sejadah 3 POSISI: missionary + WANITA ATAS + doggy atas
+    sejadah. KANUN BARU: wanita atas = Aminah bertelekung TANPA seurat benang di bawah telekung; prosa wajib visual
+    penuh: bentuk tubuh, keadaan tubuh, kedudukan pakaian, lentukan badan, sudut, bulu, puting, warna kulit. (Q4)
+    LULUS — Aminah 4x klimaks; Nazri pancut luar ATAS TELEKUNG PUTIH. (Q5) LULUS + KANUN BARU — polaroid di hotel
+    Bab 10 = kenang-kenangan mereka berdua: Nazri simpan (a) gambar Farah bogel, (b) gambar close-up tetek hingga
+    segitiga larangan TANPA wajah + TANPA kaki (fokus tetek dan faraj). TIADA BENIH LONDON: Farah akan terima tawaran
+    belajar DAHULU dan tinggalkan Nazri TANPA TAHU Nazri dapat ke London — bekal London Farah DIMANSUHKAN (signature
+    081 dikemas). (Q6) MASUK — beat koridor: suara pelajar lalu tengah seks hotel, beku seketika. (Q1) TERTUNDA
+    — tajuk: pengarang minta sekurang-kurangnya 5 alternatif selain Ilmu Jauh; keputusan menunggu.'
+  kesan: 'KANON_SIGNATURE_SEKS_WATAK.md dikemas: Farah — polaroid kenang-kenangan, tiada bekal London, Farah pergi
+    dahulu tanpa tahu; Aminah — sejadah 3 posisi + telekung tanpa benang + visual wajib + pancut atas telekung +
+    4x klimaks; jadual bekal + nota jambatan dikemas. Bab_10_Cadangan_Adegan.md dikemas: keputusan direkod, polaroid
+    beat masuk D3, visual spec masuk D6, koridor SAH. Memori (peraturan intim + MEMORY.md) dikemas. Seterusnya:
+    pengarang pilih tajuk, kemudian plot stage Bab 10.'
+- id_keputusan: DISEMBER-BAB10-TAJUK-103
+  tarikh: '2026-12-05'
+  keputusan: 'TAJUK BAB 10 = ILMU RAHSIA — pilihan pengarang atas senarai 6 alternatif + Ilmu Jauh. Rasional tema
+    pengarang (KANUN TEMA): bukan sekadar rahsia seks mereka, tetapi RAHSIA NIKMAT SEKS YANG MEREKA CARI + RAHSIA
+    YANG MEREKA TIDAK TAHU + RAHSIA SELEPAS ITU (taubat dan pergi). Empat lapisan rahsia jadi rangka tema bab: (1)
+    rahsia perbuatan — trip dirancang senyap, demam pura-pura, malam hotel, sejadah; (2) rahsia nikmat yang dicari
+    — Farah cari kawal + kenangan, Aminah cari yang suami tak pernah beri (088); (3) rahsia yang tak diketahui —
+    Nazri tak faham kekuatan ilmu, Nek tahu tanpa berkata, Aminah tak tahu betapa hanyut dia sehingga malam sejadah;
+    (4) rahsia selepas itu — benih taubat (Bab 11), Farah pergi dahulu tanpa tahu London (102).'
+  kesan: Bab_10_Cadangan_Adegan.md dikemas (tajuk definitif, Q1 LULUS). Bab_10_Plot.md DRAFT ditulis mengikut cadangan
+    LULUS 102 + tajuk 103 — menunggu semakan + kunci plot pengarang sebelum pra-prosa (098) dan janaan prosa.
+- id_keputusan: DISEMBER-BAB10-PLOT-104
+  tarikh: '2026-12-05'
+  keputusan: 'PEMBETULAN PLOT BAB 10 (17 item, pengarang 5 Dis — plot v2): (1) DUIT SAKU NEK = RM50 (bukan RM10).
+    (2) DIALOG NEK VERBATIM: "Ayie nak pi jalan jauh, jaga sekali ilmu tu. Ilmu ni macam bayang — mana Ayie pi,
+    dia ikut. Jaga bayang tu; jangan bagi bayang tu jaga Ayie." (3) DIALOG FARAH USM VERBATIM: "Seronok kalau dapat
+    masuk universiti." (4) D2 lif: satu pandangan + GELENGKAN KEPALA, tiada ayat. (5) D3 alasan Nazri = KENYANG
+    LAGI + kerja sekolah tertunggak. (6) DIALOG PEMBUKA FARAH DI PINTU VERBATIM: "Semua orang dah pergi makan. Farah
+    rindu dekat Rie." (7) P4 tingkap: beat ORANG LALU LALANG di luar hotel — Farah+Nazri LEBIH TERANSANG, sensasi
+    macam seks di tempat awam. (8) P5: Farah tengok tubuh Nazri — saiz + panjang zakar, TERKESAN; dialog jenaka:
+    "Boleh bagi Farah pinjam benda ni selalu tak?" (rujuk zakar Nazri). (9) POLAROID TAMBAH: gambar Nazri bogel
+    + gambar zakar Nazri = SIMPANAN FARAH (jumlah 4 gambar: Nazri simpan Farah bogel + close-up tetek-faraj; Farah
+    simpan Nazri bogel + zakar). (10) D4 bas: Farah tidur atas bahu + tangan Nazri peluk pinggang, jari DALAM baju
+    usap tetek; Farah biarkan + tidur. (11) D6 = SOLAT MAGHRIB (bukan sunat): Aminah dah lewat, berlari ambil wuduk,
+    kembali terkejut Nazri masih menunggu; Nazri nak cakap sesuatu; Aminah "Maghrib dulu"; SOLAT BERDUA SAHAJA dalam
+    bilik PI — NAZRI IMAM, Aminah belakang. (12) SEKUEN SELEPAS SOLAT: selesai salam + zikir, Nazri pusing hadap
+    Aminah; AMINAH SALAM TANGAN MACAM ISTERI HABIS SOLAT SALAM TANGAN IMAMNYA; Nazri tarik perlahan + CIUM DAHI;
+    soalan yang nak ditanya bertukar jadi perbuatan; SALAM DULU BARU CIUM DAHI. (13) AMINAH SEDAR: dia DAH cuba
+    bertaubat tetapi malam itu GAGAL; lepas ini dia akan usaha taubat dengan lebih lagi. (14) D7 telekung dibasuh:
+    dalam kepala Aminah sentiasa teringat seks dengan Nazri + macam mana layanan seks suami; kemahuan teruskan lawan
+    berhenti berperang; KEMAHUAN BERHENTI MENANG malam itu dalam fikirannya. (15) KELAS CATUR: pelajar lain juga
+    berlatih, Rohani bantu semua tapi FOKUS pada Nazri sebagai wakil sekolah (jangan abaikan pelajar lain). (16)
+    DIALOG ROHANI VERBATIM: "Rabu depan perlawanan peringkat daerah, semua pemain catur terbaik sekolah ada, awak
+    kena menang, pelajar lain yang ada kesempatan boleh datang tengok sama. Cikgu dengan Nazri ada disana. Cikgu
+    nak tengok sekolah kita menang — nak tengok Nazri menang." (17) BINA LOK-026 SEKARANG (bukan semasa prosa):
+    hotel Georgetown dengan elemen cadar, selimut, meja kerusi, pemandangan luar tingkap, cahaya+bunyi — ringkas
+    dalam prosa tetapi digunakan dalam adegan seks.'
+  kesan: Plot v2 dikemas (Bab_10_Plot.md). LOK-026_hotel_murah_georgetown_pulau_pinang.yaml DIBINA (zon pulau_pinang
+    baharu) + PANDUAN_LOKASI.yaml dikemas (LOK-023/024/025/026 masuk indeks — jurang lama dibaiki; kini 25 entri).
+    Solat Maghrib Nazri imam = echo Subuh Bab 09; tiada solat dibatalkan (087 kekal). Plot menunggu KUNCI pengarang
+    sebelum pra-prosa (098) dan janaan.
+- id_keputusan: DISEMBER-BAB10-PLOT-105
+  tarikh: '2026-12-05'
+  keputusan: 'PLOT BAB 10 ILMU RAHSIA — LULUS DAN KUNCI (plot v2, selepas pembetulan 104). 7 adegan D1-D7, Khamis
+    30 Mei -> Rabu 5 Jun 1996. Kanun plot: trip motivasi USM PP (Jumaat-Sabtu, hotel berkembar, dinner 19:00-22:00);
+    D3 hotel 5 posisi + polaroid 4 gambar (Nazri simpan Farah bogel + close-up tetek-faraj; Farah simpan Nazri bogel
+    + zakar) + beat koridor + beat tingkap teransang; D6 sejadah 3 posisi (solat Maghrib berdua NAZRI IMAM -> salam
+    tangan macam isteri -> cium dahi -> pandang mata -> jatuh; telekung TANPA seurat benang; pancut ATAS TELEKUNG
+    PUTIH; Aminah x4 klimaks; sedia cuba bertaubat tapi gagal, akan usaha lagi); D7 telekung dibasuh (kemahuan berhenti
+    menang malam itu) + kelas catur (pelajar lain berlatih, fokus Nazri, dialog daerah verbatim). Dialog verbatim
+    104 kekal: Nek (RM50, pi jalan jauh), Farah (seronok universiti; semua orang dah pergi makan; pinjam benda ni),
+    Rohani (peringkat daerah).'
+  kesan: 'Plot DIKUNCI — jangan ubah tanpa arahan pengarang. Pra-prosa (098) dijalankan: bundle kanun wajib digabung
+    sebelum jana. Janaan prosa boleh bermula: <=800 patah/adegan + semak kanun selepas setiap adegan (057); bentang
+    bab penuh SEKALI sahaja dengan LINK (062).'
+- id_keputusan: DISEMBER-BAB09-BUKA-106
+  tarikh: '2026-12-06'
+  keputusan: 'BAB 09 DIBUKA KUNCI atas arahan pengarang untuk JANA SEMULA dengan enjin v1.6. Semua adegan/plot/prosa
+    Bab 09 dikerja semula melalui aliran v1.6; prosa lama (8,608 patah, DIKUNCI 096/100/101) diarkib sebagai rujukan
+    v1 dan TIDAK lagi mengikat. BAB 10 DITANGGUHKAN — pengarang akan kembali kemudian untuk memperbaiki; prosa D1-D7
+    kekal di repo tanpa kelulusan. Turut diarahkan: audit keadaan dinamik enjin (umur, ekonomi, hubungan, pembangunan
+    watak, memori/kenangan intim, flashback, perubahan ikut masa) — laporan diserahkan kepada pengarang.'
+  kesan: 'Jangan rujuk prosa lama Bab 09 sebagai kanun. Regen menunggu pengaktifan enjin (kunci pengarang Ed25519
+    + asas + jam induk). Prasyarat regen betul: backfill peristiwa Bab 07-08 (hubungan Nazri-Aminah pasca Ilmu Belanja,
+    tangga istighfar, keadaan intim) supaya pakej konteks v1.6 bawa keadaan SEBENAR Jun 1996, bukan baseline 28
+    Feb 1996.'

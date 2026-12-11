@@ -1,7 +1,51 @@
 id_dokumen: KEPUTUSAN-PENGARANG
-status: DILULUSKAN_DAN_DIKUNCI
+status: AKTIF
 kuasa_rujukan: PENGGUNA
+nota_kepala: LEJAR AKTIF — entri sebelum DISEMBER-AUDIT-DINAMIK-107 berada di 09_REKOD/SEJARAH/KEPUTUSAN_PENGARANG_SEJARAH.yaml;
+  janaan rujuk fail arkib untuk sebab dan rasional.
+skema:
+  id_keputusan: DISEMBER-000
+  soalan: ''
+  jawapan: ''
+  rasional: ''
+  diputuskan_pada: null
+  mempengaruhi: []
+tarikh_kelulusan: '2026-11-28'
+diluluskan_oleh: pengarang (N N) — kelulusan sembang 3 Okt 2026
 keputusan:
+- id_keputusan: DISEMBER-AUDIT-DINAMIK-107
+  tarikh: '2026-12-06'
+  keputusan: 'JAWAPAN AUDIT KEADAAN DINAMIK daripada pengarang (sembang ~03:56): (1) EKONOMI WATAK dinamik — Nazri
+    pada 28 Feb 1996 hanya memiliki apa yang ada dalam prosa sejak Bab 01; pertambahan direkod sebagai transaksi
+    kekal: baju sekolah dibeli Halimah + kasut Power dibeli Farah (backfill); masa depan — aviator Rayban dibeli
+    Rohani + duit bekal London — direkod bila bab dia berlaku; semua mesti diambil kira oleh enjin. (2) MEMORI +
+    KENANGAN INTIM — backfill status keintiman dan memori watak dari 28 Feb 1996 hingga terkini. (3) SIAPA TAHU
+    APA — Nek Odah berkemungkinan tahu segalanya (Nazri jujur, tidak menipu dia); hubungan Nazri dengan watak lain
+    banyak disorokkan antara satu sama lain; Rozita tahu Habibah di rumah Nek Odah dan cemburu; backfill dari 28
+    Feb 1996. (4) FLASHBACK — sokongan diperlukan: contoh F3 selepas Nazri pulang dari London dan jumpa semula Rozita
+    (usia +4 tahun), teringat seks mereka, masuk melalui pintu belakang, seks belakang pintu bilik tidur — memori
+    episodik mesti bawa butiran untuk rujukan semula.'
+  kesan: Backfill transaksi Bab 01-08 mesti rangkum ekonomi + memori intim + pengetahuan (bukan hubungan sahaja).
+    KEADAAN_EKONOMI + KEADAAN_WATAK.sumber_daya + MEMORI_EPISOD + MATRIKS_PENGETAHUAN + KEADAAN_KESINAMBUNGAN_ADEGAN_INTIM
+    diisi melalui urus niaga bertandatangan pengarang. Adegan masa depan (Rayban Rohani, bekal London, F3 pintu
+    belakang Rozita) akan membaca keadaan ini.
+- id_keputusan: DISEMBER-PETA-FELDA-108
+  tarikh: '2026-12-09'
+  keputusan: 'PETA PENEMPATAN FELDA v6.0. Enam rumah diberi ID lot R001 Nek Odah, R003 Rozita, R024 Naimah, R042
+    Habibah, R132 Halimah dan R151 Wahida; 120 lot tersusun Blok 3/2/1, Lorong 1/2. GP-01: tingkap B2 Nazri langsung
+    tidak kelihatan dari R003; keputusan garis pandang KEPUTUSAN-055 diganti secara khusus oleh keputusan pengarang
+    ini, tanpa memadam sejarah. LOK-005 Masjid Al-Awab ialah surau pada koordinat (190,221). Megat kekal suami Halimah
+    dan tidur di B1 R132 apabila pulang bermalam, bukan penghuni tetap pada setiap malam. Pasangan Wahida di R151
+    bersyarat; identiti dan kehadirannya dalam pemetaan belum diputuskan. Status R001 selepas Nazri ke London belum
+    diputuskan; jangan tetapkan rumah kosong atau kematian Nek Odah sebagai peristiwa yang telah berlaku. Bahagian
+    2 belum bermula; status masa hadapan hanya nota kerja.'
+  kesan:
+  - 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+  - 02_KANON/PANDUAN_LOKASI.yaml
+  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-001..LOK-010
+  - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-005_HALIMAH.yaml
+  status: PETA_KANON_BAHARU; FASA_MASA_DEPAN_BERSYARAT
 - id_keputusan: DISEMBER-KRONOLOGI-111
   tarikh: '2026-12-11'
   keputusan: KOREKTIF IDENTITI. Arwah suami Nek Odah ialah HAJI NORDIN, meninggal September 1988; Nazri pindah ke
@@ -111,12 +155,27 @@ keputusan:
   - Cerita/README.md
   - 00_KAWALAN/DAFTAR_FAIL.yaml
   - MANIFEST_SHA256.json
-skema:
-  id_keputusan: DISEMBER-000
-  soalan: ''
-  jawapan: ''
-  rasional: ''
-  diputuskan_pada: null
-  mempengaruhi: []
-tarikh_kelulusan: '2026-11-28'
-diluluskan_oleh: pengarang (N N) — kelulusan sembang 3 Okt 2026
+- id_keputusan: DISEMBER-WATAK-117
+  tarikh: '2026-12-11'
+  keputusan: ARC NORMAH — SYAK SAHAJA (direkod lewat; kandungan dari DISEMBER-PENUNGGU-003 C4). Normah TIDAK AKAN
+    DIBERITAHU dan tidak mengetahui kebenaran; dia hanya MENGGESYAKI. Dia berdepan Nazri dan Habibah; kedua-duanya
+    berdalih dan tidak memberi jawapan. Perkara kekal menggantung selama-lamanya sebagai rahsia dua watak daripada
+    satu. Mengganti keputusan lama yang menyatakan Normah tidak tahu langsung tanpa konfrontasi.
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C4
+  mempengaruhi:
+  - 02_KANON/ARC_WATAK/ARC-HABIBAH-NORMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-012_NORMAH.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml
+- id_keputusan: DISEMBER-LEJAR-122
+  tarikh: '2026-12-11'
+  keputusan: 'LEJAR DIPECAH KEPADA AKTIF + SEJARAH. Lejar penuh 141 entri dipulihkan daripada Git komit aa7bf48:
+    entri 021-106 (138) ke 09_REKOD/SEJARAH/KEPUTUSAN_PENGARANG_SEJARAH.yaml sebagai ARKIB SEJARAH; entri 107-111
+    kekal AKTIF bersama entri 112-121 dan SEKS-041v2. Tiada entri dipadam. Arkib membawa nota kepala "ARKIB SEJARAH
+    — bukan kanun aktif"; aktif membawa nota "LEJAR AKTIF — janaan rujuk fail arkib untuk sebab/rasional". PEMULIHAN:
+    lejar pernah susut 148,370 → 7,773 bait kerana C2 menggelung semula fail dengan dua entri sahaja dan penambahan
+    berikutnya tidak memulihkan yang lama. Punca ditemui pada V1 DISEMBER-PENUNGGU-004; entri 0-108 dipulihkan daripada
+    komit aa7bf48. Entri DISEMBER-WATAK-117 yang tidak pernah direkod ditambah.'
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-004 V1
+  mempengaruhi:
+  - 01_PROJEK/KEPUTUSAN_PENGARANG.yaml
+  - 09_REKOD/SEJARAH/KEPUTUSAN_PENGARANG_SEJARAH.yaml

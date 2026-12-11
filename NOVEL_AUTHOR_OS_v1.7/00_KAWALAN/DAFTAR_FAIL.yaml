@@ -4200,6 +4200,15 @@ senarai_fail:
   dirujuk_oleh:
   - 09_REKOD/SEJARAH/BACA_DAHULU.md
   - 11_ALAT/kitar_hayat_artifak.py
+- id_dokumen: FAIL-09-REKOD-SEJARAH-KEPUTUSAN-PENGARANG-SEJARAH-YAML
+  laluan_fail: 09_REKOD/SEJARAH/KEPUTUSAN_PENGARANG_SEJARAH.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/SEJARAH/BACA_DAHULU.md
 - id_dokumen: FAIL-09-REKOD-SEJARAH-LAPORAN-PELAKSANAAN-NASKHAH-RINTIS-KONTEKS-PENYUSUNAN-AUDIT-YAML
   laluan_fail: 09_REKOD/SEJARAH/LAPORAN_PELAKSANAAN_NASKHAH/RINTIS-KONTEKS-PENYUSUNAN__audit.yaml
   kelas_kandungan: TIDAK_DIKELASKAN
