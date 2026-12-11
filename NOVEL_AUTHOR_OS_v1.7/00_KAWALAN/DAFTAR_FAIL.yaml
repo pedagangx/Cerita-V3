@@ -1606,6 +1606,15 @@ senarai_fail:
   - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
   - 04_ENJIN/07_ENJIN_PLOT_TERPERINCI.yaml
   - 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
+- id_dokumen: FAIL-02-KANON-TANGGA-KEINTIMAN-YAML
+  laluan_fail: 02_KANON/TANGGA_KEINTIMAN.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-02-KANON-ARKIB-BACA-DAHULU-MD
   laluan_fail: 02_KANON/_ARKIB/BACA_DAHULU.md
   kelas_kandungan: DOKUMENTASI

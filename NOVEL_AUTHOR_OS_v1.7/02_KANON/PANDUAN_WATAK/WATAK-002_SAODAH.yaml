@@ -4,8 +4,8 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
-  nama_panggilan: Nek Odah
+  nama_penuh: Saodah
+  nama_panggilan: Nek Odah (dalam prosa sentiasa Nek Odah, bukan "Nek" sahaja)
   kelahiran_tarikh: '1928-01-12'
   rekaan: true
   jantina: perempuan

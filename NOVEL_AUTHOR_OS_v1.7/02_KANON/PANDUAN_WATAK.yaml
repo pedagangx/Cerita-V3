@@ -16,7 +16,7 @@ senarai_watak:
     - pewaris ilmu
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
   WATAK-002:
-    nama_penuh: Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
+    nama_penuh: Saodah
     nama_panggilan: Nek Odah
     kelas: PENTING
     peranan:
@@ -347,7 +347,7 @@ senarai_watak:
     - adik-adik di rumah / kampung
     - sampingan
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-041_HAJAR.yaml
-    syarat_naik: cukup 18 pada 20 Julai 2003 — era Bahagian 6
+    syarat_naik: cukup 18 pada 20 Julai 2003 — era Bahagian 5
 skema_watak:
   id_watak: WATAK-000
   rekaan: true

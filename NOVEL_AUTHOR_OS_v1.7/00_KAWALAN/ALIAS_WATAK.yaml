@@ -1,8 +1,9 @@
 id_dokumen: ALIAS-WATAK
 status: AKTIF
-nota: Dijana daripada nama_penuh setiap dosier. Satu kunci = satu nama peribadi unik. Alias dipakai untuk padanan
-  carian; bukan gelaran naratif.
+nota: Satu kunci = satu watak. Nama peribadi unik sahaja; nama keluarga yang dikongsi (Megat, Nordin, Osman, Razali,
+  Salim, Nur) memakai kunci kompaun.
 alias:
+  abangzam: WATAK-039
   ahmad: WATAK-016
   aisyah: WATAK-038
   alia: WATAK-021
@@ -10,10 +11,14 @@ alias:
   amirah: WATAK-015
   angela: WATAK-017
   balqis: WATAK-040
-  bukan: WATAK-002
+  cikgurohani: WATAK-008
+  cikgusuraya: WATAK-026
+  claris: WATAK-019
   clarissa: WATAK-019
   clarke: WATAK-014
-  dalam: WATAK-002
+  datinmariana: WATAK-022
+  drangela: WATAK-017
+  drroslina: WATAK-016
   farah: WATAK-010
   faridah: WATAK-033
   goh: WATAK-020
@@ -25,33 +30,64 @@ alias:
   hashimah: WATAK-023
   ismail: WATAK-009
   jalil: WATAK-029
+  kakaisyah: WATAK-038
+  kakalia: WATAK-021
+  kakida: WATAK-007
+  kakita: WATAK-004
+  kaknaimah: WATAK-006
+  kakqis: WATAK-040
   lim: WATAK-036
+  lina: WATAK-011
   lokman: WATAK-028
+  maggie: WATAK-013
+  mah: WATAK-012
+  mak: WATAK-003
+  makcikbibah: WATAK-005
+  makngah: WATAK-023
   marcus: WATAK-036
   margaret: WATAK-013
   mariana: WATAK-022
+  megat_001: WATAK-001
+  megat_006: WATAK-006
+  megat_024: WATAK-024
+  megat_025: WATAK-025
+  megat_032: WATAK-032
   naimah: WATAK-006
   najmi: WATAK-025
   najmuddin: WATAK-024
+  nat: WATAK-020
   natalie: WATAK-020
   nazri: WATAK-001
+  nordin_003: WATAK-003
+  nordin_023: WATAK-023
+  nordin_034: WATAK-034
   normah: WATAK-012
-  odah: WATAK-002
+  nur_015: WATAK-015
+  nur_021: WATAK-021
+  nuramirah: WATAK-015
   okonkwo: WATAK-017
-  prosa: WATAK-002
+  osman_007: WATAK-007
+  osman_035: WATAK-035
+  pakhaji: WATAK-035
+  pakrashid: WATAK-030
   rashid: WATAK-030
   razak: WATAK-010
+  razali_015: WATAK-015
+  razali_021: WATAK-021
+  razali_037: WATAK-037
+  rie: WATAK-001
   rohani: WATAK-008
   roslina: WATAK-016
   rozita: WATAK-004
-  sahaja: WATAK-002
+  salim_011: WATAK-011
+  salim_027: WATAK-027
   salina: WATAK-011
   saodah: WATAK-002
-  sentiasa: WATAK-002
   sophia: WATAK-014
   suraya: WATAK-026
   tan: WATAK-019
   tanaka: WATAK-018
+  ustazahaminah: WATAK-009
   wahida: WATAK-007
   yuki: WATAK-018
   yusuf: WATAK-008

@@ -1,0 +1,66 @@
+id_dokumen: KANON-TANGGA-KEINTIMAN
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: DISEMBER-PENUNGGU-005 A4a
+tujuan: >-
+  Sepuluh anak tangga keintiman. Tangga diukur pada dua paksi berasingan (Nazri dan wanita)
+  kerana asimetri ilmu: dia tahu lebih awal dan mengawal rentak.
+peraturan_umum:
+  - Tangga ialah alat perancang adegan, bukan peristiwa dengan sendirinya.
+  - Hanya T7 bertanda PERISTIWA BERKANUN dan mesti dicatat dalam LEJAR_PERISTIWA.
+  - T10 ialah konsekuensi penuh; enjin tidak mencipta T10, hanya pengarang.
+  - Dwi-tangga wajib: tahap_nazri dan tahap_wanita dijejak berasingan.
+
+tangga:
+  T1:
+    nama: Kekosongan
+    maksud: status quo, kesunyian, ruang yang belum diisi
+    undur: dibenarkan
+  T2:
+    nama: Kehadiran emosi
+    maksud: kerentanan dan keperluan mula kelihatan
+    undur: dibenarkan
+  T3:
+    nama: Kehadiran fizikal domestik
+    maksud: berkongsi ruang dan rutin tanpa tujuan intim
+    undur: dibenarkan
+  T4:
+    nama: Pemerhatian tidak sedar
+    maksud: salah satu pihak diperhatikan tanpa dia tahu
+    undur: dibenarkan
+  T5:
+    nama: Pemerhatian sedar
+    maksud: kedua-dua tahu sedang diperhatikan
+    undur: dibenarkan
+  T6:
+    nama: Sentuhan tidak sengaja
+    maksud: sentuhan berlaku dan KEDUA-DUA sedar
+    undur: dibenarkan
+  T7:
+    nama: Sentuhan diakui
+    maksud: sentuhan diterima secara terbuka
+    undur: dibenarkan
+    peristiwa_berkanun: true
+  T8:
+    nama: Adegan intim separuh
+    maksud: berhenti sebelum puncak; jagaan selepas WAJIB
+    undur: dibenarkan dengan brek lebih tajam
+  T9:
+    nama: Adegan intim penuh
+    maksud: sampai puncak
+    undur: TIADA
+  T10:
+    nama: Konsekuensi penuh
+    maksud: kesan yang mengubah hidup — mengandung, diketahui, diceraikan
+    undur: TIADA
+    kuasa: pengarang sahaja
+
+pemetaan_skor:
+  '0-20': T1-T2
+  '20-40': T3-T4
+  '40-60': T5-T6
+  '60-75': T7
+  '75-85': T8
+  '85-90': T9
+  '90-100': T10
