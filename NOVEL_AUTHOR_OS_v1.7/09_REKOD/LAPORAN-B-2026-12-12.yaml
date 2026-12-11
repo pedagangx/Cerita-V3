@@ -1,0 +1,98 @@
+id_laporan: LAPORAN-B-2026-12-12
+masa: 2026-12-12T04:45+08:00
+kuasa: DISEMBER-PENUNGGU-005 Bahagian B — baca dan lapor, TIADA suntingan
+status: LAPOR
+B1:
+  fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+  saiz_bait: 7700
+  status_fail: DILULUSKAN_DAN_DIKUNCI 2026-11-28
+  percanggahan_dalaman:
+  - id: B1-a
+    tajuk: klimaks berkali-kali vs formula berangka
+    bukti: klimaks_wanita "SEMUA wanita dewasa klimaks BERKALI-KALI" vs formula_klimaks_wanita posisi+2
+    kesan: '"Berkali-kali" tiada angka; formula ada angka. Dua takrif untuk perkara sama.'
+  - id: B1-b
+    tajuk: dua blok panjang bab
+    bukti: cadangan_panjang_bab (adegan_maks 800) vs panjang_bab (tiada maks_mutlak)
+    kesan: Dua kunci mengikat perkara sama dengan peraturan berbeza.
+  - id: B1-c
+    tajuk: kontraseptif lalai tiada + cecair lalai dalam
+    bukti: kontraseptif.lalai "tiada perlindungan"; cecair.lalai "dalam"; tiada kunci kehamilan
+    kesan: Setiap adegan penuh berisiko hamil tetapi tiada arc kehamilan berkanun.
+  selaras: resolusi_persetujuan sepadan semangat TANGGA (detik boleh berhenti).
+B2:
+  fail: 00_KAWALAN/MATRIKS_PANGGILAN.yaml
+  temuan:
+  - id: B2-a
+    bukti: WATAK-033 tersenarai dua kali dalam kunci keluarga
+  - id: B2-b
+    bukti: Habibah (005) dan Rozita (004) dalam keluarga "selepas intim pertama" sedangkan jiran
+  - id: B2-c
+    bukti: WATAK-012 Normah dalam keluarga; dia anak Habibah, bukan keluarga Nazri
+  kekuatan: 'catatan_pembetulan betul: Mak Cik dilarang semasa intim (Faridah).'
+B3:
+  fail: 02_KANON/ARC_WATAK
+  bilangan: 17
+  senarai: ARC-001..010, 012, 015, 021, 023, 032, 033, ARC-HABIBAH-NORMAH
+  corak: ARC wujud untuk watak berulang, bukan sekali muncul. Konsisten.
+B4:
+  peraturan_baku: 06_BAHAN_RUJUKAN/BAHASA/PERATURAN_BAKU_V16.yaml versi 1.6.0, 8 peraturan regex, sumber
+    eseminar.dbp.gov.my
+  folder_bahasa: 3 fail + 15 profil dialek
+  nota: Nama V16 perlu ditukar selepas pengesahan pengarang.
+B5:
+  panduan_pov: nama sebenar panduan-sudut-pandangan.md (arahan sebut panduan-pov.md)
+  sudut_pandangan_dan_kala: tiada fail tepat; calon 00_KAWALAN/SUDUT_PANDANGAN_DAN_KALA.yaml — perlu pengesahan
+B6:
+  kontrak_kandungan: tiada fail tepat; calon 00_KAWALAN/KONTRAK_KELUARAN_V16.yaml
+B7:
+  bilangan_kemunculan: 8
+  dalam_kanun_aktif: 7
+  lokasi: KANON_SIGNATURE_SEKS_WATAK:115, WATAK-008:77,86, WATAK-009:31,73, KEADAAN_HUBUNGAN:21,24, RUNDINGAN-P2:36
+  penilaian: DISEMBER-BUTIRAN-AKHIR-082 wujud dalam arkib. Rujukan sah tetapi singkatan tanpa awalan tidak
+    konsisten.
+B8:
+  pautan_md_rosak: 0
+  fail_yatim: 0
+  daftar: 571
+  nota: B8 mengira pautan markdown; A04 mengira rujukan YAML/Python — skop berbeza.
+B9:
+  jumlah_fail: 86
+  BAHASA: 20 fail, kanun
+  KEINTIMAN_DEWASA: 16 fail, kanun
+  PERSEKITARAN: 3 fail, rujukan
+  SENI_PENCERITAAN: 43 fail, campur ~15 kanun ~28 rujukan
+  TEKNIK_PENULISAN: 3 fail, rujukan
+  UMUM: 2 fail, rujukan
+  cadangan: sahkan kanun sebelum prolog; tanda rujukan selebihnya
+B10:
+  MEMORI_EPISOD: 'episod: [] — kosong pada 28 April, diisi bila prosa lulus'
+  KEADAAN_JALINAN_DAN_JANJI: 'jalinan: {}, janji: {}; 6 status sah'
+  KEADAAN_MOTIF_DAN_IRAMA: semua senarai kosong, renungan_hutang 0
+  SISTEM_MOTIF_TEMA: tema {}, motif {}; 5 peringkat; rekursi mesti mengubah makna
+  SISTEM_DERIA: 2-4 deria skor tertinggi; tetingkap 3; sinestesia hanya jika disokong
+  KEADAAN_SKOR_TABU: 3302 bait, semua 0/rintang, TETAPAN SEMULA 28 Feb 1996
+  GOLD_SET: 5 kes G01-G05 + id_dijangka RUJ-*; versi 1.6.0; ini set carian katalog BUKAN mutu prosa
+B11:
+  sumber: api.aladhan.com (HJCoSA)
+  kalendar:
+    '1996-04-28': 11 Zulhijjah 1416 (Ahad)
+    '1996-04-27': 10 Zulhijjah — Aidiladha
+    '1996-02-19': 1 Syawal — Aidilfitri
+    '1996-02-18': 29 Ramadan
+    '1996-05-05': 18 Zulhijjah
+  ramadan_rentas: 1997 separuh Februari; 1998-2000 jatuh Disember-Januari
+  implikasi: Prolog sehari selepas Aidiladha. B1/B2 dalam Zulhijjah-Muharram. Ramadan hanya menolak masuk
+    fasa London selepas 1997.
+  tidak_disahkan: gaji 1996, Ayie/Rie Kedah, laluan Jitra-Siam, prosedur khalwat — carian Wikipedia terlalu
+    umum
+B12:
+  R001: Nek Odah, blok 3 lorong 1; barat/utara lorong belakang laterit tiada rumah
+  R003: Rozita, selatan R001, 20 m
+  R042: Habibah, blok 1 lorong 1, 330 m lurus / 792 m jalan — BUKAN jiran belakang
+  R151: Wahida, belakang-ke-belakang R132 Halimah, 30 m — "anak jiran belakang" BETUL
+  kesimpulan: Hanya label Habibah/Normah salah, bukan Wahida
+B13:
+  kunci_dikongsi: Megat 5, Nordin 3, Nur 2, Osman 2, Razali 3, Salim 2
+  pembetulan: nama_penuh Saodah ialah ayat, bukan nama; dibersihkan
+  liputan: 41/41 watak, 89 kunci
