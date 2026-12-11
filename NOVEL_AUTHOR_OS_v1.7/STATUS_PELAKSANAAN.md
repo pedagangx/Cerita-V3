@@ -3,35 +3,26 @@
 Keluaran: v1.7.0, 11 Disember 2026. Pintu masuk: [BACA_DAHULU.md](BACA_DAHULU.md) dan
 `../Cerita/AUTHOR-OS.md`.
 
-Keadaan projek: **PENGHASILAN**. Kanun dibina semula daripada dosier; prosa generasi
-lama diarkib dan akan ditulis semula. JAM_INDUK `1996-04-28T05:30+08:00`, hari 1.
+Keadaan projek: **PENGHASILAN**. Kanun dibina semula daripada dosier; prosa generasi lama
+diarkib dan akan ditulis semula. JAM_INDUK `1996-04-28T05:30+08:00`, hari 1.
 
-Setiap perkara di bawah telah disahkan pada WP10:
+Semua WP (0–10) dan C1–C9 serta V1–V3 selesai dan disahkan:
 
 | Semakan | Hasil |
 |---|---|
 | Suite penuh | 269 lulus, 0 gagal |
 | Audit lokasi | 0 isu, kod keluar 0 |
-| Pengesah sistem | 49 lulus, 1 amaran, 0 gagal |
-| sahkan_identiti | 0 gagal; diuji menangkap suntikan id palsu |
-| Rintis neutral | 3/3 |
-| Ujian negatif | 3/3 ditolak |
-
-Rintis neutral meliputi tiga kes: watak kembali selepas tahun (umur naik tepat,
-identiti kekal), kilas balik hanya daripada `MEMORI_EPISOD`, dan pelunasan janji
-lewat. Ujian negatif meliputi ID lama tanpa versi, sumber wajib hilang, dan janji
-sebelum had.
-
-## Kawalan
-
-Penghalaan laluan terpilih, penapis masa pengetahuan, alias watak, matriks
-panggilan, pengesah identiti, kelulusan bertandatangan, transaksi berjournal,
-kapsul bersumber, keadaan sejarah dan saringan bahasa.
+| Pengesah sistem | 49 lulus, 0 gagal |
+| Ujian khas (5 skrip) | 5/5 kod 0, output penuh dalam LAPORAN_PENGESAHAN.yaml |
+| Semakan pautan tempatan | 57 diperiksa, 0 rosak |
+| Lejar keputusan | dipulihkan: 138 SEJARAH + 12 AKTIF, tiada padam |
+| Daftar fail | 0 yatim |
 
 ## Batas
 
-- `PENILAIAN_MODEL`: LULUS 3/3 (rintis neutral, sha kanun abfb5742). Menguji struktur, bukan mutu prosa.
-- `ASAS_KEADAAN` belum ditandatangan; pengesah melaporkannya.
+- `PENILAIAN_MODEL`: BELUM_DIJALANKAN. Protokol `10_UJIAN/PENILAIAN_MODEL_V16.md` menetapkan
+  status tidak boleh ditukar berdasarkan ujian struktur; rintis neutral hanya bukti struktur.
+- `ASAS_KEADAAN` belum ditandatangan; pengesah melaporkannya sebagai amaran.
 - Rename lokasi (§3/§4) belum dijalankan.
 
-Keputusan ujian: `09_REKOD/LAPORAN_UJIAN.yaml`. Laporan WP: `09_REKOD/LAPORAN_WP10.yaml`.
+Keputusan ujian: `09_REKOD/LAPORAN_UJIAN.yaml`. Laporan V: `09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml`.

@@ -33,6 +33,7 @@ pengesahan_akhir:
   rintis_neutral: 3/3 lulus
   suite_penuh: 269 lulus, 0 gagal
   pautan_tempatan: 57 diperiksa, 0 rosak
+  pengesah_sistem: 49 lulus, 0 gagal
 kawalan_khas:
   C6: contoh 4 posisi menghasilkan 6 klimaks; semak_klimaks menolak kiraan salah, 3 posisi dan Nazri dalam jadual
     wanita
@@ -45,3 +46,14 @@ konflik:
 - Tiga komit awal menyapu fail WP lain kerana git add -A; dibetulkan dengan reset lembut dan komit semula mengikut
   item (C1 aa7bf48, C2 bc99678).
 batas: Struktur dan kod. Bukan jaminan mutu prosa.
+susulan_004:
+  V1: a62880b
+  V2: 5c5201c
+  V3: selesai
+  nota: Lejar pulih daripada aa7bf48; 138 entri SEJARAH + 12 AKTIF; DISEMBER-WATAK-117 ditambah.
+keputusan_ujian_v3:
+  uji_formula_klimaks: 0
+  uji_jadual_faridah: 0
+  uji_negatif_wp10: 0
+  rintis_neutral_wp10: 0
+  sahkan_identiti: 0

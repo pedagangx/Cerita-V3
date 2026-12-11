@@ -70,11 +70,10 @@ pengesahan_akhir:
   rintis_minimum_enjin: konteks 2,498 perkataan; respons 216/800; bahasa LULUS
 label:
   PENILAIAN_MODEL:
-    status: LULUS
-    masa: '2026-12-11'
-    sha_kanun: abfb5742c87ea6c7
-    alat: 10_UJIAN/rintis_neutral_wp10.py
-    keputusan: 3/3
+    status: BELUM_DIJALANKAN
+    sebab: Tiada kunci API; protokol PENILAIAN_MODEL_V16.md menetapkan status tidak boleh ditukar berdasarkan ujian
+      struktur.
+    yang_dijalankan: rintis neutral struktur, 3/3 lulus, sha kanun abfb5742
   PEMETAAN_LOKASI: DILULUSKAN pengarang 2026-12-11
 baki_di_luar_skop:
 - Rename 24 fail lokasi dan 7 fail baharu (§3/§4) belum.
