@@ -4,9 +4,9 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Salina
+  nama_penuh: Salina binti Salim
   nama_panggilan: Lina
-  kelahiran_tarikh: '1981-08-14'
+  kelahiran_tarikh: '1981-12-05'
   rekaan: true
   jantina: perempuan
   kata_ganti_nama:
@@ -42,12 +42,16 @@ watak:
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   slot_seks: OFF — bawah 18; tiada petak seks, tiada thrill tubuh, tiada "lihat" sebagai nafsu
   peranan_cerita: adik-adik di rumah / kampung; tidak masuk adegan erotik
-  nota_pelabuhan_cerita: 'Dilabuhkan dari ruang kerja ''Cerita'' (WATAK_GABUNGAN.md): anak tiri Naimah (28) dan
+  nota_pelabuhan_cerita: 'Dilabuhkan dari ruang kerja ''Cerita'' (WATAK_GABUNGAN.md): anak tiri Naimah (24) dan
     Salim (38). DISELESAIKAN oleh pengarang 29 Nov 2026 (DISEMBER-SALINA-011): umur Salina ialah 14 tahun pada mula
-    cerita, bukan 9. Angka 14 dalam 02_KANON/PANDUAN_LOKASI/KAMPUNG/rumah Naimah (yang menyebut "anak tiri, Salina (14)"
-    dan "Anak tiri 14 — boleh dengar, boleh nampak") ialah nilai berautoriti; tarikh lahir diselaraskan dari 1986-08-14
-    ke 1981-08-14. Salim berumur 23 ketika Salina lahir — anak dari perkahwinan terdahulu.'
+    cerita, bukan 9. Angka 14 dalam 02_KANON/PANDUAN_LOKASI/KAMPUNG/rumah Naimah (yang menyebut "anak tiri, Salina
+    (14)" dan "Anak tiri 14 — boleh dengar, boleh nampak") ialah nilai berautoriti; tarikh lahir diselaraskan dari
+    1986-08-14 ke 1981-08-14. Salim berumur 23 ketika Salina lahir — anak dari perkahwinan terdahulu.'
   keluarga:
     ibu_tiri: Naimah (WATAK-006)
     bapa: Salim (WATAK-027)
+  peraturan_umur:
+    asas: A5.1 invarian 9
+    slot_seks: OFF sehingga 18
+    nota: adegan intim dibuka pada hari jadi ke-18; sebelum itu semua slot seks OFF
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu tiri Naimah, bapa Salim)'

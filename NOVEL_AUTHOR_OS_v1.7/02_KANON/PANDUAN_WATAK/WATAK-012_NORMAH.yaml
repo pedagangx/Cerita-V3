@@ -65,4 +65,8 @@ watak:
     tindakan: berdepan Nazri dan Habibah
     hasil: kedua-duanya berdalih; tiada jawapan
     kesan: syak kekal seumur hidup
+  peraturan_umur:
+    asas: A5.1 invarian 9
+    slot_seks: OFF sehingga 18
+    nota: adegan intim dibuka pada hari jadi ke-18; sebelum itu semua slot seks OFF
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'

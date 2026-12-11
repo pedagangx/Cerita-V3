@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Hashimah
+  nama_penuh: Hashimah binti Haji Nordin
   nama_panggilan: Mak Ngah
   kelahiran_tarikh: '1953-06-24'
   rekaan: true
@@ -84,15 +84,15 @@ watak:
     keperluan_batin: diiktiraf dalam warisan ilmu; rasa muda lagi
     risiko_kepulangan_suami: Rashid pemandu lori jarak jauh — dia pulang hanya antara perjalanan, dan masa kepulangan
       itu tidak pernah pasti (muatan, kesesakan, lori rosak). Bila dia pulang, dia mahu isterinya. Hashimah terpaksa
-      berpura-pura kerana nafsunya sudah dipenuhi. Setiap adegan intim di rumah jahitan Hashimah berlaku dalam bayang-bayang dia
-      boleh muncul di pintu.
+      berpura-pura kerana nafsunya sudah dipenuhi. Setiap adegan intim di rumah jahitan Hashimah berlaku dalam bayang-bayang
+      dia boleh muncul di pintu.
   perancangan_intim:
     seks_dibuka: 42
     orientasi_seks: heteroseksual
     adegan_kunci_dirancang: permintaan diajar ilmu (pembuka — alasan kain/jahitan); pembalikan kuasa guru-murid;
       pemanasan perlahan sederhana — lebih cepat dari Halimah (bukan warak)
-    lokasi_seks: rumah jahitan Hashimah rumah jahitan Bandar Jitra (bilik urutan kain — paling selamat siang; malam ruang jahitan
-      bila mesin berhenti)
+    lokasi_seks: rumah jahitan Hashimah rumah jahitan Bandar Jitra (bilik urutan kain — paling selamat siang; malam
+      ruang jahitan bila mesin berhenti)
     cara_pendekatan: alasan jahitan → soal ilmu → pembalikan kuasa
   suara_penanda:
   - loghat Kedah

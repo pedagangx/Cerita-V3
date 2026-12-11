@@ -1,441 +1,58 @@
-id_alias: ALIAS-WATAK-001
-versi: 1.0.0
-masa: '2026-12-11'
-kuasa_rujukan: KANON
-asas_kaedah: nama penuh + konteks keluarga, bukan ID. ID hanya rujukan.
-jumlah: 41
+id_dokumen: ALIAS-WATAK
+status: AKTIF
+nota: Dijana daripada nama_penuh setiap dosier. Satu kunci = satu nama peribadi unik. Alias dipakai untuk padanan
+  carian; bukan gelaran naratif.
 alias:
-  nazri:
-    nama_penuh: Nazri
-    id_watak: WATAK-001
-    bentuk_dikenali:
-    - Nazri
-    - Rie
-    kelahiran: '1978-02-28'
-    peranan_utama: protagonis
-    asas: nama penuh dan panggilan dosier
-  saodahdalamprosasentiasanekodahbukanneksahaja:
-    nama_penuh: Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
-    id_watak: WATAK-002
-    bentuk_dikenali:
-    - Ayie
-    - Nek
-    - Nek Odah
-    - Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
-    kelahiran: '1928-01-12'
-    peranan_utama: nenek protagonis
-    asas: nama penuh dan panggilan dosier
-  halimah:
-    nama_penuh: Halimah
-    id_watak: WATAK-003
-    bentuk_dikenali:
-    - Halimah
-    - Mak
-    kelahiran: '1951-04-08'
-    peranan_utama: ibu kandung Nazri
-    asas: nama penuh dan panggilan dosier
-  rozita:
-    nama_penuh: Rozita
-    id_watak: WATAK-004
-    bentuk_dikenali:
-    - Ayie
-    - Ita
-    - Kak Ita
-    - Kak Ita (awam) → Ita (berdua sahaja)
-    - Rozita
-    kelahiran: '1956-02-03'
-    peranan_utama: jiran sebelah Nek Odah
-    asas: nama penuh dan panggilan dosier
-  habibah:
-    nama_penuh: Habibah
-    id_watak: WATAK-005
-    bentuk_dikenali:
-    - Bibah
-    - Habibah
-    - Mak Cik Bibah
-    - Mak Cik Bibah → Mak Cik
-    kelahiran: '1949-03-21'
-    peranan_utama: jiran belakang
-    asas: nama penuh dan panggilan dosier
-  naimah:
-    nama_penuh: Naimah
-    id_watak: WATAK-006
-    bentuk_dikenali:
-    - Kak Imah
-    - Kak Naimah
-    - Kak Naimah → Kak Imah
-    - Naimah
-    kelahiran: '1971-08-20'
-    peranan_utama: kakak kandung Nazri
-    asas: nama penuh dan panggilan dosier
-  wahida:
-    nama_penuh: Wahida
-    id_watak: WATAK-007
-    bentuk_dikenali:
-    - Ida
-    - Kak Ida
-    - Kak Ida → Ida
-    - Rie
-    - Wahida
-    kelahiran: '1976-07-19'
-    peranan_utama: anak jiran belakang rumah Halimah
-    asas: nama penuh dan panggilan dosier
-  rohanibintiyusuf:
-    nama_penuh: Rohani binti Yusuf
-    id_watak: WATAK-008
-    bentuk_dikenali:
-    - Cikgu Hani
-    - Cikgu Rohani
-    - Cikgu Rohani → Cikgu Hani
-    - Nazri → Rie
-    - Rohani / Cikgu Rohani
-    - Rohani binti Yusuf
-    kelahiran: '1964-06-18'
-    peranan_utama: guru kelas Tingkatan 6 Nazri, SMK Rancangan Felda (mulai Mei 1996)
-    asas: nama penuh dan panggilan dosier
-  aminahbintiismail:
-    nama_penuh: Aminah binti Ismail
-    id_watak: WATAK-009
-    bentuk_dikenali:
-    - Aminah / Ustazah Aminah
-    - Aminah binti Ismail
-    - Nazri → Rie
-    - Ustazah
-    - Ustazah Aminah
-    kelahiran: '1962-03-05'
-    peranan_utama: ustazah / guru Pendidikan Islam, SMK Rancangan Felda — kelas Tingkatan 6 Nazri (mulai Mei 1996)
-    asas: nama penuh dan panggilan dosier
-  farahbintirazak:
-    nama_penuh: Farah binti Razak
-    id_watak: WATAK-010
-    bentuk_dikenali:
-    - Farah
-    - Farah binti Razak
-    - Nazri → Rie
-    kelahiran: '1977-05-12'
-    peranan_utama: lepasan SPM 1995 — menunggu keputusan (7 Mac 1996); Tingkatan 6 Bawah mulai Mei 1996
-    asas: nama penuh dan panggilan dosier
-  salina:
-    nama_penuh: Salina
-    id_watak: WATAK-011
-    bentuk_dikenali:
-    - Abang Rie
-    - Lina
-    - Salina
-    kelahiran: '1981-08-14'
-    peranan_utama: anak tiri Naimah
-    asas: nama penuh dan panggilan dosier
-  normah:
-    nama_penuh: Normah
-    id_watak: WATAK-012
-    bentuk_dikenali:
-    - Abang Rie
-    - Mah
-    - Normah
-    kelahiran: '1980-09-25'
-    peranan_utama: anak Habibah
-    asas: nama penuh dan panggilan dosier
-  margaretharrington:
-    nama_penuh: Margaret Harrington
-    id_watak: WATAK-013
-    bentuk_dikenali:
-    - Maggie
-    - Margaret Harrington
-    - Nazri
-    kelahiran: '1959-10-06'
-    peranan_utama: tuan rumah London
-    asas: nama penuh dan panggilan dosier
-  sophiaclarke:
-    nama_penuh: Sophia Clarke
-    id_watak: WATAK-014
-    bentuk_dikenali:
-    - Nazri
-    - Sophia
-    - Sophia Clarke
-    kelahiran: '1962-11-28'
-    peranan_utama: tuan rumah
-    asas: nama penuh dan panggilan dosier
-  nuramirahbintirazali:
-    nama_penuh: Nur Amirah binti Razali
-    id_watak: WATAK-015
-    bentuk_dikenali:
-    - Amirah
-    - Amirah / Nur Amirah
-    - Amirah → Mira
-    - Mira / Sayang
-    - Nazri → Rie
-    - Nur Amirah binti Razali
-    kelahiran: '1974-05-22'
-    peranan_utama: Pelajar/diaspora UK
-    asas: nama penuh dan panggilan dosier
-  roslinabintiahmad:
-    nama_penuh: Roslina binti Ahmad
-    id_watak: WATAK-016
-    bentuk_dikenali:
-    - Dr. Roslina
-    - Dr. Roslina → Roslina → Ina
-    - Ina
-    - Nazri → Sayang
-    - Roslina binti Ahmad
-    kelahiran: '1961-09-17'
-    peranan_utama: Graduate Teaching Assistant + calon PhD King's College London
-    asas: nama penuh dan panggilan dosier
-  angelaokonkwo:
-    nama_penuh: Angela Okonkwo
-    id_watak: WATAK-017
-    bentuk_dikenali:
-    - Angela
-    - Angela Okonkwo
-    - Dr. Angela
-    - Nazri
-    kelahiran: '1960-12-09'
-    peranan_utama: pensyarah universiti
-    asas: nama penuh dan panggilan dosier
-  yukitanaka:
-    nama_penuh: Yuki Tanaka
-    id_watak: WATAK-018
-    bentuk_dikenali:
-    - Nazri
-    - Yuki
-    - Yuki Tanaka
-    kelahiran: '1977-01-23'
-    peranan_utama: pelajar Jepun
-    asas: nama penuh dan panggilan dosier
-  clarissatan:
-    nama_penuh: Clarissa Tan
-    id_watak: WATAK-019
-    bentuk_dikenali:
-    - Claris
-    - Clarissa Tan
-    - Nazri
-    kelahiran: '1976-02-11'
-    peranan_utama: pelajar
-    asas: nama penuh dan panggilan dosier
-  nataliegoh:
-    nama_penuh: Natalie Goh
-    id_watak: WATAK-020
-    bentuk_dikenali:
-    - Nat
-    - Natalie
-    - Natalie Goh
-    - Nazri
-    kelahiran: '1972-03-04'
-    peranan_utama: antagonis wanita tersembunyi
-    asas: nama penuh dan panggilan dosier
-  nuraliabintirazali:
-    nama_penuh: Nur Alia binti Razali
-    id_watak: WATAK-021
-    bentuk_dikenali:
-    - Alia
-    - Alia / Kak Alia
-    - Kak Alia / Nur Alia
-    - Kak Alia → Alia (bila rapat)
-    - Nazri → Rie
-    - Nur Alia binti Razali
-    kelahiran: '1971-08-15'
-    peranan_utama: kakak Amirah (WATAK-015)
-    asas: nama penuh dan panggilan dosier
-  datinmariana:
-    nama_penuh: Datin Mariana
-    id_watak: WATAK-022
-    bentuk_dikenali:
-    - Datin
-    - Datin Mariana
-    - Mariana
-    - Nazri
-    kelahiran: '1951-06-16'
-    peranan_utama: ibu Amirah
-    asas: nama penuh dan panggilan dosier
-  hashimah:
-    nama_penuh: Hashimah
-    id_watak: WATAK-023
-    bentuk_dikenali:
-    - Hashimah
-    - Mak Ngah
-    kelahiran: '1953-06-24'
-    peranan_utama: adik Halimah (2 tahun lebih muda)
-    asas: nama penuh dan panggilan dosier
-  najmuddin:
-    nama_penuh: Najmuddin
-    id_watak: WATAK-024
-    bentuk_dikenali:
-    - Abang Mudin
-    - Najmuddin
-    kelahiran: '1973-08-14'
-    peranan_utama: abang Nazri
-    asas: nama penuh dan panggilan dosier
-  najmi:
-    nama_penuh: Najmi
-    id_watak: WATAK-025
-    bentuk_dikenali:
-    - Abang Mi
-    - Najmi
-    kelahiran: '1975-08-20'
-    peranan_utama: abang Nazri
-    asas: nama penuh dan panggilan dosier
-  suraya:
-    nama_penuh: Suraya
-    id_watak: WATAK-026
-    bentuk_dikenali:
-    - Cikgu Suraya
-    - Kak Sue
-    - Kak Sue → Sue
-    - Rie
-    - Sue
-    - Suraya
-    kelahiran: '1971-06-07'
-    peranan_utama: tunang Najmi (WATAK-025)
-    asas: nama penuh dan panggilan dosier
-  salim:
-    nama_penuh: Salim
-    id_watak: WATAK-027
-    bentuk_dikenali:
-    - Abang Salim
-    - Rie
-    - Salim
-    kelahiran: '1957-10-26'
-    peranan_utama: suami Naimah
-    asas: nama penuh dan panggilan dosier
-  lokman:
-    nama_penuh: Lokman
-    id_watak: WATAK-028
-    bentuk_dikenali:
-    - Lokman
-    - Pak Man
-    - Rie
-    kelahiran: '1954-01-31'
-    peranan_utama: suami Rozita
-    asas: nama penuh dan panggilan dosier
-  jalil:
-    nama_penuh: Jalil
-    id_watak: WATAK-029
-    bentuk_dikenali:
-    - Jalil
-    - Pak Jalil
-    - Rie
-    kelahiran: '1947-08-20'
-    peranan_utama: bakal suami Habibah (~Julai 1996)
-    asas: nama penuh dan panggilan dosier
-  rashid:
-    nama_penuh: Rashid
-    id_watak: WATAK-030
-    bentuk_dikenali:
-    - Pak Rashid
-    - Rashid
-    - Rie
-    kelahiran: '1948-09-06'
-    peranan_utama: suami Hashimah
-    asas: nama penuh dan panggilan dosier
-  hafiz:
-    nama_penuh: Hafiz
-    id_watak: WATAK-031
-    bentuk_dikenali:
-    - Hafiz
-    - Piz
-    - Rie
-    kelahiran: '1975-04-18'
-    peranan_utama: rakan Nazri London
-    asas: nama penuh dan panggilan dosier
-  megat:
-    nama_penuh: Megat
-    id_watak: WATAK-032
-    bentuk_dikenali:
-    - Ayah
-    - Megat
-    - Pak Megat
-    kelahiran: '1945-07-02'
-    peranan_utama: bapa Nazri
-    asas: nama penuh dan panggilan dosier
-  faridah:
-    nama_penuh: Faridah
-    id_watak: WATAK-033
-    bentuk_dikenali:
-    - Faridah
-    - Mak Cik Faridah
-    - Mak Cik Faridah → Faridah
-    kelahiran: '1965-03-10'
-    peranan_utama: isteri kedua Megat
-    asas: nama penuh dan panggilan dosier
-  hajinordin:
-    nama_penuh: Haji Nordin
-    id_watak: WATAK-034
-    bentuk_dikenali:
-    - Datuk
-    - Haji Nordin
-    - Haji Nordin / Pak Haji
-    - Rie
-    kelahiran: '1922-08-05'
-    peranan_utama: suami Nek Odah (meninggal ketika Nazri 10 tahun)
-    asas: nama penuh dan panggilan dosier
-  hajiosman:
-    nama_penuh: Haji Osman
-    id_watak: WATAK-035
-    bentuk_dikenali:
-    - Haji Osman
-    - Haji Osman / Pak Haji
-    - Nazri
-    - Pak Haji
-    kelahiran: '1939-03-14'
-    peranan_utama: bapa Wahida (WATAK-007; tinggal bersama)
-    asas: nama penuh dan panggilan dosier
-  marcuslim:
-    nama_penuh: Marcus Lim
-    id_watak: WATAK-036
-    bentuk_dikenali:
-    - Marcus
-    - Marcus Lim
-    - Nazri
-    kelahiran: '1974-02-27'
-    peranan_utama: anjing lap Natalie (WATAK-020)
-    asas: nama penuh dan panggilan dosier
-  datorazali:
-    nama_penuh: Dato' Razali
-    id_watak: WATAK-037
-    bentuk_dikenali:
-    - Dato'
-    - Dato' Razali
-    - Nazri
-    kelahiran: '1942-09-13'
-    peranan_utama: bapa Amirah
-    asas: nama penuh dan panggilan dosier
-  aisyah:
-    nama_penuh: Aisyah
-    id_watak: WATAK-038
-    bentuk_dikenali:
-    - Aisyah
-    - Kak Aisyah
-    - Kak Aisyah → Aisyah
-    kelahiran: '1972-07-12'
-    peranan_utama: sepupu sulung Nazri
-    asas: nama penuh dan panggilan dosier
-  zamri:
-    nama_penuh: Zamri
-    id_watak: WATAK-039
-    bentuk_dikenali:
-    - Abang Zam
-    - Rie
-    - Zamri
-    kelahiran: '1969-02-11'
-    peranan_utama: suami Aisyah
-    asas: nama penuh dan panggilan dosier
-  balqis:
-    nama_penuh: Balqis
-    id_watak: WATAK-040
-    bentuk_dikenali:
-    - Balqis
-    - Kak Qis
-    - Kak Qis → Qis
-    - Qis
-    kelahiran: '1976-08-30'
-    peranan_utama: sepupu bongsu Nazri
-    asas: nama penuh dan panggilan dosier
-  hajar:
-    nama_penuh: Hajar
-    id_watak: WATAK-041
-    bentuk_dikenali:
-    - Abang Rie
-    - Hajar
-    kelahiran: '1985-07-20'
-    peranan_utama: adik-adik di rumah / kampung
-    asas: nama penuh dan panggilan dosier
-nota: Perlanggaran identiti menjadi penghalang penggunaan konteks.
+  ahmad: WATAK-016
+  aisyah: WATAK-038
+  alia: WATAK-021
+  aminah: WATAK-009
+  amirah: WATAK-015
+  angela: WATAK-017
+  balqis: WATAK-040
+  bukan: WATAK-002
+  clarissa: WATAK-019
+  clarke: WATAK-014
+  dalam: WATAK-002
+  farah: WATAK-010
+  faridah: WATAK-033
+  goh: WATAK-020
+  habibah: WATAK-005
+  hafiz: WATAK-031
+  hajar: WATAK-041
+  halimah: WATAK-003
+  harrington: WATAK-013
+  hashimah: WATAK-023
+  ismail: WATAK-009
+  jalil: WATAK-029
+  lim: WATAK-036
+  lokman: WATAK-028
+  marcus: WATAK-036
+  margaret: WATAK-013
+  mariana: WATAK-022
+  naimah: WATAK-006
+  najmi: WATAK-025
+  najmuddin: WATAK-024
+  natalie: WATAK-020
+  nazri: WATAK-001
+  normah: WATAK-012
+  odah: WATAK-002
+  okonkwo: WATAK-017
+  prosa: WATAK-002
+  rashid: WATAK-030
+  razak: WATAK-010
+  rohani: WATAK-008
+  roslina: WATAK-016
+  rozita: WATAK-004
+  sahaja: WATAK-002
+  salina: WATAK-011
+  saodah: WATAK-002
+  sentiasa: WATAK-002
+  sophia: WATAK-014
+  suraya: WATAK-026
+  tan: WATAK-019
+  tanaka: WATAK-018
+  wahida: WATAK-007
+  yuki: WATAK-018
+  yusuf: WATAK-008
+  zamri: WATAK-039

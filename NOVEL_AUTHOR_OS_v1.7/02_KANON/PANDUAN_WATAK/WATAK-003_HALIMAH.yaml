@@ -4,9 +4,9 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Halimah
+  nama_penuh: Halimah binti Haji Nordin
   nama_panggilan: Mak
-  kelahiran_tarikh: '1951-04-08'
+  kelahiran_tarikh: '1952-04-08'
   rekaan: true
   jantina: perempuan
   kata_ganti_nama:
@@ -59,8 +59,8 @@ watak:
     kekuatan: 90
     kunci_pecah: warak → cair; paling lambat pecah
   status_hubungan: 'Masih berkahwin dengan Megat (WATAK-032, berasingan) — Megat berulang: 2 malam seminggu di rumah
-    ini (hari BELUM_DIPUTUSKAN), 5 malam di rumah Faridah (WATAK-033) — DISEMBER-MEGAT-001'
-  proses_perkenalan: ibu kandung — dikenali sejak lahir; hubungan kekal jarak (KL) selepas Okt 1988
+    ini (Selasa dan Khamis), 5 malam di rumah Faridah (WATAK-033) — DISEMBER-MEGAT-001'
+  proses_perkenalan: ibu kandung — dikenali sejak lahir; hubungan kekal berjauhan selepas Okt 1988
   peleraian: tiada — ibu kandung; hubungan berubah, tidak putus
   slot_seks: ON (dengan SCENE_CARD)
   tempat_tinggal: R132 Felda Jitra; rumah kayu varian 2 lima bilik. Megat suami Halimah dan bermalam di bilik utama

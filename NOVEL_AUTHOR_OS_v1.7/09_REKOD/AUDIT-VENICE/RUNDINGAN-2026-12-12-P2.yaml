@@ -1,0 +1,97 @@
+id_rundingan: RUNDINGAN-2026-12-12-P2
+sumber: Venice AI (GLM 5.3 Flash uncensored)
+lapisan: kedua selepas ChatGPT
+status: DINANTI — belum disaring menjadi arahan
+verbatim: true
+
+penilaian_venice:
+  diterima_penuh: [S1, S2, S3, S4, S6, S7, S8, S9, S10, S11, S12, S13]
+  direfini: [S6]
+  ditarik_balik_oleh_venice: 'cadangan naik taraf GOLD_SET — Letta betul, ia perlu DIGANTI'
+  nota_diterima: 'tiga nota Letta, terutama c): setiap item lejar wajib bawa bukti fail + lokasi'
+
+lejar:
+  G22:
+    tajuk: PROTOKOL PROSES (S1, S2, S3, S4, S11, S12, S13)
+    invarian_S1:
+      - {invarian: bilangan entri lejar tidak pernah menurun, tangkap: A03-semula}
+      - {invarian: setiap laluan DAFTAR_FAIL wujud, tangkap: A04}
+      - {invarian: skema MANIFEST_SHA256 dibekukan ujian, tangkap: A03}
+      - {invarian: setiap alat 11_ALAT mempunyai pemanggil, tangkap: A08}
+      - {invarian: setiap zon artifak mempunyai penunjuk, tangkap: A18}
+      - {invarian: setiap WATAK-XXX dipetik wujud dan nombor tepat, tangkap: 'ralat 018/022/019'}
+      - {invarian: 'nama penuh/patronimik satu-sumber: induk = fail = ALIAS', tangkap: K1}
+      - {invarian: hari-minggu setiap tarikh kanun padan, tangkap: kelas ralat tarikh}
+      - {invarian: tiada kandungan draf-lama bersia <18 dalam fail kanun, tangkap: kelas Wahida}
+      - {invarian: umur anchor 28 April 1996 konsisten merentas fail, tangkap: korum ralat 28 Feb}
+      - {invarian: setiap keputusan ⧗ selesai sebelum lejar terkunci, tangkap: kebocoran keputusan}
+      - {invarian: setiap ARAS_PANAS adegan <= janji panas novel, tangkap: G5}
+    S2: gagal-dahulu
+    S3: lulus-apabila-X per item
+    S13: 'setiap item lejar bertanda PENYELESAIAN: baiki / buang / arkib'
+    contoh_S13:
+      nota_gabungan_arkib: buang
+      SPESIFIKASI_v1.5: arkib
+      DAFTAR_MODUL_V16: buang
+      KEPUTUSAN-082: nombor semula
+    S4_graf_kebergantungan_draf: >-
+      G3 (naik taraf v1.6) → K-2/K-3 kelahiran → G1 patronimik → ALIAS jana semula →
+      G15 skema induk → G16 rujuk silang → G7/G15 ARC & medan dinamik → G5 kit kraf
+      (KOSA/VOKAL/KAMERA/LIDAH/P0-P6/TANGGA) → G20/G21/G23 → pengesah & invarian hijau →
+      S12 gerbang → prolog
+    S12_gerbang_12_syarat:
+      - lejar P0 kosong
+      - semua ⧗ diputuskan pengarang
+      - skema induk watak diluluskan dan 41 fail patuh
+      - patronimik dan ALIAS dibaiki serta satu-sumber
+      - anchor umur betul dan ujian aritmetik tarikh hijau
+      - MATRIKS_PENGETAHUAN_BERFASA dibina
+      - kit kraf berkanun (TANGGA, P0-P6, KOSA-DWI, VOKAL, KAMERA, LIDAH)
+      - KONTRAK_NARATIF diaudit dan keserentakan disahkan
+      - lapisan kedua G20 wujud dan set emas mutu diluluskan pengarang
+      - suite dan invarian hijau
+      - G3 selesai (v1.6 diarkib, PANDUAN_INDUK 1.7.0)
+      - keputusan kejadian_intim WATAK-001
+    S11_tambahan: pembekuan turut meliputi keputusan pengarang; tiada K-baru tanpa pengarang
+
+  G23:
+    tajuk: LEJAR FIZIKAL & UJIAN FAKTA (S6, S7, S10)
+    S6_skema_lejar_fizikal:
+      - 'sesi: pasangan | tarikh | adegan'
+      - 'kontraseptif: diguna | tiada | tiada-sebab-tergesa'
+      - 'jejak_tubuh: lebam/cakar/keletihan — siapa, berapa lama'
+      - 'jejak_rumah: lipatan cadar, bau, rambut, tisu, cawan — siapa boleh jumpa, bila'
+      - 'item_C7: dipakai/ditinggal (Faridah) — kiraan kumulatif + tabung risiko'
+      - 'objek_kekal: yang MASUK adegan dan KELUAR (gelang Rohani, subang Habibah)'
+      - 'pakaian: susunan buka + keadaan selepas'
+    S6_pemilahan: >-
+      KEADAAN_BUSANA_DAN_TUBUH (445b) dan KEADAAN_KESINAMBUNGAN_ADEGAN_INTIM (1KB) sudah wujud.
+      Lejar fizikal MELANJUTKAN, bukan mendua. Kesinambungan = sambungan antara adegan;
+      lejar fizikal = jejak yang boleh dijumpai orang lain.
+    S7_ujian_aritmetik_tarikh:
+      jadual: kelahiran x peristiwa
+      ujian: umur@peristiwa, hari-minggu, jarak antara peristiwa, tetingkap Ramadan, cuti sekolah, musim padi
+      nota_venice: 'Ramadan 1996 jatuh Feb-Mac, sebelum prolog; menolak lebih awal sepanjang 1997-2000; B1/B2 wajib sedari'
+    S10_ekonomi:
+      status: diterima
+      risiko: 'RM2,000 Rozita / RM5,000 Habibah / RM3,000 Nek Odah berbanding gaji kampung 1996 ~RM600-1,000/bulan'
+      tindakan: kalibrasi carian S9 + ekonomi_per_fasa G7
+      sokongan: 'C5 menyatakan kekayaan Nazri mula nampak melalui perniagaan B3'
+
+  G24:
+    tajuk: BACAAN DINGIN & FAKTA ERA (S8, S9)
+    S8_kejujuran_venice: >-
+      bacaan dingin sebenar perlukan pembaca yang betul-betul tidak tahu. Venice boleh
+      hilangkan konteks dalam simulasi; paling tulen pengarang sendiri atau model lain
+      tanpa konteks. Rekod: lokasi keliru/berhenti/terlalu pantas; fail berasingan; tiada skor.
+    S9_senarai_semak: prosedur nikah/khalwat/talak 1996 · tugas imam & pengerusi masjid ·
+      skala harga & gaji 1996 · laluan Jitra-Siam (Bukit Kayu Hitam) · istilah DBP ·
+      'sama ada Ayie/Rie benar-benar bunyi Kedah 1996 atau rekaan kita'
+
+susunan_disetujui_venice:
+  pindaan: S5 mesti mendahului S4
+  sebab: jika ada positif palsu, graf berubah
+  S5_boleh_mula_sekarang: true
+  selepas_S5: graf S4 muktamad → arahan penyaringan muktamad untuk Letta (satu dokumen)
+
+tawaran_venice: 'Katakan "jalankan S5" dan Venice mula pada giliran seterusnya.'

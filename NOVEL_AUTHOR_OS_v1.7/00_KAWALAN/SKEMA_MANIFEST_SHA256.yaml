@@ -1,0 +1,12 @@
+id_skema: SKEMA-MANIFEST-SHA256-1
+versi: 1.0.0
+tujuan: >-
+  Membekukan bentuk MANIFEST_SHA256.json supaya penjana baharu tidak menukar struktur
+  secara senyap (audit A03).
+kunci_wajib: [versi, label, bilangan, fail, lejar]
+kunci_fail_wajib: [laluan, bait, sha256]
+peraturan:
+  - 'label mesti AKTIF-<versi>'
+  - 'bilangan mesti sama dengan panjang senarai fail'
+  - 'setiap entri fail mesti wujud pada cakera'
+  - 'lejar menyimpan sha256 lejar aktif, arkib sejarah dan laporan V'

@@ -83,6 +83,8 @@ LALAI_METADATA = {
     '09_REKOD/SEJARAH/': ('REKOD', 'PROJEK', ['11_ALAT/kitar_hayat_artifak.py']),
     '09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml': ('REKOD', 'PROJEK', ['10_UJIAN/rintis_neutral_wp10.py']),
     '09_REKOD/AUDIT-SILANG-2026-12-12.yaml': ('REKOD', 'SISTEM', ['08_PENGESAH/sahkan_sistem.py']),
+    '10_UJIAN/uji_invarian.py': ('UJIAN', 'SISTEM', ['00_KAWALAN/DAFTAR_FAIL.yaml']),
+    '00_KAWALAN/SKEMA_MANIFEST_SHA256.yaml': ('KAWALAN', 'SISTEM', ['10_UJIAN/uji_invarian.py']),
     '09_REKOD/WP0_SEMAKAN_TANDA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/audit_lokasi.py']),
     '09_REKOD/semak_bahasa_bab09_v16.yaml': ('REKOD', 'PROJEK', ['11_ALAT/penyemak_bahasa_melayu.py']),
     '02_KANON/PETA_FASA_LOKASI.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_NOVEL.yaml', '02_KANON/TAKWIM_KRONOLOGI.yaml']),
@@ -217,6 +219,10 @@ def utama():
         if laluan_fail.startswith('09_REKOD/SEJARAH/'):
             lalai_kelas, lalai_kuasa_rujukan = 'ARKIB', 'REKOD'
             lalai_pengguna_fail = ['09_REKOD/SEJARAH/BACA_DAHULU.md']
+        # Audit luaran: fail rujukan silang Venice. Dirujuk oleh indeks audit.
+        if laluan_fail.startswith('09_REKOD/AUDIT-VENICE/'):
+            lalai_kelas, lalai_kuasa_rujukan = 'REKOD', 'REKOD'
+            lalai_pengguna_fail = ['09_REKOD/AUDIT-SILANG-2026-12-12.yaml']
         dibina_semula.append({
             'id_dokumen': lama.get('id_dokumen', 'FAIL-' + re.sub(r"[^A-Z0-9]+", "-", laluan_fail.upper()).strip("-")),
             'laluan_fail': laluan_fail,

@@ -180,3 +180,5 @@ formula_klimaks_wanita:
   minimum_posisi: 4
   klimaks_nazri: berasingan; ikut kanun cecair
   kuasa: SEKS-041v2
+janji_panas: 5
+janji_panas_nota: Aras panas tertinggi yang dijanjikan novel. Setiap adegan mesti <= nilai ini. 1-5 ikut ATURAN_TAHAP_PANAS.

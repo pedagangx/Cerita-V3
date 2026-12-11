@@ -8,7 +8,7 @@ keterangan: Indeks watak. Penomboran 001-041 mengikut kelas keutamaan (DISEMBER-
 direktori_watak: 02_KANON/PANDUAN_WATAK
 senarai_watak:
   WATAK-001:
-    nama_penuh: Nazri
+    nama_penuh: Nazri bin Megat
     nama_panggilan: Rie
     kelas: PENTING
     peranan:
@@ -25,7 +25,7 @@ senarai_watak:
     - bidan kampung
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml
   WATAK-003:
-    nama_penuh: Halimah
+    nama_penuh: Halimah binti Haji Nordin
     nama_panggilan: Mak
     kelas: PENTING
     peranan:
@@ -48,14 +48,14 @@ senarai_watak:
     - Jawi Peranakan Penang
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml
   WATAK-006:
-    nama_penuh: Naimah
+    nama_penuh: Naimah binti Megat
     nama_panggilan: Kak Naimah
     kelas: PENTING
     peranan:
     - kakak kandung Nazri
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml
   WATAK-007:
-    nama_penuh: Wahida
+    nama_penuh: Wahida binti Haji Osman
     nama_panggilan: Kak Ida
     kelas: PENTING
     peranan:
@@ -90,7 +90,7 @@ senarai_watak:
     - sampingan utama (sekolah)
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml
   WATAK-011:
-    nama_penuh: Salina
+    nama_penuh: Salina binti Salim
     nama_panggilan: Lina
     kelas: PENTING
     peranan:
@@ -172,8 +172,8 @@ senarai_watak:
     nama_panggilan: Alia / Kak Alia
     kelas: PENTING
     peranan:
-    - kakak Amirah (WATAK-018)
-    - anak sulung keluarga Dato' Razali (WATAK-022) dan Datin Mariana (WATAK-019)
+    - kakak Amirah (WATAK-015)
+    - anak sulung keluarga Dato' Razali (WATAK-037) dan Datin Mariana (WATAK-022)
     - SUDAH BERTUNANG dengan pilihan keluarga (diluluskan pengarang 29 Nov 2026; nama tunang belum ditetapkan)
     - potensi kekasih Nazri — dirancang kemudian
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml
@@ -187,7 +187,7 @@ senarai_watak:
     - potensi kekasih Nazri — arc Krisis Kewangan, dirancang kemudian
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-022_DATIN_MARIANA.yaml
   WATAK-023:
-    nama_penuh: Hashimah
+    nama_penuh: Hashimah binti Haji Nordin
     nama_panggilan: Mak Ngah
     kelas: PENTING
     peranan:
@@ -197,8 +197,8 @@ senarai_watak:
     - penjahit Bandar Jitra
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-023_HASHIMAH.yaml
   WATAK-024:
-    nama_penuh: Najmuddin
-    nama_panggilan: null
+    nama_penuh: Najmuddin bin Megat
+    nama_panggilan: Abang Mudin
     kelas: TAMBAHAN
     peranan:
     - abang Nazri
@@ -206,8 +206,8 @@ senarai_watak:
     - suami Wahida
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-024_NAJMUDDIN.yaml
   WATAK-025:
-    nama_penuh: Najmi
-    nama_panggilan: null
+    nama_penuh: Najmi bin Megat
+    nama_panggilan: Abang Mi
     kelas: TAMBAHAN
     peranan:
     - abang Nazri
@@ -223,14 +223,14 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-026_SURAYA.yaml
   WATAK-027:
     nama_penuh: Salim
-    nama_panggilan: null
+    nama_panggilan: Salim
     kelas: TAMBAHAN
     peranan:
     - suami Naimah
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml
   WATAK-028:
     nama_penuh: Lokman
-    nama_panggilan: null
+    nama_panggilan: Pak Man
     kelas: TAMBAHAN
     peranan:
     - suami Rozita
@@ -257,14 +257,14 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_RASHID.yaml
   WATAK-031:
     nama_penuh: Hafiz
-    nama_panggilan: null
+    nama_panggilan: Piz
     kelas: TAMBAHAN
     peranan:
     - rakan Nazri London
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-031_HAFIZ.yaml
   WATAK-032:
     nama_penuh: Megat
-    nama_panggilan: null
+    nama_panggilan: Pak Megat
     kelas: TAMBAHAN
     peranan:
     - bapa Nazri
@@ -281,7 +281,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
   WATAK-034:
     nama_penuh: Haji Nordin
-    nama_panggilan: null
+    nama_panggilan: Datuk
     kelas: TAMBAHAN
     peranan:
     - suami Nek Odah (meninggal ketika Nazri 10 tahun)
@@ -297,7 +297,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-035_HAJI_OSMAN.yaml
   WATAK-036:
     nama_penuh: Marcus Lim
-    nama_panggilan: null
+    nama_panggilan: Marcus
     kelas: TAMBAHAN
     peranan:
     - anjing lap Natalie (WATAK-020)
@@ -305,7 +305,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-036_MARCUS_LIM.yaml
   WATAK-037:
     nama_penuh: Dato' Razali
-    nama_panggilan: null
+    nama_panggilan: Dato' Razali
     kelas: TAMBAHAN
     peranan:
     - bapa Amirah
@@ -479,6 +479,7 @@ pemetaan_lama:
   038: 41
   039: 39
   '040': 21
+  '041': 42
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): penomboran semula 001-041 mengikut kelas; kelahiran dikemas
   kini untuk Naimah 1971-08-20, Najmuddin 1973-08-14, Najmi 1975-08-20, Roslina 1961-09-17; lain kekal. Fail baharu
   035 Haji Osman. Kelas dinyatakan di induk sahaja.'

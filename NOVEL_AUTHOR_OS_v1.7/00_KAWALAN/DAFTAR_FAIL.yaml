@@ -489,6 +489,15 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
   - 11_ALAT/seragam_lokasi.py
+- id_dokumen: FAIL-00-KAWALAN-SKEMA-MANIFEST-SHA256-YAML
+  laluan_fail: 00_KAWALAN/SKEMA_MANIFEST_SHA256.yaml
+  kelas_kandungan: KAWALAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 10_UJIAN/uji_invarian.py
 - id_dokumen: FAIL-00-KAWALAN-ARTIFAK-METADATA-SKEMA-YAML
   laluan_fail: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
   kelas_kandungan: KAWALAN
@@ -4000,6 +4009,24 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 08_PENGESAH/sahkan_sistem.py
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-BACA-DAHULU-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/BACA_DAHULU.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-RUNDINGAN-2026-12-12-P2-YAML
+  laluan_fail: 09_REKOD/AUDIT-VENICE/RUNDINGAN-2026-12-12-P2.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-BENCHMARK-KONTEKS-V16-JSON
   laluan_fail: 09_REKOD/BENCHMARK_KONTEKS_V16.json
   kelas_kandungan: MODUL_V16
@@ -4988,6 +5015,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/semak_klimaks.py
+- id_dokumen: FAIL-10-UJIAN-UJI-INVARIAN-PY
+  laluan_fail: 10_UJIAN/uji_invarian.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/DAFTAR_FAIL.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-JADUAL-FARIDAH-PY
   laluan_fail: 10_UJIAN/uji_jadual_faridah.py
   kelas_kandungan: UJIAN

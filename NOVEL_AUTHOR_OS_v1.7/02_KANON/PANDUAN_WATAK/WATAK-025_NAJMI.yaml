@@ -4,8 +4,8 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Najmi
-  kelahiran_tarikh: '1975-08-20'
+  nama_penuh: Najmi bin Megat
+  kelahiran_tarikh: '1975-06-30'
   rekaan: true
   jantina: lelaki
   kata_ganti_nama:

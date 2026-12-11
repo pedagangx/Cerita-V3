@@ -271,6 +271,8 @@ def utama():
     p = sub.add_parser('kesan'); p.add_argument('laluan_fail'); p.set_defaults(func=arahan_kesan)
     p = sub.add_parser("audit"); p.set_defaults(func=lambda _a: jalankan_skrip('08_PENGESAH/sahkan_sistem.py'))
     p = sub.add_parser('uji'); p.set_defaults(func=lambda _a: jalankan_skrip('10_UJIAN/jalankan_ujian.py'))
+    p = sub.add_parser('alat-pengarang'); p.set_defaults(func=lambda _a: jalankan_skrip('11_ALAT/alat_pengarang.py'))
+    p = sub.add_parser('cipta-artifak'); p.set_defaults(func=lambda _a: jalankan_skrip('11_ALAT/cipta_artifak.py'))
     p = sub.add_parser('semak-rintis'); p.set_defaults(func=lambda _a: jalankan_skrip('11_ALAT/semak_rintis.py'))
     p = sub.add_parser('konteks'); p.add_argument('permintaan'); p.add_argument('--keluaran', required=True); p.add_argument('--profil'); p.set_defaults(func=arahan_konteks)
     p = sub.add_parser('arahan'); p.add_argument('pakej_konteks'); p.add_argument('--keluaran', required=True); p.set_defaults(func=arahan_arahan)
