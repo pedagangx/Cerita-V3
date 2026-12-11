@@ -78,7 +78,7 @@ lokasi:
       pintu: koridor
       perabot:
       - nama: katil queen
-        ciri: 'bujang: Tilam nipis, spring bunyi bila bergerak'
+        ciri: spring tengah kendur, berderak kuat bila berat berpindah
         keadaan: terpakai
         ruang: B1
         simpan: B1
