@@ -1,0 +1,98 @@
+id_dokumen: RINTIS-SC01-SEG01
+tajuk: Resit di Bawah Tangan
+jenis_artifak: SEGMEN_PROSA
+versi_skema: 1.6.0
+versi: 1
+status: DRAF
+kuasa_rujukan: DICADANGKAN
+masa_dicipta: '2026-12-11T05:06:09.169818+00:00'
+dicipta_oleh: MODEL_LUARAN_BELUM_DIPERCAYAI
+gambaran_masukan:
+  id_laluan: LALUAN-RINTIS-PERCUBAAN
+  id_pakej_konteks: CTX-RINTIS-001
+  konteks_pakej_sha256: 4309e2ab720d3013e1ae5fc294d42f23739f361a3906921c5b049f5f8d51c055
+  id_projek: NOVEL-SEGITIGA-LARANGAN-001
+  id_cabang: RINTIS
+  id_snapshot: RINTIS
+  kapsul_sebelum_sha256: null
+  id_watak: []
+  segmen_detik:
+  - B01
+  - B02
+  - B03
+  urutan_detik_kontrak: null
+  versi_sumber:
+  - laluan_fail: 00_KAWALAN/DAFTAR_LALUAN.yaml
+    sha256: ee62694ddc9d966a953a083522bf2c00a43423dd248e969ecf58a1351790bf24
+  - laluan_fail: 00_KAWALAN/PANDUAN_INDUK_SISTEM_PENGARANG.md
+    sha256: 354222db396513bbaa7a7ffe567129f7364d26bc09b7912b78aae594d80b9bda
+  - laluan_fail: 03_GAYA/LARAS_BAHASA.yaml
+    sha256: b8db4db0ddac15bf7f1b0dadc8bb08437ae7a3e5d8354b45a0fb2568eae79446
+  - laluan_fail: 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
+    sha256: 3818d5f9c1e2154932eaf17b82d547e7d9d0b037ead3a00167114ca4983077d1
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/PANDUAN_NARATIF_BAHASA_MELAYU_BAKU_DBP.md
+    sha256: 696283bc3e73e774787951b293b3b80d21f1c0ed7ec1e4d0a25eb84f2d0ab29f
+  - laluan_fail: 06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md
+    sha256: 84835e9aa7b15c7c8351da7d4c6574681283733ef81959391d3f6eadbf200ce0
+asal_usul:
+- asal_respons_laluan_fail: 12_RINTIS/PROJEK_RINTIS_MINIMUM/contoh_respons.txt
+  asal_respons_sha256: 65064b8472aae1f17130e4e14a6e87ded7f96464412a7111b70ff0b19b903b50
+kandungan:
+  id_bab: CH01
+  urutan_bab: 1
+  id_adegan: SC01
+  urutan_adegan: 1
+  id_kontrak_adegan_sumber: RINTIS-ADEGAN-KONTRAK-001
+  indeks_segmen: 1
+  senarai_id_detik:
+  - B01
+  - B02
+  - B03
+  segmen_terakhir: true
+  segmen_prosa: 'Hujan menggaris kaca kedai kopi yang hampir gelap. Maya menekan resit lama itu dengan tapak tangannya, seolah-olah
+    kertas nipis tersebut mungkin terlepas jika dia mengendurkan jari.
+
+
+    Idris tiba tanpa payung. Dia menarik kerusi di hadapannya, memandang cawan yang sudah sejuk, kemudian memandang tangan
+    Maya.
+
+
+    “Awak tunggu lama?”
+
+
+    “Cukup lama untuk fikir semula.”
+
+
+    Idris tidak bertanya tentang apa. Pandangannya kembali kepada bucu resit yang terjulur. “Tulisan di belakang itu bukan
+    tulisan awak.”
+
+
+    Maya belum sempat mengeluarkan soalannya. Jarinya berhenti menekan kertas, tetapi Idris sudah melihat jawapan pada wajahnya.
+
+    '
+  kapsul_sambungan:
+    id_detik_terakhir: B03
+    permulaan_segmen_seterusnya: Adegan selesai; Maya sedar Idris mengetahui tujuan pertemuan.
+    kedudukan_dan_objek_aktif:
+    - resit di bawah tangan Maya
+    - Idris duduk di hadapan
+    kesan_emosi_yang_berlarutan:
+    - kawalan Maya tergugat
+    - Idris memegang kelebihan maklumat
+    tindakan_belum_selesai: []
+ketidakpastian: []
+belum_diputuskan_keputusan: []
+cadangan_perubahan:
+- sasaran: hubungan.C01_ke_C02.pengetahuan
+  perubahan: Idris mengetahui tujuan pertemuan
+cadangan_penyuntingan:
+- id: RINTIS-SUG-01
+  sasaran: B02
+  kategori: SUB
+  cadangan: Pertimbangkan satu respons senyap tambahan jika tempo perlu diperlahankan.
+laporan_pengesah:
+  status: TIDAK_JALANKAN
+  laporan_laluan_fail: null
+  laporan_sha256: null
+  id_proses: null
+  subjek_sha256: null

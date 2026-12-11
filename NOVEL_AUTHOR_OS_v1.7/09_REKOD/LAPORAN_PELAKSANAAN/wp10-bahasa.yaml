@@ -1,0 +1,24 @@
+id_laporan: MELAYU-JAMINAN-MUTU-wp10-rintis-2026-12-11T05:06:15.507032+00:00
+versi_skema: 1.5.0
+masa_dicipta: '2026-12-11T05:06:15.507032+00:00'
+laluan_masukan: 07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/wp10-rintis.yaml
+masukan_sha256: 5a54822e81768552ccf0e9ab6bdb2bbb84856bf2f26477704a90de2590364c97
+medan: null
+status: LULUS
+skop: SARINGAN_AWAL_PERLU_DISERTAI_SEMAKAN_BAHASA_DAN_PERTIMBANGAN_PENUTUR_JATI
+ukuran:
+  perkataan: 87
+  aksara: 624
+  irama_naratif:
+    bilangan_ayat: 8
+    median_patah: 7.5
+    nisbah_ayat_pendek: 0.0
+    larian_pendek_maksimum: 0
+    ayat_terpanjang: 18
+dasar_dilindungi_bahagian: DIALEK_PERALIHAN_BAHASA_NAMA_DAN_PETIKAN_DIKECUALIKAN_DARIPADA_SEMAKAN_PENCERITA
+dapatan: []
+wajib_manual_semakan: true
+pengesahan_dbp: TIDAK_DIDAKWA
+semakan_dialog: DIPISAHKAN_UNTUK_PENILAIAN_SUARA_DAN_PENUTUR
+ubah_automatik: false
+laporan_sha256: 66cf776de42fafa7458db954f8583808aec275c6bf126d7f99bfa8d7278562dc

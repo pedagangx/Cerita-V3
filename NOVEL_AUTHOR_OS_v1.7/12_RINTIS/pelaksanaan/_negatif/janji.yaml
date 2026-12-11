@@ -1,0 +1,17 @@
+id_keadaan: KEADAAN-JALINAN
+jalinan: {}
+janji:
+  JANJI-UJI:
+    dibayar: '1996-06-01'
+    ditanam: '1996-04-28'
+    had_tebus: '1996-05-01'
+    id_janji: JANJI-UJI
+    status: dibayar_terpadam
+status_jalinan:
+- benih
+- aktif
+- meningkat
+- tidak_aktif
+- dibayar_terpadam
+- ditinggalkan_dengan_sebab
+versi_skema: 1.0.0

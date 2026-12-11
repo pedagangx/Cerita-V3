@@ -3973,6 +3973,15 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 04_ENJIN/22_ENJIN_AUDIT_FAIL_TANPA_RUJUKAN.yaml
   - 08_PENGESAH/sahkan_sistem.py
+- id_dokumen: FAIL-08-PENGESAH-SAHKAN-IDENTITI-PY
+  laluan_fail: 08_PENGESAH/sahkan_identiti.py
+  kelas_kandungan: PENGESAH
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-08-PENGESAH-SAHKAN-SISTEM-PY
   laluan_fail: 08_PENGESAH/sahkan_sistem.py
   kelas_kandungan: PENGESAH
@@ -4070,6 +4079,15 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 10_UJIAN/BACA_DAHULU.md
   - sistem_pengarang.py
+- id_dokumen: FAIL-09-REKOD-LAPORAN-WP10-YAML
+  laluan_fail: 09_REKOD/LAPORAN_WP10.yaml
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 10_UJIAN/uji_negatif_wp10.py
 - id_dokumen: FAIL-09-REKOD-LEJAR-KELULUSAN-DIGUNAKAN-YAML
   laluan_fail: 09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml
   kelas_kandungan: MODUL_V16
@@ -4581,6 +4599,15 @@ senarai_fail:
   - 10_UJIAN/BACA_DAHULU.md
   - 10_UJIAN/HIMPUNAN_UJIAN.yaml
   - sistem_pengarang.py
+- id_dokumen: FAIL-10-UJIAN-RINTIS-NEUTRAL-WP10-PY
+  laluan_fail: 10_UJIAN/rintis_neutral_wp10.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - sistem_pengarang.py
 - id_dokumen: FAIL-10-UJIAN-SEMAK-KELUARAN-V16-PY
   laluan_fail: 10_UJIAN/semak_keluaran_v16.py
   kelas_kandungan: MODUL_V16
@@ -4590,6 +4617,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/jalankan_ujian.py
+- id_dokumen: FAIL-10-UJIAN-UJI-NEGATIF-WP10-PY
+  laluan_fail: 10_UJIAN/uji_negatif_wp10.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - sistem_pengarang.py
 - id_dokumen: FAIL-10-UJIAN-UJI-MASA-PELAKSANAAN-V14-PY
   laluan_fail: 10_UJIAN/uji_pelaksanaan_v15.py
   kelas_kandungan: UJI

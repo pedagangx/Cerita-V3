@@ -1,8 +1,8 @@
 {
   "versi": "1.7.0",
   "label": "SEJARAH-1.6-RC2",
-  "masa": "2026-12-11T04:52:29.808875+00:00",
-  "bilangan": 648,
+  "masa": "2026-12-11T04:59:11.188141+00:00",
+  "bilangan": 650,
   "fail": [
     {
       "laluan": "00_KAWALAN/ALIAS_ISTILAH_WP3.yaml",
@@ -26,8 +26,8 @@
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FAIL.yaml",
-      "bait": 185423,
-      "sha256": "a7bcd390eba8f8897f04620fb7c0dfe758ef0558e3e446d9b2725909e0be4af9"
+      "bait": 185999,
+      "sha256": "545401729e7627dbfac55d5eec7c654036977697b5de34412dcfd4577eb2cd52"
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FORMULA.yaml",
@@ -271,13 +271,18 @@
     },
     {
       "laluan": "01_PROJEK/KONTRAK_NARATIF.yaml",
-      "bait": 9437,
-      "sha256": "de65732522454a21b2d37789440def25adc46f9ae2b10b34ee42cbd2037b506b"
+      "bait": 11484,
+      "sha256": "a91c7474745e968e950d007bd842ab19e48229da5b8864919b56f2c0d11e874b"
     },
     {
       "laluan": "01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml",
       "bait": 12893,
       "sha256": "adac8eb22533aca213d8603c23809a070fa20cd03abd02c463e7b4b01e9accb5"
+    },
+    {
+      "laluan": "01_PROJEK/NOTA_KERJA_LIMA_BAHAGIAN.yaml",
+      "bait": 1578,
+      "sha256": "04e67a8d7b95281a06da911a191721df24c07c2c9e2742a35db55273bffba144"
     },
     {
       "laluan": "01_PROJEK/PROFIL_PELAKSANAAN_MODEL.yaml",
@@ -366,8 +371,8 @@
     },
     {
       "laluan": "02_KANON/ARC_WATAK/ARC-021.yaml",
-      "bait": 1225,
-      "sha256": "72864dc220c510e314cc5aca7d991fa1b272dc7a992b65e119887c75c07df4df"
+      "bait": 1614,
+      "sha256": "b0d3f227f48596115ff9986654e8d128c1b48b6778b3853eac1abe35b1349582"
     },
     {
       "laluan": "02_KANON/ARC_WATAK/ARC-023.yaml",
@@ -383,6 +388,11 @@
       "laluan": "02_KANON/ARC_WATAK/ARC-033.yaml",
       "bait": 1215,
       "sha256": "05cce148639169deb24cbdd6d30e54cdba13cce24731d01b62e708b9e1883d05"
+    },
+    {
+      "laluan": "02_KANON/ARC_WATAK/ARC-HABIBAH-NORMAH.yaml",
+      "bait": 541,
+      "sha256": "e26cac022e6b474ff155b3f712a6a6149f7740162de102ca2f819aa424291b6f"
     },
     {
       "laluan": "02_KANON/DAFTAR_OBJEK_DAN_PROP.yaml",
@@ -426,118 +436,118 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml",
-      "bait": 13590,
-      "sha256": "90387c92903733f6d6a561ffeb13da66a39435ccc5a8c67f407f1ad8e243d017"
+      "bait": 13830,
+      "sha256": "b6fc1d1aac8cb31be8f3bee75f3b3993fb47a4773bce79c4752ad6680a060319"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml",
-      "bait": 11621,
-      "sha256": "626cadae08cf0b290b7cada939ef0136d0e56fab8f5cc231a5ea8cbb3ede150a"
+      "bait": 11861,
+      "sha256": "d46accc1417333cd4786ae095250b67feba633cdd870437df4d95b73c8f69ff9"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml",
-      "bait": 5369,
-      "sha256": "d796dea1de5bd8bb6149a8bc55367b8fd92fd51bbb633bc34fbf21b26c076f72"
+      "bait": 5621,
+      "sha256": "9cd28be20502b1fe0ac673a5e84f41b16b8adf78c144196c3cac273f4057c6bf"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml",
-      "bait": 10101,
-      "sha256": "6031b0542350947c9c87b7c92bb19463a1b5519678a22c2916b44e81e3a9f9fd"
+      "bait": 10349,
+      "sha256": "6929bd8aabd59fa8057992144488e1f566e4274b6d168079e9ec03ae26adc505"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-001_rumah_nek_odah_dikemas_kini.yaml",
-      "bait": 14137,
-      "sha256": "3d5b76b6b6624969914b598e10773a82debec2dfb8bbce39baa10472afaa42ab"
+      "bait": 14397,
+      "sha256": "59fd8524efc3136da920eb2614d2b8ec6d6ade2c79b97f3ec8dee1520637f925"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml",
-      "bait": 15171,
-      "sha256": "27735c3cd55adebb9f83dfd68df0808326575b09e2b89f10709bdc6cb21c7d7f"
+      "bait": 15419,
+      "sha256": "20cd17b30874b65f8328a7163b6158596c0f9eb24978ba4fc42ae5e782a2566e"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-003_rumah_habibah_dikemas_kini_anak.yaml",
-      "bait": 15260,
-      "sha256": "72f79bbb03535e2136a6b5739f5f7291966cc22f8cf26b7bef78c516a317f0b4"
+      "bait": 15508,
+      "sha256": "fb54308567a4357d3aa3eea702f01cf2d302a2f31056ab404b1cffffc7f89bee"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-004_pasar_pagi_felda_jitra.yaml",
-      "bait": 5987,
-      "sha256": "e09b794e007534041c2896f47501a4d1ffcf4e436b0d4a442711713a83684d30"
+      "bait": 6259,
+      "sha256": "b063d2f206ad1e8980e62ad05cb5b7f675771b498d632d169ad5a4c69015d471"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-005_masjid_al_awab_masjid_kampung.yaml",
-      "bait": 5205,
-      "sha256": "a2ab09397a8dea78db2a3cb3d31faaea9c1cb7a19dbabeb8d5350d864d76f2c0"
+      "bait": 5485,
+      "sha256": "7bf4c42627b453f72e26e549cc310d09dd19783f6010f7b798f5b164a2084c30"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml",
-      "bait": 17048,
-      "sha256": "0fb50f88ca9f8088101f4af53b7a6cbfe2e4726a1ce65cd6566cdd70551271ef"
+      "bait": 17296,
+      "sha256": "96d278f56ef5d1a7b34b2f677dd6b767b2ea004c3c2ba00320510ca01a9f7ab0"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml",
-      "bait": 14773,
-      "sha256": "72b43aa1a2e173fedd154898b57e701eab883d6587958b987c6abc71ca2b123c"
+      "bait": 15029,
+      "sha256": "11c78affad54d8aa6bf0947ad1abc63256c6b2404be730a423b938dc3e0d5959"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-008_kuarters_guru_suraya_baharu.yaml",
-      "bait": 11805,
-      "sha256": "551a31e74af7bb4194ad488d386165571de9cd0c958066a228bb9e2279988c4d"
+      "bait": 12053,
+      "sha256": "9324bfd196e3f142b8165eef9a6c1c44c0c59d37c6c4c31cc718733c2797b7af"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml",
-      "bait": 14957,
-      "sha256": "5aa6d01cc2bec2534e490224ee45689924b9aac86e7675f754a836d76eac37d1"
+      "bait": 15233,
+      "sha256": "10fbc8f0ce30e38e526edadf51357b3e9ec9a2f9904ecf557e262e6a40652658"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-010_belakang_rumah_halimah.yaml",
-      "bait": 7894,
-      "sha256": "d0d5edf2fe68503ed6bbbcdd4bff0503337c5f3026c847425f9ee9160fd3ab2f"
+      "bait": 8182,
+      "sha256": "1f7dcea0875bbbb9f74a710534a4ac796650e0e379eb728d18b7d340bae5445a"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-021_smk_rancangan_felda.yaml",
-      "bait": 12557,
-      "sha256": "99beeb24218a08b4d7cfd5e59cbcf6f2afab8aed13f03cb14f853c3a8b943c73"
+      "bait": 12867,
+      "sha256": "3ed71c5ce1f5f22ee5a7e95a25557aeaa54d584b93a7d2a872cc85d1e0aaacd8"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-025_rumah_farah_felda_jitra.yaml",
-      "bait": 9849,
-      "sha256": "fa3daaf16f7def6b464002c2c98ae7feee47866d8efb05387d29f716024ad89d"
+      "bait": 10097,
+      "sha256": "ef63e80025a45f11767f1e20cf9f2f357927dfb5ebdf1347005b7c6759c8b6b3"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml",
-      "bait": 8418,
-      "sha256": "3d376c4dd172fdc381a0483ebb926836a818580860f4ac0723fa081547673545"
+      "bait": 8654,
+      "sha256": "967c5bf30c4f95d1c761599bda29906d52ad5a28f8b0571edea8d295c1436a4c"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml",
-      "bait": 9330,
-      "sha256": "5bb096c63a083de3fc58d43f3318c8ae54231ea23daa5bdc57a50a180b22ede7"
+      "bait": 9578,
+      "sha256": "9f12eb5ecb7336f6e4d759ea00d5ac6df5044cbb508c2e3e40da38cd1fab4fb3"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml",
-      "bait": 8954,
-      "sha256": "18dfae2142f54d56f71715cd82da1e2bc4cf058915c2cdd07ac0e9347fa88fb5"
+      "bait": 9194,
+      "sha256": "b16a16a8fa487434cb68f5a96b1b4a77232935a6fe8b45598299a6df1e39e159"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml",
-      "bait": 7532,
-      "sha256": "5ccb8b6c335157b61284f1fda3e041f59c397456e83f370953ef141085fda7a3"
+      "bait": 7784,
+      "sha256": "e128f55139b8eca88f2d798939690861b737e40374d326001ea18c1489b60057"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml",
-      "bait": 7943,
-      "sha256": "fe13c8e6a47a9029743f585e8f4fc00bdc9fb054d5ba26bebb8a575adebf20ca"
+      "bait": 8191,
+      "sha256": "b30e5d40a4bb3fa077bdbc7d94ee2b97c71695b33a9311ac7e54540362aab91c"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml",
-      "bait": 8360,
-      "sha256": "60197b0037286dfb20981c188a01d21e8e81ccfdadaae21aba304d3f90aee43e"
+      "bait": 8616,
+      "sha256": "c769cd0a82f0576669d01639eec2a7d0544b7408ddcf50b5ac504bae584866d1"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml",
-      "bait": 13870,
-      "sha256": "29ad871c0c63c26ad66c507a64dec6ad67e6d3a5df840c5379e14bfe506274b4"
+      "bait": 14118,
+      "sha256": "8ddfe04af6591c07228714c2e3de9e0d8f7ca9c77521f723bbde9f8c11d125c4"
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/PEMETAAN_LOKASI.yaml",
@@ -546,8 +556,8 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml",
-      "bait": 7221,
-      "sha256": "3a4c56ebc414f686e6efdb24cb5a1701921363de5550203fbfdf4e7cad8ec592"
+      "bait": 7465,
+      "sha256": "d0d97e4385470c295a6508c107ef037e990a58dbd49bb2ce56e26715a84e1655"
     },
     {
       "laluan": "02_KANON/PANDUAN_NOVEL.yaml",
@@ -581,8 +591,8 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml",
-      "bait": 4209,
-      "sha256": "d2a007940616f917f9322e8c42f12ea0d6f48d6ea9a80df15740de532ad6c3f4"
+      "bait": 4318,
+      "sha256": "2b59722767dd0d55461664a550f9e3055ef9051028c1dc458146188a372222e6"
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml",
@@ -591,8 +601,8 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-007_WAHIDA.yaml",
-      "bait": 5056,
-      "sha256": "dc1dac5b402c910a069faf54c5ba41343e16c54555c819e4d5b100baaa438764"
+      "bait": 5083,
+      "sha256": "a899c862796f5e5331623230fe3da675e8aa0be77d50f9a873a1d0f8e894b011"
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-008_ROHANI.yaml",
@@ -616,8 +626,8 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-012_NORMAH.yaml",
-      "bait": 2692,
-      "sha256": "5cce9b49f76db707c0477a47e18e1b9e46332e62c29343369f348a450cf8ee00"
+      "bait": 2801,
+      "sha256": "4a337fa3f96a62ea1872ed10b6af695ad33961bdcbd73f6a95d56a068f1258af"
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-013_MARGARET_HARRINGTON.yaml",
@@ -631,8 +641,8 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-015_NUR_AMIRAH_BINTI_RAZALI.yaml",
-      "bait": 3164,
-      "sha256": "da81fd90f3b702bfdf991aa5de4029c927f04e875a02046f396da4caae7dd913"
+      "bait": 3383,
+      "sha256": "6fa21bd3d7bee6fa4353ec80be3bc155f2157bf945ec836df394b465ee5ee5cc"
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-016_ROSLINA_BINTI_AHMAD.yaml",
@@ -661,8 +671,8 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml",
-      "bait": 3255,
-      "sha256": "c58a5431ec91f42d633627836c7914ac5b118f9f779b7fabba968a21bd603bb8"
+      "bait": 3698,
+      "sha256": "18639e55df60ce60ab657fe93c3cec13ef664e7e460000064739f17eb3a2ecc2"
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-022_DATIN_MARIANA.yaml",
@@ -676,8 +686,8 @@
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-024_NAJMUDDIN.yaml",
-      "bait": 1434,
-      "sha256": "1fdec1849e356728c9ddd8ee722d53b99a1f10995259619503ac4fc203497958"
+      "bait": 1321,
+      "sha256": "3c6baeda869df72703365c0e19d099350ff1a34433d8bd885da32cddf01baea8"
     },
     {
       "laluan": "02_KANON/PANDUAN_WATAK/WATAK-025_NAJMI.yaml",
@@ -791,8 +801,8 @@
     },
     {
       "laluan": "02_KANON/TAKWIM_KRONOLOGI.yaml",
-      "bait": 8285,
-      "sha256": "a316acab85943f3b21d52874a9ca07e954efb160622d428335104466bdde1369"
+      "bait": 8957,
+      "sha256": "27df390fbbc096643a9012f258c23c914be31ba215119b6569bacd68db6a43d4"
     },
     {
       "laluan": "02_KANON/_ARKIB/BACA_DAHULU.md",
@@ -946,8 +956,8 @@
     },
     {
       "laluan": "03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml",
-      "bait": 4093,
-      "sha256": "21744a25abcd1bc02e16ebe5e1604623003e47ae65db611edfad676ece2c7dbd"
+      "bait": 4411,
+      "sha256": "0773a82ede9ae54bb77dd9fdf355d0d5df9d235ba29524ef6a866335064bb255"
     },
     {
       "laluan": "03_GAYA/CIRI_SUARA_PENCERITA.yaml",
@@ -2236,8 +2246,8 @@
     },
     {
       "laluan": "09_REKOD/LAPORAN_KELUARAN_V16.json",
-      "bait": 2490,
-      "sha256": "267b656ecd490b85ea373ea70c621df0a96af19b94bf2830cb110a3781757861"
+      "bait": 2122,
+      "sha256": "6d99a048324432e9668563d75bde03f4c1af24b6036bb4453413cfe040497656"
     },
     {
       "laluan": "09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md",
@@ -2422,22 +2432,22 @@
     {
       "laluan": "09_REKOD/LAPORAN_PENGESAHAN.yaml",
       "bait": 9036,
-      "sha256": "47d566248e39e9eef768f7966c503db564a31b61166a904c8e1919be5a60b960"
+      "sha256": "025a9b2cd13f0e4ef5d66e02afa72ccba38241f3851a50ce66a299afe342988d"
     },
     {
       "laluan": "09_REKOD/LAPORAN_REGRESI_V16.json",
       "bait": 8689,
-      "sha256": "88fa72074e1e0dc648dcdc8ea5981d54319cc1216936e3d8df9bb8d0d4963971"
+      "sha256": "3e81a54ef94b6ac62a35ef336db9f67a4eaee3174c298ade0897b2786f64cfe2"
     },
     {
       "laluan": "09_REKOD/LAPORAN_STRUKTUR_WARISAN.yaml",
       "bait": 17902,
-      "sha256": "6c45f729f52b8ec37e2a6ed259c2cd85ce1025a7db3f5cdcd2756ab857a6325b"
+      "sha256": "3f426a4cb2627841ec6e7a796502b3da6c4c72bf19f2fc53d0cac1cfce47a6ad"
     },
     {
       "laluan": "09_REKOD/LAPORAN_UJIAN.yaml",
       "bait": 501,
-      "sha256": "205aabf0411e1a45a790a85363a42755a66d9e91733d94a2fee21057de2eea0f"
+      "sha256": "6568568a6df643d5bbcb25271fc963c1ddbf01e991bfc7b18ecfecaafd301609"
     },
     {
       "laluan": "09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml",
@@ -2737,7 +2747,7 @@
     {
       "laluan": "11_ALAT/audit_lokasi.py",
       "bait": 11927,
-      "sha256": "0263a5d83ea1a6b2d992e1daadb9c187ec2aa30551da7a9cfd6c688c31e63f87"
+      "sha256": "ada8fc8483522aa20b2c8f1d7d436a1dd1a023b5542d0a0c67b72b0b5940e18e"
     },
     {
       "laluan": "11_ALAT/autoriti_kelulusan.py",
@@ -2746,13 +2756,13 @@
     },
     {
       "laluan": "11_ALAT/bina_pakej_kanon.py",
-      "bait": 10440,
-      "sha256": "db8c787ec129896d60876903ad31f7e603c28f52b74f13ff82dfabab37879ecf"
+      "bait": 11466,
+      "sha256": "252c4e9b4c12a559ee26f45861b15081e3d0548e6da237efefa9e45c15ee3494"
     },
     {
       "laluan": "11_ALAT/bina_semula_daftar.py",
-      "bait": 19440,
-      "sha256": "e839b1fa2ddafd5626a684a59d9038bf375f6c8b1a315ada2e7d3d57d3b1d122"
+      "bait": 19651,
+      "sha256": "7dc7a87dd424b7fe244ee3a0f0a924fb331659389309484c76526368e2acf3a6"
     },
     {
       "laluan": "11_ALAT/cadang_prop.py",
@@ -2936,8 +2946,8 @@
     },
     {
       "laluan": "11_ALAT/seragam_lokasi.py",
-      "bait": 7196,
-      "sha256": "7f525db312aa7d40fa8a277675ee8158d196dbfc5404aedb04b87b478c2a2bae"
+      "bait": 7753,
+      "sha256": "021cf971d6dc3308be8445e3296fbe4531685732a30a53316a575a8a7ba2e681"
     },
     {
       "laluan": "11_ALAT/storan_berjurnal.py",

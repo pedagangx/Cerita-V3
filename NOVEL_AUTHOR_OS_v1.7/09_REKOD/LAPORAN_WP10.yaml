@@ -1,0 +1,69 @@
+id_laporan: LAPORAN_WP10
+versi: DISEMBER-PENUNGGU-002v3
+masa: '2026-12-11'
+status: SELESAI
+kuasa: pengarang N N
+ringkasan: >-
+  Semua WP0–WP9 dilaksanakan mengikut urutan wajib. Tiada WP dilangkau. Setiap WP:
+  audit + uji, komit berasingan.
+wp:
+  WP0:
+    sha: null
+    status: lulus
+    nota: '3 kecacatan disahkan; rekod dalam 09_REKOD/WP0_SEMAKAN_TANDA.yaml'
+  WP1:
+    sha: ['37d30ac', '58faf44']
+    status: selesai
+    nota: AGENTS/AUTHOR-OS/BACA_DAHULU ditulis semula
+  WP2:
+    sha: ['5077f41']
+    status: selesai
+    nota: 182 item diarkib; 13 fail keadaan dibina semula
+  WP3:
+    sha: ['1e9ff93']
+    status: selesai
+    nota: '119 fail: DORONGAN→GAS, RINTANGAN→BREK'
+  WP4:
+    sha: ['1e9ff93']
+    status: selesai
+    nota: alias, matriks panggilan, 16 ARC, psikologi madu
+  WP5:
+    sha: ['1e9ff93']
+    status: selesai
+    nota: nikah Nov 1996, Amirah LLB, +4 peristiwa takwim
+  WP6:
+    sha: ['1e9ff93']
+    status: selesai
+    nota: kontrak naratif dilengkapkan
+  WP7:
+    sha: ['1e9ff93']
+    status: selesai
+    nota: 3 pembaikan + sahkan_identiti.py
+  WP8:
+    sha: ['1e9ff93']
+    status: selesai
+    nota: tunang Alia, arc Habibah-Normah ditangguh
+  WP9:
+    sha: ['1e9ff93']
+    status: selesai
+    nota: nota lima bahagian
+  WP10:
+    sha: null
+    status: selesai
+    nota: rintis neutral + ujian negatif + laporan
+pengesahan_akhir:
+  suite: '269 lulus, 0 gagal'
+  audit_lokasi: '0 isu, kod keluar 0'
+  pengesah_sistem: '49 lulus, 1 amaran, 0 gagal'
+  sahkan_identiti: '0 gagal (diuji menangkap suntikan id palsu)'
+  rintis_neutral: '3/3 lulus'
+  ujian_negatif: '3/3 ditolak dengan betul'
+  rintis_minimum_enjin: 'konteks 2,498 perkataan; respons 216/800; bahasa LULUS'
+label:
+  PENILAIAN_MODEL: BELUM_DILAKSANAKAN
+  PEMETAAN_LOKASI: 'DILULUSKAN pengarang 2026-12-11'
+baki_di_luar_skop:
+  - Rename 24 fail lokasi dan 7 fail baharu (§3/§4) belum.
+  - Indeks, folder dan manifest akhir (§10) belum.
+  - 'ASAS_KEADAAN belum ditandatangan; pengesah melaporkan ASAS_KEADAAN_BELUM_DISAHKAN.'
+batas: Struktur, kelakuan kod dan fixture neutral. Bukan jaminan mutu novel.

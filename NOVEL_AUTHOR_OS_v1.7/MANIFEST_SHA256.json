@@ -1,8 +1,8 @@
 {
   "versi": "1.7.0",
   "label": "AKTIF-1.7",
-  "masa": "2026-12-11T04:59:11.188141+00:00",
-  "bilangan": 650,
+  "masa": "2026-12-11T05:10:11.213747+00:00",
+  "bilangan": 661,
   "fail": [
     {
       "laluan": "00_KAWALAN/ALIAS_ISTILAH_WP3.yaml",
@@ -26,8 +26,8 @@
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FAIL.yaml",
-      "bait": 185999,
-      "sha256": "545401729e7627dbfac55d5eec7c654036977697b5de34412dcfd4577eb2cd52"
+      "bait": 187033,
+      "sha256": "06b011876b81ff14aa14d3fdaa05e01d7bda1bb16cd3ce743f6bb9ae52b1f934"
     },
     {
       "laluan": "00_KAWALAN/DAFTAR_FORMULA.yaml",
@@ -121,8 +121,8 @@
     },
     {
       "laluan": "00_KAWALAN/MATRIKS_PANGGILAN.yaml",
-      "bait": 1536,
-      "sha256": "b3205502e725ab6be5a8e5df71a54732123e42bcaf0156b500a19fa34bf6564e"
+      "bait": 1617,
+      "sha256": "0483219a43c97ebfb45eea9a9aeeed963c91f8db6552ecbef510b268e0afa7cb"
     },
     {
       "laluan": "00_KAWALAN/MATRIKS_SYARAT_MUTU.yaml",
@@ -2060,6 +2060,11 @@
       "sha256": "fecfd1ee025f558f4042e65357a08d82cf2fe5ef09972318bee9de45d275ff26"
     },
     {
+      "laluan": "07_ARTIFAK/00_DRAF_BELUM_DILULUSKAN/wp10-rintis.yaml",
+      "bait": 3387,
+      "sha256": "5a54822e81768552ccf0e9ab6bdb2bbb84856bf2f26477704a90de2590364c97"
+    },
+    {
       "laluan": "07_ARTIFAK/10_DALAM_SEMAKAN/BACA_DAHULU.md",
       "bait": 220,
       "sha256": "7f1608448a4e3cc3e30848bd4bd278ad1ebf239ed5a72c0d4dfad6fb73e1ec3a"
@@ -2225,6 +2230,11 @@
       "sha256": "f4bd3284e769ff08cf92816050e9854edb7d374ca869cb3eea81991ebb2ff869"
     },
     {
+      "laluan": "08_PENGESAH/sahkan_identiti.py",
+      "bait": 2882,
+      "sha256": "65d591858c60940e11d34e329605a4e9d07659577eb68c3b1969147231c8d6f0"
+    },
+    {
       "laluan": "08_PENGESAH/sahkan_sistem.py",
       "bait": 46298,
       "sha256": "870469d9834f0ea3a80945e710805040f92358644479bda6bed12eaff9894ef1"
@@ -2247,7 +2257,7 @@
     {
       "laluan": "09_REKOD/LAPORAN_KELUARAN_V16.json",
       "bait": 2122,
-      "sha256": "6d99a048324432e9668563d75bde03f4c1af24b6036bb4453413cfe040497656"
+      "sha256": "78fc997207b77375f23d1739cc3046ec88065a3268a2e622cb51ff1fd0fb0193"
     },
     {
       "laluan": "09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md",
@@ -2430,24 +2440,34 @@
       "sha256": "9d670b26da38b7099eabfdd6b3b92816d202ab485743f3ac3f4cbf08a7dc8347"
     },
     {
+      "laluan": "09_REKOD/LAPORAN_PELAKSANAAN/wp10-bahasa.yaml",
+      "bait": 922,
+      "sha256": "dae53bb9b49ab06065c628d305cbcb0da4b89fbfe02b64e9ebefc55cb99db077"
+    },
+    {
       "laluan": "09_REKOD/LAPORAN_PENGESAHAN.yaml",
       "bait": 9036,
-      "sha256": "025a9b2cd13f0e4ef5d66e02afa72ccba38241f3851a50ce66a299afe342988d"
+      "sha256": "9afd310382613fccb043e796b6d62d8bc2da228a1d9e085cd6084d435b6e483e"
     },
     {
       "laluan": "09_REKOD/LAPORAN_REGRESI_V16.json",
       "bait": 8689,
-      "sha256": "3e81a54ef94b6ac62a35ef336db9f67a4eaee3174c298ade0897b2786f64cfe2"
+      "sha256": "495898048f52c86ea72e5b1f86a449d192911b09ab75474c6f97c456a19e8f42"
     },
     {
       "laluan": "09_REKOD/LAPORAN_STRUKTUR_WARISAN.yaml",
       "bait": 17902,
-      "sha256": "3f426a4cb2627841ec6e7a796502b3da6c4c72bf19f2fc53d0cac1cfce47a6ad"
+      "sha256": "0c895b669c04ebb7fcb78a5c4f97c9249ecd3857f7a831f220d6b42c2f9717db"
     },
     {
       "laluan": "09_REKOD/LAPORAN_UJIAN.yaml",
       "bait": 501,
-      "sha256": "6568568a6df643d5bbcb25271fc963c1ddbf01e991bfc7b18ecfecaafd301609"
+      "sha256": "5818d5ec11fbdc78dcb9c19fe416794e9989e71b120cf66606a4209e8c992c44"
+    },
+    {
+      "laluan": "09_REKOD/LAPORAN_WP10.yaml",
+      "bait": 2099,
+      "sha256": "c6fe5cc60e780edbd01cd62820ce0dfc45d44e1d99ea4afd1c5ed74c7c02b860"
     },
     {
       "laluan": "09_REKOD/LEJAR_KELULUSAN_DIGUNAKAN.yaml",
@@ -2710,9 +2730,19 @@
       "sha256": "91110666b60797222f0717ab9135ce2867b398561291e76a3569412f356921a6"
     },
     {
+      "laluan": "10_UJIAN/rintis_neutral_wp10.py",
+      "bait": 2552,
+      "sha256": "2d222159153dedebf1a62546c4d8882d6f24ac56d858831785d9aa1018fda022"
+    },
+    {
       "laluan": "10_UJIAN/semak_keluaran_v16.py",
       "bait": 3462,
       "sha256": "ac442b43222a39d0b1ec2dab0b7d5efced6d28ed9c38f87475af82d66db0f747"
+    },
+    {
+      "laluan": "10_UJIAN/uji_negatif_wp10.py",
+      "bait": 3395,
+      "sha256": "88bb4eead326ebdca69ebf289abfa1bb2f0ac7c095188865d7fe6f46d3551bb9"
     },
     {
       "laluan": "10_UJIAN/uji_pelaksanaan_v15.py",
@@ -2761,8 +2791,8 @@
     },
     {
       "laluan": "11_ALAT/bina_semula_daftar.py",
-      "bait": 19651,
-      "sha256": "7dc7a87dd424b7fe244ee3a0f0a924fb331659389309484c76526368e2acf3a6"
+      "bait": 20002,
+      "sha256": "32fa40077a58ff7c0cf4957994b41341fb454e519701f4f3b29b265ef7212b1f"
     },
     {
       "laluan": "11_ALAT/cadang_prop.py",
@@ -3000,6 +3030,21 @@
       "sha256": "ede8e6e3772d9bd432eb4a442b6266426d67a3e80c28a21947d31b587bcd72a3"
     },
     {
+      "laluan": "12_RINTIS/pelaksanaan/_negatif/id_lama.yaml",
+      "bait": 241,
+      "sha256": "675850aac512f56df9c5ae8cd21c1c668716d35fac4170eb423db6667c7a6f37"
+    },
+    {
+      "laluan": "12_RINTIS/pelaksanaan/_negatif/janji.yaml",
+      "bait": 334,
+      "sha256": "ab9f9d1415a20742f2f1758f4b83d97047715a186b3948d9e42a4be23f47788e"
+    },
+    {
+      "laluan": "12_RINTIS/pelaksanaan/_negatif/kosong.yaml",
+      "bait": 13,
+      "sha256": "7fa3da1f3884dfa6afa1d9a142ee6423026010d202dd288c773f9f8083adc1ac"
+    },
+    {
       "laluan": "12_RINTIS/pelaksanaan/rintis-800-perkataan-disahkan/arahan.md",
       "bait": 30614,
       "sha256": "f1de27ddeac5e3729af989e39a8ccf1cb70177de7a3d1d1f54b6fcdfd6be05a4"
@@ -3188,6 +3233,16 @@
       "laluan": "12_RINTIS/pelaksanaan/uji-nazri-naimah/s03/rangka_intim.yaml",
       "bait": 214,
       "sha256": "15dbd0b777971c57b9c55f048de144ced7cf0ac0b95f64eb1100e98842206f69"
+    },
+    {
+      "laluan": "12_RINTIS/pelaksanaan/wp10-arahan.md",
+      "bait": 23430,
+      "sha256": "cc2a8394955f3aba9ec9dd0afefb901436891150d4f984853a70a1c6f24aaee1"
+    },
+    {
+      "laluan": "12_RINTIS/pelaksanaan/wp10-konteks.yaml",
+      "bait": 25888,
+      "sha256": "7897f6be8ac6126d13a0bd448831796be4212a92566c714d613d08c66e712852"
     },
     {
       "laluan": "ARAHAN_AI_v1.6.md",
