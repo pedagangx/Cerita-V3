@@ -69,6 +69,16 @@ keputusan:
   mempengaruhi:
   - 02_KANON/ARC_WATAK/ARC-033.yaml
   - 01_PROJEK/NOTA_KERJA_LIMA_BAHAGIAN.yaml
+- id_keputusan: DISEMBER-BAHAGIAN-121
+  tarikh: '2026-12-11'
+  keputusan: 'POLITIK B5 — MOTIF DAN ERA. Motif: kemasyhuran yang HASIL DARIPADA ILMU; penunduk, pemanis, aura dan
+    pengasih menjadikan Nazri dihormati, ditundukkan dan dikasihi; ramai wanita menjadikan dia idola. Peranan: akar
+    umbi — bantuan keluarga susah, sumbangan, kebajikan; BUKAN jawatan tinggi. Era 1996-2004: tiada keterlibatan
+    politik Nazri; hanya berita semasa (reformasi 1998, GE 1999, krisis ekonomi) sebagai latar TAKWIM dan bunyi
+    latar prosa. Arc politik sebenar 2004 ke atas diperincikan kemudian. Nota kerja.'
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C9
+  mempengaruhi:
+  - 01_PROJEK/NOTA_KERJA_LIMA_BAHAGIAN.yaml
 skema:
   id_keputusan: DISEMBER-000
   soalan: ''
