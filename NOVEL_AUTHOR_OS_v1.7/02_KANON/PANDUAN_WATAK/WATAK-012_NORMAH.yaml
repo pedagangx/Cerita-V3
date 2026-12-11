@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Normah
+  nama_penuh: Normah binti Latiff
   nama_panggilan: Mah
   kelahiran_tarikh: '1980-09-25'
   rekaan: true
@@ -69,4 +69,5 @@ watak:
     asas: A5.1 invarian 9
     slot_seks: OFF sehingga 18
     nota: adegan intim dibuka pada hari jadi ke-18; sebelum itu semua slot seks OFF
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'

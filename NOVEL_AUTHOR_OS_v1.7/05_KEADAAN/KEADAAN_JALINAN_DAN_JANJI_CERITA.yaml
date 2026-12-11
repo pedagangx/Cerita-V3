@@ -1,5 +1,495 @@
 id_keadaan: KEADAAN-JALINAN
-jalinan: {}
+jalinan:
+  S01:
+    teks: Halimah hampir sentuh buah dada Nazri
+    ditanam: Prolog I
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S02:
+    teks: Nek Odah sebut "orang lain"
+    ditanam: Prolog I
+    diakui: Prolog II
+    dituntun: Prolog III
+    status: dibayar_terpadam
+    status_asal: SELESAI — dibayar melalui Rozita + Habibah
+  S03:
+    teks: Rozita dahaga bukan teh
+    ditanam: Prolog I
+    diakui: Prolog II
+    dituntun: Prolog III
+    status: dibayar_terpadam
+    status_asal: SELESAI — dibayar (Rozita seks penuh dengan Nazri)
+  S04:
+    teks: Suis Rozita tak muncul di rumah
+    ditanam: Prolog I
+    diakui: Prolog II
+    dituntun: Prolog III
+    status: dibayar_terpadam
+    status_asal: SELESAI — dibayar (suis menyala dengan Nazri, mati dengan Lokman)
+  S05:
+    teks: Nazri berazam cuba semua faraj
+    ditanam: Prolog II
+    diakui: Prolog II
+    dituntun: null
+    status: aktif
+    status_asal: DIAKUI
+  S06:
+    teks: Rozita "esok nak pakai lagi"
+    ditanam: Prolog II
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S07:
+    teks: Pancut dalam — bukti fizikal
+    ditanam: Prolog II
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S08:
+    teks: Rozita cemburu — "jangan ambil"
+    ditanam: Prolog III
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S09:
+    teks: Habibah tidur dengan zakar dalam
+    ditanam: Prolog III
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S10:
+    teks: Halimah bangga + cadang Habibah
+    ditanam: Prolog III
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S11:
+    teks: Habibah bayar "rawatan" dengan tubuh
+    ditanam: Prolog III
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S12:
+    teks: Wahida penampilan pertama — Nazri perhati tubuh
+    ditanam: Prolog IV
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S13:
+    teks: Habibah orgasma senyap — faraj 5 tahun kering dibuka
+    ditanam: Prolog IV
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S14:
+    teks: Surat universiti Nazri — jalan keluar dari Felda
+    ditanam: Prolog IV
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S15:
+    teks: Halimah pergi Megat — minta tolong, Megat guna peluang
+    ditanam: Prolog IV
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S16:
+    teks: Nek Odah selamatkan Nazri dari Halimah yang marah
+    ditanam: Prolog IV
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S17:
+    teks: Mandi bersama Nek Odah — keintaman tanpa seks
+    ditanam: Prolog IV
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S18:
+    teks: Konflik Megat puncak emosi — ugutan, ketakutan
+    ditanam: Prolog IV
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S19:
+    teks: Bau ibu (Halimah) sebagai bekalan
+    ditanam: Prolog V
+    diakui: Prolog VI A32
+    dituntun: Prolog VI A32
+    status: meningkat
+    status_asal: DITUNTUN — dibuka dalam tandas kapal terbang; London (rindu)
+  S20:
+    teks: Naimah peluk lebih lama dari yang patut
+    ditanam: Prolog V
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S21:
+    teks: Kenangan seks sebagai bekalan — tiga bayangan
+    ditanam: Prolog V
+    diakui: Prolog VI A31
+    dituntun: Prolog VI A31
+    status: meningkat
+    status_asal: DITUNTUN — mimpi tiga bayangan (Nek Odah/Rozita/Halimah) dalam penerbangan
+  S22:
+    teks: Pertemuan mata Nazri-Amirah di KLIA
+    ditanam: Prolog V
+    diakui: Prolog VI A33
+    dituntun: Prolog VI A33
+    status: aktif
+    status_asal: DIAKUI — kenangan perempuan bertudung di gerbang dibawa sampai London
+  S23:
+    teks: Kesunyian London — mimpi erotis mula datang
+    ditanam: Prolog VI A31
+    diakui: IM1 plot ringkas §5
+    dituntun: null
+    status: meningkat
+    status_asal: DITUNTUN — mimpi kabur tanpa bau di bilik sewa; makin jarang bila ada bunyi rumah
+  S24:
+    teks: Maggie muncul sebagai pelanggan tetap pasar raya
+    ditanam: Selingan 01
+    diakui: IM1 A34
+    dituntun: IM1 A38
+    status: benih
+    status_asal: DITANAM + DIAKUI — Rabu petang rutin Maggie; diakui detik muka pintu
+  S25:
+    teks: Maggie sudah perhati Nazri sejak lama — bukan kebetulan
+    ditanam: Selingan 01
+    diakui: IM1 A35
+    dituntun: IM1 A40 (dituntun — rumah)
+    status: benih
+    status_asal: DITANAM — sudut pandangan Maggie; Nazri belum tahu
+  S26:
+    teks: Sentuhan tangan pertama — kulit sejuk vs hangat
+    ditanam: Selingan 01
+    diakui: IM1 A34/A35
+    dituntun: null
+    status: benih
+    status_asal: DITANAM — hulur duit, jari singgung jari; Maggie ingat
+  S27:
+    teks: Nazri nampak tubuh Maggie tetapi tidak sentuh
+    ditanam: Selingan 02
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S28:
+    teks: Maggie orgasma tanpa disentuh di tab mandi
+    ditanam: Selingan 02
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S29:
+    teks: Ilmu penunduk diaktifkan buat pertama kali di London
+    ditanam: Selingan 02
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S30:
+    teks: Ciuman pertama — sempadan antara penyewa dan penjaga rumah terputus
+    ditanam: Selingan 02
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S31:
+    teks: Maggie ajar Nazri jual beli saham
+    ditanam: Selingan 03
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S32:
+    teks: Sophia muncul — segi tiga kedua di London
+    ditanam: Selingan 03
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S33:
+    teks: Nazri mula pandai saham — bakat pasaran
+    ditanam: Selingan 03
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S34:
+    teks: Kerjasama bermula — Maggie berkongsi dengan Nazri
+    ditanam: Selingan 04
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S35:
+    teks: Marcus 2 tahun ketua pelajar — Nazri ancam
+    ditanam: Selingan 05
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S36:
+    teks: Nazri dipilih Ketua Pelajar
+    ditanam: Selingan 05
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S37:
+    teks: Natalie perhati Nazri dari jauh — agenda tersembunyi
+    ditanam: Selingan 05
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S38:
+    teks: Fitnah Marcus bermula
+    ditanam: Selingan 06
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S39:
+    teks: 7 hari bukti — Nazri bersih, Marcus digari
+    ditanam: Selingan 07
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S40:
+    teks: Ciuman pertama Dr. Roslina
+    ditanam: Selingan 07
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S41:
+    teks: Claris datang ke rumah Margaret — musuh?
+    ditanam: Selingan 08
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S42:
+    teks: Marcus dihantar pulang — jodohkan dengan Natalie
+    ditanam: Selingan 08
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S43:
+    teks: Seks telefon Dr. Roslina — "Sayang-Nazri"
+    ditanam: Selingan 09
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S44:
+    teks: Maggie hamil — "Saya hamil"
+    ditanam: Selingan 10
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S45:
+    teks: Amirah hubungan semakin dalam
+    ditanam: Selingan 10
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S46:
+    teks: Sophia nak hamil dengan Nazri
+    ditanam: Selingan 11
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S47:
+    teks: Dr. Roslina jumpa di pasaraya
+    ditanam: Selingan 11
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S48:
+    teks: Seks telefon → pejabat Dr. Roslina
+    ditanam: Selingan 12
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S49:
+    teks: Raya perantauan — Amirah pecah dara
+    ditanam: Selingan 13
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S50:
+    teks: Maggie lahirkan bayi lelaki (Nathan Naz Clarke)
+    ditanam: Selingan 14
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S51:
+    teks: Sophia lahirkan bayi perempuan (Emily Sofrie Clarke)
+    ditanam: Selingan 14
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S52:
+    teks: Keluarga Sophia ambil paksa bayi
+    ditanam: Selingan 14
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S53:
+    teks: Nek Odah meninggal — Nazri tiada penutup
+    ditanam: Selingan 14
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S54:
+    teks: Angela transaksi seks bermula
+    ditanam: Selingan 14
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S55:
+    teks: Claris dibuang dari kumpulan
+    ditanam: Selingan 14
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S56:
+    teks: Natalie hilang dara — kuasa retak
+    ditanam: Selingan 14
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S57:
+    teks: Yuki muncul — rakan kuliah Nazri
+    ditanam: Selingan 15
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S58:
+    teks: Nazri dinobatkan Pelajar Cemerlang
+    ditanam: Selingan 15
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S59:
+    teks: Nazri kaya saham — duit tersembunyi
+    ditanam: Selingan 15
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S60:
+    teks: Nazri beli saham syarikat Natalie secara senyap
+    ditanam: Selingan 15
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S61:
+    teks: Nazri berlepas dari Heathrow — pulang
+    ditanam: Selingan 15
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S62:
+    teks: Nazri balik Jitra — Halimah menunggu
+    ditanam: Bab 01
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S63:
+    teks: Nazri ambil alih syarikat Natalie — dia marah
+    ditanam: Bab 01+
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S64:
+    teks: Dato' Razali tahu Nazri kaya — berubah
+    ditanam: Bab 01+
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S65:
+    teks: Wahida kahwin Najmuddin (tutup malu) — Najmuddin lumpuh kemudian
+    ditanam: Bab 01+
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S66:
+    teks: Habibah mengandung anak Nazri (pancut dalam Prolog III)
+    ditanam: Prolog III
+    diakui: null
+    dituntun: null
+    status: benih
+    status_asal: DITANAM
+  S67:
+    teks: Pramugari tahu tanpa diberitahu — ilmu pasif bekerja
+    ditanam: Prolog VI A29
+    diakui: Prolog VI A31
+    dituntun: Prolog VI A31
+    status: benih
+    status_asal: DITANAM (A29) → DIAKUI (A31) — pramugari nampak, senyum faham tanpa tanya
+  S68:
+    teks: Dua rumah sunyi — rumah Halimah + rumah Nek Odah sebelah
+    ditanam: Selingan 01
+    diakui: IM1 A37
+    dituntun: IM1 A41
+    status: benih
+    status_asal: DITANAM + DIAKUI — Halimah lihat dari pagar
+  S69:
+    teks: Maggie mula rancang — *belum lagi* kini di rumah
+    ditanam: Selingan 01
+    diakui: IM1 A40
+    dituntun: null
+    status: benih
+    status_asal: DITANAM — menunggu masa yang belum ditetapkan
+  S70:
+    teks: Halimah mula jaga Nek Odah — melintas pagar, hantar makanan, teman
+    ditanam: Selingan 01
+    diakui: IM1 A41
+    dituntun: null
+    status: benih
+    status_asal: DITANAM — dua perempuan tua, satu pagar; Nek Odah hidup sehingga I14
 janji: {}
 status_jalinan:
 - benih
@@ -8,4 +498,6 @@ status_jalinan:
 - tidak_aktif
 - dibayar_terpadam
 - ditinggalkan_dengan_sebab
-versi_skema: 1.2.0
+versi_skema: 1.3.0
+nota_jalinan: 'Dimigrasi daripada daftar-petunjuk-awal.md (A17). Status: benih, aktif, meningkat, tidak_aktif, dibayar_terpadam,
+  ditinggalkan_dengan_sebab.'

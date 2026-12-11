@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Zamri
+  nama_penuh: Zamri bin Samad
   nama_panggilan: Abang Zam
   kelahiran_tarikh: '1969-02-11'
   rekaan: true
@@ -51,4 +51,5 @@ watak:
   nota_pelabuhan_cerita: 'Watak baharu 29 Nov 2026 (arahan pengarang). Dikemas kini 29 Nov 2026: Zamri ialah pegawai
     kerajaan yang ditukarkan ke Sabah; pulang hanya bila mampu kerana tiket kapal terbang mahal. Catatan lama "kerja
     kontrak Singapura" dibuang.'
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (isteri Aisyah)'

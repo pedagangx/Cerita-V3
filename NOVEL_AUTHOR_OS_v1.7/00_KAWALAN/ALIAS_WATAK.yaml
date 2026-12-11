@@ -1,10 +1,9 @@
 id_dokumen: ALIAS-WATAK
 status: AKTIF
-nota: Satu kunci = satu watak. Nama peribadi unik sahaja; nama keluarga yang dikongsi (Megat, Nordin, Osman, Razali,
-  Salim, Nur) memakai kunci kompaun.
+nota: 'Satu kunci = satu watak. Nama peribadi unik; nama keluarga dikongsi memakai kunci kompaun. Ber-versi: semakan
+  sejarah tidak terjejas oleh tambahan baharu.'
 alias:
   abangzam: WATAK-039
-  ahmad: WATAK-016
   aisyah: WATAK-038
   alia: WATAK-021
   aminah: WATAK-009
@@ -28,7 +27,6 @@ alias:
   halimah: WATAK-003
   harrington: WATAK-013
   hashimah: WATAK-023
-  ismail: WATAK-009
   jalil: WATAK-029
   kakaisyah: WATAK-038
   kakalia: WATAK-021
@@ -71,7 +69,6 @@ alias:
   pakhaji: WATAK-035
   pakrashid: WATAK-030
   rashid: WATAK-030
-  razak: WATAK-010
   razali_015: WATAK-015
   razali_021: WATAK-021
   razali_037: WATAK-037
@@ -90,5 +87,10 @@ alias:
   ustazahaminah: WATAK-009
   wahida: WATAK-007
   yuki: WATAK-018
-  yusuf: WATAK-008
   zamri: WATAK-039
+versi: 1.0.0
+peraturan_versi: Tambah kunci = naik versi minor. Buang atau tukar kunci = naik versi major dan rekod dalam nota_perubahan.
+nota_perubahan:
+- versi: 1.0.0
+  tarikh: '2026-12-12'
+  perubahan: dijana semula daripada nama_penuh; 41/41 watak

@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Faridah
+  nama_penuh: Faridah binti Hamid
   kelahiran_tarikh: '1965-03-10'
   rekaan: true
   jantina: perempuan
@@ -105,5 +105,6 @@ watak:
       fungsi: item terkumpul = risiko fizikal yang direkod di rumah Faridah
     motif_kewangan: kemewahan dan harapan pada Nazri hadir melalui barangan dan rumah — ikut C5
   jadual_malam_nota: lihat signature_seks.jadual_bersyarat; jadual fasa dalam WATAK-001
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

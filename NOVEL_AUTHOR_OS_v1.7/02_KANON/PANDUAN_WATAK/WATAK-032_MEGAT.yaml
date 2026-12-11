@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Megat
+  nama_penuh: Megat bin Iskandar
   kelahiran_tarikh: '1945-07-02'
   rekaan: true
   jantina: lelaki
@@ -40,4 +40,5 @@ watak:
     tabiat: membandingkan Halimah dengan Faridah — cakar ulit
     kesilapan_diakui: perkahwinan kedua diakui sebagai kesilapan, dalam fikiran sahaja
     penyampaian: motif tertutup — kekal tanpa monolog, tunjuk melalui tindakan
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (poligami, corak bermalam)'

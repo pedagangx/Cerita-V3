@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Lokman
+  nama_penuh: Lokman bin Rahim
   kelahiran_tarikh: '1954-01-31'
   rekaan: true
   jantina: lelaki
@@ -29,4 +29,5 @@ watak:
   proses_perkenalan: suami Rozita — dikenali melalui Rozita (jiran sebelah)
   peleraian: BELUM DIISI
   kenderaan: lori (kerja ikan, jeti Isnin-Sabtu malam); kereta keluarga PROTON ISWARA HIJAU (1996; KEPUTUSAN-056)
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Rozita)'

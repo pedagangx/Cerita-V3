@@ -16,7 +16,7 @@ senarai_watak:
     - pewaris ilmu
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
   WATAK-002:
-    nama_penuh: Saodah
+    nama_penuh: Saodah binti Idris
     nama_panggilan: Nek Odah
     kelas: PENTING
     peranan:
@@ -33,14 +33,14 @@ senarai_watak:
     - watak pemanasan perlahan paling lambat
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml
   WATAK-004:
-    nama_penuh: Rozita
+    nama_penuh: Rozita binti Omar
     nama_panggilan: Kak Ita
     kelas: PENTING
     peranan:
     - jiran sebelah Nek Odah
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-004_ROZITA.yaml
   WATAK-005:
-    nama_penuh: Habibah
+    nama_penuh: Habibah binti Kader
     nama_panggilan: Mak Cik Bibah
     kelas: PENTING
     peranan:
@@ -97,7 +97,7 @@ senarai_watak:
     - anak tiri Naimah
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-011_SALINA.yaml
   WATAK-012:
-    nama_penuh: Normah
+    nama_penuh: Normah binti Latiff
     nama_panggilan: Mah
     kelas: PENTING
     peranan:
@@ -215,21 +215,21 @@ senarai_watak:
     - tunang Suraya
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-025_NAJMI.yaml
   WATAK-026:
-    nama_penuh: Suraya
+    nama_penuh: Suraya binti Hassan
     nama_panggilan: Cikgu Suraya
     kelas: TAMBAHAN
     peranan:
     - tunang Najmi (WATAK-025)
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-026_SURAYA.yaml
   WATAK-027:
-    nama_penuh: Salim
+    nama_penuh: Salim bin Ujang
     nama_panggilan: Salim
     kelas: TAMBAHAN
     peranan:
     - suami Naimah
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml
   WATAK-028:
-    nama_penuh: Lokman
+    nama_penuh: Lokman bin Rahim
     nama_panggilan: Pak Man
     kelas: TAMBAHAN
     peranan:
@@ -237,7 +237,7 @@ senarai_watak:
     - penjual ikan
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml
   WATAK-029:
-    nama_penuh: Jalil
+    nama_penuh: Jalil bin Taib
     nama_panggilan: null
     kelas: TAMBAHAN
     peranan:
@@ -247,7 +247,7 @@ senarai_watak:
       b. 1966)
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-029_JALIL.yaml
   WATAK-030:
-    nama_penuh: Rashid
+    nama_penuh: Rashid bin Manaf
     nama_panggilan: Pak Rashid
     kelas: TAMBAHAN
     peranan:
@@ -256,14 +256,14 @@ senarai_watak:
     - pemandu lori jarak jauh
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_RASHID.yaml
   WATAK-031:
-    nama_penuh: Hafiz
+    nama_penuh: Hafiz bin Azman
     nama_panggilan: Piz
     kelas: TAMBAHAN
     peranan:
     - rakan Nazri London
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-031_HAFIZ.yaml
   WATAK-032:
-    nama_penuh: Megat
+    nama_penuh: Megat bin Iskandar
     nama_panggilan: Pak Megat
     kelas: TAMBAHAN
     peranan:
@@ -271,7 +271,7 @@ senarai_watak:
     - suami rasmi Halimah
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml
   WATAK-033:
-    nama_penuh: Faridah
+    nama_penuh: Faridah binti Hamid
     nama_panggilan: null
     kelas: PENTING
     peranan:
@@ -322,7 +322,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-038_AISYAH.yaml
     syarat_naik: sudah 18+; naik bila arc aktif + kelulusan
   WATAK-039:
-    nama_penuh: Zamri
+    nama_penuh: Zamri bin Samad
     nama_panggilan: Abang Zam
     kelas: TAMBAHAN
     peranan:
@@ -340,7 +340,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-040_BALQIS.yaml
     syarat_naik: sudah 18+; naik bila arc aktif + kelulusan
   WATAK-041:
-    nama_penuh: Hajar
+    nama_penuh: Hajar binti Zulkifli
     nama_panggilan: Hajar
     kelas: POTENSI_NAIK
     peranan:
@@ -483,3 +483,4 @@ pemetaan_lama:
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): penomboran semula 001-041 mengikut kelas; kelahiran dikemas
   kini untuk Naimah 1971-08-20, Najmuddin 1973-08-14, Najmi 1975-08-20, Roslina 1961-09-17; lain kekal. Fail baharu
   035 Haji Osman. Kelas dinyatakan di induk sahaja.'
+nota_pengisi: 'Patronimik pengisi A18: nilai lalai, pengarang boleh veto. Buang nama_pengisi apabila pengarang mengesahkan.'

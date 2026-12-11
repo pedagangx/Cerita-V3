@@ -1,0 +1,67 @@
+id_dokumen: GOLD-SET-MUTU
+status: DRAF
+kuasa_rujukan: KANUN
+versi: 1.0.0
+asas: A17(b) DISEMBER-PENUNGGU-005-C; G20
+tujuan: >-
+  Lapisan kedua mutu prosa. Rubrik diberi skor per adegan; adegan yang gagal dibuang semula.
+  Rujukan ialah panduan daripada novel dewasa bermutu tinggi terbitan — BUKAN naskhah lama.
+penilaian: pengarang sahaja yang meluluskan. Enjin hanya menapis kegagalan jelas.
+nota_rujukan: >-
+  Petikan belum dimasukkan. Kolum `contoh` diisi apabila prosa v1.7 pertama siap dan pengarang
+  memilih petikan yang lulus. Sumber rujukan: kraf kamera dan jarak psikik; kraf konkrit dan
+  objek; kraf subteks dalam dialog intim.
+
+rubrik:
+  - id: R1
+    nama: Register
+    soalan: Adakah naratif baku DBP dan dialog ikut lidah watak tanpa bercampur?
+    lulus: Tiada kacukan register dalam satu perenggan.
+    contoh: ''
+  - id: R2
+    nama: Deria
+    soalan: Adakah 2-3 objek deria membawa emosi, bukan menghias?
+    lulus: Setiap deria mengubah keadaan atau pengetahuan.
+    contoh: ''
+  - id: R3
+    nama: Subteks
+    soalan: Adakah emosi ditunjuk sebelum dinamakan, dan dinamakan hanya pada detik sedar?
+    lulus: Tiada "dia berasa..." sebelum bukti fizikal.
+    contoh: ''
+  - id: R4
+    nama: Kamera
+    soalan: Adakah jarak psikik betul dan putaran kamera hanya di sempadan detik?
+    lulus: Tiada putaran di tengah ayat; jarak dekat secara lalai.
+    contoh: ''
+  - id: R5
+    nama: Rentak
+    soalan: Adakah ayat bergerak dengan adegan, bukan seragam?
+    lulus: Tiada tiga ayat berturut-turut panjang sama.
+    contoh: ''
+  - id: R6
+    nama: Dwimakna
+    soalan: Adakah dwimakna hadir pada detik yang menuntutnya?
+    lulus: Sekurang-kurangnya satu dwimakna berfungsi per adegan intim.
+    contoh: ''
+  - id: R7
+    nama: Larangan
+    soalan: Adakah larangan dilindungi — tiada nama Allah berlebihan, tiada prosa ungu?
+    lulus: Tiada klise ungu; tiada nama Allah selain detik doa.
+    contoh: ''
+
+cara_pakai:
+  - Skor setiap rubrik 0-2. Adegan lulus jika jumlah >= 10/14 DAN tiada rubrik berskor 0.
+  - Kegagalan R7 membatalkan adegan tanpa mengira jumlah.
+  - Rekod skor per adegan; pengarang menyemak yang hampir gagal.
+  - Dua kegagalan berturut-turut pada rubrik sama menandakan masalah sistem, bukan adegan.
+
+bacaan_dingin:
+  fail: 09_REKOD/COLD_READ/
+  peraturan: rekod lokasi keliru, tempat berhenti, tempat terlalu pantas. Tiada skor.
+  pelaksana: pengarang sendiri atau model tanpa konteks.
+
+set_emas:
+  bilang_minimum: 3
+  bilang_maksimum: 5
+  status: BELUM_DIISI
+  peraturan: petikan yang pengarang luluskan; janaan baharu dibandingkan, bukan disalin.

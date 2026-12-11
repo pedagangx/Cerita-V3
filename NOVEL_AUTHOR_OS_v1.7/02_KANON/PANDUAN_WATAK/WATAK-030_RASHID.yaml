@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Rashid
+  nama_penuh: Rashid bin Manaf
   nama_panggilan: Pak Rashid
   kelahiran_tarikh: '1948-09-06'
   rekaan: true
@@ -55,4 +55,5 @@ watak:
   nota_pelabuhan_cerita: 'Dikemas kini 29 Nov 2026 (arahan pengarang): Rashid ialah pemandu lori jarak jauh yang
     membawa barang dari Kedah dan Pulau Pinang ke Singapura — bukan pegawai kerajaan. Catatan lama "kerja kontrak
     Singapura" dibuang; "begitu juga Rashid" merujuk kepada pola ketiadaan (jarang di rumah), bukan jenis pekerjaan.'
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (isteri Hashimah, anak Aisyah dan Balqis)'

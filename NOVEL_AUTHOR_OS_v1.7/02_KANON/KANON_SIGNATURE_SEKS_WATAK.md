@@ -112,7 +112,7 @@ Klimaks Nazri berasingan. Kiraan per watak di bawah disemak ikut formula ini.
 3. **Aminah nota 2 "dari belakang sekali sahaja"** vs doggy sejadah Bab 10: "sekali sahaja" = dalam sesi Bab 09; doggy sejadah = lokasi berbeza = dibenarkan anti-repeat 080.
 4. **Threesome** (dah "tiada dalam arc Bahagian 1") — kini MASUK arc: Rozita + Nek, marathon Bab 21 window. Gate: semua 18+, konsensual ✓.
 
-## Butiran terbuka — SEMUA SELESAI (KEPUTUSAN-082, 4 Dis)
+## Butiran terbuka — SEMUA SELESAI (DISEMBER-BUTIRAN-AKHIR-082, 4 Dis)
 1. ✅ **Bab 13 harijadi Rohani = HOTEL Bandar Jitra** (pingat emas dipakai Rohani; rumah dibatalkan; WATAK-037 dikemas).
 2. ✅ **Marathon threesome Rozita+Nek = JUMAAT 23 Ogos malam** (083) — rumah Nek Odah; sambung selepas tidur sehingga hampir Subuh; Rozita pulang pintu dapur belakang; Lokman tak sedar. Kenduri dipindah ke **Sabtu 24 malam selepas Isyak**.
 3. ✅ **Baju pengantin Farah = Bab 15** (SAH).

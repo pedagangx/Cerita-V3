@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Hajar
+  nama_penuh: Hajar binti Zulkifli
   nama_panggilan: Hajar
   kelahiran_tarikh: '1985-07-20'
   rekaan: true
@@ -49,4 +49,5 @@ watak:
     asas: A5.1 invarian 9
     slot_seks: OFF sehingga 18
     nota: adegan intim dibuka pada hari jadi ke-18; sebelum itu semua slot seks OFF
+  nama_pengisi: 'cadangan A18, BOLEH-VETO: anak adik perempuan Rozita'
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

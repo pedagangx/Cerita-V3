@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Salim
+  nama_penuh: Salim bin Ujang
   kelahiran_tarikh: '1957-10-26'
   rekaan: true
   jantina: lelaki
@@ -25,4 +25,5 @@ watak:
   status_hubungan: Berkahwin dengan Naimah (WATAK-006)
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Naimah)'

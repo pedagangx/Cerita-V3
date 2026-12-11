@@ -4941,6 +4941,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - UJI-PELAKSANA
+- id_dokumen: FAIL-10-UJIAN-GOLD-SET-MUTU-YAML
+  laluan_fail: 10_UJIAN/GOLD_SET_MUTU.yaml
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 03_GAYA/PANDUAN_PROSA_V170.md
 - id_dokumen: FAIL-10-UJIAN-GOLD-SET-RUJUKAN-V16-YAML
   laluan_fail: 10_UJIAN/GOLD_SET_RUJUKAN_V16.yaml
   kelas_kandungan: MODUL_V16

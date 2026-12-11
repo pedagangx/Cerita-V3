@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Suraya
+  nama_penuh: Suraya binti Hassan
   nama_panggilan: Cikgu Suraya
   kelahiran_tarikh: '1971-06-07'
   rekaan: true
@@ -49,4 +49,5 @@ watak:
   status_hubungan: Bertunang dengan Najmi
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  nama_pengisi: pengisi A18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan (tunang Najmi)'
