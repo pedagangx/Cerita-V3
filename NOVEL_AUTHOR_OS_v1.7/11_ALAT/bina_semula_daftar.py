@@ -69,6 +69,7 @@ LALAI_METADATA = {
     '11_ALAT/susun_medan_lokasi.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml']),
     '11_ALAT/gabung_prop.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),
     '11_ALAT/kemas_intim_baki.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),
+    '11_ALAT/cadang_prop.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml']),
     '11_ALAT/ganti_rujuk_lokasi.py': ('ALAT', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml', '00_KAWALAN/SKEMA_LOKASI_V2.yaml']),
     '02_KANON/_ARKIB/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['02_KANON/PANDUAN_LOKASI.yaml']),
     '02_KANON/_ARKIB/LOKASI/gabung_2026-12-10/LOK-022_pasar_pagi_felda_jitra.yaml': ('ARKIB', 'KANON', ['02_KANON/_ARKIB/BACA_DAHULU.md']),

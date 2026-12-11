@@ -386,25 +386,24 @@ lokasi:
       fungsi: tapak utama
       had: spring, bunyi
     - nama: tikar
-      ciri: anyaman kasar bila digeser
       keadaan: terpakai
-      ruang: RT
+      simpan: B3
+      fungsi: alas
+      had: nipis
+      ruang: B3
     - nama: tuala
       ruang: BA1
       keadaan: terpakai
       simpan: bilik air
       fungsi: lap
       had: kecil
-    - nama: tikar
-      keadaan: terpakai
-      simpan: B3
-      fungsi: alas
-      had: nipis
-      ruang: B3
     cadangan:
     - bantal tambahan
     - selimut
     - tuala bersih
+    - kain lap selepas (CADANGAN)
+    - tisu kering sisi katil (CADANGAN)
+    - penyekat pintu (CADANGAN)
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
   ciri_sensori:

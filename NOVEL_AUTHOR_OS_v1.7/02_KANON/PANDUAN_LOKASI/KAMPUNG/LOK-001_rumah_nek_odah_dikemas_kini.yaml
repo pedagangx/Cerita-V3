@@ -404,22 +404,10 @@ lokasi:
     - nama: tilam
       ciri: lembut tengah cekung; suhu sejuk malam
       keadaan: terpakai
-      ruang: B4
-    - nama: tilam
-      ciri: lembut tengah cekung; suhu sejuk malam
-      keadaan: terpakai
-      ruang: B1
-    - nama: tilam
-      ciri: lembut tengah cekung; suhu sejuk malam
-      keadaan: terpakai
       ruang: B3
       simpan: B2 dan B3
       fungsi: tapak utama
       had: nipis, papan berderak
-    - nama: tilam
-      ciri: lembut tengah cekung; suhu sejuk malam
-      keadaan: terpakai
-      ruang: B2
     - nama: kain batik
       keadaan: terpakai
       simpan: almari
@@ -436,6 +424,9 @@ lokasi:
     - bantal tambahan
     - selimut
     - tuala bersih
+    - tuala mandi bersih (CADANGAN)
+    - selimut simpanan (CADANGAN)
+    - bantal tambahan (CADANGAN)
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
   ciri_sensori:

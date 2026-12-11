@@ -69,11 +69,15 @@ lokasi:
     - tikar
     - guni
     - tuala
+    - tisu kering (CADANGAN)
+    - surat khabar lama sebagai alas (CADANGAN)
+    - jam dinding (CADANGAN)
     kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
       tiada telefon pintar.
     ruang_intim:
     - stor gerai
     - lorong sisi
+    intim: []
   ciri_sensori:
     visual:
     - Kanopi terpal biru, cahaya matahari tembus di tepi

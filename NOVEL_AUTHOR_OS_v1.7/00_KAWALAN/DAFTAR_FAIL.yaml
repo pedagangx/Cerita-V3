@@ -4439,6 +4439,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - PENYELENGGARA
+- id_dokumen: FAIL-11-ALAT-CADANG-PROP-PY
+  laluan_fail: 11_ALAT/cadang_prop.py
+  kelas_kandungan: ALAT
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-11-ALATAN-BAHARU-ARTIFAK-PY
   laluan_fail: 11_ALAT/cipta_artifak.py
   kelas_kandungan: ALAT
