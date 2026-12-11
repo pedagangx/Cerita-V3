@@ -4617,6 +4617,24 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/jalankan_ujian.py
+- id_dokumen: FAIL-10-UJIAN-UJI-FORMULA-KLIMAKS-PY
+  laluan_fail: 10_UJIAN/uji_formula_klimaks.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/semak_klimaks.py
+- id_dokumen: FAIL-10-UJIAN-UJI-JADUAL-FARIDAH-PY
+  laluan_fail: 10_UJIAN/uji_jadual_faridah.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-NEGATIF-WP10-PY
   laluan_fail: 10_UJIAN/uji_negatif_wp10.py
   kelas_kandungan: UJIAN
@@ -5073,6 +5091,15 @@ senarai_fail:
   - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
   - 10_UJIAN/uji_pelaksanaan_v15.py
   - sistem_pengarang.py
+- id_dokumen: FAIL-11-ALAT-SEMAK-KLIMAKS-PY
+  laluan_fail: 11_ALAT/semak_klimaks.py
+  kelas_kandungan: ALAT
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 00_KAWALAN/SKEMA_ARTIFAK/skema_rancangan_adegan_intim.yaml
 - id_dokumen: FAIL-11-ALATAN-RINTIS-SEMAK-PY
   laluan_fail: 11_ALAT/semak_rintis.py
   kelas_kandungan: ALAT

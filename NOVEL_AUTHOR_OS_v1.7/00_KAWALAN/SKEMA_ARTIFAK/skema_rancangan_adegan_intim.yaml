@@ -14,8 +14,13 @@ medan_kandungan_wajib:
 - peralatan_rancangan
 - kesan_susulan_rancangan
 - cadangan_perubahan
+- bilangan_posisi
+- jadual_klimaks
 syarat_tetap:
-- "semua peserta fiksyen adalah dewasa berumur sekurang-kurangnya 18 tahun"
-- "persetujuan adalah spesifik dan boleh dibatalkan"
-- "hentikan ketidakpastian atau penarikan diri atau de-eskalasi"
-- "peralatan didaftar dengan kebenaran dan persetujuan yang selamat"
+- semua peserta fiksyen adalah dewasa berumur sekurang-kurangnya 18 tahun
+- persetujuan adalah spesifik dan boleh dibatalkan
+- hentikan ketidakpastian atau penarikan diri atau de-eskalasi
+- peralatan didaftar dengan kebenaran dan persetujuan yang selamat
+- bilangan posisi sekurang-kurangnya EMPAT (>3)
+- klimaks wanita = bilangan posisi + 2; jadual_klimaks mesti mematuhi
+- klimaks Nazri berasingan daripada formula wanita

@@ -66,6 +66,7 @@ Setiap tahap: reaksi watak dicatat, DORONGAN/BREK diterjemah, kata/bisikan per t
 
 ### 8. Posisi + Peta Anggota
 - Setiap posisi ada peta: tangan/kaki/kepala/badan siap di mana
+- Sekurang-kurangnya EMPAT posisi setiap adegan; kiraan posisi menentukan kiraan klimaks wanita (posisi + 2)
 - Capaian sahaja — jangan tangan yang mustahil
 - Imbangan — badan melengkung perlukan sokongan
 - Perubahan posisi = detik naratif (sebab + reaksi)
@@ -84,7 +85,9 @@ Setiap tahap: reaksi watak dicatat, DORONGAN/BREK diterjemah, kata/bisikan per t
 - Lihat: penipuan-helaian-watak.md untuk panggilan per fasa
 
 ### 11. Pusingan/Orgasma
-- Ikut tahap (Rendah=1, Penuh=3+)
+- **FORMULA WAJIB (SEKS-041v2):** klimaks wanita = BILANGAN POSISI + 2
+- Minimum EMPAT posisi (>3). Empat posisi = enam klimaks; lima posisi = tujuh klimaks
+- Klimaks Nazri berasingan daripada formula wanita; pancut ikut kanun cecair (lalai dalam)
 - Kawalan pancut: tukar posisi sebelum orgasma
 - **Dua kali klimaks (adegan memori sahaja — cth A20 Rozita)**: orgasma fizikal dan emosi jatuh serentak — tubuh pecah, tembok pecah sekali (Habibah menangis SEMASA orgasma, bukan selepas; Halimah menyebut nama yang tak pernah disebut). Klimaks ganda membuat adegan menjadi kenangan Bukan setiap adegan — pencapaian sahaja
 - **Naratif maju semasa eksplisit**: fikiran watak semasa penetrasi mesti tentang SEMASA — serpihan tubuh (maksimum 4-5 patah, lihat RENTAK NAFSU). DILARANG "semasa seks dia teringat..." (kilas balik terselindah). Konteks lepas tenun sebelum/selepas adegan sahaja

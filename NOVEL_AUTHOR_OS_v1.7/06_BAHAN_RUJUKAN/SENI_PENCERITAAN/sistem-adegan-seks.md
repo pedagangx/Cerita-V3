@@ -1433,6 +1433,10 @@ Dalam penulisan novel dewasa sastera, **tunjuk bukan beritahu** bermaksud biarka
 | Mencapai puncak (kiasan) | Kiasan | Puitis, halus | Adegan puitis, momen keintiman |
 | Melepaskan (kiasan) | Kiasan | Puitis, halus | Adegan puitis, momen keintiman |
 
+**Kiraan wajib (SEKS-041v2):** setiap adegan intim mempunyai sekurang-kurangnya EMPAT posisi.
+Klimaks wanita = bilangan posisi + 2 (4 posisi = 6 klimaks). Klimaks Nazri dikira berasingan;
+pancut ikut kanun cecair, lalai dalam. Tiada "berkali-kali" tanpa nombor.
+
 ---
 
 ## Bahagian D: Keadaan dan Sensasi

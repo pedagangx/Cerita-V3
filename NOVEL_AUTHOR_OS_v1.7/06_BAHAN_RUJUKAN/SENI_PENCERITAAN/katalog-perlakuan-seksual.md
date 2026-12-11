@@ -546,3 +546,11 @@ keterangan: Katalog rujukan spesifik per akta seks untuk Segitiga Larangan — t
 
 *Fail ini dirujuk oleh: `01_panduan/sistem-*.md (8 fail sistem) §adegan-seks`, `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-kemahiran.md`, `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-penulisan-prosa.md`, `watak.md`*
 *Fail ini melengkapi: `01_panduan/sistem-*.md (8 fail sistem)` (panduan umum), `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-fisiologi.md` (zon erogen), `06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md` (deria)*
+
+## KIRAAN ADEGAN (SEKS-041v2)
+
+Katalog ini menyenaraikan perlakuan, bukan kiraan. Kiraan ditetapkan pada peringkat adegan:
+
+- Minimum EMPAT posisi setiap adegan intim.
+- Klimaks wanita = bilangan posisi + 2.
+- Klimaks Nazri berasingan.

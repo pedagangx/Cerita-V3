@@ -30,14 +30,19 @@ Setiap adegan dinilai pada 4 faktor untuk tentukan tahap (Rendah→Sederhana→T
 - Pertama kali → naikkan kepentingan
 - Tabu pecah → naikkan keberanian
 
-## Pusingan/Orgasma per Tahap
+## Pusingan/Orgasma — SATU FORMULA (SEKS-041v2)
 
-| Tahap | Pusingan | Orgasma | Irama |
-|-------|--------|---------|------|
-| Rendah | 1 | 1, cepat | Perlahan, pendek |
-| Sederhana | 1-2 | 1, sederhana | Sederhana |
-| Tinggi | 2-3 | 1-2, panjang | Naik turun, gelombang |
-| Penuh | 3+ | 2+, berpanjangan | Maraton, ritual |
+Tiada lagi jadual per tahap. Kiraan ikut posisi:
+
+| Posisi | Klimaks wanita | Irama |
+|---|---|---|
+| 4 (minimum) | 6 | Naik turun, gelombang |
+| 5 | 7 | Berpanjangan |
+| 6 | 8 | Maraton, ritual |
+
+- Klimaks wanita = bilangan posisi + 2
+- Klimaks Nazri berasingan; pancut ikut kanun cecair (lalai dalam)
+- Setiap posisi mesti ada sebab dan reaksi, bukan senarai
 
 ## Nisbah Masa Adegan (KETETAPAN 12 Sep 2026)
 

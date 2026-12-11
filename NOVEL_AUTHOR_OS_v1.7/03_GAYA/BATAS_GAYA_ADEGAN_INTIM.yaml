@@ -114,3 +114,16 @@ ilmu_pemanis:
 aturan_pengatasan:
   keutamaan: KONTRAK_NARATIF menang atas fail ini bila bercanggah
   skop: satu aturan untuk CLI, penulisan manual dan suntingan
+klimaks_wanita: 'WAJIB mengikut formula: KLIMAKS WANITA = (BILANGAN POSISI) + 2. Contoh: 4 posisi = 6 klimaks; 5
+  posisi = 7 klimaks.'
+pertukaran_posisi: WAJIB sekurang-kurangnya LEBIH DARI TIGA posisi (>3). Klimaks protagonis tidak dikira dalam formula
+  wanita.
+formula_klimaks_wanita:
+  rumus: klimaks_wanita = bilangan_posisi + 2
+  minimum_posisi: 4
+  contoh:
+    '4': 6
+    '5': 7
+    '6': 8
+  klimaks_nazri: berasingan; pancut luar atau dalam ikut kanun cecair (lalai dalam)
+  kuasa: SEKS-041v2 DISEMBER-SEKS-041v2

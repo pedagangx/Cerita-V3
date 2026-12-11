@@ -58,3 +58,12 @@ keterangan: "Kesinambungan Validator — rekod hidup apa yang sudah dipakai per 
 ## Kemas kini terakhir: 16 Sep 2026 (dicipta semasa lulus cadangan enjin; rekod isi belakang dari unit terkunci P1-P6 + arkib IM)
 
 > **Nota isi belakang**: entri atas dirumuskan dari plot/prosa terkunci. Bila IM2-IM15 ditulis semula, kemas kini baris sebenar. Jangan percaya rekod lama IM (arkib) sebagai kanon — rujuk unit terkunci sahaja.
+
+## FORMULA KLIMAKS (SEKS-041v2) — WAJIB
+
+Semasa menyemak adegan intim:
+
+1. Kira bilangan posisi. Mesti sekurang-kurangnya EMPAT (>3).
+2. Kira klimaks wanita. Mesti tepat bilangan posisi + 2.
+3. Tolak jika kiraan tidak mematuhi. Jangan terima "berkali-kali" tanpa nombor.
+4. Klimaks Nazri dikira berasingan; tidak masuk formula wanita.

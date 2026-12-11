@@ -173,3 +173,10 @@ kecenderungan_amirah:
   nikah: Nazri berkahwin sekali sahaja; Amirah isteri pertama dan tunggal; tiada madu sah
   wanita_lain: seks tanpa nikah
   amirah_dan_ilmu: tidak kebal ilmu — campuran ilmu, potensi dan keyakinan provider
+klimaks_wanita: 'WAJIB formula: klimaks wanita = bilangan posisi + 2. Sekurang-kurangnya empat posisi (>3). Semua
+  wanita dewasa dalam adegan.'
+formula_klimaks_wanita:
+  rumus: klimaks_wanita = bilangan_posisi + 2
+  minimum_posisi: 4
+  klimaks_nazri: berasingan; ikut kanun cecair
+  kuasa: SEKS-041v2

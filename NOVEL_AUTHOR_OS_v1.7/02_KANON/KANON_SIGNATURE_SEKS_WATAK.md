@@ -5,6 +5,9 @@ description: 'KEPUTUSAN AKHIR 081 (4 Dis 2026, gabung 080) — dikemas KEPUTUSAN
 
 # Kanon Signature Seks Watak — KEPUTUSAN-081 (AKHIR)
 
+**Kiraan (SEKS-041v2):** setiap adegan intim minimum EMPAT posisi; klimaks wanita = bilangan posisi + 2.
+Klimaks Nazri berasingan. Kiraan per watak di bawah disemak ikut formula ini.
+
 **Status:** keputusan akhir pengarang 4 Dis 2026; menggabungkan + memuktamadkan KEPUTUSAN-080. Menu pilihan (5 per watak + kostum) DIBATALKAN — hanya yang dipilih pengarang di bawah sahaja kanun. Watak benih sahaja (Naimah, Halimah, Wahida, Mariana, Alia, Amirah) — signature ditetapkan bila adegan seks mereka masuk perancangan (Part 2 London mulakan dengan watak baharu).
 
 ## Peraturan anti-repeat (080 — kekal)
@@ -72,6 +75,17 @@ description: 'KEPUTUSAN AKHIR 081 (4 Dis 2026, gabung 080) — dikemas KEPUTUSAN
 - Bekal London: **RM5,000.**
 
 ---
+
+## FARIDAH — signature akhir (119v2)
+
+- **Jendela:** hanya bila Megat bermalam di rumah Halimah — Selasa dan Khamis malam. Mitigasi: Nazri keluar sebelum Megat pulang tengah hari Rabu/Jumaat, pintu dapur belakang.
+- **Jadual bersyarat:** jadual malam penuh hanya selepas intim pertama. Sebelumnya malam Nazri = Nek Odah; rutin Rabu/Sabtu keluarga sebagai kebiasaan, bukan jadual intim. Intim pertama pada satu malam Selasa atau Khamis, dan menubuhkan corak.
+- **Kedudukan:** katil perkahwinan Faridah–Megat di rumah Faridah, semasa Megat di rumah Halimah — Nazri menggantikan suami di katil isteri kedua.
+- **Pakaian/emas:** gaun tidur sutera pemberian Megat, dibuka separuh atau selepasnya; EMAS dipakai semasa intim dan TIDAK ditanggal (cermin Rohani: kasut dan cermin mata kekal).
+- **Gelaran dua arah:** Nazri hanya "Faridah" (bukan Mak Cik); Faridah hanya "Rie" (bukan Ayie, bukan Sayang).
+- **Ritual selepas:** satu item baharu dipilih RAWAK setiap sesi daripada jam, gelang, rantai, pakaian, pakaian dalam. Sebab: item bertambah tiap sesi — jenis berulang boleh menimbulkan syak Megat; rawak menyembunyikan pola. Pemilihan oleh enjin semasa jana; hasil direkod dalam kanun adegan selepas jana.
+- **Formula:** SEKS-041v2 penuh — minimum empat posisi, klimaks wanita = posisi + 2. Tiada formula khas.
+- **Motif:** kemewahan dan harapan pada Nazri hadir melalui barangan dan rumah (C5).
 
 ## Bekal London (Bab 21) — jadual
 | Watak | Bekal |

@@ -1,7 +1,7 @@
 id_enjin: ENJIN-DEWASA-GAS-BREK
 versi: 1.2.0
 tugas_kelas: dewasa
-tujuan: "Jejaki gas dan halangan secara berasingan bagi setiap watak, kegiatan dan detik cerita."
+tujuan: Jejaki gas dan halangan secara berasingan bagi setiap watak, kegiatan dan detik cerita.
 senarai_masukan:
 - 05_KEADAAN/KEADAAN_PERSETUJUAN_ADEGAN_INTIM.yaml
 - 05_KEADAAN/KEADAAN_WATAK.yaml
@@ -11,17 +11,17 @@ rujukan:
 - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/PANDUAN_SENTUHAN_GERAK_TUBUH_DAN_GERAK_HALUS.md
 - 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KETEPATAN_ANATOMI_DAN_FISIOLOGI.md
 syarat_wajib:
-- "Pintu kelayakan diluluskan"
+- Pintu kelayakan diluluskan
 - BREK < 4
-- "tiada isyarat"
-- "persetujuan tetap aktif"
+- tiada isyarat
+- persetujuan tetap aktif
 proses:
-- "Baca keadaan asal dan faktor konteks."
-- "Hitung GAS dan BREK secara berasingan."
-- "Simpan persetujuan sebagai keadaan tersendiri."
-- "Periksa isyarat yang digunakan untuk menanyakan keadaan pasangan."
-- "Hentikan tindakan atau kurangkan keamatan apabila isyarat brek timbul."
-- "Rekodkan kecenderungan yang baru dikesan sebagai cadangan sahaja."
+- Baca keadaan asal dan faktor konteks.
+- Hitung GAS dan BREK secara berasingan.
+- Simpan persetujuan sebagai keadaan tersendiri.
+- Periksa isyarat yang digunakan untuk menanyakan keadaan pasangan.
+- Hentikan tindakan atau kurangkan keamatan apabila isyarat brek timbul.
+- Rekodkan kecenderungan yang baru dikesan sebagai cadangan sahaja.
 senarai_keluaran:
 - keadaan_detik_penerimaan
 - semak_dalam_tindakan
@@ -35,12 +35,11 @@ menghasilkan:
 pengesah:
 - 08_PENGESAH/07_KELAYAKAN_DEWASA_DAN_PERSETUJUAN.yaml
 dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
-
 komponen_ilmu:
   sumber: arahan pengarang 29 Nov 2026 (DISEMBER-ILMU-018)
-  keterangan: Ilmu pemanis/penunduk/aura ialah daya AUTONOMI yang bertindak ke atas wanita,
-    bukan teknik Protagonis. Ia dijejak berasingan daripada Kaedah supaya prosa tidak
-    menyalahkan teknik Protagonis bagi tarikan yang bukan kerjanya.
+  keterangan: Ilmu pemanis/penunduk/aura ialah daya AUTONOMI yang bertindak ke atas wanita, bukan teknik Protagonis.
+    Ia dijejak berasingan daripada Kaedah supaya prosa tidak menyalahkan teknik Protagonis bagi tarikan yang bukan
+    kerjanya.
   latar:
     nilai: 15
     sifat: permanen — aura +5, ilmu pemanis +5, ilmu penunduk +5
@@ -69,3 +68,9 @@ komponen_ilmu:
   - sekurang-kurangnya satu detik di mana tubuh wanita bertindak mendahului keputusannya
   - Protagonis tidak ditulis sebagai punca tunggal tarikan
   rujukan: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-dorongan-brek.md (LONJAKAN ILMU)
+formula_klimaks_wanita:
+  rumus: klimaks_wanita = bilangan_posisi + 2
+  minimum_posisi: 4
+  klimaks_nazri: berasingan; ikut kanun cecair
+  kuasa: SEKS-041v2
+  nota: Tiada kiraan lain. "Berkali-kali" tanpa nombor ditolak.

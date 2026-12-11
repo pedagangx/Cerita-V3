@@ -22,6 +22,26 @@ keputusan:
   sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C2
   mempengaruhi:
   - 02_KANON/PANDUAN_LOKASI/PEMETAAN_LOKASI.yaml
+- id_keputusan: DISEMBER-SEKS-041v2
+  tarikh: '2026-12-11'
+  keputusan: 'PINDAAN GLOBAL SEKS-041, semua watak dan semua bab. LAMA: posisi lebih dari dua (>2); klimaks wanita
+    berkali-kali tanpa formula. BAHARU: posisi sekurang-kurangnya LEBIH DARI TIGA (>3); klimaks wanita WAJIB formula
+    KLIMAKS = (BILANGAN POSISI) + 2, contoh 4 posisi = 6 klimaks, 5 posisi = 7 klimaks. Klimaks Nazri tidak berubah:
+    pancut luar atau dalam ikut kanun cecair (lalai dalam), kiraan terpisah daripada formula wanita. Ungkapan "berkali-kali"
+    tanpa nombor dalam fail kanun diganti dengan formula supaya tiada dua sistem kiraan.'
+  sumber: pengarang (N N), DISEMBER-PENUNGGU-003 C6
+  menggantikan: SEKS-041 (kiraan >2 dan klimaks tanpa formula)
+  mempengaruhi:
+  - 03_GAYA/BATAS_GAYA_ADEGAN_INTIM.yaml
+  - 01_PROJEK/KONTRAK_NARATIF.yaml
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/formula-adegan-seks.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/katalog-perlakuan-seksual.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/penyemak-adegan-intim.md
+  - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-panjang-irama.md
+  - 04_ENJIN/DEWASA_02_ENJIN_DORONGAN_DAN_BREK.yaml
+  - 00_KAWALAN/SKEMA_ARTIFAK/skema_rancangan_adegan_intim.yaml
+  - 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
 skema:
   id_keputusan: DISEMBER-000
   soalan: ''
