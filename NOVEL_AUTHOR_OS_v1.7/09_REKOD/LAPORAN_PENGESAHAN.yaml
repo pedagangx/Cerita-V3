@@ -1,5 +1,5 @@
 id_laporan: SISTEM-PENGESAHAN-TERKINI
-masa_dijana: '2026-12-12T15:41:28.393815+00:00'
+masa_dijana: '2026-12-12T15:50:28.184665+00:00'
 status: LULUS
 lulus: 49
 amaran: 1
@@ -19,7 +19,7 @@ ujian:
   butiran: Setiap fail mempunyai sekurang-kurangnya satu pengguna.
 - id_uji: masa_pelaksanaan.senarai_keluaran_ditadbir
   status: LULUS
-  butiran: semua 195 keluaran masa larian kitar_hayat/jalankan ditadbir
+  butiran: semua 193 keluaran masa larian kitar_hayat/jalankan ditadbir
 - id_uji: masa_pelaksanaan.kawalan_versi
   status: LULUS
   butiran: 1.7.0

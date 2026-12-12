@@ -1,0 +1,129 @@
+id_dokumen: KANON-ILMU-WARISAN
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: VA003 4.1; keputusan pengarang K1 (ilmu inti kekal 28 Feb 1996) dan K4
+tujuan: >-
+  Rumah tunggal bagi set ilmu warisan. Menjawab "kenapa X tunduk?" tanpa bergantung pada
+  ingatan. Semua fail lain MERUJUK fail ini; tiada yang menyalin.
+sifat_umum: >-
+  Ilmu warisan bukan sihir pembaca fikiran. Ia bekerja ke atas NAFSU dan PERHATIAN, bukan
+  ke atas fikiran sedar. Wanita yang terdedah tetap tahu apa sedang berlaku; yang hilang
+  ialah keupayaan menolak, bukan keupayaan menilai.
+prinsip_batas: >-
+  Ilmu TIDAK membatalkan persetujuan. Persetujuan aktif masih wajib pada setiap langkah
+  (selaras 01_PROJEK/KONTRAK_NARATIF). Ilmu juga tidak menjadikan pengamal mahir; ia hanya
+  membuka yang sudah ada.
+
+nama_resmi: Ilmu Warisan
+
+# ---------- EMPAT CABANG ----------
+cabang:
+  - id: ILMU-1
+    nama: penunduk
+    taraf: teras — tidak diajarkan sendirian, dibawa oleh pemanis
+    definisi: >-
+      Daya menundukkan perhatian dan nafsu sasaran supaya tertumpu pada pengamal. Bukan
+      pukau; sasaran masih sedar dan masih boleh bercakap. Yang tunduk ialah keinginan,
+      bukan akal.
+    mekanik:
+      - Perhatian sasaran jatuh pada pengamal dahulu, sebelum orang lain dalam bilik
+      - Jarak fizikal terasa lebih dekat daripada sebenarnya
+      - Nafsu sasaran naik tanpa sentuhan; sentuhan kemudian hanya mengesahkan
+    sempadan:
+      - Tidak membatalkan persetujuan — sasaran masih boleh berkata tidak sebelum tubuh bertindak
+      - Tidak mencipta cinta; ia mencipta keinginan. Cinta datang kemudian atau tidak sama sekali
+      - Tidak kekal bila pengamal jauh lama; jarak memudarkannya
+    kos: Pengamal kehilangan ketenangan sendiri; ilmu memakan penciptanya dahulu
+    tanda_kesan: Sasaran berulang mendekat tanpa dipanggil; berhenti bercakap separuh ayat
+    rumah_rincian: 01_PROJEK/KONTRAK_NARATIF.ilmu_pemanis (mekanik naratif)
+
+  - id: ILMU-2
+    nama: pemanis
+    taraf: cabang yang membawa penunduk
+    definisi: >-
+      Lapisan yang membuat pengamal terasa manis pada deria sasaran: bau, suara, kehadiran.
+      Pemanis tanpa penunduk hanya membuat orang suka; pemanis DENGAN penunduk membuat
+      nafsu terbuka.
+    mekanik:
+      - Bau badan pengamal diterima sebagai wangi oleh sasaran, walaupun pada orang lain tidak
+      - Suara terasa rendah dan dekat
+      - Sambutan pertama sasaran selalu lebih mesra daripada patut
+    sempadan:
+      - Tidak berkesan pada sasaran yang sudah menolak secara sedar dan berterusan
+      - Kesan bergantung pada jarak; meja panjang melemahkannya
+    kos: Pengamal terikat pada amalan harian (bacaan, minyak, pantang)
+    tanda_kesan: Orang asing tersenyum lebih dahulu; sasaran menyebut bau
+    rumah_rincian: 01_PROJEK/KONTRAK_NARATIF.ilmu_pemanis
+
+  - id: ILMU-3
+    nama: penaik aura
+    taraf: sokongan
+    definisi: >-
+      Membesarkan kehadiran pengamal dalam ruang. Bukan daya tarikan seksual; daya disegani.
+      Orang menoleh, memberi laluan, mendengar dahulu.
+    mekanik:
+      - Pengamal didahulukan dalam giliran bercakap
+      - Ruang terasa sesak bila dia masuk
+    sempadan:
+      - Tidak menundukkan nafsu; ia menundukkan perhatian
+      - Boleh menjadi beban — pengamal tidak boleh hilang dalam orang ramai
+    kos: Pengamal sukar bersendirian; perhatian berterusan
+    tanda_kesan: Bilik menjadi senyap; orang menunggu dia bersuara
+    rumah_rincian: fail ini sahaja
+
+  - id: ILMU-4
+    nama: pengasih
+    taraf: cabang lewat
+    definisi: >-
+      Mengikat rasa, bukan nafsu. Sasaran mula merindui pengamal ketika jauh dan mencari
+      alasan untuk kembali. Diajar paling akhir kerana paling sukar dilepaskan.
+    mekanik:
+      - Rindu yang tidak sepadan dengan tempoh perkenalan
+      - Sasaran mengingat pengamal pada waktu yang tidak dijangka
+    sempadan:
+      - Tidak membatalkan persetujuan; sasaran masih boleh memutuskan
+      - Tidak menjamin kesetiaan — ia menjamin ingatan
+      - Boleh menjadi salah: sasaran merindui versi pengamal yang tidak wujud
+    kos: Pengamal juga terikat; ilmu mengikat dua arah
+    tanda_kesan: Sasaran kembali tanpa dipanggil, atau telefon pada waktu ganjil
+    rumah_rincian: fail ini; rincian adegan menunggu prosa
+
+# ---------- GARIS PENGAJARAN ----------
+garis_pengajaran:
+  - tarikh: 1988-1995
+    isi: urut dan asas tubuh (bukan cabang; persediaan)
+    rujukan: TAKWIM_KRONOLOGI 1995-10
+  - tarikh: '1996-02-28'
+    isi: ilmu inti — penunduk, pemanis, penaik aura
+    rujukan: TAKWIM_KRONOLOGI 1996-02-28
+    nota: harijadi ke-18; keputusan pengarang K1 mengekalkan tarikh ini
+  - tarikh: 1996-05 (awal)
+    isi: pengasih dan pengukuhan aura/pemanis
+    rujukan: TAKWIM_KRONOLOGI 1996-05
+    nota: seminggu sebelum Tingkatan 6
+
+# ---------- PEMEGANG ----------
+pemegang:
+  - watak: WATAK-002
+    peranan: pengajar dan pewaris asal
+    cabang: semua empat
+  - watak: WATAK-001
+    peranan: pewaris
+    cabang: semua empat
+    tahap: baru; belum mahir
+
+# ---------- HUBUNGAN DENGAN KANUN LAIN ----------
+rujukan_luar:
+  - fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+    medan: ilmu_pemanis
+    nota: 'Rumah mekanik naratif pemanis dan penunduk. JANGAN salin ke sini.'
+  - fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
+    nota: rumah tarikh pengajaran
+  - fail: 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
+    nota: medan ilmu_warisan merujuk fail ini
+
+batas: >-
+  Sifat autonomi ilmu berasal daripada arahan pengarang 29 Nov 2026 (DISEMBER-ILMU-018).
+  Empat cabang disahkan 12 Dis 2026. Definisi penunduk dan pengasih baharu ditulis hari ini
+  daripada tingkah laku yang sudah ada dalam kanun; pengarang perlu mengesahkan sebelum dikunci.

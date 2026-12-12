@@ -27,7 +27,7 @@ watak:
     warna_kulit: sawo
     bentuk_tubuh: berisi; pinggang sederhana, peha penuh
     bibir: sederhana
-    mata: hitam; berkaca mata (rabun jauh sederhana — kanun adegan Bab 05 B2)
+    mata: hitam; berkaca mata (rabun jauh sederhana — kanun adegan fasa B2)
     bau_tubuh: minyak wangi sederhana + peluh bersih (sentiasa wangi)
     punggung: bulat
   fizikal_intim:
@@ -40,7 +40,7 @@ watak:
     + tanda nama + kasut tumit tinggi MERAH; keluar rumah (bukan sekolah): blaus lengan panjang + seluar panjang;
     malam/tidur: gaun tidur kapas / kaftan batik sutera (baju kelawar) (KEPUTUSAN-054)'
   perhiasan: jam tangan kecil; anting titik — KEPUTUSAN-055; cincin kahwin + rantai + GELANG EMAS (berbunyi halus
-    bila bergerak — kanun Bab 07 D2) — KEKAL semasa seks, audio signature (KEPUTUSAN-081)
+    bila bergerak — kanun fasa B2) — KEKAL semasa seks, audio signature (KEPUTUSAN-081)
   panggilan:
     naratif: Rohani / Cikgu Rohani
     umum: Cikgu Rohani
@@ -75,7 +75,7 @@ watak:
       celebrate hari sukan + pingat emas 100m Nazri di Bandar Jitra, terlepas bas akhir 5ptg — HOTEL Bandar Jitra,
       seks pertama; Rohani bogel + PAKAI PINGAT EMAS Nazri (DISEMBER-BUTIRAN-AKHIR-082)
     lokasi_seks: HOTEL Bandar Jitra (malam harijadi 18 Jun 1996 — pertama; Rohani bogel + pingat emas Nazri — 082);
-      bilik guru (ringan); rumah Rohani (perpisahan Bab 21 — doggy sofa potret kahwin)
+      bilik guru (ringan); rumah Rohani (perpisahan — doggy sofa potret kahwin)
     cara_pendekatan: belum aktif — Nazri masih pasif di Prolog II
   suara_penanda:
   - pendiam di luar
@@ -197,9 +197,33 @@ watak:
   luka_batin_status: cadangan — luka sebenar
   status_b1: Berkahwin dengan kontraktor Kelas F; sudah berkahwin sepanjang B1. Suami selalu keluar kawasan, jadi
     rumah terasa kosong dan dia memilih rahsia.
+  signature_seks:
+    teras: '**Masih bertudung + cermin mata + berkasut tumit tinggi (MERAH, kanun) — TAPI bogel sepenuhnya** tanpa
+      baju/kain/seluar/pakaian dalam lain. **WAJIB: doggy + woman on top** dalam adegan-adegannya.'
+    butir:
+    - Rantai + gelang emas KEKAL (SETUJU pengarang) — gelang berbunyi halus setiap gerakan (kanun, fasa B2) = audio
+      signature; sanggul rendah kekal bawah tudung.
+    - Kuasa formal (tudung, cermin mata, kasut) kekal ON; badan terbuka penuh — guru yang tak tanggalkan autoriti.
+    - SPONSOR TRANSAKSI** — tiada sesi berakhir tanpa hadiah (kasut, jam, sampul surat); dia sentiasa yang membekas.
+    - 'perpisahan: RUMAH ROHANI SENDIRI — doggy atas sofa sambil memandang POTRET PERKAHWINAN di dinding.** Dia
+      rasa puas: dikahwini tetapi tidak dipedulikan suami — seks ini balas dendam. (Potret kahwin = milik ROHANI
+      sahaja — keunikan merentas watak.)'
+    - 'harijadi 18 Jun (082): HOTEL Bandar Jitra** — 18 Jun hari sukan sekolah, Nazri pingat emas 100m pecut; celebrate
+      di Bandar Jitra, terlepas bas akhir 5ptg ke Felda Jitra → tidur hotel (peluang); seks = balasan ingat harijadi
+      + kemenangan Nazri. **ROHANI BOGEL TAPI MEMAKAI PINGAT EMAS NAZRI ketika seks** — kemenangan dia jadi perhiasan
+      pada tubuh dia. (WATAK-037 dikemas — rumah dibatalkan.)'
+    - 'Suami: **KONTRAKTOR BINAAN KELAS F (bina rumah) — selalu kerja luar kawasan, jarang di rumah, abaikan isteri
+      kerana kerja (082).** Logik rumah kosong ketika perpisahan + hotel harijadi. Psikologi: kuasa vs nafsu.'
+    - 'Arc: ciuman pipi selepas catur → **ciuman bibir penuh di bilik catur (Pembetulan-100: terima kasih jaga air
+      muka + tahniah menang, deep kissing air liur saling bertukar)** → bilik persalinan — **SEMAK semula bila membina
+      langkah seterusnya: apa langkah naik selepas bibir penuh?**) → harijadi 18 Jun (13) → negeri (16) → bumbung
+      Nek (18) → KL seksi (19) → Perhentian arnab + unggun api (20; seks hari-hari, pelbagai posisi) → perpisahan
+      (21).'
+    - 'Bekal London: **beli baju/pakaian/seluar dalam (boxer) + RM3,000.**'
+    rumah: 02_KANON/KANUN_SIGNATURE_SEKS_WATAK.md (arkib selepas 4.4d)
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (KEPUTUSAN-081) — tudung+cermin mata+kasut tumit merah kekal,
-  bogel selain itu; WAJIB doggy+woman-on-top; sponsor transaksi; Bab 21 rumah sendiri doggy sofa POTRET KAHWIN (balas
-  dendam suami tak peduli); pakaian+boxer+RM1,500 bekal London
+  bogel selain itu; WAJIB doggy+woman-on-top; sponsor transaksi; rumah sendiri doggy sofa POTRET KAHWIN (balas dendam
+  suami tak peduli); pakaian+boxer+RM1,500 bekal London
 peranan_catur: Guru catur/penasihat kelab + PENGIRING/penjaga pelajar sahaja semasa pertandingan daerah/negeri —
   NAZRI wakil sekolah, menang semua bergaya (KEPUTUSAN-084). Bukan peserta.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

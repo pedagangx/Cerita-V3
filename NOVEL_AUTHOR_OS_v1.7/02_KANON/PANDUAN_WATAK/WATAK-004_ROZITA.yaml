@@ -22,11 +22,11 @@ watak:
     bentuk_tubuh: berisi
     dinamik_tubuh_per_fasa: umur 40→44
   pakaian: 'malam/tidur: baju kelawar / kaftan batik (B11 tingkap — KEPUTUSAN-054); istimewa: kebaya ketat + sanggul
-    tinggi (kanun Bab 04)'
+    tinggi (kanun)'
   jarak_rumah: R003 bersebelahan R001; boleh melihat pintu depan dan akses lorong belakang R001, tetapi tidak boleh
     melihat tingkap B2 Nazri dari R003 (peta v6.0).
   rambut: 'panjang belakang, ikal kimono (permed 90-an); harian: sanggul rendah longgar; istimewa: sanggul tinggi
-    (kanun Bab 04) — KEPUTUSAN-055'
+    (kanun) — KEPUTUSAN-055'
   perhiasan: anting butang emas kecil (warisan ibu) — KEPUTUSAN-055
   panggilan:
     naratif: Rozita
@@ -45,7 +45,7 @@ watak:
     moral_dilema: dosa vs dahaga
     peraturan_seks: subur → pancut luar (kecuali adegan memori)
     keperluan_batin: rasa hidup semula — mahu sembuh dan kembali bersama suami seperti dahulu (motif persetujuan
-      Bab 03, arahan pengarang 30 Nov)
+      arahan pengarang 30 Nov)
   perancangan_intim:
     seks_dibuka: 40
     orientasi_seks: heteroseksual
@@ -122,8 +122,8 @@ watak:
   temperamen_risiko: suami; kampung tahu; rasa dosa
   corak_selepas_adegan: subur → pancut luar (kecuali adegan memori)
   keinginan_plot: CADANGAN
-  keperluan_plot: rasa hidup semula — mahu sembuh dan kembali bersama suami seperti dahulu (motif persetujuan Bab
-    03, arahan pengarang 30 Nov)
+  keperluan_plot: rasa hidup semula — mahu sembuh dan kembali bersama suami seperti dahulu (motif persetujuan arahan
+    pengarang 30 Nov)
   taruhan_peribadi:
     taruhan: dosa vs dahaga
     kos_pilihan: jika Lokman tahu, dia kehilangan rumah dan nama baik sebagai isteri peneroka
@@ -175,6 +175,27 @@ watak:
     status: MUKTAMAD — pengarang
   luka_batin_status: cadangan — luka sebenar
   hubungan_darah_intim: Zina dengan jiran muda.
+  signature_seks:
+    teras: '**Baju kebaya moden + lingerie seksi KHAS** — dibeli khas untuk seks dengan Nazri (signature dress).
+      Asas harian kekal kain batik berkemban (kanun /).'
+    butir:
+    - 'THREESOME dengan Nek Odah + MARATHON seks maghrib→Subuh bergilir** — signature seks. Logik: rapat sebagai
+      jiran, sudah biasa seks dengan Nazri, Nek Odah tahu (sejak malam di rumah Nek). **Penempatan (083): JUMAAT
+      23 Ogos 1996 malam — RUMAH NEK ODAH.** Jendela kanun: anak-anak + Lokman tiada. Turutan: marathon bertiga
+      maghrib → tidur sekejap → **sambung seks lagi sehingga hampir Subuh** → Rozita pulang **sebelum azan Subuh,
+      menyelinap melalui PINTU DAPUR BELAKANG, pura-pura tiada apa berlaku**; **Lokman pulang dari jeti (beli ikan)
+      TIDAK SEDAR isteri tiada di rumah — tidur terus.** Kebaya+lingerie debut malam itu.'
+    - 'Kenduri (083): SABTU 24 Ogos MALAM SELEPAS ISYAK** di rumah Halimah (dipindah dari Ahad 25 — Ahad hari bekerja
+      kanun-rekaan). Rozita hadir **DENGAN LOKMAN** (malam cuti jeti — kecualian jendela 034/036). **Quickie/BJ
+      belakang rumah ketika orang baca doa — LOKMAN DALAM RUMAH turut berdoa.**'
+    - 'Psikologi: **"Nazri miliki 10% yang tiada pada Lokman — dia mahu KEDUA-DUA lelaki; dia sanggup berkongsi
+      dengan wanita lain selagi dia tidak hilang Nazri, walau kuat cemburu."**'
+    - 'Mak Felda domestik: dapur, gerai ikan, anak — seks dalam kehidupan rumah.'
+    - DUA MOD VOKAL** — Ledakan bebas bila rumah kosong vs bisik + tangan sendiri tutup mulut bila anak dekat.
+    - 'Klimaks: Ledakan. Panggilan intim: ''Ita''/''Ayie''. Protokol Nek kekal semasa threesome (Rozita tetap "Nek",
+      hormat tidak runtuh).'
+    - 'Bekal London: **RM2,000.**'
+    rumah: 02_KANON/KANUN_SIGNATURE_SEKS_WATAK.md (arkib selepas 4.4d)
 signature_seks: '02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — kebaya moden+lingerie khas (debut malam marathon);
   THREESOME+MARATHON JUMAAT 23 Ogos 1996 malam di RUMAH NEK ODAH: bertiga maghrib -> tidur sekejap -> sambung seks
   sehingga hampir Subuh; pulang sebelum azan Subuh melalui PINTU DAPUR BELAKANG, pura-pura tiada apa; Lokman (pulang

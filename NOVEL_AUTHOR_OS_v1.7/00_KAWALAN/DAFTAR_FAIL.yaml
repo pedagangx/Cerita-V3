@@ -873,15 +873,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/ATURAN_PENUTUP_BAB.yaml
-- id_dokumen: FAIL-02-KANON-KANON-SIGNATURE-SEKS-WATAK-MD
-  laluan_fail: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-02-KANON-KANON-SPONSOR-NAZRI-MD
   laluan_fail: 02_KANON/KANON_SPONSOR_NAZRI.md
   kelas_kandungan: TIDAK_DIKELASKAN
@@ -900,6 +891,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-KANUN-ILMU-YAML
+  laluan_fail: 02_KANON/KANUN_ILMU.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml
 - id_dokumen: FAIL-02-KANON-KOSA-DWIMAKNA-INTIM-YAML
   laluan_fail: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
   kelas_kandungan: KANON
@@ -1742,6 +1742,33 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/TANGGA_KEINTIMAN.yaml
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-A6-EKONOMI-2026-12-12-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/A6-EKONOMI-2026-12-12.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-KANON-SIGNATURE-SEKS-WATAK-MD
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/KANON_SIGNATURE_SEKS_WATAK.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-SEBAB-MD
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/SEBAB.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-BACA-DAHULU-MD
   laluan_fail: 02_KANON/_ARKIB/BACA_DAHULU.md
   kelas_kandungan: DOKUMENTASI
@@ -3895,6 +3922,33 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - ENJIN-KITAR-HAYAT-KUNCI
+- id_dokumen: FAIL-07-ARTIFAK-ARKIB-2026-12-12-KANUN-EKONOMI-T14-TIGA-DOMAIN-V0-0-2-YAML
+  laluan_fail: 07_ARTIFAK/_ARKIB/2026-12-12/KANUN-EKONOMI-T14-TIGA-DOMAIN_v0.0.2.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 07_ARTIFAK/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-07-ARTIFAK-ARKIB-2026-12-12-SEBAB-MD
+  laluan_fail: 07_ARTIFAK/_ARKIB/2026-12-12/SEBAB.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 07_ARTIFAK/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-07-ARTIFAK-ARKIB-2026-12-12-TAKWIM-DUNIA-DRAF-V002-YAML
+  laluan_fail: 07_ARTIFAK/_ARKIB/2026-12-12/TAKWIM-DUNIA-DRAF-v002.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 07_ARTIFAK/_ARKIB/2026-12-12/SEBAB.md
 - id_dokumen: FAIL-08-PENGESAH-01-STRUKTUR-PENGHALAAN-YAML
   laluan_fail: 08_PENGESAH/01_STRUKTUR_DAN_LALUAN.yaml
   kelas_kandungan: PENGESAH
@@ -4154,15 +4208,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - sistem_pengarang.py
-- id_dokumen: FAIL-09-REKOD-A6-EKONOMI-2026-12-12-YAML
-  laluan_fail: 09_REKOD/A6-EKONOMI-2026-12-12.yaml
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
 - id_dokumen: FAIL-09-REKOD-ANISAH-DILULUSKAN-2026-12-12-YAML
   laluan_fail: 09_REKOD/ANISAH-DILULUSKAN-2026-12-12.yaml
   kelas_kandungan: REKOD
@@ -4307,16 +4352,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - NOTA_KELUARAN_v1.6.md
-- id_dokumen: FAIL-09-REKOD-CADANGAN-T20-INSIDEN-CHEKHOV-MD
-  laluan_fail: 09_REKOD/CADANGAN-T20-INSIDEN-CHEKHOV.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml
-  - 02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml
 - id_dokumen: FAIL-09-REKOD-DAFTAR-PEMBETULAN-V16-YAML
   laluan_fail: 09_REKOD/DAFTAR_PEMBETULAN_V16.yaml
   kelas_kandungan: MODUL_V16
@@ -4326,15 +4361,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - MULA_DI_SINI_v1.6.md
-- id_dokumen: FAIL-09-REKOD-JADUAL-EKONOMI-DAN-LUKA-MD
-  laluan_fail: 09_REKOD/JADUAL-EKONOMI-DAN-LUKA.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-09-REKOD-URUS-NIAGA-JURNAL-YAML
   laluan_fail: 09_REKOD/JURNAL_URUS_NIAGA.yaml
   kelas_kandungan: REKOD
@@ -4344,15 +4370,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/pengurus_urus_niaga_perubahan.py
-- id_dokumen: FAIL-09-REKOD-KEPUTUSAN-TAKWIM-PILIHAN-MD
-  laluan_fail: 09_REKOD/KEPUTUSAN-TAKWIM-PILIHAN.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 09_REKOD/PILIHAN-T14-TIGA-DOMAIN.md
 - id_dokumen: FAIL-09-REKOD-LAPORAN-A-005-D-YAML
   laluan_fail: 09_REKOD/LAPORAN-A-005-D.yaml
   kelas_kandungan: REKOD
@@ -4407,15 +4424,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/LAPORAN-F-005-F.yaml
-- id_dokumen: FAIL-09-REKOD-LAPORAN-DISEMBER-PENUNGGU-003-YAML
-  laluan_fail: 09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 10_UJIAN/rintis_neutral_wp10.py
 - id_dokumen: FAIL-09-REKOD-LAPORAN-GUARD-YAML
   laluan_fail: 09_REKOD/LAPORAN_GUARD.yaml
   kelas_kandungan: TIDAK_DIKELASKAN
@@ -4524,15 +4532,6 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 04_ENJIN/12_ENJIN_PENYUNTINGAN.yaml
   - 04_ENJIN/21_ENJIN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
-- id_dokumen: FAIL-09-REKOD-LEMBARAN-SEMAKAN-A28-MD
-  laluan_fail: 09_REKOD/LEMBARAN-SEMAKAN-A28.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
 - id_dokumen: FAIL-09-REKOD-MIGRASI-V16-YAML
   laluan_fail: 09_REKOD/MIGRASI_V16.yaml
   kelas_kandungan: MODUL_V16
@@ -4542,60 +4541,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - PANDUAN_PENGGUNAAN_v1.6.md
-- id_dokumen: FAIL-09-REKOD-PEMBETULAN-EKONOMI-PINDAAN-2-MD
-  laluan_fail: 09_REKOD/PEMBETULAN-EKONOMI-PINDAAN-2.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 09_REKOD/PEMBETULAN-EKONOMI-UNTUK-KELULUSAN.md
-- id_dokumen: FAIL-09-REKOD-PEMBETULAN-EKONOMI-PINDAAN-3-MD
-  laluan_fail: 09_REKOD/PEMBETULAN-EKONOMI-PINDAAN-3.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 09_REKOD/PEMBETULAN-EKONOMI-PINDAAN-2.md
-- id_dokumen: FAIL-09-REKOD-PEMBETULAN-EKONOMI-UNTUK-KELULUSAN-MD
-  laluan_fail: 09_REKOD/PEMBETULAN-EKONOMI-UNTUK-KELULUSAN.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
-- id_dokumen: FAIL-09-REKOD-PILIHAN-KITAR-DAN-RUTIN-MD
-  laluan_fail: 09_REKOD/PILIHAN-KITAR-DAN-RUTIN.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
-- id_dokumen: FAIL-09-REKOD-PILIHAN-LUKA-BATIN-MD
-  laluan_fail: 09_REKOD/PILIHAN-LUKA-BATIN.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-09-REKOD-PILIHAN-T14-TIGA-DOMAIN-MD
-  laluan_fail: 09_REKOD/PILIHAN-T14-TIGA-DOMAIN.md
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 09_REKOD/PEMBETULAN-EKONOMI-PINDAAN-3.md
 - id_dokumen: FAIL-09-REKOD-LALUAN-PELAKSANAAN-REKOD-YAML
   laluan_fail: 09_REKOD/REKOD_PELAKSANAAN_LALUAN.yaml
   kelas_kandungan: REKOD
@@ -5240,15 +5185,123 @@ senarai_fail:
   dirujuk_oleh:
   - 09_REKOD/JURNAL_URUS_NIAGA.yaml
   - 11_ALAT/pengurus_urus_niaga_perubahan.py
-- id_dokumen: FAIL-09-REKOD-WP0-SEMAKAN-TANDA-YAML
-  laluan_fail: 09_REKOD/WP0_SEMAKAN_TANDA.yaml
-  kelas_kandungan: REKOD
-  kuasa_rujukan: PROJEK
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-CADANGAN-T20-INSIDEN-CHEKHOV-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/CADANGAN-T20-INSIDEN-CHEKHOV.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
   kitar_hayat: KONFIGURASI
   dasar_bacaan: LALAI
   boleh_diubah: false
   dirujuk_oleh:
-  - 11_ALAT/audit_lokasi.py
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-JADUAL-EKONOMI-DAN-LUKA-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/JADUAL-EKONOMI-DAN-LUKA.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-KEPUTUSAN-TAKWIM-PILIHAN-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/KEPUTUSAN-TAKWIM-PILIHAN.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-LAPORAN-DISEMBER-PENUNGGU-003-YAML
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/LAPORAN_DISEMBER-PENUNGGU-003.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-LEMBARAN-SEMAKAN-A28-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/LEMBARAN-SEMAKAN-A28.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-PEMBETULAN-EKONOMI-PINDAAN-2-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/PEMBETULAN-EKONOMI-PINDAAN-2.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-PEMBETULAN-EKONOMI-PINDAAN-3-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/PEMBETULAN-EKONOMI-PINDAAN-3.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-PEMBETULAN-EKONOMI-UNTUK-KELULUSAN-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/PEMBETULAN-EKONOMI-UNTUK-KELULUSAN.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-PILIHAN-KITAR-DAN-RUTIN-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/PILIHAN-KITAR-DAN-RUTIN.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-PILIHAN-LUKA-BATIN-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/PILIHAN-LUKA-BATIN.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-PILIHAN-T14-TIGA-DOMAIN-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/PILIHAN-T14-TIGA-DOMAIN.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-SEBAB-MD
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-ARKIB-2026-12-12-WP0-SEMAKAN-TANDA-YAML
+  laluan_fail: 09_REKOD/_ARKIB/2026-12-12/WP0_SEMAKAN_TANDA.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
 - id_dokumen: FAIL-09-REKOD-SEMAK-BAHASA-BAB09-V16-YAML
   laluan_fail: 09_REKOD/semak_bahasa_bab09_v16.yaml
   kelas_kandungan: REKOD
@@ -5503,6 +5556,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+- id_dokumen: FAIL-10-UJIAN-UJI-DOSIER-BERSIH-PY
+  laluan_fail: 10_UJIAN/uji_dosier_bersih.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-EKONOMI-GBP-BLOK-PY
   laluan_fail: 10_UJIAN/uji_ekonomi_gbp_blok.py
   kelas_kandungan: UJIAN
@@ -5548,6 +5610,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/ATURAN_HORMAT.yaml
+- id_dokumen: FAIL-10-UJIAN-UJI-ILMU-SERAGAM-PY
+  laluan_fail: 10_UJIAN/uji_ilmu_seragam.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/KANUN_ILMU.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-INVARIAN-PY
   laluan_fail: 10_UJIAN/uji_invarian.py
   kelas_kandungan: UJIAN
@@ -5747,6 +5818,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/penyesuai_luaran_manual.py
+- id_dokumen: FAIL-11-ALAT-ALAT-ARKIB-PY
+  laluan_fail: 11_ALAT/alat_arkib.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/storan_berjurnal.py
 - id_dokumen: FAIL-11-ALAT-ALAT-PENGARANG-PY
   laluan_fail: 11_ALAT/alat_pengarang.py
   kelas_kandungan: MODUL_V16

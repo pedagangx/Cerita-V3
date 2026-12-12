@@ -185,6 +185,27 @@ watak:
     status: pendapatan tetap tinggi
   kelas_status: 'Keluarga sederhana-mampu di Felda Sebelah: bapa pengurus, bukan peneroka. Bukan kaya; wang ada
     tetapi bergantung pada izin.'
+  signature_seks:
+    teras: '**Bogel PENUH — tiada apa-apa kekal kecuali subang emas kecil + rambut hitam berkilat lepas jatuh di
+      bahu.** Kemudaan tanpa beban (kontras: Rohani 3 objek, Aminah separa, Rozita kebaya, Nek kerongsang, Habibah
+      dibalut).'
+    butir:
+    - 'Signature Sex #1: BAJU KAHWIN IBU + AYAHNYA dipakai berdua — seks dalam baju pengantin, seolah baru lepas
+      bersanding, di rumah Farah — SAH (082)** (seks sayu + angan-angan kahwin; fantasi kahwin satu pihak — arc
+      sasaran kahwini.)'
+    - 'Signature Sex #2: UNIFORM PANDU PUTERI LENGKAP** — seks ketika pakai uniform; sebelum ini dia sudah cuba
+      tiru gaya Pandu Puteri bertugas (kawad/tabik hormat).'
+    - 'VHS SCENE STUDY** — seks mengikut skrin: dia arahkan "macam dalam wayang tadi"; **POLAROID: kenang-kenangan
+      mereka berdua — Nazri simpan (a) gambar Farah bogel, (b) gambar close-up tetek hingga segitiga larangan TANPA
+      wajah + TANPA kaki (fokus tetek dan faraj). TIADA benih London: Farah terima tawaran belajar DAHULU dan tinggalkan
+      Nazri tanpa tahu Nazri dapat ke London.**'
+    - 'Corak: dia yang mula, dia yang berhenti ("belum lagi"); setiap seks = satu posisi baharu (wayang, video,
+      angan-angan).'
+    - 'Arc: wayang (08) → tiru filem (09) → PP hotel 5 posisi (10) → rumah (11) → seks sayu (15) → Pandu Puteri
+      rumah + tandas (17) → KL (19).'
+    - 'Bekal London: **TIADA — DIMANSUHKAN (102): Farah terima tawaran belajar dahulu dan tinggalkan Nazri tanpa
+      tahu dia dapat London; polaroid = kenang-kenangan, bukan bekal.**'
+    rumah: 02_KANON/KANUN_SIGNATURE_SEKS_WATAK.md (arkib selepas 4.4d)
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

@@ -23,8 +23,8 @@ watak:
     bentuk_tubuh: gempal
     dinamik_tubuh_per_fasa: umur 46→50
   pakaian: 'datang merawat (B5): abaya hitam bertudung labuh — kain berdesir (dorongan_yang_membuka); urut: kemban
-    kain batik (protokol Bab 03: dada–atas lutut); intim: kemban dibuka beransur → telanjang; selepas tidur dibalut
-    kain (pola Bab 04) — KEPUTUSAN-054'
+    kain batik (protokol: dada hingga atas lutut); intim: kemban dibuka beransur → telanjang; selepas tidur dibalut
+    kain (pola yang sama) — KEPUTUSAN-054'
   rambut: 'panjang sampai pinggang, lurus tebal; bawah tudung labuh: tocang rendah; intim: tocang lepas, rambut
     jatuh menutup muka bila dari belakang — KEPUTUSAN-055'
   perhiasan: subang emas kahwin — 28 tahun tak pernah tanggal; berdenting bila bergerak — KEPUTUSAN-055
@@ -36,7 +36,7 @@ watak:
     kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
     intim: Bibah
     bahasa_diri_sendiri: 'Bibah — dengan Nek Odah (senior dihormati: aku = tidak hormat) dan konteks intim; dengan
-      kawan/jiran sebaya (Rozita, Halimah) = aku (kanun Bab 04 dikekalkan); dengan anak (Normah) = Ibu — KEPUTUSAN-049/050/052'
+      kawan/jiran sebaya (Rozita, Halimah) = aku (kanun dikekalkan); dengan anak (Normah) = Ibu — KEPUTUSAN-049/050/052'
   psikologi_intim:
     dorongan_potensi: empat tahun tidak pernah (suami meninggal 1992); mahu URUT SENGKAK (istilah sebenar — angkat
       peranakan, bidan kampung) sebelum kahwin — mahu Jalil rasa seperti bersama anak dara; hadiah untuk Jalil.
@@ -197,6 +197,21 @@ watak:
   hubungan_darah_intim: Janda; zina selepas kematian suami.
   status_b1: Janda (suami meninggal). Belum berkahwin semula pada B1; berkahwin dengan Jalil sebagai isteri kedua
     ~Julai 1996, kemudian dalam cerita.
+  signature_seks:
+    teras: '**Frame rawatan: abaya hitam berdesir (datang) → kemban kain batik protokol urut (dada–atas lutut) →
+      dibuka beransur → telanjang → selepas tidur DIBALUT kain semula.**'
+    butir:
+    - 'Signature Sex: dia INGIN rasa anal — SENDIRI minta dari Nazri. Semua adegan seks dia BAYANGKAN JALIL yang
+      sedang setubuhi dia; mulut selalu tersebut NAMA JALIL (Nazri tak cemburu tapi SUKA). Lebih suka anal SETIAP
+      selepas penetration faraj — dia mahu rasa KEDUA LUBANG dia penuh.**'
+    - Subang emas kahwin berdenting sepanjang (28 tahun tak tanggal) = audio signature.
+    - Rambut pinggang jatuh MENUTUP MUKA bila dari belakang; Nazri pegang rambut macam tali kekang (kanun 055).
+    - 'BENIH (F3): beri HINT kepada Nazri untuk jadi MENANTUNYA** (kahwin Normah) agar mereka dapat terus bersama
+      selepas Habibah berkahwin dengan Jalil — hint SUBTLE kerana Normah masih belajar (15, belum dewasa).'
+    - Seks sentiasa bermula sebagai rawatan (urut sengkak/pengantin) — janda warak yang datang untuk urut.
+    - 'Klimaks: Ombak. Panggilan intim: ''Bibah''; dia panggil ''Ayie''.'
+    - 'Bekal London: **RM5,000.**'
+    rumah: 02_KANON/KANUN_SIGNATURE_SEKS_WATAK.md (arkib selepas 4.4d)
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — frame rawatan abaya->kemban->telanjang->dibalut kain;
   anal sendiri diminta+bayangkan Jalil+nama Jalil disebut+anal selepas faraj (kedua lubang penuh); subang berdenting;
   BENIH hint menantu Normah (subtle); RM2,000 bekal

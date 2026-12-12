@@ -1,7 +1,7 @@
 id_laporan: UJI-GUARD
 status: LULUS
-dijalankan: 27
-lulus: 27
+dijalankan: 29
+lulus: 29
 gagal: 0
 hasil:
 - skrip: uji_aritmetik_tarikh.py
@@ -16,6 +16,9 @@ hasil:
 - skrip: uji_domain_ekonomi.py
   lulus: true
   ringkas: 4 domain disemak; 0 gagal
+- skrip: uji_dosier_bersih.py
+  lulus: true
+  ringkas: 41 dosier diuji; 0 gagal
 - skrip: uji_ekonomi_gbp_blok.py
   lulus: true
   ringkas: 10 blok GBP disemak; 0 gagal
@@ -31,6 +34,9 @@ hasil:
 - skrip: uji_hormat.py
   lulus: true
   ringkas: 0 gagal
+- skrip: uji_ilmu_seragam.py
+  lulus: true
+  ringkas: 4 cabang dalam kanun; 0 gagal
 - skrip: uji_invarian.py
   lulus: true
   ringkas: 14/14 lulus
@@ -66,7 +72,7 @@ hasil:
   ringkas: 0 gagal
 - skrip: uji_satu_rumah.py
   lulus: true
-  ringkas: 24 fail kanun diuji; 0 gagal
+  ringkas: 25 fail kanun diuji; 0 gagal
 - skrip: uji_status_berfasa.py
   lulus: true
   ringkas: 41 dosier disemak; 0 gagal; 17 amaran (002, 003, 004, 006, 016, 021, 022,
