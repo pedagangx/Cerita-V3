@@ -80,7 +80,7 @@ Klimaks Nazri berasingan. Kiraan per watak di bawah disemak ikut formula ini.
 
 - **Jendela:** hanya bila Megat bermalam di rumah Halimah — Selasa dan Khamis malam. Mitigasi: Nazri keluar sebelum Megat pulang tengah hari Rabu/Jumaat, pintu dapur belakang.
 - **Jadual bersyarat:** jadual malam penuh hanya selepas intim pertama. Sebelumnya malam Nazri = Nek Odah; rutin Rabu/Sabtu keluarga sebagai kebiasaan, bukan jadual intim. Intim pertama pada satu malam Selasa atau Khamis, dan menubuhkan corak.
-- **Kedudukan:** katil perkahwinan Faridah–Megat di rumah Faridah, semasa Megat di rumah Halimah — Nazri menggantikan suami di katil isteri kedua.
+- **Kedudukan:** katil perkahwinan Faridah–Megat di rumah Taman Bersatu (LOK-027), semasa Megat di rumah Halimah — Nazri menggantikan suami di katil isteri kedua.
 - **Pakaian/emas:** gaun tidur sutera pemberian Megat, dibuka separuh atau selepasnya; EMAS dipakai semasa intim dan TIDAK ditanggal (cermin Rohani: kasut dan cermin mata kekal).
 - **Gelaran dua arah:** Nazri hanya "Faridah" (bukan Mak Cik); Faridah hanya "Rie" (bukan Ayie, bukan Sayang).
 - **Ritual selepas:** satu item baharu dipilih RAWAK setiap sesi daripada jam, gelang, rantai, pakaian, pakaian dalam. Sebab: item bertambah tiap sesi — jenis berulang boleh menimbulkan syak Megat; rawak menyembunyikan pola. Pemilihan oleh enjin semasa jana; hasil direkod dalam kanun adegan selepas jana.

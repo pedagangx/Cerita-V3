@@ -960,6 +960,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-BANDAR-LOK-027-RUMAH-MEGAT-DAN-FARIDAH-TAMAN-BERSATU-YAML
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-BANDAR-JITRA-LOK-020-RUMAH-HASHIMAH-BANDAR-JITRA-TERES-DUA-TINGKAT-YAML
   laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   kelas_kandungan: KANON

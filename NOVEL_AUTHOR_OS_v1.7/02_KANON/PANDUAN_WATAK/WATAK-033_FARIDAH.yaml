@@ -27,7 +27,7 @@ watak:
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   profil_dialek: kedah
-  tempat_tinggal: rumah Faridah (Megat bermalam 5 malam) — kod LOK ikut PANDUAN_LOKASI
+  tempat_tinggal: Taman Bersatu (LOK-027) — luar penempatan, 16 km dari Felda Jitra
   psikologi_intim:
     dorongan_potensi: rumah tangga kedua yang sunyi; suami separuh masa; ibu tiri yang muda
     brek_asas: BELUM_DIPUTUSKAN (tabu isteri bapa/ibu tiri — CADANGAN menunggu arc pengarang)
@@ -48,7 +48,7 @@ watak:
     - kedudukan anak
     sumber_kuasa:
     - usia lebih muda
-    - rumah R042 yang lebih besar
+    - rumah Taman Bersatu yang lebih besar dan moden
     - perhatian Megat
     nota_adegan: Faridah mengira malam. Kiraan itu tidak pernah disebut, tetapi menentukan nada dialognya.
   psikologi_rampasan_status:
@@ -82,10 +82,10 @@ watak:
         keluarga, bukan jadual intim
       intim_pertama: satu malam dalam jendela, Selasa atau Khamis, dengan mitigasi; adegan itu menubuhkan corak
         malam baharu (satu ayat janji Faridah atau satu keputusan senyap Nazri)
-      selepas_intim: 'corak tetap: Selasa dan Khamis di rumah Faridah; Rabu dan Sabtu rutin Halimah atau melawat
+      selepas_intim: 'corak tetap: Selasa dan Khamis di rumah Taman Bersatu; Rabu dan Sabtu rutin Halimah atau melawat
         Nek Odah; malam lain Nek Odah; berkuat kuasa sejak B3 lepas-intim pertama dan kekal ke B4'
       penyampaian: nota kerja enjin sahaja; masuk prosa hanya melalui pergerakan, alasan, masa datang dan pulang
-    kedudukan: katil perkahwinan Faridah-Megat di rumah Faridah, semasa Megat bermalam rumah Halimah; Nazri menggantikan
+    kedudukan: katil perkahwinan Faridah-Megat di rumah Taman Bersatu, semasa Megat bermalam rumah Halimah; Nazri menggantikan
       suami di katil isteri kedua — rampasan ruang
     pakaian_dan_emas: 'gaun tidur sutera pemberian Megat, dibuka separuh atau selepasnya; emas Faridah dipakai semasa
       intim dan TIDAK ditanggal (cermin Rohani: kasut dan cermin mata kekal)'
@@ -102,10 +102,16 @@ watak:
         pola
       pemilihan: enjin memilih rawak semasa jana, bukan ditetap awal dalam plot; hasil direkod dalam kanun adegan
         selepas jana
-      fungsi: item terkumpul = risiko fizikal yang direkod di rumah Faridah
+      fungsi: item terkumpul = risiko fizikal yang direkod di rumah Taman Bersatu
     motif_kewangan: kemewahan dan harapan pada Nazri hadir melalui barangan dan rumah — ikut C5
   jadual_malam_nota: lihat signature_seks.jadual_bersyarat; jadual fasa dalam WATAK-001
   nama_pengisi: pengisi A18
   nama_panggilan: Mak Cik Faridah
+  pekerjaan: Kerani Institut Memandu, Bandar Jitra — 8 jam sehari
+  ekonomi:
+    pendapatan_bulanan_rm: 550
+    kenderaan: kereta miliknya
+    sebab_kenderaan: materialistik; akses 28 km ke tempat kerja
+    sumber: A19 DISEMBER-PENUNGGU-005-D (muktamad)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

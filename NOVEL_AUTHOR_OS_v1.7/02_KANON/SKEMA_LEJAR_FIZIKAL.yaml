@@ -27,7 +27,7 @@ sesi:
   - item_C7:
       medan: [item, tindakan, kiraan_kumulatif, tabung_risiko]
       tindakan: [dipakai, ditinggal]
-      nota: item terkumpul di rumah Faridah ialah risiko fizikal yang direkod
+      nota: item terkumpul di rumah Taman Bersatu ialah risiko fizikal yang direkod
   - objek_kekal:
       medan: [objek, masuk, keluar]
       contoh: gelang Rohani, subang Habibah
