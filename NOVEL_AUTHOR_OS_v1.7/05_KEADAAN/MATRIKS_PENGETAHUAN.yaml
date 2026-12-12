@@ -12,7 +12,8 @@ fakta:
         kepercayaan: pasti
         saluran: pemerhatian langsung + kejujuran Nazri
   FAKTA-002:
-    fakta: Nazri dan Habibah berkongsi malam pertama semasa rawatan di rumah Nek Odah (5 Mei 1996) — rahsia antara mereka
+    fakta: Nazri dan Habibah berkongsi malam pertama semasa rawatan di rumah Nek Odah (5 Mei 1996) — rahsia antara
+      mereka
     knowers:
       WATAK-001:
         diperoleh_pada: '1996-05-05'
@@ -75,8 +76,8 @@ fakta:
         kepercayaan: pasti
         saluran: janji rahsia
   FAKTA-007:
-    fakta: Aminah sedar suaminya tidak pernah memuaskan dia — satu posisi berulang bertahun; hasrat tertekan keluar melalui
-      nota tadabbur
+    fakta: Aminah sedar suaminya tidak pernah memuaskan dia — satu posisi berulang bertahun; hasrat tertekan keluar
+      melalui nota tadabbur
     knowers:
       WATAK-001:
         diperoleh_pada: '1996-05-12'
@@ -95,3 +96,83 @@ skema_entri:
   salah_percaya: false
   sumber_rujukan_saluran: null
 versi_skema: 1.2.0
+paparan_berfasa:
+  sumber_kanun: 02_KANON/MATRIKS_PENGETAHUAN_BERFASA.yaml (diarkib; skema dipindah)
+  nota: Paparan berfasa bagi fakta di atas. Setiap sel menyatakan status pengetahuan pada fasa itu. Sel kosong bermakna
+    belum ditetapkan, bukan TIDAK_TAHU.
+  fasa:
+  - id: FASA-1
+    nama: null
+  - id: FASA-2
+    nama: null
+  - id: FASA-3
+    nama: null
+  - id: FASA-4
+    nama: null
+  - id: FASA-5
+    nama: null
+  - id: FASA-6
+    nama: null
+  skema_sel:
+    status:
+    - TAHU
+    - SYAK
+    - TIDAK_TAHU
+    bila_berubah: tarikh atau id peristiwa
+    cara_mengetahui:
+    - nampak
+    - dengar
+    - diberitahu
+    - tafsir_sendiri
+    risiko_pendedahan: apa yang boleh menutupnya
+  batas: Paparan ini tidak mencipta fakta. Fakta dan knowers kekal di blok utama fail; paparan hanya menyusun semula
+    mengikut masa.
+  status_sel:
+    FASA-1:
+      FAKTA-001: ''
+      FAKTA-002: ''
+      FAKTA-003: ''
+      FAKTA-004: ''
+      FAKTA-005: ''
+      FAKTA-006: ''
+      FAKTA-007: ''
+    FASA-2:
+      FAKTA-001: ''
+      FAKTA-002: ''
+      FAKTA-003: ''
+      FAKTA-004: ''
+      FAKTA-005: ''
+      FAKTA-006: ''
+      FAKTA-007: ''
+    FASA-3:
+      FAKTA-001: ''
+      FAKTA-002: ''
+      FAKTA-003: ''
+      FAKTA-004: ''
+      FAKTA-005: ''
+      FAKTA-006: ''
+      FAKTA-007: ''
+    FASA-4:
+      FAKTA-001: ''
+      FAKTA-002: ''
+      FAKTA-003: ''
+      FAKTA-004: ''
+      FAKTA-005: ''
+      FAKTA-006: ''
+      FAKTA-007: ''
+    FASA-5:
+      FAKTA-001: ''
+      FAKTA-002: ''
+      FAKTA-003: ''
+      FAKTA-004: ''
+      FAKTA-005: ''
+      FAKTA-006: ''
+      FAKTA-007: ''
+    FASA-6:
+      FAKTA-001: ''
+      FAKTA-002: ''
+      FAKTA-003: ''
+      FAKTA-004: ''
+      FAKTA-005: ''
+      FAKTA-006: ''
+      FAKTA-007: ''

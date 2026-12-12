@@ -78,7 +78,7 @@ hasil:
   ringkas: 0 gagal
 - skrip: uji_satu_rumah.py
   lulus: true
-  ringkas: 18 fail kanun diuji; 0 gagal
+  ringkas: 17 fail kanun diuji; 0 gagal
 - skrip: uji_status_berfasa.py
   lulus: true
   ringkas: 41 dosier disemak; 0 gagal; 17 amaran (002, 003, 004, 006, 016, 021, 022,

@@ -1,7 +1,77 @@
 id_dokumen: KANON-PENYELIDIKAN-BUKTI
-versi: 1.3.0
+versi: 2.0.0
 kuasa_rujukan: KANON
-entri: {}
+entri:
+- id_bukti: BUKTI-001
+  sumber_rujukan_tajuk: Keputusan SPM 1995 diumumkan 6 Mac 1996
+  sumber_rujukan_url_atau_arkib: Bernama 06/03/1996; arkib Perdana Leadership Foundation
+  jenis_sumber_rujukan: AKHBAR
+  penerbit_atau_pengarang: Bernama
+  diterbitkan_pada: '1996-03-06'
+  diakses_pada: '2026-12-10'
+  terpakai_ke_tempat: 02_KANON/TAKWIM_KRONOLOGI.yaml 1996-03-07
+  sah_dari: '1996-03-06'
+  sah_ke: null
+  keyakinan: tinggi
+  petikan_atau_nota: Disemak 10 Dis; tarikh pengumuman disahkan, gred ditetapkan pengarang
+  had_lesen_atau_petikan: petikan ringkas
+  menggantikan: null
+- id_bukti: BUKTI-002
+  sumber_rujukan_tajuk: Penukaran Hijri 1416 Julai 1996 - Raya Haji 10 Dzulhijjah
+  sumber_rujukan_url_atau_arkib: api.aladhan.com kaedah penukaran dua arah
+  jenis_sumber_rujukan: API
+  penerbit_atau_pengarang: Aladhan
+  diterbitkan_pada: null
+  diakses_pada: '2026-12-12'
+  terpakai_ke_tempat: 02_KANON/TAKWIM_KRONOLOGI.yaml 1996-04-27
+  sah_dari: null
+  sah_ke: null
+  keyakinan: tinggi
+  petikan_atau_nota: 27 Apr = 10 Dzulhijjah; 26 Apr = 9; 28 Apr = 11. Disemak dua arah.
+  had_lesen_atau_petikan: penggunaan bebas
+  menggantikan: null
+- id_bukti: BUKTI-003
+  sumber_rujukan_tajuk: Penukaran Hijri 1417 Mei 1996 - Awal Muharram
+  sumber_rujukan_url_atau_arkib: api.aladhan.com kaedah penukaran dua arah
+  jenis_sumber_rujukan: API
+  penerbit_atau_pengarang: Aladhan
+  diterbitkan_pada: null
+  diakses_pada: '2026-12-12'
+  terpakai_ke_tempat: 02_KANON/TAKWIM_DUNIA.yaml MY-1996-0518
+  sah_dari: null
+  sah_ke: null
+  keyakinan: tinggi
+  petikan_atau_nota: 18 Mei = 1 Muharram; 19 Mei = 2 Muharram. Arahan menyebut 19 Mei; dibetulkan.
+  had_lesen_atau_petikan: penggunaan bebas
+  menggantikan: null
+- id_bukti: BUKTI-004
+  sumber_rujukan_tajuk: Kitaran iklan biasiswa MARA
+  sumber_rujukan_url_atau_arkib: arkib rasmi MARA BPP
+  jenis_sumber_rujukan: ARKIB_RASMI
+  penerbit_atau_pengarang: MARA
+  diterbitkan_pada: null
+  diakses_pada: '2026-12-10'
+  terpakai_ke_tempat: 02_KANON/TAKWIM_KRONOLOGI.yaml 1996-02 awal
+  sah_dari: null
+  sah_ke: null
+  keyakinan: sederhana
+  petikan_atau_nota: Kitaran tawaran disahkan; tarikh tepat kanun-rekaan ikut era
+  had_lesen_atau_petikan: rujukan
+  menggantikan: null
+- id_bukti: BUKTI-005
+  sumber_rujukan_tajuk: Harga barangan 1996 untuk kanun ekonomi
+  sumber_rujukan_url_atau_arkib: nota harga dalam PANDUAN_EKONOMI (sumber per-watak)
+  jenis_sumber_rujukan: NOTA_KERJA
+  penerbit_atau_pengarang: pengarang
+  diterbitkan_pada: null
+  diakses_pada: '2026-12-12'
+  terpakai_ke_tempat: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+  sah_dari: null
+  sah_ke: null
+  keyakinan: sederhana
+  petikan_atau_nota: Semua harga bertanda tahap_yakin; LOK-023 tiket wayang belum diputuskan
+  had_lesen_atau_petikan: dalaman
+  menggantikan: null
 skema_entri:
   id_bukti: null
   id_tuntutan_atau_fakta: null
@@ -19,12 +89,14 @@ skema_entri:
   had_lesen_atau_petikan: null
   menggantikan: null
 kemutakhiran_kelas:
-  stabil: "Semak apabila kanon berubah."
-  berkala: "Semak pada peringkat penting projek."
-  mudah_berubah: "Sahkan semasa maklumat hendak digunakan."
-  tinggi_taruhan: "Sahkan melalui sumber berwibawa dan dapatkan semakan pihak yang berkelayakan apabila sesuai."
+  stabil: Semak apabila kanon berubah.
+  berkala: Semak pada peringkat penting projek.
+  mudah_berubah: Sahkan semasa maklumat hendak digunakan.
+  tinggi_taruhan: Sahkan melalui sumber berwibawa dan dapatkan semakan pihak yang berkelayakan apabila sesuai.
 peraturan:
-- "Tandakan setiap kesimpulan yang dibuat berdasarkan inferens."
-- "Catat tarikh sumber dan keadaan yang membolehkan maklumatnya digunakan secara berasingan."
-- "Rekodkan perubahan yang berpunca daripada bukti baharu. Fakta adegan terdahulu hanya boleh diubah melalui proses yang diluluskan."
-- "Gunakan bukti untuk dakwaan perubatan, undang-undang, kewangan dan keselamatan produk. Jangan mereka-reka dakwaan."
+- Tandakan setiap kesimpulan yang dibuat berdasarkan inferens.
+- Catat tarikh sumber dan keadaan yang membolehkan maklumatnya digunakan secara berasingan.
+- Rekodkan perubahan yang berpunca daripada bukti baharu. Fakta adegan terdahulu hanya boleh diubah melalui proses
+  yang diluluskan.
+- Gunakan bukti untuk dakwaan perubatan, undang-undang, kewangan dan keselamatan produk. Jangan mereka-reka dakwaan.
+nota_versi: 'v2: entri diisi daripada medan sumber sedia ada dalam takwim dan ekonomi. Lejar berhenti menjadi hiasan.'

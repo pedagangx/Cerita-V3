@@ -893,15 +893,6 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 00_KAWALAN/MATRIKS_KEUPAYAAN_SISTEM.yaml
   - 08_PENGESAH/sahkan_sistem.py
-- id_dokumen: FAIL-02-KANON-MATRIKS-PENGETAHUAN-BERFASA-YAML
-  laluan_fail: 02_KANON/MATRIKS_PENGETAHUAN_BERFASA.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
 - id_dokumen: FAIL-02-KANON-EKONOMI-KELAS-PANDUAN-YAML
   laluan_fail: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
   kelas_kandungan: KANON
@@ -1770,6 +1761,24 @@ senarai_fail:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-TANGGA-PSIKOLOGI-YAML
   laluan_fail: 02_KANON/_ARKIB/2026-12-12/TANGGA_PSIKOLOGI.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-13-MATRIKS-PENGETAHUAN-BERFASA-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-13/MATRIKS_PENGETAHUAN_BERFASA.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-13-SEBAB-MD
+  laluan_fail: 02_KANON/_ARKIB/2026-12-13/SEBAB.md
   kelas_kandungan: ARKIB
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -4315,6 +4324,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LAPORAN-VA003-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/LAPORAN-VA003.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LEMBARAN-WATAK-B1-MD
   laluan_fail: 09_REKOD/AUDIT-VENICE/LEMBARAN_WATAK_B1.md
   kelas_kandungan: REKOD
@@ -4335,6 +4353,15 @@ senarai_fail:
   - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-PILIHAN-VA002-F2-MD
   laluan_fail: 09_REKOD/AUDIT-VENICE/PILIHAN-VA002-F2.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-PILIHAN-VA003-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/PILIHAN-VA003.md
   kelas_kandungan: REKOD
   kuasa_rujukan: REKOD
   kitar_hayat: KONFIGURASI
