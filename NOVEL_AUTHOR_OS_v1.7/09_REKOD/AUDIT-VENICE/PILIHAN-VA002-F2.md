@@ -1,6 +1,11 @@
-# PILIHAN — VA002-F2
+# PILIHAN — VA002-F2 (DIKEMAS 12 Dis 2026)
 
-Dua perkara perlu keputusan anda. Semua lain sudah dilaksana dan dikomit.
+**Kedua-dua perkara sudah dijawab pengarang dan dilaksana.** Dokumen ini kekal sebagai rekod
+keputusan, bukan senarai menunggu.
+
+Pengarang membetulkan dua andaian saya: (1) rumah Maggie TIGA bilik, bukan lima — satu utama
+atas dengan bilik air sendiri, dua bawah berkongsi bilik air, satu stor dan satu sewa;
+(2) kelahiran Habibah berbidan NEK ODAH dan berdaftar di klinik, sah taraf.
 
 ---
 
@@ -21,7 +26,7 @@ kehadiran penyewa asing memberi Maggie tekanan latar yang tidak perlu dijelaskan
 **Tetapi ada risiko:** dengan dua orang asing, setiap adegan intim di rumah terdedah kepada
 kegagalan privasi yang lebih awal. Jika anda mahu ketegangan privasi lambat, pilih **B**.
 
-[ ] A / [ ] B / [ ] C
+[x] DIJAWAB: tiga bilik, satu penyewa. Pilihan A/B/C di bawah tidak lagi berkuat kuasa.
 
 ## 2. Protokol kehamilan Habibah (46 tahun)
 
@@ -34,7 +39,7 @@ kegagalan privasi yang lebih awal. Jika anda mahu ketegangan privasi lambat, pil
 Cadangan saya: **A**, tetapi dengan **herba penahan pendarahan** dan pemanggil lelaki bersedia.
 Pada 46 tahun, pendarahan selepas bersalin ialah risiko sebenar dan Saodah tahu ia.
 
-[ ] A / [ ] B / [ ] C
+[x] DIJAWAB: tiga bilik, satu penyewa. Pilihan A/B/C di bawah tidak lagi berkuat kuasa.
 
 ## 3. Nota tentang dua tarikh yang perlu anda tahu
 

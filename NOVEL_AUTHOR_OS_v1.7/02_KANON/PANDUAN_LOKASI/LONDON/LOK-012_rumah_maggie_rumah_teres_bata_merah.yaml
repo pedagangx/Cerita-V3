@@ -17,13 +17,11 @@ lokasi:
   - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap jalan senyap
   - Maggie tinggal lantai bawah; Nazri sewa bilik atas
   pelan_lantai:
-    jumlah_bilik: 5
+    jumlah_bilik: 3
     susun_atur:
     - id: RT
       fungsi: ruang tamu
       kedudukan: bawah hadapan
-      tingkap: depan
-      pintu: hadapan
       perabot:
       - nama: sofa kulit
         ruang: RT
@@ -53,8 +51,6 @@ lokasi:
     - id: D1
       fungsi: dapur
       kedudukan: bawah belakang
-      tingkap: belakang
-      pintu: belakang
       perabot:
       - nama: dapur memasak
         ruang: D1
@@ -80,24 +76,55 @@ lokasi:
         simpan: dapur
         guna: jamu
         ruang: D1
-    - id: B6
-      fungsi: bilik studio lukisan Sophia
-      kedudukan: bawah belakang
-      tingkap: belakang
-      pintu: dapur
-      penghuni: null
+    - id: BA1
+      fungsi: bilik air utama (tab mandi), bersambung bilik tidur utama
+      kedudukan: atas
       perabot:
-      - nama: easel
-        ruang: B6
-        ciri: kayu, cat kering
-      - nama: meja lukisan
-        ruang: B6
-        ciri: berbau minyak cat
+      - nama: tab mandi
+        ruang: BA1
+        keadaan: terpakai
+        simpan: BA1
+        fungsi: rendam
+        had: dalam, licin
+      - nama: pancuran
+        ciri: air paip sejuk, tekanan rendah
+        keadaan: terpakai
+        ruang: BA1
+      - nama: kolah
+        ciri: air sejuk, gayung plastik
+        keadaan: terpakai
+        ruang: BA1
+      - nama: tandas
+        ruang: BA1
+      - nama: cermin dinding
+        ruang: BA1
+        simpan: bilik air
+        guna: pandang
+      - nama: para sabun
+        ruang: BA1
+      - nama: penyidai tuala
+        ruang: BA1
+      - nama: tuala
+        ruang: BA1
+      - nama: baldi
+        ruang: BA1
+    - id: BA2
+      fungsi: bilik air kongsi dua bilik bawah
+      kedudukan: bawah
+      perabot:
+      - nama: sinki
+        ruang: BA2
+      - nama: tandas curah
+        ruang: BA2
+      - nama: penyangkut tuala
+        ruang: BA2
     - id: B1
-      fungsi: bilik utama Maggie (tuan rumah)
+      fungsi: bilik tidur utama (Maggie dan Sophia)
       kedudukan: atas hadapan
-      tingkap: jalan
-      pintu: koridor
+      tingkap: jalan senyap
+      pintu: tangga
+      bilik_air: BA1 (dalam)
+      penghuni: Maggie, Sophia
       perabot:
       - nama: katil besar
         ruang: B1
@@ -143,99 +170,48 @@ lokasi:
         ruang: B1
         keadaan: terpakai
         ciri: kulit pecah di lengan
-      penghuni: Maggie
-    - id: B2
-      fungsi: bilik sewa utama
-      kedudukan: atas belakang kiri
-      tingkap: belakang
-      pintu: koridor
-      penghuni: penyewa C
-      perabot:
       - nama: katil dua
-        ruang: B2
+        ruang: B1
         keadaan: terpakai
       - nama: almari
+        ruang: B1
+        keadaan: terpakai
+    - id: B2
+      fungsi: bilik stor
+      kedudukan: bawah, sebelah dapur
+      tingkap: belakang
+      pintu: dapur
+      bilik_air: BA2 (kongsi)
+      penghuni: null
+      perabot:
+      - nama: katil single
+        ruang: B2
+        keadaan: terpakai
+      - nama: almari papan
         ruang: B2
         keadaan: terpakai
     - id: B3
-      fungsi: bilik Sophia
-      kedudukan: atas hadapan kiri
-      tingkap: hadapan
-      pintu: koridor
-      perabot:
-      - nama: katil single
-        ruang: B3
-        keadaan: terpakai
-      - nama: easel
-        ruang: B3
-        ciri: kayu, cat kering bertompok
-      - nama: meja lukisan
-        ruang: B3
-        ciri: berbau minyak cat
-      penghuni: Sophia
-    - id: B4
-      fungsi: bilik sewa (Nazri, B2)
-      kedudukan: atas tengah
+      fungsi: bilik sewa
+      kedudukan: bawah, sebelah dapur
       tingkap: koridor
-      pintu: koridor
+      pintu: dapur
+      bilik_air: BA2 (kongsi)
+      penghuni: Nazri (penyewa)
       perabot:
       - nama: katil bujang
-        ruang: B4
+        ruang: B3
         keadaan: terpakai
       - nama: meja kayu kecil
-        ruang: B4
+        ruang: B3
         keadaan: terpakai
       - nama: almari papan
-        ruang: B4
+        ruang: B3
         keadaan: terpakai
-      penghuni: Nazri (penyewa A)
-    - id: B5
-      fungsi: bilik sewa kedua
-      kedudukan: atas belakang kanan
-      tingkap: belakang
-      pintu: koridor
-      penghuni: penyewa B
-      perabot:
-      - nama: katil single
-        ruang: B5
-        keadaan: terpakai
-      - nama: almari papan
-        ruang: B5
-        keadaan: terpakai
-    - id: BA1
-      fungsi: bilik air
-      kedudukan: atas
-      pintu: dalam bilik
-      perabot:
-      - nama: tab mandi
-        ruang: BA1
-        keadaan: terpakai
-        simpan: BA1
-        fungsi: rendam
-        had: dalam, licin
-      - nama: pancuran
-        ciri: air paip sejuk, tekanan rendah
-        keadaan: terpakai
-        ruang: BA1
-      - nama: kolah
-        ciri: air sejuk, gayung plastik
-        keadaan: terpakai
-        ruang: BA1
-      - nama: tandas
-        ruang: BA1
-      - nama: cermin dinding
-        ruang: BA1
-        simpan: bilik air
-        guna: pandang
-      - nama: para sabun
-        ruang: BA1
-      - nama: penyidai tuala
-        ruang: BA1
-      - nama: tuala
-        ruang: BA1
-      - nama: baldi
-        ruang: BA1
-    jumlah_penghuni_tidur: 5
+    jumlah_penghuni_tidur: 3
+    susunan_lantai:
+      atas: B1 bilik tidur utama + BA1 (tab mandi, dalam bilik)
+      bawah: RT, D1, B2 stor, B3 bilik sewa, BA2 kongsi
+      nota: Nazri menyewa bilik bawah bersebelahan dapur, berkongsi bilik air dengan bilik stor.
   prop:
     ada:
     - nama: sofa kulit
@@ -394,19 +370,20 @@ lokasi:
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
   bilik_dan_penghuni:
   - ruang: B1
-    penghuni: Maggie
-    fasa_b2: tuan rumah
+    penghuni: Maggie dan Sophia
+    fasa_b2: tuan rumah dan pasangan
   - ruang: B3
-    penghuni: Sophia
-    fasa_b2: pasangan Maggie
-  - ruang: B4
     penghuni: Nazri
-    fasa_b2: penyewa A, kadar mingguan £70
-  - ruang: B5
-    penghuni: penyewa B
-    fasa_b2: penyewa bulanan £280
-  - ruang: B2
-    penghuni: penyewa C
-    fasa_b2: penyewa bulanan £420
-  nota_geometri: 'Empat bilik tidur, lima penghuni tidur: Maggie, Sophia, dan tiga penyewa. B6 ialah studio lukisan
-    Sophia di lantai bawah, bukan bilik tidur. Sewa penyewa C £420 lebih tinggi kerana bilik lebih besar.'
+    fasa_b2: penyewa
+  nota_geometri: 'Tiga bilik tidur seperti kanun asal: satu utama atas dengan bilik air sendiri, dua bawah berkongsi
+    bilik air. Satu bilik bawah ialah stor, satu disewakan kepada Nazri.'
+  ruang_kerja_sophia:
+    tempat: RT, sudut tingkap hadapan
+    perabot:
+    - nama: easel
+      ruang: RT
+      ciri: kayu, cat kering
+    - nama: meja lukisan
+      ruang: RT
+      ciri: berbau minyak cat
+    nota: Sophia melukis di sudut ruang tamu, bukan bilik berasingan.

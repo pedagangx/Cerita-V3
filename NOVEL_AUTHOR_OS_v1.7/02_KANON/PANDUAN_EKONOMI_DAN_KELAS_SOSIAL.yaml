@@ -59,16 +59,24 @@ penjagaan_kesihatan:
     nota: sambung ke PETA_KUASA_SOSIAL apabila siap
     tahap_yakin: sederhana
   protokol_kehamilan_habibah:
-    konteks: Habibah 46 (WATAK-005), benih S66, kelahiran rumah
-    protokol: Saodah mengendalikan sepenuhnya. TIADA rekod institusi - tiada buku antenatal klinik, tiada kad kelahiran
-      hospital. Tarikh boleh dipertikai kemudian kerana tiada dokumen.
+    konteks: Habibah 46 (WATAK-005), benih S66. Kelahiran di rumah, berbidan Nek Odah.
+    siapa_tahu_benih: HANYA Habibah dan Nek Odah. Normah dan Jalil tidak tahu. Suami tidak tahu.
+    bayaran_bidan: Nek Odah, bukan Saodah - Nek Odah bidan yang menyambut dan yang menyimpan rahsia
+    protokol: 'Nek Odah mengendalikan kelahiran di rumah. WALAU BEGITU anak itu DIDAFTARKAN di klinik dan SAH TARAF:
+      ada rekod kelahiran dan bapa yang sah di atas kertas. Rahsia bukan pada ketiadaan dokumen, tetapi pada apa
+      yang dokumen tidak sebut - benih Nazri.'
+    rekod: Buku antenatal klinik ada (Habibah pergi semakan sekurang-kurangnya sekali supaya kelahiran tidak dipersoal).
+      Salinan kad kelahiran disimpan. Tarikh kelahiran tepat, bukan bertanda tanya.
     risiko_46_tahun:
     - tekanan darah
     - kencing manis gestasi
     - pendarahan selepas bersalin
-    kesediaan: Saodah simpan herba penahan pendarahan; pemanggil lelaki bersedia ke hospital jika perlu
-    tahap_yakin: sederhana
-    status: CADANGAN - pengarang sahkan
+    kesediaan: 'Nek Odah simpan herba penahan pendarahan dan tahu bila menyerah: pemanggil lelaki bersedia ke Hospital
+      Alor Setar jika pendarahan tidak berhenti.'
+    kesan_plot: Dokumen menyebut bapa yang sah, jadi tiada siapa mengesyaki Nazri daripada kertas. Kecurigaan hanya
+      datang daripada masa dan rupa.
+    tahap_yakin: tinggi
+    status: DILULUSKAN - pengarang 12 Dis 2026 (berbidan Nek Odah, berdaftar, sah taraf)
   gandingan_rujukan: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
   status: DRAF - 12 Dis 2026, arahan VA002-F2 (F2-2)
 kelas_penanda: []
