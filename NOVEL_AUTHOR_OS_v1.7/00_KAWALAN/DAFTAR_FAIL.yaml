@@ -4442,6 +4442,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - PANDUAN_PENGGUNAAN_v1.6.md
+- id_dokumen: FAIL-09-REKOD-PEMBETULAN-EKONOMI-PINDAAN-2-MD
+  laluan_fail: 09_REKOD/PEMBETULAN-EKONOMI-PINDAAN-2.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/PEMBETULAN-EKONOMI-UNTUK-KELULUSAN.md
 - id_dokumen: FAIL-09-REKOD-PEMBETULAN-EKONOMI-UNTUK-KELULUSAN-MD
   laluan_fail: 09_REKOD/PEMBETULAN-EKONOMI-UNTUK-KELULUSAN.md
   kelas_kandungan: REKOD
