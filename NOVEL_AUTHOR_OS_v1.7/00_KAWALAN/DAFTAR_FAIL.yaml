@@ -4244,6 +4244,16 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - NOTA_KELUARAN_v1.6.md
+- id_dokumen: FAIL-09-REKOD-CADANGAN-T20-INSIDEN-CHEKHOV-MD
+  laluan_fail: 09_REKOD/CADANGAN-T20-INSIDEN-CHEKHOV.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml
+  - 02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml
 - id_dokumen: FAIL-09-REKOD-DAFTAR-PEMBETULAN-V16-YAML
   laluan_fail: 09_REKOD/DAFTAR_PEMBETULAN_V16.yaml
   kelas_kandungan: MODUL_V16
