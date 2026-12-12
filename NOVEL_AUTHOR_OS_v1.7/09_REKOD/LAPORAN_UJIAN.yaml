@@ -1,9 +1,9 @@
 id_laporan: UJI-V16-GABUNGAN
 versi: 1.7.0
-masa: '2026-12-12T11:53:51.353125+00:00'
-status: GAGAL
-lulus: 268
-gagal: 1
+masa: '2026-12-12T11:59:33.078000+00:00'
+status: LULUS
+lulus: 269
+gagal: 0
 kumpulan:
 - fail: LAPORAN_STRUKTUR_WARISAN.yaml
   status: LULUS
@@ -14,9 +14,9 @@ kumpulan:
   lulus: 101
   gagal: 0
 - fail: LAPORAN_KELUARAN_V16.json
-  status: GAGAL
-  lulus: 10
-  gagal: 1
+  status: LULUS
+  lulus: 11
+  gagal: 0
 ujian_model_langsung: BELUM_DIJALANKAN
 batas: Struktur, kelakuan kod dan fixtures neutral; bukan jaminan mutu novel atau
   keselamatan pemasangan OS.

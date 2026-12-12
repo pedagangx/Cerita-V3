@@ -1,9 +1,9 @@
 {
   "versi": "1.7.0",
-  "masa": "2026-12-12T11:53:51.285931+00:00",
-  "status": "GAGAL",
-  "lulus": 10,
-  "gagal": 1,
+  "masa": "2026-12-12T11:59:33.009981+00:00",
+  "status": "LULUS",
+  "lulus": 11,
+  "gagal": 0,
   "ujian": [
     {
       "id_uji": "F22_sintaks_python",
@@ -30,18 +30,9 @@
     },
     {
       "id_uji": "F11_yaml_ketat",
-      "status": "GAGAL",
+      "status": "LULUS",
       "butiran": {
-        "ralat": [
-          {
-            "fail": "02_KANON/PANDUAN_WATAK/WATAK-007_WAHIDA.yaml",
-            "sebab": "YAML_TIDAK_SAH: Alias dan sauh YAML tidak dibenarkan pada sempadan pelaksanaan"
-          },
-          {
-            "fail": "02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml",
-            "sebab": "YAML_TIDAK_SAH: Alias dan sauh YAML tidak dibenarkan pada sempadan pelaksanaan"
-          }
-        ],
+        "ralat": [],
         "spesifikasi_sejarah_tidak_boleh_dilaksanakan": [
           "09_REKOD/URUS_NIAGA/TX_KELULUSAN_2026-09-29_SPESIFIKASI.yaml",
           "09_REKOD/URUS_NIAGA/TX_TETAPAN_SEMULA_2026-09-30_SPESIFIKASI.yaml"
