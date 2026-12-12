@@ -198,4 +198,25 @@ watak:
       makan_gbp: 170
       pengangkutan_gbp: 45
       buku_dan_alat_gbp: 30
+  tangga_perkembangan:
+    prinsip: NAIF -> MULA FAHAM -> FASIH, lengkap sebelum Bahagian 2 (London). SAH pengarang 3 Dis (KEPUTUSAN-067).
+    tahap:
+    - nama: NAIF
+      tanda: ilmu bekerja MELALUI dia; Rozita dan Nek memimpin; dia terkejut dengan dirinya; pasif - benda jadi
+        ATAS dia
+      kesan_prosa: suara dalaman terkejut, bertanya; ayat pasif; dia tidak menamakan apa yang dia buat
+    - nama: MULA FAHAM
+      tanda: pelajaran "semuanya ada harga"; tindakan dirancang PERTAMA (baca pegang tangan tanpa sedar -> minta
+        upah + cium + berhenti di puncak); mekanisme upah jadi alat sedar; mula ambil peluang
+      kesan_prosa: dia mula PERHATI corak; keputusan satu detik mula sedar; masih ragu selepas tindakan
+    - nama: FASIH
+      tanda: membaca wanita jadi rutin; rancang sendiri; selesa dengan dunia baharu; urus hubungan serentak + perpisahan
+        terancang
+      kesan_prosa: yakin, tenang, deliberate; dia NAMAKAN mekanisme (upah, harga); tiada terkejut pada dirinya,
+        hanya pada skala
+    larangan:
+    - 'Ilmu kekal daya autonomi: dia tidak faham KEKUATAN ilmunya - yang berubah ialah kemahiran guna, bukan kefahaman
+      sumber.'
+    - Makin fasih, makin dalam ketagihan - kenyamanan dunia baharu ialah bahan Bahagian 2.
+    pemetaan_bab: CADANGAN - pindah ke artifak plot, bukan kanun
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

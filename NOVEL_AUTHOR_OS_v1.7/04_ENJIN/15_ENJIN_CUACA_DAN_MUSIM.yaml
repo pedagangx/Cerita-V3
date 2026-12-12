@@ -4,7 +4,7 @@ tugas_kelas: dunia
 tujuan: "Tentukan musim, monsun, cahaya siang, cuaca, hujan dan angin serta kesannya pada tempat dan waktu adegan."
 senarai_masukan:
 - 02_KANON/TAKWIM_KRONOLOGI.yaml
-- 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
+- 02_KANON/TAKWIM_DUNIA.yaml
 - 02_KANON/PANDUAN_LOKASI.yaml
 - 05_KEADAAN/JAM_INDUK.yaml
 - 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml

@@ -1,5 +1,5 @@
 id_dokumen: KANON-TAKWIM-DUNIA
-versi: 1.0.0
+versi: 1.1.0
 status: DRAF
 kuasa_rujukan: KANON
 induk: 02_KANON/TAKWIM_KRONOLOGI.yaml
@@ -216,3 +216,88 @@ tertungguh:
 - id: TUNGGU-03
   isu: Nazri hadir Malam Millennium?
   status: 'dijawab: ya'
+nota_versi: 'v1.1: serap TAKWIM_IKLIM_DAN_MUSIM (iklim, profil lokasi) dan PANDUAN_DUNIA_CERITA (geografi, zon masa).
+  Betulkan tarikh_mula sesat dan nama negara.'
+iklim:
+  versi: 1.3.0
+  status: DILULUSKAN_DAN_DIKUNCI
+  kuasa_rujukan: KANON
+  latar_skop: Felda Jitra & Bandar Jitra, Kedah (6.3U 100.4T); London untuk fasa UK; tahun cerita 1996-2001 (mula
+    28 Feb 1996); zon waktu Asia/Kuala_Lumpur
+  penyelesaian_arahan_kerja: kecerdasan buatan mesti menyelesaikan negara, lokasi yang tepat, ketinggian/pantai
+    pendedahan, zon tahun dan masa sebelum memilih kalendar iklim; tanya pengarang jika kanon tidak hadir.
+  malaysia_klimatologi_petunjuk_awal:
+    terpakai_sahaja_apabila_latar_ialah_malaysia: true
+    band:
+    - id_musim: TIMUR_LAUT_MONSUN
+      tipikal_bulan:
+      - 11
+      - 12
+      - 1
+      - 2
+      - 3
+      sempadan_tidak_pasti: true
+    - id_musim: INTERMONSOON_1
+      tipikal_bulan:
+      - 4
+      - 5
+      sempadan_tidak_pasti: true
+    - id_musim: BARAT_DAYA_MONSUN
+      tipikal_bulan:
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      sempadan_tidak_pasti: true
+    - id_musim: INTERMONSOON_2
+      tipikal_bulan:
+      - 10
+      - 11
+      sempadan_tidak_pasti: true
+    peraturan: Bulan bertindih memerlukan bukti METMalaysia khusus tahun atau peralihan yang disimulasikan secara
+      eksplisit
+  senarai_profil_lokasi: {}
+  sejarah_cuaca_senarai_sumber: []
+  siang_model: terima_dari_tarikh_masa_latitud_longitud
+  dasar_tidak_diketahui: DISIMULASIKAN_KLIMATOLOGI_DENGAN_KEYAKINAN_LABEL
+  lokasi: Jitra, Kedah (6.3°U, 100.4°T)
+  jenis_iklim: Tropika monsun (Koppen Am)
+  profil:
+    suhu_purata_tahunan: 26-27°C
+    bulan_paling_panass: April (~27.5°C)
+    bulan_paling_sejuk: Januari (~25.1°C)
+    hujan_tahunan: ~2,100-2,260mm
+    bulan_paling_lebat: Oktober-November (317-355mm)
+    bulan_paling_kering: Januari-Februari (39-56mm)
+    muson: 'Timur laut Nov-Mar (hujan lebat); barat daya hujung Mei-Sep (lebih kering); antara-muson: ribut petang'
+    nota_cerita: 'Feb-Mac 1996 = hujung musim kering / antara monsun: panas siang, hujan petang-malam berkala (ribut
+      petang), pagi berkabus atas sawah — suasana cerita (bumbung zink Nek Odah, hujan malam, tilam sejuk). PERHATIAN:
+      garis masa 1996 menggantikan suasana musun Nov-Dis 2005 yang asal; hujan malam kekal sebagai peranti, tetapi
+      bukan lagi musim hujan puncak.'
+  tarikh_kelulusan: '2026-11-28'
+  diluluskan_oleh: pengarang (N N) — garis masa 1996, sembang 28 Nov 2026
+dunia:
+  zaman: 1988 (latar belakang) — 1996-2001 (cerita utama bermula 28 Februari 1996)
+  geografi:
+    kampung: Felda Jitra, Kedah
+    bandar_jitra: Bandar Jitra, Kedah
+    bandar: Kuala Lumpur
+    luar_negeri: London, United Kingdom
+  institusi: {}
+  undang_undang: {}
+  teknologi: {}
+  media_maklumat: {}
+  peraturan_takwim:
+    kalendar: gregory
+    zon_masa:
+    - Asia/Kuala_Lumpur
+    - Eropah/London
+  peraturan_di_luar_pentas_pelaku: []
+  dasar_penyelesaian: Minta cerita tahun/zaman/zon_waktu dan tetapkan sebelum temporal, linguistik, undang-undang
+    atau penjanaan iklim.
+  tarikh_mula: '1996-04-28'
+  tarikh_mula_cerita: 28 Februari 1996 (penurunan ilmu inti)
+  tarikh_kelulusan: '2026-11-28'
+  diluluskan_oleh: pengarang (N N) — garis masa 1996, sembang 28 Nov 2026
+  nota_tarikh_mula: Prolog dibuka 28 April 1996. Nilai lama "Mei 1997" sesat dan sudah dibuang.

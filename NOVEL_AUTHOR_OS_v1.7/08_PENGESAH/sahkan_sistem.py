@@ -409,7 +409,7 @@ def sahkan(write_report=True):
     tambah(senarai_hasil, 'bahasa.keadaan_suara', not tiada_suara, sorted(tiada_suara) or 'negeri suara watak menyokong idiolek dinamik dan memori pengulangan')
 
 
-    iklim = baca_yaml('02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml')
+    iklim = (baca_yaml('02_KANON/TAKWIM_DUNIA.yaml') or {}).get('iklim') or {}
     cuaca = baca_yaml('05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml')
     akustik = baca_yaml('05_KEADAAN/KEADAAN_AKUSTIK_DAN_SUARA.yaml')
     band = iklim.get('malaysia_klimatologi_petunjuk_awal', {}).get('band', [])

@@ -854,24 +854,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/ATURAN_PENUTUP_BAB.yaml
-- id_dokumen: FAIL-02-KANON-KANON-SPONSOR-NAZRI-MD
-  laluan_fail: 02_KANON/KANON_SPONSOR_NAZRI.md
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-KANON-TANGGA-NAZRI-MD
-  laluan_fail: 02_KANON/KANON_TANGGA_NAZRI.md
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-02-KANON-KANUN-HUBUNGAN-YAML
   laluan_fail: 02_KANON/KANUN_HUBUNGAN.yaml
   kelas_kandungan: KANON
@@ -900,15 +882,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/TANGGA_KEINTIMAN.yaml
-- id_dokumen: FAIL-02-KANON-KOSA-KAMPUNG-1996-YAML
-  laluan_fail: 02_KANON/KOSA_KAMPUNG_1996.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
 - id_dokumen: FAIL-02-KANON-PENYELIDIKAN-BUKTI-LEJAR-YAML
   laluan_fail: 02_KANON/LEJAR_BUKTI_PENYELIDIKAN.yaml
   kelas_kandungan: KANON
@@ -929,19 +902,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
-- id_dokumen: FAIL-02-KANON-DUNIA-PANDUAN-YAML
-  laluan_fail: 02_KANON/PANDUAN_DUNIA_CERITA.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: TERTAKLUK_PADA_LALUAN
-  boleh_diubah: true
-  dirujuk_oleh:
-  - 00_KAWALAN/DAFTAR_LALUAN.yaml
-  - 00_KAWALAN/PADANAN_MEDAN_BELUM_DIPUTUSKAN.yaml
-  - 01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml
-  - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
-  - 04_ENJIN/06_ENJIN_PLOT_RINGKAS.yaml
 - id_dokumen: FAIL-02-KANON-EKONOMI-KELAS-PANDUAN-YAML
   laluan_fail: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
   kelas_kandungan: KANON
@@ -1679,21 +1639,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
-- id_dokumen: FAIL-02-KANON-IKLIM-MUSIM-TAKWIM-YAML
-  laluan_fail: 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: TERTAKLUK_PADA_LALUAN
-  boleh_diubah: true
-  dirujuk_oleh:
-  - 00_KAWALAN/DAFTAR_LALUAN.yaml
-  - 00_KAWALAN/PADANAN_MEDAN_BELUM_DIPUTUSKAN.yaml
-  - 01_PROJEK/MAKLUMAT_YANG_DIPERLUKAN_DARIPADA_PENGARANG.yaml
-  - 02_KANON/TAKWIM_KRONOLOGI.yaml
-  - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
-  - 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
-  - 08_PENGESAH/sahkan_sistem.py
 - id_dokumen: FAIL-02-KANON-KRONOLOGI-TAKWIM-YAML
   laluan_fail: 02_KANON/TAKWIM_KRONOLOGI.yaml
   kelas_kandungan: KANON
@@ -1751,6 +1696,42 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-KANON-SPONSOR-NAZRI-MD
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/KANON_SPONSOR_NAZRI.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-KANON-TANGGA-NAZRI-MD
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/KANON_TANGGA_NAZRI.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-KOSA-KAMPUNG-1996-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/KOSA_KAMPUNG_1996.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-PANDUAN-DUNIA-CERITA-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/PANDUAN_DUNIA_CERITA.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-PERINGKAT-HUBUNGAN-YAML
   laluan_fail: 02_KANON/_ARKIB/2026-12-12/PERINGKAT_HUBUNGAN.yaml
   kelas_kandungan: ARKIB
@@ -1762,6 +1743,15 @@ senarai_fail:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-SEBAB-MD
   laluan_fail: 02_KANON/_ARKIB/2026-12-12/SEBAB.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-TAKWIM-IKLIM-DAN-MUSIM-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/TAKWIM_IKLIM_DAN_MUSIM.yaml
   kelas_kandungan: ARKIB
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI

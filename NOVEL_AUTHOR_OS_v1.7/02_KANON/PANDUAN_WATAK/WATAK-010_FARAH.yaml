@@ -206,6 +206,31 @@ watak:
     - 'Bekal London: **TIADA — DIMANSUHKAN (102): Farah terima tawaran belajar dahulu dan tinggalkan Nazri tanpa
       tahu dia dapat London; polaroid = kenang-kenangan, bukan bekal.**'
     rumah: 02_KANON/KANUN_SIGNATURE_SEKS_WATAK.md (arkib selepas 4.4d)
+  sponsor:
+    sifat: muda; beri terlalu kerap untuk kemampuannya (resah); tiada tuntut balasan tetapi mata mengharap; simpan
+      token, tidak beri
+    tempoh: 8 Mei hingga 28 Julai
+    sumber_wang: duit poket keluarga felda RM40-50 sebulan; belanja dari tabungan
+    tangga_dilalui: 1 hingga 7
+    pemberian:
+    - langkah: 1
+      nama: makan
+      butir: belanja lepas sekolah (nasi lemak 50 sen, air 30-50 sen); wayang RM3
+    - langkah: 2
+      nama: barang harian versi lebih baik
+      butir: KASUT SEKOLAH BAHARU (SAH) - dia perasan kasut Nazri lusuh; kedai Bandar Jitra RM15-20; Nazri malu,
+        dia tak peduli
+    - langkah: 3
+      nama: pakaian pilihan dia
+      butir: baju pasar malam RM10-15 - dia yang pilih
+    - langkah: 5
+      nama: labur masa depan
+      butir: buku rujukan RM5-15; yuran lesen memandu Nazri (~RM100-150 anggaran)
+    - langkah: 7
+      nama: pengalaman bersama
+      butir: wayang, Pulau Pinang, video sewa
+    token_kekal: TIADA - dia penyimpan; dia yang simpan tiket wayang pertama
+    jumlah_rm: ~250-350 merentas 11 minggu, hampir semua yang dia ada
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'
