@@ -49,8 +49,8 @@ Megat juga beristeri **Faridah (033)** — isteri kedua, Taman Bersatu, tiada an
 ## Keluarga Hashimah + Rashid
 
 - **Rashid (030)** — pemandu lori jarak jauh, sering tiada.
-- Anak: **Aisyah (038)**, 24 — berkahwin Zamri (039), pegawai kerajaan di Sabah; tinggal bersama
-  ibunya. **Balqis (040)**, 20 — bujang, pelajar diploma.
+- Anak: **Aisyah binti Rashid (038)**, 24 — berkahwin Zamri (039), pegawai kerajaan di Sabah; tinggal bersama
+  ibunya. **Balqis binti Rashid (040)**, 20 — bujang, pelajar diploma.
 - Aisyah dan Balqis ialah **sepupu Nazri** (anak ibu saudara).
 
 ## Keluarga lain

@@ -150,10 +150,10 @@ watak:
     bukan: BUKAN Felda Jitra — perlu motorsikal atau tumpang untuk datang
     nota: Jarak menghalang lawatan mengejut; setiap pertemuan mesti dirancang.
   keluarga:
-    bapa: &id002
+    bapa:
       kerja: Pengurus Felda kawasan
       status: pendapatan tetap tinggi
-    ibu: &id001
+    ibu:
       kerja: Menjual bahulu dan kerepek
       status: pendapatan tambahan
   keadaan_diri:
@@ -175,8 +175,12 @@ watak:
       menjadikan Farah tidak setaraf dari segi kelas dengan yang lain.'
     status: DILULUSKAN — pengarang 12 Dis 2026
   luka_batin_status: cadangan — luka sebenar
-  ibu: *id001
-  bapa: *id002
+  ibu:
+    kerja: Menjual bahulu dan kerepek
+    status: pendapatan tambahan
+  bapa:
+    kerja: Pengurus Felda kawasan
+    status: pendapatan tetap tinggi
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'
