@@ -5440,6 +5440,15 @@ senarai_fail:
   dirujuk_oleh:
   - 11_ALAT/adapter_v16.py
   - 11_ALAT/kontrak_v16.py
+- id_dokumen: FAIL-10-UJIAN-UJI-VOKAL-BEZA-PY
+  laluan_fail: 10_UJIAN/uji_vokal_beza.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-YAML-SAH-PY
   laluan_fail: 10_UJIAN/uji_yaml_sah.py
   kelas_kandungan: UJIAN
