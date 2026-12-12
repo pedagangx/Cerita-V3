@@ -115,4 +115,40 @@ watak:
     nota: 'Dilabuhkan dari ruang kerja ''Cerita'' (WATAK_GABUNGAN.md, 28 Nov 2026). Nama penuh rujukan: Nazri bin
       Halimah.'
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
+  lidah: Kedah utara, pendek, pemerhati
+  vokal_intim:
+    lelaki: —
+    wanita: 'CADANGAN: rendah, jarang mengerang, lebih pada nafas'
+    konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
+    status: CADANGAN A28 — semak pengarang
+  kosa_intim_dialog:
+    arah_penutur: wanita kepada lelaki, mengajak
+    istilah:
+    - makan buah
+    - kerang
+    rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
+    status: CADANGAN A28 — semak pengarang
+  isyarat_senyap: — (dia pencetus)
+  kamera_lalai:
+    jarak: dekat, dalam tubuh watak fokus
+    keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
+    status: derivasi KONTRAK
+  luka_batin: seks dengan nenek, kemudian ibu, kakak, tunang abang
+  temperamen_risiko: hormat ibu & agama; takut rosakkan rumah
+  corak_selepas_adegan: ikut peraturan wanita (pancut luar jika subur / takut). Pelbagai pusingan. Penjagaan selepas
+    wajib
+  keinginan_plot: '[''mahir seperti yang Nek Odah ajarkan'', ''wanita puas'', ''rasa diterima sebagai lelaki'']'
+  keperluan_plot: nak mahir; nak wanita puas; nak rasa diterima sebagai lelaki
+  taruhan_peribadi:
+    taruhan: ilmu vs dosa; kasih keluarga vs dahaga yang dia sendiri nyalakan
+    kos_pilihan: 'CADANGAN: apa yang hilang jika hubungan diteruskan'
+  peranan_per_bahagian:
+    B1: AKTIF
+    B2: CADANGAN
+    B3: CADANGAN
+    B4: CADANGAN
+    B5: CADANGAN
+  naratif_boleh:
+    status: diluluskan
+    nota: medan intim kekal OFF untuk watak bawah 18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

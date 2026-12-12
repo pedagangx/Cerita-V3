@@ -96,6 +96,43 @@ watak:
     jumlah_rangkaian_rm: 9300
     setara_gbp_1996: 2250
     sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+  lidah: Jawi Peranakan Penang, berhemah
+  vokal_intim:
+    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
+    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
+    status: CADANGAN A28 — semak pengarang
+  kosa_intim_dialog:
+    arah_penutur: wanita kepada lelaki, mengajak
+    istilah:
+    - makan buah
+    - kerang
+    rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
+    status: CADANGAN A28 — semak pengarang
+  isyarat_senyap: 'abaya berdesir; rasa hidup vs salah. Penggubagan: erangan didengar SEMASA sesi rawatan di R001,
+    bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan
+    — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
+  kamera_lalai:
+    jarak: dekat, dalam tubuh watak fokus
+    keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
+    status: derivasi KONTRAK
+  luka_batin: zina janda
+  temperamen_risiko: rasa salah; menangis senyap → mintak maaf Nek Odah
+  corak_selepas_adegan: —
+  keinginan_plot: CADANGAN
+  keperluan_plot: rasa hidup selepas lama sepi
+  taruhan_peribadi:
+    taruhan: rasa hidup vs salah
+    kos_pilihan: 'CADANGAN: apa yang hilang jika hubungan diteruskan'
+  peranan_per_bahagian:
+    B1: AKTIF
+    B2: CADANGAN
+    B3: CADANGAN
+    B4: CADANGAN
+    B5: CADANGAN
+  naratif_boleh:
+    status: diluluskan
+    nota: medan intim kekal OFF untuk watak bawah 18
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — frame rawatan abaya->kemban->telanjang->dibalut kain;
   anal sendiri diminta+bayangkan Jalil+nama Jalil disebut+anal selepas faraj (kedua lubang penuh); subang berdenting;
   BENIH hint menantu Normah (subtle); RM2,000 bekal

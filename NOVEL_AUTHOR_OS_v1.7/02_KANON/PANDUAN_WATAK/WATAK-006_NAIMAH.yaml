@@ -47,4 +47,39 @@ watak:
   status_hubungan: Berkahwin dengan Salim
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  lidah: Kedah, penyabar
+  vokal_intim:
+    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
+    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
+    status: CADANGAN A28 — semak pengarang
+  kosa_intim_dialog:
+    arah_penutur: wanita kepada lelaki, mengajak
+    istilah:
+    - makan buah
+    - kerang
+    rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
+    status: CADANGAN A28 — semak pengarang
+  isyarat_senyap: peluk lebih lama (doa selamat)
+  kamera_lalai:
+    jarak: dekat, dalam tubuh watak fokus
+    keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
+    status: derivasi KONTRAK
+  luka_batin: hubungan sedarah kakak-adik (diluluskan kontrak)
+  temperamen_risiko: kakak kandung; suami
+  corak_selepas_adegan: subur → pancut luar
+  keinginan_plot: CADANGAN
+  keperluan_plot: rasa diingini oleh lelaki yang setia
+  taruhan_peribadi:
+    taruhan: 'ibu vs kesepian (dari kesinambungan: ''ibu vs kesepian'')'
+    kos_pilihan: 'CADANGAN: apa yang hilang jika hubungan diteruskan'
+  peranan_per_bahagian:
+    B1: AKTIF
+    B2: CADANGAN
+    B3: CADANGAN
+    B4: CADANGAN
+    B5: CADANGAN
+  naratif_boleh:
+    status: diluluskan
+    nota: medan intim kekal OFF untuk watak bawah 18
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1971-08-20, dinamik 24→28, seks_dibuka 24'
