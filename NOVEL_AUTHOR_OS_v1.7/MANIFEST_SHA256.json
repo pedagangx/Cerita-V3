@@ -1,7 +1,7 @@
 {
  "versi": "1.7.0",
  "label": "AKTIF-1.7.0",
- "bilangan": 815,
+ "bilangan": 830,
  "fail": [
   {
    "laluan": "00_KAWALAN/ALIAS_ISTILAH_WP3.yaml",
@@ -25,8 +25,8 @@
   },
   {
    "laluan": "00_KAWALAN/DAFTAR_FAIL.yaml",
-   "bait": 219690,
-   "sha256": "02079b22e6e97cc0d516b7327470fc9ec4df1f0ffadcddd534364a92561dda37"
+   "bait": 223862,
+   "sha256": "450ac5e474b66abe8df755399a870afe2fa0dcefecaa878318dceb033066210b"
   },
   {
    "laluan": "00_KAWALAN/DAFTAR_FORMULA.yaml",
@@ -100,8 +100,8 @@
   },
   {
    "laluan": "00_KAWALAN/KONTRAK_KELUARAN_V16.yaml",
-   "bait": 1753,
-   "sha256": "a18aba6db7301d7e1a980c0b91d681374d94fde3930cbd0dee64b1ce387b527f"
+   "bait": 1783,
+   "sha256": "d2fa79d4d7f447b5c503efc567bc71653d852025e02d9c885ca4d46c19c0f208"
   },
   {
    "laluan": "00_KAWALAN/KUNCI_KELULUSAN.yaml",
@@ -195,8 +195,8 @@
   },
   {
    "laluan": "00_KAWALAN/SKEMA_ARTIFAK/skema_kontrak_adegan.yaml",
-   "bait": 560,
-   "sha256": "bfd39d5d45591c2f795e35432b8f9423d2474f27618f830b38b7a49f94397e89"
+   "bait": 793,
+   "sha256": "244c2132c892500321a41a8ccbf325f3eb57b08bf8fc918a4b27e279aade0a86"
   },
   {
    "laluan": "00_KAWALAN/SKEMA_ARTIFAK/skema_kontrak_bab.yaml",
@@ -465,8 +465,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml",
-   "bait": 2798,
-   "sha256": "ccb6e5010d7315524777b700e2ccde23d257be959e00d893219174367a670d01"
+   "bait": 7405,
+   "sha256": "a92c532b68c48114ae036baa05e6591836f0be7d63a6664b958d1c2bf350f0bd"
   },
   {
    "laluan": "02_KANON/PANDUAN_LOKASI.yaml",
@@ -560,8 +560,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml",
-   "bait": 8654,
-   "sha256": "967c5bf30c4f95d1c761599bda29906d52ad5a28f8b0571edea8d295c1436a4c"
+   "bait": 10516,
+   "sha256": "cfa82b1b806532df2059c06f3ce391f8fcee2ff4c5f6c16c745ee36daa6681bd"
   },
   {
    "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml",
@@ -615,13 +615,13 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml",
-   "bait": 9722,
-   "sha256": "ef080e24249b99a50ba18e58089e98ff2c38e929dde4cb089582743c4ec29590"
+   "bait": 9938,
+   "sha256": "3d2ac26e389f5bc3e9e35539a516f92f919ac0c4a9d63c7defdbd106334e23ec"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml",
-   "bait": 8422,
-   "sha256": "936fe84834151d33f832b3b975620c236a90c554079bd635f62c05510c22cb50"
+   "bait": 8585,
+   "sha256": "c5ff555560572fc44aefd5dbd8b71131e38b385b1677d4dbf3d53d8887aec72d"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml",
@@ -630,13 +630,13 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-004_ROZITA.yaml",
-   "bait": 9914,
-   "sha256": "5731d5f4e8d00e836104a20569f9060f8d8a55b204264060aefa40299712e17c"
+   "bait": 10077,
+   "sha256": "604b4cd2612e668340a44591b7b101fc88914fdf711a8ea7d36af049a9270c85"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml",
-   "bait": 10601,
-   "sha256": "6b1b0c73d082dfdc783d5a50b7b1a71db0559f873c7591ca6d0c511c7ca33eb8"
+   "bait": 10764,
+   "sha256": "5d8affdbbd3db979bd9e97fd08448de06afe0c98dabb084ef5eea956f8f4b126"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml",
@@ -650,13 +650,13 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-008_ROHANI.yaml",
-   "bait": 11356,
-   "sha256": "92524ba5643f16ab34b1f2d7792af569b29d436737081a730e2fd01c5fb9a8de"
+   "bait": 11519,
+   "sha256": "941e6c028e13332c5b0ef7a6ffd12711d7fd01e4734669ebfe9d7a38782dd4cc"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-009_AMINAH.yaml",
-   "bait": 9925,
-   "sha256": "ee34dcb8dc4545bd18044994372f46e25b51ea7cbd3009d627dc28d9d14752f7"
+   "bait": 10088,
+   "sha256": "261edf49bdc9c6e90424f994e6c9b76447d7aa97833406cf03bd31d6d6bad86e"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml",
@@ -675,43 +675,43 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-013_MARGARET_HARRINGTON.yaml",
-   "bait": 3810,
-   "sha256": "b2164bb1c1f827395a4a8649284f7e6212fd38d14baa870ac7cf5f4ad8ee1cdc"
+   "bait": 4428,
+   "sha256": "3dd7dcb5a48d6cb2c5edaddb11ec1e1aaf77ecbfe79e5f7b9c376acfa2b9ffd8"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-014_SOPHIA_CLARKE.yaml",
-   "bait": 3242,
-   "sha256": "2074b03db1a8ece4818d616fe200a18dc6a1bdc814d30bc99bc2d9d648cb21ad"
+   "bait": 3472,
+   "sha256": "bdaa1e86c5bce792223a9abdf579a79df996d35ea88ab43e53e1483ac00ee9b0"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-015_NUR_AMIRAH_BINTI_RAZALI.yaml",
-   "bait": 4230,
-   "sha256": "181e6305894a9dcc1307812e6249484f73864fc7c2a864147911ad632208be41"
+   "bait": 4469,
+   "sha256": "75da8cbfbae5b4ee8524cdc5a70bded4e4d029e62a7753dabae2eaf8a061edd3"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-016_ROSLINA_BINTI_AHMAD.yaml",
-   "bait": 6104,
-   "sha256": "82dc3b1535e05297e785395d258f68a4543d41ff666d818da663ac5a9fe246eb"
+   "bait": 6518,
+   "sha256": "9dd900403ada318032d65b3db966f5d1d229839f7012083b1ad7658c256552ed"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-017_ANGELA_OKONKWO.yaml",
-   "bait": 2270,
-   "sha256": "ec9cc6951105a80cfc57e76a77728389f8693f0afc3918e21a7e86d846bbf28a"
+   "bait": 2483,
+   "sha256": "d55241a1347bf5dbbcaff6a47131597644f68bdc161613e4f87c0424f39a6e97"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-018_YUKI_TANAKA.yaml",
-   "bait": 2087,
-   "sha256": "ff7f9e5a0a5acef1546c2057f5d01a51453d65dc9db6ba0c765b29d08af27fb3"
+   "bait": 2278,
+   "sha256": "1ac35d3b2ce0129f679442ce00bc543a2b20d0959e1e123842989336eca2773b"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-019_CLARISSA_TAN.yaml",
-   "bait": 2234,
-   "sha256": "0cd6668453457209dc209570868bd661ce8698c98fb51a7906d86ec3936bdd15"
+   "bait": 2420,
+   "sha256": "8aa52f416686a94b7b1d3ad3017d23ea72c5421041c4eb6e280eb336bd215b4e"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-020_NATALIE_GOH.yaml",
-   "bait": 2145,
-   "sha256": "24d3551c0d4870929e28b45b17e0b427554724a54bd8408860232d6136fc3064"
+   "bait": 2327,
+   "sha256": "20db6529baa152ad3b9ac1bfd8bab7ae833f83a1e330445355fbeb8eb5481cf2"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml",
@@ -775,8 +775,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml",
-   "bait": 7776,
-   "sha256": "da03cd964c1806ffbe487211a5f567b6b0b5bfc086138f726dbefbc97d3b88a2"
+   "bait": 8019,
+   "sha256": "d02faebff72db33256bebe685cf4f4e632132341df0079a8ff0a980af4f20c58"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-034_HAJI_NORDIN.yaml",
@@ -790,8 +790,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-036_MARCUS_LIM.yaml",
-   "bait": 1741,
-   "sha256": "6101ea6e24e4667cb60861fbde258d84dc5869e801cbcf14d16e895b23eb3c59"
+   "bait": 1928,
+   "sha256": "7b7d05b4a0f214775755501c9769a2d41f0a98d486e3a668a9b80dc1518a12e8"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-037_DATO_RAZALI.yaml",
@@ -859,14 +859,19 @@
    "sha256": "d918d40cc881f49df970dc071424326d142ba17505744cb5f83e3848a852d1d8"
   },
   {
+   "laluan": "02_KANON/TAKWIM_DUNIA.yaml",
+   "bait": 6917,
+   "sha256": "46423eea9ba88b8f67cb9497d25c5e9b5e04dfee69e253b149cf165fe71611ec"
+  },
+  {
    "laluan": "02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml",
    "bait": 2256,
    "sha256": "fe06a4fb301df90a19d4f6cc0d200ade028fcd12e411c0c7acd7086d5762bb0c"
   },
   {
    "laluan": "02_KANON/TAKWIM_KRONOLOGI.yaml",
-   "bait": 9830,
-   "sha256": "9f0b1afb5a33344605809e7e38b5b8010ce37fe02a943f13a104a121030cdc03"
+   "bait": 10099,
+   "sha256": "9cb24aba3fb1dabc4b8960f9379859fdb5476bd1150303d3424db04011ba1fc2"
   },
   {
    "laluan": "02_KANON/TANGGA_KEINTIMAN.yaml",
@@ -1085,8 +1090,8 @@
   },
   {
    "laluan": "04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml",
-   "bait": 1537,
-   "sha256": "d78f71aae8c308eea25bb43b3c9d31a3ee5416a824537ab5c8e0df56ef3302b3"
+   "bait": 1684,
+   "sha256": "5de698749d40b0ffd80c97bb3ee7a2bf64c12a8485cdc8b82146a5dca3bc01c8"
   },
   {
    "laluan": "04_ENJIN/03_ENJIN_KEPERCAYAAN_HASRAT_DAN_NIAT_WATAK.yaml",
@@ -1355,8 +1360,8 @@
   },
   {
    "laluan": "05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml",
-   "bait": 7327,
-   "sha256": "aac19f0185c753f7b4c6c978b79219748fcbc323861fe2f611487533c32cafa4"
+   "bait": 7353,
+   "sha256": "ef2a7e18192e5e8a61e1fad4a035701c92e7b36d9fe22289704ac90fc92f1cb9"
   },
   {
    "laluan": "05_KEADAAN/KEADAAN_WATAK.yaml",
@@ -1380,8 +1385,8 @@
   },
   {
    "laluan": "05_KEADAAN/MATRIKS_PENGETAHUAN.yaml",
-   "bait": 3386,
-   "sha256": "613c3f7266db6ddac476e9a6a826e5d1fd2a37b28b847ec74fb7ae640371bdcf"
+   "bait": 3340,
+   "sha256": "b651199e7db711f9e390aacf8322a5f80eeb8916c3f01eaf9c7b58e85ac3a5a3"
   },
   {
    "laluan": "05_KEADAAN/MEMORI_EPISOD.yaml",
@@ -1395,8 +1400,8 @@
   },
   {
    "laluan": "05_KEADAAN/TAKWIM.yaml",
-   "bait": 242,
-   "sha256": "3159830987b6ebc2d9ddcc9497c0e54edbac1170da81d27bb95de2849d7fad15"
+   "bait": 289,
+   "sha256": "bfc34ea8db4853f79c62e5c35184ef661146f42ddad9379ce88b4abf8fcdade9"
   },
   {
    "laluan": "06_BAHAN_RUJUKAN/BAHASA/FUNGSI_DIALOG_DAN_GILIRAN_BERTUTUR.md",
@@ -2779,9 +2784,24 @@
    "sha256": "3203dd5548bd33538a63cb526f4e3dd8e16d9d4a893eb284301d1b01e2725d3f"
   },
   {
+   "laluan": "09_REKOD/AUDIT-VENICE/KEPUTUSAN-TERTUNGGU-VA002-F.md",
+   "bait": 2594,
+   "sha256": "c81c39b428ea428775cce4aa31fc946e922ea60e95d88d7738cf3b166ac9795d"
+  },
+  {
    "laluan": "09_REKOD/AUDIT-VENICE/LAPORAN-KEPADA-VENICE-005-CD.md",
    "bait": 6383,
    "sha256": "390c215e82bbbed2b1c48683749037bbb2a9f91d885b6b703b6a446df6f11b4f"
+  },
+  {
+   "laluan": "09_REKOD/AUDIT-VENICE/LAPORAN-VA002-F-SEMAK.md",
+   "bait": 6185,
+   "sha256": "4e0addbef61105a5e7fd64a53f305547e3aaac01c2015a3f69ee7785a13170d9"
+  },
+  {
+   "laluan": "09_REKOD/AUDIT-VENICE/LAPORAN-VA002-F2.md",
+   "bait": 5233,
+   "sha256": "e53bbf1057ba63be91ec154e55fd838e940b9321e6b38f333d1a37f9303cf950"
   },
   {
    "laluan": "09_REKOD/AUDIT-VENICE/LEMBARAN_WATAK_B1.md",
@@ -2792,6 +2812,11 @@
    "laluan": "09_REKOD/AUDIT-VENICE/MESEJ-VENICE-AUDIT-SETARAF.yaml",
    "bait": 2072,
    "sha256": "6c2172d5cf4f39684591645279ccf21703184050c12d7920c8f1b170ebe48434"
+  },
+  {
+   "laluan": "09_REKOD/AUDIT-VENICE/PILIHAN-VA002-F2.md",
+   "bait": 2326,
+   "sha256": "48786f1beef0efea2fb824258feea4d33ae3fae62ce7c47f4a4d64a306d37b79"
   },
   {
    "laluan": "09_REKOD/AUDIT-VENICE/RUNDINGAN-2026-12-12-P2.yaml",
@@ -2864,9 +2889,14 @@
    "sha256": "72765b914a51f81523b0889051f779aca510e3ef6c3e8b84fdb5aacc9b9f8a76"
   },
   {
+   "laluan": "09_REKOD/LAPORAN_GUARD.yaml",
+   "bait": 1953,
+   "sha256": "f9d6eccbde43a62a5ff87629f1ea2d599b5f4427918751a64edc3c97b51a5017"
+  },
+  {
    "laluan": "09_REKOD/LAPORAN_KELUARAN_V16.json",
    "bait": 2122,
-   "sha256": "4ac4eb024c3028727568257dd6b80aaa0781b6c4dd42c478367dd8b92104c024"
+   "sha256": "fc0d5963a08d1b37b4933337d1ed889a68f22009b49f21cbc0e295b9160d8baf"
   },
   {
    "laluan": "09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md",
@@ -2876,22 +2906,22 @@
   {
    "laluan": "09_REKOD/LAPORAN_PENGESAHAN.yaml",
    "bait": 9036,
-   "sha256": "d74ff0d4635dcdaee1654b2bce3d776b0cf947c2a47a95d5087eec2b957926c9"
+   "sha256": "4fa9e0f3b315cd1fbdcd91a38ffe6cf9b8610400bf88157d8307b2e737db81fc"
   },
   {
    "laluan": "09_REKOD/LAPORAN_REGRESI_V16.json",
    "bait": 8689,
-   "sha256": "8939ad719989f875b5ebbd3ea274a05f91e716123b4fdcbed19daba1a052d72e"
+   "sha256": "642f134e3610acc4dc052a3ffdeded3007cf227edbd5858105e3154a02397df3"
   },
   {
    "laluan": "09_REKOD/LAPORAN_STRUKTUR_WARISAN.yaml",
    "bait": 17902,
-   "sha256": "a92522c36b496008e266e0b7613da45af1efc7112649f43db565eda738c165eb"
+   "sha256": "31163a1094b1fbcda22b7fa4f604ebd33fe94478a9a1d2d992c05f49d454c2d8"
   },
   {
    "laluan": "09_REKOD/LAPORAN_UJIAN.yaml",
-   "bait": 501,
-   "sha256": "fe85b153b536e7df4885aba396b1f5a04c9384cf492bed9be94d91332edfccfd"
+   "bait": 567,
+   "sha256": "3f613b474249c6cfffae5b85eff2a05647f2304f430f8096ac0c4d3a0aeb35e1"
   },
   {
    "laluan": "09_REKOD/LAPORAN_WP10.yaml",
@@ -3354,6 +3384,11 @@
    "sha256": "b75a4765b31aadd7006b669b6101c0ea021dc8bbeb390ad595e4b4ad14dcdde2"
   },
   {
+   "laluan": "10_UJIAN/_ekonomi_london_lama.py",
+   "bait": 1879,
+   "sha256": "2344e62838769e7e26feaa652c2e5da1af54944c364c809117c73b89d8ed5972"
+  },
+  {
    "laluan": "10_UJIAN/bahan_ujian/KES_ARTIFAK_PENYUSUN.yaml",
    "bait": 1275,
    "sha256": "0a044de801146d00b0bf5a0e1a675596ca657d78cc3a94ff2e45cdcecb6fb0a6"
@@ -3414,9 +3449,14 @@
    "sha256": "7d4301b6fa997a13e900c59903dadb0aeb55ba065e9949c1717e343263aab2d7"
   },
   {
+   "laluan": "10_UJIAN/jalankan_guard.py",
+   "bait": 1767,
+   "sha256": "2c241bfa95c0d69ec803b64db46a7cc03ca9304013eb0e493f4b8be097ab37fe"
+  },
+  {
    "laluan": "10_UJIAN/jalankan_ujian.py",
-   "bait": 1886,
-   "sha256": "91110666b60797222f0717ab9135ce2867b398561291e76a3569412f356921a6"
+   "bait": 1936,
+   "sha256": "8059a5462c01d3fde9e793cdd4b74f9e9a2411f9a3712514d1a88c18bc9aa151"
   },
   {
    "laluan": "10_UJIAN/rintis_neutral_wp10.py",
@@ -3439,19 +3479,34 @@
    "sha256": "ac5d7be183570444ff11a05940c2ffac82e39d57577ec63d1ff8f17e5a6684f1"
   },
   {
-   "laluan": "10_UJIAN/uji_ekonomi_london.py",
-   "bait": 1595,
-   "sha256": "c4c812d3fde4f16f89176e4ef3d70736b6f9734c55520349207fb5ad42f67009"
+   "laluan": "10_UJIAN/uji_bekal_london_kiraan.py",
+   "bait": 2019,
+   "sha256": "565840172b64a4d3f3483c83c5d1e0485e4db2b489a38ceb358c5e4e162f8165"
+  },
+  {
+   "laluan": "10_UJIAN/uji_domain_ekonomi.py",
+   "bait": 1171,
+   "sha256": "4ee6876ed5fa0afd5605590ff7dc61abcf111df0d1e4c889e9f1baa1a17a91b8"
+  },
+  {
+   "laluan": "10_UJIAN/uji_ekonomi_gbp_blok.py",
+   "bait": 2217,
+   "sha256": "b008a0f477c937ec5f19df45fa3677d92df021bbcaf3e1bd3a60690c8319fc08"
   },
   {
    "laluan": "10_UJIAN/uji_ekonomi_rumah.py",
-   "bait": 1752,
-   "sha256": "502e0b764d5fbf29777b6020fe4b5629ba03020bbb456578e8bd5b1dcaf04d38"
+   "bait": 1915,
+   "sha256": "885f063d5b6f6da9418b7b6aec9793d999a68949988795aaf5db6dcc75e3814c"
   },
   {
    "laluan": "10_UJIAN/uji_formula_klimaks.py",
    "bait": 1755,
    "sha256": "b229da04b414f08abe0b57f84362dbb391e59de521a6ab838c3788b3b08d9185"
+  },
+  {
+   "laluan": "10_UJIAN/uji_geometri_lokasi.py",
+   "bait": 4114,
+   "sha256": "ae17c4388c0e2e8e6499028550598f15121231ca2cc15f6a50326c80b9613f96"
   },
   {
    "laluan": "10_UJIAN/uji_hormat.py",
@@ -3504,9 +3559,19 @@
    "sha256": "824317cd73857893b0057468269e76b357d500137707a8cc0d5818f15856d68a"
   },
   {
+   "laluan": "10_UJIAN/uji_pilihan_takwim.py",
+   "bait": 1673,
+   "sha256": "ebc3aadee7e1027841f75858db5b9fd60a6fd5ef9094010bfe71c6c2c45e3ffb"
+  },
+  {
+   "laluan": "10_UJIAN/uji_prop_chekhov.py",
+   "bait": 2393,
+   "sha256": "92168471405fbaa7d2be2ccbcada40ee90e2a9c29c59065e0d905761fd819f20"
+  },
+  {
    "laluan": "10_UJIAN/uji_regresi_v16.py",
-   "bait": 33241,
-   "sha256": "ed178b2836bbbefc9b34c931296dc3fed85f77f42cba6e3950e6290a81541e2c"
+   "bait": 33296,
+   "sha256": "09068cbcc4aef593a26ac272b0fd9ddd3f332e53361f4b6478fc86fe5fa43ce8"
   },
   {
    "laluan": "10_UJIAN/uji_rutin_pelaku.py",
@@ -3517,6 +3582,11 @@
    "laluan": "10_UJIAN/uji_struktur_warisan.py",
    "bait": 18062,
    "sha256": "dbfac2a1c4061af6f04e4741adc37147ba4f81c71839ba9dfe3656d51f82564b"
+  },
+  {
+   "laluan": "10_UJIAN/uji_takwim_dunia.py",
+   "bait": 2068,
+   "sha256": "5ded70516378d4ce515985da3dfbd46e0e418289815b3bcd3a9681f09119971c"
   },
   {
    "laluan": "10_UJIAN/uji_umur_dosier.py",
@@ -3570,8 +3640,8 @@
   },
   {
    "laluan": "11_ALAT/bina_semula_daftar.py",
-   "bait": 27721,
-   "sha256": "806e9d75614c25fa1d4791d3c36ebfac3f2d423c07f95a2b5110601834bc323c"
+   "bait": 29244,
+   "sha256": "57329d6ee360c2ce47a1b2f164fa094f0909a76d6e485e6f18ce3c66b949eb0e"
   },
   {
    "laluan": "11_ALAT/cadang_prop.py",
@@ -3757,6 +3827,11 @@
    "laluan": "11_ALAT/penyusun_segmen.py",
    "bait": 6817,
    "sha256": "6a76dc17fe98256c50e0254eaffd0c85e54d7d8cc45ab6b6acc13faaac5feff1"
+  },
+  {
+   "laluan": "11_ALAT/pilihan_takwim.py",
+   "bait": 2577,
+   "sha256": "771f46decbe7389e5b1baaf6f3ba26ebf041cb816e1965213ffd4c757b1b80c4"
   },
   {
    "laluan": "11_ALAT/semak_klimaks.py",
@@ -4045,8 +4120,8 @@
   },
   {
    "laluan": "MANIFEST_SHA256.json",
-   "bait": 144812,
-   "sha256": "73b52d58d5a29317cca9bdaaeeb21ac72bb96e1e50bcccb1b3a05b0b80fab8c7"
+   "bait": 145676,
+   "sha256": "8ffae58e6f9deed2c89ba031ebebeb85404710762fc93963af8557a461ceab8e"
   },
   {
    "laluan": "REKOD_PEMBINAAN_DAN_UJIAN.md",
@@ -4060,8 +4135,8 @@
   },
   {
    "laluan": "STATUS_PELAKSANAAN.md",
-   "bait": 1492,
-   "sha256": "cc0aedece73edd02218d632204debbdfdc9ed42c0582d453809d7219a102ecb6"
+   "bait": 1622,
+   "sha256": "6f512add9edff72bbe44819e6ba9b876d8296b86a06fcdb37c93f32fdd8ac39d"
   },
   {
    "laluan": "VERSI",
