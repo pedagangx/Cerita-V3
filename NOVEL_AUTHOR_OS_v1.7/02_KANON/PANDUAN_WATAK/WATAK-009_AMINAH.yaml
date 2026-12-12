@@ -129,10 +129,10 @@ watak:
   temperamen_risiko: agama + imej ustazah; takut pelajar nampak; takut diri sendiri "jatuh"
   corak_selepas_adegan: ikut mood sendiri; sangat tahan; hanya nafas dan pandangan jauh dahulu
   keinginan_plot: '[''mahu sedikit bebas, tidak terlalu terkongkong'']'
-  keperluan_plot: sedikit bebas; tidak terlalu terkongkong; mahu cuba
+  keperluan_plot: Membuktikan dia masih perempuan di bawah pakaian ustazah, tanpa berhenti menjadi ustazah
   taruhan_peribadi:
-    taruhan: agama vs tubuh
-    kos_pilihan: 'CADANGAN: apa yang hilang jika hubungan diteruskan'
+    taruhan: maruah ustazah dan kesetiaan kepada suami
+    kos_pilihan: 'skandal dua lapis: suami dan sekolah; kerjaya Pendidikan Islam'
   peranan_per_bahagian:
     B1: AKTIF
     B2: CADANGAN

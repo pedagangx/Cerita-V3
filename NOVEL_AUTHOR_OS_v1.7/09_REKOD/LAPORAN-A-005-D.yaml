@@ -1,0 +1,148 @@
+id_laporan: LAPORAN-A-005-D
+masa: 2026-12-12T15:40+08:00
+kuasa: DISEMBER-PENUNGGU-005-D Bahagian A
+status: SELESAI
+sha_mula: 7c9bc6e
+sha_akhir: e1215e9
+nota: A7-A18 dan A20 selesai dalam sesi terdahulu; laporan ini meliputi kerja baharu.
+item_baharu:
+  A19:
+    status: SELESAI
+    fail:
+    - LOK-027 baharu
+    - WATAK-032
+    - WATAK-033
+    - PETA_PENEMPATAN_FELDA
+    - KANON_SIGNATURE_SEKS_WATAK
+    - KEADAAN_HUBUNGAN
+    - SKEMA_LEJAR_FIZIKAL
+    - WATAK-001
+    medan:
+    - LOK-027 baharu
+    - pekerjaan
+    - ekonomi
+    - tempat_tinggal
+    - psikologi_madu.sumber_kuasa
+    lulus_apabila: uji_jadual_faridah 0 gagal
+  A21:
+    status: SELESAI
+    fail:
+    - WATAK-034
+    medan:
+    - panggilan_sejarah
+    - panggilan
+    lulus_apabila: pengesah panggilan_watak_lengkap lulus
+  A22:
+    status: SELESAI
+    fail:
+    - WATAK-009
+    medan:
+    - kehadiran_b1
+    - risiko_skandal
+    lulus_apabila: penanda BAYANGAN tiada
+  A23:
+    status: SELESAI
+    fail:
+    - 6 dosier pemberi
+    - WATAK-001
+    - KANON_SIGNATURE_SEKS_WATAK
+    medan:
+    - bekal_london
+    - BEKAL_LONDON
+    lulus_apabila: uji_bekal_london 0 gagal, jumlah 9300
+  A24:
+    status: SELESAI
+    fail:
+    - WATAK-005
+    - WATAK-012
+    - WATAK-029
+    medan:
+    - keluarga.anak_keempat
+    - syak_kebenaran.objek
+    - keluarga_terdahulu
+    lulus_apabila: objek syak menyebut adik tiri 1997
+  A25:
+    status: SELESAI
+    fail:
+    - WATAK-004
+    medan:
+    - situasi_pulang_lewat
+    lulus_apabila: nota menyebut Lokman tidak peduli
+  A26:
+    status: SELESAI
+    fail:
+    - WATAK-007
+    - WATAK-028
+    - WATAK-038
+    - WATAK-033
+    - induk
+    medan:
+    - panggilan
+    - peraturan_panggilan
+    lulus_apabila: pengesah panggilan_protagonis_tunggal lulus
+  A27:
+    status: SELESAI
+    fail:
+    - ATURAN_HORMAT
+    - uji_hormat
+    lulus_apabila: uji_hormat 0 gagal
+  A28:
+    status: SELESAI
+    fail:
+    - 10 dosier B1
+    medan:
+    - 12 medan per watak, semua bertanda CADANGAN
+    lulus_apabila: 10/10 lengkap
+  A29:
+    status: SELESAI
+    fail:
+    - 6 fail pautan review
+    - WATAK-016
+    - WATAK-004
+    - WATAK-002
+    lulus_apabila: tiada review/KANON tinggal
+  A30:
+    status: SELESAI
+    fail:
+    - 13 dosier
+    medan:
+    - sejarah_pendaratan
+    lulus_apabila: tiada nota_pelabuhan_cerita tinggal
+  A31:
+    status: SELESAI
+    fail:
+    - LOK-007
+    medan:
+    - fungsi_naratif
+    - ciri_sensori
+    - nama_lain
+    - risiko_intim
+    - sejarah_kenangan
+    lulus_apabila: jalan_cerita str, 3 faktor, 4 sejarah
+  LOK-002_003_005_006_009:
+    status: SELESAI
+    fail:
+    - kelima-lima
+    medan:
+    - risiko_intim.faktor
+    - LOK-005 sejarah
+    lulus_apabila: setiap satu ada faktor khusus
+veto_tertunggu:
+- jantina anak ke-4
+- nama anak ke-4
+- keluarga terdahulu Jalil
+- 'Rozita kepada Halimah: Kak Imah'
+- Hajar binti Zulkifli
+- buang nama_pengisi selepas pengesahan
+- kategori KEHILANGAN_AGENSI
+backlog_p1:
+- peta_baharu kini peta identiti; cadang nama semula peta_identiti
+- umur_pada_1996_02_28 boleh dibuang kelak
+- LOK-027 prop pada mulanya ditulis sebagai senarai; skema sebenar ialah prop.ada[{nama,ruang}] — tambah
+  pengesah bentuk prop
+pengesahan:
+  invarian: 12/12
+  pengesah: 49 lulus, 1 amaran, 0 gagal
+  ujian_baharu: uji_bekal_london, uji_hormat, uji_umur_dosier — semua 0 gagal
+nota_ujian: 'Suite pertama 267/269: satu gagal kerana laporan ini yatim (daftar belum dibina semula),
+  satu ralat sementara. Selepas bina semula daftar, pengesah 49/0. Suite kedua dijalankan.'

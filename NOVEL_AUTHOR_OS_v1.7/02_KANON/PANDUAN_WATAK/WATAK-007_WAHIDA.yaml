@@ -58,19 +58,19 @@ watak:
     istilah: []
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
     status: CADANGAN A28 — semak pengarang
-  isyarat_senyap: Tidak pernah mahu perkahwinan ini — yang tinggal hanya hormat, bukan kasih
+  isyarat_senyap: Menunggu di pintu dapur bila mendengar motosikal Nazri; membetulkan kain tanpa sebab
   kamera_lalai:
     jarak: dekat, dalam tubuh watak fokus
     keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
     status: derivasi KONTRAK
-  luka_batin: pasangan milik orang (diluluskan kontrak)
-  temperamen_risiko: isteri abang
+  luka_batin: Perkahwinan yang tidak pernah dia mahu; kasih sayang hanya hormat
+  temperamen_risiko: Berani bila suami tiada, berundur bila suami balik; tidak pernah mahu ditangkap basah
   corak_selepas_adegan: subur → pancut luar
   keinginan_plot: CADANGAN
-  keperluan_plot: Tidak pernah mahu perkahwinan ini — yang tinggal hanya hormat, bukan kasih
+  keperluan_plot: Rumah sebagai kurungan; Nazri satu-satunya jalan keluar yang tidak menuntut dia pergi
   taruhan_peribadi:
-    taruhan: CADANGAN
-    kos_pilihan: 'CADANGAN: apa yang hilang jika hubungan diteruskan'
+    taruhan: nama baik sebagai isteri Najmuddin dan menantu Haji Osman
+    kos_pilihan: jika terbongkar, dia kehilangan satu-satunya rumah yang dia ada
   peranan_per_bahagian:
     B1: BENIH
     B2: CADANGAN

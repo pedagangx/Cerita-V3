@@ -6,36 +6,62 @@ induk: 02_KANON/PANDUAN_LOKASI.yaml
 lokasi:
   pencetus: '#rumahmegatfaridah'
   nama_lain:
-    - 'rumah Megat dengan Faridah'
-    - 'rumah Taman Bersatu'
-  nama_lokasi: 'Rumah Megat dan Faridah, Taman Bersatu'
+  - rumah Megat dengan Faridah
+  - rumah Taman Bersatu
+  nama_lokasi: Rumah Megat dan Faridah, Taman Bersatu
   jenis: rumah kediaman bandar kecil
   zon: luar penempatan Felda
   privasi: sederhana — tiada pengawasan moral kampung
-  penerangan_fizikal: >-
-    Teres setingkat tiga bilik, dibeli sekitar 1993, MILIK — bukan kuarters. Kuarters
-    hanya dalam skema Felda dan pegawai berdua isteri tiada peruntukan. Motif pembelian
-    ialah status: Faridah mahu rumah sendiri yang lebih besar dan moden daripada rumah
-    Halimah.
+  penerangan_fizikal: 'Teres setingkat tiga bilik, dibeli sekitar 1993, MILIK — bukan kuarters. Kuarters hanya dalam
+    skema Felda dan pegawai berdua isteri tiada peruntukan. Motif pembelian ialah status: Faridah mahu rumah sendiri
+    yang lebih besar dan moden daripada rumah Halimah.'
   pelan_lantai:
     bilik: 3
     nota: Bilik utama untuk Megat dan Faridah; dua bilik lagi untuk anak.
   prop:
-    - set sofa ruang tamu
-    - almari pameran berisi pinggan mangkuk
-    - kipas siling
-    - televisyen ruang tamu
+    ada:
+    - nama: set sofa ruang tamu
+      ruang: Ruang tamu
+    - nama: almari pameran pinggan mangkuk
+      ruang: Ruang tamu
+    - nama: televisyen
+      ruang: Ruang tamu
+    - nama: kipas siling
+      ruang: Ruang tamu
+    - nama: katil double
+      ruang: Bilik utama
+    - nama: almari pakaian
+      ruang: Bilik utama
+    - nama: meja solek
+      ruang: Bilik utama
+    - nama: tilam single
+      ruang: Bilik 2
+    - nama: almari kecil
+      ruang: Bilik 2
+    - nama: tilam single
+      ruang: Bilik 3
+    - nama: rak
+      ruang: Bilik 3
+    - nama: peti sejuk
+      ruang: Dapur
+    - nama: dapur gas
+      ruang: Dapur
+    tiada:
+    - mesin basuh
+    - penyaman udara
+    - garaj berkunci
+    sumber: A19 DISEMBER-PENUNGGU-005-D
   ciri_sensori:
-    - bunyi motosikal Megat menghampiri dari simpang taman
-    - dinding teres bersambung dengan jiran kedua-dua belah
-    - bau masakan jiran menembusi tingkap dapur
+  - bunyi motosikal Megat menghampiri dari simpang taman
+  - dinding teres bersambung dengan jiran kedua-dua belah
+  - bau masakan jiran menembusi tingkap dapur
   akses:
     depan: jalan taman bertar.
     belakang: pintu dapur ke lorong belakang sempit, terus ke jalan keluar.
   pintu_keluar:
-    - pintu dapur belakang — laluan keluar Nazri
+  - pintu dapur belakang — laluan keluar Nazri
   ruang_bersebelahan:
-    - jiran teres kiri dan kanan — tidak mengenal keluarga
+  - jiran teres kiri dan kanan — tidak mengenal keluarga
   pemilik: Megat dan Faridah (milik bersama, dibeli 1993)
   pemetaan_lot:
     id_lot: luar penempatan
@@ -45,12 +71,12 @@ lokasi:
       felda_jitra_ke_bandar_jitra_km: 44
       felda_jitra_ke_bandar_jitra_masa: ~1 jam
   bilik_dan_penghuni:
-    - ruang: Bilik utama
-      fasa_1_1996: Megat dan Faridah
-    - ruang: Bilik 2
-      fasa_1_1996: kosong
-    - ruang: Bilik 3
-      fasa_1_1996: kosong
+  - ruang: Bilik utama
+    fasa_1_1996: Megat dan Faridah
+  - ruang: Bilik 2
+    fasa_1_1996: kosong
+  - ruang: Bilik 3
+    fasa_1_1996: kosong
   garis_pandang:
     GP-01:
       dari: tingkap ruang tamu
@@ -60,22 +86,20 @@ lokasi:
   risiko_intim:
     tahap: SEDERHANA
     faktor:
-      - tiada pengawasan moral kampung; jiran taman tidak mengenal keluarga
-      - risiko utama ialah kepulangan pasangan tanpa dijangka
-      - pintu dapur belakang tersedia sebagai laluan keluar
-    catatan: >-
-      Jendela kanun kekal malam Selasa dan Khamis — geografi tidak mengubah jendela.
-      Tiada medan logistik pengangkutan Nazri; jarak tidak menentukan masa kehadiran.
+    - tiada pengawasan moral kampung; jiran taman tidak mengenal keluarga
+    - risiko utama ialah kepulangan pasangan tanpa dijangka
+    - pintu dapur belakang tersedia sebagai laluan keluar
+    catatan: Jendela kanun kekal malam Selasa dan Khamis — geografi tidak mengubah jendela. Tiada medan logistik
+      pengangkutan Nazri; jarak tidak menentukan masa kehadiran.
   fungsi_naratif:
-    jalan_cerita: >-
-      Rumah kedua Megat. Faridah menerima Nazri di sini kerana ia simbol status yang
-      dirampasnya, dan kerana tiada mata kampung mengawasi.
+    jalan_cerita: Rumah kedua Megat. Faridah menerima Nazri di sini kerana ia simbol status yang dirampasnya, dan
+      kerana tiada mata kampung mengawasi.
     ketegangan: kepulangan Megat; bunyi motosikal sebagai amaran.
   sejarah_kenangan:
-    - Pembelian 1993 sebagai kenyataan Faridah terhadap Halimah.
-    - Perabot dipilih Faridah; Megat membayar tanpa membantah.
+  - Pembelian 1993 sebagai kenyataan Faridah terhadap Halimah.
+  - Perabot dipilih Faridah; Megat membayar tanpa membantah.
   nota_penulisan_jangan:
-    - Jangan jadikan rumah ini kuarters.
-    - Jangan tambah medan pengangkutan Nazri.
-    - Jangan ubah jendela Selasa dan Khamis kerana jarak.
+  - Jangan jadikan rumah ini kuarters.
+  - Jangan tambah medan pengangkutan Nazri.
+  - Jangan ubah jendela Selasa dan Khamis kerana jarak.
   status_migrasi: A19 DISEMBER-PENUNGGU-005-D
