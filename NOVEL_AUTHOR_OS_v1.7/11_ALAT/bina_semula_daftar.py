@@ -114,6 +114,8 @@ LALAI_METADATA = {
     '09_REKOD/LEMBARAN-SEMAKAN-A28.md': ('REKOD', 'PROJEK', ['05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml']),
     '09_REKOD/LAPORAN-A-005-D.yaml': ('REKOD', 'PROJEK', ['09_REKOD/AUDIT-POLA-LOK-2026-12-12.yaml']),
     '09_REKOD/A6-EKONOMI-2026-12-12.yaml': ('REKOD', 'PROJEK', ['02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml']),
+    '11_ALAT/pakej_adegan.py': ('MODUL_V16', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py']),
+    '10_UJIAN/uji_pakej_adegan.py': ('UJIAN', 'SISTEM', ['11_ALAT/pakej_adegan.py']),
     '11_ALAT/penyelesai_keadaan.py': ('MODUL_V16', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py', '10_UJIAN/uji_penyelesai_keadaan.py']),
     '10_UJIAN/uji_masa_lerai.py': ('UJIAN', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py']),
     '10_UJIAN/uji_penyelesai_keadaan.py': ('UJIAN', 'SISTEM', ['11_ALAT/penyelesai_keadaan.py']),

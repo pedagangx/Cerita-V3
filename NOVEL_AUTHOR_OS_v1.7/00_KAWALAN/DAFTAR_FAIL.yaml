@@ -5331,6 +5331,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - sistem_pengarang.py
+- id_dokumen: FAIL-10-UJIAN-UJI-PAKEJ-ADEGAN-PY
+  laluan_fail: 10_UJIAN/uji_pakej_adegan.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/pakej_adegan.py
 - id_dokumen: FAIL-10-UJIAN-UJI-MASA-PELAKSANAAN-V14-PY
   laluan_fail: 10_UJIAN/uji_pelaksanaan_v15.py
   kelas_kandungan: UJI
@@ -5689,6 +5698,15 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/SKEMA_LOKASI_V2.yaml
   - 02_KANON/PANDUAN_LOKASI.yaml
+- id_dokumen: FAIL-11-ALAT-PAKEJ-ADEGAN-PY
+  laluan_fail: 11_ALAT/pakej_adegan.py
+  kelas_kandungan: MODUL_V16
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/pembina_pakej_konteks.py
 - id_dokumen: FAIL-11-ALATAN-MUTU-AUDIT-PELAKSANA-PY
   laluan_fail: 11_ALAT/pelaksana_audit_mutu.py
   kelas_kandungan: ALAT
