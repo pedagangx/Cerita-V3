@@ -1,0 +1,48 @@
+id_laporan: LAPORAN-G-005-G
+masa: '2026-12-12T16:58+08:00'
+kuasa: DISEMBER-PENUNGGU-005-G
+status: SELESAI
+sha_mula: 131cde3
+sha_akhir: d90754d
+
+nota_kesetiaan: >-
+  Jawapan audit Venice tidak berada dalam repo ketika 005-G diterima. G0 merekod semula sepuluh
+  jurang mengikut susunan arahan; bukan petikan verbatim.
+
+item:
+  G0: {status: SELESAI, bukti: 09_REKOD/AUDIT-VENICE/AUDIT-SETARAF-VENICE-2026-12-12.md, lulus: 'fail wujud + didaftar'}
+  G1: {status: SELESAI, bukti: 'kitar_haid 15 wanita; Saodah menopaus; invarian 14', lulus: 'invarian 14 menangkap kitar hilang (dibuktikan)'}
+  G2: {status: SELESAI, bukti: 'nota keutamaan sama dalam KONTRAK_NARATIF + ATURAN_TAHAP_PANAS', lulus: 'kedua fail sehaluan'}
+  G3: {status: SELESAI, bukti: 'sempadan pov dalam KONTRAK, SUDUT_PANDANGAN, panduan-sudut-pandangan', lulus: 'ketiga sehaluan'}
+  G4: {status: SELESAI, bukti: 'pakej_adegan.py; anchor 792-892 bait; pakej_penuh 1246', lulus: 'uji_pakej_adegan 0 gagal, saiz < 2048'}
+  G5: {status: SELESAI, bukti: 'rutin 9 pelaku; Aminah kelab dipindah Isnin', lulus: 'tiada perlanggaran jendela'}
+  G6: {status: SELESAI, bukti: 'Naimah gerai kuih + mahu anak tidak seperti Salim; Wahida jahitan Hashimah + mahu lolos', lulus: '3 medan bukan-seks setiap satu'}
+  G7: {status: SELESAI, bukti: '11 blok dunia_lelaki', lulus: 'semua lelaki B1 berblok'}
+  G8: {status: SELESAI, bukti: '12 tanda pembeza unik', lulus: 'uji_pembeza 0 gagal'}
+  G9: {status: SELESAI, bukti: 'KOSA_KAMPUNG_1996, 41 entri', lulus: '> 30 entri'}
+  G10: {status: SELESAI, bukti: 'JENIS_BAB 4 jenis + giliran + kesan penutup', lulus: 'kanun wujud'}
+  G11: {status: SELESAI, bukti: 'LOK-021 jadual T6; jeti Kuala Kedah LOK-002/WATAK-028', lulus: 'fakta dilabel ANGGARAN'}
+  G12: {status: SELESAI, bukti: 'ekonomi_rumah 9 fail', lulus: 'rangka, angka VETO'}
+  G13: {status: TIDAK_BERUBAH, sebab: 'memang di luar pusingan'}
+  G14: {status: SELESAI}
+
+veto_ditimbulkan:
+  - 'tarikh kitar haid 15 wanita'
+  - 'rutin mingguan 9 pelaku'
+  - 'dunia_lelaki 11 blok'
+  - 'pembeza 6 pasangan (12 tanda)'
+  - 'KOSA_KAMPUNG 41 entri'
+  - 'JENIS_BAB peraturan giliran'
+  - 'ekonomi rumah 9 fail'
+  - 'Naimah dan Wahida kehidupan bukan-seks'
+
+backlog_p1:
+  - 'JENIS_BAB: backtick mematikan YAML dan hanya dikesan apabila pengesah ranap; uji_yaml_sah ditambah sebagai penjaga'
+  - 'pakej_adegan: signature watak benih kosong (betul — belum ditetapkan)'
+  - 'KOSA_KAMPUNG dan jeti: sebahagian ANGGARAN, bukan sumber primer'
+
+penemuan_penting:
+  - 'G8 mendedahkan Halimah/Hashimah dan Nek Odah/Habibah hanya boleh dibezakan melalui vokal dan peranan; pembeza teks sahaja tidak cukup jika vokal kekal serupa.'
+  - 'Lima watak wanita berkongsi ayat vokal "lelaki" yang sama sebelum ini; kini 12 tanda unik.'
+
+pengesahan: {invarian: '14/14', pengesah: '49/0', uji_pembeza: '0 gagal', uji_yaml_sah: '0 gagal', uji_pakej_adegan: '0 gagal'}

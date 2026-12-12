@@ -7,11 +7,11 @@ diarkib dan akan ditulis semula. JAM_INDUK `1996-04-28T05:30+08:00`, hari 1.
 
 ## Selesai
 
-WP0–WP10, C1–C9, V1–V3, audit silang, A1–A32, B1–B19, F1–F11.
+WP0–WP10, C1–C9, V1–V3, audit silang, A1–A32, B1–B19, F1–F11, G0–G14.
 
 | Semakan | Hasil |
 |---|---|
-| Invarian | 13/13 |
+| Invarian | 14/14 |
 | Ujian baharu (gagal-dahulu) | masa_lerai, penyelesai_keadaan, umur_dosier, bekal_london, hormat |
 | Pengesah sistem | 49 lulus, 0 gagal |
 | Pautan tempatan | 0 rosak |

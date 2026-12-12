@@ -4289,6 +4289,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/kontrak_v16.py
+- id_dokumen: FAIL-09-REKOD-LAPORAN-G-005-G-YAML
+  laluan_fail: 09_REKOD/LAPORAN-G-005-G.yaml
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/LAPORAN-F-005-F.yaml
 - id_dokumen: FAIL-09-REKOD-LAPORAN-DISEMBER-PENUNGGU-003-YAML
   laluan_fail: 09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml
   kelas_kandungan: REKOD
