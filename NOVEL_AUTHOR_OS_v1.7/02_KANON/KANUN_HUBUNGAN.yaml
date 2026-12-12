@@ -1,0 +1,282 @@
+id_dokumen: KANON-HUBUNGAN
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: VA003 4.2; gabungan empat fail bidang hubungan
+tujuan: 'Satu muatan penuh bagi perkembangan hubungan: tangga keintiman, tangga psikologi, peringkat hubungan dan
+  matriks hormat bahasa. Empat fail kecil yang saling berpaut digabung supaya tiada bacaan berselerak.'
+peraturan_gabungan:
+- Kandungan setiap seksyen VERBATIM daripada fail asal; tiada penulisan semula.
+- 'Larangan nombor bab (VA003 2.3) dikekalkan: tiada seksyen ini merujuk bab.'
+- Empat fail asal diarkib di 02_KANON/_ARKIB/ dan TIDAK dirujuk enjin.
+senarai_sumber:
+- fail_asal: 02_KANON/TANGGA_KEINTIMAN.yaml
+  bait: 1905
+  id_dokumen_asal: KANON-TANGGA-KEINTIMAN
+  versi_asal: 1.0.0
+  status_asal: DRAF
+  asas_asal: DISEMBER-PENUNGGU-005 A4a
+  penguncian: tiada (DRAF)
+- fail_asal: 02_KANON/TANGGA_PSIKOLOGI.yaml
+  bait: 1815
+  id_dokumen_asal: KANON-TANGGA-PSIKOLOGI
+  versi_asal: 1.0.0
+  status_asal: DRAF
+  asas_asal: DISEMBER-PENUNGGU-005 A4c
+  penguncian: tiada (DRAF)
+- fail_asal: 02_KANON/PERINGKAT_HUBUNGAN.yaml
+  bait: 1407
+  id_dokumen_asal: KANON-PERINGKAT-HUBUNGAN
+  versi_asal: 1.0.0
+  status_asal: DRAF
+  asas_asal: DISEMBER-PENUNGGU-005 A4b
+  penguncian: tiada (DRAF)
+- fail_asal: 02_KANON/ATURAN_HORMAT.yaml
+  bait: 2079
+  id_dokumen_asal: ATURAN-HORMAT
+  versi_asal: 1.2.0
+  status_asal: DRAF
+  asas_asal: A27 DISEMBER-PENUNGGU-005-D; digeneralisasikan daripada KEPUTUSAN-050
+  penguncian: tiada (DRAF)
+seksyen_tangga_keintiman:
+  tujuan: 'Sepuluh anak tangga keintiman. Tangga diukur pada dua paksi berasingan (Nazri dan wanita) kerana asimetri
+    ilmu: dia tahu lebih awal dan mengawal rentak.'
+  peraturan_umum:
+  - Tangga ialah alat perancang adegan, bukan peristiwa dengan sendirinya.
+  - Hanya T7 bertanda PERISTIWA BERKANUN dan mesti dicatat dalam LEJAR_PERISTIWA.
+  - T10 ialah konsekuensi penuh; enjin tidak mencipta T10, hanya pengarang.
+  - Dwi-tangga wajib: tahap_nazri dan tahap_wanita dijejak berasingan.
+  tangga:
+    T1:
+      nama: Kekosongan
+      maksud: status quo, kesunyian, ruang yang belum diisi
+      undur: dibenarkan
+    T2:
+      nama: Kehadiran emosi
+      maksud: kerentanan dan keperluan mula kelihatan
+      undur: dibenarkan
+    T3:
+      nama: Kehadiran fizikal domestik
+      maksud: berkongsi ruang dan rutin tanpa tujuan intim
+      undur: dibenarkan
+    T4:
+      nama: Pemerhatian tidak sedar
+      maksud: salah satu pihak diperhatikan tanpa dia tahu
+      undur: dibenarkan
+    T5:
+      nama: Pemerhatian sedar
+      maksud: kedua-dua tahu sedang diperhatikan
+      undur: dibenarkan
+    T6:
+      nama: Sentuhan tidak sengaja
+      maksud: sentuhan berlaku dan KEDUA-DUA sedar
+      undur: dibenarkan
+    T7:
+      nama: Sentuhan diakui
+      maksud: sentuhan diterima secara terbuka
+      undur: dibenarkan
+      peristiwa_berkanun: true
+    T8:
+      nama: Adegan intim separuh
+      maksud: berhenti sebelum puncak; jagaan selepas WAJIB
+      undur: dibenarkan dengan brek lebih tajam
+    T9:
+      nama: Adegan intim penuh
+      maksud: sampai puncak
+      undur: TIADA
+    T10:
+      nama: Konsekuensi penuh
+      maksud: kesan yang mengubah hidup — mengandung, diketahui, diceraikan
+      undur: TIADA
+      kuasa: pengarang sahaja
+  pemetaan_skor:
+    0-20: T1-T2
+    20-40: T3-T4
+    40-60: T5-T6
+    60-75: T7
+    75-85: T8
+    85-90: T9
+    90-100: T10
+seksyen_tangga_psikologi:
+  tujuan: Lima belas tahap psikologi wanita merentas tiga fasa. Fasa dikira dari sisi wanita; bukan dari sisi Nazri.
+  nota: Tangga ini menerangkan pengalaman dalaman. Ia tidak mengubah tangga keintiman.
+  fasa:
+    pra:
+    - tahap: 1
+      nama: Benih
+      maksud: perhatian pertama, belum dinamai
+    - tahap: 2
+      nama: Terpikat sangsi
+      maksud: mula mencari alasan untuk hadir
+    - tahap: 3
+      nama: Khayalan dalaman
+      maksud: membayangkan tanpa bukti
+    - tahap: 4
+      nama: Keizinan dalaman
+      maksud: membenarkan diri sendiri
+    - tahap: 5
+      nama: Persediaan harian
+      maksud: pakaian, wangi, masa diatur tanpa diakui
+    semasa:
+    - tahap: 6
+      nama: Penyerahan berperingkat
+      maksud: melepaskan kawalan satu lapis demi satu
+    - tahap: 7
+      nama: Pemantau dalaman
+      maksud: memerhati sendiri semasa berlaku
+    selepas:
+    - tahap: 8
+      nama: Jagaan fizikal
+      maksud: membersihkan, memakai semula, menyusun ruang
+    - tahap: 9
+      nama: Guncangan selepas
+      maksud: kesunyian berdampingan, tangis tanpa sebab, mati rasa — bentuk berbeza per watak
+    - tahap: 10
+      nama: Penapisan cerita
+      maksud: memilih apa yang diceritakan kepada siapa
+    - tahap: 11
+      nama: Kesinambungan harian pertama
+      maksud: kembali kepada rutin dengan perubahan kecil
+    jangka:
+    - tahap: 12
+      nama: Tabiat
+      maksud: corak berulang menjadi jangkaan
+    - tahap: 13
+      nama: Ketagihan atau keseimbangan
+      maksud: sama ada bergantung atau stabil
+    - tahap: 14
+      nama: Penerimaan diri
+      maksud: berhenti berdebat dengan diri
+    - tahap: 15
+      nama: Transformasi identiti
+      maksud: diri yang baharu diakui
+seksyen_peringkat_hubungan:
+  tujuan: 'Tujuh peringkat hubungan. Perubahan panggilan ialah penanda, bukan hiasan: ia mesti seiring peringkat.
+    P1 satu pihak sahaja dan panggilan TIDAK berubah.'
+  prinsip:
+  - Keluarga memanggil Ayie dari P0 dan kekal.
+  - Bukan keluarga: Nazri menjadi Rie hanya pada P2, bukan lebih awal.
+  - Nama intim dibuka pada P4.
+  - P4 dan P5 tiada undur.
+  - Pengecualian diisytiharkan satu-satu, dengan sebab.
+  peringkat:
+    P0:
+      nama: Pra-kenal
+      maksud: layanan kewargaan; tiada nama peribadi
+      panggilan: keluarga=Ayie; bukan keluarga=Nazri
+    P1:
+      nama: Benih disemai
+      maksud: satu pihak sahaja; perubahan dalaman (mata, cari alasan)
+      panggilan: TIADA perubahan
+    P2:
+      nama: Rapat dua hala
+      maksud: kopi dua gelas, duduk dekat
+      panggilan: bukan keluarga Nazri -> Rie
+    P3:
+      nama: Terpikat penuh
+      maksud: isyarat senyap dan dwimakna; brek puncak; tiada pengakuan
+      panggilan: kekal
+    P4:
+      nama: Intim pertama
+      maksud: nama intim dibuka; larangan dilepas
+      undur: TIADA
+    P5:
+      nama: Tetap atau tabiat
+      maksud: rutin; corak selepas-adegan
+      undur: TIADA
+    P6:
+      nama: Penerimaan atau transformasi
+      maksud: hubungan menjadi keadaan kekal
+  pemetaan_tangga:
+    P1: T1-T2
+    P2: T3-T4
+    P3: T5-T7
+    P4: T8-T9
+    P5: T9 berterusan
+    P6: pasca-T10
+seksyen_aturan_hormat:
+  tujuan: Matriks hormat bahasa Melayu mengikut jurang umur. Dipakai oleh dialog; naratif tidak terjejas.
+  nota_umur: Jurang dikira pada tahun, bukan perasaan. Jangan teka; kira daripada kelahiran.
+  nota_umur_contoh: 'Umur dalam contoh semakan ialah anggaran. Jurang sebenar pada anchor 1996-04-28: Halimah 44,
+    Habibah 46, Rozita 40. Kelas tidak berubah oleh angka tepat.'
+  peraturan:
+  - id: H1
+    arah: muda_ke_lebih_tua
+    wajib:
+    - tiada aku atau kau
+    - 'pembahasakan diri: saya atau nama sendiri'
+    - 'sapaan konsep: Abang, Kak, Pak, Mak, Cik'
+    dibenarkan:
+    - 'singkatan nama jika kenal rapat: Sya, Ita, Bibah'
+    dilarang: []
+  - id: H2
+    syarat: sebaya
+    definisi: jurang 2 tahun atau kurang
+    wajib:
+    - aku dan kau bebas
+    dibenarkan: []
+    dilarang: []
+  - id: H3
+    syarat: jurang_lebih_2_tahun
+    wajib:
+    - Kak atau Abang wajib walaupun tiada ikatan keluarga
+    dibenarkan: []
+    dilarang: []
+  - id: H4
+    arah: lebih_tua_ke_muda
+    wajib: []
+    dibenarkan:
+    - aku bebas, dengan dik, abang atau kak
+    dilarang: []
+  - id: H5
+    syarat: keluarga_atau_saudara
+    wajib:
+    - nama panggilan kekal seumur hidup
+    dibenarkan: []
+    dilarang: []
+  semakan_kanun_sedia_ada:
+  - pasangan: Halimah (44) dengan Habibah (46)
+    jurang: 2
+    kelas: sebaya
+    keputusan: aku kekal — sah
+  - pasangan: Rozita (40) kepada Habibah (46)
+    jurang: 6
+    kelas: hormat
+    keputusan: Kak Bibah dan saya — keputusan pengarang, sah
+  - pasangan: Rozita (40) kepada Halimah (44)
+    jurang: 4
+    kelas: hormat
+    keputusan: Kak Imah dan saya — MUKTAMAD (pengarang 12 Dis 2026)
+  - pasangan: Habibah (46) kepada Rozita dan Halimah
+    jurang: 6 dan 2
+    kelas: lebih_tua
+    keputusan: Kak Imah dan saya — MUKTAMAD (pengarang 12 Dis 2026)
+  nota_muktamad: 'Dalam kalangan wanita, hormat umur ditegaskan walaupun rapat: jurang lebih 2 tahun = Kak atau
+    Abang, TANPA pengecualian persahabatan. Rozita kepada Halimah dikekalkan "Kak Imah" dan "saya" — muktamad, bukan
+    lagi VETO.'
+jadual_silang_peringkat_ke_tangga:
+  nota: Peringkat hubungan menetapkan julat tangga keintiman yang wajar. P4 dan P5 tiada undur; T9 dan T10 juga
+    tiada undur. Jadual ini hanya pemetaan, bukan peristiwa.
+  P0:
+    tangga: T1
+    undur: dibenarkan
+  P1:
+    tangga: T1-T2
+    undur: dibenarkan
+  P2:
+    tangga: T3-T4
+    undur: dibenarkan
+  P3:
+    tangga: T5-T7
+    undur: dibenarkan
+  P4:
+    tangga: T8-T9
+    undur: TIADA (P4 tiada undur; T9 tiada undur)
+  P5:
+    tangga: T9 berterusan
+    undur: TIADA
+  P6:
+    tangga: pasca-T10
+    undur: TIADA
+nota_paksi: Tangga diukur pada dua paksi berasingan (Nazri dan wanita) kerana asimetri ilmu. Tangga psikologi pula
+  menerangkan pengalaman dalaman wanita sahaja dan TIDAK mengubah tangga keintiman.

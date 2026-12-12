@@ -826,16 +826,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-ATURAN-HORMAT-YAML
-  laluan_fail: 02_KANON/ATURAN_HORMAT.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK.yaml
-  - 10_UJIAN/uji_hormat.py
 - id_dokumen: FAIL-02-KANON-ATURAN-PENUTUP-BAB-YAML
   laluan_fail: 02_KANON/ATURAN_PENUTUP_BAB.yaml
   kelas_kandungan: KANON
@@ -891,6 +881,16 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-KANUN-HUBUNGAN-YAML
+  laluan_fail: 02_KANON/KANUN_HUBUNGAN.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 10_UJIAN/uji_hormat.py
 - id_dokumen: FAIL-02-KANON-KANUN-ILMU-YAML
   laluan_fail: 02_KANON/KANUN_ILMU.yaml
   kelas_kandungan: TIDAK_DIKELASKAN
@@ -1611,15 +1611,6 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-PERINGKAT-HUBUNGAN-YAML
-  laluan_fail: 02_KANON/PERINGKAT_HUBUNGAN.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/TANGGA_KEINTIMAN.yaml
 - id_dokumen: FAIL-02-KANON-PETA-FASA-LOKASI-YAML
   laluan_fail: 02_KANON/PETA_FASA_LOKASI.yaml
   kelas_kandungan: KANON
@@ -1724,26 +1715,17 @@ senarai_fail:
   - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
   - 04_ENJIN/07_ENJIN_PLOT_TERPERINCI.yaml
   - 04_ENJIN/15_ENJIN_CUACA_DAN_MUSIM.yaml
-- id_dokumen: FAIL-02-KANON-TANGGA-KEINTIMAN-YAML
-  laluan_fail: 02_KANON/TANGGA_KEINTIMAN.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-TANGGA-PSIKOLOGI-YAML
-  laluan_fail: 02_KANON/TANGGA_PSIKOLOGI.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/TANGGA_KEINTIMAN.yaml
 - id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-A6-EKONOMI-2026-12-12-YAML
   laluan_fail: 02_KANON/_ARKIB/2026-12-12/A6-EKONOMI-2026-12-12.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-ATURAN-HORMAT-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/ATURAN_HORMAT.yaml
   kelas_kandungan: ARKIB
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1760,8 +1742,35 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-PERINGKAT-HUBUNGAN-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/PERINGKAT_HUBUNGAN.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-SEBAB-MD
   laluan_fail: 02_KANON/_ARKIB/2026-12-12/SEBAB.md
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-TANGGA-KEINTIMAN-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/TANGGA_KEINTIMAN.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-TANGGA-PSIKOLOGI-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/TANGGA_PSIKOLOGI.yaml
   kelas_kandungan: ARKIB
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
