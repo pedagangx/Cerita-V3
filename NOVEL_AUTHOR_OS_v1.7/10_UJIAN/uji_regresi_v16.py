@@ -46,7 +46,7 @@ def content(kind,task=None,seg=None):
    if k in task:d[k]=task[k]
  if kind=='PLOT_TERPERINCI':d['id_sumber_rujukan_ringkas_plot']='UT-PLOT'
  if kind=='KONTRAK_ADEGAN':
-  d.update(id_adegan='SC01',id_bab='CH01',urutan_adegan=1,sudut_pandangan_watak='C01',mula_pada='2000-01-02T12:00:00+08:00',id_lokasi='LOK-UJI',detik_peta=[{'id_detik':x,'tujuan':'Semak buku.'} for x in ['B01','B02','B03']])
+  d.update(id_adegan='SC01',id_bab='CH01',urutan_adegan=1,sudut_pandangan_watak='C01',mula_pada='2000-01-02T12:00:00+08:00',id_lokasi='LOK-UJI',detik_peta=[{'id_detik':x,'tujuan':'Semak buku.'} for x in ['B01','B02','B03']],keputusan_takwim={'guna':'tiada','sebab':'hari biasa'})
  if kind=='SEGMEN_PROSA':
   d.update(indeks_segmen=seg['indeks'],senarai_id_detik=seg['senarai_id_detik'],segmen_terakhir=seg['segmen_terakhir'],segmen_prosa='Maya menutup buku itu. Dia memandang pintu perpustakaan.')
  return d

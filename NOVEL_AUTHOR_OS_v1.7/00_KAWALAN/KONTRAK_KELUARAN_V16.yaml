@@ -39,6 +39,7 @@ jenis:
       deria_rancangan: senarai
       makna_tersirat_rancangan: senarai
       cadangan_perubahan: senarai
+      keputusan_takwim: objek
   SEGMEN_PROSA:
     medan:
       id_bab: teks
