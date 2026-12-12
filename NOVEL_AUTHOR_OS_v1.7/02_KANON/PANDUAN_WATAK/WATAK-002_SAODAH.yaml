@@ -134,6 +134,18 @@ watak:
     status: MENOPAUS — tiada kitar
     sebab: 'Selari peraturan_seks sedia ada: tiada risiko kehamilan.'
     sumber: G1 005-G
+  rutin_mingguan: 'Isnin-Sabtu: urut di rumah bila dipanggil, pagi mengaji di masjid; Selasa dan Jumaat hari rehat
+    (tiada urut); Ahad cucu-cucu datang.'
+  rutin_status: VETO — cadangan G5
+  pembeza:
+    teks: 'Nek Odah: guru. Dia mengajar, menguji, menilai. Vokal: rendah dan mengajar.'
+    tanda: guru-mengajar
+    sumber: G8 005-G
+    status: VETO
+  ekonomi_rumah:
+    baki_tunai_asas: pencen arwah suami + upah urut
+    hutang_sewa: milik; tiada sewa
+    status: VETO — rangka G12, angka anggaran
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — rambut putih gulung kemas kekal+kerongsang emas+minyak
   angin kapak/urut; threesome dengan Rozita (marathon JUMAAT 23 Ogos 1996 malam di rumahnya); turun ilmu sepenuhnya+seks
   sehingga Nazri terkencing (bilik tidur utama); RM3,000 + RM1,000 Halimah kenduri (Sabtu 24 malam selepas Isyak)

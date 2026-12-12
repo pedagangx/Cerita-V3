@@ -1,0 +1,58 @@
+id_dokumen: KOSA-KAMPUNG-1996
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: G9 DISEMBER-PENUNGGU-005-G (jurang #8 audit setaraf)
+tujuan: >-
+  Kosa harian kampung Felda Kedah 1996. Bukan kosa intim — itu di KOSA_DWIMAKNA_INTIM.
+  Dipakai oleh enjin deria dan ruang supaya prosa tidak memakai kosa pasca-1996.
+larangan_era: [telefon bimbit, WhatsApp, kedai 24 jam, Grab, AirAsia, unifi, swafoto, kuih popular bandar]
+
+makan_waktu:
+  - {istilah: sarapan pagi, nota: 'kopi, roti bakar, nasi lemak bungkus — jam 6.30 pagi'}
+  - {istilah: makan tengah hari, nota: 'nasi, lauk kampung — jam 12.30'}
+  - {istilah: minum petang, nota: 'kuih, teh — jam 4 petang'}
+  - {istilah: makan malam, nota: 'jam 7 malam; habis sebelum Isyak'}
+
+musim_kedah:
+  - {istilah: musim tanam, nota: 'padi; air masuk petak'}
+  - {istilah: musim tuai, nota: 'padi masak; jentera masuk'}
+  - {istilah: tengkujuh, nota: 'hujan November–Januari; jalan licin'}
+  - {istilah: kemarau, nota: 'Februari–Mac; telaga susut'}
+
+hari_pasar:
+  - {istilah: pasar pagi Jitra, nota: 'Selasa dan Jumaat, 6–10 pagi'}
+  - {istilah: pasar malam, nota: 'Selasa petang, Jalan Jitra'}
+  - {istilah: pasar minggu, nota: 'Ahad pagi, Pekan Jitra'}
+
+waktu_solat_sebagai_jam:
+  - {istilah: selepas Subuh, nota: 'sebelum 7 pagi; orang mula kerja'}
+  - {istilah: selepas Zohor, nota: 'petang; kerja berat dielak'}
+  - {istilah: selepas Asar, nota: 'menjelang senja; kanak-kanak dipanggil balik'}
+  - {istilah: selepas Maghrib, nota: 'malam; pintu ditutup'}
+  - {istilah: selepas Isyak, nota: 'lewat; tetamu pulang'}
+
+kosa_kerja:
+  - {istilah: menoreh, nota: 'getah'}
+  - {istilah: mengait, nota: 'buah sawit dengan galah sabit'}
+  - {istilah: mengusung, nota: 'mengangkat tandan ke lorong'}
+  - {istilah: merumput, nota: 'kerja ladang; upah harian'}
+  - {istilah: menjala, nota: 'ikan sungai; malam'}
+  - {istilah: memasang bubu, nota: 'ikan; kolam dan sungai'}
+
+nama_tempatan:
+  - {istilah: kedai kopi, nota: 'meja lelaki; kopi dan rokok'}
+  - {istilah: balai raya, nota: 'mesyuarat, kenduri, wayang sekali-sekala'}
+  - {istilah: surau, nota: 'solat lima waktu; mengaji kanak-kanak'}
+  - {istilah: jeti, nota: 'Kuala Kedah; bot ikan'}
+  - {istilah: bendang, nota: 'sawah padi'}
+  - {istilah: dusun, nota: 'buah; kebun belakang rumah'}
+
+kosa_rumah:
+  - {istilah: mengemas, nota: 'sapu, lipat kain'}
+  - {istilah: membasuh, nota: 'tangan; tali basuh di belakang'}
+  - {istilah: menyalai, nota: 'ikan di atas bara'}
+  - {istilah: menggulai, nota: 'masak gulai; kenduri'}
+  - {istilah: berdiang, nota: 'memanaskan badan di dapur'}
+
+sumber: 'B11 005-F julat; istilah kampung Kedah lazim 1990-an'

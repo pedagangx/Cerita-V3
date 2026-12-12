@@ -153,4 +153,8 @@ watak:
   naratif_boleh:
     status: diluluskan
     nota: medan intim kekal OFF untuk watak bawah 18
+  ekonomi_rumah:
+    baki_tunai_asas: bergantung Nek Odah; saku kecil
+    hutang_sewa: milik; tiada sewa
+    status: VETO — rangka G12, angka anggaran
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

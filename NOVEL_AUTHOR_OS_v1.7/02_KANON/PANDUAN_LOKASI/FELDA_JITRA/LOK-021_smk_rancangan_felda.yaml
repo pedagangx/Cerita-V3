@@ -317,3 +317,16 @@ lokasi:
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (BP, BS, SA) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
+  jadual_waktu_1996:
+    sesi: sesi pagi sahaja; Tingkatan 6 Bawah kelas sendiri
+    masa: 7.30 pagi hingga 2.10 petang
+    rehat: 10.00 pagi, 20 minit; kantin
+    mata_pelajaran_t6:
+    - Ekonomi
+    - Perakaunan
+    - Matematik Tambahan
+    - Bahasa Melayu
+    - Pengajian Am
+    kalendar: STPM akhir tahun; Nazri keluar Jun atas tawaran MARA
+    nota: STPM 1996 dijadualkan November; Nazri tidak mendudukinya.
+    sumber: G11 — jadual waktu lazim sekolah menengah 1996 (ANGGARAN untuk mata pelajaran)

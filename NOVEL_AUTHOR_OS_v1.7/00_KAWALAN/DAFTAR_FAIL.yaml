@@ -864,6 +864,15 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
+- id_dokumen: FAIL-02-KANON-JENIS-BAB-YAML
+  laluan_fail: 02_KANON/JENIS_BAB.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/ATURAN_PENUTUP_BAB.yaml
 - id_dokumen: FAIL-02-KANON-KANON-SIGNATURE-SEKS-WATAK-MD
   laluan_fail: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
   kelas_kandungan: TIDAK_DIKELASKAN
@@ -900,6 +909,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/TANGGA_KEINTIMAN.yaml
+- id_dokumen: FAIL-02-KANON-KOSA-KAMPUNG-1996-YAML
+  laluan_fail: 02_KANON/KOSA_KAMPUNG_1996.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
 - id_dokumen: FAIL-02-KANON-PENYELIDIKAN-BUKTI-LEJAR-YAML
   laluan_fail: 02_KANON/LEJAR_BUKTI_PENYELIDIKAN.yaml
   kelas_kandungan: KANON
@@ -4145,6 +4163,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-AUDIT-SETARAF-VENICE-2026-12-12-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/AUDIT-SETARAF-VENICE-2026-12-12.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-BACA-DAHULU-MD
   laluan_fail: 09_REKOD/AUDIT-VENICE/BACA_DAHULU.md
   kelas_kandungan: TIDAK_DIKELASKAN
@@ -5313,6 +5340,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/jalankan_ujian.py
+- id_dokumen: FAIL-10-UJIAN-UJI-PEMBEZA-PY
+  laluan_fail: 10_UJIAN/uji_pembeza.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-PENYELESAI-KEADAAN-PY
   laluan_fail: 10_UJIAN/uji_penyelesai_keadaan.py
   kelas_kandungan: UJIAN
@@ -5359,6 +5395,15 @@ senarai_fail:
   dirujuk_oleh:
   - 11_ALAT/adapter_v16.py
   - 11_ALAT/kontrak_v16.py
+- id_dokumen: FAIL-10-UJIAN-UJI-YAML-SAH-PY
+  laluan_fail: 10_UJIAN/uji_yaml_sah.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/JENIS_BAB.yaml
 - id_dokumen: FAIL-11-ALAT-ADAPTER-V16-PY
   laluan_fail: 11_ALAT/adapter_v16.py
   kelas_kandungan: MODUL_V16

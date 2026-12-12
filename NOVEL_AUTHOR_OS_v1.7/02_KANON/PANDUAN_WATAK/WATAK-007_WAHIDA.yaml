@@ -89,5 +89,25 @@ watak:
     fasa_pada_anchor: haid
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
+  rutin_mingguan: 'Pra-nikah: Isnin-Sabtu tolong ayah di rumah (Haji Osman), Selasa dan Khamis petang belajar menjahit
+    dengan Hashimah; Jumaat masjid; Ahad buat kuih untuk dijual.'
+  rutin_status: VETO — cadangan G5
+  kehidupan_bukan_seks:
+    harian_pranikah: Membantu ayah di rumah; Selasa dan Khamis petang belajar menjahit dengan Hashimah (WATAK-023)
+      — menghubungkan dua keluarga.
+    kemahiran: 'Jahitan asas: kelim, labuh, pasang zip.'
+    keperluan_bukan_seks: Mahu lolos daripada nikah tanpa cinta — rumah sendiri, wang jahitan sendiri.
+    note_bapa: Haji Osman membenarkan dia belajar menjahit kerana ia dianggap kerja perempuan yang elok.
+    status: VETO — cadangan G6
+  pembeza:
+    teks: 'Wahida: melarikan diri ke kerja — jahitan, gerai kuih, rumah sendiri. Bezanya daripada Naimah: Naimah
+      mahu diingini lelaki yang setia; Wahida mahu lolos.'
+    tanda: lolos-kerja
+    sumber: G8 005-G
+    status: VETO
+  ekonomi_rumah:
+    baki_tunai_asas: elaun ayah; tiada pendapatan sendiri
+    hutang_sewa: milik Haji Osman
+    status: VETO — rangka G12, angka anggaran
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin, nikah Bahagian 2), keluarga
   bapa, seks_dibuka 21'

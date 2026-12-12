@@ -100,4 +100,10 @@ watak:
     fasa_pada_anchor: subur
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
+  pembeza:
+    teks: 'Aisyah mahu DIKASIHI — cemburu pada perkahwinan tanpa merisik; ukur kasih melalui pengorbanan. Bezanya
+      daripada Rozita: Rozita dahaga murni dengan suis lampu dan ketagih; Aisyah mahu dibuktikan.'
+    tanda: cemburu-kasih
+    sumber: G8 005-G
+    status: VETO
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, ibu, bapa, adik, sepupu)'

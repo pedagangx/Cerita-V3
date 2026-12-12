@@ -546,3 +546,10 @@ lokasi:
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, RT) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
+  jeti_rujukan:
+    nama: Jeti Kuala Kedah
+    jarak_dari_jitra_km: 30
+    jarak_status: ANGGARAN — jarak jalan sebenar perlu disahkan
+    laluan: Jitra → Kuala Kedah melalui jalan negeri; ~40 minit motorsikal malam
+    dipakai: Lokman (WATAK-028) keluar malam membeli ikan
+    sumber: G11 005-G

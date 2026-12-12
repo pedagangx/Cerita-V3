@@ -91,4 +91,23 @@ watak:
     fasa_pada_anchor: subur
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
+  rutin_mingguan: 'Isnin-Sabtu: kerja rumah dan kebun belakang; Rabu pagi pasar; Jumaat mengaji; Ahad menziarahi
+    ibu saudara di Kampung Pering.'
+  rutin_status: VETO — cadangan G5
+  kehidupan_bukan_seks:
+    harian: Menjual kuih di gerai pasar pagi Jitra, Isnin hingga Sabtu, bermula 6 pagi.
+    bilangan_anak: Belum ada anak; sudah tiga tahun berkahwin.
+    keperluan_bukan_seks: Mahu anak-anaknya tidak membesar seperti Salim — dia mahu mereka belajar, bukan berjudi.
+    note_kuasa: Gerai itu miliknya; wang kuih ialah satu-satunya wang yang Salim tidak sentuh.
+    status: VETO — cadangan G6
+  pembeza:
+    teks: 'Naimah: mahu diingini oleh lelaki yang setia — Salim tidak setia. Bezanya daripada Wahida: Naimah tidak
+      mahu pergi, dia mahu Salim berubah.'
+    tanda: mahu-diingini
+    sumber: G8 005-G
+    status: VETO
+  ekonomi_rumah:
+    baki_tunai_asas: untung gerai kuih; Salim ambil sebahagian
+    hutang_sewa: milik; tiada sewa
+    status: VETO — rangka G12, angka anggaran
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1971-08-20, dinamik 24→28, seks_dibuka 24'
