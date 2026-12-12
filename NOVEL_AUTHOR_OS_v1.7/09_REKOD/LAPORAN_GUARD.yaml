@@ -1,7 +1,7 @@
 id_laporan: UJI-GUARD
 status: LULUS
-dijalankan: 29
-lulus: 29
+dijalankan: 30
+lulus: 30
 gagal: 0
 hasil:
 - skrip: uji_aritmetik_tarikh.py
@@ -37,6 +37,9 @@ hasil:
 - skrip: uji_ilmu_seragam.py
   lulus: true
   ringkas: 4 cabang dalam kanun; 0 gagal
+- skrip: uji_induk_cermin.py
+  lulus: true
+  ringkas: 41 watak dalam cermin; 0 gagal
 - skrip: uji_invarian.py
   lulus: true
   ringkas: 14/14 lulus

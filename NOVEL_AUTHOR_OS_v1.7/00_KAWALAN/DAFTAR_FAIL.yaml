@@ -1,6 +1,6 @@
 id_daftar: FAIL-DAFTAR-1
 versi: 1.7.0
-masa_dijana: '2026-12-12'
+masa_dijana: '2026-12-13'
 dijana_oleh: 11_ALAT/bina_semula_daftar.py
 peraturan:
 - setiap fail fizikal muncul tepat sekali
@@ -5627,6 +5627,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/KANUN_ILMU.yaml
+- id_dokumen: FAIL-10-UJIAN-UJI-INDUK-CERMIN-PY
+  laluan_fail: 10_UJIAN/uji_induk_cermin.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-INVARIAN-PY
   laluan_fail: 10_UJIAN/uji_invarian.py
   kelas_kandungan: UJIAN
