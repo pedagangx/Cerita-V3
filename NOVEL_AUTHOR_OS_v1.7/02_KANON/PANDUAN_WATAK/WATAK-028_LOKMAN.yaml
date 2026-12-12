@@ -41,17 +41,19 @@ watak:
   pekerjaan_status: cadangan — sebelum ini kosong/kabur
   ekonomi_rumah:
     pendapatan_rm: 650
-    sumber: jualan ikan; untung harian RM20-30
+    sumber: Jualan ikan; untung harian RM16 (kanun tiada kadar; hitung sendiri)
     perbelanjaan_rm: 400
     baki_rm: 250
-    hutang: tiada; rumah milik
+    hutang: tiada; rumah milik. Dia pula PEMBENI hutang kecil kepada jiran dan peniaga - buku 555 dalam tin biskut
+      rak dapur
     kawasan: FELDA_JITRA
     nota: Pendapatan paling tidak menentu; malam tidak keluar bermakna esok tiada wang.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
+    status: DILULUSKAN - pengarang 12 Dis 2026 (T20 ya)
   keluarga:
     isteri: Rozita (WATAK-004)
     nota: Terlalu percaya; tidak bertanya. Anak-anak tidak disenaraikan nama.
-  luka_batin: Malam di jeti, siang tidur; tidak pernah benar-benar hadir di rumah.
-  luka_batin_status: cadangan G-luka
+  luka_batin: Malam di jeti, siang tidur; tidak pernah benar-benar hadir di rumah. Dia percaya orang kerana percaya
+    itu lebih murah daripada bertanya.
+  luka_batin_status: DILULUSKAN - T20
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Rozita)'

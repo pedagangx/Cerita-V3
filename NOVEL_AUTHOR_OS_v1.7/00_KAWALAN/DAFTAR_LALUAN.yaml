@@ -367,6 +367,8 @@ laluan:
       laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/TAHAP_PERKEMBANGAN_KEINTIMAN.md
     - apabila: kraf_fasa_uk_diperlukan
       laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-uk.md
+    - apabila: chekhov_prop_diperlukan
+      laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/chekhov-prop.md
     - apabila: khabar_kampung_semasa_b2_diperlukan
       laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/khabar-kampung-semasa-b2.md
     - apabila: kraf_fasa_pulang_diperlukan

@@ -3303,6 +3303,15 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/LEJAR_PENGGUNAAN_RUJUKAN.yaml
   - 05_KEADAAN/
+- id_dokumen: FAIL-06-BAHAN-RUJUKAN-SENI-PENCERITAAN-CHEKHOV-PROP-MD
+  laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/chekhov-prop.md
+  kelas_kandungan: BAHAN
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/ATURAN_PENUTUP_BAB.yaml
 - id_dokumen: FAIL-06-CERITA-TEKNIK-PENULISAN-NEGATIF-CONTOH-MD
   laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/contoh-kesilapan.md
   kelas_kandungan: RUJUKAN

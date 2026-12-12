@@ -369,6 +369,16 @@ lokasi:
       ruang: LUAR
     - nama: kain batik
       ruang: B1
+    - nama: tin biskut biru bertutup kemek
+      ruang: D1
+      fungsi: menyimpan buku 555 - nama penghutang dan angka hutang kecil
+      tanda_hidup: berbunyi bila digerak; Rozita tahu bunyinya dari dapur
+      chekhov: Rozita menjumpai angka yang dia tidak sepatutnya tahu
+      status: DILULUSKAN - T20
+    - nama: buku 555 bersampul plastik
+      ruang: D1
+      fungsi: rekod hutang bertulis tangan; tauke dan jiran berhutang dengan Lokman
+      status: DILULUSKAN - T20
     boleh_ditambah:
     - tikar
     - kain batik
@@ -553,3 +563,6 @@ lokasi:
     laluan: Jitra → Kuala Kedah melalui jalan negeri; ~40 minit motorsikal malam
     dipakai: Lokman (WATAK-028) keluar malam membeli ikan
     sumber: G11 005-G
+  chekhov:
+    insiden: Rozita menjumpai angka yang dia tidak sepatutnya tahu
+    sumber: T20 - pengarang 12 Dis 2026

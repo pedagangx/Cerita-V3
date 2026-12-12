@@ -1,6 +1,6 @@
 # T20 — INSIDEN CHEKHOV: TAKAL JUDI SALIM
 
-**Status:** cadangan. Belum dilaksana. Dua dosier berbeza pendapat tentang siapa watak ini.
+**Status:** DILAKSANAKAN 12 Dis 2026. Semua lima soalan dijawab YA. Dua dosier berbeza pendapat tentang siapa watak ini.
 **Fail dikunci:** `WATAK-027` dan `WATAK-028` kedua-duanya `DILULUSKAN_DAN_DIKUNCI`.
 
 ---
@@ -62,10 +62,10 @@ lari**. Naimah masuk dapur, melihat takal, dan tahu dia akan mengangkat guni sen
 
 | # | Soalan | Pilihan |
 |---|---|---|
-| 1 | Betulkah judi milik Salim dan Lokman hanya pemberi hutang? | [ ] ya / [ ] tidak, betulkan |
-| 2 | Terima takal pada rasuk dapur? | [ ] ya / [ ] objek lain: ______ |
-| 3 | Terima buku 555 dalam tin biskut? | [ ] ya / [ ] objek lain: ______ |
-| 4 | Betulkan ekonomi Salim kepada RM240/RM200/RM40? | [ ] ya / [ ] tukar: ______ |
-| 5 | Boleh saya sentuh dua dosier dikunci ini? | [ ] ya / [ ] tunggu |
+| 1 | Betulkah judi milik Salim dan Lokman hanya pemberi hutang? | [x] ya - judi milik Salim; Lokman pemberi hutang |
+| 2 | Terima takal pada rasuk dapur? | [x] ya |
+| 3 | Terima buku 555 dalam tin biskut? | [x] ya |
+| 4 | Betulkan ekonomi Salim kepada RM240/RM200/RM40? | [x] ya - 240/200/40, baki selepas judi 0 |
+| 5 | Boleh saya sentuh dua dosier dikunci ini? | [x] ya - dua dosier dikemas |
 
-**Kelulusan:** [ ] Laksana / [ ] Ubah dahulu
+**Kelulusan:** [x] DILAKSANAKAN

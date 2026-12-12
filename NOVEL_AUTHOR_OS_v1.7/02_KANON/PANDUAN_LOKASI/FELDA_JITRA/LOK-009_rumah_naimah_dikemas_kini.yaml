@@ -368,6 +368,12 @@ lokasi:
       ruang: D1
     - nama: kain batik
       ruang: B1
+    - nama: takal besi kecil (~8 cm) pada cangkuk, rasuk siling dapur
+      ruang: D1
+      fungsi: mengangkat guni dan timba berat; Salim memasang, bukan perhiasan
+      tanda_hidup: tali selalu terjerut; cangkuk berkilat kerana selalu digesel tangan
+      chekhov: bila Salim lari, tali itu berhenti dipakai dan tergantung kosong
+      status: DILULUSKAN - T20
     boleh_ditambah:
     - tikar
     - kain batik
@@ -555,3 +561,6 @@ lokasi:
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, RT) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
+  chekhov:
+    insiden: bila Salim lari, tali itu berhenti dipakai dan tergantung kosong
+    sumber: T20 - pengarang 12 Dis 2026

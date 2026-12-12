@@ -893,3 +893,10 @@ rujukan:
   label:
   - teknik_penulisan.sistem
   - pemindahan.cerita
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/chekhov-prop.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  label:
+  - teknik_penulisan.sistem

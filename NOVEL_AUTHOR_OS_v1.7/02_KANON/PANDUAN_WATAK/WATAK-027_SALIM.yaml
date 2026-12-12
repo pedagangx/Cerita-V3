@@ -32,23 +32,27 @@ watak:
     agama: solat bila teringat; berjudi dianggap biasa.
     status: VETO — cadangan G7
   pekerjaan: Pekerja ladang harian; turun ke kebun ikut panggilan tauke
-  sumber_pendapatan: upah harian RM12-15; kerap tidak masuk kerja
+  sumber_pendapatan: upah harian RM10 (kanun RM8-12); kerap tidak masuk kerja
   pekerjaan_status: cadangan — sebelum ini kosong/kabur
   ekonomi_rumah:
-    pendapatan_rm: 320
-    sumber: upah ladang harian RM12-15 × ~22 hari
-    perbelanjaan_rm: 180
-    baki_rm: 140
-    hutang: hutang judi tidak tetap (kadangkala baki habis)
+    pendapatan_rm: 240
+    sumber: Upah ladang harian RM10 x ~24 hari
+    perbelanjaan_rm: 200
+    baki_rm: 40
+    hutang: hutang judi tidak tetap dengan tauke; buku 555 disimpan tauke
     kawasan: FELDA_JITRA
-    nota: Baki kelihatan besar tetapi sering lesap ke judi.
+    nota: 'Aritmetik betul: 240 - 200 = 40. Baki itu hampir selalu habis ke judi, sebab itu Naimah bergantung pada
+      wang jahitan. Dipetik kanun RM8-12/hari.'
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
+    status: DILULUSKAN - pengarang 12 Dis 2026 (T20 ya)
+    potongan_judi_rm: 40
+    baki_selepas_judi_rm: 0
   rutin_mingguan: 'Isnin-Sabtu: keluar awal ke kebun bila dipanggil tauke; balik lewat petang; Selasa dan Jumaat
     malam ke kedai kopi (bola dan nombor); Ahad jarang keluar.'
   rutin_status: cadangan — selaras pekerjaan
-  luka_batin: Hidup dari upah harian dan judi; tidak pernah cukup.
-  luka_batin_status: cadangan G-luka
+  luka_batin: Hidup dari upah harian dan judi. Baki RM40 selalu habis; dia tahu dan mengulang. Yang dia tinggalkan
+    bukan hutang atau dusta, tetapi rumah yang dia tidak pernah cukup kuat untuk memikul.
+  luka_batin_status: DILULUSKAN - T20
   keluarga:
     anak:
     - Salina (WATAK-011)
