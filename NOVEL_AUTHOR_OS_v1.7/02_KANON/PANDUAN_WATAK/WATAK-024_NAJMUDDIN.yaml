@@ -43,5 +43,23 @@ watak:
     adik_beradik: Naimah (WATAK-006), Najmi (WATAK-025), Nazri (WATAK-001)
     nenek: Nek Odah (WATAK-002)
     isteri: Wahida (WATAK-007) — hanya selepas B2
+  pekerjaan: Pekerja ladang kelapa sawit
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kebun Isnin-Sabtu; malam di rumah; Ahad rumah ibu.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Abang sulung; diam; jiran Wahida.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 420
+    perbelanjaan_rm: 350
+    baki_rm: 70
+    hutang: tiada
+    kawasan: FELDA_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Upah ladang; kerja tetap dengan tauke.
+    status: cadangan
+  luka_batin: Abang sulung yang tidak pernah diminta pendapat.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1973-08-14, status_hubungan (bakal berkahwin, khalwat
   palsu)'

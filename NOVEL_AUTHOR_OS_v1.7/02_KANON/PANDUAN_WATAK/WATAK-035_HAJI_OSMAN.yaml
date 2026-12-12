@@ -16,7 +16,7 @@ watak:
   - Imam Masjid Al-Awab (LOK-005)
   - pengerusi masjid
   - sumber tekanan moral/agama kampung
-  pekerjaan: imam Masjid Al-Awab (LOK-005) dan pengerusi masjid; pertanian kecil
+  pekerjaan: Imam Masjid Al-Awab
   peranan_seks: tiada
   panggilan:
     naratif: Haji Osman
@@ -39,3 +39,20 @@ watak:
     fokus_masa: masjid — urusan jemaah, kebajikan dan majlis
     perhatian_anak: kurang perhatian kepada anak-anak
     kesan_pada_wahida: Wahida membesar dengan Halimah sebagai rujukan ibu, bukan bapanya
+  pekerjaan_status: cadangan
+  rutin_mingguan: Masjid setiap waktu; mengajar kanak-kanak.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Bapa Wahida; tegas.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 450
+    perbelanjaan_rm: 350
+    baki_rm: 100
+    hutang: tiada
+    kawasan: FELDA_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Elaun Jabatan Agama + sumbangan doa/tahlil/jenazah.
+    status: cadangan
+  luka_batin: Menjaga maruah kampung; anak perempuannya jadi bahan cakap.
+  luka_batin_status: cadangan G-luka

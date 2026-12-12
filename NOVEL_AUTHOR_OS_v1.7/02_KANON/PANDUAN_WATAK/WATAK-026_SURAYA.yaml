@@ -14,7 +14,7 @@ watak:
   peranan:
   - tunang Najmi (WATAK-025)
   profil_dialek: kedah
-  pekerjaan: Guru sekolah rendah; mengajar Bahasa Melayu
+  pekerjaan: Guru sekolah rendah
   stabil_rupa:
     buah_dada: sederhana, kencang; puting sederhana, muda
     punggung: kecil
@@ -51,7 +51,7 @@ watak:
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   sumber_pendapatan: Gaji guru
   pekerjaan_status: cadangan
-  rutin_mingguan: Sekolah Isnin-Jumaat; Sabtu membantu ibu; Ahad bersama Najmi bila dibenarkan.
+  rutin_mingguan: Sekolah; Sabtu ibu; Ahad Najmi.
   rutin_status: cadangan
   ekonomi_rumah:
     pendapatan_rm: 900
@@ -60,11 +60,10 @@ watak:
     hutang: tiada
     kawasan: BANDAR_JITRA
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Bertunang; belum tinggal bersama.
+    nota: Guru muda; tinggal dengan ibu bapa.
     status: cadangan
   keadaan_jiwa:
-    ringkas: Bertunang dengan Najmi pilihan keluarga. Tahu Najmi tidak banyak bercakap dan menerimanya; belum tahu
-      hal keluarga yang akan dimasukinya.
+    ringkas: Bertunang; menunggu nikah.
     status: cadangan
   kitar_haid:
     kala_terakhir_mula: '1996-04-27'
@@ -74,4 +73,6 @@ watak:
     status: cadangan
     sumber: cadangan
     nota_usia: Belum berkahwin; kitar masih teratur.
+  luka_batin: Bertunang dengan lelaki pendiam; belum tahu keluarga yang akan dimasuki.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan (tunang Najmi)'

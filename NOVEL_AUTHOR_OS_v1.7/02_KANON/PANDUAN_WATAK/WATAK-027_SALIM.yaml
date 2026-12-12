@@ -47,4 +47,6 @@ watak:
   rutin_mingguan: 'Isnin-Sabtu: keluar awal ke kebun bila dipanggil tauke; balik lewat petang; Selasa dan Jumaat
     malam ke kedai kopi (bola dan nombor); Ahad jarang keluar.'
   rutin_status: cadangan — selaras pekerjaan
+  luka_batin: Hidup dari upah harian dan judi; tidak pernah cukup.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Naimah)'

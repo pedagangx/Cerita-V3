@@ -47,4 +47,22 @@ watak:
     fasa_pada_anchor: subur
     status: cadangan
     sumber: cadangan
+  pekerjaan: Pelajar Jepun di London
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kelas Isnin-Jumaat; kerja sambilan hujung minggu.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Muda dan sendirian; belajar bahasa dan malu dengan bahasa Inggeris.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 700
+    perbelanjaan_rm: 650
+    baki_rm: 50
+    hutang: tiada; biasiswa
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Biasiswa keluarga; jauh dari rumah.
+    status: cadangan
+  luka_batin: Muda di negara orang; bahasa Inggeris pun belum cukup.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

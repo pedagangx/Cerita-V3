@@ -67,8 +67,7 @@ watak:
   keluarga:
     bapa: Dato' Razali (WATAK-037)
     ibu: Datin Mariana (WATAK-022)
-  pekerjaan: pelajar LLB (Law), King's College London — Sept 1996 hingga Jun 1999; pulang awal ke Malaysia selepas
-    tamat; peguam di firma syarikat bapanya
+  pekerjaan: Pelajar LLB King's College (tajaan MARA)
   pendidikan_tarikh:
     mula: 1996-09
     tamat: 1999-06
@@ -79,4 +78,21 @@ watak:
     fasa_pada_anchor: subur
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kelas Isnin-Jumaat; perpustakaan Sabtu; Ahad menulis surat kepada ibu.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Jauh dari keluarga; belajar kuat untuk membuktikan patut diberi biasiswa.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 900
+    perbelanjaan_rm: 800
+    baki_rm: 100
+    hutang: tiada; biasiswa
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Biasiswa MARA; cukup cukup.
+    status: cadangan
+  luka_batin: Jauh dari keluarga kerana biasiswa; belajar kerana takut mengecewakan.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (bapa Dato Razali, ibu Datin Mariana)'

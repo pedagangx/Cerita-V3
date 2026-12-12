@@ -16,7 +16,7 @@ watak:
   - bapa Aisyah & Balqis
   - pemandu lori jarak jauh
   profil_dialek: kedah
-  pekerjaan: pemandu lori jarak jauh — membawa barang dari Kedah dan Pulau Pinang ke Singapura
+  pekerjaan: Pemandu lori jarak jauh
   lokasi: rumah jahitan Hashimah (jarang — di jalan raya, lebuh raya utara–selatan, Singapura)
   stabil_rupa:
     tinggi: ~170 cm
@@ -63,4 +63,21 @@ watak:
     merawat_jiran: tolong kerja berat sejam dua, kemudian balik.
     agama: solat; percaya benda karut juga.
     status: VETO — cadangan G7
+  pekerjaan_status: cadangan
+  rutin_mingguan: Keluar 3-4 hari; pulang 1-2 hari.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Suami Hashimah; jarang pulang.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 900
+    perbelanjaan_rm: 700
+    baki_rm: 200
+    hutang: ansuran lori
+    kawasan: BANDAR_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Pendapatan baik tetapi tiada di rumah.
+    status: cadangan
+  luka_batin: Tiga-empat hari di jalan raya; rumah hanya tempat singgah.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (isteri Hashimah, anak Aisyah dan Balqis)'

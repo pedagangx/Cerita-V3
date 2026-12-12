@@ -135,7 +135,8 @@ watak:
     jarak: dekat, dalam tubuh watak fokus
     keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
     status: derivasi KONTRAK
-  luka_batin: seks dengan nenek, kemudian ibu, kakak, tunang abang
+  luka_batin: Tumbuh selepas abang dan kakak sudah besar; dia tidak ada saingan untuk perhatian ibu, dan itu membuatnya
+    tahu dia anak terakhir yang tidak dijangka.
   temperamen_risiko: hormat ibu & agama; takut rosakkan rumah
   corak_selepas_adegan: ikut peraturan wanita (pancut luar jika subur / takut). Pelbagai pusingan. Penjagaan selepas
     wajib
@@ -155,12 +156,12 @@ watak:
     nota: medan intim kekal OFF untuk watak bawah 18
   ekonomi_rumah:
     pendapatan_rm: 0
-    sumber: tanggungan Nek Odah
+    sumber: Tanggungan ibu (Halimah); saku kecil
     perbelanjaan_rm: 0
     baki_rm: 0
     hutang: tiada
     kawasan: FELDA_JITRA
-    nota: Saku daripada Nek Odah bila perlu; tiada pendapatan sendiri sehingga kerja.
+    nota: Tinggal di rumah ibu. Tiada pendapatan sendiri sehingga kerja; selepas Jun menunggu berlepas ke London.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     status: cadangan — disentuh pengarang
   rutin_mingguan: 'Isnin-Jumaat: sekolah Tingkatan 6 Bawah 7.30 pagi hingga 2.10 petang; petang membantu Nek Odah;
@@ -173,4 +174,6 @@ watak:
     adik_beradik: Najmuddin (WATAK-024), Najmi (WATAK-025), Naimah (WATAK-006)
     nenek: Nek Odah (WATAK-002) — ibu Halimah
     nota: Anak bongsu; tinggal di rumah ibu. Sebab itu Nek Odah mengajarnya ilmu.
+  luka_batin_status: cadangan — luka sebenar
+  hubungan_darah_intim: Dengan nenek, kemudian ibu, kakak, dan tunang abang.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

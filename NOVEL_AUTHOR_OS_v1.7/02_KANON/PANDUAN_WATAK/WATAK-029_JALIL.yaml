@@ -67,4 +67,6 @@ watak:
   pekerjaan: Pekerja kebun dan kerja kampung; menerima upah kerja getah dan sawit
   sumber_pendapatan: upah harian; kerja tidak tetap
   pekerjaan_status: cadangan — sebelum ini kosong/kabur
+  luka_batin: Balu isteri pertama; berkahwin lagi untuk rumah, bukan kerana dia mahu.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin Habibah)'

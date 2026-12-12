@@ -16,7 +16,7 @@ watak:
   - anak sulung Hashimah
   - isteri Zamri (suami pegawai kerajaan, ditukarkan ke Sabah)
   profil_dialek: kedah
-  pekerjaan: pekerja kedai kain Alor Setar (diploma); menetap di rumah Hashimah, Bandar Jitra
+  pekerjaan: Pekerja kedai kain Alor Setar
   lokasi: rumah jahitan Hashimah
   stabil_rupa:
     buah_dada: sederhana, kencang; puting sederhana
@@ -113,4 +113,19 @@ watak:
   isyarat_senyap: mengagak ukuran dengan mata; meraba hujung kain tanpa melihat; bertanya soalan yang jawapannya
     sudah dia tahu
   luka_batin: Kakaknya dikahwinkan tanpa merisik; dia mahu dibuktikan, bukan dipilih.
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kedai Isnin-Sabtu; Ahad ibu.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Berkahwin Zamri; suami di Sabah.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 550
+    perbelanjaan_rm: 450
+    baki_rm: 100
+    hutang: tiada
+    kawasan: BANDAR_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Kerja tetap rendah; tinggal dengan ibu di Bandar Jitra.
+    status: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, ibu, bapa, adik, sepupu)'

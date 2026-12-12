@@ -48,4 +48,22 @@ watak:
     fasa_pada_anchor: subur
     status: cadangan
     sumber: cadangan
+  pekerjaan: Pensyarah universiti
+  pekerjaan_status: cadangan
+  rutin_mingguan: Mengajar Isnin-Jumaat; menulis Sabtu; Ahad rehat.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Pekerja asing; mengajar dan menulis; rasa tempatnya sementara.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 3400
+    perbelanjaan_rm: 2500
+    baki_rm: 900
+    hutang: ansuran rumah
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Gaji akademik tetap.
+    status: cadangan
+  luka_batin: Pekerja asing; tempatnya sementara di mana-mana.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

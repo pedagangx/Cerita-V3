@@ -49,4 +49,22 @@ watak:
     fasa_pada_anchor: subur
     status: cadangan
     sumber: cadangan
+  pekerjaan: Pelajar; ketua wanita dalam kumpulan pelajar
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kelas; Sabtu kelab; Ahad bersosial.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Mahu sentiasa di hadapan; takut kelihatan biasa.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 800
+    perbelanjaan_rm: 700
+    baki_rm: 100
+    hutang: tiada
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Sara hidup pelajar; ada wang saku keluarga.
+    status: cadangan
+  luka_batin: Selalu di hadapan supaya tidak kelihatan biasa.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

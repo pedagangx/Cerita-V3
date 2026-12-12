@@ -48,4 +48,22 @@ watak:
     fasa_pada_anchor: pra_subur
     status: cadangan
     sumber: cadangan
+  pekerjaan: Tuan estet keluarga; tiada gaji, pendapatan sewa tanah
+  pekerjaan_status: cadangan
+  rutin_mingguan: Mengurus estet; Isnin-Jumaat urusan tanah; Sabtu equestrian; Ahad gereja.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Kelas tinggi tetapi estet susut; dia mempertahankan rupa.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 3000
+    perbelanjaan_rm: 2600
+    baki_rm: 400
+    hutang: cukai estet
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Bangsawan; wang daripada tanah, bukan kerja.
+    status: cadangan
+  luka_batin: Estet susut; dia mempertahankan rupa keluarga yang sudah tiada wang.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

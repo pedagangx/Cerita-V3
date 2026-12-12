@@ -67,7 +67,8 @@ watak:
     jarak: dekat, dalam tubuh watak fokus
     keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
     status: derivasi KONTRAK
-  luka_batin: hubungan sedarah kakak-adik (diluluskan kontrak)
+  luka_batin: Berkahwin muda dengan Salim; malam pertama pun berbau arak. Dia benci suaminya tetapi tidak berani
+    bercerai kerana tiada tempat pulang.
   temperamen_risiko: kakak kandung; suami
   corak_selepas_adegan: subur → pancut luar
   keinginan_plot: CADANGAN
@@ -133,4 +134,6 @@ watak:
     adik_beradik: Najmuddin (WATAK-024), Najmi (WATAK-025), Nazri (WATAK-001)
     nota: Anak sulung. Rumah tangganya sendiri di blok lain tetapi dia datang ke rumah ibu setiap pagi untuk sarapan
       — sebab makan percuma dan sebab suaminya tidak menyediakan.
+  luka_batin_status: cadangan — luka sebenar
+  hubungan_darah_intim: Kakak–adik; adiknya Nazri.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1971-08-20, dinamik 24→28, seks_dibuka 24'

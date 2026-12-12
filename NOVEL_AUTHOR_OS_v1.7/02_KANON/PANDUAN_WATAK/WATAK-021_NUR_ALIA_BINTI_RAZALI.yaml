@@ -84,10 +84,10 @@ watak:
     fasa_pada_anchor: haid
     status: cadangan — fasa haid
     sumber: cadangan
-  pekerjaan: Pegawai di Pejabat MARA Kuala Lumpur; urusan penempatan pelajar
+  pekerjaan: Pegawai Pejabat MARA Kuala Lumpur
   sumber_pendapatan: Gaji tetap + elaun
   pekerjaan_status: cadangan
-  rutin_mingguan: Pejabat Isnin-Jumaat; Sabtu membantu ibu; Ahad bersama tunang atau keluarga.
+  rutin_mingguan: Pejabat; Sabtu ibu; Ahad tunang.
   rutin_status: cadangan
   ekonomi_rumah:
     pendapatan_rm: 1200
@@ -96,9 +96,11 @@ watak:
     hutang: tiada
     kawasan: KUALA_LUMPUR
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Duduk dengan keluarga di Klang; perjalanan ke pejabat setiap hari.
+    nota: Duduk dengan keluarga di Klang; perjalanan harian.
     status: cadangan
   keadaan_jiwa:
-    ringkas: Anak sulung Dato' Razali. Bertunang dengan pilihan keluarga — bukan pilihan sendiri. Patuh tetapi mengira.
+    ringkas: Sulung; patuh; mengira.
     status: cadangan
+  luka_batin: Bertunang dengan pilihan keluarga, bukan pilihan sendiri.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (bapa, ibu, adik Amirah)'

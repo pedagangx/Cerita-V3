@@ -17,7 +17,7 @@ watak:
   - ibu saudara Nazri
   - penjahit Bandar Jitra
   profil_dialek: kedah
-  pekerjaan: penjahit kampung/bandar (kebaya, kain batik, baju kurung)
+  pekerjaan: Penjahit tetap; tempahan pakaian
   lokasi: rumah jahitan Hashimah
   stabil_rupa:
     tinggi: ~155 cm
@@ -138,4 +138,19 @@ watak:
     status: cadangan
     sumber: cadangan
     nota_usia: Belum berkahwin; kitar masih teratur.
+  pekerjaan_status: cadangan
+  rutin_mingguan: Menjahit Isnin-Sabtu; Ahad rehat.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Belum cukup; mengukur.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 700
+    perbelanjaan_rm: 550
+    baki_rm: 150
+    hutang: tiada; rumah milik
+    kawasan: BANDAR_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Upah jahitan tetap; suami jarak jauh menghantar wang tidak tetap.
+    status: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, anak, ibu, kakak)'

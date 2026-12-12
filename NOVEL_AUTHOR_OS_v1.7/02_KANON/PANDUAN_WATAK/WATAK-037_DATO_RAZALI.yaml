@@ -35,4 +35,22 @@ watak:
     merawat_jiran: hantar wang atau barang, bukan diri.
     agama: formal; solat tetapi tidak berceramah.
     status: VETO — cadangan G7
+  pekerjaan: Korporat; pemilik syarikat
+  pekerjaan_status: cadangan
+  rutin_mingguan: Pejabat; Selasa keluar daerah; Ahad keluarga.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Kaya; jarang di rumah; isteri sepi.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 6500
+    perbelanjaan_rm: 4200
+    baki_rm: 2300
+    hutang: ansuran banglo dan kereta
+    kawasan: KUALA_LUMPUR
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Pendapatan tertinggi dalam novel.
+    status: cadangan
+  luka_batin: Kaya tetapi jarang di rumah; isteri dan anak-anak tumbuh tanpa dia.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (anak Amirah dan Nur Alia, isteri Mariana)'

@@ -53,4 +53,22 @@ watak:
     merawat_jiran: doa dan ziarah; kurang tenaga.
     agama: teras hidupnya; imam kampung.
     status: VETO — cadangan G7
+  pekerjaan: Bersara (arwah)
+  pekerjaan_status: cadangan
+  rutin_mingguan: —
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Arwah suami Nek Odah.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 0
+    perbelanjaan_rm: 0
+    baki_rm: 0
+    hutang: tiada
+    kawasan: FELDA_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Meninggal; isteri menerima pencen.
+    status: cadangan
+  luka_batin: Arwah; meninggalkan isteri yang masih kuat bekerja.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (anak Halimah dan Hashimah)'

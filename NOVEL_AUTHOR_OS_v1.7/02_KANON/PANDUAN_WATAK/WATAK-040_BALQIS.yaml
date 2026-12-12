@@ -15,7 +15,7 @@ watak:
   - sepupu bongsu Nazri
   - anak bongsu Hashimah
   profil_dialek: kedah
-  pekerjaan: pelajar diploma tahun akhir
+  pekerjaan: Pelajar diploma tahun akhir
   lokasi: rumah jahitan Hashimah
   stabil_rupa:
     buah_dada: kecil, kencang; puting kecil, muda
@@ -105,4 +105,19 @@ watak:
   isyarat_senyap: membisu lebih lama daripada sepatutnya; memandang tangan sendiri; mengangguk perlahan, kemudian
     mencatat dalam kepala
   luka_batin: Masih di hujung pengajian; takut memilih kerana masih mahu tahu.
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kolej Isnin-Jumaat; Sabtu kawan; Ahad rumah.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Bujang; memerhati; belum mahu terikat.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 0
+    perbelanjaan_rm: 0
+    baki_rm: 0
+    hutang: tiada
+    kawasan: BANDAR_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Tanggungan ibu bapa.
+    status: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu, bapa, kakak, sepupu)'

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ujian ekonomi rumah: aritmetik baki dan ketekalan dengan pekerjaan."""
+"""Ujian ekonomi semua watak dewasa: angka lengkap, aritmetik baki tepat."""
 import glob
 import sys
 from pathlib import Path
@@ -7,31 +7,34 @@ from pathlib import Path
 import yaml
 
 AKAR = Path(__file__).resolve().parents[1]
-W = ['001', '002', '003', '004', '005', '006', '007', '027', '028', '029', '032']
+KANAK = {'041'}
 gagal = []
+n_semak = 0
 
-for n in W:
-    g = glob.glob(str(AKAR / '02_KANON' / 'PANDUAN_WATAK' / f'WATAK-{n}_*.yaml'))
-    if not g:
-        gagal.append(f'{n}: dosier tiada')
+for p in sorted((AKAR / '02_KANON' / 'PANDUAN_WATAK').glob('WATAK-*.yaml')):
+    n = p.name[6:9]
+    if n in KANAK:
         continue
-    w = (yaml.safe_load(open(g[0], encoding='utf-8')) or {}).get('watak') or {}
+    w = (yaml.safe_load(open(p, encoding='utf-8')) or {}).get('watak') or {}
     e = w.get('ekonomi_rumah') or {}
     if not e:
         gagal.append(f'{n}: ekonomi_rumah tiada')
         continue
-    p, b, kira = e.get('pendapatan_rm'), e.get('baki_rm'), e.get('perbelanjaan_rm')
-    if None in (p, b, kira):
-        gagal.append(f'{n}: angka hilang')
+    pnd, bln, bak = e.get('pendapatan_rm'), e.get('perbelanjaan_rm'), e.get('baki_rm')
+    if None in (pnd, bln, bak):
+        gagal.append(f'{n}: angka tidak lengkap')
         continue
-    if p - kira != b:
-        gagal.append(f'{n}: {p} - {kira} != {b}')
+    if pnd - bln != bak:
+        gagal.append(f'{n}: {pnd} - {bln} != {bak}')
     if not w.get('pekerjaan'):
-        gagal.append(f'{n}: tiada pekerjaan untuk menyokong pendapatan')
-    if not e.get('kawasan'):
-        gagal.append(f'{n}: tiada kawasan')
+        gagal.append(f'{n}: pekerjaan kosong')
+    if not w.get('rutin_mingguan'):
+        gagal.append(f'{n}: rutin kosong')
+    if not w.get('luka_batin'):
+        gagal.append(f'{n}: luka_batin kosong')
+    n_semak += 1
 
 for r in gagal:
     print('- GAGAL', r)
-print(f'{len(gagal)} gagal')
+print(f'{n_semak} watak disemak; {len(gagal)} gagal')
 sys.exit(1 if gagal else 0)

@@ -109,7 +109,7 @@ watak:
     jarak: dekat, dalam tubuh watak fokus
     keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
     status: derivasi KONTRAK
-  luka_batin: terus terang di sekolah; buat Nazri nampak dia gelojoh terlalu cepat
+  luka_batin: Tinggal jauh di felda sebelah dan selalu menjadi orang terakhir yang tahu berita.
   temperamen_risiko: takut Nazri sendiri nampak dia terlalu berani atau "gelojoh"
   corak_selepas_adegan: ikut mood sendiri; suka main kuasa kecil (pandangan, sentuhan, jalan bersebelahan, soalan);
     belum mahu terburu
@@ -174,6 +174,7 @@ watak:
     nota: 'Pendapatan rumah paling tinggi antara rumah felda — bapa pengurus, bukan peneroka. Cabar pengarang: ini
       menjadikan Farah tidak setaraf dari segi kelas dengan yang lain.'
     status: cadangan — pengarang semak angka
+  luka_batin_status: cadangan — luka sebenar
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

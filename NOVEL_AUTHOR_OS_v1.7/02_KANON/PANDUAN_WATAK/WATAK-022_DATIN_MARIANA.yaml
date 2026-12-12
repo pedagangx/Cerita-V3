@@ -53,26 +53,28 @@ watak:
     status: cadangan — fasa haid
     sumber: cadangan
     nota_usia: Dekat menopaus; kitar masih ada tetapi tidak teratur.
-  pekerjaan: Suri rumah; mengurus rumah besar dan urusan sosial suami
+  pekerjaan: Suri rumah; urusan sosial suami
   sumber_pendapatan: Nafkah Dato' Razali
   pekerjaan_status: cadangan
-  rutin_mingguan: Mengurus rumah; Selasa kenduri atau majlis; Jumaat pengajian; Ahad menerima tetamu.
+  rutin_mingguan: Mengurus rumah; Selasa kenduri; Jumaat pengajian; Ahad tetamu.
   rutin_status: cadangan
   ekonomi_rumah:
     pendapatan_rm: 0
     perbelanjaan_rm: 1800
     baki_rm: -1800
-    hutang: tiada; rumah milik suami
+    hutang: tiada; rumah suami
     kawasan: KUALA_LUMPUR
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Wang suami; dia tidak bekerja. Defisit nominal kerana tiada pendapatan sendiri.
+    nota: Tiada pendapatan sendiri; bergantung sepenuhnya.
     status: cadangan
   keadaan_jiwa:
-    ringkas: Terhormat di luar, sepi di dalam. Suami sibuk dan sering keluar daerah. Perkahwinan lama tanpa belaian.
+    ringkas: Terhormat di luar, sepi di dalam.
     status: cadangan
   keluarga:
     suami: Dato' Razali (WATAK-037)
     anak:
     - Amirah (WATAK-015)
     - Alia (WATAK-021)
+  luka_batin: Terhormat di luar, tidak dipeluk di dalam.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

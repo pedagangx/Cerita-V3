@@ -52,4 +52,6 @@ watak:
   keluarga:
     isteri: Rozita (WATAK-004)
     nota: Terlalu percaya; tidak bertanya. Anak-anak tidak disenaraikan nama.
+  luka_batin: Malam di jeti, siang tidur; tidak pernah benar-benar hadir di rumah.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Rozita)'

@@ -75,5 +75,7 @@ watak:
     ringkas: Penjaga pelajar tajaan MARA, tetapi dirinya juga bujang dan jauh dari kampung. Ilmu tinggi, kesepian
       tinggi. Kekasih sulit.
     status: cadangan
+  luka_batin: Jauh dari kampung dan masih bujang pada 35; menjaga pelajar tetapi dirinya tidak dijaga.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1961-09-17, dinamik 34→38, seks_dibuka 34, peranan,
   lokasi_seks'

@@ -29,4 +29,22 @@ watak:
     merawat_jiran: tolong angkat barang; cepat bosan.
     agama: solat; ikut kawan.
     status: VETO — cadangan G7
+  pekerjaan: Pelajar Tingkatan 6
+  pekerjaan_status: cadangan
+  rutin_mingguan: Sekolah; petang kawan.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Muda; cepat bosan.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 0
+    perbelanjaan_rm: 0
+    baki_rm: 0
+    hutang: tiada
+    kawasan: FELDA_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Tanggungan keluarga.
+    status: cadangan
+  luka_batin: Muda dan cepat bosan; belum tahu arah.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

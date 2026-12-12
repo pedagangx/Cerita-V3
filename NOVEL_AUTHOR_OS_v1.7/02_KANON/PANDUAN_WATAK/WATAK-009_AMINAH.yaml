@@ -127,7 +127,7 @@ watak:
     jarak: dekat, dalam tubuh watak fokus
     keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
     status: derivasi KONTRAK
-  luka_batin: tunjukkan nafsu di sekolah; sentuh pelajar; buat Nazri nampak dia gelojoh
+  luka_batin: Orang mengenal dia sebagai isteri ustaz, bukan sebagai dirinya; dia berani hanya pada fikiran.
   temperamen_risiko: agama + imej ustazah; takut pelajar nampak; takut diri sendiri "jatuh"
   corak_selepas_adegan: ikut mood sendiri; sangat tahan; hanya nafas dan pandangan jauh dahulu
   keinginan_plot: '[''mahu sedikit bebas, tidak terlalu terkongkong'']'
@@ -183,6 +183,7 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Selesa; tetapi suami selalu tiada pada waktu malam.
     status: cadangan — pengarang semak angka
+  luka_batin_status: cadangan — luka sebenar
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — telekung atas sejadah (WAJIB missionary+doggy atas
   sejadah); objek agama hadir; mulut sentiasa istighfar; Bab 17 quickie berdiri baju diselak; Bab 21 tangisan+seks
   rakus; RM1,000 bekal

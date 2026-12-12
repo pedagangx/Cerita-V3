@@ -15,7 +15,7 @@ watak:
   - tuan rumah London
   - jurubank pelaburan
   profil_dialek: inggeris (British)
-  pekerjaan: bank pelaburan
+  pekerjaan: Pengurus pelaburan, bank bandar; gaji tinggi
   stabil_rupa:
     buah_dada: sederhana, kencang; puting sederhana
     punggung: sederhana
@@ -51,4 +51,21 @@ watak:
     fasa_pada_anchor: subur
     status: cadangan
     sumber: cadangan
+  pekerjaan_status: cadangan
+  rutin_mingguan: Pagi kerja surat khabar dan kopi; 8 pagi ke bank hingga 7 malam; Sabtu rehat; Ahad menerima tetamu.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Hidup mewah tetapi bekerja 60 jam; rumah besar kosong.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 5200
+    perbelanjaan_rm: 3600
+    baki_rm: 1600
+    hutang: ansuran rumah
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Rumah teres Strand miliknya; harga London 1996 tinggi.
+    status: cadangan
+  luka_batin: Duit banyak, rumah kosong; bekerja kerana tidak tahu apa lagi.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

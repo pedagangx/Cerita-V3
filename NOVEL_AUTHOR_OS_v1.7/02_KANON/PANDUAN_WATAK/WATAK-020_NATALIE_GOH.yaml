@@ -47,4 +47,22 @@ watak:
     fasa_pada_anchor: haid
     status: cadangan
     sumber: cadangan
+  pekerjaan: Pelajar pasca-siswazah; antagonis tersembunyi
+  pekerjaan_status: cadangan
+  rutin_mingguan: Perpustakaan setiap hari; Sabtu arkib; Ahad senyap.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Bercakap sedikit tetapi tahu banyak; mengumpul maklumat.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 850
+    perbelanjaan_rm: 750
+    baki_rm: 100
+    hutang: tiada
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Biasiswa; cukup.
+    status: cadangan
+  luka_batin: Tahu banyak, bercakap sedikit; orang lupa dia ada.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

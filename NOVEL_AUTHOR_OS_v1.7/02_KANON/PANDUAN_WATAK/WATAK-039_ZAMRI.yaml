@@ -16,7 +16,7 @@ watak:
   - menantu Hashimah
   - pegawai kerajaan ditukarkan ke Sabah
   profil_dialek: kedah
-  pekerjaan: pegawai kerajaan (Jabatan Kerja Raya) — ditukarkan ke Sabah
+  pekerjaan: Pegawai kerajaan JKR, bertugas Sabah
   lokasi: rumah jahitan Hashimah (jarang — bertugas di Sabah)
   stabil_rupa:
     tinggi: ~168 cm
@@ -53,4 +53,21 @@ watak:
       ditukarkan ke Sabah; pulang hanya bila mampu kerana tiket kapal terbang mahal. Catatan lama "kerja kontrak
       Singapura" dibuang.'
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
+  pekerjaan_status: cadangan
+  rutin_mingguan: Pejabat; balik sebulan sekali.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Suami Aisyah; di Sabah.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 1100
+    perbelanjaan_rm: 700
+    baki_rm: 400
+    hutang: tiada
+    kawasan: BANDAR_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Gaji kerajaan; tinggal berjauhan dari isteri.
+    status: cadangan
+  luka_batin: Bertugas di Sabah; isteri di Kedah. Berkahwin tetapi bersendirian.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (isteri Aisyah)'

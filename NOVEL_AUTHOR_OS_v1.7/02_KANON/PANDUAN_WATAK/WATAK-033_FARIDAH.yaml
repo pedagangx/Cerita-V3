@@ -106,7 +106,7 @@ watak:
     motif_kewangan: kemewahan dan harapan pada Nazri hadir melalui barangan dan rumah — ikut C5
   jadual_malam_nota: lihat signature_seks.jadual_bersyarat; jadual fasa dalam WATAK-001
   nama_panggilan: Mak Cik Faridah
-  pekerjaan: Kerani Institut Memandu, Bandar Jitra — 8 jam sehari
+  pekerjaan: Kerani Institut Memandu, 8 jam sehari
   ekonomi:
     pendapatan_bulanan_rm: 550
     kenderaan: kereta miliknya
@@ -126,10 +126,24 @@ watak:
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
   ekonomi_rumah:
-    nota: Kerani institut memandu RM550; tambah pendapatan rumah Megat.
-    status: MUKTAMAD — pengarang (angka gaji)
+    pendapatan_rm: 550
+    perbelanjaan_rm: 500
+    baki_rm: 50
+    hutang: ansuran kereta
+    kawasan: BANDAR_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Gaji rendah; kereta perlu untuk kerja.
+    status: cadangan
   keluarga:
     suami: Megat (WATAK-032) — isteri kedua
     nota: Dikahwini kemudian; tinggal di Taman Bersatu.
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kerja Isnin-Sabtu; Ahad Megat.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Isteri muda; tahu kedudukannya.
+    status: cadangan
+  luka_batin: Isteri muda; tahu dia dipilih kerana muda, bukan kerana dia.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

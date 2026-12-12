@@ -105,7 +105,8 @@ watak:
     jarak: dekat, dalam tubuh watak fokus
     keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
     status: derivasi KONTRAK
-  luka_batin: hubungan sedarah ibu-anak (diluluskan kontrak)
+  luka_batin: Megat berubah selepas Faridah; dia tidak pernah diberitahu sebabnya. Seks menyakitkan dan dia menyangka
+    itu salah dirinya.
   temperamen_risiko: warak — 'anak aku, dosa'; agama kuat; paling lambat pecah
   corak_selepas_adegan: subur → pancut luar
   keinginan_plot: CADANGAN
@@ -173,5 +174,7 @@ watak:
     ibu: Nek Odah (WATAK-002)
     nota: Anak-anak sudah besar dan keluar. Naimah datang bersarapan setiap pagi kecuali Rabu dan Sabtu — satu-satunya
       yang masih rapat, dan itu pun kerana makan percuma.
+  luka_batin_status: cadangan — luka sebenar
+  hubungan_darah_intim: Ibu–anak.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan dan dorongan_potensi dikemas kini (Megat poligami,
   corak bermalam)'

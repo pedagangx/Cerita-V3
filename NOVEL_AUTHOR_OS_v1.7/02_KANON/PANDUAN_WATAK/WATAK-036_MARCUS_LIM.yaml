@@ -32,4 +32,22 @@ watak:
     merawat_jiran: bawa makanan; tidak tahu membaiki.
     agama: solat bila teringat.
     status: VETO — cadangan G7
+  pekerjaan: Pelajar muzik di London
+  pekerjaan_status: cadangan
+  rutin_mingguan: Kelas; Sabtu panggung; Ahad berjalan.
+  rutin_status: cadangan
+  keadaan_jiwa:
+    ringkas: Malaysia di London; keliru antara dua tempat.
+    status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 800
+    perbelanjaan_rm: 700
+    baki_rm: 100
+    hutang: tiada
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Wang keluarga.
+    status: cadangan
+  luka_batin: Di London kerana pelajaran; keliru antara dua tanah.
+  luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan (anjing lap Natalie, kekasih Claris)'
