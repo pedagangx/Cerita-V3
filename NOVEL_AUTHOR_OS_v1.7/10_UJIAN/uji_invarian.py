@@ -186,13 +186,30 @@ def i12_aras_panas() -> None:
     rekod('12 aras panas <= janji', not lebih, f'{lebih[:3]}')
 
 
+def i13_prop_patuh_skema() -> None:
+    """Setiap LOK mesti ada prop.ada sebagai senarai dict {nama, ruang}."""
+    rosak = []
+    for f in glob.glob(str(E / '02_KANON' / 'PANDUAN_LOKASI' / '**' / 'LOK-*.yaml'), recursive=True):
+        L = (yaml.safe_load(open(f, encoding='utf-8')) or {}).get('lokasi') or {}
+        pr = L.get('prop')
+        if not isinstance(pr, dict) or not isinstance(pr.get('ada'), list):
+            rosak.append(os.path.basename(f))
+            continue
+        for x in pr['ada']:
+            if not isinstance(x, dict) or 'nama' not in x or 'ruang' not in x:
+                rosak.append(os.path.basename(f))
+                break
+    rekod('13 prop patuh skema', not rosak, str(rosak))
+
+
 def utama() -> int:
     for f in (i1_lejar_tidak_menurun, i2_daftar_wujud, i3_skema_manifest_beku,
               i4_alat_ada_pemanggil, i5_zon_ada_penunjuk, i6_rujuk_watak_sah,
               i7_nama_satu_sumber, i8_hari_padan, i9_tiada_bawah_18,
-              i10_anchor_konsisten, i11_tiada_marker_terbuka, i12_aras_panas):
+              i10_anchor_konsisten, i11_tiada_marker_terbuka, i12_aras_panas,
+              i13_prop_patuh_skema):
         f()
-    print(f'\n{12 - len(gagal)}/12 lulus')
+    print(f'\n{13 - len(gagal)}/13 lulus')
     return 0 if not gagal else 1
 
 
