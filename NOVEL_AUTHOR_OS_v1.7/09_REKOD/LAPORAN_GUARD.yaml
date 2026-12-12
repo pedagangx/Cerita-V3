@@ -1,0 +1,68 @@
+id_laporan: UJI-GUARD
+status: LULUS
+dijalankan: 21
+gagal: 0
+hasil:
+- skrip: uji_aritmetik_tarikh.py
+  lulus: true
+  ringkas: 'Ramadan: TIDAK_DISAHKAN (sahkan melalui carian B11)'
+- skrip: uji_bekal_london.py
+  lulus: true
+  ringkas: 0 gagal; jumlah 9300
+- skrip: uji_bekal_london_kiraan.py
+  lulus: true
+  ringkas: 6 pemberi, RM9300; 0 gagal
+- skrip: uji_ekonomi_london.py
+  lulus: true
+  ringkas: 1 dosier disemak; 0 gagal
+- skrip: uji_ekonomi_rumah.py
+  lulus: true
+  ringkas: 40 watak disemak; 0 gagal
+- skrip: uji_formula_klimaks.py
+  lulus: true
+  ringkas: 5/5 betul
+- skrip: uji_hormat.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_invarian.py
+  lulus: true
+  ringkas: 14/14 lulus
+- skrip: uji_jadual_faridah.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_masa_lerai.py
+  lulus: true
+  ringkas: semua lulus
+- skrip: uji_nasab.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_negatif_wp10.py
+  lulus: true
+  ringkas: 3/3 ditolak dengan betul
+- skrip: uji_pakej_adegan.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_pembeza.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_penyelesai_keadaan.py
+  lulus: true
+  ringkas: semua lulus
+- skrip: uji_prop_chekhov.py
+  lulus: true
+  ringkas: 2 prop chekhov dalam 2 lokasi disemak; 0 gagal; 23 lokasi tanpa prop (amaran)
+- skrip: uji_rutin_pelaku.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_struktur_warisan.py
+  lulus: true
+  ringkas: 'LULUS: 157 lulus, 0 gagal'
+- skrip: uji_umur_dosier.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_vokal_beza.py
+  lulus: true
+  ringkas: 0 gagal
+- skrip: uji_yaml_sah.py
+  lulus: true
+  ringkas: 0 gagal

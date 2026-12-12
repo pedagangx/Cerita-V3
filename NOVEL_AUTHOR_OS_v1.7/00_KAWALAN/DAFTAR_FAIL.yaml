@@ -4380,6 +4380,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/rintis_neutral_wp10.py
+- id_dokumen: FAIL-09-REKOD-LAPORAN-GUARD-YAML
+  laluan_fail: 09_REKOD/LAPORAN_GUARD.yaml
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 10_UJIAN/jalankan_guard.py
 - id_dokumen: FAIL-09-REKOD-LAPORAN-KELUARAN-V16-JSON
   laluan_fail: 09_REKOD/LAPORAN_KELUARAN_V16.json
   kelas_kandungan: MODUL_V16
@@ -5375,6 +5384,15 @@ senarai_fail:
   boleh_diubah: true
   dirujuk_oleh:
   - 10_UJIAN/uji_regresi_v16.py
+- id_dokumen: FAIL-10-UJIAN-JALANKAN-GUARD-PY
+  laluan_fail: 10_UJIAN/jalankan_guard.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 10_UJIAN/jalankan_ujian.py
 - id_dokumen: FAIL-10-UJIAN-JALANKAN-UJIAN-PY
   laluan_fail: 10_UJIAN/jalankan_ujian.py
   kelas_kandungan: UJI
