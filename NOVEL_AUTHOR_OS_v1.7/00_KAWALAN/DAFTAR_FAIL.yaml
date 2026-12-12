@@ -4136,6 +4136,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LAPORAN-KEPADA-VENICE-005-CD-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/LAPORAN-KEPADA-VENICE-005-CD.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-RUNDINGAN-2026-12-12-P2-YAML
   laluan_fail: 09_REKOD/AUDIT-VENICE/RUNDINGAN-2026-12-12-P2.yaml
   kelas_kandungan: TIDAK_DIKELASKAN
@@ -4298,6 +4307,15 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 04_ENJIN/12_ENJIN_PENYUNTINGAN.yaml
   - 04_ENJIN/21_ENJIN_KITAR_HAYAT_DAN_PENGUNCIAN.yaml
+- id_dokumen: FAIL-09-REKOD-LEMBARAN-SEMAKAN-A28-MD
+  laluan_fail: 09_REKOD/LEMBARAN-SEMAKAN-A28.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
 - id_dokumen: FAIL-09-REKOD-MIGRASI-V16-YAML
   laluan_fail: 09_REKOD/MIGRASI_V16.yaml
   kelas_kandungan: MODUL_V16
