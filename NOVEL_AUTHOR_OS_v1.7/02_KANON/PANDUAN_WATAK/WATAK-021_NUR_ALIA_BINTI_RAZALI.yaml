@@ -77,4 +77,11 @@ watak:
   - Pemberontak terhadap kebenaran keluarga.
   - Mahu Amirah tahu dia boleh dapatkan Nazri kerana lebih cantik.
   - Pertunangan kekal walaupun dia mengejar.
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-13'
+    kala_panjang: 5 hari
+    kitar: 28 hari
+    fasa_pada_anchor: subur
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (bapa, ibu, adik Amirah)'

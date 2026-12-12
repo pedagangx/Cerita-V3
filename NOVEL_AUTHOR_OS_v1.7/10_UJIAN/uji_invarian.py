@@ -202,14 +202,37 @@ def i13_prop_patuh_skema() -> None:
     rekod('13 prop patuh skema', not rosak, str(rosak))
 
 
+def i14_kitar_haid() -> None:
+    """Setiap wanita subur aktif yang ada peraturan_seks mesti ada kitar_haid sah."""
+    SUBUR = ['002', '003', '004', '005', '006', '007', '008', '009', '010',
+             '015', '016', '021', '022', '033', '038', '040']
+    rosak = []
+    for n in SUBUR:
+        g = glob.glob(str(E / '02_KANON' / 'PANDUAN_WATAK' / f'WATAK-{n}_*.yaml'))
+        if not g:
+            rosak.append(f'{n}: dosier tiada')
+            continue
+        w = (yaml.safe_load(open(g[0], encoding='utf-8')) or {}).get('watak') or {}
+        k = w.get('kitar_haid')
+        if not isinstance(k, dict) or not k.get('status'):
+            rosak.append(f'{n}: kitar_haid tiada')
+            continue
+        if 'MENOPAUS' in str(k.get('status')):
+            continue
+        for m in ('kala_terakhir_mula', 'kala_panjang', 'kitar'):
+            if not k.get(m):
+                rosak.append(f'{n}: {m} kosong')
+    rekod('14 kitar haid lengkap', not rosak, str(rosak))
+
+
 def utama() -> int:
     for f in (i1_lejar_tidak_menurun, i2_daftar_wujud, i3_skema_manifest_beku,
               i4_alat_ada_pemanggil, i5_zon_ada_penunjuk, i6_rujuk_watak_sah,
               i7_nama_satu_sumber, i8_hari_padan, i9_tiada_bawah_18,
               i10_anchor_konsisten, i11_tiada_marker_terbuka, i12_aras_panas,
-              i13_prop_patuh_skema):
+              i13_prop_patuh_skema, i14_kitar_haid):
         f()
-    print(f'\n{13 - len(gagal)}/13 lulus')
+    print(f'\n{14 - len(gagal)}/14 lulus')
     return 0 if not gagal else 1
 
 

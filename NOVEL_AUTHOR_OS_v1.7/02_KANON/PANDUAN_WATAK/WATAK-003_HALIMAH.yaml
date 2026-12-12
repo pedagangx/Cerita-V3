@@ -122,5 +122,13 @@ watak:
   naratif_boleh:
     status: diluluskan
     nota: medan intim kekal OFF untuk watak bawah 18
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-20'
+    kala_panjang: 5 hari
+    kitar: 28 hari
+    fasa_pada_anchor: subur
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
+    nota_usia: Dekat menopaus; kitar masih teratur pada 1996.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan dan dorongan_potensi dikemas kini (Megat poligami,
   corak bermalam)'

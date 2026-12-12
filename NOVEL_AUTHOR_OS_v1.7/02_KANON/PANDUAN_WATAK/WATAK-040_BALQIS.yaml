@@ -86,4 +86,11 @@ watak:
     nota: 'Dikemas kini 29 Nov 2026 (arahan pengarang): ibu dinamakan Hashimah (dahulu Normah). Balqis kekal anak
       bongsu, belum berkahwin; kakaknya Aisyah yang sudah berkahwin dan masih tinggal bersama ibu.'
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-15'
+    kala_panjang: 5 hari
+    kitar: 28 hari
+    fasa_pada_anchor: subur
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu, bapa, kakak, sepupu)'

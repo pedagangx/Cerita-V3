@@ -84,4 +84,11 @@ watak:
   naratif_boleh:
     status: diluluskan
     nota: medan intim kekal OFF untuk watak bawah 18
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-14'
+    kala_panjang: 6 hari
+    kitar: 28 hari
+    fasa_pada_anchor: subur
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1971-08-20, dinamik 24→28, seks_dibuka 24'

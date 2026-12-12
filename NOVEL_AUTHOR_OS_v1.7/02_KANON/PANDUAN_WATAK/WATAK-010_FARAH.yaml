@@ -128,6 +128,13 @@ watak:
   naratif_boleh:
     status: OFF intim
     nota: medan intim kekal OFF untuk watak bawah 18
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-11'
+    kala_panjang: 6 hari
+    kitar: 28 hari
+    fasa_pada_anchor: pasca_subur
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

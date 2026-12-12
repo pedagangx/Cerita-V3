@@ -82,5 +82,12 @@ watak:
   naratif_boleh:
     status: OFF intim
     nota: medan intim kekal OFF untuk watak bawah 18
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-26'
+    kala_panjang: 5 hari
+    kitar: 28 hari
+    fasa_pada_anchor: haid
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin, nikah Bahagian 2), keluarga
   bapa, seks_dibuka 21'

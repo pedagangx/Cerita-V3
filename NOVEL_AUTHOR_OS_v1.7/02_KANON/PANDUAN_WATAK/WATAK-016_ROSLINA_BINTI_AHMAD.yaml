@@ -50,5 +50,12 @@ watak:
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   lokasi_seks: Pejabat MARA London; apartmen Roslina (Nazri pindah)
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-10'
+    kala_panjang: 6 hari
+    kitar: 28 hari
+    fasa_pada_anchor: pasca_subur
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1961-09-17, dinamik 34→38, seks_dibuka 34, peranan,
   lokasi_seks'

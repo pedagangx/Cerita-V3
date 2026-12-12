@@ -118,5 +118,12 @@ watak:
     jumlah_rangkaian_rm: 9300
     setara_gbp_1996: 2250
     sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-27'
+    kala_panjang: 5 hari
+    kitar: 28 hari
+    fasa_pada_anchor: haid
+    status: VETO — tarikh cadangan, pengarang sahkan
+    sumber: G1 005-G
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'
