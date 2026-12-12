@@ -82,6 +82,8 @@ watak:
   status_hubungan: Bujang
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
-  nota_pelabuhan_cerita: 'Dikemas kini 29 Nov 2026 (arahan pengarang): ibu dinamakan Hashimah (dahulu Normah). Balqis
-    kekal anak bongsu, belum berkahwin; kakaknya Aisyah yang sudah berkahwin dan masih tinggal bersama ibu.'
+  sejarah_pendaratan:
+    nota: 'Dikemas kini 29 Nov 2026 (arahan pengarang): ibu dinamakan Hashimah (dahulu Normah). Balqis kekal anak
+      bongsu, belum berkahwin; kakaknya Aisyah yang sudah berkahwin dan masih tinggal bersama ibu.'
+    sumber: A30 — dipindah daripada nota_pelabuhan_cerita
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu, bapa, kakak, sepupu)'

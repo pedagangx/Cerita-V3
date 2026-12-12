@@ -103,9 +103,11 @@ watak:
     tetap)
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
-  nota_pelabuhan_cerita: 'Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Normah. Pengarang
-    mahu adik Halimah bernama Hashimah (lebih beritma dengan Halimah); nama Normah dipindahkan kepada anak Habibah
-    (WATAK-010). Umur ditetapkan 42 (2 tahun lebih muda dari Halimah, 44). Dikemas kini 29 Nov 2026: Rashid ialah
-    pemandu lori jarak jauh (Kedah/Pulau Pinang–Singapura), bukan pekerja kontrak Singapura — pola ketiadaan (jarang
-    di rumah, jadual tidak tetap) yang sama seperti Zamri, menantu dia.'
+  sejarah_pendaratan:
+    nota: 'Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Normah. Pengarang mahu adik
+      Halimah bernama Hashimah (lebih beritma dengan Halimah); nama Normah dipindahkan kepada anak Habibah (WATAK-010).
+      Umur ditetapkan 42 (2 tahun lebih muda dari Halimah, 44). Dikemas kini 29 Nov 2026: Rashid ialah pemandu lori
+      jarak jauh (Kedah/Pulau Pinang–Singapura), bukan pekerja kontrak Singapura — pola ketiadaan (jarang di rumah,
+      jadual tidak tetap) yang sama seperti Zamri, menantu dia.'
+    sumber: A30 — dipindah daripada nota_pelabuhan_cerita
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, anak, ibu, kakak)'

@@ -119,3 +119,7 @@ Klimaks Nazri berasingan. Kiraan per watak di bawah disemak ikut formula ini.
 4. **Farah KL Bab 19** — butiran adegan masih longgar (cadangan: jam + Ray-Ban couple; boxer = Rohani Bab 20); tiada konflik, dijaga semasa cadangan Bab 19.
 5. ✅ **Suami Rohani = kontraktor binaan kelas F** — kerja luar kawasan, jarang di rumah, abaikan isteri (WATAK-037).
 6. ✅ **Suami Aminah = ustaz di sekolah lain** — percaya Aminah sepenuhnya; seks ikut adab Islam, biasa; **Aminah TIDAK PUAS** (WATAK-035). **WATAK BAYANGAN (083): tiada kemunculan Bahagian 1; mungkin F3+ bila Nazri pulang Jitra.**
+
+## BEKAL LONDON (A23, muktamad)
+
+Jumlah rangkaian RM9,300 (~£2,250 1996), lima wanita, tiada yang tahu sesama sendiri: Nek Odah RM3,000 terbuka; Habibah RM2,000 harta pusaka (rahsia daripada Normah dan Jalil); Rozita RM1,500 ketipan perniagaan (rahsia daripada Lokman); Rohani RM1,500 gaji guru (rahsia daripada suami); Aminah RM1,000 (rahsia daripada suami dan sekolah). Megat/Halimah RM300, satu-satunya terbuka — Halimah tiada simpanan sendiri.

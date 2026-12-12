@@ -52,8 +52,10 @@ watak:
   status_hubungan: Berkahwin dengan Hashimah
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
-  nota_pelabuhan_cerita: 'Dikemas kini 29 Nov 2026 (arahan pengarang): Rashid ialah pemandu lori jarak jauh yang
-    membawa barang dari Kedah dan Pulau Pinang ke Singapura — bukan pegawai kerajaan. Catatan lama "kerja kontrak
-    Singapura" dibuang; "begitu juga Rashid" merujuk kepada pola ketiadaan (jarang di rumah), bukan jenis pekerjaan.'
   nama_pengisi: pengisi A18
+  sejarah_pendaratan:
+    nota: 'Dikemas kini 29 Nov 2026 (arahan pengarang): Rashid ialah pemandu lori jarak jauh yang membawa barang
+      dari Kedah dan Pulau Pinang ke Singapura — bukan pegawai kerajaan. Catatan lama "kerja kontrak Singapura"
+      dibuang; "begitu juga Rashid" merujuk kepada pola ketiadaan (jarang di rumah), bukan jenis pekerjaan.'
+    sumber: A30 — dipindah daripada nota_pelabuhan_cerita
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (isteri Hashimah, anak Aisyah dan Balqis)'

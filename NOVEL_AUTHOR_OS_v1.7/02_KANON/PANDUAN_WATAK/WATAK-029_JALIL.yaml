@@ -28,4 +28,12 @@ watak:
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   nama_pengisi: pengisi A18
   nama_panggilan: Pak Jalil
+  keluarga_terdahulu:
+    status: VETO — nilai lalai
+    isteri_pertama: meninggal dunia
+    anak:
+    - lelaki ~25
+    - perempuan ~22
+    tempat: Alor Setar, dengan keluarga isteri pertama
+    sumber: A24 DISEMBER-PENUNGGU-005-D
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin Habibah)'

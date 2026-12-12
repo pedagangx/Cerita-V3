@@ -19,7 +19,7 @@ watak:
     umum: Mak Cik Faridah
     oleh_protagonis: Mak Cik Faridah → Faridah
     kepada_protagonis: Rie (semasa intim sahaja; umumnya Mak Cik Faridah)
-    intim: Faridah
+    intim: Idah
     intim_daripada: Rie
     larangan_intim: Mak Cik
   nota: sampingan; ibu tiri Nazri melalui perkahwinan dengan Megat
@@ -85,8 +85,8 @@ watak:
       selepas_intim: 'corak tetap: Selasa dan Khamis di rumah Taman Bersatu; Rabu dan Sabtu rutin Halimah atau melawat
         Nek Odah; malam lain Nek Odah; berkuat kuasa sejak B3 lepas-intim pertama dan kekal ke B4'
       penyampaian: nota kerja enjin sahaja; masuk prosa hanya melalui pergerakan, alasan, masa datang dan pulang
-    kedudukan: katil perkahwinan Faridah-Megat di rumah Taman Bersatu, semasa Megat bermalam rumah Halimah; Nazri menggantikan
-      suami di katil isteri kedua — rampasan ruang
+    kedudukan: katil perkahwinan Faridah-Megat di rumah Taman Bersatu, semasa Megat bermalam rumah Halimah; Nazri
+      menggantikan suami di katil isteri kedua — rampasan ruang
     pakaian_dan_emas: 'gaun tidur sutera pemberian Megat, dibuka separuh atau selepasnya; emas Faridah dipakai semasa
       intim dan TIDAK ditanggal (cermin Rohani: kasut dan cermin mata kekal)'
     gelaran: Nazri dilarang panggil Mak Cik semasa intim, hanya Faridah; Faridah panggil Nazri Rie semasa intim
@@ -113,5 +113,11 @@ watak:
     kenderaan: kereta miliknya
     sebab_kenderaan: materialistik; akses 28 km ke tempat kerja
     sumber: A19 DISEMBER-PENUNGGU-005-D (muktamad)
+  bekal_london:
+    sumbangan: RM300 (satu-satunya terbuka; Halimah tiada simpanan sendiri)
+    rangkaian_rahsia: satu daripada lima wanita; tiada yang tahu tentang yang lain
+    jumlah_rangkaian_rm: 9300
+    setara_gbp_1996: 2250
+    sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

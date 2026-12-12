@@ -22,6 +22,7 @@ watak:
     intim: —
     larangan:
     - Nazri (namanya Haji Nordin)
+    nota: Semua nilai sejarah — arwah September 1988, tiada dialog baharu.
   nota: meninggal dunia
   peranan_seks: tiada
   status_hubungan: Telah meninggal dunia (suami Nek Odah)
@@ -36,4 +37,14 @@ watak:
   kematian_tarikh: 1988-09
   kematian_nota: September 1988. Nazri berumur 10 tahun dan pindah ke rumah Nek Odah Oktober 1988 kerana kematian
     ini. Suami Nek Odah.
+  panggilan_sejarah:
+    nota: Arwah sejak September 1988 — tiada panggilan aktif dalam cerita berjalan.
+    dulu:
+      naratif: Haji Nordin
+      umum: Haji Nordin / Pak Haji
+      oleh_protagonis: Datuk
+      kepada_protagonis: Rie
+      intim: —
+      larangan:
+      - Nazri (namanya Haji Nordin)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (anak Halimah dan Hashimah)'

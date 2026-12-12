@@ -58,7 +58,7 @@ watak:
   panggilan:
     naratif: Aisyah
     umum: Kak Aisyah
-    oleh_protagonis: Kak Aisyah → Aisyah
+    oleh_protagonis: Kak Aisyah → Sya
     kepada_protagonis: Ayie (panggilan keluarga — DISEMBER-PANGGILAN-038)
     intim: Aisyah
     intim_daripada: Kak Aisyah
@@ -87,8 +87,10 @@ watak:
   status_hubungan: Berkahwin dengan Zamri (pegawai kerajaan di Sabah; dia tinggal bersama Hashimah)
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
-  nota_pelabuhan_cerita: 'Dikemas kini 29 Nov 2026 (arahan pengarang): salah seorang anak Hashimah sudah berkahwin
-    dan masih tinggal bersama ibunya. Aisyah (anak sulung) dipilih. Latar lama "putus tunang" diganti dengan "suami
-    jauh". Dikemas kini 29 Nov 2026: Zamri ialah pegawai kerajaan yang ditukarkan ke Sabah (bukan kerja kontrak
-    Singapura); pulang hanya bila mampu kerana tiket kapal terbang mahal.'
+  sejarah_pendaratan:
+    nota: 'Dikemas kini 29 Nov 2026 (arahan pengarang): salah seorang anak Hashimah sudah berkahwin dan masih tinggal
+      bersama ibunya. Aisyah (anak sulung) dipilih. Latar lama "putus tunang" diganti dengan "suami jauh". Dikemas
+      kini 29 Nov 2026: Zamri ialah pegawai kerajaan yang ditukarkan ke Sabah (bukan kerja kontrak Singapura); pulang
+      hanya bila mampu kerana tiket kapal terbang mahal.'
+    sumber: A30 — dipindah daripada nota_pelabuhan_cerita
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, ibu, bapa, adik, sepupu)'

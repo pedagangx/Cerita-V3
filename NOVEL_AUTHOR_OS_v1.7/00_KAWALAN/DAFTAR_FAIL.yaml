@@ -826,6 +826,16 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-02-KANON-ATURAN-HORMAT-YAML
+  laluan_fail: 02_KANON/ATURAN_HORMAT.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+  - 10_UJIAN/uji_hormat.py
 - id_dokumen: FAIL-02-KANON-ATURAN-PENUTUP-BAB-YAML
   laluan_fail: 02_KANON/ATURAN_PENUTUP_BAB.yaml
   kelas_kandungan: KANON
@@ -5132,6 +5142,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/uji_invarian.py
+- id_dokumen: FAIL-10-UJIAN-UJI-BEKAL-LONDON-PY
+  laluan_fail: 10_UJIAN/uji_bekal_london.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
 - id_dokumen: FAIL-10-UJIAN-UJI-FORMULA-KLIMAKS-PY
   laluan_fail: 10_UJIAN/uji_formula_klimaks.py
   kelas_kandungan: UJIAN
@@ -5141,6 +5160,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/semak_klimaks.py
+- id_dokumen: FAIL-10-UJIAN-UJI-HORMAT-PY
+  laluan_fail: 10_UJIAN/uji_hormat.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/ATURAN_HORMAT.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-INVARIAN-PY
   laluan_fail: 10_UJIAN/uji_invarian.py
   kelas_kandungan: UJIAN

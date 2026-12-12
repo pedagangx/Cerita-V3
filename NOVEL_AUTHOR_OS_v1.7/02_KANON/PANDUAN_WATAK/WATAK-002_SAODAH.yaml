@@ -5,7 +5,7 @@ kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
   nama_penuh: Saodah binti Idris
-  nama_panggilan: Nek Odah (dalam prosa sentiasa Nek Odah, bukan "Nek" sahaja)
+  nama_panggilan: Nek Odah
   kelahiran_tarikh: '1928-01-12'
   rekaan: true
   jantina: perempuan
@@ -86,7 +86,14 @@ watak:
   proses_perkenalan: nenek kandung — dikenali sejak lahir; peneman sejak Okt 1988
   peleraian: 'DIRANCANG: kematian Saodah (fasa Pulang)'
   nama_pengisi: pengisi A18
-signature_seks: review/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — rambut putih gulung kemas kekal+kerongsang emas+minyak
+  bekal_london:
+    sumbangan: RM3,000 (terbuka)
+    rangkaian_rahsia: satu daripada lima wanita; tiada yang tahu tentang yang lain
+    jumlah_rangkaian_rm: 9300
+    setara_gbp_1996: 2250
+    sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+  nota_panggilan: Dalam prosa sentiasa "Nek Odah", bukan "Nek" sahaja.
+signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — rambut putih gulung kemas kekal+kerongsang emas+minyak
   angin kapak/urut; threesome dengan Rozita (marathon JUMAAT 23 Ogos 1996 malam di rumahnya); turun ilmu sepenuhnya+seks
   sehingga Nazri terkencing (bilik tidur utama); RM3,000 + RM1,000 Halimah kenduri (Sabtu 24 malam selepas Isyak)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (janda, arwah Haji Nordin)'

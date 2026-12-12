@@ -70,9 +70,10 @@ watak:
   - agama kuat di luar
   - pusing cepat bila rasa
   status_hubungan: Berkahwin — suami USTAZ di SEKOLAH LAIN; percaya Aminah sepenuhnya (dua-dua berpegang kuat agama);
-    seks mereka biasa ikut adab Islam, Aminah tidak puas (DISEMBER-BUTIRAN-AKHIR-082); keluar kawasan sebagai PENCERAMAH POLITIK
-    (Bab 09 kanun 091/096); WATAK BAYANGAN — tiada kemunculan Bahagian 1, latar disebut sahaja, mungkin muncul F3+
-    bila Nazri pulang ke Jitra selepas Bahagian 2 (KEPUTUSAN-083); tiada anak atau anak kecil (belum diputuskan)
+    seks mereka biasa ikut adab Islam, Aminah tidak puas (DISEMBER-BUTIRAN-AKHIR-082); keluar kawasan sebagai PENCERAMAH
+    POLITIK (Bab 09 kanun 091/096); WATAK BAYANGAN — tiada kemunculan Bahagian 1, latar disebut sahaja, mungkin
+    muncul F3+ bila Nazri pulang ke Jitra selepas Bahagian 2 (KEPUTUSAN-083); tiada anak atau anak kecil (belum
+    diputuskan)
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan ditulis dalam prosa
   peleraian: BELUM DIISI
   slot_seks: TANGGA (sekolah ringan dahulu; ON hanya dengan SCENE_CARD)
@@ -87,11 +88,26 @@ watak:
   ekonomi: gaji guru; suami ada pendapatan
   benih: mengajar Pendidikan Islam kelas T6 Nazri (Mei 1996); lalu di koridor; bau Nazri; tarik nafas dalam; pusing
     cepat; potensi jumpa lagi di sekolah atau di luar
-  nota_pelabuhan_cerita: Watak baharu dilabuhkan dari ruang kerja 'Cerita' (WATAK_GABUNGAN.md, 28 Nov 2026). Umur
-    rujukan 33 pada mula cerita (28 Feb 1996); tarikh lahir diselaraskan supaya umur itu kekal.
   kelab: 'guru penasihat KELAB TADABBUR (Isnin lepas Asar-sebelum Maghrib): mengaji Quran, bantu bahasa Arab, fardu
     ain, solat jemaah — sangat berharap Nazri sertai; Nazri cuba dulu 13 Mei — KEPUTUSAN-057'
-signature_seks: review/KANON_SIGNATURE_SEKS_WATAK.md (081) — telekung atas sejadah (WAJIB missionary+doggy atas
+  kehadiran_b1: AKTIF — muncul dalam B1 (Bab 17 quickie berdiri, Bab 21 tangisan dan seks rakus)
+  risiko_skandal:
+    lapis:
+    - suami (ustaz di sekolah lain)
+    - sekolah (guru Pendidikan Islam)
+    catatan: Dua lapis; setiap lapis menuntut langkah berbeza.
+    sumber: A22 DISEMBER-PENUNGGU-005-D
+  bekal_london:
+    sumbangan: RM1,000 (rahsia daripada suami dan sekolah)
+    rangkaian_rahsia: satu daripada lima wanita; tiada yang tahu tentang yang lain
+    jumlah_rangkaian_rm: 9300
+    setara_gbp_1996: 2250
+    sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+  sejarah_pendaratan:
+    nota: Watak baharu dilabuhkan dari ruang kerja 'Cerita' (WATAK_GABUNGAN.md, 28 Nov 2026). Umur rujukan 33 pada
+      mula cerita (28 Feb 1996); tarikh lahir diselaraskan supaya umur itu kekal.
+    sumber: A30 — dipindah daripada nota_pelabuhan_cerita
+signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — telekung atas sejadah (WAJIB missionary+doggy atas
   sejadah); objek agama hadir; mulut sentiasa istighfar; Bab 17 quickie berdiri baju diselak; Bab 21 tangisan+seks
   rakus; RM1,000 bekal
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

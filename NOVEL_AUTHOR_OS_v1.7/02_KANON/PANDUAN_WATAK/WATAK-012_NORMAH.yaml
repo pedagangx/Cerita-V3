@@ -44,9 +44,6 @@ watak:
   slot_seks: OFF sehingga 18 — tiada petak seks, tiada thrill tubuh, tiada "lihat" sebagai nafsu
   peranan_cerita: anak perempuan Habibah; 15 tahun; tinggal di rumah Habibah (rumah Habibah) bersama ibu dan dua
     adik-beradik lelaki; penghuni R042 (Blok 1/Lorong 1) bersama ibu; kerap ke R001 untuk rawatan
-  nota_pelabuhan_cerita: 'Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Hashimah.
-    Nama Hashimah kini dipakai oleh adik Halimah (WATAK-003). Watak ini kekal sebagai anak Habibah, 15 tahun, kelahiran
-    1980-09-25. Baris lama "adik perempuan Halimah" dalam WATAK_GABUNGAN.md ialah percanggahan yang kini selesai.'
   wajah: 'cantik seperti bidadari (pandangan Nazri): hidung MANCUNG hasil kacukan anak mami Penang (peranakan Jawi/Mamak),
     wajah bujur halus, tulang pipi tinggi halus, mata besar gelap, kulit cerah sedikit, manis dan ayu — KEPUTUSAN-057'
   status_kanun: 'UMUR 15 (1996) — LARANGAN: tiada pemerian seksual/tindakan intim sehingga 18+; potensi arc SELEPAS
@@ -61,13 +58,21 @@ watak:
     jangan_aktif_sebelum: B3
   syak_kebenaran:
     status: mengesyaki, bukan tahu
-    objek: adik bongsunya mungkin anak Nazri
+    objek: adik tiri lahir 1997 — mungkin anak Nazri
     tindakan: berdepan Nazri dan Habibah
     hasil: kedua-duanya berdalih; tiada jawapan
     kesan: syak kekal seumur hidup
+    nota_umur: Normah 16 ketika adik lahir; syak disusulkan pada B3, apabila adik berumur tiga hingga empat tahun
+      dan wajahnya mula menyerupai Nazri.
+    sumber: A24 DISEMBER-PENUNGGU-005-D
   peraturan_umur:
     asas: A5.1 invarian 9
     slot_seks: OFF sehingga 18
     nota: adegan intim dibuka pada hari jadi ke-18; sebelum itu semua slot seks OFF
   nama_pengisi: pengisi A18
+  sejarah_pendaratan:
+    nota: 'Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Hashimah. Nama Hashimah kini
+      dipakai oleh adik Halimah (WATAK-003). Watak ini kekal sebagai anak Habibah, 15 tahun, kelahiran 1980-09-25.
+      Baris lama "adik perempuan Halimah" dalam WATAK_GABUNGAN.md ialah percanggahan yang kini selesai.'
+    sumber: A30 — dipindah daripada nota_pelabuhan_cerita
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'

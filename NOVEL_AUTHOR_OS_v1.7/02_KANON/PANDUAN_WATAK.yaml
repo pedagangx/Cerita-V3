@@ -230,7 +230,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml
   WATAK-028:
     nama_penuh: Lokman bin Rahim
-    nama_panggilan: Pak Man
+    nama_panggilan: Abang Man
     kelas: TAMBAHAN
     peranan:
     - suami Rozita
@@ -484,3 +484,4 @@ nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): penomboran semula 001-041 m
   kini untuk Naimah 1971-08-20, Najmuddin 1973-08-14, Najmi 1975-08-20, Roslina 1961-09-17; lain kekal. Fail baharu
   035 Haji Osman. Kelas dinyatakan di induk sahaja.'
 nota_pengisi: 'Patronimik pengisi A18: nilai lalai, pengarang boleh veto. Buang nama_pengisi apabila pengarang mengesahkan.'
+nota_panggilan_muktamad: DISEMBER-PANGGILAN-038 muktamad; percanggahan D12 dibuang.

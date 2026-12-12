@@ -1,0 +1,66 @@
+id_dokumen: ATURAN-HORMAT
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.1.0
+asas: A27 DISEMBER-PENUNGGU-005-D; digeneralisasikan daripada KEPUTUSAN-050
+tujuan: >-
+  Matriks hormat bahasa Melayu mengikut jurang umur. Dipakai oleh dialog; naratif tidak terjejas.
+nota_umur: Jurang dikira pada tahun, bukan perasaan. Jangan teka; kira daripada kelahiran.
+nota_umur_contoh: >-
+  Umur dalam contoh semakan ialah anggaran. Jurang sebenar pada anchor 1996-04-28: Halimah 44,
+  Habibah 46, Rozita 40. Kelas tidak berubah oleh angka tepat.
+
+peraturan:
+  - id: H1
+    arah: muda_ke_lebih_tua
+    wajib:
+      - 'tiada aku atau kau'
+      - 'pembahasakan diri: saya atau nama sendiri'
+      - 'sapaan konsep: Abang, Kak, Pak, Mak, Cik'
+    dibenarkan:
+      - 'singkatan nama jika kenal rapat: Sya, Ita, Bibah'
+    dilarang: []
+  - id: H2
+    syarat: sebaya
+    definisi: 'jurang 2 tahun atau kurang'
+    wajib:
+      - 'aku dan kau bebas'
+    dibenarkan: []
+    dilarang: []
+  - id: H3
+    syarat: jurang_lebih_2_tahun
+    wajib:
+      - 'Kak atau Abang wajib walaupun tiada ikatan keluarga'
+    dibenarkan: []
+    dilarang: []
+  - id: H4
+    arah: lebih_tua_ke_muda
+    wajib: []
+    dibenarkan:
+      - 'aku bebas, dengan dik, abang atau kak'
+    dilarang: []
+  - id: H5
+    syarat: keluarga_atau_saudara
+    wajib:
+      - 'nama panggilan kekal seumur hidup'
+    dibenarkan: []
+    dilarang: []
+
+semakan_kanun_sedia_ada:
+  - pasangan: 'Halimah (44) dengan Habibah (46)'
+    jurang: 2
+    kelas: sebaya
+    keputusan: 'aku kekal — sah'
+  - pasangan: 'Rozita (40) kepada Habibah (46)'
+    jurang: 6
+    kelas: hormat
+    keputusan: 'Kak Bibah dan saya — keputusan pengarang, sah'
+  - pasangan: 'Rozita (40) kepada Halimah (44)'
+    jurang: 4
+    kelas: hormat
+    keputusan: 'lalai Kak Imah dan saya'
+    status: VETO
+  - pasangan: 'Habibah (46) kepada Rozita dan Halimah'
+    jurang: '6 dan 2'
+    kelas: lebih_tua
+    keputusan: 'aku dibenarkan, dengan nama pendek Ita dan Imah'

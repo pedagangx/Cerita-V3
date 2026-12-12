@@ -67,9 +67,6 @@ watak:
     apabila pulang. Jarak jalan R001–R132 dianggarkan 575 m dalam peta v6.0.
   fizikal_ringkas: Tubuh berisi; bau rumah dan minyak kelapa; tudung longgar di rumah.
   benih: Ibu Nazri. Rumah 4 bilik. Phone ada. Jalan 10 minit / 4 minit basikal.
-  nota_pelabuhan_cerita: Dilabuhkan dari ruang kerja 'Cerita' (WATAK_GABUNGAN.md). Umur rujukan 44 pada garis masa
-    'Cerita' (mula 28 Feb 1996; pengarang menetapkan 44, bukan 36); status nikah dirujuk 'janda / suami jauh (belum
-    diputuskan)' — OS mengekalkan 'berkahwin dengan Megat (berasingan)'. Perlu keputusan pengarang.
   psikologi_madu:
     isteri_pertama: true
     status_rasmi: isteri pertama, sah
@@ -83,5 +80,10 @@ watak:
     - anak lelaki (Nazri, Najmuddin, Najmi)
     - rumah R132
     nota_adegan: Sikap tidak dijelaskan melalui narasi, tetapi melalui jamuan, gelas yang tidak diisi, dan diam.
+  sejarah_pendaratan:
+    nota: Dilabuhkan dari ruang kerja 'Cerita' (WATAK_GABUNGAN.md). Umur rujukan 44 pada garis masa 'Cerita' (mula
+      28 Feb 1996; pengarang menetapkan 44, bukan 36); status nikah dirujuk 'janda / suami jauh (belum diputuskan)'
+      — OS mengekalkan 'berkahwin dengan Megat (berasingan)'. Perlu keputusan pengarang.
+    sumber: A30 — dipindah daripada nota_pelabuhan_cerita
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan dan dorongan_potensi dikemas kini (Megat poligami,
   corak bermalam)'

@@ -64,9 +64,19 @@ watak:
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   keluarga:
     status: bakal berkahwin ~Julai 1996 dengan Jalil (WATAK-029 — isteri kedua)
-    bilangan_anak: 3
-    nota_anak: Tiga anak — seorang anak lelaki sulung ~18, Normah (WATAK-012) 15, seorang anak lelaki bongsu ~12.
-      Dua anak lelaki tinggal bersama di rumah Habibah.
+    bilangan_anak: 4
+    nota_anak: 'Tiga anak arwah Latiff: lelaki sulung ~18/1978, Normah (WATAK-012) 15/1980, lelaki bongsu ~12/1984.
+      Anak ke-4 lahir Februari/Mac 1997 — dikonsepsi Mei/Jun 1996 melalui urut sengkak dan seks, kira-kira dua bulan
+      sebelum nikah; litupan "tujuh bulan kandungan". Satu-satunya anak Habibah dengan Jalil. Setiap pasangan ada
+      set anak sendiri daripada perkahwinan terdahulu.'
+    anak_keempat:
+      tarikh_lahir: Februari/Mac 1997
+      konsepsi: Mei/Jun 1996 — urut sengkak dan seks
+      bapa: WATAK-029 Jalil
+      litupan: tujuh bulan kandungan
+      jantina: VETO (lalai lelaki)
+      nama: VETO (lalai Firdaus)
+      sumber: A24 DISEMBER-PENUNGGU-005-D
   kejadian_intim: blowjob Nazri di bilik air + telan (6 Mei 1996); bayar RM100 (Nazri) + RM200 (Nek Odah) — "macam
     kena loteri"; bisik dwimakna "nanti Nazri kena tolong Bibah lagi"; "Bibah datang lagi, Nek" — KEPUTUSAN-057
   lokasi_seks: rumah Nek Odah — bilik tetamu (B3); urut di ruang tamu; bilik air (6 Mei 1996)
@@ -80,8 +90,14 @@ watak:
     Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001,
     R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
   nama_pengisi: pengisi A18; arwah suami Latiff (m. 1992) — nota keluarga
-signature_seks: review/KANON_SIGNATURE_SEKS_WATAK.md (081) — frame rawatan abaya->kemban->telanjang->dibalut kain;
+  bekal_london:
+    sumbangan: RM2,000 (harta pusaka; rahsia daripada Normah dan Jalil)
+    rangkaian_rahsia: satu daripada lima wanita; tiada yang tahu tentang yang lain
+    jumlah_rangkaian_rm: 9300
+    setara_gbp_1996: 2250
+    sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — frame rawatan abaya->kemban->telanjang->dibalut kain;
   anal sendiri diminta+bayangkan Jalil+nama Jalil disebut+anal selepas faraj (kedua lubang penuh); subang berdenting;
-  BENIH hint menantu Normah (subtle); RM5,000 bekal
+  BENIH hint menantu Normah (subtle); RM2,000 bekal
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan dan lokasi_seks dikemas kini (bilik tetamu
   B3, urut di ruang tamu)'
