@@ -2,6 +2,20 @@
 
 # Rekod pembinaan dan ujian
 
+## VA003 — 12 Disember 2026
+
+Prinsip "satu fakta, satu rumah" jadi undang-undang enjin. KANUN_ILMU, KANUN_HUBUNGAN dan
+ATURAN_ADEGAN dibina; lima fail digabung; signature, sponsor dan tangga watak pindah ke
+dosier; induk watak jadi cermin. Sweep membuang rujukan bab dan kod generasi daripada
+kanun: 42 fail kanun dan lokasi, 0 gagal.
+
+Temuan struktur: `fungsi_naratif.jalan_cerita` bersarang sehingga 14 lapis dalam 22 lokasi,
+269 lapis kosong. Semua diratakan kepada satu lapis.
+
+Jujur: audit wakil 66 fail menghasilkan laporan penuh di
+`09_REKOD/AUDIT-VENICE/LAPORAN-VA003-WAKIL.md`; 16 amaran ID dalam dokumen semakan belum
+disemak; 4.7 tertunda.
+
 ## Semakan Bab 2 — 28 November 2026
 
 Laluan rintis boleh memuatkan rujukan projek dengan pilihan `rintis_berpandukan_projek` dan profil Kedah dengan pilihan `dialog_dialek_kedah`. Permintaan bagi Bab 2 menentukan medan atau tajuk yang diperlukan. Pemilihan petikan kini mengesan tajuk yang hilang walaupun tajuk lain dalam permintaan yang sama wujud. Pemilih yang menggunakan nama medan terdahulu boleh dipadankan dengan nama medan semasa.

@@ -233,47 +233,10 @@ lokasi:
     faktor: []
     nota: Asrama 769 bilik; jiran sebelah dinding nipis; kunci kad; bunyi koridor
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan,
-                                satu bilik
-                              nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang
-                                - pelajar di bawah jagaan rasmi
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      roslina: Pangsapuri = ruang profesional yang pecah menjadi ruang peribadi - dua kehidupan, satu bilik
+      nazri: Pangsapuri = tempat diajar telefon seks, tempat keghairahan terlarang dilarang - pelajar di bawah jagaan
+        rasmi
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

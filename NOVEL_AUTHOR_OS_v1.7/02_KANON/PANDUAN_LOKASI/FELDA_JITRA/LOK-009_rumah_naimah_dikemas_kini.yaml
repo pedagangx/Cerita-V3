@@ -510,47 +510,10 @@ lokasi:
     - Naimah bekerja siang, Salim tidak
     asas: audit pola A31, geometri R024-R001 194 m
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga
-                                tersembunyi
-                              nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik;
-                                Salim mungkin ada, Salina mungkin sedar
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      naimah: Rumah = ruang keluarga yang kurang puas — suami judi, kurang melayan; dahaga tersembunyi
+      nazri: Rumah = rumah kakak — tempat dahaga tersembunyi, tempat laluan kakak-adik; Salim mungkin ada, Salina
+        mungkin sedar
   sejarah_kenangan:
   - 'CADANGAN: Rumah kayu peneroka Felda, berdekatan lorong, tidak jauh dari rumah Halimah — rumah asal 1 bilik,
     ubah suai 4 bilik'

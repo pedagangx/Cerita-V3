@@ -172,49 +172,13 @@ lokasi:
     faktor: []
     nota: Semi-awam; pelajar lain; CCTV; bunyi bergema
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi =
-                                peluang transgresi intelek dan fizikal
-                              natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi
-                                = peluang, keghairahan terlarang
-                              nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV
-                                = risiko moden, bukan jiran kampung
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      angela: Perpustakaan = ruang akademik — tajam, dominan, ilmu; tetapi sudut sunyi = peluang transgresi intelek
+        dan fizikal
+      natalie: Perpustakaan = ruang belajar — mahasiswa terdesak, kopi, buku; sudut sunyi = peluang, keghairahan
+        terlarang
+      nazri: Perpustakaan = ruang akademik London — tempat belajar, tempat transgresi; CCTV = risiko moden, bukan
+        jiran kampung
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

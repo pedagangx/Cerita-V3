@@ -135,48 +135,11 @@ lokasi:
     nota: Suci — perlu wuduk; azan boleh memutuskan; jemaah subuh; pintu tidak berkunci
     asas: audit pola A31, masjid awam
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat
-                                mencari ampun yang tidak ikhlas
-                              nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang
-                                berbeza
-                              halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      nazri: Masjid = tempat Datuk jadi imam, tempat belajar mengaji - tetapi kini tempat mencari ampun yang tidak
+        ikhlas
+      nek odah: Masjid = tempat suami jadi imam - kenangan arwah Datuk, kekhusyukan yang berbeza
+      halimah: Masjid = tempat solat, tempat doa - tetapi doa untuk keluarga yang pecah
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

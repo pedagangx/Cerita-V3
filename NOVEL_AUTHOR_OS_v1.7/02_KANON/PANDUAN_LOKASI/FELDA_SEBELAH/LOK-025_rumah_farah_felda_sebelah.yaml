@@ -347,47 +347,11 @@ lokasi:
     faktor: []
     nota: Rumah keluarga — ahli keluarga boleh pulang; gerai ikan sebelah berbunyi; tirai nipis
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
-                            tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
-                            per_watak:
-                              farah: Pemilik masa, perempuan yang malu tetapi menjemput
-                              nazri: Tetamu lelaki di rumah keluarga
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    jalan_cerita: Rumah kosong sebelum keluarga balik — sempadan masa yang Farah kawal sendiri
+    tema: Kekosongan rumah orang ketiga menjadi kebenaran yang tidak diminta
+    per_watak:
+      farah: Pemilik masa, perempuan yang malu tetapi menjemput
+      nazri: Tetamu lelaki di rumah keluarga
   sejarah_kenangan:
   - 'CADANGAN: Rak bawah TV menyimpan tumpukan surat khabar lama'
   nota_penulisan_jangan:

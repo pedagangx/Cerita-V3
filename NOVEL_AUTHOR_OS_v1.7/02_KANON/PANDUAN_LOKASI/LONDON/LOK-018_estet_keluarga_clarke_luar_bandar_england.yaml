@@ -403,47 +403,10 @@ lokasi:
     faktor: []
     nota: Estet besar — bunyi bergema; tangga berbunyi; keluarga lain boleh ada; jauh dari bantuan
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan,
-                                tempat anak; estet = beban dan kasih
-                              nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung;
-                                tempat dia cinta dan kehilangan
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      sophia: Estet = rumah keluarga, warisan, kawalan — tetapi juga tempat perpisahan, tempat anak; estet = beban
+        dan kasih
+      nazri: Estet = dunia Sophia — bangsawan, oak, hujan; bukan Maggie, bukan kampung; tempat dia cinta dan kehilangan
   sejarah_kenangan:
   - 'CADANGAN: Ruang tamu formal — perapian, sofa kulit, perabot antik, potret keluarga — penanda warisan'
   nota_penulisan_jangan:

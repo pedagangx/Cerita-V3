@@ -4324,6 +4324,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LAPORAN-VA003-WAKIL-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/LAPORAN-VA003-WAKIL.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LAPORAN-VA003-MD
   laluan_fail: 09_REKOD/AUDIT-VENICE/LAPORAN-VA003.md
   kelas_kandungan: REKOD
@@ -5337,6 +5346,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/_ARKIB/2026-12-12/SEBAB.md
+- id_dokumen: FAIL-09-REKOD-PROFIL-WAKIL-JSON
+  laluan_fail: 09_REKOD/profil_wakil.json
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-VENICE/LAPORAN-VA003-WAKIL.md
 - id_dokumen: FAIL-09-REKOD-SEMAK-BAHASA-BAB09-V16-YAML
   laluan_fail: 09_REKOD/semak_bahasa_bab09_v16.yaml
   kelas_kandungan: REKOD

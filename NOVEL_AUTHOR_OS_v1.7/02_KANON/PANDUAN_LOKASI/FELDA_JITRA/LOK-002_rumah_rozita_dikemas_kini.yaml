@@ -505,47 +505,9 @@ lokasi:
     - Anak-anak di rumah jiran bersebelahan
     asas: audit pola A31, geometri R003-R001 20 m
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah
-                                = wanita yang hidup semula
-                              nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran
-                                = risiko tinggi
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      rozita: Rumah = rumah suami, rumah gerai - isteri penjual ikan; tetapi di Nek Odah = wanita yang hidup semula
+      nazri: Rumah = rumah Rozita - potensi, bukan tempat intim utama; gerai, suami, jiran = risiko tinggi
   sejarah_kenangan:
   - 'CADANGAN: Rumah papan peneroka Felda kecil, berhampiran gerai ikan — rumah asal 1 bilik, ubah suai 4 bilik'
   - 'CADANGAN: Dapur: dapur kecil, dapur gas tabung (ubah suai dari minyak tanah), peti sejuk satu pintu'

@@ -465,7 +465,7 @@ lokasi:
     - 'Selepas intim: Rasa peluh ibu, rasa kain basah - rasa terlarang, rasa pecah tabu tertinggi'
   akses:
   - 'Akses penuh: #halimah (penghuni)'
-  - 'Akses terhad: #nazri (anak — kembali dari London, Bab 01), #megat (suami — jarang datang)'
+  - 'Akses terhad: #nazri (anak — kembali dari London), #megat (suami — jarang datang)'
   - 'Akses bersyarat: #faridah (isteri muda Megat, ibu tiri Nazri — Halimah keberatan, bukan menghalang; masuk hanya
     bila Megat hadir atau dijemput)'
   - 'Akses dilarang: jiran (kecuali waktu kenduri)'
@@ -542,47 +542,10 @@ lokasi:
     - Jiran lorong 2 bersebelahan
     asas: 'audit pola A31, peta v6: R132-R151 belakang-ke-belakang'
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang,
-                                Nazri pergi; sering sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
-                              nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat
-                                pecah tabu tertinggi
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      halimah: Rumah = rumah keluarga yang pecah — Megat sering tiada; hadir apabila pulang, Nazri pergi; sering
+        sendiri; Megat bermalam apabila pulang, lapar, rindu, tegang
+      nazri: Rumah = rumah ibu — kembali dari London, bilik lama kosong, ibu lapar; tempat pecah tabu tertinggi
   sejarah_kenangan:
   - 'CADANGAN: Rumah kayu peneroka Felda, tingkat atas tanah (rumah panggung), berhampiran lorong utama — rumah
     asal 1 bilik, ubah suai 5 bilik'

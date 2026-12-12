@@ -230,45 +230,9 @@ lokasi:
     faktor: []
     nota: 850 pelajar; koridor sibuk; dinding nipis
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan
-                                mewah; anak Dato' di ruang biasa
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      nazri: Asrama Amirah = dunia berbeza dari pangsapuri Maggie - asrama pelajar, bukan mewah; anak Dato' di ruang
+        biasa
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

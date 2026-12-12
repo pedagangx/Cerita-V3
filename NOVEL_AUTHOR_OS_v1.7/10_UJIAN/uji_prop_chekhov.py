@@ -36,7 +36,7 @@ for p in sorted(LOK.rglob('LOK-*.yaml')):
 
     fn = d.get('fungsi_naratif')
     lapis = 0
-    while isinstance(fn, dict) and set(fn) == {'jalan_cerita'}:
+    while isinstance(fn, dict) and isinstance(fn.get('jalan_cerita'), dict):
         fn = fn['jalan_cerita']
         lapis += 1
     if lapis:

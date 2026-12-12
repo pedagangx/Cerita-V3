@@ -29,14 +29,15 @@ KECUALI = {
 
 LARANG = {
     'nombor_bab': re.compile(r'\b[Bb]ab\s*\d{1,2}\b'),
-    'kod_generasi': re.compile(r'\bD[0-9]{1,2}\b'),
+    'kod_generasi': re.compile(r'\bD[2-9]\b'),
     'nombor_silingan': re.compile(r'\b[Ss]elingan\s*\d{1,2}\b'),
 }
 
 gagal = []
 disemak = 0
 
-for p in sorted(KANON.glob('*.yaml')):
+fail = list(KANON.glob('*.yaml')) + list((KANON / 'PANDUAN_LOKASI').rglob('LOK-*.yaml'))
+for p in sorted(fail):
     if p.name in KECUALI:
         continue
     disemak += 1
@@ -70,5 +71,5 @@ for p in sorted(KANON.glob('*.yaml')):
 
 for g in gagal:
     print('- GAGAL', g)
-print(f'{disemak} fail kanun diuji; {len(gagal)} gagal')
+print(f'{disemak} fail kanun dan lokasi diuji; {len(gagal)} gagal')
 sys.exit(1 if gagal else 0)

@@ -72,13 +72,13 @@ hasil:
   ringkas: 2 prop chekhov dalam 2 lokasi disemak; 0 gagal; 23 lokasi tanpa prop (amaran)
 - skrip: uji_rujukan_id.py
   lulus: true
-  ringkas: 41 ID; 0 gagal; 16 amaran
+  ringkas: 41 ID; 0 gagal; 21 amaran
 - skrip: uji_rutin_pelaku.py
   lulus: true
   ringkas: 0 gagal
 - skrip: uji_satu_rumah.py
   lulus: true
-  ringkas: 17 fail kanun diuji; 0 gagal
+  ringkas: 42 fail kanun dan lokasi diuji; 0 gagal
 - skrip: uji_status_berfasa.py
   lulus: true
   ringkas: 41 dosier disemak; 0 gagal; 17 amaran (002, 003, 004, 006, 016, 021, 022,

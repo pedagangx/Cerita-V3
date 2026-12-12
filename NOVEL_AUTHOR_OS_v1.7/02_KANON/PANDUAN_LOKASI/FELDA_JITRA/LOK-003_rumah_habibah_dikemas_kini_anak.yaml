@@ -515,47 +515,9 @@ lokasi:
     - Jiran teres bersebelahan di kiri dan kanan
     asas: 'audit pola A31, peta v6: R042 blok 1, 330 m'
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi
-                                di sebalik kemenyan
-                              nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin
-                                besar sebagai saksi
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      habibah: Rumah = rumah arwah suami, rumah warak - tetapi juga ruang dahaga tersembunyi di sebalik kemenyan
+      nazri: Rumah = rumah janda warak - kontras zahir (suci) vs batin (dahaga); cermin besar sebagai saksi
   sejarah_kenangan:
   - 'CADANGAN: Rumah kayu peneroka Felda sederhana, di Lorong 1 Blok 1, pokok rambutan di halaman — rumah asal 1
     bilik, ubah suai 4 bilik'

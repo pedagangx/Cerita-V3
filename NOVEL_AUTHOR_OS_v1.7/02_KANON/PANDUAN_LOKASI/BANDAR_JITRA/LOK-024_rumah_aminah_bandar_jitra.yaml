@@ -183,7 +183,7 @@ lokasi:
         ruang: BA1
       - nama: gayung
         ruang: BA1
-    had_akses: Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095
+    had_akses: Katil kahwin tidak dimasuki pada malam pertama — kanun 095
   prop:
     ada:
     - nama: sofa kulit keras
@@ -352,7 +352,7 @@ lokasi:
   bilik_dan_penghuni:
   - ruang: B1
     fasa_1_1996: Aminah dan suami
-    nota: Katil kahwin tidak dimasuki dalam Bab 09
+    nota: Katil kahwin tidak dimasuki pada malam pertama
   - ruang: B2
     fasa_1_1996: Kosong
   garis_pandang:
@@ -366,47 +366,11 @@ lokasi:
     faktor: []
     nota: Rumah bertingkap depan terus ke jalan; suami ustaz boleh pulang; jiran guru mengenal kereta
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek
-                            tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
-                            per_watak:
-                              aminah: pemilik ruang, guru yang tidur dengan murid
-                              nazri: tetamu lelaki di rumah guru
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    jalan_cerita: Lokasi subuh berjemaah selepas malam pertama; benih tarik brek
+    tema: Rumah kahwin ustazah = cas tabu tertinggi sekolah
+    per_watak:
+      aminah: pemilik ruang, guru yang tidur dengan murid
+      nazri: tetamu lelaki di rumah guru
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

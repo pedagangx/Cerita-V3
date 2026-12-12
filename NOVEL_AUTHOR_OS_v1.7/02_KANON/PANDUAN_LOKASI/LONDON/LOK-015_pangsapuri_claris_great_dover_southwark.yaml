@@ -173,48 +173,12 @@ lokasi:
     faktor: []
     nota: Bangunan sama LOK-013; jiran; koridor awam
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
-                              claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding
-                                nipis, Marcus mungkin datang
-                              nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat
-                                di ruang pelajar; bau parfum mahal di bantal
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      marcus: Pangsapuri Claris = wilayahnya - tetapi bukan wilayah yang selamat dari khianat
+      claris: Pangsapuri = ruang elit yang dikawal - jenama, status, cermin; tetapi dinding nipis, Marcus mungkin
+        datang
+      nazri: Pangsapuri Claris = keintiman dengan musuh - keghairahan terlarang khianat di ruang pelajar; bau parfum
+        mahal di bantal
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

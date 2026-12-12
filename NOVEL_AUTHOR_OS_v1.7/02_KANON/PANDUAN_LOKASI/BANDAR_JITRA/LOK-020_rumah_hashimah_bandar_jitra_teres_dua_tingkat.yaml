@@ -383,45 +383,8 @@ lokasi:
     faktor: []
     nota: Kedai jahitan di depan — pelanggan boleh datang; langsir berlapis tetapi nipis; jalan utama
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya,
-                              ilmu); ruang jahitan malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang
-                              sunyi yang berasingan dari dunia luar
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    jalan_cerita: rumah keluarga Hashimah; kedai jahitan = alasan Nazri datang (kain, kebaya, ilmu); ruang jahitan
+      malam = bilik rahsia apabila mesin berhenti; tingkat atas = ruang sunyi yang berasingan dari dunia luar
   sejarah_kenangan:
   - 'CADANGAN: Tingkat bawah, ruang depan = kedai jahitan separa terbuka: meja jahit Singer lama + mesin overlock,
     manekin separuh badan, rak kain batik/kebaya, cermin penuh badan'

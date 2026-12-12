@@ -160,8 +160,8 @@ lokasi:
     - Sejuk AC berlawan panas badan (dua-dua peluh walau bilik sejuk)
   akses:
   - Tetamu berdaftar sahaja (kunci bilik)
-  - Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)
-  - Farah + rakan perempuan sebilik (D2-D3, trip motivasi)
+  - Nazri + rakan lelaki sebilik (trip motivasi)
+  - Farah + rakan perempuan sebilik (trip motivasi)
   - Guru pengiring (pegang senarai nama — tiada bimbit, koordinasi kertas)
   pintu_keluar:
   - 1. Pintu bilik — berkunci dari dalam + rantai keselamatan era (koridor di luar)
@@ -181,46 +181,9 @@ lokasi:
     faktor: []
     nota: Hotel 2 bintang — dinding nipis; koridor lalu; resepsi bawah; bilik berkunci kad
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan
-                              polaroid (4 gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang)
-                              = GAS ruang awam bersebelahan ruang privat; jarak pertama mereka dari semua orang
-                              yang kenal mereka
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    jalan_cerita: Katil betul PERTAMA Nazri + Farah (katil hotel — bukan sofa rumah); kenang-kenangan polaroid (4
+      gambar — 102+104); beat koridor (ketakutan) lawan beat tingkap (teransang) = GAS ruang awam bersebelahan ruang
+      privat; jarak pertama mereka dari semua orang yang kenal mereka
   sejarah_kenangan:
   - 'CADANGAN: Bangunan 3 tingkat tepi jalan Georgetown — stucco lama, papan tanda neon separa pudar, tiada nama
     kanun (hotel generik)'

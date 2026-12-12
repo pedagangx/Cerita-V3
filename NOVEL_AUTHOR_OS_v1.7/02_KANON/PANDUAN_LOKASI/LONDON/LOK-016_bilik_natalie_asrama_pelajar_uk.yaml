@@ -190,47 +190,11 @@ lokasi:
     faktor: []
     nota: Bilik ~10 m2; jiran dinding; bilik air kongsi
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan
-                                dara, tempat dendam bermula
-                              nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat
-                                dia ambil dara Natalie, tempat dia mula berkuasa
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      natalie: Bilik = ruang mahasiswa terdesak — kopi, rokok, buku; kini tempat kehilangan dara, tempat dendam
+        bermula
+      nazri: Bilik Natalie = bilik kecil, murah, bukan mewah — kontras dengan Maggie; tempat dia ambil dara Natalie,
+        tempat dia mula berkuasa
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

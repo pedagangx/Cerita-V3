@@ -1,0 +1,4093 @@
+{
+ "02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml",
+  "bait": 11269,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-001",
+    "petikan": "WATAK-001"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-001",
+    "petikan": "WATAK-001"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-024",
+    "petikan": "Najmuddin (WATAK-024), Najmi (WATAK-025), Naimah (WATAK-006)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-025",
+    "petikan": "Najmuddin (WATAK-024), Najmi (WATAK-025), Naimah (WATAK-006)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-006",
+    "petikan": "Najmuddin (WATAK-024), Najmi (WATAK-025), Naimah (WATAK-006)"
+   },
+   {
+    "medan": "watak.keluarga.nenek",
+    "id": "WATAK-002",
+    "petikan": "Nek Odah (WATAK-002) — ibu Halimah"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml",
+  "bait": 9766,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-002",
+    "petikan": "WATAK-002"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-002",
+    "petikan": "WATAK-002"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-034",
+    "petikan": "Janda (arwah suami: Haji Nordin, WATAK-034)"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.anak.1",
+    "id": "WATAK-023",
+    "petikan": "Hashimah (WATAK-023)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-003_HALIMAH.yaml",
+  "bait": 8185,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [
+   {
+    "medan": "watak.tempat_tinggal",
+    "petikan": "R132 Felda Jitra; rumah kayu varian 2 lima bilik. Megat suami Halimah dan bermalam di bilik utama apabila pulang. Jarak "
+   },
+   {
+    "medan": "watak.rutin_mingguan",
+    "petikan": "Rabu dan Sabtu pagi ke rumah Nek Odah (R001) sebelum ke pasar; Sabtu pagi ke pasar beli barang dapur, ikan dan daging; s"
+   },
+   {
+    "medan": "watak.rutin_mingguan",
+    "petikan": "Rabu dan Sabtu pagi ke rumah Nek Odah (R001) sebelum ke pasar; Sabtu pagi ke pasar beli barang dapur, ikan dan daging; s"
+   }
+  ],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-003",
+    "petikan": "WATAK-003"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-003",
+    "petikan": "WATAK-003"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-032",
+    "petikan": "Masih berkahwin dengan Megat (WATAK-032, berasingan) — Megat berulang: 2 malam seminggu di rumah ini (Selasa dan Khamis)"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-033",
+    "petikan": "Masih berkahwin dengan Megat (WATAK-032, berasingan) — Megat berulang: 2 malam seminggu di rumah ini (Selasa dan Khamis)"
+   },
+   {
+    "medan": "watak.keadaan_perkahwinan.suami",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   },
+   {
+    "medan": "watak.keluarga.suami",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   },
+   {
+    "medan": "watak.keluarga.anak.0.nama",
+    "id": "WATAK-024",
+    "petikan": "Najmuddin (WATAK-024)"
+   },
+   {
+    "medan": "watak.keluarga.anak.1.nama",
+    "id": "WATAK-025",
+    "petikan": "Najmi (WATAK-025)"
+   },
+   {
+    "medan": "watak.keluarga.anak.2.nama",
+    "id": "WATAK-006",
+    "petikan": "Naimah (WATAK-006)"
+   },
+   {
+    "medan": "watak.keluarga.anak.3.nama",
+    "id": "WATAK-001",
+    "petikan": "Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-002",
+    "petikan": "Nek Odah (WATAK-002)"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-002",
+    "petikan": "Nek Odah (WATAK-002)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-004_ROZITA.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-004_ROZITA.yaml",
+  "bait": 11881,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [
+   {
+    "medan": "watak.jarak_rumah",
+    "petikan": "R003 bersebelahan R001; boleh melihat pintu depan dan akses lorong belakang R001, tetapi tidak boleh melihat tingkap B2 "
+   },
+   {
+    "medan": "watak.jarak_rumah",
+    "petikan": "R003 bersebelahan R001; boleh melihat pintu depan dan akses lorong belakang R001, tetapi tidak boleh melihat tingkap B2 "
+   },
+   {
+    "medan": "watak.jarak_rumah",
+    "petikan": "R003 bersebelahan R001; boleh melihat pintu depan dan akses lorong belakang R001, tetapi tidak boleh melihat tingkap B2 "
+   },
+   {
+    "medan": "watak.jarak_rumah",
+    "petikan": "R003 bersebelahan R001; boleh melihat pintu depan dan akses lorong belakang R001, tetapi tidak boleh melihat tingkap B2 "
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. P"
+   }
+  ],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-004",
+    "petikan": "WATAK-004"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-004",
+    "petikan": "WATAK-004"
+   },
+   {
+    "medan": "watak.keluarga.suami",
+    "id": "WATAK-028",
+    "petikan": "Lokman (WATAK-028)"
+   },
+   {
+    "medan": "watak.keluarga.adik_dan_ipar.anak_mereka",
+    "id": "WATAK-041",
+    "petikan": "Hajar binti Zulkifli (WATAK-041)"
+   },
+   {
+    "medan": "watak.keadaan_perkahwinan.suami",
+    "id": "WATAK-028",
+    "petikan": "Lokman (WATAK-028)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-005_HABIBAH.yaml",
+  "bait": 12180,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [
+   {
+    "medan": "watak.peranan.0",
+    "petikan": "penghuni R042 (Blok 1/Lorong 1); mengunjungi R001 untuk rawatan"
+   },
+   {
+    "medan": "watak.peranan.0",
+    "petikan": "penghuni R042 (Blok 1/Lorong 1); mengunjungi R001 untuk rawatan"
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.psikologi_intim.dorongan_yang_membuka",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.nota_pembezaan_erangan",
+    "petikan": "Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R0"
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.isyarat_senyap",
+    "petikan": "abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. "
+   },
+   {
+    "medan": "watak.rutin_mingguan",
+    "petikan": "Tidak tentu. Di rumah, mengutip sewa, berkebun bunga; sesekali ke R001."
+   }
+  ],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-005",
+    "petikan": "WATAK-005"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-005",
+    "petikan": "WATAK-005"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-029",
+    "petikan": "Janda; bakal berkahwin ~Julai 1996 dengan Jalil (WATAK-029) — isteri kedua, restu keluarga semua"
+   },
+   {
+    "medan": "watak.keluarga.status",
+    "id": "WATAK-029",
+    "petikan": "bakal berkahwin ~Julai 1996 dengan Jalil (WATAK-029 — isteri kedua)"
+   },
+   {
+    "medan": "watak.keluarga.nota_anak",
+    "id": "WATAK-012",
+    "petikan": "Tiga anak arwah Latiff: lelaki sulung ~18/1978, Normah (WATAK-012) 15/1980, lelaki bongsu ~12/1984. Anak ke-4 ialah Anis"
+   },
+   {
+    "medan": "watak.keluarga.anak_keempat.bapa",
+    "id": "WATAK-029",
+    "petikan": "WATAK-029 Jalil"
+   },
+   {
+    "medan": "watak.keluarga.suami_arwah.hubungan",
+    "id": "WATAK-029",
+    "petikan": "abang kandung Jalil (WATAK-029) — maka Jalil ialah bekas abang ipar"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-012",
+    "petikan": "Normah (WATAK-012)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-006_NAIMAH.yaml",
+  "bait": 6135,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [
+   {
+    "medan": "watak.rutin_mingguan",
+    "petikan": "Setiap pagi datang rumah Halimah bersarapan bersama ibunya, kecuali Rabu dan Sabtu (bila Halimah ke R001); kadangkala Wa"
+   }
+  ],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-006",
+    "petikan": "WATAK-006"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-006",
+    "petikan": "WATAK-006"
+   },
+   {
+    "medan": "watak.keadaan_perkahwinan.suami",
+    "id": "WATAK-027",
+    "petikan": "Salim (WATAK-027)"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-024",
+    "petikan": "Najmuddin (WATAK-024), Najmi (WATAK-025), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-025",
+    "petikan": "Najmuddin (WATAK-024), Najmi (WATAK-025), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-001",
+    "petikan": "Najmuddin (WATAK-024), Najmi (WATAK-025), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-007_WAHIDA.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-007_WAHIDA.yaml",
+  "bait": 7549,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-007",
+    "petikan": "WATAK-007"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-007",
+    "petikan": "WATAK-007"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-024",
+    "petikan": "Berkahwin dengan Najmuddin (WATAK-024) — nikah November 1996; tinggal di LOK-007 selepas nikah"
+   },
+   {
+    "medan": "watak.kehidupan_bukan_seks.harian_pranikah",
+    "id": "WATAK-023",
+    "petikan": "Membantu ayah di rumah; Selasa dan Khamis petang belajar menjahit dengan Hashimah (WATAK-023) — menghubungkan dua keluar"
+   },
+   {
+    "medan": "watak.keadaan_hati.perangkap",
+    "id": "WATAK-024",
+    "petikan": "BELUM berlaku pada B1. Ditangkap khalwat oleh bapanya sendiri dan dikahwinkan dengan Najmuddin (WATAK-024, abang sulung "
+   },
+   {
+    "medan": "watak.keadaan_hati.suami",
+    "id": "WATAK-024",
+    "petikan": "Najmuddin bin Megat (WATAK-024) — hanya selepas nikah B2"
+   },
+   {
+    "medan": "watak.keluarga.bapa.nama",
+    "id": "WATAK-035",
+    "petikan": "Haji Osman bin Salleh (WATAK-035)"
+   },
+   {
+    "medan": "watak.keluarga.suami",
+    "id": "WATAK-024",
+    "petikan": "Najmuddin (WATAK-024) — bakal, B2"
+   },
+   {
+    "medan": "watak.bapa.nama",
+    "id": "WATAK-035",
+    "petikan": "Haji Osman bin Salleh (WATAK-035)"
+   }
+  ],
+  "kosong": [
+   "watak.kosa_intim_dialog.istilah"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-008_ROHANI.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-008_ROHANI.yaml",
+  "bait": 15371,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-008",
+    "petikan": "WATAK-008"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-008",
+    "petikan": "WATAK-008"
+   },
+   {
+    "medan": "watak.signature_seks.butir.4",
+    "id": "WATAK-037",
+    "petikan": "harijadi 18 Jun (082): HOTEL Bandar Jitra** — 18 Jun hari sukan sekolah, Nazri pingat emas 100m pecut; celebrate di Band"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-009_AMINAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-009_AMINAH.yaml",
+  "bait": 11494,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-009",
+    "petikan": "WATAK-009"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-009",
+    "petikan": "WATAK-009"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml",
+  "bait": 12387,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-010",
+    "petikan": "WATAK-010"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-010",
+    "petikan": "WATAK-010"
+   }
+  ],
+  "kosong": [
+   "watak.kosa_intim_dialog.istilah"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-011_SALINA.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-011_SALINA.yaml",
+  "bait": 3560,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-011",
+    "petikan": "WATAK-011"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-011",
+    "petikan": "WATAK-011"
+   },
+   {
+    "medan": "watak.keluarga.ibu_tiri",
+    "id": "WATAK-006",
+    "petikan": "Naimah (WATAK-006)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-027",
+    "petikan": "Salim (WATAK-027)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-027",
+    "petikan": "Salim (WATAK-027)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-012_NORMAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-012_NORMAH.yaml",
+  "bait": 4620,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [
+   {
+    "medan": "watak.peranan_cerita",
+    "petikan": "anak perempuan Habibah; 15 tahun; tinggal di rumah Habibah (rumah Habibah) bersama ibu dan dua adik-beradik lelaki; peng"
+   },
+   {
+    "medan": "watak.peranan_cerita",
+    "petikan": "anak perempuan Habibah; 15 tahun; tinggal di rumah Habibah (rumah Habibah) bersama ibu dan dua adik-beradik lelaki; peng"
+   }
+  ],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-012",
+    "petikan": "WATAK-012"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-012",
+    "petikan": "WATAK-012"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-005",
+    "petikan": "Habibah (WATAK-005)"
+   },
+   {
+    "medan": "watak.sejarah_pendaratan.nota",
+    "id": "WATAK-003",
+    "petikan": "Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Hashimah. Nama Hashimah kini dipakai oleh ad"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-005",
+    "petikan": "Habibah (WATAK-005)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-013_MARGARET_HARRINGTON.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-013_MARGARET_HARRINGTON.yaml",
+  "bait": 4430,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-013",
+    "petikan": "WATAK-013"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-013",
+    "petikan": "WATAK-013"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-014_SOPHIA_CLARKE.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-014_SOPHIA_CLARKE.yaml",
+  "bait": 3472,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-014",
+    "petikan": "WATAK-014"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-014",
+    "petikan": "WATAK-014"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-015_NUR_AMIRAH_BINTI_RAZALI.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-015_NUR_AMIRAH_BINTI_RAZALI.yaml",
+  "bait": 4469,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-015",
+    "petikan": "WATAK-015"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-015",
+    "petikan": "WATAK-015"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-037",
+    "petikan": "Dato' Razali (WATAK-037)"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-022",
+    "petikan": "Datin Mariana (WATAK-022)"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-022",
+    "petikan": "Datin Mariana (WATAK-022)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-037",
+    "petikan": "Dato' Razali (WATAK-037)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-016_ROSLINA_BINTI_AHMAD.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-016_ROSLINA_BINTI_AHMAD.yaml",
+  "bait": 6518,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-016",
+    "petikan": "WATAK-016"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-016",
+    "petikan": "WATAK-016"
+   },
+   {
+    "medan": "watak.suami.nota",
+    "id": "WATAK-031",
+    "petikan": "Latar sahaja; tiada kad watak; tiada adegan bersamanya. Nama dipilih kerana \"Hafiz bin Osman\" bertembung dengan WATAK-03"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-017_ANGELA_OKONKWO.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-017_ANGELA_OKONKWO.yaml",
+  "bait": 2483,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-017",
+    "petikan": "WATAK-017"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-017",
+    "petikan": "WATAK-017"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-018_YUKI_TANAKA.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-018_YUKI_TANAKA.yaml",
+  "bait": 2278,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-018",
+    "petikan": "WATAK-018"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-018",
+    "petikan": "WATAK-018"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-019_CLARISSA_TAN.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-019_CLARISSA_TAN.yaml",
+  "bait": 2420,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-019",
+    "petikan": "WATAK-019"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-019",
+    "petikan": "WATAK-019"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-020_NATALIE_GOH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-020_NATALIE_GOH.yaml",
+  "bait": 2327,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-020",
+    "petikan": "WATAK-020"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-020",
+    "petikan": "WATAK-020"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml",
+  "bait": 4536,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-021",
+    "petikan": "WATAK-021"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-021",
+    "petikan": "WATAK-021"
+   },
+   {
+    "medan": "watak.peranan.0",
+    "id": "WATAK-015",
+    "petikan": "kakak Amirah (WATAK-015)"
+   },
+   {
+    "medan": "watak.peranan.1",
+    "id": "WATAK-037",
+    "petikan": "anak sulung keluarga Dato' Razali (WATAK-037) dan Datin Mariana (WATAK-022)"
+   },
+   {
+    "medan": "watak.peranan.1",
+    "id": "WATAK-022",
+    "petikan": "anak sulung keluarga Dato' Razali (WATAK-037) dan Datin Mariana (WATAK-022)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-037",
+    "petikan": "Dato' Razali (WATAK-037)"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-022",
+    "petikan": "Datin Mariana (WATAK-022)"
+   },
+   {
+    "medan": "watak.keluarga.adik",
+    "id": "WATAK-015",
+    "petikan": "Amirah (WATAK-015)"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-022",
+    "petikan": "Datin Mariana (WATAK-022)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-037",
+    "petikan": "Dato' Razali (WATAK-037)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-022_DATIN_MARIANA.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-022_DATIN_MARIANA.yaml",
+  "bait": 3039,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-022",
+    "petikan": "WATAK-022"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-022",
+    "petikan": "WATAK-022"
+   },
+   {
+    "medan": "watak.keluarga.suami",
+    "id": "WATAK-037",
+    "petikan": "Dato' Razali (WATAK-037)"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-015",
+    "petikan": "Amirah (WATAK-015)"
+   },
+   {
+    "medan": "watak.keluarga.anak.1",
+    "id": "WATAK-021",
+    "petikan": "Alia (WATAK-021)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-023_HASHIMAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-023_HASHIMAH.yaml",
+  "bait": 8273,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-023",
+    "petikan": "WATAK-023"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-023",
+    "petikan": "WATAK-023"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-002",
+    "petikan": "Nek Odah (WATAK-002)"
+   },
+   {
+    "medan": "watak.keluarga.kakak",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.suami",
+    "id": "WATAK-030",
+    "petikan": "Rashid bin Manaf (WATAK-030), pemandu lori jarak jauh"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-038",
+    "petikan": "Aisyah (WATAK-038)"
+   },
+   {
+    "medan": "watak.keluarga.anak.1",
+    "id": "WATAK-040",
+    "petikan": "Balqis (WATAK-040)"
+   },
+   {
+    "medan": "watak.sejarah_pendaratan.nota",
+    "id": "WATAK-010",
+    "petikan": "Pertukaran nama 29 Nov 2026 (arahan pengarang): watak ini dahulunya bernama Normah. Pengarang mahu adik Halimah bernama "
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-002",
+    "petikan": "Nek Odah (WATAK-002)"
+   }
+  ],
+  "kosong": [
+   "watak.panggilan.larangan"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-024_NAJMUDDIN.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-024_NAJMUDDIN.yaml",
+  "bait": 2672,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-024",
+    "petikan": "WATAK-024"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-024",
+    "petikan": "WATAK-024"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-007",
+    "petikan": "Berkahwin dengan Wahida (WATAK-007) — nikah November 1996; menutup malu selepas bapa Wahida syak"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-006",
+    "petikan": "Naimah (WATAK-006), Najmi (WATAK-025), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-025",
+    "petikan": "Naimah (WATAK-006), Najmi (WATAK-025), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-001",
+    "petikan": "Naimah (WATAK-006), Najmi (WATAK-025), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.nenek",
+    "id": "WATAK-002",
+    "petikan": "Nek Odah (WATAK-002)"
+   },
+   {
+    "medan": "watak.keluarga.isteri",
+    "id": "WATAK-007",
+    "petikan": "Wahida (WATAK-007) — hanya selepas B2"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-025_NAJMI.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-025_NAJMI.yaml",
+  "bait": 2329,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-025",
+    "petikan": "WATAK-025"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-025",
+    "petikan": "WATAK-025"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-026",
+    "petikan": "Bertunang dengan Suraya (WATAK-026)"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-006",
+    "petikan": "Naimah (WATAK-006), Najmuddin (WATAK-024), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-024",
+    "petikan": "Naimah (WATAK-006), Najmuddin (WATAK-024), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-001",
+    "petikan": "Naimah (WATAK-006), Najmuddin (WATAK-024), Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.nenek",
+    "id": "WATAK-002",
+    "petikan": "Nek Odah (WATAK-002)"
+   },
+   {
+    "medan": "watak.keluarga.tunang",
+    "id": "WATAK-026",
+    "petikan": "Suraya (WATAK-026)"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032)"
+   },
+   {
+    "medan": "watak.status_b1",
+    "id": "WATAK-026",
+    "petikan": "Bertunang dengan Suraya (WATAK-026); pertunangan berjalan sepanjang B1."
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-026_SURAYA.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-026_SURAYA.yaml",
+  "bait": 2672,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-026",
+    "petikan": "WATAK-026"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-026",
+    "petikan": "WATAK-026"
+   },
+   {
+    "medan": "watak.peranan.0",
+    "id": "WATAK-025",
+    "petikan": "tunang Najmi (WATAK-025)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-027_SALIM.yaml",
+  "bait": 2453,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-027",
+    "petikan": "WATAK-027"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-027",
+    "petikan": "WATAK-027"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-006",
+    "petikan": "Berkahwin dengan Naimah (WATAK-006)"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-011",
+    "petikan": "Salina (WATAK-011)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml",
+  "bait": 2663,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-028",
+    "petikan": "WATAK-028"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-028",
+    "petikan": "WATAK-028"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-004",
+    "petikan": "Berkahwin dengan Rozita (WATAK-004)"
+   },
+   {
+    "medan": "watak.keluarga.isteri",
+    "id": "WATAK-004",
+    "petikan": "Rozita (WATAK-004)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-029_JALIL.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-029_JALIL.yaml",
+  "bait": 3000,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-029",
+    "petikan": "WATAK-029"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-029",
+    "petikan": "WATAK-029"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-005",
+    "petikan": "Bakal berkahwin dengan Habibah (WATAK-005)"
+   },
+   {
+    "medan": "watak.keluarga.isteri_kedua",
+    "id": "WATAK-005",
+    "petikan": "Habibah (WATAK-005), nikah ~Julai 1996"
+   },
+   {
+    "medan": "watak.status_b1",
+    "id": "WATAK-005",
+    "petikan": "Bujang pada B1; bakal berkahwin dengan Habibah (WATAK-005) sebagai isteri kedua selepas restu keluarga, ~Julai 1996."
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-030_RASHID.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-030_RASHID.yaml",
+  "bait": 3652,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-030",
+    "petikan": "WATAK-030"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-030",
+    "petikan": "WATAK-030"
+   },
+   {
+    "medan": "watak.keluarga.isteri",
+    "id": "WATAK-023",
+    "petikan": "Hashimah (WATAK-023)"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-038",
+    "petikan": "Aisyah (WATAK-038)"
+   },
+   {
+    "medan": "watak.keluarga.anak.1",
+    "id": "WATAK-040",
+    "petikan": "Balqis (WATAK-040)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-031_HAFIZ.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-031_HAFIZ.yaml",
+  "bait": 1520,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-031",
+    "petikan": "WATAK-031"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-031",
+    "petikan": "WATAK-031"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml",
+  "bait": 4059,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-032",
+    "petikan": "WATAK-032"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-032",
+    "petikan": "WATAK-032"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-003",
+    "petikan": "Masih berkahwin dengan Halimah (WATAK-003) dan berkahwin dengan Faridah (WATAK-033) — poligami; bermalam 2 malam semingg"
+   },
+   {
+    "medan": "watak.status_hubungan",
+    "id": "WATAK-033",
+    "petikan": "Masih berkahwin dengan Halimah (WATAK-003) dan berkahwin dengan Faridah (WATAK-033) — poligami; bermalam 2 malam semingg"
+   },
+   {
+    "medan": "watak.hubungan_isteri.pertama",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003) — terbiar; sakit setiap kali seks kerana Megat tidak pandai."
+   },
+   {
+    "medan": "watak.hubungan_isteri.kedua",
+    "id": "WATAK-033",
+    "petikan": "Faridah (WATAK-033) — dikahwini kemudian; Megat banyak bersamanya."
+   },
+   {
+    "medan": "watak.keluarga.anak_dengan_halimah.0",
+    "id": "WATAK-024",
+    "petikan": "Najmuddin (WATAK-024)"
+   },
+   {
+    "medan": "watak.keluarga.anak_dengan_halimah.1",
+    "id": "WATAK-025",
+    "petikan": "Najmi (WATAK-025)"
+   },
+   {
+    "medan": "watak.keluarga.anak_dengan_halimah.2",
+    "id": "WATAK-006",
+    "petikan": "Naimah (WATAK-006)"
+   },
+   {
+    "medan": "watak.keluarga.anak_dengan_halimah.3",
+    "id": "WATAK-001",
+    "petikan": "Nazri (WATAK-001)"
+   },
+   {
+    "medan": "watak.keluarga.isteri.0",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.isteri.1",
+    "id": "WATAK-033",
+    "petikan": "Faridah (WATAK-033)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-033_FARIDAH.yaml",
+  "bait": 9553,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-033",
+    "petikan": "WATAK-033"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-033",
+    "petikan": "WATAK-033"
+   },
+   {
+    "medan": "watak.jadual_malam_nota",
+    "id": "WATAK-001",
+    "petikan": "lihat signature_seks.jadual_bersyarat; jadual fasa dalam WATAK-001"
+   },
+   {
+    "medan": "watak.keluarga.suami",
+    "id": "WATAK-032",
+    "petikan": "Megat (WATAK-032) — isteri kedua"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-034_HAJI_NORDIN.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-034_HAJI_NORDIN.yaml",
+  "bait": 2564,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-034",
+    "petikan": "WATAK-034"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-034",
+    "petikan": "WATAK-034"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-003",
+    "petikan": "Halimah (WATAK-003)"
+   },
+   {
+    "medan": "watak.keluarga.anak.1",
+    "id": "WATAK-023",
+    "petikan": "Hashimah (WATAK-023)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-035_HAJI_OSMAN.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-035_HAJI_OSMAN.yaml",
+  "bait": 2075,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-035",
+    "petikan": "WATAK-035"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-035",
+    "petikan": "WATAK-035"
+   },
+   {
+    "medan": "watak.peranan.0",
+    "id": "WATAK-007",
+    "petikan": "bapa Wahida (WATAK-007; tinggal bersama)"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-007",
+    "petikan": "Wahida (WATAK-007)"
+   }
+  ],
+  "kosong": [
+   "watak.stabil_rupa",
+   "watak.fizikal_intim"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-036_MARCUS_LIM.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-036_MARCUS_LIM.yaml",
+  "bait": 1928,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-036",
+    "petikan": "WATAK-036"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-036",
+    "petikan": "WATAK-036"
+   },
+   {
+    "medan": "watak.peranan.0",
+    "id": "WATAK-020",
+    "petikan": "anjing lap Natalie (WATAK-020)"
+   },
+   {
+    "medan": "watak.peranan.1",
+    "id": "WATAK-019",
+    "petikan": "kekasih Claris (WATAK-019)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-037_DATO_RAZALI.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-037_DATO_RAZALI.yaml",
+  "bait": 2168,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-037",
+    "petikan": "WATAK-037"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-037",
+    "petikan": "WATAK-037"
+   },
+   {
+    "medan": "watak.keluarga.anak.0",
+    "id": "WATAK-015",
+    "petikan": "Amirah (WATAK-015)"
+   },
+   {
+    "medan": "watak.keluarga.anak.1",
+    "id": "WATAK-021",
+    "petikan": "Nur Alia (WATAK-021)"
+   },
+   {
+    "medan": "watak.keluarga.isteri",
+    "id": "WATAK-022",
+    "petikan": "Datin Mariana (WATAK-022)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-038_AISYAH.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-038_AISYAH.yaml",
+  "bait": 6569,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-038",
+    "petikan": "WATAK-038"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-038",
+    "petikan": "WATAK-038"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-023",
+    "petikan": "Hashimah (WATAK-023)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-030",
+    "petikan": "Rashid (WATAK-030)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-040",
+    "petikan": "Balqis (WATAK-040)"
+   },
+   {
+    "medan": "watak.keluarga.suami",
+    "id": "WATAK-039",
+    "petikan": "Zamri (WATAK-039)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-030",
+    "petikan": "Rashid bin Manaf (WATAK-030)"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-023",
+    "petikan": "Hashimah (WATAK-023)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-039_ZAMRI.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-039_ZAMRI.yaml",
+  "bait": 2963,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-039",
+    "petikan": "WATAK-039"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-039",
+    "petikan": "WATAK-039"
+   },
+   {
+    "medan": "watak.keluarga.isteri",
+    "id": "WATAK-038",
+    "petikan": "Aisyah (WATAK-038)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-040_BALQIS.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-040_BALQIS.yaml",
+  "bait": 5513,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-040",
+    "petikan": "WATAK-040"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-040",
+    "petikan": "WATAK-040"
+   },
+   {
+    "medan": "watak.keluarga.ibu",
+    "id": "WATAK-023",
+    "petikan": "Hashimah (WATAK-023)"
+   },
+   {
+    "medan": "watak.keluarga.bapa",
+    "id": "WATAK-030",
+    "petikan": "Rashid (WATAK-030)"
+   },
+   {
+    "medan": "watak.keluarga.adik_beradik",
+    "id": "WATAK-038",
+    "petikan": "Aisyah (WATAK-038)"
+   },
+   {
+    "medan": "watak.bapa",
+    "id": "WATAK-030",
+    "petikan": "Rashid bin Manaf (WATAK-030)"
+   },
+   {
+    "medan": "watak.ibu",
+    "id": "WATAK-023",
+    "petikan": "Hashimah (WATAK-023)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_WATAK/WATAK-041_HAJAR.yaml": {
+  "laluan": "02_KANON/PANDUAN_WATAK/WATAK-041_HAJAR.yaml",
+  "bait": 2666,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "id_dokumen",
+    "id": "WATAK-041",
+    "petikan": "WATAK-041"
+   },
+   {
+    "medan": "id_watak",
+    "id": "WATAK-041",
+    "petikan": "WATAK-041"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml",
+  "bait": 11861,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.28.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.29.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.30.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.31.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.32.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.33.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.34.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.35.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.36.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml",
+  "bait": 5621,
+  "status": "DILULUSKAN",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [
+   {
+    "medan": "lokasi.akses.1",
+    "petikan": "Farah + Nazri (Sabtu 18 Mei 1996, sesi 6:00ptg, baris belakang — Bab 08 D4)"
+   }
+  ],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.akses.1",
+    "petikan": "Farah + Nazri (Sabtu 18 Mei 1996, sesi 6:00ptg, baris belakang — Bab 08 D4)"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml",
+  "bait": 10349,
+  "status": "DILULUSKAN",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [
+   {
+    "medan": "lokasi.pelan_lantai.had_akses",
+    "petikan": "Katil kahwin tidak dimasuki dalam Bab 09 — kanun 095"
+   },
+   {
+    "medan": "lokasi.bilik_dan_penghuni.0.nota",
+    "petikan": "Katil kahwin tidak dimasuki dalam Bab 09"
+   }
+  ],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.10.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.11.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.25.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.26.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.27.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.28.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.29.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.30.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.31.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.32.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.33.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.34.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.35.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.36.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita",
+    "petikan": "Lokasi subuh berjemaah selepas malam pertama; benih D6 tarik brek"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml",
+  "bait": 4644,
+  "status": "DRAF",
+  "kuasa_rujukan": "KANUN",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml",
+  "bait": 14397,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.38.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.39.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.40.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.41.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.42.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.43.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.44.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.45.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.46.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.62.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [
+   {
+    "medan": "lokasi.nama_lokasi",
+    "petikan": "Rumah kayu peneroka Felda, hujung lorong, R001, Felda Jitra"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.had_akses",
+    "petikan": "Tingkap B2 hanya ke lorong belakang; tidak kelihatan dari R003"
+   },
+   {
+    "medan": "lokasi.ruang_bersebelahan.1",
+    "petikan": "Selatan: R003 Rozita, pusat 20.12 m"
+   },
+   {
+    "medan": "lokasi.pemetaan_lot.id_lot",
+    "petikan": "R001"
+   },
+   {
+    "medan": "lokasi.bilik_dan_penghuni.1.nota",
+    "petikan": "Tingkap barat, tidak kelihatan dari R003"
+   },
+   {
+    "medan": "lokasi.garis_pandang.tidak_nampak.0",
+    "petikan": "pintu dan tingkap R003"
+   }
+  ],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml",
+  "bait": 16530,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.10.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.11.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.39.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.40.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.41.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.42.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.43.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.44.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.45.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.46.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.47.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.57.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.58.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.59.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.62.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.63.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [
+   {
+    "medan": "lokasi.penerangan_fizikal.0",
+    "petikan": "Lot R003; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun."
+   },
+   {
+    "medan": "lokasi.ruang_bersebelahan.1",
+    "petikan": "Utara: R001 (Nek Odah), lot bersebelahan"
+   },
+   {
+    "medan": "lokasi.pemetaan_lot.id_lot",
+    "petikan": "R003"
+   },
+   {
+    "medan": "lokasi.bilik_dan_penghuni.0.nota",
+    "petikan": "Rumah bersebelahan R001"
+   },
+   {
+    "medan": "lokasi.garis_pandang",
+    "petikan": "Dari hadapan, Rozita boleh nampak akses depan R001; dari pintu belakang dia boleh nampak lorong belakang. Tingkap B2 Naz"
+   },
+   {
+    "medan": "lokasi.garis_pandang",
+    "petikan": "Dari hadapan, Rozita boleh nampak akses depan R001; dari pintu belakang dia boleh nampak lorong belakang. Tingkap B2 Naz"
+   },
+   {
+    "medan": "lokasi.risiko_intim.faktor.1",
+    "petikan": "R003 hanya 20 m selatan R001; laluan depan R001 terlihat"
+   },
+   {
+    "medan": "lokasi.risiko_intim.faktor.1",
+    "petikan": "R003 hanya 20 m selatan R001; laluan depan R001 terlihat"
+   },
+   {
+    "medan": "lokasi.risiko_intim.faktor.1",
+    "petikan": "R003 hanya 20 m selatan R001; laluan depan R001 terlihat"
+   },
+   {
+    "medan": "lokasi.risiko_intim.asas",
+    "petikan": "audit pola A31, geometri R003-R001 20 m"
+   },
+   {
+    "medan": "lokasi.risiko_intim.asas",
+    "petikan": "audit pola A31, geometri R003-R001 20 m"
+   }
+  ],
+  "watak": [
+   {
+    "medan": "lokasi.jeti_rujukan.dipakai",
+    "id": "WATAK-028",
+    "petikan": "Lokman (WATAK-028) keluar malam membeli ikan"
+   }
+  ],
+  "kosong": [
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml",
+  "bait": 15777,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.10.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.39.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.40.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.41.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.42.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.43.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.44.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.45.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.46.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.47.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.59.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.60.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [
+   {
+    "medan": "lokasi.penerangan_fizikal.0",
+    "petikan": "Lot R042; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun."
+   },
+   {
+    "medan": "lokasi.ruang_bersebelahan.1",
+    "petikan": "Utara: sempadan blok; selatan: R044"
+   },
+   {
+    "medan": "lokasi.pemetaan_lot.id_lot",
+    "petikan": "R042"
+   },
+   {
+    "medan": "lokasi.risiko_intim.faktor.2",
+    "petikan": "R042 330 m dari R001; jiran blok 1 tidak mengenal Nazri"
+   },
+   {
+    "medan": "lokasi.risiko_intim.faktor.2",
+    "petikan": "R042 330 m dari R001; jiran blok 1 tidak mengenal Nazri"
+   },
+   {
+    "medan": "lokasi.risiko_intim.asas",
+    "petikan": "audit pola A31, peta v6: R042 blok 1, 330 m"
+   }
+  ],
+  "watak": [],
+  "kosong": [
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml",
+  "bait": 6259,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml",
+  "bait": 6116,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml",
+  "bait": 17517,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [
+   {
+    "medan": "lokasi.akses.1",
+    "petikan": "Akses terhad: #nazri (anak — kembali dari London, Bab 01), #megat (suami — jarang datang)"
+   }
+  ],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.6.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.45.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.46.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.47.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.48.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.49.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.50.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.51.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.52.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.53.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.63.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [
+   {
+    "medan": "lokasi.bilik_dan_penghuni.1.nota",
+    "petikan": "Kediaman Naimah sendiri ialah R024"
+   }
+  ],
+  "watak": [],
+  "kosong": [
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml",
+  "bait": 13723,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.39.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.40.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.41.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.42.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.43.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.44.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.45.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.46.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.47.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.58.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [
+   {
+    "medan": "lokasi.penghuni.0",
+    "id": "WATAK-007",
+    "petikan": "Wahida (WATAK-007)"
+   },
+   {
+    "medan": "lokasi.penghuni.1",
+    "id": "WATAK-024",
+    "petikan": "Najmuddin (WATAK-024)"
+   }
+  ],
+  "kosong": [],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml",
+  "bait": 12053,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.10.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.11.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.12.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.13.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.14.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.15.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.16.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.17.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.18.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml",
+  "bait": 15915,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.5.perabot.10.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.39.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.40.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.41.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.42.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.43.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.44.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.45.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.46.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.47.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.57.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.58.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.60.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [
+   {
+    "medan": "lokasi.penerangan_fizikal.0",
+    "petikan": "Lot R024; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun."
+   },
+   {
+    "medan": "lokasi.pemetaan_lot.id_lot",
+    "petikan": "R024"
+   },
+   {
+    "medan": "lokasi.risiko_intim.faktor.1",
+    "petikan": "R024 194 m dari R001; jiran blok 2"
+   },
+   {
+    "medan": "lokasi.risiko_intim.faktor.1",
+    "petikan": "R024 194 m dari R001; jiran blok 2"
+   },
+   {
+    "medan": "lokasi.risiko_intim.asas",
+    "petikan": "audit pola A31, geometri R024-R001 194 m"
+   },
+   {
+    "medan": "lokasi.risiko_intim.asas",
+    "petikan": "audit pola A31, geometri R024-R001 194 m"
+   }
+  ],
+  "watak": [],
+  "kosong": [
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-010_belakang_rumah_halimah.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-010_belakang_rumah_halimah.yaml",
+  "bait": 8182,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml",
+  "bait": 13373,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml",
+  "bait": 10364,
+  "status": "DILULUSKAN",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.31.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.32.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.33.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.34.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.35.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.36.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.37.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.38.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.39.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml",
+  "bait": 13830,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.10.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.28.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.29.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.30.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.31.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.32.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.33.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.34.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.35.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.36.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.37.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.49.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml",
+  "bait": 10185,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.1.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susunan_lantai.bawah",
+    "petikan": "RT, D1, B2 stor, B3 bilik sewa, BA2 kongsi"
+   },
+   {
+    "medan": "lokasi.prop.ada.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.10.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.11.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.12.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.13.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.14.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.15.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.16.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.17.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.37.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.pelan_lantai.susun_atur.5.penghuni",
+   "lokasi.risiko_intim.faktor"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml",
+  "bait": 9578,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.3.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.12.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.13.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.14.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.15.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml",
+  "bait": 9194,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml",
+  "bait": 7784,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml",
+  "bait": 8191,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml",
+  "bait": 8616,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml",
+  "bait": 14118,
+  "status": "DILULUSKAN_DAN_DIKUNCI",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.id",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.0.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.1.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.2.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.3.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.4.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.5.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.6.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.7.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.8.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.pelan_lantai.susun_atur.4.perabot.9.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.30.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.31.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.32.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.33.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.34.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.35.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.36.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.37.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.38.ruang",
+    "petikan": "D1"
+   },
+   {
+    "medan": "lokasi.prop.ada.39.ruang",
+    "petikan": "D1"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ },
+ "02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml": {
+  "laluan": "02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml",
+  "bait": 7465,
+  "status": "DILULUSKAN",
+  "kuasa_rujukan": "KANON",
+  "tarikh_kelulusan": null,
+  "versi": null,
+  "bab": [],
+  "unit": [],
+  "D0x": [
+   {
+    "medan": "lokasi.akses.1",
+    "petikan": "Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)"
+   },
+   {
+    "medan": "lokasi.akses.1",
+    "petikan": "Nazri + rakan lelaki sebilik (D2-D3, trip motivasi)"
+   },
+   {
+    "medan": "lokasi.akses.2",
+    "petikan": "Farah + rakan perempuan sebilik (D2-D3, trip motivasi)"
+   },
+   {
+    "medan": "lokasi.akses.2",
+    "petikan": "Farah + rakan perempuan sebilik (D2-D3, trip motivasi)"
+   }
+  ],
+  "R0x": [],
+  "watak": [],
+  "kosong": [
+   "lokasi.risiko_intim.faktor",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.per_watak",
+   "lokasi.fungsi_naratif.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.jalan_cerita.tema"
+  ],
+  "ada_sumber": false,
+  "id_sendiri": null
+ }
+}

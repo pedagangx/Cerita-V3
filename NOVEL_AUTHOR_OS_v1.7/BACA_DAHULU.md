@@ -13,9 +13,14 @@ Ini satu-satunya pintu masuk dokumen. Abaikan `ARAHAN_AI_v1.6.md`, `MULA_DI_SINI
 | Bahan | Lokasi |
 |---|---|
 | Watak | `02_KANON/PANDUAN_WATAK/` |
+| Induk watak (cermin) | `02_KANON/PANDUAN_WATAK.yaml` |
 | Lokasi | `02_KANON/PANDUAN_LOKASI/` |
 | Peta lokasi | `02_KANON/PANDUAN_LOKASI/PEMETAAN_LOKASI.yaml` |
 | Kontrak naratif | `01_PROJEK/KONTRAK_NARATIF.yaml` |
+| Ilmu warisan | `02_KANON/KANUN_ILMU.yaml` |
+| Hubungan (tangga, peringkat, hormat) | `02_KANON/KANUN_HUBUNGAN.yaml` |
+| Aturan adegan | `02_KANON/ATURAN_ADEGAN.yaml` |
+| Takwim dunia | `02_KANON/TAKWIM_DUNIA.yaml` |
 | Gaya dan laras | `03_GAYA/` |
 | Keadaan | `05_KEADAAN/` |
 
@@ -44,6 +49,14 @@ Sistem menggunakan Python 3 dan PyYAML. Jika perintah `python3` diguna pada sist
 | Detik cerita | Perubahan kecil dalam tindakan, emosi atau pengetahuan |
 | Pakej konteks | Sumber yang dipilih untuk satu tugas |
 | Laluan | Susunan bacaan, syarat dan destinasi bagi satu pencetus |
+
+## Peraturan kanun
+
+Satu fakta, satu rumah. Fakta disimpan dalam satu fail sahaja; fail lain merujuk. Cermin
+(mis. induk watak) dijana, bukan disunting tangan. Kanun tidak menyimpan nombor bab atau
+kod generasi lama; tarikh penjadualan adegan milik artifak plot.
+
+Fail dalam `_ARKIB` tidak dirujuk enjin. Buka hanya untuk sejarah atau arahan jelas.
 
 ## Had
 

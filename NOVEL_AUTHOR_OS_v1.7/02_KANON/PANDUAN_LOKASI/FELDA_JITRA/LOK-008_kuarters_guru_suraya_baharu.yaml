@@ -329,47 +329,11 @@ lokasi:
     faktor: []
     nota: Kuarters berkembar — guru sebelah boleh nampak; jauh dari pekan; tiada saksi melainkan jiran guru
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada,
-                                kesunyian; tempat rancang pengajaran, tempat privasi malam
-                              nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters;
-                                tempat pembukaan, tempat dekati guru
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      suraya: Kuarters = rumah guru — kemas, terkawal, tetapi sunyi; tunang jarang ada, kesunyian; tempat rancang
+        pengajaran, tempat privasi malam
+      nazri: Kuarters = rumah kakak tunang — Cikgu Suraya tegas di sekolah, lembut di kuarters; tempat pembukaan,
+        tempat dekati guru
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

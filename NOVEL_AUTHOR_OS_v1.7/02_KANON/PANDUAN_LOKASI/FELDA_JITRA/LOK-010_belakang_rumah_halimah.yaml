@@ -144,50 +144,13 @@ lokasi:
     faktor: []
     nota: Luar terbuka; pagar rendah tidak menghalang pandangan; jiran boleh lalu; tanah lembap
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            per_watak:
-                              halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang
-                                dia tanam, tempat dia cari kelembaman; kini tempat transgresi
-                              nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini
-                                tempat keghairahan terlarang luar dengan ibu — kenangan kanak-kanak bertukar menjadi
-                                dosa
-                              naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa
-                                yang berlaku di bawah rambutan malam
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    per_watak:
+      halimah: Halaman belakang = ruang kerja, ruang sunyi, ruang rambutan — pokok yang dia tanam, tempat dia cari
+        kelembaman; kini tempat transgresi
+      nazri: Halaman belakang = pokok rambutan masa kecil — petik buah, main tanah; kini tempat keghairahan terlarang
+        luar dengan ibu — kenangan kanak-kanak bertukar menjadi dosa
+      naimah: Halaman kakak = tempat datang sesekali, tempat bawa kuih — tidak sedar apa yang berlaku di bawah rambutan
+        malam
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.

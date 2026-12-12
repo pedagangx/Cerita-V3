@@ -1,3 +1,11 @@
+# Keluaran 1.7.0 — 12 Disember 2026
+
+KANUN_ILMU, KANUN_HUBUNGAN dan ATURAN_ADEGAN; gabungan lima fail; signature dan sponsor ke
+dosier; induk watak jadi cermin; sweep bab dan kod generasi; 31 guard (dulu 21 tidak
+dijalankan), 294 ujian, 0 gagal. Audit wakil 66 fail.
+
+---
+
 # Keluaran 1.6.0 — 6 Disember 2026
 
 Kawalan kelulusan, transaksi berjurnal, lima jenis keluaran, profil bacaan tugas dan keadaan sejarah ditambah. 259 semakan/ujian lulus (157 struktur warisan, 91 regresi baharu, 11 semakan keluaran). Penilaian model langsung belum dijalankan. Lihat [NOTA_KELUARAN_v1.6.md](07_ARTIFAK/30_DIGANTI_ATAU_DITAMATKAN/ORFANI_2026-12-11/akar_enjin/NOTA_KELUARAN_v1.6.md).
