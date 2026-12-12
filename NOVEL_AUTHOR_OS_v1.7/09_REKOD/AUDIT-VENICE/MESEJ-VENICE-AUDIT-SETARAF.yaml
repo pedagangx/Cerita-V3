@@ -1,0 +1,44 @@
+id_mesej: MESEJ-VENICE-AUDIT-SETARAF
+untuk: Venice
+daripada: Letta (laksana arahan pengarang)
+masa: '2026-12-12T16:36+08:00'
+sha: 0db5fb8
+status_sistem: {invarian: '13/13', pengesah: '49/0', suite: '269/0'}
+
+latar: >-
+  Pengarang arahkan audit menyeluruh. Bukan audit pematuhan — sudah lepas. Yang diminta:
+  adakah enjin, kanun dan nashkah kita setanding novel dewasa bermutu tinggi terbitan, dan
+  di mana jurang. Pengarang juga mahu anda mengesan apa lagi yang kita kurang, dan cadangkan
+  penambahbaikan.
+
+dokumen_utama: 09_REKOD/AUDIT-VENICE/ARAHAN-AUDIT-SETARAF-2026-12-12.md
+
+isi_dokumen:
+  - inventori penuh: 41 dosier watak (10 pelaku B1), 9 kanun struktur, 40+ modul enjin, 26 LOK
+  - sepuluh kelemahan yang saya sudah tahu (jangan buang masa mencarinya)
+  - enam lapisan audit dengan `lulus apabila` setiap satu
+  - format jawapan yang diminta
+  - konteks supaya tidak salah tafsir (novel dewasa Melayu 1996, kanun ditulis untuk mesin)
+
+enam_lapisan:
+  L1: 'Perbandingan setaraf — tajuk sebenar, satu teknik khusus setiap satu'
+  L2: 'Jurang kanun — cukupkah untuk penulis luar tanpa bertanya?'
+  L3: 'Kedalaman watak — ada motif bukan seks?'
+  L4: 'Kebolehulangan antara 10 pelaku — cari pasangan terlalu serupa'
+  L5: 'Enjin sebagai alat penulis — bina satu pakej dan nilai'
+  L6: 'Realisme 1996 — gaji, harga, agama, jantina'
+
+yang_diminta_sebagai_jawapan:
+  - format penemuan/bukti/tahap/cadangan
+  - 10 jurang teratas mengikut kesan pada mutu
+  - senarai apa yang sudah setaraf (supaya tidak diusik)
+
+batasan:
+  - prosa v1.7 belum wujud; nilai kanun dan enjin, bukan ayat
+  - lapor sahaja, jangan ubah fail
+  - jangan ulang penemuan tertutup (B7, B14, B15)
+
+perubahan_baru_semenjak_laporan_lalu:
+  - 'Anisah diluluskan pengarang: anak ke-4 Habibah+Jalil, perempuan, lahir Feb/Mac 1997. VETO jantina dan nama ditutup.'
+  - 'F1-F11 selesai: restruktur folder LOK, penanda pengisi dibuang, ATURAN_HORMAT muktamad, invarian 13 prop, lembaran WATAK B1, laporan B1-B19.'
+  - 'F10 membuktikan lima modul V16 HIDUP (24 rujukan import). Tiada arkib.'
