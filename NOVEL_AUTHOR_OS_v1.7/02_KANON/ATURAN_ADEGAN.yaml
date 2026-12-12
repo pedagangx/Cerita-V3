@@ -1,0 +1,91 @@
+id_dokumen: KANUN-ATURAN-ADEGAN
+status: DRAF
+kuasa_rujukan: KANON
+versi: 1.0.0
+asas: VA003 4.3; gabungan ATURAN_TAHAP_PANAS dan ATURAN_PENUTUP_BAB; anti-ulang daripada KANON_SIGNATURE (080)
+tujuan: 'Semua peraturan yang mengawal cara adegan dibina dalam satu tempat: aras panas dan pintunya, tiga cara
+  sah menutup bab, dan larangan pengulangan per-watak. Rujukan formula klimaks kekal di KONTRAK_NARATIF/SEKS-041v2.'
+senarai_sumber:
+- fail_asal: 02_KANON/ATURAN_TAHAP_PANAS.yaml
+  bait: 1377
+  id_dokumen_asal: ATURAN-TAHAP-PANAS
+  versi_asal: 1.1.0
+  status_asal: DRAF
+  penguncian: tiada (DRAF)
+- fail_asal: 02_KANON/ATURAN_PENUTUP_BAB.yaml
+  bait: 718
+  id_dokumen_asal: ATURAN-PENUTUP-BAB
+  versi_asal: 1.0.0
+  status_asal: DRAF
+  penguncian: tiada (DRAF)
+- fail_asal: 02_KANON/_ARKIB/2026-12-12/KANON_SIGNATURE_SEKS_WATAK.md (bahagian anti-ulang sahaja)
+  bait: 0
+  id_dokumen_asal: KEPUTUSAN-080/081
+  versi_asal: null
+  status_asal: dipindah
+  penguncian: keputusan pengarang 4 Dis 2026
+peraturan_gabungan:
+- Kandungan dua fail VERBATIM.
+- Anti-ulang disalin daripada KEPUTUSAN-080; signature per-watak kini di dosier.
+- Tiada rujukan bab dalam fail ini (VA003 2.3).
+seksyen_aras_panas:
+  tujuan: Menetapkan aras panas setiap adegan dan pintunya, tanpa melebihi janji novel.
+  medan_adegan:
+  - aras_panas
+  - pintu
+  - sebab_kraf
+  skala_aras:
+    1: tiada sentuhan; kehadiran sahaja
+    2: sentuhan tidak intim; perhatian tubuh
+    3: separuh intim; berhenti sebelum puncak
+    4: intim penuh; satu puncak
+    5: intim penuh; formula klimaks penuh (SEKS-041v2)
+  pintu:
+    terbuka: adegan boleh berlanjut ke aras lebih tinggi
+    separa: ada halangan separa; berhenti di tengah
+    tertutup: adegan tamat pada aras ini
+  peraturan:
+  - aras_panas <= janji_panas novel (KONTRAK_NARATIF)
+  - Setiap adegan mesti ada sebab_kraf, bukan sekadar nombor
+  - Aras 5 memakai formula SEKS-041v2 penuh
+  - Pintu separa mesti ada jagaan selepas
+  keutamaan_terhadap_kontrak:
+    sumber: G2 DISEMBER-PENUNGGU-005-G; mengutamakan dua kanun yang bercanggah
+    peraturan:
+    - 'Aras 4-5: KONTRAK_NARATIF mengatasi. Adegan diperincikan penuh, dipecah segmen 800.'
+    - 'Aras 1-3: ATURAN_TAHAP_PANAS mengatasi. Pintu tertutup atau separa dibenarkan.'
+    - Aras ditetapkan dalam ARC sebelum janaan, bukan semasa menulis.
+    - 'Pengesah mengesan campuran: adegan aras 1-3 yang ditulis penuh, atau aras 4-5 yang dikejapkan.'
+    sebab: Dua kanun benar pada skop berbeza; keutamaan mengikut aras mengelakkan tafsiran bebas.
+seksyen_penutup_bab:
+  tujuan: Tiga cara sah menutup bab. Setiap bab mesti memilih sekurang-kurangnya satu.
+  cara_sah:
+  - nama: Pergolakan baharu
+    maksud: sesuatu tercetus pada detik akhir
+  - nama: Soalan tergantung
+    maksud: pembaca tahu ada yang belum dijawab
+  - nama: Janji
+    maksud: watak berjanji atau pembaca dijanjikan peristiwa
+  peraturan:
+  - Satu bab boleh memakai lebih daripada satu cara; tidak boleh sifar.
+  - Callback kepada bab terdahulu: sekurang-kurangnya sekali setiap dua hingga tiga bab.
+  - Penutup tidak boleh menjadi ringkasan.
+  - Bab terakhir bahagian boleh menutup dengan jeda, bukan resolusi.
+seksyen_anti_ulang:
+  sumber: KEPUTUSAN-080 (kekal); dipindah daripada KANON_SIGNATURE
+  peraturan:
+  - 'PER-WATAK: watak sama + akta sama + lokasi sama = larangan.'
+  - 'Akta sama + lokasi BERBEZA = dibenarkan (contoh: blowjob bilik air kemudian katil).'
+  - Watak berbeza = bebas sepenuhnya.
+  - Taburan lokasi merentas cerita kekal di peringkat novel sebagai pelan, bukan peraturan adegan.
+  cara_semak: Sebelum menulis adegan, buka signature_seks dosier watak itu dan senarai adegan sedia ada pada lokasi
+    sama. Jika akta itu sudah berlaku di lokasi itu, ganti akta atau tukar lokasi.
+rujukan_formula:
+  fail: 01_PROJEK/KONTRAK_NARATIF.yaml
+  medan:
+  - formula_klimaks_wanita
+  - peraturan_adegan_seks
+  - klimaks_wanita
+  nota: Formula klimaks (bilangan posisi + 2) ialah rumah KONTRAK_NARATIF. Fail ini hanya mengawal aras dan penutup;
+    jangan salin formula ke sini.
+  keputusan: SEKS-041v2

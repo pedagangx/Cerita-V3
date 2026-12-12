@@ -199,7 +199,7 @@ keutamaan_aras_panas:
   sumber: G2 DISEMBER-PENUNGGU-005-G; mengutamakan dua kanun yang bercanggah
   peraturan:
   - 'Aras 4-5: KONTRAK_NARATIF mengatasi. Adegan diperincikan penuh, dipecah segmen 800.'
-  - 'Aras 1-3: ATURAN_TAHAP_PANAS mengatasi. Pintu tertutup atau separa dibenarkan.'
+  - 'Aras 1-3: ATURAN_ADEGAN.seksyen_aras_panas mengatasi. Pintu tertutup atau separa dibenarkan.'
   - Aras ditetapkan dalam ARC sebelum janaan, bukan semasa menulis.
   - 'Pengesah mengesan campuran: adegan aras 1-3 yang ditulis penuh, atau aras 4-5 yang dikejapkan.'
   sebab: Dua kanun benar pada skop berbeza; keutamaan mengikut aras mengelakkan tafsiran bebas.

@@ -2,48 +2,39 @@ id_dokumen: JENIS-BAB
 status: DRAF
 kuasa_rujukan: KANON
 versi: 1.0.0
-asas: G10 DISEMBER-PENUNGGU-005-G (jurang #9 audit setaraf)
-tujuan: >-
-  Empat jenis bab dan peraturan giliran. Tujuannya mengelak rentak seragam: bab tidak boleh
-  berbunyi sama bentuk berturut-turut.
+asas: G10 DISEMBER-PENUNGGU-005-G (jurang
+tujuan: 'Empat jenis bab dan peraturan giliran. Tujuannya mengelak rentak seragam: bab tidak boleh berbunyi sama
+  bentuk berturut-turut.'
 nota: Jenis ditetapkan dalam ARC sebelum menulis, bukan dipilih semasa.
-
 jenis:
   dialog_murni:
-    ciri: >-
-      Bab yang bergerak melalui pertukaran kata. Naratif minima: gerak badan, ruang, jeda.
-      Tujuan: konfrontasi, rundingan, perkenalan.
+    ciri: 'Bab yang bergerak melalui pertukaran kata. Naratif minima: gerak badan, ruang, jeda. Tujuan: konfrontasi,
+      rundingan, perkenalan.'
     panjang_lalai: sederhana hingga panjang
     risiko: melarat jika tiada halangan; setiap pertukaran mesti mengubah sesuatu
   deria_murni:
-    ciri: >-
-      Bab yang bergerak melalui deria dan ruang. Dialog minima. Tujuan: keterpesonaan,
-      penemuan tempat, kerja tangan.
+    ciri: 'Bab yang bergerak melalui deria dan ruang. Dialog minima. Tujuan: keterpesonaan, penemuan tempat, kerja
+      tangan.'
     panjang_lalai: pendek hingga sederhana
     risiko: jadi senarai jika tiada perubahan dalaman
   senyap:
-    ciri: >-
-      Bab dengan sedikit kata dan sedikit peristiwa. Tujuan: jeda selepas kejadian berat;
-      menunjukkan kos pada watak.
+    ciri: 'Bab dengan sedikit kata dan sedikit peristiwa. Tujuan: jeda selepas kejadian berat; menunjukkan kos pada
+      watak.'
     panjang_lalai: pendek
     risiko: bosan jika diletak selepas bab yang juga lambat
   peristiwa:
-    ciri: >-
-      Bab dengan satu kejadian besar. Tujuan: perubahan keadaan, kejutan, pendedahan.
+    ciri: 'Bab dengan satu kejadian besar. Tujuan: perubahan keadaan, kejutan, pendedahan.'
     panjang_lalai: sederhana
     risiko: gopoh jika tiada persediaan dalam bab sebelumnya
-
 peraturan_giliran:
-  - Dua bab jenis sama tidak berturut-turut, maksimum dua.
-  - Bab senyap tidak boleh selepas bab senyap.
-  - Bab dialog_murni berturut-turut mesti berbeza tempat.
-  - Selepas peristiwa berat, satu senyap atau deria_murni disyorkan.
-  - Jenis peristiwa tidak melebihi 1 dalam 4 bab.
-
+- Dua bab jenis sama tidak berturut-turut, maksimum dua.
+- Bab senyap tidak boleh selepas bab senyap.
+- Bab dialog_murni berturut-turut mesti berbeza tempat.
+- Selepas peristiwa berat, satu senyap atau deria_murni disyorkan.
+- Jenis peristiwa tidak melebihi 1 dalam 4 bab.
 kesan_ke_penutup_bab:
-  - "dialog_murni — penutup pada ayat tindakan, bukan pada kenyataan."
-  - "deria_murni — penutup pada objek yang berubah."
-  - "senyap — penutup pada jeda, tanpa rumusan."
-  - "peristiwa — penutup pada akibat yang belum selesai."
-
-rujukan: 02_KANON/ATURAN_PENUTUP_BAB.yaml
+- dialog_murni — penutup pada ayat tindakan, bukan pada kenyataan.
+- deria_murni — penutup pada objek yang berubah.
+- senyap — penutup pada jeda, tanpa rumusan.
+- peristiwa — penutup pada akibat yang belum selesai.
+rujukan: 02_KANON/ATURAN_ADEGAN.yaml#seksyen_penutup_bab

@@ -826,17 +826,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-02-KANON-ATURAN-PENUTUP-BAB-YAML
-  laluan_fail: 02_KANON/ATURAN_PENUTUP_BAB.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 03_GAYA/PANDUAN_PROSA_V170.md
-- id_dokumen: FAIL-02-KANON-ATURAN-TAHAP-PANAS-YAML
-  laluan_fail: 02_KANON/ATURAN_TAHAP_PANAS.yaml
+- id_dokumen: FAIL-02-KANON-ATURAN-ADEGAN-YAML
+  laluan_fail: 02_KANON/ATURAN_ADEGAN.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1726,6 +1717,24 @@ senarai_fail:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-ATURAN-HORMAT-YAML
   laluan_fail: 02_KANON/_ARKIB/2026-12-12/ATURAN_HORMAT.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-ATURAN-PENUTUP-BAB-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/ATURAN_PENUTUP_BAB.yaml
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/_ARKIB/BACA_DAHULU.md
+- id_dokumen: FAIL-02-KANON-ARKIB-2026-12-12-ATURAN-TAHAP-PANAS-YAML
+  laluan_fail: 02_KANON/_ARKIB/2026-12-12/ATURAN_TAHAP_PANAS.yaml
   kelas_kandungan: ARKIB
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
