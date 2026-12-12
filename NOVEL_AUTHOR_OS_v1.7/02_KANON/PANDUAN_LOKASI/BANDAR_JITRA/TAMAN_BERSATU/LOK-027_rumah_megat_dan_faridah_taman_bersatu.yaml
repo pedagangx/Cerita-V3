@@ -47,14 +47,18 @@ lokasi:
     - nama: dapur gas
       ruang: Dapur
     tiada:
-    - mesin basuh
+    - telefon bimbit
     - penyaman udara
-    - garaj berkunci
+    - mesin basuh
+    - mesin jahit
     sumber: A19 DISEMBER-PENUNGGU-005-D
   ciri_sensori:
-  - bunyi motosikal Megat menghampiri dari simpang taman
-  - dinding teres bersambung dengan jiran kedua-dua belah
-  - bau masakan jiran menembusi tingkap dapur
+    visual: dinding lateks putih, bingkai gambar perkahwinan di ruang tamu, langsir bunga
+    auditori: bunyi motosikal Megat dari simpang taman; radio kotak; kipas siling; jiran sebelah berbual
+    olfaktori: bau sabun cuci baju Faridah; minyak wangi murah; bau masakan jiran menembusi tingkap dapur
+    sentuhan: sarung sofa fabrik kesat; cadar kapas tebal; lantai simen berjubin sejuk
+    rasa: air sirap di meja tamu; kopi segera
+    era: 1996 — tiada telefon bimbit, tiada penyaman udara, tiada mesin basuh
   akses:
     depan: jalan taman bertar.
     belakang: pintu dapur ke lorong belakang sempit, terus ke jalan keluar.
@@ -103,3 +107,14 @@ lokasi:
   - Jangan tambah medan pengangkutan Nazri.
   - Jangan ubah jendela Selasa dan Khamis kerana jarak.
   status_migrasi: A19 DISEMBER-PENUNGGU-005-D
+  intim:
+    tapak_utama: Bilik utama — katil double, cadar bunga, langsir tebal
+    tapak_kedua: Ruang tamu — sofa, hanya bila hari terang dan langsir ditutup
+    pencahayaan: lampu meja sisi katil; mentol kuning
+    bunyi_latar: radio kotak di dapur jika dihidupkan; kipas siling
+    catatan: Bilik utama jadi pilihan kerana pintu boleh ditutup; ruang tamu terdedah pada pintu depan.
+  sumber_kanon:
+    peta: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
+    jadual: jadual_bermalam_megat — malam lain termasuk Ahad di rumah ini; Selasa dan Khamis di rumah Halimah
+    jendela: kanun tidak diubah oleh geografi; tiada logistik pengangkutan
+  status_kelulusan: DRAF — menunggu kelulusan pengarang

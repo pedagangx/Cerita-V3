@@ -26,14 +26,22 @@ watak:
   status_hubungan: Bakal berkahwin dengan Habibah (WATAK-005)
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
-  nama_pengisi: pengisi A18
   nama_panggilan: Pak Jalil
-  keluarga_terdahulu:
-    status: VETO — nilai lalai
-    isteri_pertama: meninggal dunia
-    anak:
-    - lelaki ~25
-    - perempuan ~22
-    tempat: Alor Setar, dengan keluarga isteri pertama
-    sumber: A24 DISEMBER-PENUNGGU-005-D
+  keluarga:
+    isteri_pertama:
+      status: meninggal dunia
+      anak:
+      - jantina: lelaki
+        umur_1996: 25
+        tinggal: Alor Setar, dengan keluarga isteri pertama
+      - jantina: perempuan
+        umur_1996: 22
+        tinggal: Alor Setar, dengan keluarga isteri pertama
+      nota: Rekod nota sahaja — tiada kad watak.
+    isteri_kedua: Habibah (WATAK-005), nikah ~Julai 1996
+    anak_bersama:
+      nama: Anisah
+      lahir: Februari/Mac 1997
+      nota: Satu-satunya anak Jalil dengan Habibah. Nama VETO pengarang.
+    peraturan_kad: Kad hanya untuk pelakon cerita; anak terdahulu dan bayi tiada kad.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin Habibah)'

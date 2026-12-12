@@ -483,5 +483,6 @@ pemetaan_lama:
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): penomboran semula 001-041 mengikut kelas; kelahiran dikemas
   kini untuk Naimah 1971-08-20, Najmuddin 1973-08-14, Najmi 1975-08-20, Roslina 1961-09-17; lain kekal. Fail baharu
   035 Haji Osman. Kelas dinyatakan di induk sahaja.'
-nota_pengisi: 'Patronimik pengisi A18: nilai lalai, pengarang boleh veto. Buang nama_pengisi apabila pengarang mengesahkan.'
 nota_panggilan_muktamad: DISEMBER-PANGGILAN-038 muktamad; percanggahan D12 dibuang.
+peraturan_kad: Kad watak hanya untuk mereka yang terlibat dalam cerita. Nama latar (adik Rozita, Zulkifli, Anisah
+  sebagai bayi) direkod dalam keluarga, bukan kad.

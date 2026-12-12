@@ -77,6 +77,12 @@ watak:
       jantina: VETO (lalai lelaki)
       nama: VETO (lalai Firdaus)
       sumber: A24 DISEMBER-PENUNGGU-005-D
+    suami_arwah:
+      nama: Latiff bin Taib
+      meninggal: '1992'
+      hubungan: abang kandung Jalil (WATAK-029) — maka Jalil ialah bekas abang ipar
+    nota_kad: 'Anisah, anak Habibah dengan Jalil (lahir Februari/Mac 1997), direkod di sini dan dalam arc — tiada
+      kad watak sendiri: kad hanya untuk pelakon cerita.'
   kejadian_intim: blowjob Nazri di bilik air + telan (6 Mei 1996); bayar RM100 (Nazri) + RM200 (Nek Odah) — "macam
     kena loteri"; bisik dwimakna "nanti Nazri kena tolong Bibah lagi"; "Bibah datang lagi, Nek" — KEPUTUSAN-057
   lokasi_seks: rumah Nek Odah — bilik tetamu (B3); urut di ruang tamu; bilik air (6 Mei 1996)
@@ -89,7 +95,6 @@ watak:
   nota_penggubagan_erangan: 'Penggubagan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri.
     Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001,
     R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
-  nama_pengisi: pengisi A18; arwah suami Latiff (m. 1992) — nota keluarga
   bekal_london:
     sumbangan: RM2,000 (harta pusaka; rahsia daripada Normah dan Jalil)
     rangkaian_rahsia: satu daripada lima wanita; tiada yang tahu tentang yang lain
@@ -135,6 +140,13 @@ watak:
   naratif_boleh:
     status: diluluskan
     nota: medan intim kekal OFF untuk watak bawah 18
+  bahasa_diri_sendiri:
+    kepada_lebih_muda: aku (lebih tua 6 tahun daripada Rozita, 2 tahun daripada Halimah)
+    oleh_lebih_muda: Kak Bibah
+    nota: Rozita memanggil Kak Bibah dan menggunakan saya; Habibah boleh aku dan nama pendek Ita.
+  protokol_hormat:
+    matriks: 02_KANON/ATURAN_HORMAT.yaml
+    semakan: jurang 6 tahun kepada Rozita, 2 tahun kepada Halimah; halimah sebaya
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — frame rawatan abaya->kemban->telanjang->dibalut kain;
   anal sendiri diminta+bayangkan Jalil+nama Jalil disebut+anal selepas faraj (kedua lubang penuh); subang berdenting;
   BENIH hint menantu Normah (subtle); RM2,000 bekal
