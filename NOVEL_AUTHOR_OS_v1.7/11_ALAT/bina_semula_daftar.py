@@ -73,6 +73,7 @@ LALAI_METADATA = {
     '09_REKOD/_ARKIB/2026-12-12/WP0_SEMAKAN_TANDA.yaml': ('ARKIB', 'ARKIB', ['09_REKOD/_ARKIB/2026-12-12/SEBAB.md']),
     '02_KANON/KANUN_HUBUNGAN.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_WATAK.yaml', '10_UJIAN/uji_hormat.py']),
     '02_KANON/ATURAN_ADEGAN.yaml': ('KANON', 'KANON', ['01_PROJEK/KONTRAK_NARATIF.yaml']),
+    '10_UJIAN/uji_rujukan_id.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '10_UJIAN/uji_induk_cermin.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '10_UJIAN/uji_domain_ekonomi.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml']),
     '10_UJIAN/uji_pilihan_takwim.py': ('UJIAN', 'SISTEM', ['11_ALAT/pilihan_takwim.py']),
