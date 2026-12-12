@@ -45,3 +45,8 @@ Dalam adegan seks, sudut pandangan boleh bergilir per fasa:
 | Maggie | Ya (London) | bahasa Inggeris dalam huruf condong |
 | Sophia | Ya (London) | bahasa Inggeris dalam huruf condong |
 | Claris | Ya (separa) | bahasa Inggeris dalam huruf condong |
+
+## Sempadan POV hibrid (G3)
+
+POV hibrid hanya DALAM adegan intim: 2 ayat, maksimum 2 detik, italik. Wacana tidak
+langsung bebas hanya DI LUAR adegan intim. Tukar di sempadan adegan.

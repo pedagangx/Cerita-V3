@@ -166,6 +166,12 @@ pov_hibrid_intim:
   suara_dalaman_wanita: hanya pada detik dinding runtuh dan detik klimaks
   maks_ayat: 2
   format: italik
+  sempadan_dengan_wacana_bebas:
+    sumber: G3 DISEMBER-PENUNGGU-005-G
+    pov_hibrid: 'DALAM adegan intim: 2 ayat wanita, maksimum 2 detik, italik.'
+    wacana_bebas: 'DI LUAR adegan intim, dalam bab dalaman wanita: wacana tidak langsung bebas aras 4-5.'
+    sempadan: Bertukar hanya di sempadan adegan, bukan di tengah perenggan.
+    ujian: Satu adegan aras 2 (tiada pov hibrid) dan satu aras 5 (dengan pov hibrid) mesti lulus pengesah.
 resolusi_persetujuan: 'Lalai: BREK dilangkau bermaksud larangan dalaman kalah kepada RASA; keupayaan berhenti tidak
   pernah hilang. Setiap adegan intim mengandungi satu detik jelas di mana watak boleh berhenti dan tidak berhenti
   — itu persetujuannya.'
@@ -189,3 +195,11 @@ kategori_persetujuan:
     adegan berkategori KEHILANGAN_AGENSI yang diluluskan pengarang satu-satu.
   daftar_adegan_diluluskan: []
   kuasa: P1(c) DISEMBER-PENUNGGU-005-C
+keutamaan_aras_panas:
+  sumber: G2 DISEMBER-PENUNGGU-005-G; mengutamakan dua kanun yang bercanggah
+  peraturan:
+  - 'Aras 4-5: KONTRAK_NARATIF mengatasi. Adegan diperincikan penuh, dipecah segmen 800.'
+  - 'Aras 1-3: ATURAN_TAHAP_PANAS mengatasi. Pintu tertutup atau separa dibenarkan.'
+  - Aras ditetapkan dalam ARC sebelum janaan, bukan semasa menulis.
+  - 'Pengesah mengesan campuran: adegan aras 1-3 yang ditulis penuh, atau aras 4-5 yang dikejapkan.'
+  sebab: Dua kanun benar pada skop berbeza; keutamaan mengikut aras mengelakkan tafsiran bebas.
