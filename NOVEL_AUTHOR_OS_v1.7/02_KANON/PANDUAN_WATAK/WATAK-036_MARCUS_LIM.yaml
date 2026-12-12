@@ -40,13 +40,15 @@ watak:
     ringkas: Malaysia di London; keliru antara dua tempat.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 800
-    perbelanjaan_rm: 700
-    baki_rm: 100
+    pendapatan_gbp: 500
+    perbelanjaan_gbp: 460
+    baki_gbp: 40
+    mata_wang: GBP
+    sumber: Wang keluarga
     hutang: tiada
     kawasan: LONDON
-    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Wang keluarga.
+    asas_harga: London 1996; kadar RM4.10/£
+    nota: Wang keluarga; pelajar muzik.
     status: cadangan
   luka_batin: Di London kerana pelajaran; keliru antara dua tanah.
   luka_batin_status: cadangan G-luka

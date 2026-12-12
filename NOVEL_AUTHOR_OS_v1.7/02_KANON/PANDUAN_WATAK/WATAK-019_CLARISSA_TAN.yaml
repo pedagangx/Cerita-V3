@@ -57,13 +57,15 @@ watak:
     ringkas: Mahu sentiasa di hadapan; takut kelihatan biasa.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 800
-    perbelanjaan_rm: 700
-    baki_rm: 100
+    pendapatan_gbp: 500
+    perbelanjaan_gbp: 450
+    baki_gbp: 50
+    mata_wang: GBP
+    sumber: Wang saku keluarga
     hutang: tiada
     kawasan: LONDON
-    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Sara hidup pelajar; ada wang saku keluarga.
+    asas_harga: London 1996; kadar RM4.10/£
+    nota: Sara hidup pelajar; ada wang keluarga.
     status: cadangan
   luka_batin: Selalu di hadapan supaya tidak kelihatan biasa.
   luka_batin_status: cadangan G-luka

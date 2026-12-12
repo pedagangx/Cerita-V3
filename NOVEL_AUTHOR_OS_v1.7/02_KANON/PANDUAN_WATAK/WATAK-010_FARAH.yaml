@@ -150,10 +150,10 @@ watak:
     bukan: BUKAN Felda Jitra — perlu motorsikal atau tumpang untuk datang
     nota: Jarak menghalang lawatan mengejut; setiap pertemuan mesti dirancang.
   keluarga:
-    bapa:
+    bapa: &id002
       kerja: Pengurus Felda kawasan
       status: pendapatan tetap tinggi
-    ibu:
+    ibu: &id001
       kerja: Menjual bahulu dan kerepek
       status: pendapatan tambahan
   keadaan_diri:
@@ -164,17 +164,19 @@ watak:
       Nazri suaminya kerana karisma dan watak Nazri lebih baik daripada Fauzi.
     status: MUKTAMAD — pengarang
   ekonomi_rumah:
-    pendapatan_rm: 1850
+    pendapatan_rm: 1300
     sumber: Gaji pengurus felda bapa + jualan bahulu dan kerepek ibu
-    perbelanjaan_rm: 1300
-    baki_rm: 550
+    perbelanjaan_rm: 950
+    baki_rm: 350
     hutang: ansuran kereta dan motorsikal
     kawasan: FELDA_SEBELAH
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: 'Pendapatan rumah paling tinggi antara rumah felda — bapa pengurus, bukan peneroka. Cabar pengarang: ini
       menjadikan Farah tidak setaraf dari segi kelas dengan yang lain.'
-    status: cadangan — pengarang semak angka
+    status: DILULUSKAN — pengarang 12 Dis 2026
   luka_batin_status: cadangan — luka sebenar
+  ibu: *id001
+  bapa: *id002
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

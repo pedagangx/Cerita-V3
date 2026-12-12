@@ -59,13 +59,13 @@ watak:
   ekonomi_rumah:
     pendapatan_rm: 2450
     sumber: gaji FELDA RM1,900 + gaji Faridah RM550
-    perbelanjaan_rm: 1750
-    baki_rm: 700
+    perbelanjaan_rm: 2050
+    baki_rm: 400
     hutang: ansuran rumah selesai 1993
     kawasan: BANDAR_JITRA
     nota: Gaji FELDA RM1,900 + elaun; Faridah RM550. Selepas nafkah Halimah RM300.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: MUKTAMAD — pengarang (angka gaji)
+    status: DILULUSKAN — selepas nafkah Halimah RM300
   rutin_mingguan: 'Isnin-Jumaat: pejabat FELDA 8 pagi hingga 4.30 petang. Selasa dan Khamis petang ke rumah Taman
     Bersatu (Faridah); Rabu dan Sabtu petang di rumah Halimah bila tidak bertugas. Ahad di Taman Bersatu.'
   rutin_status: MUKTAMAD — pengarang (jadual B3 sedia ada)
@@ -76,9 +76,10 @@ watak:
       bentuk pengabaiannya — bukan sahaja tiada seks, tetapi menunggu tanpa kepastian.
   keluarga:
     anak_dengan_halimah:
-    - Najmuddin
-    - Najmi
-    - Naimah
+    - Najmuddin (WATAK-024)
+    - Najmi (WATAK-025)
+    - Naimah (WATAK-006)
+    - Nazri (WATAK-001)
     nota_anak: Ketiga-tiga sudah dewasa; Naimah sudah berkahwin.
     isteri:
     - Halimah (WATAK-003)

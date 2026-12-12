@@ -71,6 +71,7 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Tiada wang sendiri. Baju dibuat oleh ibu tiri daripada kain lebihan.
     status: cadangan
+    sumber: Tiada; tanggungan bapa (Salim) dan ibu tiri (Naimah)
   keadaan_jiwa:
     ringkas: Anak Salim dengan isteri terdahulu. Tahu bapanya pemabuk dan tahu ibu tiri bukan ibunya. Penjaga yang
       sebenarnya ialah Naimah, tetapi dia tidak mengaku.
@@ -81,4 +82,5 @@ watak:
     sumber: cadangan
   luka_batin: Ibu kandung pergi; ibu tiri menjaga tetapi dia tidak mengaku.
   luka_batin_status: cadangan G-luka
+  bapa: Salim (WATAK-027)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu tiri Naimah, bapa Salim)'

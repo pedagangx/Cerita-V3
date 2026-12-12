@@ -55,13 +55,15 @@ watak:
     ringkas: Muda dan sendirian; belajar bahasa dan malu dengan bahasa Inggeris.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 700
-    perbelanjaan_rm: 650
-    baki_rm: 50
-    hutang: tiada; biasiswa
+    pendapatan_gbp: 450
+    perbelanjaan_gbp: 420
+    baki_gbp: 30
+    mata_wang: GBP
+    sumber: Biasiswa keluarga
+    hutang: tiada
     kawasan: LONDON
-    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Biasiswa keluarga; jauh dari rumah.
+    asas_harga: London 1996; kadar RM4.10/£
+    nota: Biasiswa kecil; kerja sambilan hujung minggu.
     status: cadangan
   luka_batin: Muda di negara orang; bahasa Inggeris pun belum cukup.
   luka_batin_status: cadangan G-luka

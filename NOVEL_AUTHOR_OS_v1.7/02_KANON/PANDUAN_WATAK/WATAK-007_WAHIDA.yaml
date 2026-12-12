@@ -137,7 +137,7 @@ watak:
     jiran: Najmuddin ialah jiran; mereka bertemu di rumah Halimah dan di masjid. Kedekatan itu yang menjadi asas
       tangkapan khalwat kemudian.
   keluarga:
-    bapa:
+    bapa: &id001
       nama: Haji Osman bin Salleh (WATAK-035)
       kerja: Imam Masjid Al-Awab (LOK-005)
       pendapatan: Elaun Jabatan Agama Islam Kedah + sumbangan doa/tahlil/solat jenazah
@@ -146,5 +146,7 @@ watak:
   status_b1: BELUM BERKAHWIN. Hanya jiran kepada keluarga Megat. Tinggal dengan bapa, Haji Osman. Nikah dengan Najmuddin
     berlaku Bahagian 2.
   luka_batin_status: cadangan — sesuai keadaan B1
+  ibu: Meninggal dunia; selepas itu keluarga Megat dan Halimah banyak membantu.
+  bapa: *id001
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin, nikah Bahagian 2), keluarga
   bapa, seks_dibuka 21'

@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Aisyah
+  nama_penuh: Aisyah binti Rashid
   nama_panggilan: Kak Aisyah
   kelahiran_tarikh: '1972-07-12'
   rekaan: true
@@ -112,7 +112,8 @@ watak:
     status: cadangan G8b — semak pengarang
   isyarat_senyap: mengagak ukuran dengan mata; meraba hujung kain tanpa melihat; bertanya soalan yang jawapannya
     sudah dia tahu
-  luka_batin: Kakaknya dikahwinkan tanpa merisik; dia mahu dibuktikan, bukan dipilih.
+  luka_batin: Ibunya dikahwinkan muda dan dia melihat ibunya menanggung suami jarak jauh bertahun-tahun. Dia mahu
+    dibuktikan sebelum menerima sesiapa.
   pekerjaan_status: cadangan
   rutin_mingguan: Kedai Isnin-Sabtu; Ahad ibu.
   rutin_status: cadangan
@@ -128,4 +129,7 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Kerja tetap rendah; tinggal dengan ibu di Bandar Jitra.
     status: cadangan
+    sumber: Gaji pekerja kedai kain
+  bapa: Rashid bin Manaf (WATAK-030)
+  ibu: Hashimah (WATAK-023)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, ibu, bapa, adik, sepupu)'

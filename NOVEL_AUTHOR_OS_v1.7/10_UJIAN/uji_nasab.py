@@ -51,6 +51,26 @@ for n, w in semua.items():
             if f'WATAK-{n}' not in teks:
                 gagal.append(f'{n} menyatakan {kunci} {pas}, tetapi {pas} tidak menyebut {n}')
 
+
+# 2b. medan atas bapa/ibu mesti sepadan dengan blok keluarga
+for n, w in semua.items():
+    kel = w.get('keluarga') or {}
+    for medan, kunci in (('bapa', 'bapa'), ('ibu', 'ibu')):
+        atas = id_dalam(w.get(medan))
+        blok = id_dalam(kel.get(kunci))
+        if atas != blok:
+            gagal.append(f'{n}: medan {medan}={atas} tetapi blok keluarga={blok}')
+
+# 2c. anak mesti berpatronimik
+for n, w in semua.items():
+    nama = str(w.get('nama_penuh') or '')
+    kel = w.get('keluarga') or {}
+    ada_ibu_bapa = bool(kel.get('bapa') or kel.get('ibu'))
+    if ada_ibu_bapa and w.get('jantina') == 'perempuan' and ' binti ' not in nama:
+        gagal.append(f'{n}: nama perempuan tiada patronimik: {nama}')
+    if ada_ibu_bapa and w.get('jantina') == 'lelaki' and ' bin ' not in nama:
+        gagal.append(f'{n}: nama lelaki tiada patronimik: {nama}')
+
 # 3. adik_beradik timbal balik
 for n, w in semua.items():
     kel = w.get('keluarga') or {}

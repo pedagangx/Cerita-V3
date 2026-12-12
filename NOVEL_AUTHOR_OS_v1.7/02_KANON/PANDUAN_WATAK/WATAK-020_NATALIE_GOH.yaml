@@ -55,13 +55,15 @@ watak:
     ringkas: Bercakap sedikit tetapi tahu banyak; mengumpul maklumat.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 850
-    perbelanjaan_rm: 750
-    baki_rm: 100
+    pendapatan_gbp: 550
+    perbelanjaan_gbp: 480
+    baki_gbp: 70
+    mata_wang: GBP
+    sumber: Biasiswa pasca-siswazah
     hutang: tiada
     kawasan: LONDON
-    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Biasiswa; cukup.
+    asas_harga: London 1996; kadar RM4.10/£
+    nota: Biasiswa; cukup untuk hidup jimat.
     status: cadangan
   luka_batin: Tahu banyak, bercakap sedikit; orang lupa dia ada.
   luka_batin_status: cadangan G-luka

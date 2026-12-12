@@ -22,7 +22,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 002 Saodah binti Idris
 - **Pekerjaan:** bidan kampung terkenal kawasan Jitra (Felda Jitra) yang dihormati
-- **Pendapatan:** RM300 · **Belanja:** RM200 · **Baki:** RM100 · **Kawasan:** Felda Jitra
+- **Pendapatan:** RM500 · **Belanja:** RM250 · **Baki:** RM250 · **Kawasan:** Felda Jitra
 - **Sumber:** Tiada pendapatan tetap. Sumbangan merawat, sambut kelahiran, urutan, jualan minyak angin, herba dan makjun; kadang-kadang diberi ikan dan makanan.
 - **Hutang:** tiada; rumah milik
 - **Nota:** Sumbangan tidak tetap; bulan baik lebih, bulan sakit kurang.
@@ -88,8 +88,8 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 008 Rohani binti Yusuf
 - **Pekerjaan:** Guru Matematik/Perakaunan Tingkatan 6, SMK Rancangan Felda; sudah mengajar lama
-- **Pendapatan:** RM4000 · **Belanja:** RM2600 · **Baki:** RM1400 · **Kawasan:** Bandar Jitra
-- **Sumber:** Gaji guru ~RM2,400; pendapatan kontraktor suami (tidak tetap, kelas F)
+- **Pendapatan:** RM1500 · **Belanja:** RM900 · **Baki:** RM600 · **Kawasan:** Bandar Jitra
+- **Sumber:** Gaji guru ~RM1,400 (900 asas + 9 tahun × RM25 + SAR RM150 + elaun T6 RM150, dibundarkan) + pendapatan kontraktor suami
 - **Hutang:** ansuran banglo dan kenderaan; hutang projek suami
 - **Nota:** Pendapatan tertinggi antara semua watak wanita; tetapi suami jarang di rumah.
 - **Rutin:** Isnin-Jumaat: sekolah pagi seperti biasa; Rabu petang kelab catur. Sabtu-Ahad: membeli-belah atau di rumah.
@@ -99,8 +99,8 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 009 Aminah binti Ismail
 - **Pekerjaan:** Guru Pendidikan Islam merangkap ustazah, SMK Rancangan Felda
-- **Pendapatan:** RM2900 · **Belanja:** RM1900 · **Baki:** RM1000 · **Kawasan:** Bandar Jitra
-- **Sumber:** Gaji guru ~RM2,500; sumbangan ceramah dan kuliah suami
+- **Pendapatan:** RM1300 · **Belanja:** RM850 · **Baki:** RM450 · **Kawasan:** Bandar Jitra
+- **Sumber:** Gaji guru ~RM1,300 (900 asas + 11 tahun × RM25 + SAR RM150) + sumbangan ceramah suami
 - **Hutang:** ansuran rumah dan kenderaan
 - **Nota:** Selesa; tetapi suami selalu tiada pada waktu malam.
 - **Rutin:** Isnin-Jumaat: sekolah pagi; Isnin petang kelas tadabbur dengan pelajar, dari Zohor hingga Asar. Sabtu-Ahad: mengaji dan semak kerja murid; Ahad masak untuk suami.
@@ -110,7 +110,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 010 Farah binti Razak
 - **Pekerjaan:** lepasan SPM 1995 — menunggu keputusan (7 Mac 1996); Tingkatan 6 Bawah mulai Mei 1996
-- **Pendapatan:** RM1850 · **Belanja:** RM1300 · **Baki:** RM550 · **Kawasan:** Felda Sebelah
+- **Pendapatan:** RM1300 · **Belanja:** RM950 · **Baki:** RM350 · **Kawasan:** Felda Sebelah
 - **Sumber:** Gaji pengurus felda bapa + jualan bahulu dan kerepek ibu
 - **Hutang:** ansuran kereta dan motorsikal
 - **Nota:** Pendapatan rumah paling tinggi antara rumah felda — bapa pengurus, bukan peneroka. Cabar pengarang: ini menjadikan Farah tidak setaraf dari segi kelas dengan yang lain.
@@ -124,7 +124,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 011 Salina binti Salim
 - **Pekerjaan:** Pelajar Tingkatan 3; membantu ibu tiri menjahit di rumah
 - **Pendapatan:** RM0 · **Belanja:** RM0 · **Baki:** RM0 · **Kawasan:** Felda Jitra
-- **Sumber:** None
+- **Sumber:** Tiada; tanggungan bapa (Salim) dan ibu tiri (Naimah)
 - **Hutang:** tiada
 - **Nota:** Tiada wang sendiri. Baju dibuat oleh ibu tiri daripada kain lebihan.
 - **Rutin:** Sekolah pagi; petang membantu Naimah mengemas dan menjahit; Ahad keluar dengan kawan. Kadang-kadang ke rumah Nek Odah.
@@ -135,7 +135,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 012 Normah binti Latiff
 - **Pekerjaan:** Pelajar Tingkatan 4; kelas tusyen matematik dengan Nazri
 - **Pendapatan:** RM0 · **Belanja:** RM0 · **Baki:** RM0 · **Kawasan:** Felda Jitra
-- **Sumber:** None
+- **Sumber:** Tiada; tanggungan ibu (Habibah)
 - **Hutang:** tiada
 - **Nota:** Tiada wang sendiri. Berharap dapat biasiswa.
 - **Rutin:** Sekolah pagi; petang tusyen di rumah Nek Odah (dengan Nazri); malam belajar; Ahad membantu ibu mengutip sewa.
@@ -146,7 +146,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 024 Najmuddin bin Megat
 - **Pekerjaan:** Pekerja ladang kelapa sawit
 - **Pendapatan:** RM420 · **Belanja:** RM350 · **Baki:** RM70 · **Kawasan:** Felda Jitra
-- **Sumber:** None
+- **Sumber:** Upah ladang tetap dengan tauke
 - **Hutang:** tiada
 - **Nota:** Upah ladang; kerja tetap dengan tauke.
 - **Rutin:** Kebun Isnin-Sabtu; malam di rumah; Ahad rumah ibu.
@@ -157,7 +157,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 025 Najmi bin Megat
 - **Pekerjaan:** Anggota tentera
 - **Pendapatan:** RM780 · **Belanja:** RM500 · **Baki:** RM280 · **Kawasan:** Felda Jitra
-- **Sumber:** None
+- **Sumber:** Gaji tentera
 - **Hutang:** tiada
 - **Nota:** Gaji tentera; sering bertugas luar.
 - **Rutin:** Kem; balik hujung minggu.
@@ -201,7 +201,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 030 Rashid bin Manaf
 - **Pekerjaan:** Pemandu lori jarak jauh
 - **Pendapatan:** RM900 · **Belanja:** RM700 · **Baki:** RM200 · **Kawasan:** Bandar Jitra
-- **Sumber:** None
+- **Sumber:** Gaji pemandu lori syarikat
 - **Hutang:** ansuran lori
 - **Nota:** Pendapatan baik tetapi tiada di rumah.
 - **Rutin:** Keluar 3-4 hari; pulang 1-2 hari.
@@ -212,7 +212,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 031 Hafiz bin Azman
 - **Pekerjaan:** Pelajar Tingkatan 6
 - **Pendapatan:** RM0 · **Belanja:** RM0 · **Baki:** RM0 · **Kawasan:** Felda Jitra
-- **Sumber:** None
+- **Sumber:** Tiada; tanggungan keluarga
 - **Hutang:** tiada
 - **Nota:** Tanggungan keluarga.
 - **Rutin:** Sekolah; petang kawan.
@@ -222,7 +222,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 032 Megat bin Iskandar
 - **Pekerjaan:** Pegawai FELDA Kawasan Jitra — pentadbiran ladang
-- **Pendapatan:** RM2450 · **Belanja:** RM1750 · **Baki:** RM700 · **Kawasan:** Bandar Jitra
+- **Pendapatan:** RM2450 · **Belanja:** RM2050 · **Baki:** RM400 · **Kawasan:** Bandar Jitra
 - **Sumber:** gaji FELDA RM1,900 + gaji Faridah RM550
 - **Hutang:** ansuran rumah selesai 1993
 - **Nota:** Gaji FELDA RM1,900 + elaun; Faridah RM550. Selepas nafkah Halimah RM300.
@@ -233,10 +233,10 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 033 Faridah binti Hamid
 - **Pekerjaan:** Kerani Institut Memandu, 8 jam sehari
-- **Pendapatan:** RM550 · **Belanja:** RM500 · **Baki:** RM50 · **Kawasan:** Bandar Jitra
-- **Sumber:** None
-- **Hutang:** ansuran kereta
-- **Nota:** Gaji rendah; kereta perlu untuk kerja.
+- **Pendapatan:** RM550 · **Belanja:** RM330 · **Baki:** RM220 · **Kawasan:** Bandar Jitra
+- **Sumber:** Gaji kerani
+- **Hutang:** ansuran kereta terpakai ~RM12,000, RM180-220 sebulan (33-40% gaji)
+- **Nota:** Kereta terpakai, bukan Saga baharu RM30,000. Ansuran tinggi kerana gaji rendah; sebab itu baki kecil.
 - **Rutin:** Kerja Isnin-Sabtu; Ahad Megat.
 - **Luka batin:** Isteri muda; tahu dia dipilih kerana muda, bukan kerana dia.
 - **Hubungan darah intim:** tiada
@@ -245,7 +245,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 035 Haji Osman
 - **Pekerjaan:** Imam Masjid Al-Awab
 - **Pendapatan:** RM450 · **Belanja:** RM350 · **Baki:** RM100 · **Kawasan:** Felda Jitra
-- **Sumber:** None
+- **Sumber:** Elaun imam Jabatan Agama RM300 + sumbangan RM100
 - **Hutang:** tiada
 - **Nota:** Elaun Jabatan Agama + sumbangan doa/tahlil/jenazah.
 - **Rutin:** Masjid setiap waktu; mengajar kanak-kanak.
@@ -256,7 +256,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 041 Hajar binti Zulkifli
 - **Pekerjaan:** Pelajar sekolah rendah
 - **Pendapatan:** RM0 · **Belanja:** RM0 · **Baki:** RM0 · **Kawasan:** Felda Jitra
-- **Sumber:** None
+- **Sumber:** Tiada; tanggungan ibu bapa
 - **Hutang:** tiada
 - **Nota:** Kanak-kanak; tiada wang sendiri.
 - **Rutin:** Sekolah pagi; petang main; Ahad ikut ibu ke rumah Rozita.
@@ -269,7 +269,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 021 Nur Alia binti Razali
 - **Pekerjaan:** Pegawai Pejabat MARA Kuala Lumpur
 - **Pendapatan:** RM1200 · **Belanja:** RM900 · **Baki:** RM300 · **Kawasan:** Kuala Lumpur
-- **Sumber:** None
+- **Sumber:** Gaji pegawai MARA
 - **Hutang:** tiada
 - **Nota:** Duduk dengan keluarga di Klang; perjalanan harian.
 - **Rutin:** Pejabat; Sabtu ibu; Ahad tunang.
@@ -279,8 +279,8 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 022 Datin Mariana
 - **Pekerjaan:** Suri rumah; urusan sosial suami
-- **Pendapatan:** RM0 · **Belanja:** RM1800 · **Baki:** RM-1800 · **Kawasan:** Kuala Lumpur
-- **Sumber:** None
+- **Pendapatan:** RM1800 · **Belanja:** RM1800 · **Baki:** RM0 · **Kawasan:** Kuala Lumpur
+- **Sumber:** Elaun runcit bulanan daripada suami
 - **Hutang:** tiada; rumah suami
 - **Nota:** Tiada pendapatan sendiri; bergantung sepenuhnya.
 - **Rutin:** Mengurus rumah; Selasa kenduri; Jumaat pengajian; Ahad tetamu.
@@ -291,7 +291,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 023 Hashimah binti Haji Nordin
 - **Pekerjaan:** Penjahit tetap; tempahan pakaian
 - **Pendapatan:** RM700 · **Belanja:** RM550 · **Baki:** RM150 · **Kawasan:** Bandar Jitra
-- **Sumber:** None
+- **Sumber:** Upah jahitan; tempahan pakaian
 - **Hutang:** tiada; rumah milik
 - **Nota:** Upah jahitan tetap; suami jarak jauh menghantar wang tidak tetap.
 - **Rutin:** Menjahit Isnin-Sabtu; Ahad rehat.
@@ -302,7 +302,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 026 Suraya binti Hassan
 - **Pekerjaan:** Guru sekolah rendah
 - **Pendapatan:** RM900 · **Belanja:** RM700 · **Baki:** RM200 · **Kawasan:** Bandar Jitra
-- **Sumber:** None
+- **Sumber:** Gaji guru sekolah rendah
 - **Hutang:** tiada
 - **Nota:** Guru muda; tinggal dengan ibu bapa.
 - **Rutin:** Sekolah; Sabtu ibu; Ahad Najmi.
@@ -310,21 +310,21 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 - **Hubungan darah intim:** tiada
 - **Tanda:** [ ] YA / [ ] TUKAR
 
-### 038 Aisyah
+### 038 Aisyah binti Rashid
 - **Pekerjaan:** Pekerja kedai kain Alor Setar
 - **Pendapatan:** RM550 · **Belanja:** RM450 · **Baki:** RM100 · **Kawasan:** Bandar Jitra
-- **Sumber:** None
+- **Sumber:** Gaji pekerja kedai kain
 - **Hutang:** tiada
 - **Nota:** Kerja tetap rendah; tinggal dengan ibu di Bandar Jitra.
 - **Rutin:** Kedai Isnin-Sabtu; Ahad ibu.
-- **Luka batin:** Kakaknya dikahwinkan tanpa merisik; dia mahu dibuktikan, bukan dipilih.
+- **Luka batin:** Ibunya dikahwinkan muda dan dia melihat ibunya menanggung suami jarak jauh bertahun-tahun. Dia mahu dibuktikan sebelum menerima sesiapa.
 - **Hubungan darah intim:** tiada
 - **Tanda:** [ ] YA / [ ] TUKAR
 
 ### 039 Zamri bin Samad
 - **Pekerjaan:** Pegawai kerajaan JKR, bertugas Sabah
 - **Pendapatan:** RM1100 · **Belanja:** RM700 · **Baki:** RM400 · **Kawasan:** Bandar Jitra
-- **Sumber:** None
+- **Sumber:** Gaji kerajaan JKR
 - **Hutang:** tiada
 - **Nota:** Gaji kerajaan; tinggal berjauhan dari isteri.
 - **Rutin:** Pejabat; balik sebulan sekali.
@@ -332,36 +332,36 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 - **Hubungan darah intim:** tiada
 - **Tanda:** [ ] YA / [ ] TUKAR
 
-### 040 Balqis
+### 040 Balqis binti Rashid
 - **Pekerjaan:** Pelajar diploma tahun akhir
 - **Pendapatan:** RM0 · **Belanja:** RM0 · **Baki:** RM0 · **Kawasan:** Bandar Jitra
-- **Sumber:** None
+- **Sumber:** Elaun ibu bapa
 - **Hutang:** tiada
 - **Nota:** Tanggungan ibu bapa.
 - **Rutin:** Kolej Isnin-Jumaat; Sabtu kawan; Ahad rumah.
-- **Luka batin:** Masih di hujung pengajian; takut memilih kerana masih mahu tahu.
+- **Luka batin:** Satu-satunya yang belum terikat; dia memerhati kerana takut mengulangi hidup ibunya.
 - **Hubungan darah intim:** tiada
 - **Tanda:** [ ] YA / [ ] TUKAR
 
 ## London
 
 ### 013 Margaret Harrington
-- **Pekerjaan:** Pengurus pelaburan, bank bandar; gaji tinggi
-- **Pendapatan:** RM5200 · **Belanja:** RM3600 · **Baki:** RM1600 · **Kawasan:** London
-- **Sumber:** None
+- **Pekerjaan:** Pengarah Pelaburan di firma pengurusan aset antarabangsa terkemuka, City of London
+- **Pendapatan:** £4200 · **Belanja:** £2400 · **Baki:** £1800 · **Kawasan:** London
+- **Sumber:** Gaji dan bonus pengarah pelaburan £3,500 + sewa bilik £700
 - **Hutang:** ansuran rumah
-- **Nota:** Rumah teres Strand miliknya; harga London 1996 tinggi.
+- **Nota:** Pendapatan City tinggi; rumah Strand bernilai besar.
 - **Rutin:** Pagi kerja surat khabar dan kopi; 8 pagi ke bank hingga 7 malam; Sabtu rehat; Ahad menerima tetamu.
 - **Luka batin:** Duit banyak, rumah kosong; bekerja kerana tidak tahu apa lagi.
 - **Hubungan darah intim:** tiada
 - **Tanda:** [ ] YA / [ ] TUKAR
 
 ### 014 Sophia Clarke
-- **Pekerjaan:** Tuan estet keluarga; tiada gaji, pendapatan sewa tanah
-- **Pendapatan:** RM3000 · **Belanja:** RM2600 · **Baki:** RM400 · **Kawasan:** London
-- **Sumber:** None
-- **Hutang:** cukai estet
-- **Nota:** Bangsawan; wang daripada tanah, bukan kerja.
+- **Pekerjaan:** Kerja kreatif sambilan; tiada gaji tetap
+- **Pendapatan:** £400 · **Belanja:** £400 · **Baki:** £0 · **Kawasan:** London
+- **Sumber:** Elaun keluarga dan kerja kreatif sambilan
+- **Hutang:** tiada
+- **Nota:** Bersandar pada kekayaan keluarga dan Maggie; bukan miskin, tetapi tiada wang sendiri.
 - **Rutin:** Mengurus estet; Isnin-Jumaat urusan tanah; Sabtu equestrian; Ahad gereja.
 - **Luka batin:** Estet susut; dia mempertahankan rupa keluarga yang sudah tiada wang.
 - **Hubungan darah intim:** tiada
@@ -369,30 +369,30 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 015 Nur Amirah binti Razali
 - **Pekerjaan:** Pelajar LLB King's College (tajaan MARA)
-- **Pendapatan:** RM900 · **Belanja:** RM800 · **Baki:** RM100 · **Kawasan:** London
-- **Sumber:** None
-- **Hutang:** tiada; biasiswa
-- **Nota:** Biasiswa MARA; cukup cukup.
+- **Pendapatan:** £2000 · **Belanja:** £900 · **Baki:** £1100 · **Kawasan:** London
+- **Sumber:** Elaun MARA + wang belanja keluarga
+- **Hutang:** tiada
+- **Nota:** Biasiswa MARA dan wang keluarga.
 - **Rutin:** Kelas Isnin-Jumaat; perpustakaan Sabtu; Ahad menulis surat kepada ibu.
 - **Luka batin:** Jauh dari keluarga kerana biasiswa; belajar kerana takut mengecewakan.
 - **Hubungan darah intim:** tiada
 - **Tanda:** [ ] YA / [ ] TUKAR
 
 ### 016 Roslina binti Ahmad
-- **Pekerjaan:** Graduate Teaching Assistant dan calon PhD, King's College London
-- **Pendapatan:** RM1400 · **Belanja:** RM1100 · **Baki:** RM300 · **Kawasan:** London
-- **Sumber:** None
+- **Pekerjaan:** Atase Pendidikan (Counsellor) Pejabat MARA London — menjaga kebajikan dan keselamatan pelajar tajaan; pada masa sama mengikuti PhD di King's College dan bekerja sebagai Graduate Teaching Assistant
+- **Pendapatan:** £2200 · **Belanja:** £1450 · **Baki:** £750 · **Kawasan:** London
+- **Sumber:** Gaji atase £1,900 + elaun dan biasiswa PhD + upah GTA £300
 - **Hutang:** tiada
-- **Nota:** Sterling; sara hidup London tinggi. Baki kecil selepas sewa bilik.
+- **Nota:** Dua punca pendapatan; sara hidup London tinggi, baki sederhana.
 - **Rutin:** Hari kerja di kampus; Sabtu ke Pejabat MARA memeriksa kes pelajar; Ahad sendiri di bilik.
-- **Luka batin:** Jauh dari kampung dan masih bujang pada 35; menjaga pelajar tetapi dirinya tidak dijaga.
+- **Luka batin:** Dua tahun berjauhan dengan suami; panggilan video menjadi pengganti dan pula menjadi punca rasa bersalah apabila ada lelaki yang benar-benar hadir.
 - **Hubungan darah intim:** tiada
 - **Tanda:** [ ] YA / [ ] TUKAR
 
 ### 017 Angela Okonkwo
 - **Pekerjaan:** Pensyarah universiti
-- **Pendapatan:** RM3400 · **Belanja:** RM2500 · **Baki:** RM900 · **Kawasan:** London
-- **Sumber:** None
+- **Pendapatan:** £1800 · **Belanja:** £1400 · **Baki:** £400 · **Kawasan:** London
+- **Sumber:** Gaji pensyarah universiti
 - **Hutang:** ansuran rumah
 - **Nota:** Gaji akademik tetap.
 - **Rutin:** Mengajar Isnin-Jumaat; menulis Sabtu; Ahad rehat.
@@ -402,10 +402,10 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 018 Yuki Tanaka
 - **Pekerjaan:** Pelajar Jepun di London
-- **Pendapatan:** RM700 · **Belanja:** RM650 · **Baki:** RM50 · **Kawasan:** London
-- **Sumber:** None
-- **Hutang:** tiada; biasiswa
-- **Nota:** Biasiswa keluarga; jauh dari rumah.
+- **Pendapatan:** £450 · **Belanja:** £420 · **Baki:** £30 · **Kawasan:** London
+- **Sumber:** Biasiswa keluarga
+- **Hutang:** tiada
+- **Nota:** Biasiswa kecil; kerja sambilan hujung minggu.
 - **Rutin:** Kelas Isnin-Jumaat; kerja sambilan hujung minggu.
 - **Luka batin:** Muda di negara orang; bahasa Inggeris pun belum cukup.
 - **Hubungan darah intim:** tiada
@@ -413,10 +413,10 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 019 Clarissa Tan
 - **Pekerjaan:** Pelajar; ketua wanita dalam kumpulan pelajar
-- **Pendapatan:** RM800 · **Belanja:** RM700 · **Baki:** RM100 · **Kawasan:** London
-- **Sumber:** None
+- **Pendapatan:** £500 · **Belanja:** £450 · **Baki:** £50 · **Kawasan:** London
+- **Sumber:** Wang saku keluarga
 - **Hutang:** tiada
-- **Nota:** Sara hidup pelajar; ada wang saku keluarga.
+- **Nota:** Sara hidup pelajar; ada wang keluarga.
 - **Rutin:** Kelas; Sabtu kelab; Ahad bersosial.
 - **Luka batin:** Selalu di hadapan supaya tidak kelihatan biasa.
 - **Hubungan darah intim:** tiada
@@ -424,10 +424,10 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 020 Natalie Goh
 - **Pekerjaan:** Pelajar pasca-siswazah; antagonis tersembunyi
-- **Pendapatan:** RM850 · **Belanja:** RM750 · **Baki:** RM100 · **Kawasan:** London
-- **Sumber:** None
+- **Pendapatan:** £550 · **Belanja:** £480 · **Baki:** £70 · **Kawasan:** London
+- **Sumber:** Biasiswa pasca-siswazah
 - **Hutang:** tiada
-- **Nota:** Biasiswa; cukup.
+- **Nota:** Biasiswa; cukup untuk hidup jimat.
 - **Rutin:** Perpustakaan setiap hari; Sabtu arkib; Ahad senyap.
 - **Luka batin:** Tahu banyak, bercakap sedikit; orang lupa dia ada.
 - **Hubungan darah intim:** tiada
@@ -435,10 +435,10 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 036 Marcus Lim
 - **Pekerjaan:** Pelajar muzik di London
-- **Pendapatan:** RM800 · **Belanja:** RM700 · **Baki:** RM100 · **Kawasan:** London
-- **Sumber:** None
+- **Pendapatan:** £500 · **Belanja:** £460 · **Baki:** £40 · **Kawasan:** London
+- **Sumber:** Wang keluarga
 - **Hutang:** tiada
-- **Nota:** Wang keluarga.
+- **Nota:** Wang keluarga; pelajar muzik.
 - **Rutin:** Kelas; Sabtu panggung; Ahad berjalan.
 - **Luka batin:** Di London kerana pelajaran; keliru antara dua tanah.
 - **Hubungan darah intim:** tiada
@@ -447,11 +447,11 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ## Korporat
 
 ### 037 Dato' Razali
-- **Pekerjaan:** Korporat; pemilik syarikat
-- **Pendapatan:** RM6500 · **Belanja:** RM4200 · **Baki:** RM2300 · **Kawasan:** Kuala Lumpur
-- **Sumber:** None
-- **Hutang:** ansuran banglo dan kereta
-- **Nota:** Pendapatan tertinggi dalam novel.
+- **Pekerjaan:** Usahawan; pemilik konglomerat (pembinaan, hartanah, kepentingan media)
+- **Pendapatan:** RM18000 · **Belanja:** RM11200 · **Baki:** RM6800 · **Kawasan:** Kuala Lumpur
+- **Sumber:** Keuntungan syarikat dan pelaburan
+- **Hutang:** ansuran banglo dan kereta; modal projek
+- **Nota:** Pendapatan tertinggi dalam novel. Tidak bergantung pada gaji sesiapa.
 - **Rutin:** Pejabat; Selasa keluar daerah; Ahad keluarga.
 - **Luka batin:** Kaya tetapi jarang di rumah; isteri dan anak-anak tumbuh tanpa dia.
 - **Hubungan darah intim:** tiada
@@ -461,46 +461,46 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ## Ringkasan pendapatan bulanan
 
-| Watak | RM |
+| Watak | Pendapatan |
 |---|---|
-| 037 Dato' Razali | 6500 |
-| 013 Margaret Harrington | 5200 |
-| 008 Rohani binti Yusuf | 4000 |
-| 017 Angela Okonkwo | 3400 |
-| 014 Sophia Clarke | 3000 |
-| 009 Aminah binti Ismail | 2900 |
+| 037 Dato' Razali | 18000 |
+| 013 Margaret Harrington | 4200 |
 | 032 Megat bin Iskandar | 2450 |
-| 010 Farah binti Razak | 1850 |
-| 016 Roslina binti Ahmad | 1400 |
+| 016 Roslina binti Ahmad | 2200 |
+| 015 Nur Amirah binti Razali | 2000 |
+| 022 Datin Mariana | 1800 |
+| 017 Angela Okonkwo | 1800 |
+| 008 Rohani binti Yusuf | 1500 |
+| 010 Farah binti Razak | 1300 |
+| 009 Aminah binti Ismail | 1300 |
 | 021 Nur Alia binti Razali | 1200 |
 | 039 Zamri bin Samad | 1100 |
 | 030 Rashid bin Manaf | 900 |
 | 026 Suraya binti Hassan | 900 |
-| 015 Nur Amirah binti Razali | 900 |
-| 020 Natalie Goh | 850 |
-| 036 Marcus Lim | 800 |
-| 019 Clarissa Tan | 800 |
 | 025 Najmi bin Megat | 780 |
 | 023 Hashimah binti Haji Nordin | 700 |
-| 018 Yuki Tanaka | 700 |
 | 005 Habibah binti Kader | 700 |
 | 028 Lokman bin Rahim | 650 |
 | 004 Rozita binti Omar | 650 |
-| 038 Aisyah | 550 |
+| 038 Aisyah binti Rashid | 550 |
 | 033 Faridah binti Hamid | 550 |
+| 020 Natalie Goh | 550 |
+| 036 Marcus Lim | 500 |
+| 019 Clarissa Tan | 500 |
 | 003 Halimah binti Haji Nordin | 500 |
+| 002 Saodah binti Idris | 500 |
 | 035 Haji Osman | 450 |
+| 018 Yuki Tanaka | 450 |
 | 007 Wahida binti Haji Osman | 450 |
 | 024 Najmuddin bin Megat | 420 |
+| 014 Sophia Clarke | 400 |
 | 029 Jalil bin Taib | 380 |
 | 006 Naimah binti Megat | 350 |
 | 027 Salim bin Ujang | 320 |
-| 002 Saodah binti Idris | 300 |
 | 041 Hajar binti Zulkifli | 0 |
-| 040 Balqis | 0 |
+| 040 Balqis binti Rashid | 0 |
 | 034 Haji Nordin | 0 |
 | 031 Hafiz bin Azman | 0 |
-| 022 Datin Mariana | 0 |
 | 012 Normah binti Latiff | 0 |
 | 011 Salina binti Salim | 0 |
 | 001 Nazri bin Megat | 0 |

@@ -69,6 +69,7 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Meninggal; isteri menerima pencen.
     status: cadangan
+    sumber: Pencen (isteri menerima); arwah
   luka_batin: Arwah; meninggalkan isteri yang masih kuat bekerja.
   luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (anak Halimah dan Hashimah)'

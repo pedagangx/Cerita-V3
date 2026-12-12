@@ -148,16 +148,16 @@ watak:
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
-    pendapatan_rm: 300
+    pendapatan_rm: 500
     sumber: Tiada pendapatan tetap. Sumbangan merawat, sambut kelahiran, urutan, jualan minyak angin, herba dan
       makjun; kadang-kadang diberi ikan dan makanan.
-    perbelanjaan_rm: 200
-    baki_rm: 100
+    perbelanjaan_rm: 250
+    baki_rm: 250
     hutang: tiada; rumah milik
     kawasan: FELDA_JITRA
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Sumbangan tidak tetap; bulan baik lebih, bulan sakit kurang.
-    status: cadangan — pengarang semak angka
+    status: DILULUSKAN — bidan RM300-600, ambil pertengahan atas
     kerahan: Ramai berhutang budi; itu kekayaan sebenarnya, bukan wang.
   keluarga:
     anak:

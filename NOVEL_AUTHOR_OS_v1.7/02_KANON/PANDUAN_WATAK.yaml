@@ -252,7 +252,7 @@ senarai_watak:
     kelas: TAMBAHAN
     peranan:
     - suami Hashimah
-    - bapa Aisyah & Balqis
+    - bapa Aisyah binti Rashid & Balqis binti Rashid
     - pemandu lori jarak jauh
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-030_RASHID.yaml
   WATAK-031:
@@ -312,8 +312,8 @@ senarai_watak:
     - pegawai tinggi kerajaan
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-037_DATO_RAZALI.yaml
   WATAK-038:
-    nama_penuh: Aisyah
-    nama_panggilan: Kak Aisyah
+    nama_penuh: Aisyah binti Rashid
+    nama_panggilan: Kak Aisyah binti Rashid
     kelas: POTENSI_NAIK
     peranan:
     - sepupu sulung Nazri
@@ -326,12 +326,12 @@ senarai_watak:
     nama_panggilan: Abang Zam
     kelas: TAMBAHAN
     peranan:
-    - suami Aisyah
+    - suami Aisyah binti Rashid
     - menantu Hashimah
     - pegawai kerajaan ditukarkan ke Sabah
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-039_ZAMRI.yaml
   WATAK-040:
-    nama_penuh: Balqis
+    nama_penuh: Balqis binti Rashid
     nama_panggilan: Kak Qis
     kelas: POTENSI_NAIK
     peranan:
@@ -425,7 +425,7 @@ peraturan_panggilan:
   - Datuk
   nota_istilah_kekeluargaan: 'Keputusan pengarang 29 Nov 2026 (D2): ''Mak'' BUKAN eksklusif kepada Halimah. Ia istilah
     peranan, bukan nama peribadi. Halimah ialah ''Mak'' kepada Nazri dan kepada Megat; Hashimah ialah ''Mak'' kepada
-    Aisyah, Balqis dan Rashid. Yang unik ialah nama peribadi, bukan istilah hubungan.'
+    Aisyah binti Rashid, Balqis binti Rashid dan Rashid. Yang unik ialah nama peribadi, bukan istilah hubungan.'
   nota_d9: 'Keputusan pengarang 29 Nov 2026 (D9): ''Mak'' kekal walaupun semasa intim. Hormat antara ibu dan anak
     tidak hilang — hanya tembok hubungan seks yang pecah.'
   nota: DISEMBER-PANGGILAN-038 mengatasi D12 — "Ayie" ialah panggilan keluarga kepada Nazri; "Rie" untuk rakan/luar;

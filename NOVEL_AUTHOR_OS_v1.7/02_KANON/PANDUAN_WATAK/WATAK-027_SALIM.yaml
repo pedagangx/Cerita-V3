@@ -49,4 +49,8 @@ watak:
   rutin_status: cadangan — selaras pekerjaan
   luka_batin: Hidup dari upah harian dan judi; tidak pernah cukup.
   luka_batin_status: cadangan G-luka
+  keluarga:
+    anak:
+    - Salina (WATAK-011)
+    nota: Anak dengan isteri terdahulu; kini dibesarkan Naimah.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Naimah)'

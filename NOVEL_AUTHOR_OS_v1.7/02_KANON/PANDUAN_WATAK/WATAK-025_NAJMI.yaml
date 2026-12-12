@@ -55,6 +55,9 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Gaji tentera; sering bertugas luar.
     status: cadangan
+    sumber: Gaji tentera
   luka_batin: Tentera kerana tidak tahu apa lagi; bertunang pun pilihan keluarga.
   luka_batin_status: cadangan G-luka
+  ibu: Halimah (WATAK-003)
+  bapa: Megat (WATAK-032)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1975-08-20, status_hubungan (tunang Suraya)'

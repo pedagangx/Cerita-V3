@@ -89,6 +89,7 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Tiada wang sendiri. Berharap dapat biasiswa.
     status: cadangan
+    sumber: Tiada; tanggungan ibu (Habibah)
   keadaan_jiwa:
     ringkas: Anak tunggal Habibah. Tahu ibunya janda dan tahu rumah ini bergantung pada sewa. Menyangka adik tirinya
       mungkin anak Nazri — syak itu akan kekal seumur hidup.
@@ -99,4 +100,5 @@ watak:
     sumber: cadangan
   luka_batin: Anak tunggal janda; tahu rumah ini bergantung pada sewa dan ibunya penat.
   luka_batin_status: cadangan G-luka
+  ibu: Habibah (WATAK-005)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'

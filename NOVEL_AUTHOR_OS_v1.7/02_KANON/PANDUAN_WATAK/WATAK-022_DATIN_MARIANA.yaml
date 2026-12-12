@@ -59,14 +59,15 @@ watak:
   rutin_mingguan: Mengurus rumah; Selasa kenduri; Jumaat pengajian; Ahad tetamu.
   rutin_status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 0
+    pendapatan_rm: 1800
     perbelanjaan_rm: 1800
-    baki_rm: -1800
+    baki_rm: 0
     hutang: tiada; rumah suami
     kawasan: KUALA_LUMPUR
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Tiada pendapatan sendiri; bergantung sepenuhnya.
-    status: cadangan
+    status: DILULUSKAN — bukan pendapatan kerja
+    sumber: Elaun runcit bulanan daripada suami
   keadaan_jiwa:
     ringkas: Terhormat di luar, sepi di dalam.
     status: cadangan

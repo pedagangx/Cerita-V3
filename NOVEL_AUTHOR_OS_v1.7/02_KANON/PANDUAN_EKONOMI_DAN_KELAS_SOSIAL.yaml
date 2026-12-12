@@ -3,23 +3,34 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 mata_wang:
   utama_malaysia: Ringgit Malaysia (MYR, RM)
-  utama_london: "Paun Sterling (GBP, £)"
+  utama_london: Paun Sterling (GBP, £)
 harga_epok: '1996'
 gaji: {}
-perumahan: {}
-pengangkutan: {}
+perumahan:
+  felda: Rumah peneroka; milik selepas bayar skim
+  teres_bandar: Sewa atau milik; LOK-020 teres dua tingkat Bandar Jitra
+  banglo: Milik; Bandar Jitra (Rohani)
+  london: Sewa bilik dan flat; harga London 1996 tinggi
+  status: DILULUSKAN — pengarang 12 Dis 2026
+pengangkutan:
+  bas_kampung: tambang 40-60 sen; bas terakhir ~5 petang; tiada Ahad petang
+  nota_felda: Penduduk felda bergantung pada bas kampung; selepas 5 petang tiada pengangkutan awam.
+  basikal: Halimah — 10 minit ke R001
+  motorsikal: Farah sahaja antara pelaku B1 — dia satu-satunya bebas datang tanpa menumpang
+  kereta: Megat, Faridah (bandar); Rohani dan suami
+  lori: Rashid (syarikat), Lokman (ikan)
+  status: DILULUSKAN — pengarang 12 Dis 2026
 penjagaan_kesihatan: {}
 kelas_penanda: []
 kewangan_institusi: {}
 peraturan:
-- "Kos mengambil masa atau sumber"
-- "Kelas mempengaruhi pilihan tetapi tidak bernilai moral."
-dasar_penyelesaian: "Tanya pengarang atau dapatkan daripada tetapan yang diluluskan; sumber rekod dan tarikh."
-nota_harga_1996: "Sumber: rekod harga runcit Malaysia (Wikipedia 'Harga minyak Malaysia';
-  PRIMAS; kenangan era 1990-an). Harga RON97 kekal RM1.10/L dari 1990 hingga Okt 2000 —
-  tiada kejutan harga minyak dalam tempoh cerita (Feb-Mac 1996). Krisis Kewangan Asia
-  hanya bermula Jul 1997, selepas tempoh Bab 1-2; ekonomi 1996 = zaman gemilang,
-  ringgit ~RM2.50/USD, KLCI mencanak."
+- Kos mengambil masa atau sumber
+- Kelas mempengaruhi pilihan tetapi tidak bernilai moral.
+dasar_penyelesaian: Tanya pengarang atau dapatkan daripada tetapan yang diluluskan; sumber rekod dan tarikh.
+nota_harga_1996: 'Sumber: rekod harga runcit Malaysia (Wikipedia ''Harga minyak Malaysia''; PRIMAS; kenangan era
+  1990-an). Harga RON97 kekal RM1.10/L dari 1990 hingga Okt 2000 — tiada kejutan harga minyak dalam tempoh cerita
+  (Feb-Mac 1996). Krisis Kewangan Asia hanya bermula Jul 1997, selepas tempoh Bab 1-2; ekonomi 1996 = zaman gemilang,
+  ringgit ~RM2.50/USD, KLCI mencanak.'
 harga_asas_1996:
   petrol_ron97: RM1.10 seliter
   diesel: RM0.65 seliter
@@ -51,4 +62,4 @@ gaji_asas_1996:
   proton_saga_baharu: RM30,000
   rumah_teres_kl: RM100,000-200,000
 tarikh_kelulusan: '2026-11-28'
-diluluskan_oleh: "pengarang (N N) — garis masa 1996, sembang 28 Nov 2026"
+diluluskan_oleh: pengarang (N N) — garis masa 1996, sembang 28 Nov 2026

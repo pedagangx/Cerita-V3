@@ -11,8 +11,9 @@ watak:
   kata_ganti_nama:
   - dia
   peranan:
-  - bapa Amirah
-  - pegawai tinggi kerajaan
+  - bapa Amirah dan Alia
+  - usahawan; pemilik konglomerat
+  - Dato' daripada jasa perniagaan
   panggilan:
     naratif: Dato' Razali
     umum: Dato' Razali
@@ -35,7 +36,7 @@ watak:
     merawat_jiran: hantar wang atau barang, bukan diri.
     agama: formal; solat tetapi tidak berceramah.
     status: VETO — cadangan G7
-  pekerjaan: Korporat; pemilik syarikat
+  pekerjaan: Usahawan; pemilik konglomerat (pembinaan, hartanah, kepentingan media)
   pekerjaan_status: cadangan
   rutin_mingguan: Pejabat; Selasa keluar daerah; Ahad keluarga.
   rutin_status: cadangan
@@ -43,14 +44,17 @@ watak:
     ringkas: Kaya; jarang di rumah; isteri sepi.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 6500
-    perbelanjaan_rm: 4200
-    baki_rm: 2300
-    hutang: ansuran banglo dan kereta
+    pendapatan_rm: 18000
+    perbelanjaan_rm: 11200
+    baki_rm: 6800
+    mata_wang: MYR
+    hutang: ansuran banglo dan kereta; modal projek
     kawasan: KUALA_LUMPUR
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Pendapatan tertinggi dalam novel.
-    status: cadangan
+    nota: Pendapatan tertinggi dalam novel. Tidak bergantung pada gaji sesiapa.
+    status: DILULUSKAN — pengarang 12 Dis 2026
+    sumber: Keuntungan syarikat dan pelaburan
   luka_batin: Kaya tetapi jarang di rumah; isteri dan anak-anak tumbuh tanpa dia.
   luka_batin_status: cadangan G-luka
+  gelaran: Dato' — daripada jasa perniagaan, bukan kerajaan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (anak Amirah dan Nur Alia, isteri Mariana)'

@@ -54,5 +54,10 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Elaun Jabatan Agama + sumbangan doa/tahlil/jenazah.
     status: cadangan
+    sumber: Elaun imam Jabatan Agama RM300 + sumbangan RM100
   luka_batin: Menjaga maruah kampung; anak perempuannya jadi bahan cakap.
   luka_batin_status: cadangan G-luka
+  keluarga:
+    anak:
+    - Wahida (WATAK-007)
+    nota: Ibu Wahida meninggal; dia membesarkannya sendiri.

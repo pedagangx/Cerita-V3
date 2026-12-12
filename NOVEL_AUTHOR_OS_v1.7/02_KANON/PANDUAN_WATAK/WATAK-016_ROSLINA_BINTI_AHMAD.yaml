@@ -12,44 +12,47 @@ watak:
   kata_ganti_nama:
   - dia
   peranan:
-  - Graduate Teaching Assistant + calon PhD King's College London
-  - Pengarah Pejabat MARA London (kaunselor pendidikan — kebajikan & keselamatan pelajar tajaan MARA)
+  - Atase Pendidikan Pejabat MARA London
+  - calon PhD King's College
+  - Graduate Teaching Assistant
+  - isteri jarak jauh
   - kekasih sulit
   profil_dialek: kuala_lumpur + inggeris
   stabil_rupa:
-    buah_dada: penuh, sedikit kendur; puting sederhana
-    punggung: penuh
-    bentuk_tubuh: gempal
-    dinamik_tubuh_per_fasa: umur 34→38
+    tinggi_cm: 158
+    rambut: hitam; bertudung profesional di luar, terurai di flat
+    mata: hitam, pandangan rasmi; berair menahan bila loghat pecah
+    bibir: penuh, bibir bawah berisi
+    tubuh: gempal profesional; 34C; peha tebal; sawo matang cerah
+    bau: wangi pejabat dan kain Melayu; manis bila ghairah
+    status: daripada fail lama, diringkaskan
   panggilan:
     naratif: Dr. Roslina
-    umum: Dr. Roslina
-    oleh_protagonis: Dr. Roslina → Roslina → Ina
-    kepada_protagonis: Nazri → Sayang
-    intim: Ina
-    intim_daripada: Dr. Roslina
-    nota_panggilan: 'Keputusan pengarang 29 Nov 2026: naratif KEKAL ''Dr. Roslina'' sepanjang cerita — jarak profesional
-      tidak pernah hilang. ''Ina'' hidup hanya dalam dialog intim. Gelaran itu bukan halangan yang diatasi; ia sebahagian
-      daripada hubungan itu.'
-    larangan:
-    - Lina
+    umum: Dr. Roslina / Puan
+    oleh_protagonis: Dr. Roslina → Lin / sayang
+    kepada_protagonis: Nazri (formal) → Rie / sayang
+    intim: Lin / Sayang
+    intim_daripada: Rie / sayang
   psikologi_intim:
-    dorongan_potensi: kekasih sulit; pelarian kesedihan Nazri selepas Nek Odah meninggal
-    dorongan_yang_membuka: ''
-    brek_asas: status; kerja
-    tabu: —
-    peraturan_seks: —
-    keperluan_batin: Nazri tinggal bersama
+    dorongan_potensi: Kekosongan jarak jauh; dahaga lelaki Melayu yang hadir; kegentaran dilarang kerana dia penjaga
+      pelajar
+    dorongan_yang_membuka: Panggilan seks tidak sengaja; seks semasa suami dalam panggilan video; diajar seks telefon
+    brek_asas: Isteri + ibu + pensyarah + takut skandal kerajaan
+    tabu: Pelajar di bawah jagaan rasmi; suami di talian
+    moral_dilema: Tugas menjaga pelajar lawan dahaga yang pelajar itu penuhi
+    peraturan_seks: Pancut luar lebih selamat. Kegentaran tertinggi apabila suami berdekatan secara maya.
+    keperluan_batin: Dia mahu zakar yang hadir, bukan skrin.
+    risiko: Suami; agensi kerajaan; fakulti
   perancangan_intim:
     seks_dibuka: 34
     orientasi_seks: heteroseksual
     adegan_kunci_dirancang: kekasih sulit London
     lokasi_seks: pejabat; apartmen Roslina (Nazri pindah)
     cara_pendekatan: momen pejabat
-  status_hubungan: Bujang
+  status_hubungan: Berkahwin (jarak jauh) — suami di Kuala Lumpur; berjauhan 2 tahun; pulang setahun sekali
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
-  lokasi_seks: Pejabat MARA London; apartmen Roslina (Nazri pindah)
+  lokasi_seks: Flat GDSA Great Dover Street tingkat 7; pejabat MARA; hotel; sambil suami dalam panggilan video
   kitar_haid:
     kala_terakhir_mula: '1996-04-17'
     kala_panjang: 5 hari
@@ -57,25 +60,46 @@ watak:
     fasa_pada_anchor: subur
     status: cadangan — fasa subur
     sumber: cadangan
-  pekerjaan: Graduate Teaching Assistant dan calon PhD, King's College London
-  sumber_pendapatan: Gaji GTA + biasiswa MARA
-  pekerjaan_status: cadangan
+  pekerjaan: Atase Pendidikan (Counsellor) Pejabat MARA London — menjaga kebajikan dan keselamatan pelajar tajaan;
+    pada masa sama mengikuti PhD di King's College dan bekerja sebagai Graduate Teaching Assistant
+  sumber_pendapatan: Gaji atase + elaun luar negara + biasiswa PhD + upah GTA
+  pekerjaan_status: DILULUSKAN — pengarang 12 Dis 2026
   rutin_mingguan: Hari kerja di kampus; Sabtu ke Pejabat MARA memeriksa kes pelajar; Ahad sendiri di bilik.
   rutin_status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 1400
-    perbelanjaan_rm: 1100
-    baki_rm: 300
+    pendapatan_gbp: 2200
+    perbelanjaan_gbp: 1450
+    baki_gbp: 750
+    mata_wang: GBP
+    sumber: Gaji atase £1,900 + elaun dan biasiswa PhD + upah GTA £300
+    perbelanjaan: Sewa bilik sendiri, makanan, pengangkutan London, kiriman kepada keluarga
     hutang: tiada
     kawasan: LONDON
-    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Sterling; sara hidup London tinggi. Baki kecil selepas sewa bilik.
-    status: cadangan
+    asas_harga: London 1996; kadar RM4.10/£
+    nota: Dua punca pendapatan; sara hidup London tinggi, baki sederhana.
+    status: DILULUSKAN — pengarang 12 Dis 2026
   keadaan_jiwa:
     ringkas: Penjaga pelajar tajaan MARA, tetapi dirinya juga bujang dan jauh dari kampung. Ilmu tinggi, kesepian
       tinggi. Kekasih sulit.
     status: cadangan
-  luka_batin: Jauh dari kampung dan masih bujang pada 35; menjaga pelajar tetapi dirinya tidak dijaga.
-  luka_batin_status: cadangan G-luka
+  luka_batin: Dua tahun berjauhan dengan suami; panggilan video menjadi pengganti dan pula menjadi punca rasa bersalah
+    apabila ada lelaki yang benar-benar hadir.
+  luka_batin_status: DILULUSKAN — pengarang
+  suami:
+    nama: Hafiz bin Osman
+    umur: 41
+    kerja: Jurutera di Kuala Lumpur
+    kahwin: 1993, sebelum dia dihantar ke London
+    nota: Latar sahaja; tiada kad watak; tiada adegan bersamanya.
+  anak: Ada; tidak dilibatkan dalam adegan seks.
+  peraturan_seks: Pancut luar lebih selamat. Kegentaran tertinggi apabila suami berdekatan secara maya.
+  vokal_intim:
+    lelaki: rendah; mengikut rentak yang dia tetapkan, bukan mengejut
+    wanita: loghat Kelantan pecah bila lepas kawalan; suara ditekan, bantal menutup mulut semasa panggilan; mata
+      berair menahan
+    konteks_akustik: flat Great Dover Street; jiran sebelah dinding nipis
+    signature: Panggilan on-call — suara rasmi runtuh jadi Kelantan; selepas itu perbezaan jelas antara suara telefon
+      dan suara dalam bilik
+    status: DILULUSKAN — pengarang 12 Dis 2026
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1961-09-17, dinamik 34→38, seks_dibuka 34, peranan,
   lokasi_seks'

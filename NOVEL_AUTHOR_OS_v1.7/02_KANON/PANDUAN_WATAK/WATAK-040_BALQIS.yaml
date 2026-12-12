@@ -4,7 +4,7 @@ status: DILULUSKAN_DAN_DIKUNCI
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_WATAK.yaml
 watak:
-  nama_penuh: Balqis
+  nama_penuh: Balqis binti Rashid
   nama_panggilan: Kak Qis
   kelahiran_tarikh: '1976-08-30'
   rekaan: true
@@ -104,7 +104,7 @@ watak:
     status: cadangan G8b — semak pengarang
   isyarat_senyap: membisu lebih lama daripada sepatutnya; memandang tangan sendiri; mengangguk perlahan, kemudian
     mencatat dalam kepala
-  luka_batin: Masih di hujung pengajian; takut memilih kerana masih mahu tahu.
+  luka_batin: Satu-satunya yang belum terikat; dia memerhati kerana takut mengulangi hidup ibunya.
   pekerjaan_status: cadangan
   rutin_mingguan: Kolej Isnin-Jumaat; Sabtu kawan; Ahad rumah.
   rutin_status: cadangan
@@ -120,4 +120,7 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Tanggungan ibu bapa.
     status: cadangan
+    sumber: Elaun ibu bapa
+  bapa: Rashid bin Manaf (WATAK-030)
+  ibu: Hashimah (WATAK-023)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu, bapa, kakak, sepupu)'

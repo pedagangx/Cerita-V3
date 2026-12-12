@@ -12,10 +12,11 @@ watak:
   kata_ganti_nama:
   - dia
   peranan:
-  - tuan rumah London
-  - jurubank pelaburan
+  - pengarah pelaburan (City of London)
+  - tuan rumah 190 Strand
+  - pasangan Sophia
   profil_dialek: inggeris (British)
-  pekerjaan: Pengurus pelaburan, bank bandar; gaji tinggi
+  pekerjaan: Pengarah Pelaburan di firma pengurusan aset antarabangsa terkemuka, City of London
   stabil_rupa:
     buah_dada: sederhana, kencang; puting sederhana
     punggung: sederhana
@@ -28,12 +29,14 @@ watak:
     kepada_protagonis: Nazri
     intim: — (London ditangguh)
   psikologi_intim:
-    dorongan_potensi: penggunaan bebas rumah bata merah
-    dorongan_yang_membuka: —
-    brek_asas: —
-    tabu: —
-    peraturan_seks: —
-    keperluan_batin: '''Saya mahu bayi'''
+    dorongan_potensi: Kawalan, memiliki, dan kenikmatan; rasa baharu dengan lelaki Melayu
+    dorongan_yang_membuka: Berkongsi dengan Sophia; rasa rumah menjadi milik bersama
+    brek_asas: Takut kehilangan Sophia; takut hilang kawalan; cemburu
+    tabu: Membawa penyewa ke dalam hubungan pasangan
+    moral_dilema: Cinta pada Sophia lawan dahaga memiliki Nazri
+    peraturan_seks: Free-use rumah selepas intim keempat; niat hamil terbuka
+    keperluan_batin: Mahu mengawal dan dimiliki pada masa yang sama
+    risiko: Sophia pergi; penyewa lain tahu
   perancangan_intim:
     seks_dibuka: 36
     orientasi_seks: heteroseksual
@@ -41,7 +44,7 @@ watak:
     lokasi_seks: rumah bata merah London
     cara_pendekatan: —
   jenis_orgasma: Ledakan (Meletup)
-  status_hubungan: Bujang; pasangan intim Sophia
+  status_hubungan: Bujang; pasangan lesbian dengan Sophia. Free-use dengan Nazri ialah potensi, bukan Prolog I.
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   kitar_haid:
@@ -51,21 +54,33 @@ watak:
     fasa_pada_anchor: subur
     status: cadangan
     sumber: cadangan
-  pekerjaan_status: cadangan
+  pekerjaan_status: DILULUSKAN — pengarang 12 Dis 2026
   rutin_mingguan: Pagi kerja surat khabar dan kopi; 8 pagi ke bank hingga 7 malam; Sabtu rehat; Ahad menerima tetamu.
   rutin_status: cadangan
   keadaan_jiwa:
     ringkas: Hidup mewah tetapi bekerja 60 jam; rumah besar kosong.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 5200
-    perbelanjaan_rm: 3600
-    baki_rm: 1600
+    pendapatan_gbp: 4200
+    perbelanjaan_gbp: 2400
+    baki_gbp: 1800
+    mata_wang: GBP
+    sumber: Gaji dan bonus pengarah pelaburan £3,500 + sewa bilik £700
+    perbelanjaan: Ansuran rumah Strand, cukai council, sara hidup London
     hutang: ansuran rumah
     kawasan: LONDON
-    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Rumah teres Strand miliknya; harga London 1996 tinggi.
-    status: cadangan
+    asas_harga: London 1996; kadar RM4.10/£
+    nota: Pendapatan City tinggi; rumah Strand bernilai besar.
+    status: DILULUSKAN — pengarang 12 Dis 2026
   luka_batin: Duit banyak, rumah kosong; bekerja kerana tidak tahu apa lagi.
   luka_batin_status: cadangan G-luka
+  sumber_pendapatan: Gaji pengarah + bonus; sewa bilik dan flat
+  status_b2: Pemilik 190 Strand. Menyewakan bilik kepada Nazri pada Bahagian 2 — sebagai tuan rumah, bukan hanya
+    pasangan Sophia.
+  peraturan_seks: Free-use rumah selepas intim keempat; niat hamil terbuka
+  vokal_intim:
+    lelaki: rendah; arahan pendek, Inggris British tegas
+    wanita: mengarah, menuntut; gelak pendek bila menang
+    konteks_akustik: 190 Strand; rumah bata merah, tangga kayu
+    status: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

@@ -12,8 +12,9 @@ watak:
   kata_ganti_nama:
   - dia
   peranan:
-  - tuan rumah
-  - bangsawan (Duke)
+  - anak Duke
+  - pasangan Maggie
+  - kerja kreatif longgar
   profil_dialek: inggeris (British)
   stabil_rupa:
     buah_dada: sederhana, kencang, otot dada atletik; puting sederhana
@@ -27,10 +28,14 @@ watak:
     kepada_protagonis: Nazri
     intim: — (London ditangguh)
   psikologi_intim:
-    dorongan_potensi: penggunaan bebas
-    brek_asas: keluarga bangsawan
-    peraturan_seks: —
-    keperluan_batin: —
+    dorongan_potensi: Kebaharuan; rasa ditonton Maggie
+    dorongan_yang_membuka: Maggie membenarkan atau mengarahkan; sentuhan pertama yang tidak menakutkan
+    brek_asas: Takut kehilangan Maggie; identiti lesbian retak; malu
+    tabu: Lelaki dalam hubungan dua wanita
+    moral_dilema: Setia pada Maggie lawan tubuh yang mahu mencuba
+    peraturan_seks: Berkongsi dan free-use selepas intim keempat; penjagaan selepas penting
+    keperluan_batin: Mahu kebaharuan tanpa kehilangan rumah
+    risiko: Maggie cemburu terbalik; rumah pecah
   perancangan_intim:
     seks_dibuka: 34
     orientasi_seks: —
@@ -38,7 +43,7 @@ watak:
     lokasi_seks: rumah bata merah
     cara_pendekatan: —
   jenis_orgasma: Ombak (Gelombang)
-  status_hubungan: Bujang; pasangan intim Maggie
+  status_hubungan: Bujang; pasangan lesbian dengan Maggie
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   kitar_haid:
@@ -48,22 +53,27 @@ watak:
     fasa_pada_anchor: pra_subur
     status: cadangan
     sumber: cadangan
-  pekerjaan: Tuan estet keluarga; tiada gaji, pendapatan sewa tanah
-  pekerjaan_status: cadangan
+  pekerjaan: Kerja kreatif sambilan; tiada gaji tetap
+  pekerjaan_status: DILULUSKAN — pengarang 12 Dis 2026
   rutin_mingguan: Mengurus estet; Isnin-Jumaat urusan tanah; Sabtu equestrian; Ahad gereja.
   rutin_status: cadangan
   keadaan_jiwa:
     ringkas: Kelas tinggi tetapi estet susut; dia mempertahankan rupa.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_rm: 3000
-    perbelanjaan_rm: 2600
-    baki_rm: 400
-    hutang: cukai estet
+    pendapatan_gbp: 400
+    perbelanjaan_gbp: 400
+    baki_gbp: 0
+    mata_wang: GBP
+    sumber: Elaun keluarga dan kerja kreatif sambilan
+    perbelanjaan: Keperluan peribadi; tinggal di rumah Maggie
+    hutang: tiada
     kawasan: LONDON
-    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Bangsawan; wang daripada tanah, bukan kerja.
-    status: cadangan
+    asas_harga: London 1996; kadar RM4.10/£
+    nota: Bersandar pada kekayaan keluarga dan Maggie; bukan miskin, tetapi tiada wang sendiri.
+    status: DILULUSKAN — pengarang 12 Dis 2026
   luka_batin: Estet susut; dia mempertahankan rupa keluarga yang sudah tiada wang.
   luka_batin_status: cadangan G-luka
+  sumber_pendapatan: Elaun keluarga bangsawan + kerja kreatif sekali-sekala
+  peraturan_seks: Berkongsi dan free-use selepas intim keempat; penjagaan selepas penting
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

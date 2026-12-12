@@ -98,9 +98,12 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Duduk dengan keluarga di Klang; perjalanan harian.
     status: cadangan
+    sumber: Gaji pegawai MARA
   keadaan_jiwa:
     ringkas: Sulung; patuh; mengira.
     status: cadangan
   luka_batin: Bertunang dengan pilihan keluarga, bukan pilihan sendiri.
   luka_batin_status: cadangan G-luka
+  ibu: Datin Mariana (WATAK-022)
+  bapa: Dato' Razali (WATAK-037)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (bapa, ibu, adik Amirah)'

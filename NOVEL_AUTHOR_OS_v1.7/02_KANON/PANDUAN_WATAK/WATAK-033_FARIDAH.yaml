@@ -127,13 +127,14 @@ watak:
     sumber: G1 005-G
   ekonomi_rumah:
     pendapatan_rm: 550
-    perbelanjaan_rm: 500
-    baki_rm: 50
-    hutang: ansuran kereta
+    perbelanjaan_rm: 330
+    baki_rm: 220
+    hutang: ansuran kereta terpakai ~RM12,000, RM180-220 sebulan (33-40% gaji)
     kawasan: BANDAR_JITRA
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Gaji rendah; kereta perlu untuk kerja.
-    status: cadangan
+    nota: Kereta terpakai, bukan Saga baharu RM30,000. Ansuran tinggi kerana gaji rendah; sebab itu baki kecil.
+    status: DILULUSKAN — pengarang 12 Dis 2026
+    sumber: Gaji kerani
   keluarga:
     suami: Megat (WATAK-032) — isteri kedua
     nota: Dikahwini kemudian; tinggal di Taman Bersatu.
