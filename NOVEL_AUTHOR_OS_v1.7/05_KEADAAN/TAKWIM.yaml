@@ -6,5 +6,5 @@ bulan: 4
 tahun: 1996
 musim: kemarau peralihan
 cuti_sekolah: false
-peristiwa_bertanda: []
+peristiwa_bertanda: []   # asal_usul: KANON|PILIHAN bagi setiap entri
 provenance: dibina semula daripada dosier (WP2, DISEMBER-PENUNGGU-002v3)

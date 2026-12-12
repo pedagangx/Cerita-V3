@@ -5602,6 +5602,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/penyelesai_keadaan.py
+- id_dokumen: FAIL-10-UJIAN-UJI-PILIHAN-TAKWIM-PY
+  laluan_fail: 10_UJIAN/uji_pilihan_takwim.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/pilihan_takwim.py
 - id_dokumen: FAIL-10-UJIAN-UJI-PROP-CHEKHOV-PY
   laluan_fail: 10_UJIAN/uji_prop_chekhov.py
   kelas_kandungan: UJIAN
@@ -6123,6 +6132,15 @@ senarai_fail:
   - 04_ENJIN/23_ENJIN_PELAKSANAAN_LUARAN.yaml
   - 10_UJIAN/uji_pelaksanaan_v15.py
   - sistem_pengarang.py
+- id_dokumen: FAIL-11-ALAT-PILIHAN-TAKWIM-PY
+  laluan_fail: 11_ALAT/pilihan_takwim.py
+  kelas_kandungan: ALAT
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/TAKWIM_DUNIA.yaml
 - id_dokumen: FAIL-11-ALAT-SEMAK-KLIMAKS-PY
   laluan_fail: 11_ALAT/semak_klimaks.py
   kelas_kandungan: ALAT

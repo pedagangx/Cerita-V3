@@ -9,7 +9,7 @@
 
 ### A1. T14e — "aritmetik rosak: 520 − 525 = −5, baki ditulis 275"
 
-**Salah. Ia sudah betul sebelum audit.** Dosier Nazri mengandungi `elaun_sara_gbp: 520` **dan**
+**Salah pada MASA AUDIT; dibetulkan selepas arahan T14e, bukan sebelum.** Pada 997b2b1 skema memang rosak: hanya elaun_sara 520 dan sewa 525 wujud, jadi 520 - 525 = -5. Pembetulan berlaku dalam komit saya selepas arahan T14e datang. Venice betul tentang cacat itu; yang salah ialah tarikh mutasinya. Selepas pembetulan, dosier mengandungi `elaun_sara_gbp: 520` **dan**
 `elaun_penginapan_gbp: 280`, dengan `jumlah_masuk_gbp: 800`, `jumlah_keluar_gbp: 525`,
 `baki_gbp: 275` dan medan `bukti_aritmetik`. Pengiraan `(520+280) − (280+170+45+30) = 275`
 terbukti.
@@ -77,8 +77,7 @@ Cadangan saya: **1 (Taufiq)**. Ia paling neutral dan tidak menyeret mana-mana ke
 
 ### A3. T14f(4) — "bekal London Rohani RM3,000"
 
-**Salah.** Dosier `WATAK-008` mencatat `bekal_london.sumbangan: RM1,500`, bukan RM3,000.
-Venice menokok angka itu dua kali. Daripada lima wanita, jumlah rangkaian ialah RM9,300 dan
+**Salah, dan sumber silapnya diketahui.** Angka RM3,000 datang daripada LAPORAN A6-EKONOMI, bukan dosier. Dosier `WATAK-008` mencatat `bekal_london.sumbangan: RM1,500`. Venice memetik laporan lama dan menokoknya; dosier berkata lain. Daripada lima wanita, jumlah rangkaian ialah RM9,300 dan
 setara £2,250 — Rohani menyumbang RM1,500 daripada itu. Yang masih belum diketahui ialah
 **tempoh** bekal itu sepatutnya menampung, dan itu soalan sebenar.
 

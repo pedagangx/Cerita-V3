@@ -1,6 +1,6 @@
 id_laporan: UJI-GUARD
 status: LULUS
-dijalankan: 24
+dijalankan: 25
 gagal: 0
 hasil:
 - skrip: uji_aritmetik_tarikh.py
@@ -54,6 +54,9 @@ hasil:
 - skrip: uji_penyelesai_keadaan.py
   lulus: true
   ringkas: semua lulus
+- skrip: uji_pilihan_takwim.py
+  lulus: true
+  ringkas: 2 tarikh diuji; 0 gagal
 - skrip: uji_prop_chekhov.py
   lulus: true
   ringkas: 2 prop chekhov dalam 2 lokasi disemak; 0 gagal; 23 lokasi tanpa prop (amaran)
@@ -65,7 +68,7 @@ hasil:
   ringkas: 'LULUS: 157 lulus, 0 gagal'
 - skrip: uji_takwim_dunia.py
   lulus: true
-  ringkas: 26 entri dunia; 0 gagal
+  ringkas: 27 entri dunia; 0 gagal
 - skrip: uji_umur_dosier.py
   lulus: true
   ringkas: 0 gagal

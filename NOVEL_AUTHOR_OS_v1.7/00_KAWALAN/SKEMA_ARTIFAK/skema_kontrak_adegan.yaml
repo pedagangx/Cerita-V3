@@ -1,5 +1,5 @@
 id_skema: SKEMA-KONTRAK_ADEGAN-1
-versi: 1.3.0
+versi: 1.4.0
 jenis_artifak: KONTRAK_ADEGAN
 melanjutkan: 00_KAWALAN/SKEMA_METADATA_ARTIFAK.yaml
 medan_kandungan_wajib:
@@ -18,7 +18,11 @@ medan_kandungan_wajib:
 - deria_rancangan
 - makna_tersirat_rancangan
 - cadangan_perubahan
+- keputusan_takwim
 syarat_tetap:
-- "Akses sudut pandangan ditakrifkan"
-- "Detik menyebabkan perubahan keadaan luar"
-- "Badan almari pakaian dan prop cuaca mempunyai kesinambungan apabila relevan"
+- Akses sudut pandangan ditakrifkan
+- Detik menyebabkan perubahan keadaan luar
+- Badan almari pakaian dan prop cuaca mempunyai kesinambungan apabila relevan
+- keputusan_takwim terisi (guna atau tiada), bukan kosong
+nota_versi: 'v1.4: keputusan_takwim wajib. Setiap kontrak mesti menyatakan guna <id> atau tiada. Pilihan takwim
+  yang bercanggah dengan adegan sedia ada kalah.'
