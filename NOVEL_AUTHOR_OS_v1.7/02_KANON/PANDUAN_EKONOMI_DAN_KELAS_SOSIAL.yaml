@@ -25,9 +25,94 @@ pengangkutan:
   kereta: Megat, Faridah (bandar); Rohani dan suami
   lori: Rashid (syarikat), Lokman (ikan)
   status: DILULUSKAN — pengarang 12 Dis 2026
-penjagaan_kesihatan: {}
+penjagaan_kesihatan:
+  rangkaian:
+  - peringkat: 1
+    tempat: Saodah (bidan kampung)
+    skop: antenatal, kelahiran rumah, urut selepas bersalin, herba
+    bayaran_rm: 0
+    nota: bayaran ikhlas; kadangkala ayam atau beras
+    tahap_yakin: tinggi
+  - peringkat: 2
+    tempat: Klinik Kesihatan Felda
+    pendaftaran_rm: 1
+    ubat: subsidi
+    skop: antenatal, imunisasi, demam, cirit-birit
+    tahap_yakin: sederhana
+  - peringkat: 3
+    tempat: Hospital Alor Setar
+    jarak_minit: 40
+    skop: kelahiran berisiko, warded kelas 3
+    tahap_yakin: sederhana
+    nota: rujukan diperlukan; pengangkutan masalah utama, bukan yuran
+  - peringkat: 4
+    tempat: Klinik swasta
+    konsultasi_rm: 15-30
+    skop: demam kanak-kanak, jahitan kecil
+    tahap_yakin: rendah
+    nota: hanya keluarga berkemampuan; dilihat sebagai tanda kelas
+  perancang_keluarga:
+    sumber: Klinik Ibu dan Anak / LPPKN
+    pil_rm: 1-2 sekeping/bulan
+    risiko_sebenar: 'bukan harga dan bukan kesan sampingan, tetapi KERAHASIAAN: wanita Felda yang ke klinik dilihat
+      jiran. Sesetengah memilih berhenti daripada dilihat.'
+    nota: sambung ke PETA_KUASA_SOSIAL apabila siap
+    tahap_yakin: sederhana
+  protokol_kehamilan_habibah:
+    konteks: Habibah 46 (WATAK-005), benih S66, kelahiran rumah
+    protokol: Saodah mengendalikan sepenuhnya. TIADA rekod institusi - tiada buku antenatal klinik, tiada kad kelahiran
+      hospital. Tarikh boleh dipertikai kemudian kerana tiada dokumen.
+    risiko_46_tahun:
+    - tekanan darah
+    - kencing manis gestasi
+    - pendarahan selepas bersalin
+    kesediaan: Saodah simpan herba penahan pendarahan; pemanggil lelaki bersedia ke hospital jika perlu
+    tahap_yakin: sederhana
+    status: CADANGAN - pengarang sahkan
+  gandingan_rujukan: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+  status: DRAF - 12 Dis 2026, arahan VA002-F2 (F2-2)
 kelas_penanda: []
-kewangan_institusi: {}
+kewangan_institusi:
+  mara_skim_pelajar_cemerlang:
+    komponen:
+    - nama: elaun sara hidup
+      nilai_gbp_bulan: 520
+      komponen_berasingan: true
+    - nama: elaun penginapan
+      nilai_gbp_bulan: 280
+      komponen_berasingan: true
+      nota: berasingan supaya baki boleh dibuktikan
+    - nama: yuran kursus
+      nota: dibayar terus kepada kolej, tidak melalui pelajar
+    - nama: tiket pulang tahunan
+      nota: satu perjalanan pergi dan balik setahun
+    - nama: peralatan musim sejuk
+      nota: sekali sahaja, pada berlepas
+    jaminan_ganti_rugi: Penjamin menanggung bayaran balik jika pelajar gagal atau berhenti tanpa sebab. Roslina,
+      sebagai Atase Pendidikan, menjadi pelaksana cengkaman ini.
+    kanun_rujukan: T14b arahan VA002-F; angka elaun kanun-rekaan
+    tahap_yakin: sederhana untuk struktur; angka kanun-rekaan
+  perbankan_pelajar_uk:
+    syarat_buka_akaun:
+    - pasport
+    - surat tawaran institusi
+    kiriman_wang: melalui bank; kadar dan caj dimakan penghantar
+    kadar_rm_gbp_1996: ~4.10 (sedia ada dalam kanun)
+    tahap_yakin: sederhana
+  fakta_pasaran_era:
+    krisis_1997: 'Julai 1997: ringgit 2.50 jatuh ke ~4.80/USD menjelang 1998. Elaun MARA dalam paun TIDAK berubah,
+      tetapi keluarga di Jitra dihimpit kerana harga barang import naik.'
+    kesan_adegan: jambatan ekonomi antara London dan rumah; latar jalinan S59-S60
+    klci: kejatuhan dan pemulihan sebagai latar tanpa perlu disebut nombor dalam prosa
+    tahap_yakin: tinggi untuk kadar; rendah untuk angka indeks
+  institusi_kampung:
+    kredit_tauke: Salim, Najmuddin dan Jalil berhutang dengan tauke ladang. Buku 555 tauke; hutang ditolak daripada
+      upah, jadi kerja bertambah tetapi baki tidak.
+    tabung_masjid: sumber pendapatan sampingan Haji Osman. Sumbangan Jumaat dan kenduri. Bukan rasuah, tetapi kawalan.
+    kutu_kongsi: 'mekanisme gadis dan wanita kampung menyimpan wang tanpa akaun bank: seorang memegang giliran,
+      kutipan mingguan. Asas Rozita menyorok dan Naimah memegang tunai.'
+    tahap_yakin: sederhana
+  status: DRAF - 12 Dis 2026, arahan VA002-F2 (F2-2)
 peraturan:
 - Kos mengambil masa atau sumber
 - Kelas mempengaruhi pilihan tetapi tidak bernilai moral.
@@ -76,3 +161,5 @@ versi_sebelum:
   versi: 1.0.0
   tarikh_kelulusan: '2026-11-28'
   nota: versi asal; disunting 12 Dis tanpa versi baharu sebelum ini
+kitar_hayat:
+  cadangan: DRAF -> DALAM_SEMAKAN -> DILULUSKAN_DAN_DIKUNCI

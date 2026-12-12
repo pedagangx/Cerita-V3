@@ -1,0 +1,104 @@
+id_dokumen: KANON-TAKWIM-DUNIA
+versi: '1.0.0'
+status: DRAF
+kuasa_rujukan: KANON
+induk: 02_KANON/TAKWIM_KRONOLOGI.yaml
+tujuan: >-
+  Lapisan peristiwa AWAM yang adegan boleh bertumpu. TAKWIM_KRONOLOGI kekal cerita;
+  fail ini tidak menggantikannya dan tidak menduplikasi entri cerita.
+zon_waktu: [Asia/Kuala_Lumpur, Europe/London]
+dasar: >-
+  Takwim tidak memaksa; ia menawar. Pilihan yang bercanggah dengan adegan yang sudah
+  ditulis KALAH, dan percanggahan direkod. Tiada entri cerita di sini.
+
+# ---------------- ZON: MALAYSIA ----------------
+malaysia:
+  cuti_umum:
+    - {id: MY-1996-0501, tarikh: '1996-05-01', jenis: CUTI_UMUM, tajuk: Hari Pekerja,
+       kesan_adegan: 'Kilang dan pejabat tutup; tauke tidak menghantar kerja', tahap_yakin: tinggi}
+    - {id: MY-1996-0516, tarikh: '1996-05-16', jenis: SEKOLAH, tajuk: Hari Guru,
+       kesan_adegan: 'Sekolah sibuk; Rohani mengendalikan majlis', tahap_yakin: sederhana}
+    - {id: MY-1996-0601, tarikh: '1996-06-01', jenis: CUTI_UMUM,
+       tajuk: 'Keputeraan rasmi Yang di-Pertuan Agong (sabtu pertama Jun)',
+       kesan_adegan: 'Kenduri kecil di rumah Wahida; tetamu', tahap_yakin: rendah}
+    - {id: MY-1996-0831, tarikh: '1996-08-31', jenis: CUTI_UMUM, tajuk: Hari Kebangsaan,
+       kesan_adegan: 'Bendera di sekolah; perarakan kampung', tahap_yakin: tinggi}
+  agama:
+    - {id: MY-1996-0502, tarikh: '1996-05-02', jenis: AGAMA, tajuk: Wesak,
+       kesan_adegan: 'Kuil Thai dekat; jiran bukan Melayu berkunjung', tahap_yakin: rendah}
+    - {id: MY-1996-0728, tarikh: '1996-07-28', jenis: AGAMA, tajuk: Maulidur Rasul,
+       kesan_adegan: 'Masjid penuh; Haji Osman mengendalikan bacaan', tahap_yakin: rendah}
+    - {id: MY-1996-1115, tarikh: '1996-11-15', jenis: AGAMA, tajuk: Deepavali (anggaran),
+       kesan_adegan: 'Kedai India tutup; gula dan minyak naik harga', tahap_yakin: rendah}
+  pertanian_mada:
+    - {id: MY-1996-05-TUAI, tarikh: '1996-05/06', jenis: PERTANIAN, tajuk: Tuai luar musim,
+       kesan_adegan: 'Kerja ladang kuat; upah naik sekejap; Salim dapat kerja', tahap_yakin: sederhana,
+       sumber: 'kalendar MADA (musim luar)'}
+    - {id: MY-1996-08-TANAM, tarikh: '1996-08/09', jenis: PERTANIAN, tajuk: Tanam utama,
+       kesan_adegan: 'Kerja berat; air masuk petak', tahap_yakin: sederhana, sumber: 'kalendar MADA'}
+    - {id: MY-1996-10-TENGKUJUH, tarikh: '1996-10/12', jenis: PERTANIAN, tajuk: 'Tengkujuh, bulan paling lebat',
+       kesan_adegan: 'Jalan becak; jemputan tertangguh', tahap_yakin: tinggi}
+  zaman:
+    - {id: MY-1996-0608, tarikh: '1996-06-08', jenis: ZAMAN, tajuk: 'Euro 96 bermula (8-30 Jun)',
+       kesan_adegan: 'Kedai kopi penuh lelaki; Lokman jadi tumpuan', tahap_yakin: tinggi}
+    - {id: MY-1996-0719, tarikh: '1996-07-19', jenis: ZAMAN, tajuk: 'Olimpik Atlanta (19 Jul-4 Ogos)',
+       kesan_adegan: 'TV kedai kopi; budak sekolah bercakap', tahap_yakin: tinggi}
+  pendidikan:
+    - {id: MY-1996-0307, tarikh: '1996-03-07', jenis: SEKOLAH, tajuk: 'Keputusan SPM diumumkan',
+       kesan_adegan: 'SAH - Bernama 6 Mac 1996', tahap_yakin: tinggi}
+    - {id: MY-1996-03-UPU, tarikh: '1996-03', jenis: SEKOLAH, tajuk: 'Borang UPU/IPTA dibuka',
+       kesan_adegan: 'Borang di kantin; tekanan ibu bapa; FIKSYEN', tahap_yakin: fiksyen}
+    - {id: MY-1996-05-MATRIK, tarikh: '1996-05/06', jenis: SEKOLAH, tajuk: 'Matrikulasi: permohonan dan kemasukan',
+       kesan_adegan: 'Pilihan kedua; gurauan dengki', tahap_yakin: fiksyen}
+    - {id: MY-1996-08-MARA, tarikh: '1996-08', jenis: SEKOLAH, tajuk: 'MARA: lapor diri dan berlepas',
+       kesan_adegan: 'Taklimat di lapangan terbang pagi sebelum berlepas (keputusan pengarang)', tahap_yakin: sederhana}
+    - {id: MY-1996-11-STPM, tarikh: '1996-11', jenis: SEKOLAH, tajuk: 'STPM (pertengahan Nov - awal Dis)',
+       kesan_adegan: 'Rohani pengawas; sekolah berubah; Nazri sudah jauh', tahap_yakin: sederhana}
+
+# ---------------- ZON: LONDON ----------------
+london:
+  penggal:
+    - {id: LD-MICHAELMAS, jenis: SEKOLAH, tajuk: 'Penggal Michaelmas (awal Okt - pertengahan Dis)',
+       kesan_adegan: 'Tiba Sept = orientasi sebelum penggal; KCLMSoc piknik', tahap_yakin: sederhana}
+    - {id: LD-NATAL, jenis: SEKOLAH, tajuk: 'Cuti Natal (pertengahan Dis - awal Jan)',
+       kesan_adegan: 'Maggie di rumah; musim sejuk pertama Nazri', tahap_yakin: sederhana}
+    - {id: LD-LENT, jenis: SEKOLAH, tajuk: 'Penggal Lent (pertengahan Jan - hujung Mac)',
+       kesan_adegan: 'UCAS tutup 15 Dis jatuh dalam cuti; borang diisi Jan', tahap_yakin: sederhana}
+    - {id: LD-PEPERIKSAAN, jenis: SEKOLAH, tajuk: 'Peperiksaan (hujung April - Jun)',
+       kesan_adegan: 'A-Level tamat Jun 1997; peperiksaan degree setiap Jun', tahap_yakin: sederhana}
+  easter_ahad:
+    nota: 'Disahkan API nager.at; Isnin Easter cuti sehari kemudian'
+    1996: '1996-04-07'
+    1997: '1997-03-30'
+    1998: '1998-04-12'
+    1999: '1999-04-04'
+    2000: '2000-04-23'
+    tahap_yakin: tinggi
+  musim:
+    luruh: {bulan: 'Sep-Nov', deria: 'daun pering mati, hujan renyai mendatar, gelap 4 petang menjelang Dis'}
+    sejuk: {bulan: 'Dis-Feb', deria: 'subuh ~8 pagi, Maghrib ~4 petang, pemanas gas berdesis'}
+    bunga: {bulan: 'Mac-Mei', deria: 'hari memanjang, hujan sejuk dan cerah berganti'}
+    panas: {bulan: 'Jun-Ogos', deria: 'matahari hingga ~9 malam, bau getah dan bir'}
+  agama:
+    ramadan:
+      nota: 'Ramadan 1997 ~Jan-Feb; 1998 ~Dis 1998-Jan 1999; 1999 ~Nov 1999-Jan 2000'
+      puasa_solar: 'London ~10-11 jam, bukan 16-17'
+      tahap_yakin: sederhana_tinggi
+  zaman:
+    - {id: LD-1997-0501, tarikh: '1997-05-01', jenis: ZAMAN, tajuk: 'Pilihan raya umum UK; Labour menang besar',
+       kesan_adegan: 'Nazri di London; berita TV', tahap_yakin: tinggi}
+    - {id: LD-1997-0630, tarikh: '1997-06-30', jenis: ZAMAN, tajuk: 'Serahan Hong Kong',
+       kesan_adegan: 'TV Malaysia Hall', tahap_yakin: tinggi}
+    - {id: LD-1997-0831, tarikh: '1997-08-31', jenis: ZAMAN, tajuk: 'Kematian Diana',
+       kesan_adegan: 'London berhenti; bunga di luar istana; Nazri di London', tahap_yakin: tinggi}
+    - {id: LD-1999-1231, tarikh: '1999-12-31', jenis: ZAMAN, tajuk: 'Malam Millennium, Thames',
+       kesan_adegan: 'Adegan dijadualkan; Nazri hadir', tahap_yakin: tinggi}
+    - {id: LD-2000-06, tarikh: '2000-06', jenis: PERIBADI, tajuk: 'Konvokesyen',
+       kesan_adegan: 'Selendang, gambar; tiket pulang', tahap_yakin: tinggi}
+
+# ---------------- TERTUNGGU PENGARANG ----------------
+tertungguh:
+  - {id: TUNGGU-01, isu: 'Adakah taklimat MARA di lapangan terbang disebut dalam adegan perpisahan?',
+     status: 'jawapan pengarang: ada, tetapi di lapangan terbang pagi sebelum berlepas'}
+  - {id: TUNGGU-02, isu: 'Di mana Nazri pada 31 Ogos 1997?', status: 'dijawab: di London'}
+  - {id: TUNGGU-03, isu: 'Nazri hadir Malam Millennium?', status: 'dijawab: ya'}

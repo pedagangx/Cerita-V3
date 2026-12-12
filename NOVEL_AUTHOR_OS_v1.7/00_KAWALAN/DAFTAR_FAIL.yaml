@@ -1688,6 +1688,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/TANGGA_KEINTIMAN.yaml
+- id_dokumen: FAIL-02-KANON-TAKWIM-DUNIA-YAML
+  laluan_fail: 02_KANON/TAKWIM_DUNIA.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 04_ENJIN/02_ENJIN_MASA_DAN_DUNIA_CERITA.yaml
 - id_dokumen: FAIL-02-KANON-IKLIM-MUSIM-TAKWIM-YAML
   laluan_fail: 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
   kelas_kandungan: KANON
@@ -5458,6 +5467,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-10-UJIAN-UJI-DOMAIN-EKONOMI-PY
+  laluan_fail: 10_UJIAN/uji_domain_ekonomi.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-EKONOMI-GBP-BLOK-PY
   laluan_fail: 10_UJIAN/uji_ekonomi_gbp_blok.py
   kelas_kandungan: UJIAN
@@ -5620,6 +5638,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/jalankan_ujian.py
+- id_dokumen: FAIL-10-UJIAN-UJI-TAKWIM-DUNIA-PY
+  laluan_fail: 10_UJIAN/uji_takwim_dunia.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/TAKWIM_DUNIA.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-UMUR-DOSIER-PY
   laluan_fail: 10_UJIAN/uji_umur_dosier.py
   kelas_kandungan: UJIAN

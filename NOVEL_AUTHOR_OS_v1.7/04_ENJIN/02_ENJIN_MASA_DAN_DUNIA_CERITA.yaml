@@ -1,7 +1,8 @@
 id_enjin: ENJIN-MASA-DUNIA
-versi: 1.2.0
+versi: 2.0.0
 tugas_kelas: teras
-tujuan: "Gerakkan waktu, peristiwa tertangguh, watak di luar adegan dan kesan sebab akibat tanpa memberikan pengetahuan serba tahu kepada watak."
+tujuan: Gerakkan waktu, peristiwa tertangguh, watak di luar adegan dan kesan sebab akibat tanpa memberikan pengetahuan
+  serba tahu kepada watak.
 senarai_masukan:
 - 02_KANON/TAKWIM_KRONOLOGI.yaml
 - 02_KANON/PANDUAN_DUNIA_CERITA.yaml
@@ -11,20 +12,21 @@ senarai_masukan:
 - 05_KEADAAN/MATRIKS_PENGETAHUAN.yaml
 - 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
 - 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
+- 02_KANON/TAKWIM_DUNIA.yaml
 rujukan:
 - 06_BAHAN_RUJUKAN/UMUM/RUJUKAN_RINGKAS_SENI_PENCERITAAN.md
 - 06_BAHAN_RUJUKAN/PERSEKITARAN/PANDUAN_MUSIM_DAN_CUACA_MALAYSIA.md
 syarat_wajib:
-- "tamat_pada >= mula_pada"
-- "tiada pengetahuan tanpa saluran"
-- "tiada delta tanpa peristiwa"
+- tamat_pada >= mula_pada
+- tiada pengetahuan tanpa saluran
+- tiada delta tanpa peristiwa
 proses:
-- "Sahkan sela masa."
-- "Tangani peristiwa yang tiba waktunya."
-- "Majukan niat dan tindakan watak di luar adegan."
-- "Tentukan siapa dapat melihat sesuatu dan berapa lama maklumat mengambil masa untuk sampai."
-- "Cadangkan perubahan bagi bidang yang terlibat."
-- "Tandakan rekod yang bergantung padanya untuk disemak semula."
+- Sahkan sela masa.
+- Tangani peristiwa yang tiba waktunya.
+- Majukan niat dan tindakan watak di luar adegan.
+- Tentukan siapa dapat melihat sesuatu dan berapa lama maklumat mengambil masa untuk sampai.
+- Cadangkan perubahan bagi bidang yang terlibat.
+- Tandakan rekod yang bergantung padanya untuk disemak semula.
 senarai_keluaran:
 - laporan_dunia_detik
 - peristiwa_calon
@@ -40,3 +42,5 @@ pengesah:
 - 08_PENGESAH/04_MASA_UMUR_DUNIA_DAN_EKONOMI.yaml
 - 08_PENGESAH/12_SUARA_CUACA_DAN_MASA.yaml
 dasar_kegagalan: HENTI_REKOD_TEPAT_KERANA_TIADA_SENYAP_PILIHAN_SANDARAN
+nota_versi: 'v2: lapisan dunia ditambah. TAKWIM_DUNIA menawar peristiwa awam; pilihan yang bercanggah dengan adegan
+  sedia ada kalah.'

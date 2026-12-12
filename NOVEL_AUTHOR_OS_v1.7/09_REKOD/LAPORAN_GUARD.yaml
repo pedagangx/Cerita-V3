@@ -1,6 +1,6 @@
 id_laporan: UJI-GUARD
 status: LULUS
-dijalankan: 22
+dijalankan: 24
 gagal: 0
 hasil:
 - skrip: uji_aritmetik_tarikh.py
@@ -12,6 +12,9 @@ hasil:
 - skrip: uji_bekal_london_kiraan.py
   lulus: true
   ringkas: 6 pemberi, RM9300; 0 gagal
+- skrip: uji_domain_ekonomi.py
+  lulus: true
+  ringkas: 4 domain disemak; 0 gagal
 - skrip: uji_ekonomi_gbp_blok.py
   lulus: true
   ringkas: 10 blok GBP disemak; 0 gagal
@@ -60,6 +63,9 @@ hasil:
 - skrip: uji_struktur_warisan.py
   lulus: true
   ringkas: 'LULUS: 157 lulus, 0 gagal'
+- skrip: uji_takwim_dunia.py
+  lulus: true
+  ringkas: 26 entri dunia; 0 gagal
 - skrip: uji_umur_dosier.py
   lulus: true
   ringkas: 0 gagal
