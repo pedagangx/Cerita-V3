@@ -71,4 +71,5 @@ for p in glob.glob(AKAR + r'\**\*.yaml', recursive=True) + glob.glob(AKAR + r'\*
 for g in gagal[:16]:
     print('- GAGAL', g)
 print(f'{len(milik)} ID; {len(gagal)} gagal; {len(amaran)} amaran')
+for a in amaran: print('  AMARAN', a)
 sys.exit(1 if gagal else 0)

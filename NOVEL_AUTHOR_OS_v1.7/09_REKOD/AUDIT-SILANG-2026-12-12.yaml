@@ -43,7 +43,7 @@ penemuan:
 - tahap: P1
   id: A05
   tajuk: Jadual Megat bercanggah dengan C7
-  bukti: PETA_PENEMPATAN_FELDA.jadual_bermalam_megat menetapkan Selasa/Khamis tetap. Tetapi WATAK-003 baris 61-62,
+  bukti: PETA_PENEMPATAN_FELDA.jadual_bermalam_megat menetapkan Selasa/Khamis tetap. Tetapi WATAK-032 baris 61-62,
     WATAK-032 dan KEADAAN_HUBUNGAN masih menulis "hari BELUM_DIPUTUSKAN".
   kesan: Dua jawapan untuk soalan yang sama; prosa boleh memilih yang salah.
   cadangan: Ganti di tiga tempat itu; rujuk keputusan DISEMBER-PETA-FELDA-108.

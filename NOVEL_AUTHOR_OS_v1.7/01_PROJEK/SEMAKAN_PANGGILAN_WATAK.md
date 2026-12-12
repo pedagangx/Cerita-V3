@@ -26,8 +26,8 @@ dibekukan kepada satu struktur, perlanggaran dibersihkan, dan peraturan "Ayie �
 ## 2. Perlanggaran nama (WAJIB diputuskan)
 
 ### 2.1 "Ina" — dua watak berbeza
-- **WATAK-017 Roslina binti Ahmad** (London, doktor, kekasih sulit) — `intim: Ina`
-- **WATAK-035 Aminah binti Ismail** (SMK Rancangan Felda, ustazah) — `nama_panggilan: Ina / Ustazah Aminah`, `intim: Ina`
+- **WATAK-016 Roslina binti Ahmad** (London, doktor, kekasih sulit) — `intim: Ina`
+- **WATAK-009 Aminah binti Ismail** (SMK Rancangan Felda, ustazah) — `nama_panggilan: Ina / Ustazah Aminah`, `intim: Ina`
 
 | Pilihan | Roslina | Aminah |
 |---------|---------|--------|
@@ -37,7 +37,7 @@ dibekukan kepada satu struktur, perlanggaran dibersihkan, dan peraturan "Ayie �
 
 ### 2.2 "Mak" — dua watak berbeza
 - **WATAK-002 Saodah** — `dialog_umum: … / Mak (orang kampung)`, `dialog_dengan_protagonis: Nek / Mak`
-- **WATAK-005 Halimah** — `dialog_umum: Mak (oleh anak-anak)`, `intim: Mak`
+- **WATAK-003 Halimah** — `dialog_umum: Mak (oleh anak-anak)`, `intim: Mak`
 
 Kanun sedia ada: Nazri panggil Saodah **"Nek" / "Nenek" sahaja**. Medan Saodah sekarang melanggar kanun itu.
 
@@ -81,10 +81,10 @@ Rohani ada `intim: Hani / Ani`. "Ani" ialah anagram "Ina" — keliru.
 | **A (disyorkan)** | Cikgu Rohani → Hani (buang "Ani") |
 | B | Cikgu Rohani → Hani / Ani (kekal) |
 
-### 2.7 "Datuk" (WATAK-021) lawan "Dato'" (WATAK-022)
+### 2.7 "Datuk" (WATAK-037) lawan "Dato'" (WATAK-037)
 Dua gelaran yang kelihatan sama kepada pembaca.
-- WATAK-021 = **Datuk Nazri** (datuk protagonis, meninggal 1988)
-- WATAK-022 = **Dato' Razali** (bapa Amirah, pegawai tinggi kerajaan)
+- WATAK-001 = **Datuk Nazri** (datuk protagonis, meninggal 1988)
+- WATAK-037 = **Dato' Razali** (bapa Amirah, pegawai tinggi kerajaan)
 
 | Pilihan | WATAK-021 | WATAK-022 |
 |---------|-----------|-----------|
@@ -185,7 +185,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | intim | Nek / Sayang | **Nek → Odah** (peristiwa) + Sayang |
 | larangan | — | **Mak** (milik Halimah) |
 
-#### WATAK-003 Rozita — Kak Ita (40, jiran sebelah)
+#### WATAK-004 Rozita — Kak Ita (40, jiran sebelah)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Rozita | Rozita (kekal) |
@@ -195,7 +195,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | intim | Ita | Ita (kekal) |
 | nota | — | Lihat 2.3 — "Kak Ita" berhampiran "Kak Ida" |
 
-#### WATAK-004 Habibah — Bibah (47, jiran belakang, Jawi Peranakan)
+#### WATAK-005 Habibah — Bibah (47, jiran belakang, Jawi Peranakan)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Habibah | Habibah (kekal) |
@@ -205,7 +205,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | intim | — | Bibah (jika ada adegan) |
 | pembetulan | — | Medan sekarang berisi rujukan diri, bukan panggilan |
 
-#### WATAK-005 Halimah — Mak (44, ibu kandung)
+#### WATAK-003 Halimah — Mak (44, ibu kandung)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Halimah | Halimah (kekal) |
@@ -270,7 +270,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | Dia → Nazri | **TIADA BLOK** | Nazri → Rie |
 | intim | **TIADA BLOK** | — |
 
-#### WATAK-021 Datuk Nazri (74 pada 1996, meninggal Sep 1988)
+#### WATAK-001 Datuk Nazri (74 pada 1996, meninggal Sep 1988)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | **TIADA BLOK** | **Tok Nazri** (lihat 2.7, 2.8) |
@@ -299,7 +299,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | Dia → Nazri | **TIADA BLOK** | Ayie → Rie |
 | intim | **TIADA BLOK** | — |
 
-#### WATAK-025 Najmi — Mi (23, abang, suami Wahida)
+#### WATAK-007 Najmi — Mi (23, abang, suami Wahida)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | **TIADA BLOK** | Najmi |
@@ -335,7 +335,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | Dia → Nazri | **TIADA BLOK** | Rie |
 | intim | **TIADA BLOK** | — |
 
-#### WATAK-038 Hajar (10, adik)
+#### WATAK-041 Hajar (10, adik)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Hajar | Hajar (kekal) |
@@ -346,7 +346,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 
 ### 5.3 Keluarga bandar / Bandar Jitra
 
-#### WATAK-031 Hashimah — Mak Ngah (42, ibu saudara, penjahit)
+#### WATAK-023 Hashimah — Mak Ngah (42, ibu saudara, penjahit)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Hashimah | Hashimah (kekal) |
@@ -367,7 +367,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | Dia → Nazri | Ayie → Rie | Ayie → Rie (kekal) |
 | intim | Syah | Syah (kekal) |
 
-#### WATAK-033 Balqis (19, sepupu bongsu)
+#### WATAK-040 Balqis (19, sepupu bongsu)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Balqis | Balqis (kekal) |
@@ -388,7 +388,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | pembetulan | `nama_panggilan: ''` kosong | Isi: Pak Rashid |
 | pilihan | — | "Pak Rashid" (disyorkan) / "Pak Ngah" |
 
-#### WATAK-039 Zamri — Zam (27, suami Aisyah, pegawai kerajaan Sabah)
+#### WATAK-038 Zamri — Zam (27, suami Aisyah, pegawai kerajaan Sabah)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Zamri | Zamri (kekal) |
@@ -399,7 +399,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 
 ### 5.4 Sekolah — SMK Rancangan Felda
 
-#### WATAK-035 Aminah — Ustazah (33, ustazah)
+#### WATAK-009 Aminah — Ustazah (33, ustazah)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Aminah / Ustazah Aminah | Aminah / Ustazah Aminah |
@@ -408,7 +408,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | Dia → Nazri | Nazri / Rie | Nazri → Rie |
 | intim | Ina | **Am** (lihat 2.1) |
 
-#### WATAK-036 Farah (18, pelajar T6)
+#### WATAK-010 Farah (18, pelajar T6)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Farah | Farah (kekal) |
@@ -417,7 +417,7 @@ Nota: **Nazri → dia** = apa Nazri panggil dia. **Dia → Nazri** = apa dia pan
 | Dia → Nazri | Nazri / Rie | Nazri → Rie |
 | intim | Farah / Sayang | **Pilihan:** Farah (kekal) / Ra / Sayang |
 
-#### WATAK-037 Rohani — Cikgu Rohani (31, guru T6)
+#### WATAK-008 Rohani — Cikgu Rohani (31, guru T6)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Rohani / Cikgu Rohani | Rohani / Cikgu Rohani |
@@ -432,14 +432,14 @@ Semua watak London **tiada** medan `oleh_protagonis` dan `intim`. Enam watak:
 
 | ID | Nama | Umum | Cadangan intim | Nota |
 |----|------|------|----------------|------|
-| WATAK-011 | Margaret Harrington | Maggie | Maggie → Meg | — |
-| WATAK-012 | Sophia Clarke | Sophia | Sophia → Soph | — |
-| WATAK-013 | Angela Okonkwo | `Dr. Okonkwo` tetapi `nama_panggilan: Dr. Angela` | Angela → Angie | **Percanggahan:** pilih satu gelaran |
-| WATAK-014 | Yuki Tanaka | Yuki | Yuki | — |
-| WATAK-015 | Clarissa Tan | Claris | Claris → Clari | — |
-| WATAK-016 | Natalie Goh | Nat | Nat | `kepada_protagonis` kosong |
+| WATAK-013 | Margaret Harrington | Maggie | Maggie → Meg | — |
+| WATAK-014 | Sophia Clarke | Sophia | Sophia → Soph | — |
+| WATAK-017 | Angela Okonkwo | `Dr. Okonkwo` tetapi `nama_panggilan: Dr. Angela` | Angela → Angie | **Percanggahan:** pilih satu gelaran |
+| WATAK-018 | Yuki Tanaka | Yuki | Yuki | — |
+| WATAK-019 | Clarissa Tan | Claris | Claris → Clari | — |
+| WATAK-020 | Natalie Goh | Nat | Nat | `kepada_protagonis` kosong |
 
-#### WATAK-017 Roslina binti Ahmad (39, doktor, kekasih sulit)
+#### WATAK-016 Roslina binti Ahmad (39, doktor, kekasih sulit)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Roslina | Roslina (kekal) |
@@ -449,7 +449,7 @@ Semua watak London **tiada** medan `oleh_protagonis` dan `intim`. Enam watak:
 | intim | Ina | Ina (kekal — lihat 2.1) |
 | pembetulan | `dialog_dengan_protagonis` bercampur dua arah | Pisahkan |
 
-#### WATAK-018 Amirah — Ira (22, anak Dato' Razali)
+#### WATAK-037 Amirah — Ira (22, anak Dato' Razali)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Amirah | Amirah (kekal) |
@@ -458,7 +458,7 @@ Semua watak London **tiada** medan `oleh_protagonis` dan `intim`. Enam watak:
 | Dia → Nazri | Nazri → Rie | Nazri → Rie |
 | intim | Amirah / Sayang | Ira / Sayang |
 
-#### WATAK-019 Datin Mariana (45, ibu Amirah)
+#### WATAK-022 Datin Mariana (45, ibu Amirah)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | Mariana | Mariana (kekal) |
@@ -467,7 +467,7 @@ Semua watak London **tiada** medan `oleh_protagonis` dan `intim`. Enam watak:
 | Dia → Nazri | **TIADA** | Nazri |
 | intim | — | — |
 
-#### WATAK-022 Dato' Razali (54, bapa Amirah, pegawai tinggi kerajaan)
+#### WATAK-037 Dato' Razali (54, bapa Amirah, pegawai tinggi kerajaan)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | **TIADA BLOK** | Dato' Razali |
@@ -476,7 +476,7 @@ Semua watak London **tiada** medan `oleh_protagonis` dan `intim`. Enam watak:
 | Dia → Nazri | **TIADA BLOK** | Nazri |
 | intim | **TIADA BLOK** | — |
 
-#### WATAK-027 Marcus Lim (22, Antator UK)
+#### WATAK-036 Marcus Lim (22, Antator UK)
 | Medan | Sekarang | Cadangan |
 |-------|----------|----------|
 | naratif | **TIADA BLOK** | Marcus |
@@ -516,7 +516,7 @@ Semua watak London **tiada** medan `oleh_protagonis` dan `intim`. Enam watak:
 | D13 | Nazri sebut diri "Rie" atau "aku"? | Rie sahaja / Rie + aku dengan sebaya |
 | D14 | Balqis: "Qis" atau kekal "Qi"? | Qis / Bal / Kis / Qi |
 | D15 | Gelaran Hashimah: "Mak Ngah" atau "Mak Cik"? | Mak Ngah / Mak Cik |
-| D16 | WATAK-013: "Dr. Okonkwo" atau "Dr. Angela"? | Okonkwo / Angela |
+| D16 | WATAK-017: "Dr. Okonkwo" atau "Dr. Angela"? | Okonkwo / Angela |
 
 Selepas keputusan diterima, kerja pelaksanaan:
 1. Tulis skema `panggilan` dalam `00_KAWALAN/SKEMA_ARTIFAK/` + pengesah dalam `08_PENGESAH/`.
@@ -553,7 +553,7 @@ ialah **"Nek Odah"** sahaja, untuk semua peringkat umur.
 | D7 | Datuk / Dato' | **Dua perkara berbeza.** "Dato'" ialah gelaran yang dianugerahkan sultan → Dato' Razali kekal. "Datuk" untuk suami Nek Odah ialah **istilah kekeluargaan** (datuk kepada Nazri). Suami Nek Odah bernama **Haji Nordin** — bukan "Datuk Nazri". |
 | D15 | Gelaran Hashimah | **Kekal "Mak Ngah"** — dan **"Mak Ngah" KEKAL sebagai nama intim**. Tiada peralihan kepada "Ngah". |
 
-**Kesan D7 — perubahan kanun:** WATAK-021 bukan lagi "Datuk Nazri". Namanya **Haji Nordin**.
+**Kesan D7 — perubahan kanun:** WATAK-034 bukan lagi "Datuk Nazri". Namanya **Haji Nordin**.
 Ini membubarkan perlanggaran nama dengan protagonis sepenuhnya — Nazri tidak dinamakan sempena
 datuknya. Rujukan dalam 4 fail kanon perlu dikemas kini:
 `WATAK-021_DATUK_NAZRI.yaml`, `WATAK-002_SAODAH.yaml`, `LOK-005_masjid_al_awab.yaml`,
@@ -682,11 +682,11 @@ ia **istilah peranan**. Yang unik ialah nama peribadi, bukan istilah hubungan.
    `istilah_kekeluargaan_boleh_berulang: [Mak, Ayah, Nek, Kak, Abang, Datuk]`.
 2. `kanon.panggilan_tiada_perlanggaran` — kini mengecualikan istilah kekeluargaan. Ia masih
    menangkap perlanggaran nama peribadi (diuji: "Ida"→"Ita" mencetuskan GAGAL).
-3. WATAK-002 Saodah — `larangan` diskopkan: `'Mak (oleh Nazri — dia hanya guna Nek)'`;
+3. WATAK-001 Saodah — `larangan` diskopkan: `'Mak (oleh Nazri — dia hanya guna Nek)'`;
    `oleh_watak_lain: {anak: Mak, cucu: Nek}`.
-4. WATAK-031 Hashimah — `larangan: [Mak]` dibuang; `oleh_watak_lain` ditambah `{anak: Mak, suami: Mak}`.
-5. WATAK-005 Halimah — `oleh_watak_lain: {suami: Mak, anak: Mak}`.
-6. WATAK-021 Haji Nordin — `larangan` diskopkan: `'Nazri (namanya Haji Nordin)'`.
+4. WATAK-023 Hashimah — `larangan: [Mak]` dibuang; `oleh_watak_lain` ditambah `{anak: Mak, suami: Mak}`.
+5. WATAK-003 Halimah — `oleh_watak_lain: {suami: Mak, anak: Mak}`.
+6. WATAK-034 Haji Nordin — `larangan` diskopkan: `'Nazri (namanya Haji Nordin)'`.
 
 **D9 — sebab "Mak" kekal (kata pengarang):** *"Mak kekal, masih ada hormat antara ibu dan anak —
 hanya tembok hubungan seks sahaja yang pecah."*
