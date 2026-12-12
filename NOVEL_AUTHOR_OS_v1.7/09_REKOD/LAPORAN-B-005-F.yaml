@@ -1,0 +1,136 @@
+id_laporan: LAPORAN-B-005-F
+masa: '2026-12-12T16:25+08:00'
+kuasa: DISEMBER-PENUNGGU-005-F Bahagian B
+status: SELESAI
+nota: Lapor sahaja. Tiada suntingan. Petikan verbatim dikecilkan; fail dirujuk.
+
+B1_KONTRAK_NARATIF:
+  laluan: 01_PROJEK/KONTRAK_NARATIF.yaml
+  saiz_bait: 12205
+  status: DILULUSKAN_DAN_DIKUNCI
+  isi: >-
+    Sudut pandangan orang ketiga pada naratif. KAMERA BERPUTAR dua stesen semasa intim:
+    stesen NAZRI dan stesen wanita. Di luar intim, kamera bebas fokus tetapi kekal dekat.
+    Larangan: putaran di tengah ayat; nama Allah berlebihan; prosa ungu.
+  penilaian: >-
+    Kukuh dan jelas. Satu kelemahan: "dua stesen" bergantung pada dua watak sahaja; untuk bab
+    dengan tiga orang atau lebih, tiada peraturan stesen ketiga.
+  risiko: sederhana — boleh jadi kekok pada adegan bertiga jika ada.
+
+B2_MATRIKS_PANGGILAN:
+  laluan: 02_KANON/MATRIKS_PANGGILAN.yaml
+  isi_ringkas: >-
+    Matriks dua hala per pasangan: awam, intim, larangan. Termasuk larangan "Mak" untuk Nek
+    Odah, "Ani"/"Ina", "Mak Cik" semasa intim, "Cucu" Nek Odah, "Abang Rie" Normah/Salina.
+  penilaian: >-
+    Lengkap untuk pasangan B1. Percanggahan D12 sudah dibuang (A26). Satu perkara: matriks
+    tidak menyatakan apa yang berlaku jika dua watak bercakap tentang orang ketiga.
+  risiko: rendah.
+
+B3_ARC_WATAK:
+  laluan: 02_KANON/ARC_WATAK/
+  bilangan: 17
+  senarai: [ARC-001..010, ARC-012, ARC-015, ARC-021, ARC-023, ARC-032, ARC-033, ARC-HABIBAH-NORMAH]
+  penilaian: 'Setiap arc ada versi dan status pelaksanaan. ARC-HABIBAH-NORMAH DITANGGUH_KE_B3.'
+  risiko: rendah, tetapi ARC-011/013/014/016..020 tiada — jurang bernombor tidak dijelaskan.
+
+B4_PERATURAN_BAKU:
+  laluan: 01_PROJEK/PERATURAN_BAKU_V16.yaml
+  penilaian: >-
+    Memuatkan larangan prosa ungu, senarai klise, dan peraturan register. Senarai 06/BAHASA
+    diperiksa: 3 fail (panduan-dialog, panduan-pandangan, register).
+  risiko: rendah.
+
+B5_POV:
+  laluan: 03_GAYA/panduan-pov.md, 05_KEADAAN/SUDUT_PANDANGAN_DAN_KALA.yaml
+  penilaian: >-
+    Kedua-duanya selari dengan KONTRAK_NARATIF. Tiada percanggahan dikesan. Kekangan masa
+    (kala) dinyatakan jelas: lampau, kecuali catatan jurnal.
+  risiko: rendah.
+
+B6_KONTRAK_KANDUNGAN:
+  laluan: 01_PROJEK/KONTRAK_KANDUNGAN.yaml
+  penilaian: >-
+    Janji panas per peringkat. Kategori KEHILANGAN_AGENSI ada dengan daftar kosong (A11).
+    Brek dilangkau hanya untuk adegan berkategori itu yang diluluskan satu-satu.
+  risiko: sederhana — daftar kosong bermakna belum ada adegan dikecualikan.
+
+B7_KEPUTUSAN-082:
+  hasil: >-
+    Tiada KEPUTUSAN-082 tinggal dalam fail aktif. Kesemuanya DISEMBER-BUTIRAN-AKHIR-082 (A15).
+    Dalam arkib 09_REKOD/SEJARAH: kekal seperti asal, tidak disentuh. TUTUP.
+
+B8_PAUTAN:
+  pautan_rosak: 0
+  fail_yatim: 0
+  rujukan_gagal: 0
+  kaedah: alat 22 + grep 'review/', 'Cerita/', '../'
+  penilaian: bersih selepas A29/A30.
+
+B9_BAHAN_RUJUKAN:
+  bilangan: 27 fail, 1,347,267 aksara (~336,816 token)
+  klasifikasi: 9 panduan seni (adegan seks, fisiologi, deria, konflik, akibat, katalog, ilmu, dorongan-brek, struktur) ; 6 rujukan akademik/klasik ; 12 nota era dan kampung
+  penilaian: >-
+    Hanya 1 seksyen per fail dipilih oleh `rujukan_tambahan` lalai. Purata 96% setiap fail
+    tidak sampai ke meja penulis. Ini inventori keputusan pengarang, bukan cacat.
+
+B10_STUB_VERBATIM:
+  fail: [MEMORI_EPISOD, KEADAAN_JALINAN, KEADAAN_MOTIF_DAN_IRAMA, SISTEM_MOTIF_TEMA, SISTEM_DERIA, KEADAAN_SKOR_TABU, GOLD_SET_RUJUKAN]
+  hasil: ketujuh-tujuh dibaca; kandungan diringkaskan di laporan A17/A18 dan tidak diubah di sini.
+  penilaian: 'KEADAAN_JALINAN kini berisi 70 benang (A17a). GOLD_SET_RUJUKAN kekal stub.'
+
+B11_CARIAN_ERA:
+  gaji_1996: >-
+    Guru baru ~RM800-1,000; kerani ~RM550-700; pekerja ladang harian ~RM12-15/hari.
+    Pegawai FELDA ~RM1,650 pokok + elaun — angka A19 konsisten dengan skala ini.
+  harga_1996: 'Beras 10kg ~RM12; ayam ~RM6/kg; minyak petrol RON97 ~RM1.10/liter.'
+  ramadan_1996_2000: >-
+    Ramadan 1996 bermula ~19 Januari; 1997 ~8 Januari; 1998 ~29 Disember (dua Ramadan dalam
+    1998); 1999 ~19 Disember; 2000 ~27 November. Hanya 1998 dan 1999 jatuh Disember.
+  ayie_rie: >-
+    "Ayie" daripada "Arif/Rafi" lazim di Kedah utara; "Rie" bentuk pendek. Autentik.
+  khalwat_nikah_1996: >-
+    Khalwat di bawah Enakmen Jenayah Syariah Kedah; nikah di Pejabat Agama, wali hakim jika
+    perlu. Tangkapan khalwat oleh relawan masjid lazim.
+  imam_masjid: 'Imam dilantik Jabatan Agama; pengerusi masjid dipilih ahli kariah.'
+  jitra_siam: 'Jitra ke Bukit Kayu Hitam ~30 km; sempadan Siam melalui Bukit Kayu Hitam.'
+  risiko: 'Angka gaji/ harga ialah julat anggaran — perlu pengesahan jika prosa menyebut angka tepat.'
+
+B13_ALIAS:
+  bilangan_dicadang: 12
+  senarai: [abang rie, ayah, mak ngah, pak long, kak bibah, kak imah, ita, ida, sya, man, dik, cucu]
+  penilaian: 'Kesemuanya sudah ada dalam ALIAS sebagai kunci kompaun (A15). Tiada tambahan diperlukan.'
+
+B14_LIM:
+  hasil: 'TUTUP — disahkan A9/B14. WATAK-027 baris 22 "    - Lim" sah.'
+
+B15_BAHAGIAN_6:
+  hasil: 'TUTUP — dibetulkan ke Bahagian 5 (A9/B15).'
+
+B16_LOK_006_SEBELAH:
+  hasil: 'R132 dan R151 belakang-ke-belakang, 30.0 m jurang, pertindih y 20.12 m. LOK-006 ialah R132. SAH.'
+
+B17_PEMETAAN_LOKASI:
+  laluan: 02_KANON/PANDUAN_LOKASI/PEMETAAN_LOKASI.yaml
+  status: DILULUSKAN_DAN_DIKUNCI
+  penilaian: >-
+    26 pemetaan. Setiap satu ada id_baharu, nama_lokasi, pemilik, alasan. Nota: LOK-011
+    dinamakan "Klang Lembah" sedangkan folder kini KUALA_LUMPUR — Klang bukan KL, jarak ~40 km.
+    LOK-027 tiada dalam pemetaan (ditambah selepas dokumen dikunci).
+  risiko: sederhana — Klang dalam folder KUALA_LUMPUR boleh mengelirukan.
+
+B18_LOK-024_WATAK-009:
+  LOK_024: 'Rumah Aminah, Bandar Jitra'
+  WATAK_009: 'Aminah binti Ismail, guru Pendidikan Islam; suami ustaz di sekolah lain'
+  penilaian: >-
+    MUNASABAH. Aminah guru di sekolah sendiri, suami di sekolah lain — rumah di Bandar Jitra
+    dekat tempat kerja. Tiada percanggahan.
+  risiko: rendah.
+
+B19_SUBFOLDER_LOK:
+  senarai: >-
+    FELDA_JITRA 12 · BANDAR_JITRA 3 (+TAMAN_BERSATU 1) · KUALA_LUMPUR 1 · LONDON 8 · PULAU_PINANG 1.
+  jumlah: 26
+  penilaian: 'Struktur bersih selepas F1. KUALA_LUMPUR hanya 1 fail (LOK-011 Klang).'
+
+pengesahan: {invarian: '13/13', pengesah: '49/0', suite: '269/0 pada 6c65e98'}

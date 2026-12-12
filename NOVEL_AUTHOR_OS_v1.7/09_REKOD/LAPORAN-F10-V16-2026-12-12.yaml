@@ -1,0 +1,34 @@
+id_laporan: LAPORAN-F10-V16-2026-12-12
+kuasa: F10 DISEMBER-PENUNGGU-005-F
+status: SELESAI
+
+penemuan_utama: >-
+  Kelima-lima modul V16 HIDUP dan diuji. A1 (sesi lalu) melaporkannya tetapi F10 menganggap
+  ia boleh diarkib. Enam pembaca utama + `uji_regresi_v16` memanggil setiap satu.
+
+bukti_import:
+  kontrak_v16: OK
+  penyemak_syarat_pelaksanaan: OK
+  keadaan_asas: OK
+  transaksi_v16: OK
+  adapter_v16: OK
+
+bukti_pemanggil:
+  kontrak_v16: 16 pemanggil (adapter_v16, autoriti_kelulusan, katalog_rujukan, cipta_artifak, kitar_hayat_artifak, kraf_rc2, memori_naratif, pelaksanaan_v16, penghurai_dan_pembaik_respons, penguncian_v16, penterjemah_rangka, penyusun_arahan, penyusun_segmen, transaksi_v16, uji_regresi_v16, uji_pelaksanaan_v15)
+  penyemak_syarat_pelaksanaan: 3 (kontrak_v16, pembina_pakej_konteks, uji_pelaksanaan_v15)
+  keadaan_asas: 2 (pelaksanaan_v16, uji_regresi_v16)
+  transaksi_v16: 3 (pelaksanaan_v16, pengurus_urus_niaga_perubahan, uji_regresi_v16)
+  adapter_v16: 2 (penyesuai_luaran_manual, uji_regresi_v16)
+
+beza_peranan:
+  kontrak_v16: pengesah pakej (19 fungsi) — teras
+  penyemak_syarat_pelaksanaan: syarat pelaksanaan (15) — sempit
+  keadaan_asas: keadaan asas/lejar (14) — sempit
+  transaksi_v16: transaksi (31) — besar
+  adapter_v16: penyesuai keluar/masuk (26) — besar
+
+penilaian: >-
+  Tiada satu pun boleh diarkib tanpa kerja. `transaksi_v16` dan `adapter_v16` paling besar dan
+  berkemungkinan menggantikan fungsi lain, tetapi tiada bukti ia sudah menggantikan.
+
+tindakan_F10: 'Tiada arkib. Kelima-lima kekal. Ujian import ditambah sebagai penjaga.'

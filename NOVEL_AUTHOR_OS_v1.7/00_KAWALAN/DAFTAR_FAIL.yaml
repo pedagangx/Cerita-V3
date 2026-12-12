@@ -4199,6 +4199,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/AUDIT-POLA-LOK-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-LAPORAN-B-005-F-YAML
+  laluan_fail: 09_REKOD/LAPORAN-B-005-F.yaml
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/LAPORAN-A-005-D.yaml
 - id_dokumen: FAIL-09-REKOD-LAPORAN-B-2026-12-12-YAML
   laluan_fail: 09_REKOD/LAPORAN-B-2026-12-12.yaml
   kelas_kandungan: REKOD
@@ -4208,6 +4217,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 01_PROJEK/KONTRAK_NARATIF.yaml
+- id_dokumen: FAIL-09-REKOD-LAPORAN-F10-V16-2026-12-12-YAML
+  laluan_fail: 09_REKOD/LAPORAN-F10-V16-2026-12-12.yaml
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/kontrak_v16.py
 - id_dokumen: FAIL-09-REKOD-LAPORAN-DISEMBER-PENUNGGU-003-YAML
   laluan_fail: 09_REKOD/LAPORAN_DISEMBER-PENUNGGU-003.yaml
   kelas_kandungan: REKOD
@@ -5295,6 +5313,16 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
+- id_dokumen: FAIL-10-UJIAN-UJI-V16-HIDUP-PY
+  laluan_fail: 10_UJIAN/uji_v16_hidup.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 11_ALAT/adapter_v16.py
+  - 11_ALAT/kontrak_v16.py
 - id_dokumen: FAIL-11-ALAT-ADAPTER-V16-PY
   laluan_fail: 11_ALAT/adapter_v16.py
   kelas_kandungan: MODUL_V16
