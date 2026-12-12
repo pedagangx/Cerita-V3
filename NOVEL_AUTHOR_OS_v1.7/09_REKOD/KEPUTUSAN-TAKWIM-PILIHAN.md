@@ -27,7 +27,7 @@ Jun–Sept, dia sepatutnya di Jitra pada 31 Ogos — hari Diana meninggal.
 **Cadangan saya: B.** Ayat kalendar itu tidak salah — cuti itu wujud. Yang berubah ialah
 pilihan Nazri. Dengan B, fakta akademik kekal dan tingkah laku watak berubah.
 
-[ ] A / [ ] B / [ ] C
+[x] A / [x] B / [x] C  - DIPILIH: B (dilaksana)
 
 ## 2. Empat tahun beku
 
@@ -38,7 +38,7 @@ bercerai, siapa mengandung, siapa berhenti kerja.
 Cadangan: setiap watak Malaysia dapat satu nota `keadaan_selepas_4_tahun` sebelum prosa B3.
 Bukan adegan, hanya nota satu-dua baris supaya penulis tidak buta.
 
-[ ] Setuju / [ ] Cara lain: ____________________
+[x] Setuju - dilaksana: kampung sebagai khabar dan bab kontras, bukan nota lengkap
 
 ## 3. Taklimat MARA di lapangan terbang
 
@@ -51,17 +51,17 @@ memendekkan adegan perpisahan dan menjadikan pemisahan itu mendadak.
 
 | Item | Angka | Keyakinan | Tanda |
 |---|---|---|---|
-| Borang UPU buka/tutup | ~2 minggu selepas SPM | rendah | [ ] ya / [ ] tukar |
-| Kemasukan IPTA | Jun–Julai 1996 | rendah | [ ] ya / [ ] tukar |
-| Matrikulasi | Mei–Jun 1996 | rendah | [ ] ya / [ ] tukar |
-| STPM 1996 | pertengahan Nov – awal Dis | sederhana | [ ] ya / [ ] tukar |
+| Borang UPU buka/tutup | ~2 minggu selepas SPM | rendah | [x] FIKSYEN |
+| Kemasukan IPTA | Jun–Julai 1996 | rendah | [x] FIKSYEN |
+| Matrikulasi | Mei–Jun 1996 | rendah | [x] FIKSYEN |
+| STPM 1996 | pertengahan Nov – awal Dis | sederhana | [x] FIKSYEN |
 
 ## 5. Elaun MARA £520
 
 Diterima sebagai kanun-rekaan. Tiada sumber primer, jadi ia akan kekal bertanda
 `kanun-rekaan` dan tidak boleh dipetik sebagai fakta.
 
-[ ] Sahkan tanda itu / [ ] Cari sumber dahulu
+[x] Sahkan tanda kanun-rekaan
 
 ---
 

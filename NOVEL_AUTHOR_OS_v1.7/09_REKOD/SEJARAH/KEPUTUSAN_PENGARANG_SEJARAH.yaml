@@ -1704,3 +1704,16 @@ keputusan:
     + asas + jam induk). Prasyarat regen betul: backfill peristiwa Bab 07-08 (hubungan Nazri-Aminah pasca Ilmu Belanja,
     tangga istighfar, keadaan intim) supaya pakej konteks v1.6 bawa keadaan SEBENAR Jun 1996, bukan baseline 28
     Feb 1996.'
+- id_keputusan: DISEMBER-LONDON-140
+  tarikh: '2026-12-12'
+  tajuk: Nazri TIDAK pulang 1996-2000; kampung sebagai khabar dan bab kontras
+  keputusan: 'Nazri tidak pulang langsung sepanjang 4 tahun di London. Cuti akademik Jun-Sept kekal sebagai fakta
+    kalendar, tetapi dia tidak memilih pulang. Peristiwa kampung masuk ke jalinan sebagai khabar dan bab kontras
+    (contoh: Wahida ditangkap khalwat dan dikahwinkan dengan Najmuddin pada bab tertentu), bukan melalui kepulangan.
+    Tidak perlu nota keadaan_selepas_4_tahun yang lengkap bagi enam watak Malaysia; mereka kekal wujud tetapi minimal.'
+  mengatasi:
+  - DISEMBER-LONDON-028 (bahagian "cuti Jun-Sept 1997 = window pulang")
+  fail_dikemas:
+  - 02_KANON/PETA_FASA_LOKASI.yaml
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml
+  sumber: pengarang (N N), sembang 12 Dis 2026

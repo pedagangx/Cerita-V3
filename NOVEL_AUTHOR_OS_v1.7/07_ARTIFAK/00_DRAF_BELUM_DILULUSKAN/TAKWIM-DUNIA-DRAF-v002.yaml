@@ -4,93 +4,142 @@ status: DRAF
 kuasa_rujukan: KANON
 induk: 02_KANON/TAKWIM_KRONOLOGI.yaml
 asas: PERBINCANGAN-TAKWIM-2026-12-12 + keputusan pengarang
-nota: >-
-  Draf perbincangan. Bukan kanun sehingga pengarang meluluskan. Angka bertanda keyakinan.
-  Medan berstatus DILULUSKAN_DAN_DIKUNCI tidak diubah di sini.
-
-# KEPUTUSAN PENGARANG (12 Dis 2026)
+nota: Draf perbincangan. Bukan kanun sehingga pengarang meluluskan. Angka bertanda keyakinan. Medan berstatus DILULUSKAN_DAN_DIKUNCI
+  tidak diubah di sini.
 keputusan:
-  taklimat_mara: 'Ada, tetapi di lapangan terbang pagi sebelum berlepas — bukan taklimat berasingan di KL'
-  pulang: 'TIDAK PULANG selama 4 tahun (Sept 1996 – Jun 2000)'
-  lokasi_1997: 'Di London pada 1 Mei 1997 dan 31 Ogos 1997'
-  millennium: 'Hadir Malam Millennium di Thames; dijadikan adegan'
-  elaun_520: 'Diterima sebagai kanun-rekaan'
-
-# PERCANGGAHAN YANG PERLU DISELESAIKAN
+  taklimat_mara: Ada, tetapi di lapangan terbang pagi sebelum berlepas — bukan taklimat berasingan di KL
+  pulang: TIDAK PULANG 4 tahun; kekal ayat cuti kalendar + tanda tidak memilih pulang
+  lokasi_1997: Di London pada 1 Mei 1997 dan 31 Ogos 1997
+  millennium: Hadir Malam Millennium di Thames; dijadikan adegan
+  elaun_520: Diterima sebagai kanun-rekaan
+  kampung: Khabar dan bab kontras (cth Wahida khalwat/nikah), bukan kepulangan
+  kabur: Angka pendidikan kabur dijadikan FIKSYEN, bukan disahkan
 percanggahan:
-  - id: TAK-PC-001
-    isu: >-
-      PETA_FASA_LOKASI (DIKUNCI) menulis "cuti panjang Jun-Sept 1997 — window pulang kampung
-      pertama" dan "cuti musim panas setiap tahun degree — window pulang berulang". Keputusan
-      baharu ialah TIDAK PULANG 4 tahun.
-    fail_terlibat:
-      - 02_KANON/PETA_FASA_LOKASI.yaml (dikunci)
-      - 02_KANON/TAKWIM_KRONOLOGI.yaml (dikunci, entri 1997-06)
-      - 09_REKOD/SEJARAH/KEPUTUSAN_PENGARANG_SEJARAH.yaml (DISEMBER-LONDON-028)
-    pilihan:
-      - {id: A, huraian: 'Ubah ketiga-tiga fail: buang "window pulang"; catat "tidak pulang"; rekod sebagai keputusan baharu yang mengatasi 29 Nov', kos: 'sentuh fail dikunci'}
-      - {id: B, huraian: 'Kekalkan ayat "cuti Jun-Sept" sebagai cuti akademik, tetapi tambah "Nazri tidak pulang"; percanggahan diselesaikan tanpa membuang fakta kalendar', kos: 'ayat dikunci perlu disunting separa'}
-      - {id: C, huraian: 'Biarkan; catat percanggahan dalam DAFTAR_KEKURANGAN', kos: 'percanggahan kekal'}
-    cadangan: B
-  - id: TAK-PC-002
-    isu: >-
-      Jika Nazri tidak pulang 1996–2000, semua watak Malaysia beku selama 4 tahun dalam
-      jalinan: Halimah, Naimah, Rozita, Wahida, Aminah, Rohani. B3 (2000–2002) mesti
-      menanggung empat tahun perubahan yang tidak pernah ditulis.
-    cadangan: 'Setiap watak perlu nota "keadaan selepas 4 tahun" sebelum prosa B3 ditulis'
-
-# BAHAGIAN 1 — LAPISAN PENDIDIKAN MALAYSIA (kitaran 1995/96)
+- id: TAK-PC-001
+  isu: PETA_FASA_LOKASI (DIKUNCI) menulis "cuti panjang Jun-Sept 1997 — window pulang kampung pertama" dan "cuti
+    musim panas setiap tahun degree — window pulang berulang". Keputusan baharu ialah TIDAK PULANG 4 tahun.
+  fail_terlibat:
+  - 02_KANON/PETA_FASA_LOKASI.yaml (dikunci)
+  - 02_KANON/TAKWIM_KRONOLOGI.yaml (dikunci, entri 1997-06)
+  - 09_REKOD/SEJARAH/KEPUTUSAN_PENGARANG_SEJARAH.yaml (DISEMBER-LONDON-028)
+  pilihan:
+  - id: A
+    huraian: 'Ubah ketiga-tiga fail: buang "window pulang"; catat "tidak pulang"; rekod sebagai keputusan baharu
+      yang mengatasi 29 Nov'
+    kos: sentuh fail dikunci
+  - id: B
+    huraian: Kekalkan ayat "cuti Jun-Sept" sebagai cuti akademik, tetapi tambah "Nazri tidak pulang"; percanggahan
+      diselesaikan tanpa membuang fakta kalendar
+    kos: ayat dikunci perlu disunting separa
+  - id: C
+    huraian: Biarkan; catat percanggahan dalam DAFTAR_KEKURANGAN
+    kos: percanggahan kekal
+  cadangan: B
+- id: TAK-PC-002
+  isu: 'Jika Nazri tidak pulang 1996–2000, semua watak Malaysia beku selama 4 tahun dalam jalinan: Halimah, Naimah,
+    Rozita, Wahida, Aminah, Rohani. B3 (2000–2002) mesti menanggung empat tahun perubahan yang tidak pernah ditulis.'
+  cadangan: Setiap watak perlu nota "keadaan selepas 4 tahun" sebelum prosa B3 ditulis
 pendidikan_malaysia:
   sah:
-    - {acara: 'Keputusan SPM 1995 diumumkan 7 Mac 1996', keyakinan: tinggi, sumber: 'Bernama 6 Mac 1996, Perdana Library'}
-    - {acara: 'Iklan MARA awal Feb, temuduga April (Alor Setar), tawaran Jun, berlepas awal Sept', keyakinan: sederhana, nota: 'kanun-rekaan, kitaran era munasabah'}
+  - acara: Keputusan SPM 1995 diumumkan 7 Mac 1996
+    keyakinan: tinggi
+    sumber: Bernama 6 Mac 1996, Perdana Library
+  - acara: Iklan MARA awal Feb, temuduga April (Alor Setar), tawaran Jun, berlepas awal Sept
+    keyakinan: sederhana
+    nota: kanun-rekaan, kitaran era munasabah
   hilang_daripada_takwim:
-    - {acara: 'Borang UPU/IPTA buka dan tutup', anggaran: '~2 minggu selepas keputusan SPM, pertengahan Mac 1996', keyakinan: rendah, kesan: 'Farah, Normah, Hafiz; borang di kantin; tekanan ibu bapa'}
-    - {acara: 'Kemasukan IPTA sesi 1996/97', anggaran: 'Jun-Julai 1996', keyakinan: rendah, kesan: 'cemburu rakan yang pergi universiti'}
-    - {acara: 'Matrikulasi KPM permohonan dan kemasukan', anggaran: 'Mei-Jun 1996', keyakinan: rendah, kesan: 'pilihan kedua; gurauan dengki'}
-    - {acara: 'STPM 1996', anggaran: 'pertengahan Nov - awal Dis 1996', keyakinan: sederhana, kesan: 'Rohani pengawas; suasana sekolah berubah; Nazri sudah jauh'}
-    - {acara: 'Keputusan SPM kitaran berikutnya', anggaran: 'Mac tahun seterusnya', keyakinan: tinggi, kesan: 'latar B3'}
-
-# BAHAGIAN 2 — TAKWIM LONDON
+  - acara: Borang UPU/IPTA buka dan tutup
+    anggaran: ~2 minggu selepas keputusan SPM, pertengahan Mac 1996
+    keyakinan: fiksyen
+    kesan: Farah, Normah, Hafiz; borang di kantin; tekanan ibu bapa
+  - acara: Kemasukan IPTA sesi 1996/97
+    anggaran: Jun-Julai 1996
+    keyakinan: fiksyen
+    kesan: cemburu rakan yang pergi universiti
+  - acara: Matrikulasi KPM permohonan dan kemasukan
+    anggaran: Mei-Jun 1996
+    keyakinan: fiksyen
+    kesan: pilihan kedua; gurauan dengki
+  - acara: STPM 1996
+    anggaran: pertengahan Nov - awal Dis 1996
+    keyakinan: fiksyen
+    kesan: Rohani pengawas; suasana sekolah berubah; Nazri sudah jauh
+  - acara: Keputusan SPM kitaran berikutnya
+    anggaran: Mac tahun seterusnya
+    keyakinan: tinggi
+    kesan: latar B3
 london_penggal:
-  nota: 'Struktur penggal UK; tarikh ±minggu'
-  Michaelmas: {bulan: 'awal Okt - pertengahan Dis', nota: 'tiba Sept = orientasi sebelum penggal'}
-  cuti_natal: {bulan: 'pertengahan Dis - awal Jan', nota: 'Maggie di rumah; musim sejuk pertama'}
-  Lent: {bulan: 'pertengahan Jan - hujung Mac', nota: 'UCAS tutup 15 Dis jatuh dalam cuti; borang diisi Jan'}
-  cuti_easter: {bulan: 'Mac/April', nota: 'UKEC Career Fair musim bunga'}
-  peperiksaan: {bulan: 'akhir April - Jun', nota: 'A-Level tamat Jun 1997; peperiksaan degree setiap Jun'}
-  cuti_panjang: {bulan: 'Jun - Sept', nota: 'cuti akademik, tetapi Nazri TIDAK pulang'}
-
+  nota: Struktur penggal UK; tarikh ±minggu
+  Michaelmas:
+    bulan: awal Okt - pertengahan Dis
+    nota: tiba Sept = orientasi sebelum penggal
+  cuti_natal:
+    bulan: pertengahan Dis - awal Jan
+    nota: Maggie di rumah; musim sejuk pertama
+  Lent:
+    bulan: pertengahan Jan - hujung Mac
+    nota: UCAS tutup 15 Dis jatuh dalam cuti; borang diisi Jan
+  cuti_easter:
+    bulan: Mac/April
+    nota: UKEC Career Fair musim bunga
+  peperiksaan:
+    bulan: akhir April - Jun
+    nota: A-Level tamat Jun 1997; peperiksaan degree setiap Jun
+  cuti_panjang:
+    bulan: Jun - Sept
+    nota: cuti akademik, tetapi Nazri TIDAK pulang
 easter_1996_2001:
-  nota: 'Ahad Easter disahkan API nager.at; Isnin Easter cuti awam sehari kemudian'
-  1996: '1996-04-07 (Ahad)'
-  1997: '1997-03-30 (Ahad)'
-  1998: '1998-04-12 (Ahad)'
-  1999: '1999-04-04 (Ahad)'
-  2000: '2000-04-23 (Ahad)'
+  nota: Ahad Easter disahkan API nager.at; Isnin Easter cuti awam sehari kemudian
+  1996: 1996-04-07 (Ahad)
+  1997: 1997-03-30 (Ahad)
+  1998: 1998-04-12 (Ahad)
+  1999: 1999-04-04 (Ahad)
+  2000: 2000-04-23 (Ahad)
   keyakinan: tinggi
-
 musim_london:
-  luruh: {bulan: 'Sep-Nov', deria: 'daun pering mati, hujan renyai mendatar, angin parit, gelap 4 petang menjelang Dis'}
-  sejuk: {bulan: 'Dis-Feb', deria: 'subuh ~8 pagi, Maghrib ~4 petang, pemanas gas berdesis, tingkap berkabus'}
-  bunga: {bulan: 'Mac-Mei', deria: 'hari memanjang cepat, daun baru, hujan sejuk dan cerah berganti'}
-  panas: {bulan: 'Jun-Ogos', deria: 'matahari hingga ~9 malam, bau getah dan bir, sofa taman penuh'}
-
+  luruh:
+    bulan: Sep-Nov
+    deria: daun pering mati, hujan renyai mendatar, angin parit, gelap 4 petang menjelang Dis
+  sejuk:
+    bulan: Dis-Feb
+    deria: subuh ~8 pagi, Maghrib ~4 petang, pemanas gas berdesis, tingkap berkabus
+  bunga:
+    bulan: Mac-Mei
+    deria: hari memanjang cepat, daun baru, hujan sejuk dan cerah berganti
+  panas:
+    bulan: Jun-Ogos
+    deria: matahari hingga ~9 malam, bau getah dan bir, sofa taman penuh
 peristiwa_dunia:
-  - {tarikh: '1997-05-01', peristiwa: 'Pilihan raya umum UK; kemenangan besar Labour (Blair)', keyakinan: tinggi}
-  - {tarikh: '1997-06-30', peristiwa: 'Serahan Hong Kong; berita besar di TV Malaysia Hall', keyakinan: tinggi}
-  - {tarikh: '1997-08-31', peristiwa: 'Kematian Diana; London berhenti; bunga di luar istana', keyakinan: tinggi, nota: 'Nazri di London'}
-  - {tarikh: '1997-1998', peristiwa: 'Krisis mata wang Asia; ringgit 2.50 ke ~4.80/USD', keyakinan: tinggi, nota: 'elaun £ tidak berubah tetapi keluarga di Malaysia sesak — jambatan ekonomi B2 ke rumah kampung'}
-  - {tarikh: '1999-12-31', peristiwa: 'Malam Millennium, Thames', keyakinan: tinggi, nota: 'adegan dijadualkan'}
-  - {tarikh: '2000-06', peristiwa: 'Konvokesyen; tiket pulang', keyakinan: tinggi}
-
+- tarikh: '1997-05-01'
+  peristiwa: Pilihan raya umum UK; kemenangan besar Labour (Blair)
+  keyakinan: tinggi
+- tarikh: '1997-06-30'
+  peristiwa: Serahan Hong Kong; berita besar di TV Malaysia Hall
+  keyakinan: tinggi
+- tarikh: '1997-08-31'
+  peristiwa: Kematian Diana; London berhenti; bunga di luar istana
+  keyakinan: tinggi
+  nota: Nazri di London
+- tarikh: 1997-1998
+  peristiwa: Krisis mata wang Asia; ringgit 2.50 ke ~4.80/USD
+  keyakinan: tinggi
+  nota: elaun £ tidak berubah tetapi keluarga di Malaysia sesak — jambatan ekonomi B2 ke rumah kampung
+- tarikh: '1999-12-31'
+  peristiwa: Malam Millennium, Thames
+  keyakinan: tinggi
+  nota: adegan dijadualkan
+- tarikh: 2000-06
+  peristiwa: Konvokesyen; tiket pulang
+  keyakinan: tinggi
 ramadan_london:
-  nota: 'Ramadan 1997 ~Jan-Feb; 1998 ~Dis 1998-Jan 1999; 1999 ~Nov 1999-Jan 2000'
-  puasa_solar: 'London ~10-11 jam, bukan 16-17'
+  nota: Ramadan 1997 ~Jan-Feb; 1998 ~Dis 1998-Jan 1999; 1999 ~Nov 1999-Jan 2000
+  puasa_solar: London ~10-11 jam, bukan 16-17
   keyakinan: sederhana_tinggi
-
-# BELUM DISAHKAN
 belum_disahkan:
-  - 'Elaun MARA UK sebenar £520 — kanun-rekaan; tiada sumber primer'
-  - 'Wesak 1996 (~2 Mei), Deepavali 1996 (~pertengahan Nov), keputeraan rasmi Agong 1996'
-  - 'Status cuti Israk Mikraj di Kedah'
+- Elaun MARA UK sebenar £520 — kanun-rekaan; tiada sumber primer
+- Wesak 1996 (~2 Mei), Deepavali 1996 (~pertengahan Nov), keputeraan rasmi Agong 1996
+- Status cuti Israk Mikraj di Kedah
+konvensyen:
+  kampung_semasa_b2: Peristiwa Jitra masuk sebagai khabar surat/telefon dan bab kontras pendek, maksimum satu bab
+    setiap julat besar. Watak Malaysia minimal dan tidak menjadi tumpuan.
+  angka_fiksyen: Borang UPU, kemasukan IPTA, matrikulasi dan STPM ditanda fiksyen; tiada kewajipan sumber primer.
