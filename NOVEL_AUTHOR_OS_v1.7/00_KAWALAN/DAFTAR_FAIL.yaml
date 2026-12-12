@@ -3363,6 +3363,15 @@ senarai_fail:
   dirujuk_oleh:
   - 00_KAWALAN/LEJAR_PENGGUNAAN_RUJUKAN.yaml
   - 05_KEADAAN/
+- id_dokumen: FAIL-06-BAHAN-RUJUKAN-SENI-PENCERITAAN-KHABAR-KAMPUNG-SEMASA-B2-MD
+  laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/khabar-kampung-semasa-b2.md
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PETA_FASA_LOKASI.yaml
 - id_dokumen: FAIL-06-CERITA-TEKNIK-PENULISAN-PANDUAN-DERIA-RUANG-MD
   laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/panduan-deria-ruang.md
   kelas_kandungan: RUJUKAN

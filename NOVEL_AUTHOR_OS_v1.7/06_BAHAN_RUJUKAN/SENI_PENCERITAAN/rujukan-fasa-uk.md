@@ -13,6 +13,9 @@ keterangan: Panduan konteks UK/London untuk Selingan 01-15 Segitiga Larangan —
 
 ## 1. PENGENALAN
 
+> Kampung ketika B2 masuk sebagai khabar dan bab kontras, bukan kepulangan. Lihat `khabar-kampung-semasa-b2.md`.
+
+
 Selingan 01-15 ialah jantung pertengahan novel — 4 tahun Nazri di London (umur 18 ke 22). Ini bukan sekadar peralihan lokasi; ini ialah peralihan dunia.
 
 ### Perbezaan Utama dengan Konteks Kampung

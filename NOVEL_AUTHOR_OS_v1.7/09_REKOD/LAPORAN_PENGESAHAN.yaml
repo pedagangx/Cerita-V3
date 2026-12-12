@@ -1,5 +1,5 @@
 id_laporan: SISTEM-PENGESAHAN-TERKINI
-masa_dijana: '2026-12-12T13:19:48.822290+00:00'
+masa_dijana: '2026-12-12T13:26:06.588827+00:00'
 status: LULUS
 lulus: 49
 amaran: 1
@@ -57,7 +57,7 @@ ujian:
 - id_uji: rujukan.tiada_seksyen_yatim
   status: AMARAN
   butiran:
-  - '27 fail, 1,347,267 aksara (~336,816 token) tidak sampai ke meja penulis. Ini
+  - '27 fail, 1,347,382 aksara (~336,845 token) tidak sampai ke meja penulis. Ini
     inventori keputusan pengarang: tarik seksyen melalui `rujukan_tambahan`, pecahkan
     fail, atau buang. Bukan kecacatan yang menghalang penjanaan.'
   - '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/sistem-adegan-seks.md: 159/160 seksyen, 100,324/103,895

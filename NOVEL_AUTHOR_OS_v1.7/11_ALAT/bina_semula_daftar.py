@@ -219,6 +219,7 @@ LALAI_METADATA = {
     '12_RINTIS/PROJEK_RINTIS_MINIMUM/permintaan_konteks.yaml': ('RINTIS', 'PROJEK', ['11_ALAT/pembina_pakej_konteks.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
     '12_RINTIS/PROJEK_RINTIS_MINIMUM/contoh_respons.txt': ('RINTIS', 'PROJEK', ['11_ALAT/penghurai_dan_pembaik_respons.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
     '12_RINTIS/PROJEK_RINTIS_MINIMUM/keadaan_rintis.yaml': ('RINTIS', 'PROJEK', ['11_ALAT/semak_rintis.py', '10_UJIAN/uji_pelaksanaan_v15.py']),
+    '06_BAHAN_RUJUKAN/SENI_PENCERITAAN/khabar-kampung-semasa-b2.md': ('BAHAN', 'PROJEK', ['02_KANON/PETA_FASA_LOKASI.yaml']),
     '00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md': ('KAWALAN', 'SISTEM', ['11_ALAT/pembina_pakej_konteks.py', '00_KAWALAN/DAFTAR_LALUAN.yaml', 'BACA_DAHULU.md']),
     '12_RINTIS/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['BACA_DAHULU.md', '10_UJIAN/uji_pelaksanaan_v15.py']),
     '09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md': ('DOKUMENTASI', 'SISTEM', ['11_ALAT/kitar_hayat_artifak.py', '11_ALAT/pelaksana_audit_mutu.py']),

@@ -1,7 +1,6 @@
 id_lejar: RUJUKAN-PENGGUNAAN-1
 versi: 1.3.0
-peraturan: Rujukan tanpa enjin dan laluan adalah anak yatim dan gagal dalam semakan
-  mutu.
+peraturan: Rujukan tanpa enjin dan laluan adalah anak yatim dan gagal dalam semakan mutu.
 rujukan:
 - laluan_fail: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/JAGAAN_SELEPAS_DAN_KESAN_EMOSI.md
   label:
@@ -886,3 +885,11 @@ rujukan:
   memakan_enjin:
   - 04_ENJIN/24_ENJIN_KONTRAK_TUGAS.yaml
   laluan: []
+- laluan_fail: 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/khabar-kampung-semasa-b2.md
+  kuasa_rujukan: RUJUKAN_TIDAK_KANON
+  dasar_muat: BERSYARAT_TERANG_LALUAN_FAIL
+  laluan:
+  - LALUAN-KEINTIMAN-ADEGAN
+  label:
+  - teknik_penulisan.sistem
+  - pemindahan.cerita
