@@ -465,8 +465,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml",
-   "bait": 2652,
-   "sha256": "e32dbe238e864676d53b520075ab8d28d2b90245050005cc55270efe17ac2745"
+   "bait": 2798,
+   "sha256": "ccb6e5010d7315524777b700e2ccde23d257be959e00d893219174367a670d01"
   },
   {
    "laluan": "02_KANON/PANDUAN_LOKASI.yaml",
@@ -615,8 +615,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml",
-   "bait": 9138,
-   "sha256": "974b41a8641069fbaaa2c9d025810c5ddcf61ec26d1e67d2b9a512a3f15d934e"
+   "bait": 9569,
+   "sha256": "f203374ff33349a341c9e6f882f099cb2e1da20ab5a96e653f85b1e112dbee9c"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-002_SAODAH.yaml",
@@ -660,8 +660,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-010_FARAH.yaml",
-   "bait": 9315,
-   "sha256": "6452e59e85a145e53c8a4cfbcad3e8de5fb0ccce2227ae3bea631e946221621c"
+   "bait": 9623,
+   "sha256": "423666d440acdd0da41407a56ee76b8f98fe7ae3586bf2de83075ccbddd930c2"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-011_SALINA.yaml",
@@ -675,13 +675,13 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-013_MARGARET_HARRINGTON.yaml",
-   "bait": 3537,
-   "sha256": "8e1a6ae41086c1f9a8b7b5aa5dd8d1a9a2484172951c88957c0f75fd51cf4e61"
+   "bait": 3810,
+   "sha256": "b2164bb1c1f827395a4a8649284f7e6212fd38d14baa870ac7cf5f4ad8ee1cdc"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-014_SOPHIA_CLARKE.yaml",
-   "bait": 3068,
-   "sha256": "17ec2738b04647408c62ea908e3edeb6496f9205d7b3f54c04005ecd5121696e"
+   "bait": 3242,
+   "sha256": "2074b03db1a8ece4818d616fe200a18dc6a1bdc814d30bc99bc2d9d648cb21ad"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-015_NUR_AMIRAH_BINTI_RAZALI.yaml",
@@ -690,8 +690,8 @@
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-016_ROSLINA_BINTI_AHMAD.yaml",
-   "bait": 4910,
-   "sha256": "ff83e6ac5c2bd6f4c22d346e40ad39a66a264acccb0d2d8ecf7bc643caa5e252"
+   "bait": 6104,
+   "sha256": "82dc3b1535e05297e785395d258f68a4543d41ff666d818da663ac5a9fe246eb"
   },
   {
    "laluan": "02_KANON/PANDUAN_WATAK/WATAK-017_ANGELA_OKONKWO.yaml",
@@ -2790,8 +2790,8 @@
   },
   {
    "laluan": "09_REKOD/JADUAL-EKONOMI-DAN-LUKA.md",
-   "bait": 27160,
-   "sha256": "907d002dd4d4ecee6b056b28f9e1e3e9960c798fbc0c732331814c03a8ce12d2"
+   "bait": 27354,
+   "sha256": "ac3ac503eceab65853ed12fb48118af962675c1522f9669dfb2a94d2bfd036c6"
   },
   {
    "laluan": "09_REKOD/JURNAL_URUS_NIAGA.yaml",
@@ -2836,7 +2836,7 @@
   {
    "laluan": "09_REKOD/LAPORAN_KELUARAN_V16.json",
    "bait": 2122,
-   "sha256": "5280b64777c1f7a6ec8adf702df2858eaa2d237c6279fc697118b6da5e5f9ca3"
+   "sha256": "e2de8a28d38a37f7493d6c98ea89aa4607c22ced70faff6ff7e6eb54b07776d0"
   },
   {
    "laluan": "09_REKOD/LAPORAN_PELAKSANAAN/BACA_DAHULU.md",
@@ -2846,22 +2846,22 @@
   {
    "laluan": "09_REKOD/LAPORAN_PENGESAHAN.yaml",
    "bait": 9036,
-   "sha256": "95012b8dd064b0342538be97b6d92b50dcb83895bc4ebd666ec46a789b9f1a7b"
+   "sha256": "4cf90de515a26e43128e35ae683f0064491c55c81fe79f88b9cda653f69c639b"
   },
   {
    "laluan": "09_REKOD/LAPORAN_REGRESI_V16.json",
    "bait": 8689,
-   "sha256": "8e2cbd0da0fd729b1db7e5e12f63cf1b519567fd64c0d6652fa1c0f420ef2e94"
+   "sha256": "a7fce2a76b8792fc0adaa9a920b4ae50f3ba3d73568d7afdb2823667de2daad7"
   },
   {
    "laluan": "09_REKOD/LAPORAN_STRUKTUR_WARISAN.yaml",
    "bait": 17902,
-   "sha256": "995fd1cd4c793489f8fa51e34773fad812c17f6e70bab68d731e938771f638ca"
+   "sha256": "23fcb3a856d192f42a35752ad2b05fb93ee00da48b9197ac195eeecb72105a87"
   },
   {
    "laluan": "09_REKOD/LAPORAN_UJIAN.yaml",
    "bait": 501,
-   "sha256": "cd8593135ff07c6e75fc55151bd6bdae4d75c502eb27efa373ad0705ef44d89d"
+   "sha256": "5dec06b8e37800555ab51d254a1a97484bdc5857ecddd691a5f57bcde7bf785b"
   },
   {
    "laluan": "09_REKOD/LAPORAN_WP10.yaml",
@@ -4005,8 +4005,8 @@
   },
   {
    "laluan": "MANIFEST_SHA256.json",
-   "bait": 143198,
-   "sha256": "6a2688926c6c8ea69fce628cb8a08f114d44924b3624dc4d311167c05eaa1f2c"
+   "bait": 144301,
+   "sha256": "6a375989b77205ef75092191e92b4d138a9eafc8c9e28acda20c6cd2d55f8f76"
   },
   {
    "laluan": "REKOD_PEMBINAAN_DAN_UJIAN.md",
