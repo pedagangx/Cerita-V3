@@ -33,8 +33,12 @@ for p in (AKAR / '02_KANON' / 'PANDUAN_WATAK').glob('WATAK-*.yaml'):
     if masuk - keluar != e.get('baki_gbp'):
         gagal.append(f'{n}: {masuk} - {keluar} != {e.get("baki_gbp")}')
 
-    if e.get('elaun_penginapan_gbp') != e.get('sewa_bilik_gbp'):
-        gagal.append(f'{n}: elaun penginapan tidak menampung sewa')
+    if (e.get('elaun_penginapan_gbp') or 0) < (e.get('sewa_bilik_gbp') or 0):
+        gagal.append(f'{n}: elaun penginapan kurang daripada sewa')
+    lebihan = (e.get('elaun_penginapan_gbp') or 0) - (e.get('sewa_bilik_gbp') or 0)
+    if e.get('lebihan_elaun_penginapan_gbp') is not None:
+        if e['lebihan_elaun_penginapan_gbp'] != lebihan:
+            gagal.append(f'{n}: lebihan elaun {lebihan} tidak sepadan')
 
     for k in ('bukti_aritmetik', 'nota', 'fasa'):
         if not e.get(k):

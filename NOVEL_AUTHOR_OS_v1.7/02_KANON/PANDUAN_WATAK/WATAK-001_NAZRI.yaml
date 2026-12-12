@@ -108,9 +108,10 @@ watak:
   BEKAL_LONDON:
     jumlah_rm: 9300
     setara_gbp_1996: 2250
-    rangkaian_rahsia: LIMA wanita; tiada seorang pun tahu tentang yang lain; pembaca sahaja tahu
+    rangkaian_rahsia: ENAM pemberi; LIMA daripadanya rahsia, Faridah terbuka; pembaca sahaja tahu
     beat_london_b2: Nazri mengira wang di London dan buntu memikirkan siapa memberi apa
     sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+    nota_bilangan: 'A23: 6 dosier pemberi, jumlah RM9,300. Ayat "lima wanita" lapuk.'
   sejarah_pendaratan:
     nota: 'Dilabuhkan dari ruang kerja ''Cerita'' (WATAK_GABUNGAN.md, 28 Nov 2026). Nama penuh rujukan: Nazri bin
       Halimah.'
@@ -184,14 +185,15 @@ watak:
     elaun_sara_gbp: 520
     elaun_penginapan_gbp: 280
     jumlah_masuk_gbp: 800
-    sewa_bilik_gbp: 280
+    sewa_bilik_gbp: 245
     makan_gbp: 170
     pengangkutan_gbp: 45
     buku_dan_alat_gbp: 30
-    jumlah_keluar_gbp: 525
-    baki_gbp: 275
-    nota: Elaun penginapan menampung sewa tepat satu-satu. Baki £275 daripada elaun sara terpaksa menanggung pakaian,
-      telefon dan kecemasan.
-    bukti_aritmetik: (520 + 280) - (280 + 170 + 45 + 30) = 275
-    status: CADANGAN — perlu pengesahan pengarang
+    jumlah_keluar_gbp: 490
+    baki_gbp: 310
+    nota: Elaun penginapan RM280 menampung sewa £245 dan berbaki £35; lebihan itu masuk ke poket, bukan hilang.
+      Baki sebenar £310 menanggung pakaian, telefon dan kecemasan.
+    bukti_aritmetik: (520 + 280) - (245 + 170 + 45 + 30) = 310
+    status: DILULUSKAN - pengarang 12 Dis 2026 (VA002-F)
+    lebihan_elaun_penginapan_gbp: 35
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

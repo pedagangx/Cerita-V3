@@ -1,6 +1,6 @@
 # KEPUTUSAN TERTUNGGU — VA002-F
 
-Empat perkara tidak dapat dilaksanakan tanpa keputusan anda. Semua lain sudah dilaksana.
+**SEMUA DIJAWAB DAN DILAKSANA** 12 Dis 2026.
 
 ---
 
@@ -19,7 +19,7 @@ Ada **dua** pertembungan, bukan satu:
 
 Cadangan saya: **A**. B membawa bunyi "Rahman" yang sudah kerap dalam novel; C mengikat tetapi menambah rujukan keluarga yang belum perlu.
 
-[ ] A / [ ] B / [ ] C / [ ] nama lain: ____________________
+[x] A - Taufiq bin Salleh (dilaksana)
 
 ## 2. Dua angka sewa yang bercanggah
 
@@ -38,7 +38,7 @@ Kedua-duanya tidak boleh betul serentak untuk **satu** bilik.
 
 Cadangan saya: **A** — ia menjelaskan kedua-dua angka tanpa membina hutang budi, dan memberi Maggie penyewa lain sebagai tekanan latar.
 
-[ ] A / [ ] B / [ ] C
+[x] A - dua penyewa: £420 + £280; Nazri £245 kadar mingguan
 
 ## 3. Pecahan bekal RM9,300
 
@@ -46,21 +46,21 @@ Jumlah rangkaian (£2,250) sudah muktamad. Tetapi pecahan setiap wanita belum.
 
 Yang ada hanya Rohani RM1,500. Baki RM7,800 antara empat wanita lain.
 
-[ ] Biar saya cadang pecahan ikut kemampuan setiap watak
-[ ] Anda beri pecahan: ____________________
+[x] Sudah ada dalam kanun: Saodah 3000, Habibah 2000, Rozita 1500, Rohani 1500, Aminah 1000, Faridah 300 = 9300
+[x] Enam pemberi disahkan A23 (6 dosier). Ayat "lima wanita" lapuk; lima rahsia, Faridah terbuka.
 
 ## 4. Tempoh bekal Rohani RM1,500
 
 Bekal ini menampung berapa lama? Satu penggal? Satu tahun? Sehingga habis?
 
-[ ] Satu tahun / [ ] Sehingga habis / [ ] Angka lain: ____________________
+[x] Satu tahun A-Level (Sept 1996-Jun 1997); ijazah ditanggung MARA selepas itu
 
 ## 5. Pengesahan jawatan dan umur Roslina
 
 Atase Pendidikan, 34 tahun, PhD — kesemuanya sudah dimasukkan. Venice meminta ia ditanda
 kelulusan secara rasmi.
 
-[ ] Sahkan / [ ] Ubah: ____________________
+[x] Sahkan - atase, 34, PhD kekal
 
 ---
 

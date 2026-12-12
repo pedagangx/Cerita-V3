@@ -61,17 +61,23 @@ watak:
     ringkas: Hidup mewah tetapi bekerja 60 jam; rumah besar kosong.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 4200
+    pendapatan_gbp: 4075
     perbelanjaan_gbp: 2400
-    baki_gbp: 1800
+    baki_gbp: 1675
     mata_wang: GBP
-    sumber: Gaji dan bonus pengarah pelaburan £3,500 + sewa bilik £700
+    sumber: Gaji dan bonus pengarah pelaburan £3,500 + sewa dua bilik (£420 + £280). Nazri menyewa dengan kadar
+      mingguan £70 dipukul rata = £245.
     perbelanjaan: Ansuran rumah Strand, cukai council, sara hidup London
     hutang: ansuran rumah
     kawasan: LONDON
     asas_harga: London 1996; kadar RM4.10/£
-    nota: Pendapatan City tinggi; rumah Strand bernilai besar.
-    status: DILULUSKAN — pengarang 12 Dis 2026
+    nota: Dua bilik disewakan, bukan satu. Nazri ialah penyewa ketiga dan membayar kadar mingguan, bukan kadar bulanan
+      penyewa lain - itu meletakkan dia di luar susunan rumah tanpa diskaun.
+    status: DILULUSKAN - pengarang 12 Dis 2026 (VA002-F)
+    bilangan_penyewa: 2
+    sewa_penyewa_a_gbp: 420
+    sewa_penyewa_b_gbp: 280
+    sewa_penyewa_nazri_gbp: 245
   luka_batin: Duit banyak, rumah kosong; bekerja kerana tidak tahu apa lagi.
   luka_batin_status: cadangan G-luka
   sumber_pendapatan: Gaji pengarah + bonus; sewa bilik dan flat

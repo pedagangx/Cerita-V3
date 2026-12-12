@@ -64,6 +64,7 @@ LALAI_METADATA = {
     '10_UJIAN/uji_vokal_beza.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '10_UJIAN/uji_pembeza.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '02_KANON/ATURAN_HORMAT.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_WATAK.yaml', '10_UJIAN/uji_hormat.py']),
+    '10_UJIAN/uji_bekal_london_kiraan.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '10_UJIAN/uji_bekal_london.py': ('UJIAN', 'SISTEM', ['02_KANON/KANON_SIGNATURE_SEKS_WATAK.md']),
     '10_UJIAN/uji_hormat.py': ('UJIAN', 'SISTEM', ['02_KANON/ATURAN_HORMAT.yaml']),
     '02_KANON/TANGGA_KEINTIMAN.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_WATAK.yaml']),

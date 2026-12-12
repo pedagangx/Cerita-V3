@@ -87,10 +87,13 @@ watak:
   peleraian: 'DIRANCANG: kematian Saodah (fasa Pulang)'
   bekal_london:
     sumbangan: RM3,000 (terbuka)
-    rangkaian_rahsia: satu daripada lima wanita; tiada yang tahu tentang yang lain
+    rangkaian_rahsia: satu daripada enam pemberi; tiada yang tahu tentang yang lain
     jumlah_rangkaian_rm: 9300
     setara_gbp_1996: 2250
     sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+    rahsia: true
+    nota_bilangan: A23 menyenaraikan 6 dosier pemberi dan jumlah RM9,300. Ayat "lima wanita" lapuk; enam pemberi,
+      lima daripadanya rahsia.
   nota_panggilan: Dalam prosa sentiasa "Nek Odah", bukan "Nek" sahaja.
   lidah: Kedah, berwibawa, peribahasa
   vokal_intim:

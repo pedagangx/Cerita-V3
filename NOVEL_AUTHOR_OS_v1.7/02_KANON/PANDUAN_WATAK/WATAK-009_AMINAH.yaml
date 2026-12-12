@@ -99,10 +99,13 @@ watak:
     sumber: A22 DISEMBER-PENUNGGU-005-D
   bekal_london:
     sumbangan: RM1,000 (rahsia daripada suami dan sekolah)
-    rangkaian_rahsia: satu daripada lima wanita; tiada yang tahu tentang yang lain
+    rangkaian_rahsia: satu daripada enam pemberi; tiada yang tahu tentang yang lain
     jumlah_rangkaian_rm: 9300
     setara_gbp_1996: 2250
     sumber: A23 DISEMBER-PENUNGGU-005-D (muktamad)
+    rahsia: true
+    nota_bilangan: A23 menyenaraikan 6 dosier pemberi dan jumlah RM9,300. Ayat "lima wanita" lapuk; enam pemberi,
+      lima daripadanya rahsia.
   sejarah_pendaratan:
     nota: Watak baharu dilabuhkan dari ruang kerja 'Cerita' (WATAK_GABUNGAN.md, 28 Nov 2026). Umur rujukan 33 pada
       mula cerita (28 Feb 1996); tarikh lahir diselaraskan supaya umur itu kekal.
