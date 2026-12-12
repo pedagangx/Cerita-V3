@@ -489,7 +489,11 @@ lokasi:
     belakang. Tingkap B2 Nazri tidak terlihat dari R003.
   risiko_intim:
     tahap: SEDERHANA
-    faktor: []
+    faktor:
+    - Lokman penghuni tetap — pulang kerja mengejut mungkin
+    - R003 hanya 20 m selatan R001; laluan depan R001 terlihat
+    - Anak-anak di rumah jiran bersebelahan
+    asas: audit pola A31, geometri R003-R001 20 m
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:

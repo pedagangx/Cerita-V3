@@ -1,0 +1,17 @@
+id_laporan: AUDIT-POLA-LOK-2026-12-12
+kuasa: A31 — audit lapor, kemudian baiki
+status: LAPOR
+skop: LOK-002, LOK-003, LOK-005, LOK-006, LOK-009
+
+hasil:
+  nesting_jalan_cerita: 0 pada semua lima — pola LOK-007 tidak berulang
+  olfaktori_jantan: 0 pada semua lima
+  risiko_intim_faktor: 0 pada SEMUA LIMA — inilah pola sebenar
+  sejarah_kenangan: LOK-002=3, LOK-003=1, LOK-005=0, LOK-006=2, LOK-009=2
+
+penilaian: >-
+  Kekosongan `risiko_intim.faktor` bermakna enjin tidak tahu apa yang boleh mendedahkan
+  setiap rumah. Untuk rumah yang menjadi tempat intim, ini menjadikan risiko tidak berkanun
+  dan prosa terpaksa meneka. LOK-005 (rumah Habibah) paling teruk: sifar faktor, sifar sejarah.
+
+tindakan: baiki kelima-lima dengan faktor berasaskan geometri peta dan penghuni.

@@ -536,7 +536,11 @@ lokasi:
     - dapur dari jalan
   risiko_intim:
     tahap: SEDERHANA
-    faktor: []
+    faktor:
+    - Naimah dan Salim penghuni
+    - R132 belakang-ke-belakang R151 (jurang 30 m) — Wahida boleh nampak pintu belakang
+    - Jiran lorong 2 bersebelahan
+    asas: 'audit pola A31, peta v6: R132-R151 belakang-ke-belakang'
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:

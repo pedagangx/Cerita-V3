@@ -126,8 +126,14 @@ lokasi:
     - belakang mimbar
   risiko_intim:
     tahap: TINGGI
-    faktor: []
+    faktor:
+    - Ruang awam — sesiapa boleh masuk
+    - Pintu utama masjid menghadap jalan kampung
+    - Waktu solat menentukan kekerapan orang
+    - Bunyi bergema; suara senyap terdengar dari ruang utama
+    - Kasut di luar pintu menandakan ada orang
     nota: Suci — perlu wuduk; azan boleh memutuskan; jemaah subuh; pintu tidak berkunci
+    asas: audit pola A31, masjid awam
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
@@ -179,3 +185,8 @@ lokasi:
   tokoh_rasmi:
     Haji Osman (WATAK-035): imam dan pengerusi masjid
     asas: C1 DISEMBER-PENUNGGU-003
+  sejarah_kenangan:
+  - Masjid lama; mimbar kayu dan tikar mengkuang.
+  - Imam Haji Osman dan pengerusi masjid menguruskan urusan kampung.
+  - Ruang sisi gelap pada waktu siang; hanya cahaya pintu.
+  - Bunyi bergema sehingga bisikan pun terdengar.

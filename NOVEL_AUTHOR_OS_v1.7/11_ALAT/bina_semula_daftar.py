@@ -98,6 +98,7 @@ LALAI_METADATA = {
     '09_REKOD/AUDIT-SILANG-2026-12-12.yaml': ('REKOD', 'SISTEM', ['08_PENGESAH/sahkan_sistem.py']),
     '10_UJIAN/uji_aritmetik_tarikh.py': ('UJIAN', 'SISTEM', ['10_UJIAN/uji_invarian.py']),
     '09_REKOD/LAPORAN-B-2026-12-12.yaml': ('REKOD', 'PROJEK', ['01_PROJEK/KONTRAK_NARATIF.yaml']),
+    '09_REKOD/AUDIT-POLA-LOK-2026-12-12.yaml': ('REKOD', 'PROJEK', ['02_KANON/PANDUAN_LOKASI.yaml']),
     '09_REKOD/A6-EKONOMI-2026-12-12.yaml': ('REKOD', 'PROJEK', ['02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml']),
     '11_ALAT/penyelesai_keadaan.py': ('MODUL_V16', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py', '10_UJIAN/uji_penyelesai_keadaan.py']),
     '10_UJIAN/uji_masa_lerai.py': ('UJIAN', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py']),

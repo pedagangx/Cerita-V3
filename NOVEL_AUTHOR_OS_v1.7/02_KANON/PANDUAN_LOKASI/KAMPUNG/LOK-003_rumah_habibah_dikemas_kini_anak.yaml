@@ -508,7 +508,12 @@ lokasi:
     - dapur dari jalan
   risiko_intim:
     tahap: SEDERHANA
-    faktor: []
+    faktor:
+    - Anak-anak Habibah di rumah — tiga anak, dua lelaki remaja
+    - Normah boleh pulang tanpa diduga
+    - R042 330 m dari R001; jiran blok 1 tidak mengenal Nazri
+    - Jiran teres bersebelahan di kiri dan kanan
+    asas: 'audit pola A31, peta v6: R042 blok 1, 330 m'
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:

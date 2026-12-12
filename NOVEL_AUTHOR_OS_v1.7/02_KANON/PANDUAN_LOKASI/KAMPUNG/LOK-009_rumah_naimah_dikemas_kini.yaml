@@ -498,7 +498,11 @@ lokasi:
     - bilik B2 dari jalan
   risiko_intim:
     tahap: SEDERHANA
-    faktor: []
+    faktor:
+    - Salim penghuni — kaki judi, jam pulang tidak menentu
+    - R024 194 m dari R001; jiran blok 2
+    - Naimah bekerja siang, Salim tidak
+    asas: audit pola A31, geometri R024-R001 194 m
   fungsi_naratif:
     jalan_cerita:
       jalan_cerita:
