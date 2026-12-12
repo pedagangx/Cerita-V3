@@ -1115,7 +1115,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-025-RUMAH-FARAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_jitra.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1907,8 +1907,8 @@ senarai_fail:
   - 02_KANON/_ARKIB/BACA_DAHULU.md
 - id_dokumen: FAIL-02-KANON-ARKIB-LOKASI-V1-2026-12-10-KAMPUNG-LOK-025-RUMAH-FARAH-FELDA-JITRA-YAML
   laluan_fail: 02_KANON/_ARKIB/LOKASI/v1_2026-12-10/KAMPUNG/LOK-025_rumah_farah_felda_jitra.yaml
-  kelas_kandungan: TIDAK_DIKELASKAN
-  kuasa_rujukan: TIDAK_DITUGASKAN
+  kelas_kandungan: ARKIB
+  kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
   dasar_bacaan: LALAI
   boleh_diubah: false
@@ -4433,6 +4433,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
+- id_dokumen: FAIL-09-REKOD-PILIHAN-LUKA-BATIN-MD
+  laluan_fail: 09_REKOD/PILIHAN-LUKA-BATIN.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-09-REKOD-LALUAN-PELAKSANAAN-REKOD-YAML
   laluan_fail: 09_REKOD/REKOD_PELAKSANAAN_LALUAN.yaml
   kelas_kandungan: REKOD

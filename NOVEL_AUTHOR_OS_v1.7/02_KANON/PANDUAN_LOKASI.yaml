@@ -179,7 +179,7 @@ senarai_lokasi:
     zon: kampung
     jenis: rumah kampung keluarga Farah
     pencetus: '#rumahlok-025'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_jitra.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   LOK-026:
     tajuk: Hotel Murah Georgetown — bilik pelajar trip motivasi USM
     nama_lokasi: Hotel murah 2 bintang, Georgetown, Pulau Pinang

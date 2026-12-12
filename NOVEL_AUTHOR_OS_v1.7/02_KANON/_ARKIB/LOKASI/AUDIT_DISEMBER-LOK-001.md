@@ -28,7 +28,7 @@ Dijana tanpa mengubah kanun. Rujukan mengantung ditanda.
 | LOK-021 | SMK Rancangan Felda, Felda Jitra, Kedah | ['Status: Sekolah kebangsaan bantu | DILULUSKAN_DAN_DIKUNCI | KAMPUNG\LOK-021_smk_rancangan_felda.yaml |
 | LOK-023 | Panggung Wayang Bandar Jitra (pekan Jitra), Kedah | ['Pengurus panggung tempatan (kelu | DILULUSKAN | BANDAR_JITRA\LOK-023_panggung_wayang_bandar_jitra.yaml |
 | LOK-024 | Rumah Aminah, Bandar Jitra, Kedah | Rumah keluarga; suami Aminah pemil | DILULUSKAN | BANDAR_JITRA\LOK-024_rumah_aminah_bandar_jitra.yaml |
-| LOK-025 | Rumah keluarga Farah, Felda Jitra | Keluarga Farah; bapa Farah pemilik | DILULUSKAN | KAMPUNG\LOK-025_rumah_farah_felda_jitra.yaml |
+| LOK-025 | Rumah keluarga Farah, Felda Jitra | Keluarga Farah; bapa Farah pemilik | DILULUSKAN | KAMPUNG\LOK-025_rumah_farah_felda_sebelah.yaml |
 | LOK-026 | Hotel murah 2 bintang, Georgetown, Pulau Pinang | ['Pengurusan hotel tempatan (tanpa | DILULUSKAN | PULAU_PINANG\LOK-026_hotel_murah_georgetown_pulau_pinang.yaml |
 
 ## B. Rujukan mengantung
