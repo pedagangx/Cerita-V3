@@ -182,13 +182,7 @@ watak:
   ekonomi_london_gbp:
     fasa: B2 dan seterusnya — hanya selepas tiba di London
     mata_wang: GBP
-    elaun_sara_gbp: 520
-    elaun_penginapan_gbp: 280
     jumlah_masuk_gbp: 800
-    sewa_bilik_gbp: 245
-    makan_gbp: 170
-    pengangkutan_gbp: 45
-    buku_dan_alat_gbp: 30
     jumlah_keluar_gbp: 490
     baki_gbp: 310
     nota: Elaun penginapan RM280 menampung sewa £245 dan berbaki £35; lebihan itu masuk ke poket, bukan hilang.
@@ -196,4 +190,12 @@ watak:
     bukti_aritmetik: (520 + 280) - (245 + 170 + 45 + 30) = 310
     status: DILULUSKAN - pengarang 12 Dis 2026 (VA002-F)
     lebihan_elaun_penginapan_gbp: 35
+    komponen_masuk:
+      elaun_sara_gbp: 520
+      elaun_penginapan_gbp: 280
+    komponen_keluar:
+      sewa_bilik_gbp: 245
+      makan_gbp: 170
+      pengangkutan_gbp: 45
+      buku_dan_alat_gbp: 30
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

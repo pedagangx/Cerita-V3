@@ -55,8 +55,6 @@ watak:
     ringkas: Bercakap sedikit tetapi tahu banyak; mengumpul maklumat.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 550
-    perbelanjaan_gbp: 480
     baki_gbp: 70
     mata_wang: GBP
     sumber: Biasiswa pasca-siswazah
@@ -65,6 +63,15 @@ watak:
     asas_harga: London 1996; kadar RM4.10/£
     nota: Biasiswa; cukup untuk hidup jimat.
     status: cadangan
+    komponen_masuk:
+      biasiswa_gbp: 550
+    komponen_keluar:
+      sewa_bilik_gbp: 280
+      makan_gbp: 150
+      pengangkutan_gbp: 50
+    jumlah_masuk_gbp: 550
+    jumlah_keluar_gbp: 480
+    bukti_aritmetik: (550) - (480) = 70
   luka_batin: Tahu banyak, bercakap sedikit; orang lupa dia ada.
   luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

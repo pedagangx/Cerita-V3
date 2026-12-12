@@ -55,8 +55,6 @@ watak:
     ringkas: Muda dan sendirian; belajar bahasa dan malu dengan bahasa Inggeris.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 450
-    perbelanjaan_gbp: 420
     baki_gbp: 30
     mata_wang: GBP
     sumber: Biasiswa keluarga
@@ -65,6 +63,15 @@ watak:
     asas_harga: London 1996; kadar RM4.10/£
     nota: Biasiswa kecil; kerja sambilan hujung minggu.
     status: cadangan
+    komponen_masuk:
+      biasiswa_keluarga_gbp: 450
+    komponen_keluar:
+      sewa_bilik_gbp: 250
+      makan_gbp: 130
+      pengangkutan_gbp: 40
+    jumlah_masuk_gbp: 450
+    jumlah_keluar_gbp: 420
+    bukti_aritmetik: (450) - (420) = 30
   luka_batin: Muda di negara orang; bahasa Inggeris pun belum cukup.
   luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

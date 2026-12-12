@@ -61,9 +61,7 @@ watak:
     ringkas: Hidup mewah tetapi bekerja 60 jam; rumah besar kosong.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 4075
-    perbelanjaan_gbp: 2400
-    baki_gbp: 1675
+    baki_gbp: 2045
     mata_wang: GBP
     sumber: Gaji dan bonus pengarah pelaburan £3,500 + sewa dua bilik (£420 + £280). Nazri menyewa dengan kadar
       mingguan £70 dipukul rata = £245.
@@ -71,13 +69,23 @@ watak:
     hutang: ansuran rumah
     kawasan: LONDON
     asas_harga: London 1996; kadar RM4.10/£
-    nota: Dua bilik disewakan, bukan satu. Nazri ialah penyewa ketiga dan membayar kadar mingguan, bukan kadar bulanan
-      penyewa lain - itu meletakkan dia di luar susunan rumah tanpa diskaun.
+    nota: 'TIGA penyewa: dua kadar bulanan (£420, £280) dan Nazri pada kadar mingguan £70 = £245 sebulan. Limpahan
+      £35 daripada elaun penginapan Nazri masuk ke poket. Aritmetik dijumlah semula selepas kadar Nazri ditukar.'
     status: DILULUSKAN - pengarang 12 Dis 2026 (VA002-F)
-    bilangan_penyewa: 2
-    sewa_penyewa_a_gbp: 420
-    sewa_penyewa_b_gbp: 280
-    sewa_penyewa_nazri_gbp: 245
+    bilangan_penyewa: 3
+    komponen_masuk:
+      gaji_pengarah_gbp: 3500
+      sewa_penyewa_a_gbp: 420
+      sewa_penyewa_b_gbp: 280
+      sewa_nazri_kadar_mingguan_gbp: 245
+    komponen_keluar:
+      ansuran_rumah_gbp: 900
+      cukai_council_gbp: 250
+      sara_hidup_gbp: 900
+      pengangkutan_gbp: 350
+    jumlah_masuk_gbp: 4445
+    jumlah_keluar_gbp: 2400
+    bukti_aritmetik: (4445) - (2400) = 2045
   luka_batin: Duit banyak, rumah kosong; bekerja kerana tidak tahu apa lagi.
   luka_batin_status: cadangan G-luka
   sumber_pendapatan: Gaji pengarah + bonus; sewa bilik dan flat

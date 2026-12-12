@@ -5276,6 +5276,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - NOTA_KELUARAN_v1.6.md
+- id_dokumen: FAIL-10-UJIAN-EKONOMI-LONDON-LAMA-PY
+  laluan_fail: 10_UJIAN/_ekonomi_london_lama.py
+  kelas_kandungan: TIDAK_DIKELASKAN
+  kuasa_rujukan: TIDAK_DITUGASKAN
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 10_UJIAN/uji_ekonomi_gbp_blok.py
 - id_dokumen: FAIL-10-UJIAN-BAHAN-UJIAN-ARTIFAK-PENYUSUN-KES-YAML
   laluan_fail: 10_UJIAN/bahan_ujian/KES_ARTIFAK_PENYUSUN.yaml
   kelas_kandungan: UJI
@@ -5449,8 +5458,8 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
-- id_dokumen: FAIL-10-UJIAN-UJI-EKONOMI-LONDON-PY
-  laluan_fail: 10_UJIAN/uji_ekonomi_london.py
+- id_dokumen: FAIL-10-UJIAN-UJI-EKONOMI-GBP-BLOK-PY
+  laluan_fail: 10_UJIAN/uji_ekonomi_gbp_blok.py
   kelas_kandungan: UJIAN
   kuasa_rujukan: SISTEM
   kitar_hayat: KONFIGURASI
@@ -5476,6 +5485,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/semak_klimaks.py
+- id_dokumen: FAIL-10-UJIAN-UJI-GEOMETRI-LOKASI-PY
+  laluan_fail: 10_UJIAN/uji_geometri_lokasi.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-HORMAT-PY
   laluan_fail: 10_UJIAN/uji_hormat.py
   kelas_kandungan: UJIAN

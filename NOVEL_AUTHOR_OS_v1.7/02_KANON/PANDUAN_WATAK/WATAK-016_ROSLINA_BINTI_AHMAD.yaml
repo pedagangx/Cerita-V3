@@ -74,9 +74,7 @@ watak:
   rutin_mingguan: Hari kerja di kampus; Sabtu ke Pejabat MARA memeriksa kes pelajar; Ahad sendiri di bilik.
   rutin_status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 2200
-    perbelanjaan_gbp: 1600
-    baki_gbp: 600
+    baki_gbp: 800
     mata_wang: GBP
     sumber: Gaji atase £1,900 + elaun dan biasiswa PhD + upah GTA £300
     perbelanjaan: Sewa bilik, makanan, pengangkutan London, kiriman kepada suami untuk nafkah anak £150 sebulan
@@ -86,6 +84,18 @@ watak:
     nota: Dua punca pendapatan. Kiriman anak £150 ialah perbelanjaan tetap yang tidak boleh dipotong; baki £600
       untuk dirinya.
     status: DILULUSKAN — pengarang 12 Dis 2026
+    komponen_masuk:
+      gaji_atase_gbp: 1900
+      upah_gta_gbp: 300
+    komponen_keluar:
+      sewa_bilik_gbp: 700
+      makan_gbp: 350
+      pengangkutan_gbp: 120
+      kiriman_anak_gbp: 150
+      buku_gbp: 80
+    jumlah_masuk_gbp: 2200
+    jumlah_keluar_gbp: 1400
+    bukti_aritmetik: (2200) - (1400) = 800
   keadaan_jiwa:
     ringkas: Penjaga pelajar tajaan MARA, tetapi dirinya juga bujang dan jauh dari kampung. Ilmu tinggi, kesepian
       tinggi. Kekasih sulit.

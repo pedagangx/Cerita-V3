@@ -61,8 +61,6 @@ watak:
     ringkas: Kelas tinggi tetapi estet susut; dia mempertahankan rupa.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 900
-    perbelanjaan_gbp: 700
     baki_gbp: 200
     mata_wang: GBP
     sumber: Jualan lukisan kepada kolektor; komisen galeri
@@ -73,6 +71,16 @@ watak:
     nota: Pendapatan tidak tetap; bulan pameran tinggi, bulan kering kosong. Wang bukan masalah utama kerana keluarga
       bangsawan, tetapi dia mahu berdiri sendiri.
     status: DILULUSKAN — pengarang
+    komponen_masuk:
+      elaun_keluarga_gbp: 250
+      jualan_lukisan_gbp: 650
+    komponen_keluar:
+      bahan_lukisan_gbp: 120
+      galeri_gbp: 180
+      keperluan_peribadi_gbp: 400
+    jumlah_masuk_gbp: 900
+    jumlah_keluar_gbp: 700
+    bukti_aritmetik: (900) - (700) = 200
   luka_batin: Estet susut; dia mempertahankan rupa keluarga yang sudah tiada wang.
   luka_batin_status: cadangan G-luka
   sumber_pendapatan: Jualan lukisan; komisen galeri

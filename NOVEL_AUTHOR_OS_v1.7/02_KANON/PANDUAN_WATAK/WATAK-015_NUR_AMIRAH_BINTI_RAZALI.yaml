@@ -85,8 +85,6 @@ watak:
     ringkas: Jauh dari keluarga; belajar kuat untuk membuktikan patut diberi biasiswa.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 2000
-    perbelanjaan_gbp: 900
     baki_gbp: 1100
     mata_wang: GBP
     sumber: Elaun MARA + wang belanja keluarga
@@ -95,6 +93,17 @@ watak:
     asas_harga: London 1996; kadar RM4.10/£
     nota: Biasiswa MARA dan wang keluarga.
     status: cadangan
+    komponen_masuk:
+      elaun_mara_gbp: 1000
+      wang_keluarga_gbp: 1000
+    komponen_keluar:
+      sewa_bilik_gbp: 400
+      makan_gbp: 300
+      pengangkutan_gbp: 100
+      buku_gbp: 100
+    jumlah_masuk_gbp: 2000
+    jumlah_keluar_gbp: 900
+    bukti_aritmetik: (2000) - (900) = 1100
   luka_batin: Jauh dari keluarga kerana biasiswa; belajar kerana takut mengecewakan.
   luka_batin_status: cadangan G-luka
   ibu: Datin Mariana (WATAK-022)

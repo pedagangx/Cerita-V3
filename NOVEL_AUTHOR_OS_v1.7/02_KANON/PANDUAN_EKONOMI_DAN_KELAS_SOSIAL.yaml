@@ -11,7 +11,7 @@ perumahan:
   teres_bandar: Sewa atau milik; LOK-020 teres dua tingkat Bandar Jitra
   banglo: Milik; Bandar Jitra (Rohani)
   london: Sewa bilik dan flat; harga London 1996 tinggi
-  status: DRAF dipadam? tidak - ini kanun; angka sewa ditambah 12 Dis 2026
+  status: DILULUSKAN - angka sewa ditambah 12 Dis 2026
   sewa_rumah_kampung: RM50-150 sebulan (anggaran era; Habibah menerima sewa)
   bilik_kongsi_london: £45-75 seminggu (anggaran era)
   flat_se1_southwark: £600-900 sebulan (anggaran era)
@@ -67,5 +67,12 @@ gaji_asas_1996:
   proton_saga_baharu: RM30,000
   rumah_teres_kl: RM100,000-200,000
   guru_elaun: SAR luar bandar RM100-150; elaun mata pelajaran kritikal RM100-150; kenaikan tahunan ~RM25
-tarikh_kelulusan: '2026-11-28'
-diluluskan_oleh: pengarang (N N) — garis masa 1996, sembang 28 Nov 2026
+tarikh_kelulusan: '2026-12-12'
+diluluskan_oleh: pengarang (N N) - pindaan 12 Dis 2026, arahan VA002-F/F2
+versi: 2.0.0
+nota_versi: 'v2: pengangkutan dan perumahan diisi; angka sewa ditambah; status perumahan dibersihkan daripada nota
+  kerja.'
+versi_sebelum:
+  versi: 1.0.0
+  tarikh_kelulusan: '2026-11-28'
+  nota: versi asal; disunting 12 Dis tanpa versi baharu sebelum ini

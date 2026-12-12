@@ -56,11 +56,14 @@ tetap_peristiwa:
   peristiwa: Raya Haji (Aidiladha). Prolog bermula esok, 11 Dzulhijjah — hari kedua raya
   sumber: penukaran Hijri API aladhan; 26 Apr = 9 Dzulhijjah, 28 Apr = 11 Dzulhijjah
   keyakinan: tinggi
-  cadangan: 'Tarikh dicatat; sama ada Prolog MENYEBUT raya belum diputuskan pengarang'
-  nota: |
-    Raya memaksa Megat memilih antara dua rumah. Pengabaian Halimah menjadi kelihatan
+  cadangan: Tarikh dicatat; sama ada Prolog MENYEBUT raya belum diputuskan pengarang
+  nota: 'Raya memaksa Megat memilih antara dua rumah. Pengabaian Halimah menjadi kelihatan
+
     awam pada hari paling awam. Rozita dan Lokman terlibat melalui korban dan ikan.
+
     Saodah dipanggil urusan raya; Nazri membantunya.
+
+    '
 - tarikh: 1996-04-28 (Ahad) subuh
   peristiwa: PROLOG DIBUKA. Nazri berumur 18 tahun 2 bulan. JAM_INDUK bermula di sini.
   sumber: DISEMBER-KRONOLOGI-110 melalui WP5
@@ -112,7 +115,8 @@ tetap_peristiwa:
   sumber: premis
 - tarikh: 1997-06 (pertengahan)
   nota_bahagian: Nazri tidak pulang 1996-2000; kampung hanya khabar.
-  peristiwa: Peperiksaan A-Level Nazri tamat — kursus intensif satu tahun; cuti panjang Jun-Sept 1997 (cuti akademik; Nazri KEKAL di London — tidak pulang)
+  peristiwa: Peperiksaan A-Level Nazri tamat — kursus intensif satu tahun; cuti panjang Jun-Sept 1997 (cuti akademik;
+    Nazri KEKAL di London — tidak pulang)
   sumber: keputusan pengarang 29 Nov 2026 (DISEMBER-LONDON-028)
 - tarikh: 1997-08
   peristiwa: Keputusan A-Level keluar — tempat Perakaunan King's College London disahkan
@@ -177,7 +181,13 @@ perjalanan_tempoh:
 iklim_takwim: 02_KANON/TAKWIM_IKLIM_DAN_MUSIM.yaml
 keadaan_cuaca: 05_KEADAAN/KEADAAN_CUACA_DAN_PERSEKITARAN.yaml
 suria_masa_peraturan: terima per tepat lokasi dan tarikh; jangan samakan jam dengan keadaan ringan
-tarikh_kelulusan: '2026-11-28'
-diluluskan_oleh: pengarang (N N) — garis masa 1996, sembang 28 Nov 2026
+tarikh_kelulusan: '2026-12-12'
+diluluskan_oleh: pengarang (N N) - pindaan 12 Dis 2026, arahan VA002-F/F2
 nota_hari_jadi: Dijana daripada kelahiran_tarikh dosier (A16, penomboran BAHARU). Dosier ialah sumber; takwim hanya
   cermin. Jalankan semula bila kelahiran berubah.
+versi: 2.0.0
+nota_versi: 'v2: entri Raya Haji 27 Apr 1996 (10 Dzulhijjah, keyakinan tinggi); Nazri tidak pulang 1996-2000 dicatat.'
+versi_sebelum:
+  versi: 1.0.0
+  tarikh_kelulusan: '2026-11-28'
+  nota: versi asal; disunting 12 Dis tanpa versi baharu sebelum ini

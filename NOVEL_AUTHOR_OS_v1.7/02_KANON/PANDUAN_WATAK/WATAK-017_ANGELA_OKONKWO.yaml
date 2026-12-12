@@ -64,11 +64,19 @@ watak:
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     nota: Gaji akademik tetap.
     status: DILULUSKAN
-    pendapatan_gbp: 1800
-    perbelanjaan_gbp: 1400
     baki_gbp: 400
     mata_wang: GBP
     sumber: Gaji pensyarah universiti
+    komponen_masuk:
+      gaji_pensyarah_gbp: 1800
+    komponen_keluar:
+      sewa_rumah_gbp: 700
+      makan_gbp: 380
+      pengangkutan_gbp: 140
+      lain_gbp: 180
+    jumlah_masuk_gbp: 1800
+    jumlah_keluar_gbp: 1400
+    bukti_aritmetik: (1800) - (1400) = 400
   luka_batin: Pekerja asing; tempatnya sementara di mana-mana.
   luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

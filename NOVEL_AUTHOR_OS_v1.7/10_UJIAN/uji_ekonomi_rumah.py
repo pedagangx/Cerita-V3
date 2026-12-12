@@ -31,6 +31,9 @@ for p in sorted((AKAR / '02_KANON' / 'PANDUAN_WATAK').glob('WATAK-*.yaml')):
         if e.get('mata_wang') not in ('MYR', None):
             gagal.append(f'{n}: bukan London jangan GBP')
 
+    if e.get('mata_wang') == 'GBP' and e.get('komponen_masuk'):
+        # blok GBP berkomponen disemak oleh uji_ekonomi_gbp_blok; langkau di sini
+        continue
     if None in (pnd, bln, bak):
         gagal.append(f'{n}: angka tidak lengkap')
         continue

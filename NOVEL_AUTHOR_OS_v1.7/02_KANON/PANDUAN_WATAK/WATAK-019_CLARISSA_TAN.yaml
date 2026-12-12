@@ -57,8 +57,6 @@ watak:
     ringkas: Mahu sentiasa di hadapan; takut kelihatan biasa.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 500
-    perbelanjaan_gbp: 450
     baki_gbp: 50
     mata_wang: GBP
     sumber: Wang saku keluarga
@@ -67,6 +65,15 @@ watak:
     asas_harga: London 1996; kadar RM4.10/£
     nota: Sara hidup pelajar; ada wang keluarga.
     status: cadangan
+    komponen_masuk:
+      wang_saku_keluarga_gbp: 500
+    komponen_keluar:
+      sewa_bilik_gbp: 260
+      makan_gbp: 140
+      sosial_gbp: 50
+    jumlah_masuk_gbp: 500
+    jumlah_keluar_gbp: 450
+    bukti_aritmetik: (500) - (450) = 50
   luka_batin: Selalu di hadapan supaya tidak kelihatan biasa.
   luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

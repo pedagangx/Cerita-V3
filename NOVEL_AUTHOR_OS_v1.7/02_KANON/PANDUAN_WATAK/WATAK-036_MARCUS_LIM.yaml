@@ -40,8 +40,6 @@ watak:
     ringkas: Malaysia di London; keliru antara dua tempat.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 500
-    perbelanjaan_gbp: 460
     baki_gbp: 40
     mata_wang: GBP
     sumber: Wang keluarga
@@ -50,6 +48,15 @@ watak:
     asas_harga: London 1996; kadar RM4.10/£
     nota: Wang keluarga; pelajar muzik.
     status: cadangan
+    komponen_masuk:
+      wang_keluarga_gbp: 500
+    komponen_keluar:
+      sewa_bilik_gbp: 260
+      makan_gbp: 150
+      pengangkutan_gbp: 50
+    jumlah_masuk_gbp: 500
+    jumlah_keluar_gbp: 460
+    bukti_aritmetik: (500) - (460) = 40
   luka_batin: Di London kerana pelajaran; keliru antara dua tanah.
   luka_batin_status: cadangan G-luka
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan (anjing lap Natalie, kekasih Claris)'
