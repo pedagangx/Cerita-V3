@@ -131,12 +131,14 @@ watak:
     status: diluluskan
     nota: medan intim kekal OFF untuk watak bawah 18
   kitar_haid:
-    status: MENOPAUS — tiada kitar
-    sebab: 'Selari peraturan_seks sedia ada: tiada risiko kehamilan.'
-    sumber: G1 005-G
-  rutin_mingguan: 'Isnin-Sabtu: urut di rumah bila dipanggil, pagi mengaji di masjid; Selasa dan Jumaat hari rehat
-    (tiada urut); Ahad cucu-cucu datang.'
-  rutin_status: VETO — cadangan G5
+    status: MENOPAUS — tiada kitar, tiada kesuburan (rahim sudah mengecut)
+    tetapi: Selepas menurunkan ilmu kepada Nazri, nafsu seks kembali dan faraj masih basah. Ilmu yang diamalkan
+      Nazri terlalu kuat hingga membuatkan dia mengidam seks semula.
+    status_nafsu: AKTIF SEMULA — bukan menopaus kering
+    sumber: pengarang 12 Dis 2026
+  rutin_mingguan: Tidak tentu. Merawat pesakit, mengurut, menyambut kelahiran bila dipanggil; pagi mengaji di masjid
+    bila lapang; orang datang ke rumah untuk minyak angin dan herba.
+  rutin_status: MUKTAMAD — tidak tentu
   pembeza:
     teks: 'Nek Odah mengajar walaupun di ranjang: dia memeriksa, membetulkan, menyuruh "macam itu". Badannya tua
       dan dia tahu; dia menutup malu dengan arahan. Vokal: rendah, mengajar, kemudian senyap.'
@@ -145,15 +147,27 @@ watak:
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
-    pendapatan_rm: 350
-    sumber: pencen arwah suami + upah urut RM5-10 setiap kali
-    perbelanjaan_rm: 220
-    baki_rm: 130
+    pendapatan_rm: 300
+    sumber: Tiada pendapatan tetap. Sumbangan merawat, sambut kelahiran, urutan, jualan minyak angin, herba dan
+      makjun; kadang-kadang diberi ikan dan makanan.
+    perbelanjaan_rm: 200
+    baki_rm: 100
     hutang: tiada; rumah milik
     kawasan: FELDA_JITRA
-    nota: Hidup sederhana; wang urut ialah tunai harian yang tidak dicatat.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
+    nota: Sumbangan tidak tetap; bulan baik lebih, bulan sakit kurang.
+    status: cadangan — pengarang semak angka
+    kerahan: Ramai berhutang budi; itu kekayaan sebenarnya, bukan wang.
+  keluarga:
+    anak:
+    - Halimah (WATAK-003)
+    - Hashimah (WATAK-023)
+    cucu:
+    - Nazri
+    - Najmuddin
+    - Najmi
+    - Naimah
+    nota: Dua anak perempuan. Tinggal bersebelahan rumah Halimah; Hashimah di Bandar Jitra.
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — rambut putih gulung kemas kekal+kerongsang emas+minyak
   angin kapak/urut; threesome dengan Rozita (marathon JUMAAT 23 Ogos 1996 malam di rumahnya); turun ilmu sepenuhnya+seks
   sehingga Nazri terkencing (bilik tidur utama); RM3,000 + RM1,000 Halimah kenduri (Sabtu 24 malam selepas Isyak)

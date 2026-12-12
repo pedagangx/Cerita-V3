@@ -7,7 +7,7 @@ lokasi:
   pencetus: '#rumahfarah'
   nama_lain:
   - '#rumah_farah'
-  nama_lokasi: Rumah keluarga Farah, Felda Jitra
+  nama_lokasi: Rumah keluarga Farah, Felda Sebelah
   jenis: Rumah kampung keluarga (privat)
   zon: kampung
   privasi: 7
@@ -330,7 +330,7 @@ lokasi:
   ruang_bersebelahan:
   - 'Sebelah: gerai ikan keluarga'
   - 'Hadapan: jalan kampung'
-  pemilik: Keluarga Farah; bapa Farah pemilik
+  pemilik: Bapa Farah — pengurus felda kawasan
   bilik_dan_penghuni:
   - ruang: B1
     fasa_1_1996: Ibu bapa Farah
@@ -395,3 +395,6 @@ lokasi:
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (LUAR, RT) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
+  felda: Felda Sebelah (bukan Felda Jitra)
+  jarak_dari_felda_jitra: ANGGARAN 3-5 km; bukit dan kebun antara dua felda menghalang penglihatan
+  ciri_keluarga: 'Rumah lebih besar daripada rumah peneroka biasa: ada dua bilik tamu. Ibu menjual bahulu dan kerepek.'

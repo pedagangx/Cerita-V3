@@ -74,4 +74,27 @@ watak:
       dipakai oleh adik Halimah (WATAK-003). Watak ini kekal sebagai anak Habibah, 15 tahun, kelahiran 1980-09-25.
       Baris lama "adik perempuan Halimah" dalam WATAK_GABUNGAN.md ialah percanggahan yang kini selesai.'
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
+  pekerjaan: Pelajar Tingkatan 4; kelas tusyen matematik dengan Nazri
+  sumber_pendapatan: Tiada; tanggungan ibu
+  pekerjaan_status: cadangan
+  rutin_mingguan: Sekolah pagi; petang tusyen di rumah Nek Odah (dengan Nazri); malam belajar; Ahad membantu ibu
+    mengutip sewa.
+  rutin_status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 0
+    perbelanjaan_rm: 0
+    baki_rm: 0
+    hutang: tiada
+    kawasan: FELDA_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Tiada wang sendiri. Berharap dapat biasiswa.
+    status: cadangan
+  keadaan_jiwa:
+    ringkas: Anak tunggal Habibah. Tahu ibunya janda dan tahu rumah ini bergantung pada sewa. Menyangka adik tirinya
+      mungkin anak Nazri — syak itu akan kekal seumur hidup.
+    status: cadangan
+  kitar_haid:
+    status: subur_pra
+    nota: Haid bermula 1993; kitar belum teratur pada usia 16.
+    sumber: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu Habibah)'

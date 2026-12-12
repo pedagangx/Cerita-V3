@@ -54,7 +54,7 @@ Semakan: [ ] betul / [ ] baiki
 ## WATAK-004 — Rozita binti Omar
 
 - **lidah:** Kedah, geram terpendam
-- **isyarat_senyap:** erangan didengar Habibah — cemburu. Penggubagan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
+- **isyarat_senyap:** erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
 - **luka_batin:** zina dengan jiran muda
 - **temperamen_risiko:** suami; kampung tahu; rasa dosa
 - **taruhan:** dosa vs dahaga
@@ -70,7 +70,7 @@ Semakan: [ ] betul / [ ] baiki
 ## WATAK-005 — Habibah binti Kader
 
 - **lidah:** Jawi Peranakan Penang, berhemah
-- **isyarat_senyap:** abaya berdesir; rasa hidup vs salah. Penggubagan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
+- **isyarat_senyap:** abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
 - **luka_batin:** zina janda
 - **temperamen_risiko:** rasa salah; menangis senyap → mintak maaf Nek Odah
 - **taruhan:** rasa hidup vs salah

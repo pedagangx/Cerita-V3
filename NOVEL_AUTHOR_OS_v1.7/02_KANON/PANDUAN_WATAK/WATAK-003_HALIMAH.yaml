@@ -127,12 +127,12 @@ watak:
     kala_panjang: 5 hari
     kitar: 28 hari
     fasa_pada_anchor: subur
-    status: VETO — tarikh cadangan, pengarang sahkan
-    sumber: G1 005-G
-    nota_usia: Dekat menopaus; kitar masih teratur pada 1996.
-  rutin_mingguan: 'Isnin-Sabtu: rumah, masak, jaga cucu; Selasa petang pasar malam Jitra; Khamis pagi basuh kain
-    besar; Jumaat pagi masjid; Ahad ziarah anak-anak. Anak-anak lelaki pulang hujung minggu.'
-  rutin_status: VETO — cadangan G5
+    status: MUKTAMAD — Subur (pengarang)
+    sumber: pengarang 12 Dis 2026
+  rutin_mingguan: 'Rabu dan Sabtu pagi ke rumah Nek Odah (R001) sebelum ke pasar; Sabtu pagi ke pasar beli barang
+    dapur, ikan dan daging; selepas sarapan di R001 ke pasar, hantar barang ke rumah, kemudian dengar usrah Wahida.
+    Selasa dan Khamis menunggu Megat di rumah. Hari lain: suri rumah.'
+  rutin_status: MUKTAMAD — pengarang 12 Dis 2026
   pembeza:
     teks: 'Halimah menyebut nama Allah di tengah ayat dan berhenti. Dia lambat pecah kerana setiap langkah mesti
       diluluskan hati. Tangannya berhenti di dada sendiri bila terasa. Vokal: doa terputus.'
@@ -141,14 +141,37 @@ watak:
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
-    pendapatan_rm: 300
-    sumber: nafkah Megat RM300/bulan
-    perbelanjaan_rm: 260
-    baki_rm: 40
+    pendapatan_rm: 500
+    sumber: Nafkah Megat RM300; sumbangan anak Najmi dan Najmudin RM100 seorang; Naimah sekali-sekala
+    perbelanjaan_rm: 400
+    baki_rm: 100
     hutang: tiada; rumah milik
     kawasan: FELDA_JITRA
-    nota: Ketat tetapi cukup; beras dan ayam beli sedikit-sedikit.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
+    nota: Nazri belum bekerja; dia makan dari rumah ini.
+    status: MUKTAMAD — pengarang
+  keadaan_perkahwinan:
+    suami: Megat (WATAK-032)
+    masalah: Isteri tua yang terbiar dan tidak dipedulikan selepas Megat berkahwin dengan Faridah. Megat banyak
+      bersama Faridah; Halimah sunyi, anak-anak sudah besar.
+    masalah_seks: Megat tidak pandai seks — setiap kali mencuba, Halimah sakit dan pedih.
+    keadaan_tubuh: Masih bernafsu, belum putus haid, tetapi tiada seks.
+    status: MUKTAMAD — pengarang
+  keluarga:
+    suami: Megat (WATAK-032)
+    anak:
+    - nama: Najmuddin (WATAK-024)
+      umur_1996: 22
+    - nama: Najmi (WATAK-025)
+      umur_1996: 20
+    - nama: Naimah (WATAK-006)
+      umur_1996: 24
+      nota: Anak perempuan; berkahwin dengan Salim
+    - nama: Nazri (WATAK-001)
+      umur_1996: 18
+      nota: Anak bongsu; tinggal di rumah
+    ibu: Nek Odah (WATAK-002)
+    nota: Anak-anak sudah besar dan keluar. Naimah datang bersarapan setiap pagi kecuali Rabu dan Sabtu — satu-satunya
+      yang masih rapat, dan itu pun kerana makan percuma.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan dan dorongan_potensi dikemas kini (Megat poligami,
   corak bermalam)'

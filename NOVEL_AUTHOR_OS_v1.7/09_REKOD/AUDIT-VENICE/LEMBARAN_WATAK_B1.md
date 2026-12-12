@@ -149,7 +149,7 @@ Sumber: kanun sedia ada; semua derivasi ditanda. Saiz sasaran 15-20KB.
 **Kata puncak:** loghat Kedah; geram terpendam
 
 **Isyarat senyap:**
-- erangan didengar Habibah — cemburu. Penggubagan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
+- erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
 
 **Kamera:** dekat, dalam tubuh watak fokus · KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik
 
@@ -190,7 +190,7 @@ Sumber: kanun sedia ada; semua derivasi ditanda. Saiz sasaran 15-20KB.
 
 **Isyarat senyap:**
 - abaya berdesir
--  rasa hidup vs salah. Penggubagan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
+-  rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.
 
 **Kamera:** dekat, dalam tubuh watak fokus · KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik
 

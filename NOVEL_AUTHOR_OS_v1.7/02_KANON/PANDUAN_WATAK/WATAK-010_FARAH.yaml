@@ -135,9 +135,9 @@ watak:
     fasa_pada_anchor: pasca_subur
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
-  rutin_mingguan: 'Isnin-Jumaat: sekolah (Tingkatan 6); Sabtu tolong ibu di rumah; Ahad keluar dengan teman lelaki
-    bila dibenarkan.'
-  rutin_status: VETO — cadangan G5
+  rutin_mingguan: Hari sekolah biasa; rutin anak dara kampung — membantu ibu di rumah, menemani ibu menjual bahulu,
+    keluar dengan Fauzi bila dibenarkan.
+  rutin_status: MUKTAMAD — pengarang
   pembeza:
     teks: 'Farah masih di sekolah dan mengukur setiap pertemuan pada masa depan: bila, berapa lama lagi, siapa tahu.
       Dia mahu NIKAH dan menyebutnya terus.'
@@ -145,6 +145,35 @@ watak:
     beza_daripada: Balqis belum mahu terikat; dia mencatat.
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
+  tempat_tinggal:
+    rumah: LOK-025, rumah keluarga di Felda Sebelah
+    bukan: BUKAN Felda Jitra — perlu motorsikal atau tumpang untuk datang
+    nota: Jarak menghalang lawatan mengejut; setiap pertemuan mesti dirancang.
+  keluarga:
+    bapa:
+      kerja: Pengurus Felda kawasan
+      status: pendapatan tetap tinggi
+    ibu:
+      kerja: Menjual bahulu dan kerepek
+      status: pendapatan tambahan
+  keadaan_diri:
+    tahap: Anak dara; mudah terangsang; pada tahap akil baligh.
+    sikap: Mahu rasa dan cuba sesuatu yang baharu tanpa memikirkan halal atau haram.
+    keinginan: Mahu hiburan.
+    penilaian_fauzi: Menganggap Fauzi, teman lelakinya sekarang, banyak kekurangan berbanding Nazri. Mahu menjadikan
+      Nazri suaminya kerana karisma dan watak Nazri lebih baik daripada Fauzi.
+    status: MUKTAMAD — pengarang
+  ekonomi_rumah:
+    pendapatan_rm: 1850
+    sumber: Gaji pengurus felda bapa + jualan bahulu dan kerepek ibu
+    perbelanjaan_rm: 1300
+    baki_rm: 550
+    hutang: ansuran kereta dan motorsikal
+    kawasan: FELDA_SEBELAH
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: 'Pendapatan rumah paling tinggi antara rumah felda — bapa pengurus, bukan peneroka. Cabar pengarang: ini
+      menjadikan Farah tidak setaraf dari segi kelas dengan yang lain.'
+    status: cadangan — pengarang semak angka
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

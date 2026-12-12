@@ -48,12 +48,9 @@ watak:
   - 'Petang: siapkan tempahan, urus rumah, telefon Rashid (jarang).'
   - 'Hujung minggu: balik Felda Jitra (kadang), atau uruskan pelanggan bandar.'
   keluarga:
-    suami: Rashid (WATAK-030)
-    anak:
-    - Aisyah (WATAK-038)
-    - Balqis (WATAK-040)
     ibu: Nek Odah (WATAK-002)
     kakak: Halimah (WATAK-003)
+    nota: Dua tahun lebih muda. Tinggal di Bandar Jitra, bukan Felda.
   peranan_dalam_cerita:
   - Pintu kepada Bandar Jitra dan dunia luar kampung — Nazri datang atas alasan kain/jahitan.
   - 'Suara kelas: rumah simen dua tingkat lawan rumah kayu Felda.'
@@ -111,10 +108,12 @@ watak:
       jadual tidak tetap) yang sama seperti Zamri, menantu dia.'
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
   pembeza:
-    teks: 'Hashimah bekerja dengan ukuran: inci, kelim, labuh. Dia mengusik dengan angka — "pinggang awak besarnya..."
-      — dan tidak berhenti bekerja semasa bercakap. Vokal: cepat dan mengukur.'
+    teks: Hashimah ialah adik Halimah dan tahu segala-galanya tentang abang iparnya yang tidak pandai. Dia mengukur
+      dengan jari tanpa pita ukur, menahan kain pada bahu sendiri, dan berhenti menjahit untuk memandang jarum,
+      bukan orang. Cepat bercakap; angka keluar sebagai usikan.
     tanda: mengusik-dengan-angka
-    beza_daripada: Halimah berhenti bekerja dan berdoa; Hashimah tidak berhenti.
+    beza_daripada: Halimah kakaknya — berhenti bekerja dan berdoa; Hashimah tidak berhenti. Halimah menyembunyikan,
+      Hashimah menyebut.
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   vokal_intim:
@@ -126,4 +125,12 @@ watak:
   isyarat_senyap: mengukur dengan jari tanpa pita ukur; menahan kain pada bahu sendiri; berhenti menjahit dan memandang
     jarum, bukan orang
   luka_batin: Belum berkahwin; umurnya melepasi umur biasa, dan dia tahu.
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-18'
+    kala_panjang: 5 hari
+    kitar: 28 hari
+    fasa_pada_anchor: subur
+    status: cadangan
+    sumber: cadangan
+    nota_usia: Belum berkahwin; kitar masih teratur.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, anak, ibu, kakak)'

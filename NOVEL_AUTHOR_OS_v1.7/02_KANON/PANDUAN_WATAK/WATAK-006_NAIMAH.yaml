@@ -14,7 +14,7 @@ watak:
   peranan:
   - kakak kandung Nazri
   profil_dialek: kedah
-  pekerjaan: Penjual kuih di gerai pasar pagi Jitra, 6 hingga 10 pagi, Isnin hingga Sabtu
+  pekerjaan: Tukang jahit kampung; menerima tempahan pakaian sekolah, baju kurung, baju melayu dan lain-lain
   stabil_rupa:
     buah_dada: penuh, berat susu, tegang; puting sederhana, gelap dari menyusu
     punggung: sederhana
@@ -89,11 +89,11 @@ watak:
     kala_panjang: 6 hari
     kitar: 28 hari
     fasa_pada_anchor: subur
-    status: VETO — tarikh cadangan, pengarang sahkan
+    status: MUKTAMAD — subur (pengarang)
     sumber: G1 005-G
-  rutin_mingguan: 'Isnin-Sabtu: buat kuih malam, gerai pasar pagi Jitra 6-10 pagi, balik terus kerja rumah; Rabu
-    petang pasar; Jumaat mengaji; Ahad menziarahi ibu saudara di Kampung Pering.'
-  rutin_status: cadangan — selaras pekerjaan gerai
+  rutin_mingguan: Setiap pagi datang rumah Halimah bersarapan bersama ibunya, kecuali Rabu dan Sabtu (bila Halimah
+    ke R001); kadangkala Wahida ada ketika bersarapan. Pagi ke petang menjahit baju.
+  rutin_status: MUKTAMAD — pengarang 12 Dis 2026
   kehidupan_bukan_seks:
     harian: Menjual kuih di gerai pasar pagi Jitra, Isnin hingga Sabtu, bermula 6 pagi.
     bilangan_anak: Belum ada anak; sudah tiga tahun berkahwin.
@@ -108,15 +108,29 @@ watak:
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
-    pendapatan_rm: 400
-    sumber: untung gerai kuih
+    pendapatan_rm: 350
+    sumber: Upah jahitan; nafkah Salim tiada
     perbelanjaan_rm: 330
-    baki_rm: 70
+    baki_rm: 20
     hutang: hutang judi Salim (tidak tetap)
     kawasan: FELDA_JITRA
-    nota: Wang kuih ialah tunai yang Salim jarang sentuh; sebab itu ia penting.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
-  sumber_pendapatan: gerai sendiri; kuih dibuat malam sebelumnya
-  pekerjaan_status: cadangan — sebelum ini kosong/kabur
+    nota: Wang jahitan ialah tunai yang Salim jarang sentuh; sebab itu ia penting. Baki hampir kosong — dia bergantung
+      pada sarapan di rumah Halimah.
+    status: MUKTAMAD — pengarang
+  sumber_pendapatan: Upah jahitan; nafkah Salim tiada kerana dia kaki judi
+  pekerjaan_status: MUKTAMAD — pengarang 12 Dis 2026
+  keadaan_perkahwinan:
+    suami: Salim (WATAK-027)
+    masalah: Kaki judi dan minum arak. Seks selalu berbau arak dan meloyakan; kadang-kadang tertidur ketika seks.
+      Duit Salim selalu tiada.
+    anak_tiri: Terpaksa membesarkan anak Salim dengan isteri terdahulu.
+    kepahitan: Tidak pernah puas seks; benci suaminya tetapi tidak boleh bercerai.
+    status: MUKTAMAD — pengarang
+  keluarga:
+    ibu: Halimah (WATAK-003)
+    bapa: Megat (WATAK-032)
+    adik_beradik: Najmuddin (WATAK-024), Najmi (WATAK-025)
+    nota: Anak sulung. Rumah tangganya sendiri di blok lain tetapi dia datang ke rumah ibu setiap pagi untuk sarapan
+      — sebab makan percuma dan sebab suaminya tidak menyediakan.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1971-08-20, dinamik 24→28, seks_dibuka 24'

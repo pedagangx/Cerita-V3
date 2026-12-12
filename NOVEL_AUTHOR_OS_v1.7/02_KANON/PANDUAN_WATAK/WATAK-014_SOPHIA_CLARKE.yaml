@@ -41,4 +41,11 @@ watak:
   status_hubungan: Bujang; pasangan intim Maggie
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-22'
+    kala_panjang: 6 hari
+    kitar: 28 hari
+    fasa_pada_anchor: pra_subur
+    status: cadangan
+    sumber: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

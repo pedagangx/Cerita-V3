@@ -46,11 +46,28 @@ watak:
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   kitar_haid:
-    kala_terakhir_mula: '1996-04-21'
-    kala_panjang: 6 hari
+    kala_terakhir_mula: '1996-04-25'
+    kala_panjang: 5 hari
     kitar: 28 hari
-    fasa_pada_anchor: pra_subur
-    status: VETO — tarikh cadangan, pengarang sahkan
-    sumber: G1 005-G
-    nota_usia: Dekat menopaus; kitar masih teratur pada 1996.
+    fasa_pada_anchor: haid
+    status: cadangan — fasa haid
+    sumber: cadangan
+    nota_usia: Dekat menopaus; kitar masih ada tetapi tidak teratur.
+  pekerjaan: Suri rumah; mengurus rumah besar dan urusan sosial suami
+  sumber_pendapatan: Nafkah Dato' Razali
+  pekerjaan_status: cadangan
+  rutin_mingguan: Mengurus rumah; Selasa kenduri atau majlis; Jumaat pengajian; Ahad menerima tetamu.
+  rutin_status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 0
+    perbelanjaan_rm: 1800
+    baki_rm: -1800
+    hutang: tiada; rumah milik suami
+    kawasan: KUALA_LUMPUR
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Wang suami; dia tidak bekerja. Defisit nominal kerana tiada pendapatan sendiri.
+    status: cadangan
+  keadaan_jiwa:
+    ringkas: Terhormat di luar, sepi di dalam. Suami sibuk dan sering keluar daerah. Perkahwinan lama tanpa belaian.
+    status: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

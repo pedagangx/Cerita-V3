@@ -32,7 +32,7 @@ Semua Bahagian A (A1–A32) selesai. Sepuluh komit. Satu suite penuh akhir: **26
 | A6 ekonomi | Lapor | 8 angka, 4 percanggahan vs skala epok |
 | A7/A8 | Selesai (sesi lalu) | 9 fail |
 | A9 label jiran | Selesai | R042 blok 1, 330 m dari R001 |
-| A10 penggubagan erangan | Selesai | Dengar semasa rawatan di R001 |
+| A10 pembezaan erangan | Selesai | Dengar semasa rawatan di R001 |
 | A11 KEHILANGAN_AGENSI | Selesai | Medan + daftar kosong |
 | A12 LOK-007 P2 | Selesai | B1 fasa 1 = Wahida sahaja |
 | A13 penyesuai umur | Selesai | 39/39; 009→011, 035→009 tanpa silang |

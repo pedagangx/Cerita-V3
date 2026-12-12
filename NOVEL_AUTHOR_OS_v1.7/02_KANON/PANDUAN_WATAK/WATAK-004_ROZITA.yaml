@@ -14,7 +14,8 @@ watak:
   peranan:
   - jiran sebelah Nek Odah
   profil_dialek: kedah
-  pekerjaan: Penjual di kedai runcit sendiri; membuka kedai 8 pagi hingga 7 malam, Isnin hingga Sabtu
+  pekerjaan: Membantu Lokman menjual ikan di pasar pagi; menyediakan ikan selepas Subuh untuk dijual; tiada kedai
+    sendiri
   stabil_rupa:
     buah_dada: penuh, mulai kendur selepas dua anak; puting sederhana, gelap sedikit — masih mudah menegang
     punggung: gempal
@@ -36,7 +37,7 @@ watak:
     intim_daripada: Ayie
   psikologi_intim:
     dorongan_potensi: dahaga yang bukan teh (suami tidak layan); ilmu pemanis
-    dorongan_yang_membuka: 'erangan didengar Habibah — cemburu. Penggubagan: erangan didengar SEMASA sesi rawatan
+    dorongan_yang_membuka: 'erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan
       di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak
       bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
     brek_asas: suami; kampung tahu; rasa dosa
@@ -77,8 +78,8 @@ watak:
     Rozita Isnin 6 Mei malam — KEPUTUSAN-057/058
   psikologi: rasa INFERIOR berbanding Habibah (Habibah lebih cantik sedikit) — cemburu Isnin malam; Nazri tenangkan
     dengan bohong sunat + jaminan; datang ke rumah Nek Odah lengkap berpakaian, duduk tangga depan sahaja
-  nota_penggubagan_erangan: 'Penggubagan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri.
-    Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001,
+  nota_pembezaan_erangan: 'Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta
+    v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001,
     R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
   bekal_london:
     sumbangan: RM1,500 (ketipan duit perniagaan RM100-150/minggu sejak Mei; rahsia daripada Lokman)
@@ -106,7 +107,7 @@ watak:
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
     status: CADANGAN — pengarang pilih domain sebelum B2
     domain_kiasan_dicadang: kedai dan wang — upah, hutang, bayar
-  isyarat_senyap: 'erangan didengar Habibah — cemburu. Penggubagan: erangan didengar SEMASA sesi rawatan di R001,
+  isyarat_senyap: 'erangan didengar Habibah — cemburu. Pembezaan: erangan didengar SEMASA sesi rawatan di R001,
     bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan
     — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
   kamera_lalai:
@@ -136,8 +137,8 @@ watak:
     kala_panjang: 6 hari
     kitar: 28 hari
     fasa_pada_anchor: haid
-    status: VETO — tarikh cadangan, pengarang sahkan
-    sumber: G1 005-G
+    status: MUKTAMAD — Subur (pengarang)
+    sumber: pengarang 12 Dis 2026
   pembeza:
     teks: 'Rozita bekerja dengan TANGAN di kedai — dia mengangkat tin, menulis hutang dalam buku tiga segi, dan
       tangannya sentiasa berbau kertas. Dia dahaga murni: tidak mengukur kasih, hanya mahu. Suis lampu ialah tanda
@@ -147,20 +148,27 @@ watak:
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
-    pendapatan_rm: 700
-    sumber: untung kedai runcit
+    pendapatan_rm: 650
+    sumber: jualan ikan harian (Lokman menangkap/membeli, Rozita menjual)
     perbelanjaan_rm: 480
-    baki_rm: 220
+    baki_rm: 170
     hutang: tiada; rumah milik
     kawasan: FELDA_JITRA
-    nota: Baki tertinggi antara rumah B1 — sebab itu Rozita mampu menyorok RM100-150 seminggu.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
-  sumber_pendapatan: kedai runcit kecil di hadapan rumah
-  pekerjaan_status: cadangan — sebelum ini kosong/kabur
-  rutin_mingguan: 'Isnin-Sabtu: kedai runcit 8 pagi hingga 7 malam; memasak dan mengemas sebelum kedai buka; Ahad
-    kedai tutup, ke rumah mentua.'
-  rutin_status: cadangan — selaras pekerjaan/sekolah
+    nota: Wang harian di tangan Rozita; sebab itu dia boleh menyorok sedikit tanpa Lokman tahu.
+    status: cadangan — pengarang semak angka
+  sumber_pendapatan: Untung jualan ikan harian; Lokman yang membeli di jeti
+  pekerjaan_status: MUKTAMAD — pengarang 12 Dis 2026
+  rutin_mingguan: 'Isnin-Sabtu: selepas Subuh sediakan ikan yang dibeli Lokman dari jeti; pagi jual di pasar pagi
+    (Ahad cuti); waktu lain dengan anak-anak di rumah. Jumaat petang hantar anak-anak ke rumah ibu Lokman bertemu
+    sepupu. Ahad petang ambil anak-anak pulang bersama Lokman.'
+  rutin_status: MUKTAMAD — pengarang 12 Dis 2026
+  keadaan_perkahwinan:
+    suami: Lokman (WATAK-028)
+    masalah: Terlalu percaya dan tidak peduli. Seks sekejap, kurang dua minit, tidak capai kepuasan. Selepas bersalin
+      anak bongsu rasa suis nafsu tertutup.
+    akibat: Mencari-cari kepuasan seks; sebab itu suis lampu dan dahaga.
+    status: MUKTAMAD — pengarang
 signature_seks: '02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081/083) — kebaya moden+lingerie khas (debut malam marathon);
   THREESOME+MARATHON JUMAAT 23 Ogos 1996 malam di RUMAH NEK ODAH: bertiga maghrib -> tidur sekejap -> sambung seks
   sehingga hampir Subuh; pulang sebelum azan Subuh melalui PINTU DAPUR BELAKANG, pura-pura tiada apa; Lokman (pulang

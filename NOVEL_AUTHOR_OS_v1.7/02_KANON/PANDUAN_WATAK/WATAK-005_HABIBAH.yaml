@@ -15,7 +15,7 @@ watak:
   - penghuni R042 (Blok 1/Lorong 1); mengunjungi R001 untuk rawatan
   - Jawi Peranakan Penang
   profil_dialek: peranakan-pulau-pinang
-  pekerjaan: Suri rumah sepenuh masa; menerima upah jahitan sekali-sekala
+  pekerjaan: Suri rumah; mengutip sewa dan mengurus kebun yang dipajak
   stabil_rupa:
     buah_dada: besar, berat, kendur; puting besar, gelap — kontras dengan imej warak
     punggung: besar — sedap posisi dari belakang (B12)
@@ -42,7 +42,7 @@ watak:
       peranakan, bidan kampung) sebelum kahwin — mahu Jalil rasa seperti bersama anak dara; hadiah untuk Jalil.
       SUBTEKS dengar erangan Rozita — HOLD arahan pengarang 1 Dis 2026, jangan aktifkan dalam prosa; rawatan Habibah
       = urutan pengantin biasa
-    dorongan_yang_membuka: 'abaya berdesir; rasa hidup vs salah. Penggubagan: erangan didengar SEMASA sesi rawatan
+    dorongan_yang_membuka: 'abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan
       di R001, bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak
       bersebelahan — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
     brek_asas: rasa salah; menangis senyap → mintak maaf Nek Odah
@@ -93,8 +93,8 @@ watak:
     jangan_aktif_sebelum: B3
   nota_rahsia_normah: Normah mengesyaki; Habibah berdalih dan tidak mengaku. Rahsia kekal antara Habibah dan Nazri
     sahaja.
-  nota_penggubagan_erangan: 'Penggubagan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri.
-    Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001,
+  nota_pembezaan_erangan: 'Pembezaan: erangan didengar SEMASA sesi rawatan di R001, bukan dari rumah sendiri. Peta
+    v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan — R003 20 m selatan R001,
     R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
   bekal_london:
     sumbangan: RM2,000 (harta pusaka; rahsia daripada Normah dan Jalil)
@@ -117,7 +117,7 @@ watak:
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
     status: CADANGAN — pengarang pilih domain sebelum B2
     domain_kiasan_dicadang: Jawi Peranakan — rempah, masakan, buah
-  isyarat_senyap: 'abaya berdesir; rasa hidup vs salah. Penggubagan: erangan didengar SEMASA sesi rawatan di R001,
+  isyarat_senyap: 'abaya berdesir; rasa hidup vs salah. Pembezaan: erangan didengar SEMASA sesi rawatan di R001,
     bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan
     — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'
   kamera_lalai:
@@ -153,13 +153,12 @@ watak:
     kala_panjang: 5 hari
     kitar: 28 hari
     fasa_pada_anchor: subur
-    status: VETO — tarikh cadangan, pengarang sahkan
+    status: MUKTAMAD — subur (pengarang)
     sumber: G1 005-G
     nota_kehamilan: Tetingkap konsepsi Mei/Jun 1996 mesti subur. Selepas konsepsi, tiada haid — Anisah lahir Februari/Mac
       1997. Kitar April menyokong ovulasi lewat April/Mei.
-  rutin_mingguan: 'Isnin-Sabtu: rumah dan anak-anak; Selasa dan Khamis ke R001 membantu rawatan Nek Odah; Jumaat
-    masjid; Ahad basuh kain besar.'
-  rutin_status: VETO — cadangan G5
+  rutin_mingguan: Tidak tentu. Di rumah, mengutip sewa, berkebun bunga; sesekali ke R001.
+  rutin_status: MUKTAMAD — tidak tentu
   pembeza:
     teks: Habibah menerima rawatan bertahun, jadi dia biasa dibantu dan tahu bila perlu berhenti. Dia berhemah sehingga
       lepas, kemudian loghat Penang menebal. Dia tidak mengarah; dia memudahkan.
@@ -168,17 +167,25 @@ watak:
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
-    pendapatan_rm: 250
-    sumber: upah jahitan + harta pusaka Latiff
-    perbelanjaan_rm: 300
-    baki_rm: -50
-    hutang: tiada; rumah milik
+    pendapatan_rm: 700
+    sumber: Pencen arwah Latiff; sewa pajak kebun sawit; sewa sebuah rumah
+    perbelanjaan_rm: 450
+    baki_rm: 250
+    hutang: tiada; rumah dan tanah milik
     kawasan: FELDA_JITRA
-    nota: Defisit kecil ditampung harta pusaka; selepas nikah Jalil, nafkah masuk.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
-  sumber_pendapatan: jahitan baju kurung dan langsir, upah ikut tempahan
-  pekerjaan_status: cadangan — sebelum ini kosong/kabur
+    nota: Apabila berkahwin dengan Jalil, pendapatan isi rumah bertambah (nafkah Jalil).
+    status: MUKTAMAD — pengarang
+  sumber_pendapatan: Pencen arwah suami; sewa pajak kebun sawit/tanah suami; sewa rumah
+  pekerjaan_status: MUKTAMAD — pengarang 12 Dis 2026
+  kehendak_seks:
+    keadaan: Rindukan seks selepas kematian suami. Akan berkahwin semula dan tidak sabar untuk seks semula. Selalu
+      teringat dan bercakap tentangnya.
+    takut: Takut memalukan Jalil pada malam pertama.
+    ciri: Pantang dicabar, terutama soal seks — sebab itu dia membenarkan Nazri minta anal. Dia mahu mengulang dan
+      mahu menjadi mahir; kurang mahir sekarang.
+    bukti_tindakan: Kerana itu dia melakukan sanggama mulut kepada Nazri.
+    status: MUKTAMAD — pengarang
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — frame rawatan abaya->kemban->telanjang->dibalut kain;
   anal sendiri diminta+bayangkan Jalil+nama Jalil disebut+anal selepas faraj (kedua lubang penuh); subang berdenting;
   BENIH hint menantu Normah (subtle); RM2,000 bekal

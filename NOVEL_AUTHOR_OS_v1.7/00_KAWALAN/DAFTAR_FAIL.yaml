@@ -1115,7 +1115,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-025-RUMAH-FARAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-025_rumah_farah_felda_jitra.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_jitra.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI

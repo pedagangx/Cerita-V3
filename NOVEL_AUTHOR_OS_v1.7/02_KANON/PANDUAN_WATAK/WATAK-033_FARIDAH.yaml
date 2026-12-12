@@ -125,5 +125,8 @@ watak:
     fasa_pada_anchor: haid
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
+  ekonomi_rumah:
+    nota: Kerani institut memandu RM550; tambah pendapatan rumah Megat.
+    status: MUKTAMAD — pengarang (angka gaji)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

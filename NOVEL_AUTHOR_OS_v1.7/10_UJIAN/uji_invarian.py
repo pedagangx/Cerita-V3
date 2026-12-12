@@ -204,8 +204,13 @@ def i13_prop_patuh_skema() -> None:
 
 def i14_kitar_haid() -> None:
     """Setiap wanita subur aktif yang ada peraturan_seks mesti ada kitar_haid sah."""
-    SUBUR = ['002', '003', '004', '005', '006', '007', '008', '009', '010',
-             '015', '016', '021', '022', '033', '038', '040']
+    KANAK = {'011', '012', '041'}
+    SUBUR = []
+    for g0 in glob.glob(str(E / '02_KANON' / 'PANDUAN_WATAK' / 'WATAK-*.yaml')):
+        w0 = (yaml.safe_load(open(g0, encoding='utf-8')) or {}).get('watak') or {}
+        n0 = os.path.basename(g0)[6:9]
+        if w0.get('jantina') == 'perempuan' and n0 not in KANAK:
+            SUBUR.append(n0)
     rosak = []
     for n in SUBUR:
         g = glob.glob(str(E / '02_KANON' / 'PANDUAN_WATAK' / f'WATAK-{n}_*.yaml'))

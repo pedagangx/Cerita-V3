@@ -51,4 +51,25 @@ watak:
     nota: Watak baharu dilabuhkan dari ruang kerja 'Cerita' (WATAK_GABUNGAN.md, 28 Nov 2026). Umur rujukan 10 pada
       mula cerita (28 Feb 1996); tarikh lahir diselaraskan supaya umur itu kekal.
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
+  pekerjaan: Pelajar sekolah rendah
+  sumber_pendapatan: Tiada; tanggungan bapa (Zulkifli)
+  pekerjaan_status: cadangan
+  rutin_mingguan: Sekolah pagi; petang main; Ahad ikut ibu ke rumah Rozita.
+  rutin_status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 0
+    perbelanjaan_rm: 0
+    baki_rm: 0
+    hutang: tiada
+    kawasan: FELDA_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Kanak-kanak; tiada wang sendiri.
+    status: cadangan
+  keadaan_jiwa:
+    ringkas: Anak ipar Rozita. Malu dengan orang dewasa; memerhati.
+    status: cadangan
+  kitar_haid:
+    status: kanak
+    nota: Belum haid pada 1996.
+    sumber: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

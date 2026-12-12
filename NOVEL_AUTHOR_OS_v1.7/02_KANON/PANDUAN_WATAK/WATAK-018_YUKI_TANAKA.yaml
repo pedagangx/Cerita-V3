@@ -40,4 +40,11 @@ watak:
   status_hubungan: Bujang
   proses_perkenalan: BELUM DIISI — diisi semasa proses perkenalan watak ini ditulis dalam prosa
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
+  kitar_haid:
+    kala_terakhir_mula: '1996-04-12'
+    kala_panjang: 5 hari
+    kitar: 28 hari
+    fasa_pada_anchor: subur
+    status: cadangan
+    sumber: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

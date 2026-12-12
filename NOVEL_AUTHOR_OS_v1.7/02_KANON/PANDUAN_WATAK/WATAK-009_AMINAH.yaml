@@ -15,7 +15,7 @@ watak:
   - ustazah / guru Pendidikan Islam, SMK Rancangan Felda — kelas Tingkatan 6 Nazri (mulai Mei 1996)
   - sampingan utama (sekolah)
   profil_dialek: kedah
-  pekerjaan: Ustazah / guru Pendidikan Islam, SMK Rancangan Felda — kelas Tingkatan 6 Nazri (mulai Mei 1996)
+  pekerjaan: Guru Pendidikan Islam merangkap ustazah, SMK Rancangan Felda
   stabil_rupa:
     tinggi: ~160 cm
     rambut: 'panjang belakang bawah, hitam tebal; tudung labuh sekolah; rumah: diikat longgar tinggi — KEPUTUSAN-055'
@@ -151,9 +151,9 @@ watak:
     fasa_pada_anchor: pra_subur
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
-  rutin_mingguan: 'Isnin-Jumaat: sekolah hingga 2 petang; Isnin petang kelab agama; Sabtu mengaji dan semak kerja
-    murid; Ahad rehat, masak untuk suami. Khamis petang lapang.'
-  rutin_status: VETO — cadangan G5
+  rutin_mingguan: 'Isnin-Jumaat: sekolah pagi; Isnin petang kelas tadabbur dengan pelajar, dari Zohor hingga Asar.
+    Sabtu-Ahad: mengaji dan semak kerja murid; Ahad masak untuk suami.'
+  rutin_status: MUKTAMAD — pengarang 12 Dis 2026
   rutin_nota: Kelab agama dipindah ke Isnin supaya Khamis petang tidak bertembung jendela.
   pembeza:
     teks: 'Aminah mengelak dengan amalan: istighfar, membetulkan telekung, menundukkan pandangan. Objek penanda:
@@ -163,6 +163,26 @@ watak:
     beza_daripada: Rohani mengawal; dia tidak pernah lari.
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
+  sumber_pendapatan: Gaji guru + kenaikan tahunan; suami ustaz menerima sumbangan ceramah/kuliah
+  pekerjaan_status: MUKTAMAD — pengarang 12 Dis 2026
+  gaji_rm: '1996: gaji permulaan guru DG41 ~RM900; dengan ~13 tahun berkhidmat dan kenaikan tahunan ~RM2,400-2,700'
+  keadaan_jiwa:
+    masalah: Rasa seks ialah rutin atau ritual yang sama, berulang.
+    keinginan: Pernah terfikir mahu seks yang berbeza — posisi lain, lebih nakal berbanding cara islamik biasa.
+      Mahu rasa kegentaran yang dia sendiri tidak tahu menamakan.
+    perbandingan: Mahu membandingkan kehidupan seksnya sekarang dengan orang lain.
+    suami: Ustaz/ahli agama; selalu keluar ceramah dan kuliah selepas Subuh dan Maghrib.
+    status: MUKTAMAD — pengarang
+  ekonomi_rumah:
+    pendapatan_rm: 2900
+    sumber: Gaji guru ~RM2,500; sumbangan ceramah dan kuliah suami
+    perbelanjaan_rm: 1900
+    baki_rm: 1000
+    hutang: ansuran rumah dan kenderaan
+    kawasan: BANDAR_JITRA
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Selesa; tetapi suami selalu tiada pada waktu malam.
+    status: cadangan — pengarang semak angka
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — telekung atas sejadah (WAJIB missionary+doggy atas
   sejadah); objek agama hadir; mulut sentiasa istighfar; Bab 17 quickie berdiri baju diselak; Bab 21 tangisan+seks
   rakus; RM1,000 bekal

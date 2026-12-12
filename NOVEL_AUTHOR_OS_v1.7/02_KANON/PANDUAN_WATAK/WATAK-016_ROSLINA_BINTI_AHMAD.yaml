@@ -51,11 +51,29 @@ watak:
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   lokasi_seks: Pejabat MARA London; apartmen Roslina (Nazri pindah)
   kitar_haid:
-    kala_terakhir_mula: '1996-04-10'
-    kala_panjang: 6 hari
+    kala_terakhir_mula: '1996-04-17'
+    kala_panjang: 5 hari
     kitar: 28 hari
-    fasa_pada_anchor: pasca_subur
-    status: VETO — tarikh cadangan, pengarang sahkan
-    sumber: G1 005-G
+    fasa_pada_anchor: subur
+    status: cadangan — fasa subur
+    sumber: cadangan
+  pekerjaan: Graduate Teaching Assistant dan calon PhD, King's College London
+  sumber_pendapatan: Gaji GTA + biasiswa MARA
+  pekerjaan_status: cadangan
+  rutin_mingguan: Hari kerja di kampus; Sabtu ke Pejabat MARA memeriksa kes pelajar; Ahad sendiri di bilik.
+  rutin_status: cadangan
+  ekonomi_rumah:
+    pendapatan_rm: 1400
+    perbelanjaan_rm: 1100
+    baki_rm: 300
+    hutang: tiada
+    kawasan: LONDON
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    nota: Sterling; sara hidup London tinggi. Baki kecil selepas sewa bilik.
+    status: cadangan
+  keadaan_jiwa:
+    ringkas: Penjaga pelajar tajaan MARA, tetapi dirinya juga bujang dan jauh dari kampung. Ilmu tinggi, kesepian
+      tinggi. Kekasih sulit.
+    status: cadangan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1961-09-17, dinamik 34→38, seks_dibuka 34, peranan,
   lokasi_seks'

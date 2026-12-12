@@ -87,11 +87,11 @@ watak:
     kala_panjang: 5 hari
     kitar: 28 hari
     fasa_pada_anchor: haid
-    status: VETO — tarikh cadangan, pengarang sahkan
+    status: MUKTAMAD — subur (pengarang)
     sumber: G1 005-G
-  rutin_mingguan: 'Pra-nikah: Isnin-Sabtu tolong ayah di rumah (Haji Osman), Selasa dan Khamis petang belajar menjahit
-    dengan Hashimah; Jumaat masjid; Ahad buat kuih untuk dijual.'
-  rutin_status: VETO — cadangan G5
+  rutin_mingguan: Setiap hari selepas Zohor hingga Asar (selepas pelajar balik sekolah) mengajar mengaji dan fardhu
+    ain di masjid, kecuali Sabtu. Sabtu pagi usrah di masjid hingga Zohor.
+  rutin_status: MUKTAMAD — pengarang 12 Dis 2026
   kehidupan_bukan_seks:
     harian_pranikah: Membantu ayah di rumah; Selasa dan Khamis petang belajar menjahit dengan Hashimah (WATAK-023)
       — menghubungkan dua keluarga.
@@ -107,17 +107,32 @@ watak:
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
-    pendapatan_rm: 0
-    sumber: elaun ayah RM5/hari bila keluar
-    perbelanjaan_rm: 0
-    baki_rm: 0
-    hutang: tiada; rumah Haji Osman
+    pendapatan_rm: 450
+    sumber: Elaun imam Haji Osman daripada Jabatan Agama Islam Kedah; sumbangan orang ramai bila dipanggil membaca
+      doa, tahlil, doa selamat, solat jenazah
+    perbelanjaan_rm: 350
+    baki_rm: 100
+    hutang: tiada; rumah milik
     kawasan: FELDA_JITRA
-    nota: Tiada wang sendiri — salah satu sebab nikah tanpa cinta terasa seperti kurungan.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    status: cadangan — disentuh pengarang
-  pekerjaan: Belum bekerja; membantu ayah di rumah dan belajar menjahit
-  sumber_pendapatan: elaun harian daripada Haji Osman
-  pekerjaan_status: cadangan — sebelum ini kosong/kabur
+    nota: Apabila berkahwin dengan Najmi, pendapatan isi rumah bertambah.
+    status: cadangan — pengarang semak angka
+  pekerjaan: Mengajar mengaji dan kelas fardhu ain kepada kanak-kanak kampung di masjid
+  sumber_pendapatan: Elaun daripada bapa (Haji Osman), imam masjid
+  pekerjaan_status: MUKTAMAD — pengarang 12 Dis 2026
+  keadaan_hati:
+    terpaut: Terpaut pada Nazri, tidak sempat memberitahu kerana malu; Nazri sudah berangkat ke London.
+    perangkap: Ditangkap khalwat oleh bapanya sendiri dan dikahwinkan dengan Najmi (WATAK-025). Mereka sebenarnya
+      tidak berbuat apa-apa — hanya menerima makanan yang dihantar Halimah melalui Najmi.
+    belah_hati: 'Separuh suka: dapat masuk keluarga Megat dan Halimah yang banyak membantu dia dan bapa selepas
+      kematian ibu. Sebahagian lagi kecewa kerana suaminya bukan Nazri.'
+    kecewa_lain: Kecewa kerana dikahwinkan melalui tangkapan khalwat sedangkan mereka tidak bersalah.
+    status: MUKTAMAD — pengarang
+  keluarga:
+    bapa:
+      nama: Haji Osman bin Salleh (WATAK-035)
+      kerja: Imam Masjid Al-Awab (LOK-005)
+      pendapatan: Elaun Jabatan Agama Islam Kedah + sumbangan doa/tahlil/solat jenazah
+    ibu: Meninggal dunia; selepas itu keluarga Megat dan Halimah banyak membantu.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin, nikah Bahagian 2), keluarga
   bapa, seks_dibuka 21'
