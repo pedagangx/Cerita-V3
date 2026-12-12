@@ -12,7 +12,7 @@ senarai_lokasi:
     zon: kampung
     jenis: Rumah (privat)
     pencetus: '#rumahnekodah'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-001_rumah_nek_odah_dikemas_kini.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
     id_lot: R001
   LOK-002:
     tajuk: Rumah Rozita (Dikemas Kini)
@@ -20,7 +20,7 @@ senarai_lokasi:
     zon: kampung
     jenis: Rumah (separa privat)
     pencetus: '#rumahrozita'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
     id_lot: R003
   LOK-003:
     tajuk: Rumah Habibah (Dikemas Kini — Anak)
@@ -28,7 +28,7 @@ senarai_lokasi:
     zon: kampung
     jenis: Rumah (privat)
     pencetus: '#rumahhabibah'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
     id_lot: R042
   LOK-004:
     tajuk: Pasar Pagi Felda Jitra
@@ -36,21 +36,21 @@ senarai_lokasi:
     zon: kampung
     jenis: Awam
     pencetus: '#pasarfelda'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-004_pasar_pagi_felda_jitra.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   LOK-005:
     tajuk: Masjid Al-Awab (Masjid Kampung)
     nama_lokasi: Masjid Al-Awab, Felda Jitra
     zon: kampung
     jenis: Awam (suci)
     pencetus: '#masjidakwah'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-005_masjid_al_awab_masjid_kampung.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   LOK-006:
     tajuk: Rumah Halimah (Dikemas Kini)
     nama_lokasi: Rumah peneroka Felda Halimah, Felda Jitra
     zon: kampung
     jenis: Rumah (privat — keluarga)
     pencetus: '#rumahhalimah'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
     id_lot: R132
   LOK-007:
     tajuk: Rumah Wahida (R151)
@@ -58,7 +58,7 @@ senarai_lokasi:
     zon: kampung
     jenis: Rumah (privat — keluarga)
     pencetus: '#rumahwahidah'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
     id_lot: R151
   LOK-008:
     tajuk: Kuarters Guru Suraya (Baharu)
@@ -66,14 +66,14 @@ senarai_lokasi:
     zon: kampung
     jenis: Kuarters guru (separa privat — kediaman guru)
     pencetus: '#kuarterssuraya'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-008_kuarters_guru_suraya_baharu.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   LOK-009:
     tajuk: Rumah Naimah (Dikemas Kini)
     nama_lokasi: Rumah peneroka Felda Naimah & Salim, Felda Jitra
     zon: kampung
     jenis: Rumah (separa privat)
     pencetus: '#rumahnaimah'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
     id_lot: R024
   LOK-010:
     tajuk: Belakang Rumah Halimah
@@ -81,14 +81,14 @@ senarai_lokasi:
     zon: kampung
     jenis: Tersembunyi (luar, separa terbuka)
     pencetus: '#belakanghalimah'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-010_belakang_rumah_halimah.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-010_belakang_rumah_halimah.yaml
   LOK-011:
     tajuk: Rumah Keluarga Dato' Razali — Klang Lembah
     nama_lokasi: Rumah Dato' Razali, Klang Lembah, Malaysia
     zon: bandar
     jenis: Rumah (privat, keluarga status tinggi)
     pencetus: '#rumahkeluargakl'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   LOK-012:
     tajuk: Rumah Maggie — rumah teres bata merah, berhampiran King's College
     nama_lokasi: Rumah teres bata merah, kawasan senyap, beberapa minit berjalan kaki dari King's College
@@ -151,14 +151,14 @@ senarai_lokasi:
     zon: kampung
     jenis: Sekolah menengah kebangsaan luar bandar (awam pada waktu sekolah; sunyi selepas waktu)
     pencetus: '#smkfelda'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-021_smk_rancangan_felda.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   LOK-022:
     tajuk: Pasar Pagi Felda Jitra (Baharu)
     nama_lokasi: Pasar pagi terbuka, Felda Jitra, Kedah
     zon: kampung
     jenis: Pasar pagi terbuka (awam)
     pencetus: '#pasarpagi'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-022_pasar_pagi_felda_jitra.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-022_pasar_pagi_felda_jitra.yaml
   LOK-023:
     tajuk: Panggung Wayang Bandar Jitra — panggung moreng satu tingkat era 1996
     nama_lokasi: Panggung Wayang Bandar Jitra (pekan Jitra), Kedah
@@ -179,7 +179,7 @@ senarai_lokasi:
     zon: kampung
     jenis: rumah kampung keluarga Farah
     pencetus: '#rumahlok-025'
-    laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-025_rumah_farah_felda_jitra.yaml
+    laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-025_rumah_farah_felda_jitra.yaml
   LOK-026:
     tajuk: Hotel Murah Georgetown — bilik pelajar trip motivasi USM
     nama_lokasi: Hotel murah 2 bintang, Georgetown, Pulau Pinang

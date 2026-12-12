@@ -450,8 +450,8 @@ keputusan:
   - 02_KANON/PANDUAN_WATAK.yaml
   - 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
   - 02_KANON/PANDUAN_LOKASI.yaml
-  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
-  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml
+  - 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
+  - 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   - 00_KAWALAN/INDEKS_TAJUK_KRAF_INTIM.md
   - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/rujukan-fasa-pulang.md
   - 06_BAHAN_RUJUKAN/SENI_PENCERITAAN/skor-tabu.md
@@ -808,7 +808,7 @@ keputusan:
     dahaga; WATAK-003 keperluan_batin dikemas kini.'
   sumber: pengarang (N N), sembang 30 Nov 2026 — pembetulan cadangan adegan Bab 03
   mempengaruhi:
-  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+  - 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
   - repo Cerita (cadangan adegan Bab 03)
 - id_keputusan: DISEMBER-JENDELA-034
@@ -824,7 +824,7 @@ keputusan:
   mempengaruhi:
   - 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
   - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
-  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+  - 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
 - id_keputusan: DISEMBER-PANGGILAN-035
   tarikh: '2026-11-30'
   keputusan: PANGGILAN INTIM ROZITA–NAZRI (pembetulan payoff Bab 03 A8). Selepas hubungan intim pertama, Rozita
@@ -850,7 +850,7 @@ keputusan:
   mempengaruhi:
   - 02_KANON/PANDUAN_WATAK/WATAK-026_LOKMAN.yaml
   - 02_KANON/PANDUAN_WATAK/WATAK-003_ROZITA.yaml
-  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+  - 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
 - id_keputusan: DISEMBER-KALENDAR-037
   tarikh: '2026-11-30'
   keputusan: 'KALENDAR SEKOLAH KEDAH (KANUN-REKAAN) + NARATIF MASA. (1) Kanun: Kedah mengamalkan minggu persekolahan
@@ -867,7 +867,7 @@ keputusan:
   sumber: pengarang (N N), sembang 30 Nov 2026 + semakan sejarah (JPA PP 2/1999, KPM Kumpulan A)
   mempengaruhi:
   - 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
-  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-021_sekolah.yaml
+  - 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_sekolah.yaml
 - id_keputusan: DISEMBER-PANGGILAN-038
   tarikh: '2026-12-01'
   keputusan: 'PELUASAN PANGGILAN ''AYIE'' (sambutan 035). ''Ayie'' = panggilan KELUARGA: Nek Odah, Rozita (selepas
@@ -938,7 +938,7 @@ keputusan:
     blok, dacing, tiada plastik/bimbit).'
   sumber: pengarang (N N), sembang 1 Dis 2026
   mempengaruhi:
-  - 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-022_pasar_pagi_felda_jitra.yaml
+  - 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-022_pasar_pagi_felda_jitra.yaml
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_keputusan: DISEMBER-PSIKOLOGI-044
   tarikh: '2026-12-01'

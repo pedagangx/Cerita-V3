@@ -51,7 +51,7 @@ LALAI_METADATA = {
     '02_KANON/ATURAN_PENUTUP_BAB.yaml': ('KANON', 'KANON', ['03_GAYA/PANDUAN_PROSA_V170.md']),
     '02_KANON/ATURAN_TAHAP_PANAS.yaml': ('KANON', 'KANON', ['01_PROJEK/KONTRAK_NARATIF.yaml']),
     '02_KANON/RENTETAN_KEJANGGALAN.yaml': ('KANON', 'KANON', ['03_GAYA/PANDUAN_PROSA_V170.md']),
-    '02_KANON/PANDUAN_LOKASI/BANDAR/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_LOKASI.yaml']),
+    '02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_LOKASI.yaml']),
     '02_KANON/ATURAN_HORMAT.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_WATAK.yaml', '10_UJIAN/uji_hormat.py']),
     '10_UJIAN/uji_bekal_london.py': ('UJIAN', 'SISTEM', ['02_KANON/KANON_SIGNATURE_SEKS_WATAK.md']),
     '10_UJIAN/uji_hormat.py': ('UJIAN', 'SISTEM', ['02_KANON/ATURAN_HORMAT.yaml']),

@@ -39,7 +39,7 @@ pemilih_sumber:
     - watak.profil_dialek
     - watak.status_hubungan
     - watak.peranan
-  02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml:
+  02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml:
     yaml_laluan:
     - lokasi.nama_lokasi
     - lokasi.penerangan_fizikal

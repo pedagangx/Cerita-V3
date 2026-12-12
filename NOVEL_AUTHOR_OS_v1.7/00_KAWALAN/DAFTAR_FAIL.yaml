@@ -961,24 +961,6 @@ senarai_fail:
   - 04_ENJIN/DEWASA_04_ENJIN_TUBUH_DAN_BUSANA.yaml
   - 04_ENJIN/DEWASA_05_ENJIN_SUSUNAN_GERAK_DAN_KEDUDUKAN.yaml
   - 04_ENJIN/DEWASA_07_ENJIN_SUARA_DAN_RUANG_ADEGAN_INTIM.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-BANDAR-LOK-011-RUMAH-KELUARGA-DATO-RAZALI-KLANG-LEMBAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_LOKASI.yaml
-- id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-BANDAR-LOK-027-RUMAH-MEGAT-DAN-FARIDAH-TAMAN-BERSATU-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
-  kelas_kandungan: KANON
-  kuasa_rujukan: KANON
-  kitar_hayat: KONFIGURASI
-  dasar_bacaan: LALAI
-  boleh_diubah: false
-  dirujuk_oleh:
-  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-BANDAR-JITRA-LOK-020-RUMAH-HASHIMAH-BANDAR-JITRA-TERES-DUA-TINGKAT-YAML
   laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   kelas_kandungan: KANON
@@ -1006,8 +988,17 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-BANDAR-LOK-027-RUMAH-MEGAT-DAN-FARIDAH-TAMAN-BERSATU-YAML
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-001-RUMAH-NEK-ODAH-DIKEMAS-KINI-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-001_rumah_nek_odah_dikemas_kini.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1016,7 +1007,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-002-RUMAH-ROZITA-DIKEMAS-KINI-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1025,7 +1016,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-003-RUMAH-HABIBAH-DIKEMAS-KINI-ANAK-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1034,7 +1025,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-004-PASAR-PAGI-FELDA-JITRA-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-004_pasar_pagi_felda_jitra.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1043,7 +1034,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-005-MASJID-AL-AWAB-MASJID-KAMPUNG-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-005_masjid_al_awab_masjid_kampung.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1052,7 +1043,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-006-RUMAH-HALIMAH-DIKEMAS-KINI-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1061,7 +1052,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-007-RUMAH-WAHIDA-NAJMUDDIN-BAHARU-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1070,7 +1061,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-008-KUARTERS-GURU-SURAYA-BAHARU-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-008_kuarters_guru_suraya_baharu.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1079,7 +1070,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-009-RUMAH-NAIMAH-DIKEMAS-KINI-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1088,7 +1079,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-010-BELAKANG-RUMAH-HALIMAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-010_belakang_rumah_halimah.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-010_belakang_rumah_halimah.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1097,7 +1088,7 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-021-SMK-RANCANGAN-FELDA-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-021_smk_rancangan_felda.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI
@@ -1106,7 +1097,16 @@ senarai_fail:
   dirujuk_oleh:
   - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-KAMPUNG-LOK-025-RUMAH-FARAH-YAML
-  laluan_fail: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-025_rumah_farah_felda_jitra.yaml
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-025_rumah_farah_felda_jitra.yaml
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
+- id_dokumen: FAIL-02-KANON-PANDUAN-LOKASI-BANDAR-LOK-011-RUMAH-KELUARGA-DATO-RAZALI-KLANG-LEMBAH-YAML
+  laluan_fail: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   kelas_kandungan: KANON
   kuasa_rujukan: KANON
   kitar_hayat: KONFIGURASI

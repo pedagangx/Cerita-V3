@@ -243,7 +243,7 @@ def _bina(permintaan_laluan_fail, id_profil):
         senarai_sumber_ke_muat.append((laluan_fail, True, 'WAJIB_LALUAN'))
     # Peta penempatan ialah kanon kebergantungan bagi setiap lokasi kampung.
     # Muat sekali sahaja apabila fail lokasi kampung dipilih untuk tugasan.
-    if any(p.startswith('02_KANON/PANDUAN_LOKASI/KAMPUNG/') for p in pemilih_2):
+    if any(p.startswith('02_KANON/PANDUAN_LOKASI/FELDA_JITRA/') for p in pemilih_2):
         senarai_sumber_ke_muat.append((
             '02_KANON/PETA_PENEMPATAN_FELDA.yaml', True, 'PETA_LOKASI_KAMPUNG'
         ))

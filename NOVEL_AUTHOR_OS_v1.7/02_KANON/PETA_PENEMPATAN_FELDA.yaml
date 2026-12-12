@@ -118,7 +118,7 @@ rumah_bernama:
     pintu_hadapan: timur
     belakang: barat
     varian_rumah: 1
-    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-001_rumah_nek_odah_dikemas_kini.yaml
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
     akses_khusus:
       depan: Lorong 1 → Jalan Pengumpul
       belakang: pintu belakang barat dan utara → lorong belakang
@@ -142,7 +142,7 @@ rumah_bernama:
     pintu_hadapan: timur
     belakang: barat
     varian_rumah: 3
-    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-002_rumah_rozita_dikemas_kini.yaml
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
     akses_khusus:
       depan: Lorong 1
       belakang: pintu belakang barat → lorong belakang
@@ -166,7 +166,7 @@ rumah_bernama:
     pintu_hadapan: barat
     belakang: timur
     varian_rumah: 3
-    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
     akses_khusus: null
     ciri_khusus: null
   R042:
@@ -188,7 +188,7 @@ rumah_bernama:
     pintu_hadapan: barat
     belakang: timur
     varian_rumah: 3
-    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
     akses_khusus: null
     ciri_khusus: null
   R132:
@@ -210,7 +210,7 @@ rumah_bernama:
     pintu_hadapan: barat
     belakang: timur
     varian_rumah: 2
-    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-006_rumah_halimah_dikemas_kini.yaml
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
     akses_khusus: null
     ciri_khusus: null
   R151:
@@ -232,7 +232,7 @@ rumah_bernama:
     pintu_hadapan: timur
     belakang: barat
     varian_rumah: 3
-    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-007_rumah_wahida_najmuddin_baharu.yaml
+    rujukan_penghuni: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
     akses_khusus: null
     ciri_khusus: null
 jarak_anggaran_dari_R001:

@@ -45,5 +45,5 @@ pemilih_sumber:
     - watak.profil_dialek
     - watak.status_hubungan
     - watak.peranan
-  02_KANON\PANDUAN_LOKASI\KAMPUNG\LOK-025_rumah_farah_felda_jitra.yaml:
+  02_KANON\PANDUAN_LOKASI\FELDA_JITRA\LOK-025_rumah_farah_felda_jitra.yaml:
     yaml_laluan: []

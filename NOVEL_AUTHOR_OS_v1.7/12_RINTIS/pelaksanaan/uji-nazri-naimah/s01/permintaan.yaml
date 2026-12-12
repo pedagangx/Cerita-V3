@@ -92,7 +92,7 @@ pemilih_sumber:
     yaml_laluan:
     - epok
     - tetap_peristiwa.0
-  02_KANON/PANDUAN_LOKASI/KAMPUNG/LOK-009_rumah_naimah_dikemas_kini.yaml:
+  02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml:
     yaml_laluan:
     - lokasi.nama_lokasi
     - lokasi.penerangan_fizikal
