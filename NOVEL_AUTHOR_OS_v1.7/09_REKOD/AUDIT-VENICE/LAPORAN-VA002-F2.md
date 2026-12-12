@@ -4,7 +4,7 @@ auditor_semula: Venice
 pengesahan_kaedah: 'Setiap dapatan Venice disemak pada fail primer; setiap tuntutan saya disemak semula sebelum komit.'
 status: SELESAI
 sha_mula: a57215b
-sha_akhir: 5517004
+sha_akhir: 663ca2a
 
 # SEMAKAN DAPATAN VENICE
 semakan_e1_e9:
@@ -86,3 +86,9 @@ tertungguh:
 batas: >-
   Angka kesihatan dan kewangan institusi bertanda tahap_yakin; hanya struktur yang disahkan,
   bukan setiap angka. F2-7 belum disentuh.
+
+# TEMUAN TAMBAHAN — JURANG KIRAAN SUITE
+Ditemui semasa kerja ini: jalankan_ujian.py hanya memanggil tiga skrip; 21 guard tidak pernah
+dijalankan sehingga hari ini, dan LAPORAN_GUARD tidak menyumbang kepada jumlah lulus kerana
+kuncinya berbeza. Kedua-duanya dibetulkan. Suite kini 157 struktur + 25 guard + 101 regresi +
+11 keluaran. Angka lama "269/0" tidak membuktikan kawalan data.

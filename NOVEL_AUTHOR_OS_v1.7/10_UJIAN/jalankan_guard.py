@@ -35,6 +35,7 @@ laporan = {
     'id_laporan': 'UJI-GUARD',
     'status': 'LULUS' if not gagal else 'GAGAL',
     'dijalankan': len(hasil),
+    'lulus': len(hasil) - len(gagal),
     'gagal': len(gagal),
     'hasil': hasil,
 }
