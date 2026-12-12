@@ -6,18 +6,18 @@ induk: 02_KANON/PANDUAN_LOKASI.yaml
 lokasi:
   pencetus: '#rumahwahida'
   nama_lain:
-  - '#rumah_wahidah'
-  - '#bilik_wahidah'
+  - '#rumah_wahida'
+  - '#bilik_wahida'
   - '#bilik_najmuddin'
-  - '#rumahwahidah'
+  - '#rumahwahida'
   nama_lokasi: Rumah peneroka Felda Wahida, R151, Felda Jitra
   jenis: Rumah (privat — keluarga)
   zon: kampung
   privasi: 6
   penerangan_fizikal:
   - Lot R151; varian 3; 4 bilik. Pelan bilik bernombor dalam peta kanun.
-  - Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1 bilik, ubah
-    suai 4 bilik
+  - Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1
+    bilik, ubah suai 4 bilik
   - 'Ruang tamu: Kecil, kerusi, TV — ruang sempit, mudah'
   - 'Dapur: dapur gas tabung, peti sejuk kecil — dapur Wahida, mudah'
   - 'Halaman depan: Menghadap Lorong 2; akses kaki ke R132 melalui halaman belakang'
@@ -404,33 +404,14 @@ lokasi:
     - kain lap selepas (CADANGAN)
     - tisu kering sisi katil (CADANGAN)
     - penyekat pintu (CADANGAN)
-    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada internet,
-      tiada telefon pintar.
+    kanun_era: 1996, Felda Jitra. Tiada alat elektrik keintiman. Radio kotak, TV, telefon rumah; tiada
+      internet, tiada telefon pintar.
   ciri_sensori:
-    visual:
-    - Dinding papan, cat pudar — peneroka asal
-    - Kotak ubat di bilik belakang — penanda penjagaan
-    - 'Bilik air: Dinding zink (bukan jubin penuh), lantai simen — bersambung dengan rumah'
-    auditori:
-    - Bunyi TV kecil — drama, berita — Wahida tonton
-    - Bunyi dari R132 di seberang jurang belakang bergantung pada keadaan
-    - Bunyi motorsikal di lorong
-    - Bunyi azan dari masjid Felda
-    - 'Bunyi bilik air: Air paip, mandi — bersambung dengan rumah'
-    olfaktori:
-    - 'Bau kontekstual: Bau jantan muda (Nazri) yang tidak sepatutnya — konteks hubungan belum diputuskan dalam
-      peta'
-    - 'Bau Wahida: Sabun basuhan, badan muda — manis bila ghairah'
-    - 'Bau dapur: Masakan mudah Wahida — kampung ringkas'
-    - 'Bau bilik air: Zink berkarat, sabun biasa — bersambung, bukan moden penuh'
-    sentuhan:
-    - Lantai papan berderak — peneroka asal
-    - 'Katil queen: Tilam biasa, spring bunyi'
-    - 'Suhu: Panas siang, sejuk malam'
-    - 'Bilik air: Lantai simen, sejuk; dinding zink panas siang — bersambung, bukan jubin penuh'
-    rasa:
-    - 'Dapur Wahida: Masakan mudah kampung - nasi goreng, mi goreng, sayur - mudah tetapi cukup'
-    - 'Selepas intim: Rasa peluh muda, rasa sabun basuhan - bau penjagaan vs keinginan'
+  - visual
+  - auditori
+  - olfaktori
+  - sentuhan
+  - rasa
   akses:
   - 'Akses penuh: #wahida dan #najmuddin (penghuni); ayah Wahida'
   - 'Akses terhad: #halimah, #nazri dengan keizinan penghuni'
@@ -469,8 +450,8 @@ lokasi:
     fasa_1_1996: Wahida (Najmuddin RANCANGAN sahaja — nikah November 1996)
     nota_kerja_london_belum_bermula: Wahida; suami bersyarat
     nota_kerja_selepas_london_bersyarat: BELUM_DIPUTUSKAN
-    nota: Bilik Wahida. Najmuddin belum menetap sebelum nikah Nov 1996; selepas nikah barulah suami isteri tanpa
-      cinta.
+    nota: Bilik Wahida. Najmuddin belum menetap sebelum nikah Nov 1996; selepas nikah barulah suami isteri
+      tanpa cinta.
   - ruang: B2
     fasa_1_1996: Ayah Wahida
     nota_kerja_london_belum_bermula: BELUM_DIPUTUSKAN
@@ -494,62 +475,31 @@ lokasi:
     - dapur dari jalan
   risiko_intim:
     tahap: SEDERHANA
-    faktor: []
+    faktor:
+    - suami boleh pulang tanpa dijangka
+    - dinding zink bersambung dengan rumah jiran — bunyi menembusi
+    - televisyen dihidupkan menandakan ada orang di rumah
+    asas: A31 DISEMBER-PENUNGGU-005-D
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup
-                              tangkapan khalwat palsu; isteri muda menunggu suami yang jarang ada
-                            tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
-                            per_watak:
-                              wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
-                              najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
-                              nazri: Rumah = jiran belakang; jalan pintas ke rumah ibu, dan pintu ke isteri orang
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    jalan_cerita: Rumah tangga yang bermula dari malu — perkahwinan tanpa cinta menutup tangkapan khalwat
+      palsu; isteri muda menunggu suami yang jarang ada
+    tema: 'Rumah sebagai kepura-puraan: di luar nampak teratur, di dalam kosong'
+    per_watak:
+      wahida: Rumah = kurungan yang dia tidak pilih; hormat kepada Najmuddin, bukan cinta
+      najmuddin: Rumah = bukti dia sudah bertanggungjawab; jarang berada di sini
   sejarah_kenangan:
-  - 'CADANGAN: Rumah kayu peneroka Felda kecil, berjiran di seberang jurang 30 m di belakang R132 — rumah asal 1
-    bilik, ubah suai 4 bilik'
+  - Rumah kayu peneroka asal satu bilik; diubah suai menjadi empat bilik.
+  - Perkahwinan tanpa cinta menutup tangkapan khalwat palsu.
+  - Wahida menunggu suami yang lebih banyak tiada daripada ada.
+  - Halaman belakang berjurang 30 m ke belakang R132 — jalan pintas ke rumah ibu.
   nota_penulisan_jangan:
   - Jangan guna kod LOK dalam prosa atau rujukan silang — guna nama pemilik atau nama tempat.
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, B3, BA1) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
   geometri_jiran:
-    R132_ke_R151: 'jurang kosong 30.0 m antara sempadan lot: belakang R132 (timur) ke belakang R151 (barat); pertindih
-      y penuh 20.12 m'
+    R132_ke_R151: 'jurang kosong 30.0 m antara sempadan lot: belakang R132 (timur) ke belakang R151 (barat);
+      pertindih y penuh 20.12 m'
     jenis: belakang ke belakang
     status_label: SAH — peta sendiri menggelar belakang-ke-belakang; disahkan daripada sempadan
     asas: B16 / A9 / DISEMBER-PETA-FELDA-108
