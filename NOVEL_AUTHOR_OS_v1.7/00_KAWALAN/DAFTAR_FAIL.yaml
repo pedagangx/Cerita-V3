@@ -5403,6 +5403,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/jalankan_ujian.py
+- id_dokumen: FAIL-10-UJIAN-UJI-RUTIN-PELAKU-PY
+  laluan_fail: 10_UJIAN/uji_rutin_pelaku.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-STRUKTUR-WARISAN-PY
   laluan_fail: 10_UJIAN/uji_struktur_warisan.py
   kelas_kandungan: MODUL_V16

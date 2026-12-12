@@ -44,4 +44,7 @@ watak:
     nota: Baki kelihatan besar tetapi sering lesap ke judi.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     status: cadangan — disentuh pengarang
+  rutin_mingguan: 'Isnin-Sabtu: keluar awal ke kebun bila dipanggil tauke; balik lewat petang; Selasa dan Jumaat
+    malam ke kedai kopi (bola dan nombor); Ahad jarang keluar.'
+  rutin_status: cadangan — selaras pekerjaan
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Naimah)'
