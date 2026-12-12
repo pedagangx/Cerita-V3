@@ -17,7 +17,7 @@ Ini satu-satunya pintu masuk dokumen. Abaikan `ARAHAN_AI_v1.6.md`, `MULA_DI_SINI
 | Lokasi | `02_KANON/PANDUAN_LOKASI/` |
 | Peta lokasi | `02_KANON/PANDUAN_LOKASI/PEMETAAN_LOKASI.yaml` |
 | Kontrak naratif | `01_PROJEK/KONTRAK_NARATIF.yaml` |
-| Ilmu warisan | `02_KANON/KANUN_ILMU.yaml` |
+| Ilmu Pusaka | `02_KANON/KANUN_ILMU.yaml` |
 | Hubungan (tangga, peringkat, hormat) | `02_KANON/KANUN_HUBUNGAN.yaml` |
 | Aturan adegan | `02_KANON/ATURAN_ADEGAN.yaml` |
 | Takwim dunia | `02_KANON/TAKWIM_DUNIA.yaml` |

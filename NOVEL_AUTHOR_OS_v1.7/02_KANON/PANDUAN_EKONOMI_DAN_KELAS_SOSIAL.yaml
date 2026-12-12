@@ -146,7 +146,8 @@ harga_asas_1996:
   gula: RM1.20-1.40 sekg
   minyak_masak_1kg: RM2.50-3.00
   akhbar: 50 sen
-  tiket_wayang: RM6.00-7.00
+  tiket_wayang: RM2.50
+  tiket_wayang_nota: 'Panggung moreng Bandar Jitra 1996. Keputusan pengarang 13 Dis 2026: RM2.50 sahaja, selaras LOK-023.'
   astro_bulanan: RM48 (Astro dilancarkan 1996)
   inflasi_1996: ~3.5%
 gaji_asas_1996:

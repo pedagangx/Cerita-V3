@@ -4,18 +4,24 @@ kuasa_rujukan: KANON
 versi: 1.0.0
 asas: VA003 4.1; keputusan pengarang K1 (ilmu inti kekal 28 Feb 1996) dan K4
 tujuan: >-
-  Rumah tunggal bagi set ilmu warisan. Menjawab "kenapa X tunduk?" tanpa bergantung pada
+  Rumah tunggal bagi Ilmu Pusaka. Menjawab "kenapa X tunduk?" tanpa bergantung pada
   ingatan. Semua fail lain MERUJUK fail ini; tiada yang menyalin.
 sifat_umum: >-
-  Ilmu warisan bukan sihir pembaca fikiran. Ia bekerja ke atas NAFSU dan PERHATIAN, bukan
+  Ilmu Pusaka bukan sihir pembaca fikiran. Ia bekerja ke atas NAFSU dan PERHATIAN, bukan
   ke atas fikiran sedar. Wanita yang terdedah tetap tahu apa sedang berlaku; yang hilang
   ialah keupayaan menolak, bukan keupayaan menilai.
-prinsip_batas: >-
+prinsip_diluluskan_oleh: pengarang
+tarikh_kelulusan: '2026-12-13'
+status: DILULUSKAN
+
+batas: >-
   Ilmu TIDAK membatalkan persetujuan. Persetujuan aktif masih wajib pada setiap langkah
   (selaras 01_PROJEK/KONTRAK_NARATIF). Ilmu juga tidak menjadikan pengamal mahir; ia hanya
   membuka yang sudah ada.
 
-nama_resmi: Ilmu Warisan
+nama_resmi: Ilmu Pusaka
+nama_lain: [Ilmu Warisan]
+nota_nama: 'Nama diluluskan pengarang 13 Dis 2026. "Ilmu Warisan" tinggal sebagai sinonim teknikal.'
 
 # ---------- EMPAT CABANG ----------
 cabang:
@@ -122,6 +128,10 @@ rujukan_luar:
     nota: rumah tarikh pengajaran
   - fail: 02_KANON/PANDUAN_WATAK/WATAK-001_NAZRI.yaml
     nota: medan ilmu_warisan merujuk fail ini
+
+diluluskan_oleh: pengarang
+tarikh_kelulusan: '2026-12-13'
+status: DILULUSKAN
 
 batas: >-
   Sifat autonomi ilmu berasal daripada arahan pengarang 29 Nov 2026 (DISEMBER-ILMU-018).

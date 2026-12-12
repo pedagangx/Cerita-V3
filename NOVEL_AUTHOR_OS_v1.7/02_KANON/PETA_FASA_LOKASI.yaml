@@ -13,8 +13,9 @@ fasa:
   status_garis_masa: TETAP
   nota: Peristiwa pembuka cerita (28 Feb - Apr 1996) mendahului fasa ini dalam lokasi yang sama; sempadan fasa mengikut
     penekanan lokasi, bukan pemotongan peristiwa.
-  nota_sempadan: Prolog 28 April 1996 mendahului sempadan fasa; SEMPADAN fasa ialah penekanan lokasi, bukan tarikh
-    mula. Tarikh "Mei-1996" ialah permulaan penekanan, bukan permulaan cerita.
+  nota_sempadan: 'KEPUTUSAN PENGARANG 13 Dis 2026: sempadan fasa kekal Mei-Ogos. Prolog 28 April mendahului fasa
+    kerana fasa mengukur PENEKANAN TEMPAT, bukan tarikh cerita. JAM_INDUK tidak berubah.'
+  prolog_di_luar_fasa: true
 - id: FASA-2
   lokasi: London (A-Level; kemudian Bachelor Perakaunan)
   garis_masa: September 1996 - Jun 2000 (4 tahun)
@@ -57,3 +58,5 @@ peraturan_bab:
   seksyen 11).
 - Arc dan jalan cerita bab datang daripada pengarang — maklumat bab pembuka yang sudah ditulis sedia ada jangan
   bercampur dengan arc baharu kelak.
+nota_tadbir: Fasa ialah alat penekanan lokasi. Tarikh kanun (kelahiran, nikah, peristiwa) ialah rumah TAKWIM; tarikh
+  fasa tidak menggantikannya.

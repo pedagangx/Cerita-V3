@@ -1,5 +1,5 @@
 id_dokumen: KANON-OBJEK
-status: DILULUSKAN_DAN_DIKUNCI
+status: DILULUSKAN
 kuasa_rujukan: KANON
 objek:
 - id_objek: OBJ-001
@@ -8,4920 +8,5739 @@ objek:
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-002
   nama: mesin overlock
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-003
   nama: manekin
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-004
   nama: sofa tebal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-005
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-006
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-007
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-008
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-009
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-010
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-011
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-012
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-013
   nama: katil queen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-014
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-015
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-016
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-017
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-018
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-019
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-020
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-021
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-022
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-023
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-024
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-025
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-026
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-027
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-028
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-029
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-030
   nama: meja bulat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-031
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-032
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-033
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-034
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-035
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-036
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-037
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-038
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-039
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-040
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-041
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-042
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-043
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-044
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-045
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-046
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-047
   nama: mesin jahit
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-048
   nama: langsir kain
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-049
   nama: cermin penuh badan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-020_rumah_hashimah_bandar_jitra_teres_dua_tingkat.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-050
   nama: kerusi kayu berlapik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-051
   nama: kerusi gelap
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-052
   nama: projektor 35mm
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-053
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-023_panggung_wayang_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-054
   nama: sofa kulit keras
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-055
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-056
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-057
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-058
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-059
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-060
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-061
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-062
   nama: katil kahwin
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-063
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-064
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-065
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-066
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-067
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-068
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-069
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-070
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-071
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-072
   nama: sejadah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-073
   nama: langsir
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-074
   nama: katil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-075
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-076
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-077
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-078
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-079
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-080
   nama: peti ais
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-081
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-082
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-083
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-084
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-085
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-086
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-087
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-088
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-089
   nama: tong beras
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-090
   nama: langsir belakang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-091
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-092
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-093
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-094
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-095
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-096
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-097
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-098
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-099
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/LOK-024_rumah_aminah_bandar_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-100
   nama: set sofa ruang tamu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-101
   nama: almari pameran pinggan mangkuk
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-102
   nama: televisyen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-103
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-104
   nama: katil double
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-105
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-106
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-107
   nama: tilam single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-108
   nama: almari kecil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-109
   nama: tilam single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-110
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-111
   nama: peti sejuk
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-112
   nama: dapur gas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/BANDAR_JITRA/TAMAN_BERSATU/LOK-027_rumah_megat_dan_faridah_taman_bersatu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-113
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-114
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-115
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-116
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-117
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-118
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-119
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-120
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-121
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-122
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-123
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-124
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-125
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-126
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-127
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-128
   nama: langsir
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-129
   nama: katil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-130
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-131
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-132
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-133
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-134
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-135
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-136
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-137
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-138
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-139
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-140
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-141
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-142
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-143
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-144
   nama: kerusi lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-145
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-146
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-147
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-148
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-149
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-150
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-151
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-152
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-153
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-154
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-155
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-156
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-157
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-158
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-159
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-160
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-161
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-162
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-163
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-164
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-165
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-166
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-167
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-168
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-169
   nama: kerusi rotan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-170
   nama: buaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-171
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-172
   nama: botol minyak urut
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-173
   nama: buaian lama
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-174
   nama: kain batik gelap
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-175
   nama: cawan porselin
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-176
   nama: mentol kuning 40W
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-177
   nama: kain batik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-178
   nama: minyak urut
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-001_rumah_nek_odah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-179
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-180
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-181
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-182
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-183
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-184
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-185
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-186
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-187
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-188
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-189
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-190
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-191
   nama: katil queen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-192
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-193
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-194
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-195
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-196
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-197
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-198
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-199
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-200
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-201
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-202
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-203
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-204
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-205
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-206
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-207
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-208
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-209
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-210
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-211
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-212
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-213
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-214
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-215
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-216
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-217
   nama: langsir
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-218
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-219
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-220
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-221
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-222
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-223
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-224
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-225
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-226
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-227
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-228
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-229
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-230
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-231
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-232
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-233
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-234
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-235
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-236
   nama: peti sejuk satu pintu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-237
   nama: dapur gas tabung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-238
   nama: tuala kerja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-239
   nama: langsir nipis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-240
   nama: kain batik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-241
   nama: tin biskut biru bertutup kemek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: menyimpan buku 555 - nama penghutang dan angka hutang kecil
   keadaan: null
+  ciri: null
 - id_objek: OBJ-242
   nama: buku 555 bersampul plastik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-002_rumah_rozita_dikemas_kini.yaml
   fungsi: rekod hutang bertulis tangan; tauke dan jiran berhutang dengan Lokman
   keadaan: null
+  ciri: null
 - id_objek: OBJ-243
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-244
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-245
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-246
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-247
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-248
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-249
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-250
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-251
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-252
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-253
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-254
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-255
   nama: katil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-256
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-257
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-258
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-259
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-260
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-261
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-262
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-263
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-264
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-265
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-266
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-267
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-268
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-269
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-270
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-271
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-272
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-273
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-274
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-275
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-276
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-277
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-278
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-279
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-280
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-281
   nama: langsir
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-282
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-283
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-284
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-285
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-286
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-287
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-288
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-289
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-290
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-291
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-292
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-293
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-294
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-295
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-296
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-297
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-298
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-299
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-300
   nama: kain batik di kerusi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-301
   nama: Quran di meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-302
   nama: kemenyan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-303
   nama: peti sejuk
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-304
   nama: sejadah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-305
   nama: kain sembahyang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-003_rumah_habibah_dikemas_kini_anak.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-306
   nama: gerai kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-307
   nama: kanopi terpal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-308
   nama: tong ikan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-309
   nama: timbang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-310
   nama: pisau
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-311
   nama: lori ikan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-004_pasar_pagi_felda_jitra.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-312
   nama: tikar getah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-313
   nama: mimbar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-314
   nama: rehal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-315
   nama: sejadah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-316
   nama: paip
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-317
   nama: simen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-318
   nama: pokok ketapang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-319
   nama: kerusi batu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-005_masjid_al_awab_masjid_kampung.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-320
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-321
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-322
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-323
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-324
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-325
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-326
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-327
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-328
   nama: tikar mengkuang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-329
   nama: langsir
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-330
   nama: katil queen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-331
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-332
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-333
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-334
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-335
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-336
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-337
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-338
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-339
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-340
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-341
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-342
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-343
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-344
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-345
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-346
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-347
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-348
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-349
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-350
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-351
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-352
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-353
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-354
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-355
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-356
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-357
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-358
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-359
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-360
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-361
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-362
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-363
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-364
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-365
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-366
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-367
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-368
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-369
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-370
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-371
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-372
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-373
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-374
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-375
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-376
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-377
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-378
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-379
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-380
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-381
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-382
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-383
   nama: periuk dan kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-384
   nama: kain kering
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-006_rumah_halimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-385
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-386
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-387
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-388
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-389
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-390
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-391
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-392
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-393
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-394
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-395
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-396
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-397
   nama: katil queen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-398
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-399
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-400
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-401
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-402
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-403
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-404
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-405
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-406
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-407
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-408
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-409
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-410
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-411
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-412
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-413
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-414
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-415
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-416
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-417
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-418
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-419
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-420
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-421
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-422
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-423
   nama: langsir
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-424
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-425
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-426
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-427
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-428
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-429
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-430
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-431
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-432
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-433
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-434
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-435
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-436
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-437
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-438
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-439
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-440
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-441
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-442
   nama: TV kecil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-443
   nama: peti sejuk kecil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-444
   nama: kain kering
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-445
   nama: dinding zink bilik air
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-446
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-007_rumah_wahida_najmuddin_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-447
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-448
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-449
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-450
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-451
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-452
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-453
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-454
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-455
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-456
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-457
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-458
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-459
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-460
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-461
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-462
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-463
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-464
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-465
   nama: tong beras
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-466
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-467
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-468
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-469
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-470
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-471
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-472
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-473
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-474
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-475
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-476
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-477
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-478
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-479
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-480
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-481
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-482
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-483
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-484
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-485
   nama: buku sekolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-008_kuarters_guru_suraya_baharu.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-486
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-487
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-488
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-489
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-490
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-491
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-492
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-493
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-494
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-495
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-496
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-497
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-498
   nama: katil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-499
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-500
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-501
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-502
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-503
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-504
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-505
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-506
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-507
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-508
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-509
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-510
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-511
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-512
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-513
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-514
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-515
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-516
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-517
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-518
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-519
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-520
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-521
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-522
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-523
   nama: tikar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-524
   nama: langsir
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-525
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-526
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-527
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-528
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-529
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-530
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-531
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-532
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-533
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-534
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-535
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-536
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-537
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-538
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-539
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-540
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-541
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-542
   nama: gayung
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-543
   nama: peti sejuk
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-544
   nama: periuk
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-545
   nama: kain batik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-546
   nama: takal besi kecil (~8 cm) pada cangkuk, rasuk siling dapur
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-009_rumah_naimah_dikemas_kini.yaml
   fungsi: mengangkat guni dan timba berat; Salim memasang, bukan perhiasan
   keadaan: null
+  ciri: null
 - id_objek: OBJ-547
   nama: tikar halaman
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-010_belakang_rumah_halimah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-548
   nama: dahan rendah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-010_belakang_rumah_halimah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-549
   nama: pagar rendah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-010_belakang_rumah_halimah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-550
   nama: katil bilik sakit
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-551
   nama: langsir pemisah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-552
   nama: bangku persalinan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-553
   nama: penyangkut
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-554
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-555
   nama: peralatan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-556
   nama: kotak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-557
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-558
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-559
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-560
   nama: kerusi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-561
   nama: lantai stor
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_JITRA/LOK-021_smk_rancangan_felda.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-562
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-563
   nama: pemain video
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-564
   nama: sofa kulit keras
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-565
   nama: kerusi panjang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-566
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-567
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-568
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-569
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-570
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-571
   nama: pemain video dan tape
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-572
   nama: tirai tingkap
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-573
   nama: kain batik lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-574
   nama: surat khabar lama
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-575
   nama: kain batik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-576
   nama: katil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-577
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-578
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-579
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-580
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-581
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-582
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-583
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-584
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-585
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-586
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-587
   nama: tirai
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-588
   nama: katil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-589
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-590
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-591
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-592
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-593
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-594
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-595
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-596
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-597
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-598
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-599
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-600
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-601
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/FELDA_SEBELAH/LOK-025_rumah_farah_felda_sebelah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-602
   nama: sofa mewah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-603
   nama: meja marmar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-604
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-605
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-606
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-607
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-608
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-609
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-610
   nama: katil king
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-611
   nama: almari besar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-612
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-613
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-614
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-615
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-616
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-617
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-618
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-619
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-620
   nama: katil queen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-621
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-622
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-623
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-624
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-625
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-626
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-627
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-628
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-629
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-630
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-631
   nama: pulau meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-632
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-633
   nama: meja makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-634
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-635
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-636
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-637
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-638
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-639
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-640
   nama: tab mandi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-641
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-642
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-643
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-644
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-645
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-646
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-647
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-648
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-649
   nama: kamera keselamatan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-650
   nama: TV besar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-651
   nama: peti sejuk dua pintu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/KUALA_LUMPUR/LOK-011_rumah_keluarga_dato_razali_klang_lembah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-652
   nama: sofa kulit
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-653
   nama: permaidani
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-654
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-655
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-656
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-657
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-658
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-659
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-660
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-661
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-662
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-663
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-664
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-665
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-666
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-667
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-668
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-669
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-670
   nama: katil besar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-671
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-672
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-673
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-674
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-675
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-676
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-677
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-678
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-679
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-680
   nama: tab mandi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-681
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-682
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-683
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-684
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-685
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-686
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-687
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-688
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-689
   nama: teko
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-012_rumah_maggie_rumah_teres_bata_merah.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-690
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-691
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-692
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-693
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-694
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-695
   nama: katil bujang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-696
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-697
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-698
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-699
   nama: cucibasin
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-700
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-701
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-702
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-703
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-704
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-705
   nama: peti sejuk
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-706
   nama: komputer riba
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-707
   nama: lantai
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-013_pangsapuri_roslina_great_dover_street.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-708
   nama: katil bujang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-709
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-710
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-711
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-712
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-713
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-714
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-715
   nama: sofa
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-716
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-717
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-718
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-719
   nama: kipas siling
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-720
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-721
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-722
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-723
   nama: peti sejuk
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-724
   nama: komputer riba
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-725
   nama: lantai
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-014_asrama_amirah_international_hall_bloomsbury.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-726
   nama: katil bujang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-727
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-728
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-729
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-730
   nama: cucibasin
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-731
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-732
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-733
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-734
   nama: lantai
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-015_pangsapuri_claris_great_dover_southwark.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-735
   nama: katil bujang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-736
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-737
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-738
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-739
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-740
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-741
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-742
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-743
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-744
   nama: komputer riba
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-745
   nama: buku dan nota
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-746
   nama: cadar murah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-747
   nama: lantai
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-016_bilik_natalie_asrama_pelajar_uk.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-748
   nama: rak logam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-749
   nama: meja panjang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-750
   nama: kerusi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-751
   nama: meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-752
   nama: kerusi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-753
   nama: karel individu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-754
   nama: lorong rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-017_perpustakaan_kings_college_london.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-755
   nama: sofa antik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-756
   nama: perapian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-757
   nama: meja kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-758
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-759
   nama: radio
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-760
   nama: rak buku
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-761
   nama: alas meja bersulam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-762
   nama: gambar keluarga di dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-763
   nama: kipas meja
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-764
   nama: katil empat tiang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-765
   nama: almari antik
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-766
   nama: meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-767
   nama: cermin meja solek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-768
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-769
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-770
   nama: bantal
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-771
   nama: selimut lipat
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-772
   nama: cadar berlapis
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-773
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-774
   nama: katil queen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-775
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-776
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-777
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-778
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-779
   nama: katil single
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-780
   nama: almari pakaian
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-781
   nama: meja belajar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-782
   nama: kerusi kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-783
   nama: rak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-784
   nama: tilam
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-785
   nama: dapur besar
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-786
   nama: meja panjang
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-787
   nama: sinki
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-788
   nama: dapur memasak
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-789
   nama: kerusi makan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-790
   nama: almari kabinet
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-791
   nama: para pinggan
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-792
   nama: periuk dan para
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-793
   nama: kuali
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-794
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-795
   nama: tab mandi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-796
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-797
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-798
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-799
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-800
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-801
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-802
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-803
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-804
   nama: tangga kayu
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-805
   nama: permaidani
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/LONDON/LOK-018_estet_keluarga_clarke_luar_bandar_england.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-806
   nama: katil queen
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-807
   nama: meja kecil
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-808
   nama: TV
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-809
   nama: pancuran
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-810
   nama: mangkuk tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-811
   nama: kolah
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-812
   nama: tandas
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-813
   nama: cermin dinding
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-814
   nama: para sabun
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-815
   nama: penyidai tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-816
   nama: tuala
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-817
   nama: baldi
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-818
   nama: cerek
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 - id_objek: OBJ-819
   nama: lantai
   rumah: kekal dalam prop lokasi; daftar ini indeks
   lokasi: 02_KANON/PANDUAN_LOKASI/PULAU_PINANG/LOK-026_hotel_murah_georgetown_pulau_pinang.yaml
   fungsi: null
   keadaan: null
+  ciri: null
 skema_objek:
   id_objek: OBJ-000
   pemilik: null
   lokasi: null
-tarikh_kelulusan: '2026-10-02'
-diluluskan_oleh: pengarang (N N) — kelulusan sembang 3 Okt 2026
+tarikh_kelulusan: '2026-12-13'
+diluluskan_oleh: pengarang
 versi: 2.0.0
-nota_versi: 'v2: indeks diisi daripada prop lokasi sedia ada. Rumah objek kekal prop lokasi; daftar ini indeks carian,
-  bukan tempat kedua menyimpan keadaan.'
+nota_versi: 'v2.1: keputusan pengarang 13 Dis 2026 — daftar KEKAL indeks. fungsi, keadaan dan ciri diisi daripada
+  prop lokasi supaya indeks berguna; prop kekal rumah fakta.'
