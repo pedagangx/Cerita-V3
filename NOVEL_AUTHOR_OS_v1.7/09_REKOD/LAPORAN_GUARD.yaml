@@ -1,7 +1,7 @@
 id_laporan: UJI-GUARD
 status: LULUS
-dijalankan: 25
-lulus: 25
+dijalankan: 27
+lulus: 27
 gagal: 0
 hasil:
 - skrip: uji_aritmetik_tarikh.py
@@ -64,6 +64,13 @@ hasil:
 - skrip: uji_rutin_pelaku.py
   lulus: true
   ringkas: 0 gagal
+- skrip: uji_satu_rumah.py
+  lulus: true
+  ringkas: 24 fail kanun diuji; 0 gagal
+- skrip: uji_status_berfasa.py
+  lulus: true
+  ringkas: 41 dosier disemak; 0 gagal; 17 amaran (002, 003, 004, 006, 016, 021, 022,
+    023, 026, 027, 028, 030, 032, 033, 037, 038, 039)
 - skrip: uji_struktur_warisan.py
   lulus: true
   ringkas: 'LULUS: 157 lulus, 0 gagal'

@@ -1,0 +1,602 @@
+{
+ "hasil": {
+  "02_KANON/PETA_HUBUNGAN_KELUARGA.yaml": {
+   "ada": true,
+   "bait": 29251,
+   "meta": {
+    "status": "DRAF",
+    "kuasa_rujukan": "KANON",
+    "tarikh_kelulusan": null,
+    "versi": "1.0.0"
+   },
+   "bilangan": {
+    "watak": 88
+   },
+   "jumpa": {
+    "watak": [
+     {
+      "baris": 14,
+      "petikan": "- WATAK-002"
+     },
+     {
+      "baris": 15,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 16,
+      "petikan": "- WATAK-023"
+     },
+     {
+      "baris": 18,
+      "petikan": "- WATAK-006"
+     },
+     {
+      "baris": 19,
+      "petikan": "- WATAK-024"
+     },
+     {
+      "baris": 20,
+      "petikan": "- WATAK-025"
+     },
+     {
+      "baris": 21,
+      "petikan": "- WATAK-001"
+     },
+     {
+      "baris": 22,
+      "petikan": "- WATAK-032"
+     },
+     {
+      "baris": 23,
+      "petikan": "- WATAK-033"
+     },
+     {
+      "baris": 24,
+      "petikan": "- WATAK-027"
+     },
+     {
+      "baris": 25,
+      "petikan": "- WATAK-007"
+     },
+     {
+      "baris": 26,
+      "petikan": "- WATAK-026"
+     },
+     {
+      "baris": 27,
+      "petikan": "- WATAK-038"
+     },
+     {
+      "baris": 28,
+      "petikan": "- WATAK-040"
+     },
+     {
+      "baris": 29,
+      "petikan": "- WATAK-030"
+     },
+     {
+      "baris": 30,
+      "petikan": "- WATAK-039"
+     },
+     {
+      "baris": 36,
+      "petikan": "(WATAK-023, penjahit Bandar Jitra, 42 tahun). Nama Normah dipindahkan kepada anak Habibah (WATAK-012, 15 tahun)."
+     },
+     {
+      "baris": 37,
+      "petikan": "Pertukaran ini menyelesaikan percanggahan lama dalam WATAK-012 (peranan \"anak Habibah\" lawan \"adik perempuan Halimah\").'"
+     },
+     {
+      "baris": 42,
+      "petikan": "penyelesaian: Hashimah (WATAK-023) ditetapkan 1953-06-24 — 42 tahun, 2 tahun lebih muda dari Halimah."
+     },
+     {
+      "baris": 45,
+      "petikan": "isu: WATAK-012 berperanan \"anak Habibah\" tetapi peranan_cerita \"adik perempuan Halimah\"."
+     },
+     {
+      "baris": 46,
+      "petikan": "penyelesaian: Pertukaran nama — WATAK-012 kini Normah (anak Habibah); WATAK-023 kini Hashimah (adik Halimah)."
+     },
+     {
+      "baris": 48,
+      "petikan": "ketua: WATAK-002"
+     },
+     {
+      "baris": 49,
+      "petikan": "pasangan_ketua: WATAK-034"
+     },
+     {
+      "baris": 51,
+      "petikan": "- id: WATAK-003"
+     },
+     {
+      "baris": 55,
+      "petikan": "- id: WATAK-023"
+     },
+     {
+      "baris": 60,
+      "petikan": "- WATAK-006"
+     },
+     {
+      "baris": 61,
+      "petikan": "- WATAK-024"
+     },
+     {
+      "baris": 62,
+      "petikan": "- WATAK-025"
+     },
+     {
+      "baris": 63,
+      "petikan": "- WATAK-001"
+     },
+     {
+      "baris": 65,
+      "petikan": "- WATAK-038"
+     },
+     {
+      "baris": 66,
+      "petikan": "- WATAK-040"
+     },
+     {
+      "baris": 68,
+      "petikan": "- WATAK-007"
+     },
+     {
+      "baris": 69,
+      "petikan": "- WATAK-026"
+     },
+     {
+      "baris": 70,
+      "petikan": "- WATAK-027"
+     },
+     {
+      "baris": 71,
+      "petikan": "- WATAK-030"
+     },
+     {
+      "baris": 72,
+      "petikan": "- WATAK-039"
+     },
+     {
+      "baris": 74,
+      "petikan": "- id: WATAK-032"
+     },
+     {
+      "baris": 77,
+      "petikan": "- id: WATAK-033"
+     },
+     {
+      "baris": 81,
+      "petikan": "- id: WATAK-035"
+     },
+     {
+      "baris": 83,
+      "petikan": "peranan: bapa Wahida (WATAK-007); imam dan pengerusi Masjid Al-Awab"
+     },
+     {
+      "baris": 96,
+      "petikan": "- WATAK-002"
+     },
+     {
+      "baris": 97,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 129,
+      "petikan": "- WATAK-002"
+     },
+     {
+      "baris": 130,
+      "petikan": "- WATAK-023"
+     },
+     {
+      "baris": 161,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 162,
+      "petikan": "- WATAK-023"
+     },
+     {
+      "baris": 200,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 201,
+      "petikan": "- WATAK-032"
+     },
+     {
+      "baris": 230,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 231,
+      "petikan": "- WATAK-033"
+     },
+     {
+      "baris": 264,
+      "petikan": "- WATAK-032"
+     },
+     {
+      "baris": 265,
+      "petikan": "- WATAK-033"
+     },
+     {
+      "baris": 294,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 295,
+      "petikan": "- WATAK-006"
+     },
+     {
+      "baris": 296,
+      "petikan": "- WATAK-024"
+     },
+     {
+      "baris": 297,
+      "petikan": "- WATAK-025"
+     },
+     {
+      "baris": 298,
+      "petikan": "- WATAK-001"
+     },
+     {
+      "baris": 327,
+      "petikan": "- WATAK-002"
+     },
+     {
+      "baris": 328,
+      "petikan": "- WATAK-001"
+     },
+     {
+      "baris": 356,
+      "petikan": "- WATAK-023"
+     },
+     {
+      "baris": 357,
+      "petikan": "- WATAK-001"
+     },
+     {
+      "baris": 386,
+      "petikan": "- WATAK-002"
+     },
+     {
+      "baris": 387,
+      "petikan": "- WATAK-006"
+     },
+     {
+      "baris": 388,
+      "petikan": "- WATAK-024"
+     },
+     {
+      "baris": 389,
+      "petikan": "- WATAK-025"
+     },
+     {
+      "baris": 390,
+      "petikan": "- WATAK-038"
+     },
+     {
+      "baris": 391,
+      "petikan": "- WATAK-040"
+     },
+     {
+      "baris": 415,
+      "petikan": "- WATAK-001"
+     },
+     {
+      "baris": 416,
+      "petikan": "- WATAK-033"
+     },
+     {
+      "baris": 441,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 442,
+      "petikan": "- WATAK-006"
+     },
+     {
+      "baris": 467,
+      "petikan": "- WATAK-023"
+     },
+     {
+      "baris": 468,
+      "petikan": "- WATAK-038"
+     },
+     {
+      "baris": 469,
+      "petikan": "- WATAK-040"
+     },
+     {
+      "baris": 470,
+      "petikan": "- WATAK-030"
+     },
+     {
+      "baris": 496,
+      "petikan": "- WATAK-027"
+     },
+     {
+      "baris": 497,
+      "petikan": "- WATAK-007"
+     },
+     {
+      "baris": 498,
+      "petikan": "- WATAK-026"
+     },
+     {
+      "baris": 499,
+      "petikan": "- WATAK-039"
+     },
+     {
+      "baris": 500,
+      "petikan": "- WATAK-003"
+     },
+     {
+      "baris": 501,
+      "petikan": "- WATAK-002"
+     },
+     {
+      "baris": 533,
+      "petikan": "- WATAK-001"
+     },
+     {
+      "baris": 534,
+      "petikan": "- WATAK-038"
+     },
+     {
+      "baris": 535,
+      "petikan": "- WATAK-040"
+     },
+     {
+      "baris": 568,
+      "petikan": "- WATAK-030"
+     },
+     {
+      "baris": 569,
+      "petikan": "- WATAK-023"
+     },
+     {
+      "baris": 570,
+      "petikan": "- WATAK-039"
+     },
+     {
+      "baris": 571,
+      "petikan": "- WATAK-038"
+     }
+    ]
+   }
+  },
+  "02_KANON/PETA_PENEMPATAN_FELDA.yaml": {
+   "ada": true,
+   "bait": 9101,
+   "meta": {
+    "status": "DILULUSKAN_DAN_DIKUNCI",
+    "kuasa_rujukan": "KANON",
+    "tarikh_kelulusan": null,
+    "versi": null
+   },
+   "bilangan": {
+    "R0x": 26,
+    "watak": 3
+   },
+   "jumpa": {
+    "R0x": [
+     {
+      "baris": 43,
+      "petikan": "- R001–R060"
+     },
+     {
+      "baris": 45,
+      "petikan": "julat_tidak_diperuntukkan: R061–R100"
+     },
+     {
+      "baris": 53,
+      "petikan": "julat: R001–R020"
+     },
+     {
+      "baris": 57,
+      "petikan": "julat: R021–R040"
+     },
+     {
+      "baris": 61,
+      "petikan": "julat: R041–R060"
+     },
+     {
+      "baris": 89,
+      "petikan": "akses: pintu belakang R001–R019 yang ganjil di Blok 3 Lorong 1; R001 juga pintu sisi utara"
+     },
+     {
+      "baris": 102,
+      "petikan": "R001:"
+     },
+     {
+      "baris": 126,
+      "petikan": "R003:"
+     },
+     {
+      "baris": 149,
+      "petikan": "ciri_khusus: berkongsi lorong belakang dengan R001; 5 m antara dua pintu belakang"
+     },
+     {
+      "baris": 150,
+      "petikan": "R024:"
+     },
+     {
+      "baris": 172,
+      "petikan": "R042:"
+     },
+     {
+      "baris": 239,
+      "petikan": "R003:"
+     },
+     {
+      "baris": 244,
+      "petikan": "R024:"
+     },
+     {
+      "baris": 249,
+      "petikan": "R042:"
+     },
+     {
+      "baris": 281,
+      "petikan": "5 m antara pintu belakang R001/R003 memerlukan ukuran pintu sebelum dinyatakan sebagai ukuran tepat."
+     },
+     {
+      "baris": 285,
+      "petikan": "dari: Pintu dan tingkap depan R003"
+     },
+     {
+      "baris": 286,
+      "petikan": "ke: Pintu depan R001 — 20 m utara di lorong sama"
+     },
+     {
+      "baris": 288,
+      "petikan": "- siapa datang ke R001 melalui lorong depan"
+     },
+     {
+      "baris": 291,
+      "petikan": "- tingkap dan isi bilik B2 Nazri di R001"
+     },
+     {
+      "baris": 292,
+      "petikan": "- isi rumah R001"
+     },
+     {
+      "baris": 295,
+      "petikan": "dari: Pintu belakang R003"
+     },
+     {
+      "baris": 296,
+      "petikan": "ke: Pintu belakang R001 melalui lorong belakang; jarak pintu tepat belum diukur"
+     },
+     {
+      "baris": 298,
+      "petikan": "- sesiapa masuk atau keluar dari belakang R001"
+     },
+     {
+      "baris": 299,
+      "petikan": "fungsi: Rozita boleh melihat pergerakan di pintu belakang R001 dari akses belakang R003; jarak 5 m dalam cadangan"
+     },
+     {
+      "baris": 304,
+      "petikan": "dari: Tingkap B2 R001 (Nazri), barat"
+     },
+     {
+      "baris": 325,
+      "petikan": "- Status R001 selepas Nazri kembali dari London BELUM_DIPUTUSKAN. Peristiwa kematian Saodah bukan fakta berlaku"
+     }
+    ],
+    "watak": [
+     {
+      "baris": 323,
+      "petikan": "- 'R151: pasangan ialah Najmuddin (WATAK-024, berkahwin dengan Wahida); kehadiran pada malam tertentu masih mesti"
+     },
+     {
+      "baris": 343,
+      "petikan": "berkuat kuasa selepas intim pertama (B3); sebelum itu malam Nazri di Nek Odah. Rujuk WATAK-001 jadual_malam"
+     },
+     {
+      "baris": 344,
+      "petikan": "dan WATAK-033 signature_seks."
+     }
+    ]
+   }
+  },
+  "02_KANON/PETA_NASAB.md": {
+   "ada": true,
+   "bait": 3231,
+   "meta": {},
+   "bilangan": {},
+   "jumpa": {}
+  },
+  "02_KANON/ATURAN_HORMAT.yaml": {
+   "ada": true,
+   "bait": 2079,
+   "meta": {
+    "status": "DRAF",
+    "kuasa_rujukan": "KANON",
+    "tarikh_kelulusan": null,
+    "versi": "1.2.0"
+   },
+   "bilangan": {},
+   "jumpa": {}
+  },
+  "02_KANON/ATURAN_PENUTUP_BAB.yaml": {
+   "ada": true,
+   "bait": 718,
+   "meta": {
+    "status": "DRAF",
+    "kuasa_rujukan": "KANON",
+    "tarikh_kelulusan": null,
+    "versi": "1.0.0"
+   },
+   "bilangan": {},
+   "jumpa": {}
+  },
+  "02_KANON/ATURAN_TAHAP_PANAS.yaml": {
+   "ada": true,
+   "bait": 1377,
+   "meta": {
+    "status": "DRAF",
+    "kuasa_rujukan": "KANON",
+    "tarikh_kelulusan": null,
+    "versi": "1.1.0"
+   },
+   "bilangan": {},
+   "jumpa": {}
+  },
+  "02_KANON/RENTETAN_KEJANGGALAN.yaml": {
+   "ada": true,
+   "bait": 776,
+   "meta": {
+    "status": "DRAF",
+    "kuasa_rujukan": "KANON",
+    "tarikh_kelulusan": null,
+    "versi": "1.0.0"
+   },
+   "bilangan": {},
+   "jumpa": {}
+  },
+  "02_KANON/SKEMA_LEJAR_FIZIKAL.yaml": {
+   "ada": true,
+   "bait": 1418,
+   "meta": {
+    "status": "DRAF",
+    "kuasa_rujukan": "KANON",
+    "tarikh_kelulusan": null,
+    "versi": "1.0.0"
+   },
+   "bilangan": {},
+   "jumpa": {}
+  },
+  "06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KANON_SIGNATURE_SEKS_WATAK.md": {
+   "ada": false
+  }
+ },
+ "kosong": {
+  "02_KANON/PETA_PENEMPATAN_FELDA.yaml": [
+   "rumah_bernama.R024.akses_khusus",
+   "rumah_bernama.R024.ciri_khusus",
+   "rumah_bernama.R042.akses_khusus",
+   "rumah_bernama.R042.ciri_khusus",
+   "rumah_bernama.R132.akses_khusus",
+   "rumah_bernama.R132.ciri_khusus",
+   "rumah_bernama.R151.akses_khusus",
+   "rumah_bernama.R151.ciri_khusus"
+  ],
+  "02_KANON/ATURAN_HORMAT.yaml": [
+   "peraturan.0.dilarang",
+   "peraturan.1.dibenarkan",
+   "peraturan.1.dilarang",
+   "peraturan.2.dibenarkan",
+   "peraturan.2.dilarang",
+   "peraturan.3.wajib",
+   "peraturan.3.dilarang",
+   "peraturan.4.dibenarkan",
+   "peraturan.4.dilarang"
+  ]
+ }
+}

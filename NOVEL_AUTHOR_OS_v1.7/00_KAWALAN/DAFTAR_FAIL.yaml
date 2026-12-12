@@ -4253,6 +4253,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LAPORAN-VA003-WAKIL-RINGKASAN-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/LAPORAN-VA003-WAKIL-RINGKASAN.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LEMBARAN-WATAK-B1-MD
   laluan_fail: 09_REKOD/AUDIT-VENICE/LEMBARAN_WATAK_B1.md
   kelas_kandungan: REKOD
@@ -5649,6 +5658,24 @@ senarai_fail:
   - 10_UJIAN/jalankan_ujian.py
 - id_dokumen: FAIL-10-UJIAN-UJI-RUTIN-PELAKU-PY
   laluan_fail: 10_UJIAN/uji_rutin_pelaku.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-10-UJIAN-UJI-SATU-RUMAH-PY
+  laluan_fail: 10_UJIAN/uji_satu_rumah.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+- id_dokumen: FAIL-10-UJIAN-UJI-STATUS-BERFASA-PY
+  laluan_fail: 10_UJIAN/uji_status_berfasa.py
   kelas_kandungan: UJIAN
   kuasa_rujukan: SISTEM
   kitar_hayat: KONFIGURASI

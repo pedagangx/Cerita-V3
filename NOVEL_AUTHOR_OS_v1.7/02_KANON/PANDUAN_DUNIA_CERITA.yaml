@@ -6,7 +6,7 @@ geografi:
   kampung: Felda Jitra, Kedah
   bandar_jitra: Bandar Jitra, Kedah
   bandar: Kuala Lumpur
-  luar_negeri: "London, Bersatu kerajaan"
+  luar_negeri: "London, United Kingdom"
 institusi: {}
 undang_undang: {}
 teknologi: {}
@@ -18,7 +18,7 @@ peraturan_takwim:
   - Eropah/London
 peraturan_di_luar_pentas_pelaku: []
 dasar_penyelesaian: "Minta cerita tahun/zaman/zon_waktu dan tetapkan sebelum temporal, linguistik, undang-undang atau penjanaan iklim."
-tarikh_mula: Mei 1997
+tarikh_mula: '1996-04-28'
 tarikh_mula_cerita: "28 Februari 1996 (penurunan ilmu inti)"
 tarikh_kelulusan: '2026-11-28'
 diluluskan_oleh: "pengarang (N N) — garis masa 1996, sembang 28 Nov 2026"
