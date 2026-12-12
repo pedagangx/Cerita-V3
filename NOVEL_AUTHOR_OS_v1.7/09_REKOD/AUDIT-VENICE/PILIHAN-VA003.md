@@ -1,7 +1,10 @@
 # KOTAK KEPUTUSAN PENGARANG — VA003 4.14
 
 Enam perkara. Yang pertama dan kedua sudah dijawab pengarang dan dinyatakan sebagai rekod.
-Empat lagi menunggu. Saya beri cadangan, bukan keputusan.
+Empat lagi menunggu.
+
+**Keterangan penuh, semua pilihan dan hujah cadangan bagi empat perkara itu ada dalam
+[KEPUTUSAN-EMPAT-PENUH.md](KEPUTUSAN-EMPAT-PENUH.md).** Ringkasan di bawah sahaja.
 
 ---
 
