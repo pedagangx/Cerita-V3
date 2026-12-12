@@ -1,0 +1,131 @@
+id_dokumen: KANUN-EKONOMI-T14-TIGA-DOMAIN
+versi: 0.0.2
+status: DRAF
+kuasa_rujukan: KANON
+induk: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
+asas: T14 arahan pengarang 12 Dis 2026
+nota_kitar_hayat: Ini draf, BUKAN kanun. Nilai baharu di bawah ialah CADANGAN sehingga pengarang meluluskan. Medan
+  berstatus MUKTAMAD dalam dosier tidak disentuh.
+petanda_keyakinan: tinggi | sederhana | rendah | inferens — mengikut LEJAR_BUKTI_PENYELIDIKAN
+rangkaian_rawatan_1996:
+- peringkat: 1
+  tempat: rumah Saodah / bidan kampung
+  yuran: sumbangan ikut kemampuan, biasanya RM10-30 atau barang
+  keyakinan: sederhana
+  nota: normal untuk kampung Felda; bidan tidak bertauliah institusi tetapi berpengalaman
+- peringkat: 2
+  tempat: Klinik Kesihatan Felda
+  yuran: RM1 pendaftaran; ubat subsidi
+  keyakinan: tinggi
+  nota: klinik kerajaan 1996 mengenakan RM1; warded kelas 3 RM1-3 sehari
+- peringkat: 3
+  tempat: Hospital Alor Setar
+  jarak: ~40 minit dari Jitra
+  yuran: RM1-3 sehari wad kelas 3
+  keyakinan: tinggi
+- peringkat: 4
+  tempat: klinik swasta Bandar Jitra
+  yuran: RM15-30 konsultasi
+  keyakinan: sederhana
+anotasi_rangkaian: Setiap peringkat naik kos dan naik keterlihatan. Klinik Felda murah tetapi direkod; bidan tidak
+  merekod apa-apa.
+perancang_keluarga:
+  klinik_ibu_anak: pil perancang RM1-2 sebulan
+  keyakinan: sederhana
+  kerahsiaan: Rekod klinik wujud atas nama. Wanita yang mahu menyembunyikan kunjungan bergantung pada siapa melihat
+    daftar. Kerahsiaan itu sendiri ialah risiko gosip — bukan pil itu.
+  siapa_tahu_di_felda: jururawat kampung, kerani daftar, dan sesiapa yang menunggu di ruang tunggu
+protokol_kehamilan_habibah:
+  fakta: Janda, 46 tahun, hamil hasil pancut dalam (benih S66)
+  risiko_klinikal: kehamilan umur 46 — risiko tinggi; tekanan darah, kencing manis gestasi, kromosom
+  cadangan_protokol:
+  - Ujian air kencing di klinik pada kunjungan pertama
+  - Rujukan ke Hospital Alor Setar untuk pemeriksaan lanjut
+  - Kelahiran di rumah oleh Saodah, tanpa rekod institusi
+  nota_keputusan: Kelahiran rumah bermakna tiada sijil kelahiran hospital. Itu mengelak rekod tetapi memindahkan
+    risiko ke Saodah.
+  keyakinan: sederhana
+  belum_diputuskan: adakah Habibah mendaftar di klinik sama sekali, atau sepenuhnya dengan Saodah?
+kaitan_rujukan: 06_BAHAN_RUJUKAN/KEINTIMAN_DEWASA/KESIHATAN_SEKSUAL_RISIKO_DAN_KESELAMATAN.md
+tajaan_mara_skm:
+  komponen_bulanan:
+    elaun_sara: 400
+    elaun_penginapan: 120
+    keyakinan: rendah
+    nota: angka 1996 tidak disahkan; jumlah £520 dalam dosier Nazri dipecahkan di sini sebagai CADANGAN
+  komponen_bukan_bulanan:
+  - yuran pengajian — dibayar terus kepada kolej, tidak melalui pelajar
+  - tiket penerbangan sekali setahun
+  - peruntukan pakaian sejuk satu kali
+  terma_jamiman: 'Pelajar menandatangani jaminan ganti rugi: gagal atau berhenti bermakna membayar balik. Inilah
+    cengkaman institusi, dan Roslina ialah pelaksanaanya.'
+  keyakinan_terma: sederhana
+  konflik_plot: Roslina menjaga pelajar yang dijamin; Nazri pelajar itu. Cengkaman bertemu kekasih.
+perbankan_dan_forex:
+  akaun_pelajar_uk: pasport + surat tawaran universiti; akaun asas tanpa cek
+  kadar_1996: ~RM4.10/£ (sedia ada dalam dokumen pindaan 3)
+  kiriman_wang: melalui bank; kos dan kelewatan beberapa hari
+  keyakinan: sederhana
+pasaran_julai_1997:
+  latar: Krisis Kewangan Asia; KLCI runtuh dari ~1,200 ke bawah 300 sebelum pulih
+  keyakinan: tinggi
+  kegunaan_plot: B2 berjalan hingga Jun 2000. Kekayaan Nazri daripada saham hanya masuk akal jika dia membeli dalam
+    kejatuhan, bukan di puncak. Tanpa fakta ini enjin akan menulis dia kaya dengan cara yang buta zaman.
+  jalinan: S59-S60
+institusi_kampung:
+  kredit_tauke: tauke sawit memberi pendahuluan upah; hutang dibayar potong kerja
+  kutu_kongsi: Kumpulan wanita menyimpan wang bersama dan bergilir menerima. Tunai, tanpa rekod bank. Inilah mekanisme
+    Rozita menyorok wang dan Naimah memegang tunai.
+  tabung_masjid: sumbangan Jumaat; punca pendapatan sampingan Haji Osman
+  keyakinan: sederhana
+sewa_dan_harga_1996:
+  rumah_peneroka_felda: milik melalui skim; sewa pasaran RM80-150 sebulan
+  teres_bandar_jitra: sewa RM250-400; beli RM35,000-60,000
+  rumah_kl: sewa RM400-700; teres RM100,000-200,000
+  bilik_kongsi_london: £45-75 seminggu
+  flat_se1_london: £600-900 sebulan
+  keyakinan: rendah
+  nota: Julat disusun daripada pola era; bukan sumber primer. Perlu semakan.
+aset_maggie:
+  rumah_strand:
+    jenis: teres milik sendiri
+    nilai_1996: £250,000-350,000
+    sewa_bilik: £70/minggu
+    keyakinan: rendah
+  bilik_disewakan: 2
+  nota: Maggie pemilik, bukan penyewa. Penyewa termasuk Nazri pada B2.
+lok012_pelengkap:
+  bilik_Maggie: bilik utama tingkat atas, belakang; pintu tebal, tilam besar, almari kayu
+  bilik_Sophia: bilik studio, tingkat atas hadapan; easel, bau minyak cat, cahaya tingkap utara
+  bilik_sewa: bilik Nazri, tingkat atas tengah; katil bujang, meja, almari papan
+  catatan: Tiga bilik atas berkongsi satu bilik air. Itu yang menjadikan laluan malam terasa.
+asas_sewa_nazri:
+  pilihan:
+  - nilai: £280/bulan
+    asas: pasaran penuh
+    kesan: baki Nazri cukup-cukup; tiada hutang budi
+  - nilai: £245/bulan (£70×3.5)
+    asas: kadar mingguan dipukul rata
+    kesan: neutral
+  - nilai: £210/bulan
+    asas: diskaun penjaga
+    kesan: Nazri terhutang budi pada Maggie
+  cadangan: £245 — neutral, tidak membina hutang budi yang terlalu awal
+  status: CADANGAN — pengarang putuskan
+takwim_1996:
+  raya_haji:
+    tarikh: 1996-04-27 (Sabtu) = 10 Dzulhijjah 1416
+    keyakinan: tinggi
+    sumber: penukaran Hijri API aladhan; 26 Apr = 9 Dzulhijjah, 28 Apr = 11 Dzulhijjah
+    anchor_prolog: 1996-04-28 (Ahad) = 11 Dzulhijjah — hari KEDUA Raya Haji
+    implikasi: Prolog bermula semasa hari raya. Belum pernah direkod dalam TAKWIM_KRONOLOGI.
+    kesan_plot:
+    - 'Megat dua rumah: raya memaksa pilihan Halimah atau Faridah; pengabaian jadi kelihatan awam.'
+    - 'Korban: siapa menyembelih, siapa menerima daging. Rozita dan Lokman terlibat terus.'
+    - Saodah dipanggil urusan raya; Nazri membantunya.
+    - 'Masjid: Haji Osman sibuk, Wahida membantu.'
+    belum_diputuskan: Adakah Prolog menyebut raya, atau latar senyap sahaja?
+  ramadan_syawal:
+    ramadan_1: '1996-01-19'
+    syawal_1: '1996-02-18'
+    keyakinan: sederhana — berasaskan kanun; perlu semakan

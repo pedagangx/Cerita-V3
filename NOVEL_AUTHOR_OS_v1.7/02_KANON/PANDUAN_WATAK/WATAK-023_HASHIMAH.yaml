@@ -129,7 +129,8 @@ watak:
     status: cadangan G8b — semak pengarang
   isyarat_senyap: mengukur dengan jari tanpa pita ukur; menahan kain pada bahu sendiri; berhenti menjahit dan memandang
     jarum, bukan orang
-  luka_batin: Belum berkahwin; umurnya melepasi umur biasa, dan dia tahu.
+  luka_batin: Rumah kosong; suami di jalan raya tiga empat hari sekali, pulang hanya untuk tidur. Dia mengukur dan
+    menjahit untuk menutup sepi, dan umur yang melepasi biasa menambah rasa tertinggal.
   kitar_haid:
     kala_terakhir_mula: '1996-04-18'
     kala_panjang: 5 hari
@@ -137,7 +138,7 @@ watak:
     fasa_pada_anchor: subur
     status: cadangan
     sumber: cadangan
-    nota_usia: Belum berkahwin; kitar masih teratur.
+    nota_usia: Berkahwin; suami jarak jauh. Kitar masih teratur.
   pekerjaan_status: cadangan
   rutin_mingguan: Menjahit Isnin-Sabtu; Ahad rehat.
   rutin_status: cadangan
@@ -155,4 +156,5 @@ watak:
     status: cadangan
     sumber: Upah jahitan; tempahan pakaian
   ibu: Nek Odah (WATAK-002)
+  luka_batin_status: cadangan — selaras status berkahwin
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (suami, anak, ibu, kakak)'

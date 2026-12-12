@@ -180,14 +180,18 @@ watak:
   bapa: Megat (WATAK-032)
   ekonomi_london_gbp:
     fasa: B2 dan seterusnya — hanya selepas tiba di London
-    biasiswa_mara_gbp: 520
+    mata_wang: GBP
+    elaun_sara_gbp: 520
+    elaun_penginapan_gbp: 280
+    jumlah_masuk_gbp: 800
+    sewa_bilik_gbp: 280
     makan_gbp: 170
     pengangkutan_gbp: 45
-    buku_gbp: 30
+    buku_dan_alat_gbp: 30
+    jumlah_keluar_gbp: 525
     baki_gbp: 275
-    sewa_bilik_gbp: 280
-    nota: Bekal MARA masuk bulanan; sewa bilik ditolak terus sebelum wang sampai. Baki £275 mesti menampung pakaian,
+    nota: Elaun penginapan menampung sewa tepat satu-satu. Baki £275 daripada elaun sara terpaksa menanggung pakaian,
       telefon dan kecemasan.
-    status: cadangan — perlu pengesahan pengarang
-    mata_wang: GBP
+    bukti_aritmetik: (520 + 280) - (280 + 170 + 45 + 30) = 275
+    status: CADANGAN — perlu pengesahan pengarang
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

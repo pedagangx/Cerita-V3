@@ -4487,6 +4487,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/PANDUAN_WATAK.yaml
+- id_dokumen: FAIL-09-REKOD-PILIHAN-T14-TIGA-DOMAIN-MD
+  laluan_fail: 09_REKOD/PILIHAN-T14-TIGA-DOMAIN.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: PROJEK
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/PEMBETULAN-EKONOMI-PINDAAN-3.md
 - id_dokumen: FAIL-09-REKOD-LALUAN-PELAKSANAAN-REKOD-YAML
   laluan_fail: 09_REKOD/REKOD_PELAKSANAAN_LALUAN.yaml
   kelas_kandungan: REKOD
@@ -5358,6 +5367,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
+- id_dokumen: FAIL-10-UJIAN-UJI-EKONOMI-LONDON-PY
+  laluan_fail: 10_UJIAN/uji_ekonomi_london.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-EKONOMI-RUMAH-PY
   laluan_fail: 10_UJIAN/uji_ekonomi_rumah.py
   kelas_kandungan: UJIAN
