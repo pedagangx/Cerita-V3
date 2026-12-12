@@ -1,0 +1,9 @@
+id_laporan: ANISAH-DILULUSKAN-2026-12-12
+kuasa: arahan pengarang 12 Dis 2026
+status: SELESAI
+
+perubahan:
+  - 'WATAK-005 keluarga.anak_keempat: nama Firdaus (lalai) -> Anisah, jantina perempuan, status MUKTAMAD'
+  - 'WATAK-029 keluarga.anak_bersama: jantina perempuan, nota muktamad'
+  - 'Percanggahan dibetulkan: sebelum ini anak_keempat masih menandakan jantina VETO (lalai lelaki) dan nama Firdaus, sedangkan arc dan WATAK-029 sudah menamakannya Anisah perempuan.'
+  - 'Tanda VETO pada nama dibuang; VETO jantina ditutup (perempuan)'

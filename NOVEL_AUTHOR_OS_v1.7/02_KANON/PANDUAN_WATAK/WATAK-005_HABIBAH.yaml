@@ -66,17 +66,18 @@ watak:
     status: bakal berkahwin ~Julai 1996 dengan Jalil (WATAK-029 — isteri kedua)
     bilangan_anak: 4
     nota_anak: 'Tiga anak arwah Latiff: lelaki sulung ~18/1978, Normah (WATAK-012) 15/1980, lelaki bongsu ~12/1984.
-      Anak ke-4 lahir Februari/Mac 1997 — dikonsepsi Mei/Jun 1996 melalui urut sengkak dan seks, kira-kira dua bulan
-      sebelum nikah; litupan "tujuh bulan kandungan". Satu-satunya anak Habibah dengan Jalil. Setiap pasangan ada
-      set anak sendiri daripada perkahwinan terdahulu.'
+      Anak ke-4 ialah Anisah, lahir Februari/Mac 1997 — dikonsepsi Mei/Jun 1996 melalui urut sengkak dan seks, kira-kira
+      dua bulan sebelum nikah; litupan "tujuh bulan kandungan". Satu-satunya anak Habibah dengan Jalil. Setiap pasangan
+      ada set anak sendiri daripada perkahwinan terdahulu.'
     anak_keempat:
+      nama: Anisah
+      jantina: perempuan
       tarikh_lahir: Februari/Mac 1997
       konsepsi: Mei/Jun 1996 — urut sengkak dan seks
       bapa: WATAK-029 Jalil
       litupan: tujuh bulan kandungan
-      jantina: VETO (lalai lelaki)
-      nama: VETO (lalai Firdaus)
-      sumber: A24 DISEMBER-PENUNGGU-005-D
+      status_nama: MUKTAMAD — diluluskan pengarang 12 Dis 2026
+      sumber: A24 005-D; F2 005-F
     suami_arwah:
       nama: Latiff bin Taib
       meninggal: '1992'
