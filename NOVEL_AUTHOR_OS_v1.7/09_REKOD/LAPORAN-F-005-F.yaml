@@ -1,0 +1,36 @@
+id_laporan: LAPORAN-F-005-F
+masa: '2026-12-12T16:28+08:00'
+kuasa: DISEMBER-PENUNGGU-005-F
+status: SELESAI
+sha_mula: c76aee3
+sha_akhir: 6928777
+
+item:
+  F1: {status: SELESAI, bukti: 'folder FELDA_JITRA/KUALA_LUMPUR/BANDAR_JITRA/TAMAN_BERSATU; 19 fail rujukan dikemas', lulus: 'invarian 2 (daftar wujud) hijau, grep lama 0'}
+  F2: {status: SELESAI, bukti: 'Latiff bin Taib, Zulkifli bin Salleh, 14 penanda dibuang, Anisah direkod', lulus: 'baki penanda 0'}
+  F3: {status: SELESAI, bukti: 'nota_muktamad ATURAN_HORMAT, VETO ditutup, bahasa_diri Habibah diisi (sebelum ini null)', lulus: 'uji_hormat 0 gagal'}
+  F4: {status: SELESAI, bukti: 'keluarga Jalil satu blok, Anisah, Normah objek dikemas', lulus: 'tiada keluarga_terdahulu tinggal'}
+  F5: {status: SELESAI, bukti: 'intim, 5 deria + era, sumber_kanon, prop.tiada', lulus: 'status DRAF kekal'}
+  F6: {status: SELESAI, bukti: 'laporan B1-B19', lulus: 'yaml sah'}
+  F7: {status: SELESAI, bukti: 'peta_identiti, 41 umur lapuk dibuang, invarian 13', lulus: 'invarian 13 menangkap prop rosak (dibuktikan)'}
+  F8: {status: SELESAI, bukti: 'LEMBARAN_WATAK_B1.md 20,242 bait, 10 blok', lulus: 'semua 10 ada lajur VETO'}
+  F9: {status: BELUM, sebab: 'menunggu kelulusan pengarang atas F8'}
+  F10: {status: SELESAI, bukti: 'laporan F10; LIMA modul V16 HIDUP', lulus: 'uji_v16_hidup 0 gagal'}
+  F11: {status: SELESAI}
+
+penemuan_penting:
+  - 'A1 menganggap lima fail V16� boleh diarkib. F10 membuktikan kelima-lima HIDUP: 24 rujukan import merentas 23 modul, semuanya diuji uji_regresi_v16. Tiada arkib dibuat — arkib akan merosakkan. Penjaga uji_v16_hidup ditambah.'
+  - 'Penemuan baharu: penyemak_syarat_pelaksanaan (bukan penyemak_syarat) ialah nama sebenar; ia wujud dan dipanggil 3 modul.'
+  - 'LOK-011 Klang diletak dalam folder KUALA_LUMPUR seperti diarah. Klang bukan KL (~40 km). Dicatat, tidak dibetulkan.'
+  - 'ATURAN_HORMAT: bahasa_diri_sendiri Habibah sebelum ini NULL, bukan sekadar tidak selaras. Diisi.'
+
+veto_tertunggu:
+  - 'Nama Anisah (rekaan saya) — boleh ubah'
+  - 'LOK-027 status DRAF menunggu kelulusan'
+  - 'Lembaran WATAK B1 menunggu kelulusan'
+
+backlog_p1:
+  - 'LOK-011 Klang dalam folder KUALA_LUMPUR'
+  - 'LOK-027 tiada dalam PEMETAAN_LOKASI (ditambah selepas dokumen dikunci)'
+
+pengesahan: {invarian: '13/13', pengesah: '49/0', uji_v16_hidup: '0 gagal', suite: 'akan dijalankan'}
