@@ -154,7 +154,13 @@ watak:
     status: diluluskan
     nota: medan intim kekal OFF untuk watak bawah 18
   ekonomi_rumah:
-    baki_tunai_asas: bergantung Nek Odah; saku kecil
-    hutang_sewa: milik; tiada sewa
-    status: VETO — rangka G12, angka anggaran
+    pendapatan_rm: 0
+    sumber: tanggungan Nek Odah
+    perbelanjaan_rm: 0
+    baki_rm: 0
+    hutang: tiada
+    kawasan: FELDA_JITRA
+    nota: Saku daripada Nek Odah bila perlu; tiada pendapatan sendiri sehingga kerja.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

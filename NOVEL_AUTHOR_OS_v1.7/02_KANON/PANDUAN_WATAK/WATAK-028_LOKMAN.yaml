@@ -36,4 +36,17 @@ watak:
     agama: solat tetapi longgar; jarang ke masjid selain Jumaat.
     status: VETO — cadangan G7
   laluan_jeti: Jeti Kuala Kedah, ~30 km dari Jitra; keluar selepas Maghrib, balik ~3 pagi. ANGGARAN jarak.
+  pekerjaan: Penjual ikan; keluar ke jeti Kuala Kedah malam, menjual di pasar pagi
+  sumber_pendapatan: untung harian tidak menentu
+  pekerjaan_status: cadangan — sebelum ini kosong/kabur
+  ekonomi_rumah:
+    pendapatan_rm: 650
+    sumber: jualan ikan; untung harian RM20-30
+    perbelanjaan_rm: 400
+    baki_rm: 250
+    hutang: tiada; rumah milik
+    kawasan: FELDA_JITRA
+    nota: Pendapatan paling tidak menentu; malam tidak keluar bermakna esok tiada wang.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Rozita)'

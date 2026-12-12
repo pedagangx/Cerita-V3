@@ -15,7 +15,7 @@ watak:
   - penghuni R042 (Blok 1/Lorong 1); mengunjungi R001 untuk rawatan
   - Jawi Peranakan Penang
   profil_dialek: peranakan-pulau-pinang
-  pekerjaan: janda
+  pekerjaan: Suri rumah sepenuh masa; menerima upah jahitan sekali-sekala
   stabil_rupa:
     buah_dada: besar, berat, kendur; puting besar, gelap — kontras dengan imej warak
     punggung: besar — sedap posisi dari belakang (B12)
@@ -161,15 +161,24 @@ watak:
     masjid; Ahad basuh kain besar.'
   rutin_status: VETO — cadangan G5
   pembeza:
-    teks: 'Habibah: penerima rawatan. Dia dibantu, bukan membantu dalam intim. Vokal: berhemah bertukar kasar bila
-      lepas. Bezanya daripada Nek Odah: Nek Odah mengarah.'
-    tanda: penerima-dibantu
-    sumber: G8 005-G
-    status: VETO
+    teks: Habibah menerima rawatan bertahun, jadi dia biasa dibantu dan tahu bila perlu berhenti. Dia berhemah sehingga
+      lepas, kemudian loghat Penang menebal. Dia tidak mengarah; dia memudahkan.
+    tanda: memudahkan-dibantu
+    beza_daripada: Nek Odah mengarah; Habibah menyediakan.
+    sumber: cadangan G8b
+    status: cadangan — pengarang pilih
   ekonomi_rumah:
-    baki_tunai_asas: harta pusaka Latiff; cukup
-    hutang_sewa: milik; tiada sewa
-    status: VETO — rangka G12, angka anggaran
+    pendapatan_rm: 250
+    sumber: upah jahitan + harta pusaka Latiff
+    perbelanjaan_rm: 300
+    baki_rm: -50
+    hutang: tiada; rumah milik
+    kawasan: FELDA_JITRA
+    nota: Defisit kecil ditampung harta pusaka; selepas nikah Jalil, nafkah masuk.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
+  sumber_pendapatan: jahitan baju kurung dan langsir, upah ikut tempahan
+  pekerjaan_status: cadangan — sebelum ini kosong/kabur
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — frame rawatan abaya->kemban->telanjang->dibalut kain;
   anal sendiri diminta+bayangkan Jalil+nama Jalil disebut+anal selepas faraj (kedua lubang penuh); subang berdenting;
   BENIH hint menantu Normah (subtle); RM2,000 bekal

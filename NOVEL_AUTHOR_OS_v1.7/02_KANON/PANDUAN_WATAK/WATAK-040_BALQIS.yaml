@@ -94,9 +94,10 @@ watak:
     status: VETO — tarikh cadangan, pengarang sahkan
     sumber: G1 005-G
   pembeza:
-    teks: 'Balqis: pemerhati, mahu tahu cara kerja, belum mahu nikah. Bezanya daripada Farah: dia mencatat, bukan
-      merancang.'
-    tanda: mahu-tahu
-    sumber: G8 005-G
-    status: VETO
+    teks: 'Balqis memerhati dan mencatat. Dia bertanya cara kerja, bukan masa depan: "macam mana awak tahu?" Dia
+      belum mahu nikah kerana masih mahu tahu.'
+    tanda: bertanya-cara-kerja
+    beza_daripada: Farah bertanya bila; Balqis bertanya bagaimana.
+    sumber: cadangan G8b
+    status: cadangan — pengarang pilih
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): keluarga (ibu, bapa, kakak, sepupu)'

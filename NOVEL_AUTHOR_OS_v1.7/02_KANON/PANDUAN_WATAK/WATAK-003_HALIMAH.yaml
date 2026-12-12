@@ -134,14 +134,21 @@ watak:
     besar; Jumaat pagi masjid; Ahad ziarah anak-anak. Anak-anak lelaki pulang hujung minggu.'
   rutin_status: VETO — cadangan G5
   pembeza:
-    teks: 'Halimah: doa terputus, lambat pecah, warak. Bezanya daripada Hashimah: Hashimah cepat bercakap dan mengukur;
-      Halimah berhenti separuh ayat untuk berdoa.'
-    tanda: doa-terputus
-    sumber: G8 005-G
-    status: VETO
+    teks: 'Halimah menyebut nama Allah di tengah ayat dan berhenti. Dia lambat pecah kerana setiap langkah mesti
+      diluluskan hati. Tangannya berhenti di dada sendiri bila terasa. Vokal: doa terputus.'
+    tanda: tangan-di-dada
+    beza_daripada: Hashimah tidak berhenti untuk berdoa; dia mengukur dan mengusik.
+    sumber: cadangan G8b
+    status: cadangan — pengarang pilih
   ekonomi_rumah:
-    baki_tunai_asas: hasil kebun kecil; ketat
-    hutang_sewa: milik; tiada sewa
-    status: VETO — rangka G12, angka anggaran
+    pendapatan_rm: 300
+    sumber: nafkah Megat RM300/bulan
+    perbelanjaan_rm: 260
+    baki_rm: 40
+    hutang: tiada; rumah milik
+    kawasan: FELDA_JITRA
+    nota: Ketat tetapi cukup; beras dan ayam beli sedikit-sedikit.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan dan dorongan_potensi dikemas kini (Megat poligami,
   corak bermalam)'

@@ -31,4 +31,17 @@ watak:
     merawat_jiran: tolong bila disuruh, bukan bila nampak.
     agama: solat bila teringat; berjudi dianggap biasa.
     status: VETO — cadangan G7
+  pekerjaan: Pekerja ladang harian; turun ke kebun ikut panggilan tauke
+  sumber_pendapatan: upah harian RM12-15; kerap tidak masuk kerja
+  pekerjaan_status: cadangan — sebelum ini kosong/kabur
+  ekonomi_rumah:
+    pendapatan_rm: 320
+    sumber: upah ladang harian RM12-15 × ~22 hari
+    perbelanjaan_rm: 180
+    baki_rm: 140
+    hutang: hutang judi tidak tetap (kadangkala baki habis)
+    kawasan: FELDA_JITRA
+    nota: Baki kelihatan besar tetapi sering lesap ke judi.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Naimah)'

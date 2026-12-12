@@ -55,7 +55,16 @@ watak:
     agama: kuat; mengaji malam, mengingatkan orang.
     status: VETO — cadangan G7
   ekonomi_rumah:
-    baki_tunai_asas: hasil kebun + upah; sederhana
-    hutang_sewa: milik; tiada sewa
-    status: VETO — rangka G12, angka anggaran
+    pendapatan_rm: 380
+    sumber: upah kebun dan kerja kampung
+    perbelanjaan_rm: 300
+    baki_rm: 80
+    hutang: tiada; rumah milik
+    kawasan: FELDA_JITRA
+    nota: Lelaki sederhana; berhati-hati dengan wang.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
+  pekerjaan: Pekerja kebun dan kerja kampung; menerima upah kerja getah dan sawit
+  sumber_pendapatan: upah harian; kerja tidak tetap
+  pekerjaan_status: cadangan — sebelum ini kosong/kabur
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin Habibah)'

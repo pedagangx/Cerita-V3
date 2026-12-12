@@ -5286,6 +5286,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md
+- id_dokumen: FAIL-10-UJIAN-UJI-EKONOMI-RUMAH-PY
+  laluan_fail: 10_UJIAN/uji_ekonomi_rumah.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-FORMULA-KLIMAKS-PY
   laluan_fail: 10_UJIAN/uji_formula_klimaks.py
   kelas_kandungan: UJIAN

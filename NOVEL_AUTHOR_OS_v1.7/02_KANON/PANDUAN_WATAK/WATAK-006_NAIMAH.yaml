@@ -14,7 +14,7 @@ watak:
   peranan:
   - kakak kandung Nazri
   profil_dialek: kedah
-  pekerjaan: isteri Salim (kaki judi)
+  pekerjaan: Penjual kuih di gerai pasar pagi Jitra, 6 hingga 10 pagi, Isnin hingga Sabtu
   stabil_rupa:
     buah_dada: penuh, berat susu, tegang; puting sederhana, gelap dari menyusu
     punggung: sederhana
@@ -101,13 +101,22 @@ watak:
     note_kuasa: Gerai itu miliknya; wang kuih ialah satu-satunya wang yang Salim tidak sentuh.
     status: VETO — cadangan G6
   pembeza:
-    teks: 'Naimah: mahu diingini oleh lelaki yang setia — Salim tidak setia. Bezanya daripada Wahida: Naimah tidak
-      mahu pergi, dia mahu Salim berubah.'
-    tanda: mahu-diingini
-    sumber: G8 005-G
-    status: VETO
+    teks: Naimah mahu DIINGINI oleh lelaki yang setia, kerana Salim tidak setia. Dia membawa pulang kuih dan meletakkannya
+      tanpa kata, menunggu diperhatikan.
+    tanda: meletak-kuih-tanpa-kata
+    beza_daripada: Wahida tidak menunggu diperhatikan; dia keluar bekerja.
+    sumber: cadangan G8b
+    status: cadangan — pengarang pilih
   ekonomi_rumah:
-    baki_tunai_asas: untung gerai kuih; Salim ambil sebahagian
-    hutang_sewa: milik; tiada sewa
-    status: VETO — rangka G12, angka anggaran
+    pendapatan_rm: 400
+    sumber: untung gerai kuih
+    perbelanjaan_rm: 330
+    baki_rm: 70
+    hutang: hutang judi Salim (tidak tetap)
+    kawasan: FELDA_JITRA
+    nota: Wang kuih ialah tunai yang Salim jarang sentuh; sebab itu ia penting.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
+  sumber_pendapatan: gerai sendiri; kuih dibuat malam sebelumnya
+  pekerjaan_status: cadangan — sebelum ini kosong/kabur
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1971-08-20, dinamik 24→28, seks_dibuka 24'

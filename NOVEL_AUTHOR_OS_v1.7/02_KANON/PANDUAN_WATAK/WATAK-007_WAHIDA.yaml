@@ -100,14 +100,24 @@ watak:
     note_bapa: Haji Osman membenarkan dia belajar menjahit kerana ia dianggap kerja perempuan yang elok.
     status: VETO — cadangan G6
   pembeza:
-    teks: 'Wahida: melarikan diri ke kerja — jahitan, gerai kuih, rumah sendiri. Bezanya daripada Naimah: Naimah
-      mahu diingini lelaki yang setia; Wahida mahu lolos.'
-    tanda: lolos-kerja
-    sumber: G8 005-G
-    status: VETO
+    teks: 'Wahida melarikan diri ke KERJA: jahitan, kuih, wang sendiri. Dia mahu punya sesuatu yang bukan milik
+      suami. Dalam intim dia mengejar kemahiran, bukan perasaan.'
+    tanda: mengejar-kemahiran
+    beza_daripada: Naimah mahu diingini; Wahida mahu mampu berdiri sendiri.
+    sumber: cadangan G8b
+    status: cadangan — pengarang pilih
   ekonomi_rumah:
-    baki_tunai_asas: elaun ayah; tiada pendapatan sendiri
-    hutang_sewa: milik Haji Osman
-    status: VETO — rangka G12, angka anggaran
+    pendapatan_rm: 0
+    sumber: elaun ayah RM5/hari bila keluar
+    perbelanjaan_rm: 0
+    baki_rm: 0
+    hutang: tiada; rumah Haji Osman
+    kawasan: FELDA_JITRA
+    nota: Tiada wang sendiri — salah satu sebab nikah tanpa cinta terasa seperti kurungan.
+    asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
+    status: cadangan — disentuh pengarang
+  pekerjaan: Belum bekerja; membantu ayah di rumah dan belajar menjahit
+  sumber_pendapatan: elaun harian daripada Haji Osman
+  pekerjaan_status: cadangan — sebelum ini kosong/kabur
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin, nikah Bahagian 2), keluarga
   bapa, seks_dibuka 21'
