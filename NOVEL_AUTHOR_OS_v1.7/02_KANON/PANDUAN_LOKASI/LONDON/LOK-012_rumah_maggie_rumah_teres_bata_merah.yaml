@@ -17,7 +17,7 @@ lokasi:
   - Katil besar cadar putih; bilik atas dengan bilik air sendiri (tab mandi dalam), tingkap menghadap jalan senyap
   - Maggie tinggal lantai bawah; Nazri sewa bilik atas
   pelan_lantai:
-    jumlah_bilik: 1
+    jumlah_bilik: 4
     susun_atur:
     - id: RT
       fungsi: ruang tamu
@@ -152,6 +152,53 @@ lokasi:
         ruang: BA1
       - nama: baldi
         ruang: BA1
+    - id: B2
+      fungsi: bilik Maggie (tuan rumah)
+      kedudukan: atas belakang kiri
+      tingkap: belakang
+      pintu: koridor
+      perabot:
+      - nama: katil dua
+        ruang: B2
+        keadaan: terpakai
+        fungsi: tidur tuan rumah
+      - nama: almari kayu
+        ruang: B2
+        keadaan: terpakai
+      - nama: kerusi berlengan
+        ruang: B2
+        keadaan: terpakai
+        ciri: kulit pecah di lengan
+    - id: B3
+      fungsi: bilik Sophia (studio lukisan)
+      kedudukan: atas hadapan kiri
+      tingkap: hadapan
+      pintu: koridor
+      perabot:
+      - nama: katil single
+        ruang: B3
+        keadaan: terpakai
+      - nama: easel
+        ruang: B3
+        ciri: kayu, cat kering bertompok
+      - nama: meja lukisan
+        ruang: B3
+        ciri: berbau minyak cat
+    - id: B4
+      fungsi: bilik sewa (Nazri, B2)
+      kedudukan: atas tengah
+      tingkap: koridor
+      pintu: koridor
+      perabot:
+      - nama: katil bujang
+        ruang: B4
+        keadaan: terpakai
+      - nama: meja kayu kecil
+        ruang: B4
+        keadaan: terpakai
+      - nama: almari papan
+        ruang: B4
+        keadaan: terpakai
   prop:
     ada:
     - nama: sofa kulit
@@ -294,44 +341,13 @@ lokasi:
     faktor: []
     nota: Tuan rumah di lantai bawah; dinding lama; jalan senyap tetapi berhampiran kampus
   fungsi_naratif:
-    jalan_cerita:
-      jalan_cerita:
-        jalan_cerita:
-          jalan_cerita:
-            jalan_cerita:
-              jalan_cerita:
-                jalan_cerita:
-                  jalan_cerita:
-                    jalan_cerita:
-                      jalan_cerita:
-                        jalan_cerita:
-                          jalan_cerita:
-                            jalan_cerita: pintu dibuka pelanggan Rabu → 'Selamat datang rumah' → rumah baharu Nazri
-                              (IM1)
-                          tema: null
-                          per_watak: {}
-                        tema: null
-                        per_watak: {}
-                      tema: null
-                      per_watak: {}
-                    tema: null
-                    per_watak: {}
-                  tema: null
-                  per_watak: {}
-                tema: null
-                per_watak: {}
-              tema: null
-              per_watak: {}
-            tema: null
-            per_watak: {}
-          tema: null
-          per_watak: {}
-        tema: null
-        per_watak: {}
-      tema: null
-      per_watak: {}
-    tema: null
-    per_watak: {}
+    jalan_cerita: Tuan rumah menerima penyewa. Pintu dibuka pada hari lawatan, 'Selamat datang rumah', dan bilik
+      sewa menjadi rumah baharu Nazri (IM1).
+    tema: rumah dikongsi; kawalan Maggie ke atas ruang
+    per_watak:
+      Maggie: memegang kunci dan peraturan rumah
+      Sophia: ruangnya sendiri ialah studio, bukan rumah
+      Nazri: penyewa; hak masuk terhad pada biliknya
   sejarah_kenangan:
   - 'CADANGAN: Maggie tinggal lantai bawah; Nazri sewa bilik atas'
   nota_penulisan_jangan:
@@ -339,3 +355,14 @@ lokasi:
   - Jangan tambah perabot yang tidak ada dalam pelan tanpa kemas kini pelan dahulu.
   - Jangan letak aksi intim di luar ruang yang disenaraikan (B1, BA1, RT) tanpa sebab naratif.
   status_migrasi: DISEMBER-LOK-001 diaplikasi 2026-12-11
+  bilik_dan_penghuni:
+  - ruang: B1
+    fasa_1_1996: —
+    nota: bilik utama asal; disemak semula
+    fasa_b2: bilik Maggie
+  - ruang: B2
+    fasa_b2: Maggie
+  - ruang: B3
+    fasa_b2: Sophia (studio)
+  - ruang: B4
+    fasa_b2: Nazri (sewa)

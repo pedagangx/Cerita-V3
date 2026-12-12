@@ -34,7 +34,7 @@ Kini 0 fakta pada 1 Mac, 2 fakta pada 1 Jun untuk Rozita.
 - `ASAS_KEADAAN` belum ditandatangan; pengesah melaporkan amaran.
 - `seragam_lokasi` pukal DIBEKUKAN.
 - Set emas mutu BELUM_DIISI; menunggu pengarang.
-- Ramadan: tarikh TIDAK_DISAHKAN di luar Julai 1996.
+- Ramadan 1996 SAH bermula ~19 Januari (bukan Julai; Julai 1996 tiada Ramadan). Ramadan 1416 bermula Jan 1996, Syawal ~18 Feb. Rujuk TAKWIM_KRONOLOGI. Ramadan berikutnya ~8 Jan 1997.
 - Rename lokasi §3/§4 belum.
 
 Keputusan ujian: `09_REKOD/LAPORAN_UJIAN.yaml`.

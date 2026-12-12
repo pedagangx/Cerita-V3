@@ -4208,8 +4208,26 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-KEPUTUSAN-TERTUNGGU-VA002-F-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/KEPUTUSAN-TERTUNGGU-VA002-F.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
 - id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LAPORAN-KEPADA-VENICE-005-CD-MD
   laluan_fail: 09_REKOD/AUDIT-VENICE/LAPORAN-KEPADA-VENICE-005-CD.md
+  kelas_kandungan: REKOD
+  kuasa_rujukan: REKOD
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 09_REKOD/AUDIT-SILANG-2026-12-12.yaml
+- id_dokumen: FAIL-09-REKOD-AUDIT-VENICE-LAPORAN-VA002-F-SEMAK-MD
+  laluan_fail: 09_REKOD/AUDIT-VENICE/LAPORAN-VA002-F-SEMAK.md
   kelas_kandungan: REKOD
   kuasa_rujukan: REKOD
   kitar_hayat: KONFIGURASI
@@ -5521,6 +5539,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/penyelesai_keadaan.py
+- id_dokumen: FAIL-10-UJIAN-UJI-PROP-CHEKHOV-PY
+  laluan_fail: 10_UJIAN/uji_prop_chekhov.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_LOKASI.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-REGRESI-V16-PY
   laluan_fail: 10_UJIAN/uji_regresi_v16.py
   kelas_kandungan: MODUL_V16
