@@ -1,6 +1,6 @@
 id_dokumen: TAKWIM-DUNIA-DRAF-v002
 versi: 0.0.2
-status: DRAF
+status: DISERAP
 kuasa_rujukan: KANON
 induk: 02_KANON/TAKWIM_KRONOLOGI.yaml
 asas: PERBINCANGAN-TAKWIM-2026-12-12 + keputusan pengarang
@@ -143,3 +143,6 @@ konvensyen:
   kampung_semasa_b2: Peristiwa Jitra masuk sebagai khabar surat/telefon dan bab kontras pendek, maksimum satu bab
     setiap julat besar. Watak Malaysia minimal dan tidak menjadi tumpuan.
   angka_fiksyen: Borang UPU, kemasukan IPTA, matrikulasi dan STPM ditanda fiksyen; tiada kewajipan sumber primer.
+nota_gantian: DISERAP ke 02_KANON/TAKWIM_DUNIA.yaml v1.0.0 (12 Dis 2026). Fail kanun itu satu-satunya sumber; fail
+  ini jejak perbincangan sahaja.
+diganti_oleh: 02_KANON/TAKWIM_DUNIA.yaml

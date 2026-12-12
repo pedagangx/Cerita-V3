@@ -1,6 +1,6 @@
 id_dokumen: KANUN-EKONOMI-T14-TIGA-DOMAIN
 versi: 0.0.2
-status: DRAF
+status: DISERAP
 kuasa_rujukan: KANON
 induk: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
 asas: T14 arahan pengarang 12 Dis 2026
@@ -129,3 +129,6 @@ takwim_1996:
     ramadan_1: '1996-01-19'
     syawal_1: '1996-02-18'
     keyakinan: sederhana — berasaskan kanun; perlu semakan
+nota_gantian: DISERAP ke 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml v2.0.0 (12 Dis 2026). Domain kesihatan,
+  kewangan dan perumahan sudah mendarat. Fail ini kekal sebagai jejak perbincangan sahaja.
+diganti_oleh: 02_KANON/PANDUAN_EKONOMI_DAN_KELAS_SOSIAL.yaml
