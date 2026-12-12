@@ -49,17 +49,19 @@ watak:
   peleraian: BELUM DIISI — diisi bila hubungan berakhir (sebab mesti ditunjukkan dalam prosa)
   lidah: Kedah, penyabar
   vokal_intim:
-    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
-    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    lelaki: rendah, jarang bercakap; arahan pendek dan nafas menahan
+    wanita: penyabar; senyap panjang, satu keluhan di hujung
     konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
-    status: CADANGAN A28 — semak pengarang
+    derivasi: daripada suara_penanda + psikologi_intim.brek_asas
+    status: derivasi A28 — semak pengarang
   kosa_intim_dialog:
     arah_penutur: wanita kepada lelaki, mengajak
     istilah:
     - makan buah
     - kerang
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
-    status: CADANGAN A28 — semak pengarang
+    status: CADANGAN — pengarang pilih domain sebelum B2
+    domain_kiasan_dicadang: kebun dan kerja tangan — petik, simpan, jaga
   isyarat_senyap: peluk lebih lama (doa selamat)
   kamera_lalai:
     jarak: dekat, dalam tubuh watak fokus

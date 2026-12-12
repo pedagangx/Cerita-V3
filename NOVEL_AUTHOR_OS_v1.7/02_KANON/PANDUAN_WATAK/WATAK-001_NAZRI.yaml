@@ -118,16 +118,18 @@ watak:
   lidah: Kedah utara, pendek, pemerhati
   vokal_intim:
     lelaki: —
-    wanita: 'CADANGAN: rendah, jarang mengerang, lebih pada nafas'
+    wanita: jarang mengerang; nafas menahan, geram pendek bila lepas kawalan
     konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
-    status: CADANGAN A28 — semak pengarang
+    derivasi: daripada suara_penanda + psikologi_intim.brek_asas
+    status: derivasi A28 — semak pengarang
   kosa_intim_dialog:
     arah_penutur: wanita kepada lelaki, mengajak
     istilah:
     - makan buah
     - kerang
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
-    status: CADANGAN A28 — semak pengarang
+    status: CADANGAN — pengarang pilih domain sebelum B2
+    domain_kiasan_dicadang: ilmu dan urut — istilah rawatan dipinjam untuk sentuhan
   isyarat_senyap: — (dia pencetus)
   kamera_lalai:
     jarak: dekat, dalam tubuh watak fokus

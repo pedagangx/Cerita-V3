@@ -90,17 +90,19 @@ watak:
     sumber: A25 DISEMBER-PENUNGGU-005-D
   lidah: Kedah, geram terpendam
   vokal_intim:
-    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
-    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    lelaki: rendah, jarang bercakap; arahan pendek dan nafas menahan
+    wanita: geram terpendam pecah jadi rungutan panjang; mengumpat perlahan
     konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
-    status: CADANGAN A28 — semak pengarang
+    derivasi: daripada suara_penanda + psikologi_intim.brek_asas
+    status: derivasi A28 — semak pengarang
   kosa_intim_dialog:
     arah_penutur: wanita kepada lelaki, mengajak
     istilah:
     - makan buah
     - kerang
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
-    status: CADANGAN A28 — semak pengarang
+    status: CADANGAN — pengarang pilih domain sebelum B2
+    domain_kiasan_dicadang: kedai dan wang — upah, hutang, bayar
   isyarat_senyap: 'erangan didengar Habibah — cemburu. Penggubagan: erangan didengar SEMASA sesi rawatan di R001,
     bukan dari rumah sendiri. Peta v6 (DISEMBER-PETA-FELDA-108): R003 (Rozita) dan R042 (Habibah) tidak bersebelahan
     — R003 20 m selatan R001, R042 330 m di blok 1. Kedua-dua wanita hadir semasa rawatan.'

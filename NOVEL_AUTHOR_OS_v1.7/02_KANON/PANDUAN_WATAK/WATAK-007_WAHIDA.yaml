@@ -49,15 +49,17 @@ watak:
   nikah_tarikh: 1996-11
   lidah: Kedah, muda mesra
   vokal_intim:
-    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
-    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    lelaki: rendah, jarang bercakap; arahan pendek dan nafas menahan
+    wanita: muda; gelak gugup dahulu, kemudian suara naik sendiri
     konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
-    status: CADANGAN A28 — semak pengarang
+    derivasi: daripada suara_penanda + psikologi_intim.brek_asas
+    status: derivasi A28 — semak pengarang
   kosa_intim_dialog:
     arah_penutur: OFF sehingga 18
     istilah: []
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
-    status: CADANGAN A28 — semak pengarang
+    status: CADANGAN — pengarang pilih domain sebelum B2
+    domain_kiasan_dicadang: sekolah dan rumah — pelajaran, tingkap, pintu
   isyarat_senyap: Menunggu di pintu dapur bila mendengar motosikal Nazri; membetulkan kain tanpa sebab
   kamera_lalai:
     jarak: dekat, dalam tubuh watak fokus

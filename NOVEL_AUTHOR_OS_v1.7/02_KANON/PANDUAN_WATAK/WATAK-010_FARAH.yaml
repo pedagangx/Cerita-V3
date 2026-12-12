@@ -92,15 +92,17 @@ watak:
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
   lidah: Kedah utara + BM sekolah, berani dalam diam
   vokal_intim:
-    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
-    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    lelaki: rendah, jarang bercakap; arahan pendek dan nafas menahan
+    wanita: berani dalam diam; arahan pendek, suara rendah dan rata
     konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
-    status: CADANGAN A28 — semak pengarang
+    derivasi: daripada suara_penanda + psikologi_intim.brek_asas
+    status: derivasi A28 — semak pengarang
   kosa_intim_dialog:
     arah_penutur: OFF sehingga 18
     istilah: []
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
-    status: CADANGAN A28 — semak pengarang
+    status: CADANGAN — pengarang pilih domain sebelum B2
+    domain_kiasan_dicadang: jalan dan motorsikal — laju, brek, belok
   isyarat_senyap: kehadiran Nazri + amalan ilmu; sentuhan ringan; pandangan lama; jalan bersebelahan; cuba pegang
     tangan Nazri sekilas
   kamera_lalai:

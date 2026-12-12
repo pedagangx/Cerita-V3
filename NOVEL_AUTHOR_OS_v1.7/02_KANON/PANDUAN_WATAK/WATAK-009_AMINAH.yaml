@@ -109,17 +109,19 @@ watak:
     sumber: A30 — dipindah daripada nota_pelabuhan_cerita
   lidah: BM baku guru, pendiam
   vokal_intim:
-    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
-    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    lelaki: rendah, jarang bercakap; arahan pendek dan nafas menahan
+    wanita: BM guru hilang jadi loghat; istighfar tercicir
     konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
-    status: CADANGAN A28 — semak pengarang
+    derivasi: daripada suara_penanda + psikologi_intim.brek_asas
+    status: derivasi A28 — semak pengarang
   kosa_intim_dialog:
     arah_penutur: wanita kepada lelaki, mengajak
     istilah:
     - makan buah
     - kerang
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
-    status: CADANGAN A28 — semak pengarang
+    status: CADANGAN — pengarang pilih domain sebelum B2
+    domain_kiasan_dicadang: agama dan maruah — halal, dosa, tutup aurat
   isyarat_senyap: bau Nazri di koridor; lalu dekat; tarik nafas dalam tanpa sedar; pusing cepat
   kamera_lalai:
     jarak: dekat, dalam tubuh watak fokus

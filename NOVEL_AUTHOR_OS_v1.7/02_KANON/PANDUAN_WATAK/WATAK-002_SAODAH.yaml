@@ -95,17 +95,19 @@ watak:
   nota_panggilan: Dalam prosa sentiasa "Nek Odah", bukan "Nek" sahaja.
   lidah: Kedah, berwibawa, peribahasa
   vokal_intim:
-    lelaki: 'CADANGAN: rendah, menahan nafas, ayat terputus'
-    wanita: 'CADANGAN: ikut temperamen; lihat psikologi_intim.brek_asas'
+    lelaki: rendah, jarang bercakap; arahan pendek dan nafas menahan
+    wanita: rendah dan terkawal; menegur di tengah, kemudian senyap
     konteks_akustik: ikut LOK adegan; lihat ciri_sensori lokasi
-    status: CADANGAN A28 — semak pengarang
+    derivasi: daripada suara_penanda + psikologi_intim.brek_asas
+    status: derivasi A28 — semak pengarang
   kosa_intim_dialog:
     arah_penutur: wanita kepada lelaki, mengajak
     istilah:
     - makan buah
     - kerang
     rujukan: 02_KANON/KOSA_DWIMAKNA_INTIM.yaml
-    status: CADANGAN A28 — semak pengarang
+    status: CADANGAN — pengarang pilih domain sebelum B2
+    domain_kiasan_dicadang: dapur dan bidan — buah, air, timang
   isyarat_senyap: sentuhan + bau lelaki muda; tubuh sendiri dijadikan alat latihan; jagaan selepas yang hormat
   kamera_lalai:
     jarak: dekat, dalam tubuh watak fokus
