@@ -3,217 +3,262 @@ versi_skema: 1.2.0
 sebagai_bagi: null
 senarai_watak:
   WATAK-001:
-    nama: Nazri
+    nama: Nazri bin Megat
     kelahiran_tarikh: '1978-02-28'
+    umur_pada_anchor_1996_04_28: 18
     umur_pada_1996_02_28: 18
     status: HIDUP
   WATAK-002:
-    nama: Saodah (dalam prosa sentiasa Nek Odah, bukan 'Nek' sahaja)
+    nama: Saodah binti Idris
     kelahiran_tarikh: '1928-01-12'
+    umur_pada_anchor_1996_04_28: 68
     umur_pada_1996_02_28: 68
     status: HIDUP
   WATAK-003:
-    nama: Rozita
-    kelahiran_tarikh: '1956-02-03'
-    umur_pada_1996_02_28: 40
+    nama: Halimah binti Haji Nordin
+    kelahiran_tarikh: '1952-04-08'
+    umur_pada_anchor_1996_04_28: 44
+    umur_pada_1996_02_28: 43
     status: HIDUP
   WATAK-004:
-    nama: Habibah
-    kelahiran_tarikh: '1949-03-21'
-    umur_pada_1996_02_28: 46
+    nama: Rozita binti Omar
+    kelahiran_tarikh: '1956-02-03'
+    umur_pada_anchor_1996_04_28: 40
+    umur_pada_1996_02_28: 40
     status: HIDUP
   WATAK-005:
-    nama: Halimah
-    kelahiran_tarikh: '1951-04-08'
-    umur_pada_1996_02_28: 44
+    nama: Habibah binti Kader
+    kelahiran_tarikh: '1950-03-21'
+    umur_pada_anchor_1996_04_28: 46
+    umur_pada_1996_02_28: 45
     status: HIDUP
   WATAK-006:
-    nama: Naimah
-    kelahiran_tarikh: '1967-05-15'
-    umur_pada_1996_02_28: 28
-    status: HIDUP
-  WATAK-007:
-    nama: Suraya
-    kelahiran_tarikh: '1971-06-07'
+    nama: Naimah binti Megat
+    kelahiran_tarikh: '1971-08-20'
+    umur_pada_anchor_1996_04_28: 24
     umur_pada_1996_02_28: 24
     status: HIDUP
-  WATAK-008:
-    nama: Wahida
+  WATAK-007:
+    nama: Wahida binti Haji Osman
     kelahiran_tarikh: '1976-07-19'
+    umur_pada_anchor_1996_04_28: 19
     umur_pada_1996_02_28: 19
     status: HIDUP
-  WATAK-009:
-    nama: Salina
-    kelahiran_tarikh: '1981-08-14'
-    umur_pada_1996_02_28: 14
-    status: HIDUP
-    gerbang_dewasa: BUKAN_DEWASA
-  WATAK-010:
-    nama: Normah
-    kelahiran_tarikh: '1980-09-25'
-    umur_pada_1996_02_28: 15
-    status: HIDUP
-    gerbang_dewasa: BUKAN_DEWASA
-  WATAK-011:
-    nama: Margaret Harrington
-    kelahiran_tarikh: '1959-10-06'
-    umur_pada_1996_02_28: 36
-    status: HIDUP
-  WATAK-012:
-    nama: Sophia Clarke
-    kelahiran_tarikh: '1962-11-28'
-    umur_pada_1996_02_28: 33
-    status: HIDUP
-  WATAK-013:
-    nama: Angela Okonkwo
-    kelahiran_tarikh: '1960-12-09'
-    umur_pada_1996_02_28: 35
-    status: HIDUP
-  WATAK-014:
-    nama: Yuki Tanaka
-    kelahiran_tarikh: '1977-01-23'
-    umur_pada_1996_02_28: 19
-    status: HIDUP
-  WATAK-015:
-    nama: Clarissa Tan
-    kelahiran_tarikh: '1976-02-11'
-    umur_pada_1996_02_28: 20
-    status: HIDUP
-  WATAK-016:
-    nama: Natalie Goh
-    kelahiran_tarikh: '1972-03-04'
-    umur_pada_1996_02_28: 23
-    status: HIDUP
-  WATAK-017:
-    nama: Roslina binti Ahmad
-    kelahiran_tarikh: '1957-04-30'
-    umur_pada_1996_02_28: 38
-    status: HIDUP
-  WATAK-018:
-    nama: Nur Amirah binti Razali
-    kelahiran_tarikh: '1974-05-22'
-    umur_pada_1996_02_28: 21
-    status: HIDUP
-  WATAK-019:
-    nama: Datin Mariana
-    kelahiran_tarikh: '1951-06-16'
-    umur_pada_1996_02_28: 44
-    status: HIDUP
-  WATAK-020:
-    nama: Megat
-    kelahiran_tarikh: '1945-07-02'
-    umur_pada_1996_02_28: 50
-    status: HIDUP
-  WATAK-021:
-    nama: Haji Nordin
-    kelahiran_tarikh: '1922-08-05'
-    umur_pada_1996_02_28: 73
-    status: MENINGGAL
-    tarikh_meninggal: 1988-09
-    nota: Rujukan sahaja — tidak boleh hadir dalam adegan selepas tarikh ini.
-  WATAK-022:
-    nama: Dato' Razali
-    kelahiran_tarikh: '1942-09-13'
-    umur_pada_1996_02_28: 53
-    status: HIDUP
-  WATAK-023:
-    nama: Salim
-    kelahiran_tarikh: '1957-10-26'
-    umur_pada_1996_02_28: 38
-    status: HIDUP
-  WATAK-024:
-    nama: Najmuddin
-    kelahiran_tarikh: '1969-11-04'
-    umur_pada_1996_02_28: 26
-    status: HIDUP
-  WATAK-025:
-    nama: Najmi
-    kelahiran_tarikh: '1972-12-17'
-    umur_pada_1996_02_28: 23
-    status: HIDUP
-  WATAK-026:
-    nama: Lokman
-    kelahiran_tarikh: '1954-01-31'
-    umur_pada_1996_02_28: 42
-    status: HIDUP
-  WATAK-027:
-    nama: Marcus Lim
-    kelahiran_tarikh: '1974-02-27'
-    umur_pada_1996_02_28: 22
-    status: HIDUP
-  WATAK-028:
-    nama: Faridah
-    kelahiran_tarikh: '1965-03-10'
-    umur_pada_1996_02_28: 30
-    status: HIDUP
-  WATAK-029:
-    nama: Hafiz
-    kelahiran_tarikh: '1975-04-18'
-    umur_pada_1996_02_28: 20
-    status: HIDUP
-  WATAK-030:
-    nama: Jalil
-    kelahiran_tarikh: '1966-05-09'
-    umur_pada_1996_02_28: 29
-    status: HIDUP
-  WATAK-031:
-    nama: Hashimah
-    kelahiran_tarikh: '1953-06-24'
-    umur_pada_1996_02_28: 42
-    status: HIDUP
-  WATAK-032:
-    nama: Aisyah
-    kelahiran_tarikh: '1972-07-12'
-    umur_pada_1996_02_28: 23
-    status: HIDUP
-  WATAK-033:
-    nama: Balqis
-    kelahiran_tarikh: '1976-08-30'
-    umur_pada_1996_02_28: 19
-    status: HIDUP
-  WATAK-034:
-    nama: Rashid
-    kelahiran_tarikh: '1948-09-06'
-    umur_pada_1996_02_28: 47
-    status: HIDUP
-  WATAK-035:
-    nama: Aminah binti Ismail
-    kelahiran_tarikh: '1962-03-05'
-    umur_pada_1996_02_28: 33
-    status: HIDUP
-  WATAK-036:
-    nama: Farah binti Razak
-    kelahiran_tarikh: '1977-05-12'
-    umur_pada_1996_02_28: 18
-    status: HIDUP
-  WATAK-037:
+  WATAK-008:
     nama: Rohani binti Yusuf
     kelahiran_tarikh: '1964-06-18'
+    umur_pada_anchor_1996_04_28: 31
     umur_pada_1996_02_28: 31
     status: HIDUP
-  WATAK-038:
-    nama: Hajar
-    kelahiran_tarikh: '1985-07-20'
-    umur_pada_1996_02_28: 10
+  WATAK-009:
+    nama: Aminah binti Ismail
+    kelahiran_tarikh: '1963-03-05'
+    umur_pada_anchor_1996_04_28: 33
+    umur_pada_1996_02_28: 32
     status: HIDUP
-    gerbang_dewasa: BUKAN_DEWASA
+  WATAK-010:
+    nama: Farah binti Razak
+    kelahiran_tarikh: '1977-05-12'
+    umur_pada_anchor_1996_04_28: 18
+    umur_pada_1996_02_28: 18
+    status: HIDUP
+  WATAK-011:
+    nama: Salina binti Salim
+    kelahiran_tarikh: '1981-12-05'
+    umur_pada_anchor_1996_04_28: 14
+    umur_pada_1996_02_28: 14
+    status: HIDUP
+  WATAK-012:
+    nama: Normah binti Latiff
+    kelahiran_tarikh: '1980-09-25'
+    umur_pada_anchor_1996_04_28: 15
+    umur_pada_1996_02_28: 15
+    status: HIDUP
+  WATAK-013:
+    nama: Margaret Harrington
+    kelahiran_tarikh: '1959-10-06'
+    umur_pada_anchor_1996_04_28: 36
+    umur_pada_1996_02_28: 36
+    status: HIDUP
+  WATAK-014:
+    nama: Sophia Clarke
+    kelahiran_tarikh: '1962-11-28'
+    umur_pada_anchor_1996_04_28: 33
+    umur_pada_1996_02_28: 33
+    status: HIDUP
+  WATAK-015:
+    nama: Nur Amirah binti Razali
+    kelahiran_tarikh: '1974-05-22'
+    umur_pada_anchor_1996_04_28: 21
+    umur_pada_1996_02_28: 21
+    status: HIDUP
+  WATAK-016:
+    nama: Roslina binti Ahmad
+    kelahiran_tarikh: '1961-09-17'
+    umur_pada_anchor_1996_04_28: 34
+    umur_pada_1996_02_28: 34
+    status: HIDUP
+  WATAK-017:
+    nama: Angela Okonkwo
+    kelahiran_tarikh: '1960-12-09'
+    umur_pada_anchor_1996_04_28: 35
+    umur_pada_1996_02_28: 35
+    status: HIDUP
+  WATAK-018:
+    nama: Yuki Tanaka
+    kelahiran_tarikh: '1977-01-23'
+    umur_pada_anchor_1996_04_28: 19
+    umur_pada_1996_02_28: 19
+    status: HIDUP
+  WATAK-019:
+    nama: Clarissa Tan
+    kelahiran_tarikh: '1976-02-11'
+    umur_pada_anchor_1996_04_28: 20
+    umur_pada_1996_02_28: 20
+    status: HIDUP
+  WATAK-020:
+    nama: Natalie Goh
+    kelahiran_tarikh: '1972-03-04'
+    umur_pada_anchor_1996_04_28: 24
+    umur_pada_1996_02_28: 23
+    status: HIDUP
+  WATAK-021:
+    nama: Nur Alia binti Razali
+    kelahiran_tarikh: '1971-08-15'
+    umur_pada_anchor_1996_04_28: 24
+    umur_pada_1996_02_28: 24
+    status: HIDUP
+  WATAK-022:
+    nama: Datin Mariana
+    kelahiran_tarikh: '1951-06-16'
+    umur_pada_anchor_1996_04_28: 44
+    umur_pada_1996_02_28: 44
+    status: HIDUP
+  WATAK-023:
+    nama: Hashimah binti Haji Nordin
+    kelahiran_tarikh: '1953-06-24'
+    umur_pada_anchor_1996_04_28: 42
+    umur_pada_1996_02_28: 42
+    status: HIDUP
+  WATAK-024:
+    nama: Najmuddin bin Megat
+    kelahiran_tarikh: '1973-08-14'
+    umur_pada_anchor_1996_04_28: 22
+    umur_pada_1996_02_28: 22
+    status: HIDUP
+  WATAK-025:
+    nama: Najmi bin Megat
+    kelahiran_tarikh: '1975-06-30'
+    umur_pada_anchor_1996_04_28: 20
+    umur_pada_1996_02_28: 20
+    status: HIDUP
+  WATAK-026:
+    nama: Suraya binti Hassan
+    kelahiran_tarikh: '1971-06-07'
+    umur_pada_anchor_1996_04_28: 24
+    umur_pada_1996_02_28: 24
+    status: HIDUP
+  WATAK-027:
+    nama: Salim bin Ujang
+    kelahiran_tarikh: '1957-10-26'
+    umur_pada_anchor_1996_04_28: 38
+    umur_pada_1996_02_28: 38
+    status: HIDUP
+  WATAK-028:
+    nama: Lokman bin Rahim
+    kelahiran_tarikh: '1954-01-31'
+    umur_pada_anchor_1996_04_28: 42
+    umur_pada_1996_02_28: 42
+    status: HIDUP
+  WATAK-029:
+    nama: Jalil bin Taib
+    kelahiran_tarikh: '1947-05-11'
+    umur_pada_anchor_1996_04_28: 48
+    umur_pada_1996_02_28: 48
+    status: HIDUP
+  WATAK-030:
+    nama: Rashid bin Manaf
+    kelahiran_tarikh: '1948-09-06'
+    umur_pada_anchor_1996_04_28: 47
+    umur_pada_1996_02_28: 47
+    status: HIDUP
+  WATAK-031:
+    nama: Hafiz bin Azman
+    kelahiran_tarikh: '1975-04-18'
+    umur_pada_anchor_1996_04_28: 21
+    umur_pada_1996_02_28: 20
+    status: HIDUP
+  WATAK-032:
+    nama: Megat bin Iskandar
+    kelahiran_tarikh: '1945-07-02'
+    umur_pada_anchor_1996_04_28: 50
+    umur_pada_1996_02_28: 50
+    status: HIDUP
+  WATAK-033:
+    nama: Faridah binti Hamid
+    kelahiran_tarikh: '1965-03-10'
+    umur_pada_anchor_1996_04_28: 31
+    umur_pada_1996_02_28: 30
+    status: HIDUP
+  WATAK-034:
+    nama: Haji Nordin
+    kelahiran_tarikh: '1922-08-05'
+    umur_pada_anchor_1996_04_28: 73
+    umur_pada_1996_02_28: 73
+    status: HIDUP
+  WATAK-035:
+    nama: Haji Osman
+    kelahiran_tarikh: '1939-03-14'
+    umur_pada_anchor_1996_04_28: 57
+    umur_pada_1996_02_28: 56
+    status: HIDUP
+  WATAK-036:
+    nama: Marcus Lim
+    kelahiran_tarikh: '1974-02-27'
+    umur_pada_anchor_1996_04_28: 22
+    umur_pada_1996_02_28: 22
+    status: HIDUP
+  WATAK-037:
+    nama: Dato' Razali
+    kelahiran_tarikh: '1942-09-13'
+    umur_pada_anchor_1996_04_28: 53
+    umur_pada_1996_02_28: 53
+    status: HIDUP
+  WATAK-038:
+    nama: Aisyah
+    kelahiran_tarikh: '1972-07-12'
+    umur_pada_anchor_1996_04_28: 23
+    umur_pada_1996_02_28: 23
+    status: HIDUP
   WATAK-039:
-    nama: Zamri
+    nama: Zamri bin Samad
     kelahiran_tarikh: '1969-02-11'
+    umur_pada_anchor_1996_04_28: 27
     umur_pada_1996_02_28: 27
     status: HIDUP
-derivasi: selesai_tahun(kanon_kelahiran_tarikh, sasaran_adegan_mula_pada)
+  WATAK-040:
+    nama: Balqis
+    kelahiran_tarikh: '1976-08-30'
+    umur_pada_anchor_1996_04_28: 19
+    umur_pada_1996_02_28: 19
+    status: HIDUP
+  WATAK-041:
+    nama: Hajar binti Zulkifli
+    kelahiran_tarikh: '1985-07-20'
+    umur_pada_anchor_1996_04_28: 10
+    umur_pada_1996_02_28: 10
+    status: HIDUP
+derivasi: selesai_tahun(kanon_kelahiran_tarikh, sasaran_adegan_mula_pada); anchor 1996-04-28
 manual_umur_pengecualian: DILARANG
 dewasa_keintiman_minimum: 18
 dasar_tidak_diketahui_umur: BLOK_DEWASA_ADEGAN
-nota_seeding: Diisi 29 Nov 2026 daripada `kelahiran_tarikh` dalam 02_KANON/PANDUAN_WATAK/. Umur dikira pada tarikh
-  sauh cerita 1996-02-28. Jangan tulis umur secara manual — ubah `kelahiran_tarikh` dan jalankan semula pengiraan.
+nota_seeding: Dijana semula 12 Dis 2026 (A16) daripada kelahiran_tarikh dosier, anchor 1996-04-28. Jangan tulis
+  umur manual — ubah kelahiran dan jalankan semula.
 penyesuai_versi:
-  versi_skema: 1.0.0
-  nota: Rekod di bawah kekal bertandatangan. Kunci memakai penomboran LAMA. Baca melalui peta_baharu. Jangan tulis
-    semula rekod.
-  asas: A13 DISEMBER-PENUNGGU-005-C
-  ganti_dengan: Peta ini hanya bacaan; bila pengarang meluluskan, tulis semula bolehlah dibuat.
+  versi_skema: 1.1.0
+  nota: Kunci rekod kini penomboran BAHARU dan diselaraskan dengan dosier. Peta_baharu ialah peta SEJARAH lama->baru;
+    jangan buang, ia menerangkan rekod 29 Nov.
+  asas: A16 diperluas, DISEMBER-PENUNGGU-005-C
   peta_baharu:
     WATAK-001: WATAK-001
     WATAK-002: WATAK-002
@@ -254,6 +299,9 @@ penyesuai_versi:
     WATAK-037: WATAK-008
     WATAK-038: WATAK-041
     WATAK-039: WATAK-039
-  hilang_dalam_rekod_lama:
-  - WATAK-040
-  - WATAK-041
+  hilang_dalam_rekod_lama: []
+  ditambah:
+    WATAK-021: Alia — tiada dalam rekod lama
+    WATAK-035: Haji Osman — tiada dalam rekod lama
+  nombor_lama_tiada: 040 dan 041 memang tidak wujud dalam rekod lama; bukan hilang
+anchor_umur: '1996-04-28'

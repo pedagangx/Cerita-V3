@@ -174,7 +174,7 @@ senarai_watak:
     peranan:
     - kakak Amirah (WATAK-015)
     - anak sulung keluarga Dato' Razali (WATAK-037) dan Datin Mariana (WATAK-022)
-    - SUDAH BERTUNANG dengan pilihan keluarga (diluluskan pengarang 29 Nov 2026; nama tunang belum ditetapkan)
+    - SUDAH BERTUNANG dengan Asyraf bin Dato' Sufian, pilihan keluarga (diluluskan pengarang 29 Nov 2026)
     - potensi kekasih Nazri — dirancang kemudian
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-021_NUR_ALIA_BINTI_RAZALI.yaml
   WATAK-022:
@@ -238,7 +238,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-028_LOKMAN.yaml
   WATAK-029:
     nama_penuh: Jalil bin Taib
-    nama_panggilan: null
+    nama_panggilan: Pak Jalil
     kelas: TAMBAHAN
     peranan:
     - bakal suami Habibah (~Julai 1996)
@@ -272,7 +272,7 @@ senarai_watak:
     laluan_fail: 02_KANON/PANDUAN_WATAK/WATAK-032_MEGAT.yaml
   WATAK-033:
     nama_penuh: Faridah binti Hamid
-    nama_panggilan: null
+    nama_panggilan: Mak Cik Faridah
     kelas: PENTING
     peranan:
     - isteri kedua Megat

@@ -5204,6 +5204,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 10_UJIAN/jalankan_ujian.py
+- id_dokumen: FAIL-10-UJIAN-UJI-UMUR-DOSIER-PY
+  laluan_fail: 10_UJIAN/uji_umur_dosier.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml
 - id_dokumen: FAIL-11-ALAT-ADAPTER-V16-PY
   laluan_fail: 11_ALAT/adapter_v16.py
   kelas_kandungan: MODUL_V16

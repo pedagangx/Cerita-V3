@@ -99,6 +99,7 @@ LALAI_METADATA = {
     '10_UJIAN/uji_masa_lerai.py': ('UJIAN', 'SISTEM', ['11_ALAT/bina_pakej_kanon.py']),
     '10_UJIAN/uji_penyelesai_keadaan.py': ('UJIAN', 'SISTEM', ['11_ALAT/penyelesai_keadaan.py']),
     '10_UJIAN/GOLD_SET_MUTU.yaml': ('UJIAN', 'SISTEM', ['03_GAYA/PANDUAN_PROSA_V170.md']),
+    '10_UJIAN/uji_umur_dosier.py': ('UJIAN', 'SISTEM', ['05_KEADAAN/KEADAAN_UMUR_DAN_PERINGKAT_KEHIDUPAN.yaml']),
     '10_UJIAN/uji_invarian.py': ('UJIAN', 'SISTEM', ['00_KAWALAN/DAFTAR_FAIL.yaml']),
     '00_KAWALAN/SKEMA_MANIFEST_SHA256.yaml': ('KAWALAN', 'SISTEM', ['10_UJIAN/uji_invarian.py']),
     '09_REKOD/WP0_SEMAKAN_TANDA.yaml': ('REKOD', 'PROJEK', ['11_ALAT/audit_lokasi.py']),
