@@ -42,12 +42,8 @@ watak:
   keluarga:
     ibu: Hashimah (WATAK-023)
     bapa: Rashid (WATAK-030)
-    kakak: Aisyah (WATAK-038)
-    sepupu:
-    - Nazri (WATAK-001)
-    - Naimah (WATAK-006)
-    - Najmuddin (WATAK-024)
-    - Najmi (WATAK-025)
+    adik_beradik: Aisyah (WATAK-038)
+    nota: Sepupu kepada Nazri; ibu saudara/mak saudara hubungan.
   peranan_dalam_cerita:
   - Mata yang memerhati — dia yang paling mungkin perasan apa yang berlaku di rumah ini.
   - 'Penceroboh dia sendiri: dia memulakan, Nazri kalah kawalan.'

@@ -49,4 +49,7 @@ watak:
     nota: Pendapatan paling tidak menentu; malam tidak keluar bermakna esok tiada wang.
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
     status: cadangan — disentuh pengarang
+  keluarga:
+    isteri: Rozita (WATAK-004)
+    nota: Terlalu percaya; tidak bertanya. Anak-anak tidak disenaraikan nama.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (berkahwin Rozita)'

@@ -128,5 +128,8 @@ watak:
   ekonomi_rumah:
     nota: Kerani institut memandu RM550; tambah pendapatan rumah Megat.
     status: MUKTAMAD — pengarang (angka gaji)
+  keluarga:
+    suami: Megat (WATAK-032) — isteri kedua
+    nota: Dikahwini kemudian; tinggal di Taman Bersatu.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): peranan, profil_dialek, psikologi_intim, perancangan_intim,
   tempat_tinggal'

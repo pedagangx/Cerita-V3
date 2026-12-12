@@ -1651,6 +1651,15 @@ senarai_fail:
   - 00_KAWALAN/DAFTAR_LALUAN.yaml
   - 04_ENJIN/04_ENJIN_HUBUNGAN.yaml
   - 04_ENJIN/DEWASA_01_ENJIN_KELAYAKAN_DAN_PERSETUJUAN.yaml
+- id_dokumen: FAIL-02-KANON-PETA-NASAB-MD
+  laluan_fail: 02_KANON/PETA_NASAB.md
+  kelas_kandungan: KANON
+  kuasa_rujukan: KANON
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PETA_HUBUNGAN_KELUARGA.yaml
 - id_dokumen: FAIL-02-KANON-PETA-PENEMPATAN-FELDA-YAML
   laluan_fail: 02_KANON/PETA_PENEMPATAN_FELDA.yaml
   kelas_kandungan: KANON
@@ -5367,6 +5376,15 @@ senarai_fail:
   boleh_diubah: false
   dirujuk_oleh:
   - 11_ALAT/bina_pakej_kanon.py
+- id_dokumen: FAIL-10-UJIAN-UJI-NASAB-PY
+  laluan_fail: 10_UJIAN/uji_nasab.py
+  kelas_kandungan: UJIAN
+  kuasa_rujukan: SISTEM
+  kitar_hayat: KONFIGURASI
+  dasar_bacaan: LALAI
+  boleh_diubah: false
+  dirujuk_oleh:
+  - 02_KANON/PANDUAN_WATAK.yaml
 - id_dokumen: FAIL-10-UJIAN-UJI-NEGATIF-WP10-PY
   laluan_fail: 10_UJIAN/uji_negatif_wp10.py
   kelas_kandungan: UJIAN

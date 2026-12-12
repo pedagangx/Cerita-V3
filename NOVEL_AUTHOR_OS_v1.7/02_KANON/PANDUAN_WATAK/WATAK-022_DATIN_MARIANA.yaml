@@ -70,4 +70,9 @@ watak:
   keadaan_jiwa:
     ringkas: Terhormat di luar, sepi di dalam. Suami sibuk dan sering keluar daerah. Perkahwinan lama tanpa belaian.
     status: cadangan
+  keluarga:
+    suami: Dato' Razali (WATAK-037)
+    anak:
+    - Amirah (WATAK-015)
+    - Alia (WATAK-021)
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

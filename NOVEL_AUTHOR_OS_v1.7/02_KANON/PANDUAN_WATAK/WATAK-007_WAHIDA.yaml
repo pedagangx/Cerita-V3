@@ -65,7 +65,8 @@ watak:
     jarak: dekat, dalam tubuh watak fokus
     keadaan: 'KONTRAK_NARATIF: kamera dua stesen semasa intim; putaran di sempadan detik'
     status: derivasi KONTRAK
-  luka_batin: Perkahwinan yang tidak pernah dia mahu; kasih sayang hanya hormat
+  luka_batin: Ibu meninggal; bapa sibuk dengan masjid dan kematian itu tidak pernah dibincangkan. Dia belajar berdiri
+    sendiri terlalu awal dan menyangka dirinya tidak layak ditunggu.
   temperamen_risiko: Berani bila suami tiada, berundur bila suami balik; tidak pernah mahu ditangkap basah
   corak_selepas_adegan: subur → pancut luar
   keinginan_plot: CADANGAN
@@ -90,8 +91,9 @@ watak:
     status: MUKTAMAD — subur (pengarang)
     sumber: G1 005-G
   rutin_mingguan: Setiap hari selepas Zohor hingga Asar (selepas pelajar balik sekolah) mengajar mengaji dan fardhu
-    ain di masjid, kecuali Sabtu. Sabtu pagi usrah di masjid hingga Zohor.
-  rutin_status: MUKTAMAD — pengarang 12 Dis 2026
+    ain kepada kanak-kanak kampung di masjid, kecuali Sabtu. Pagi Sabtu usrah di masjid hingga Zohor. Selebihnya
+    di rumah bapa, membantu kerja rumah.
+  rutin_status: MUKTAMAD — pengarang, keadaan B1 (belum berkahwin)
   kehidupan_bukan_seks:
     harian_pranikah: Membantu ayah di rumah; Selasa dan Khamis petang belajar menjahit dengan Hashimah (WATAK-023)
       — menghubungkan dua keluarga.
@@ -100,10 +102,12 @@ watak:
     note_bapa: Haji Osman membenarkan dia belajar menjahit kerana ia dianggap kerja perempuan yang elok.
     status: VETO — cadangan G6
   pembeza:
-    teks: 'Wahida melarikan diri ke KERJA: jahitan, kuih, wang sendiri. Dia mahu punya sesuatu yang bukan milik
-      suami. Dalam intim dia mengejar kemahiran, bukan perasaan.'
+    teks: 'Wahida melarikan diri ke KERJA dan ke masjid: mengaji, kelas fardhu ain, jahitan, kuih. Dia mahu punya
+      sesuatu yang bukan milik sesiapa. Dalam intim dia mengejar kemahiran, bukan perasaan — dia mahu tahu cara,
+      bukan mahu dipuji.'
     tanda: mengejar-kemahiran
-    beza_daripada: Naimah mahu diingini; Wahida mahu mampu berdiri sendiri.
+    beza_daripada: Naimah mahu diingini; Wahida mahu mampu berdiri sendiri. Naimah menunggu diperhatikan; Wahida
+      keluar bekerja.
     sumber: cadangan G8b
     status: cadangan — pengarang pilih
   ekonomi_rumah:
@@ -115,24 +119,32 @@ watak:
     hutang: tiada; rumah milik
     kawasan: FELDA_JITRA
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: Apabila berkahwin dengan Najmi, pendapatan isi rumah bertambah.
-    status: cadangan — pengarang semak angka
+    nota: 'B1: bergantung pada elaun imam bapa. Selepas nikah B2, pendapatan isi rumah bertambah daripada upah ladang
+      Najmuddin.'
+    status: cadangan — angka B1
   pekerjaan: Mengajar mengaji dan kelas fardhu ain kepada kanak-kanak kampung di masjid
   sumber_pendapatan: Elaun daripada bapa (Haji Osman), imam masjid
   pekerjaan_status: MUKTAMAD — pengarang 12 Dis 2026
   keadaan_hati:
     terpaut: Terpaut pada Nazri, tidak sempat memberitahu kerana malu; Nazri sudah berangkat ke London.
-    perangkap: Ditangkap khalwat oleh bapanya sendiri dan dikahwinkan dengan Najmi (WATAK-025). Mereka sebenarnya
-      tidak berbuat apa-apa — hanya menerima makanan yang dihantar Halimah melalui Najmi.
+    perangkap: BELUM berlaku pada B1. Ditangkap khalwat oleh bapanya sendiri dan dikahwinkan dengan Najmuddin (WATAK-024,
+      abang sulung Nazri) pada Bahagian 2. Pada B1 mereka hanya jiran; Halimah menghantar makanan melalui Najmuddin.
     belah_hati: 'Separuh suka: dapat masuk keluarga Megat dan Halimah yang banyak membantu dia dan bapa selepas
       kematian ibu. Sebahagian lagi kecewa kerana suaminya bukan Nazri.'
     kecewa_lain: Kecewa kerana dikahwinkan melalui tangkapan khalwat sedangkan mereka tidak bersalah.
-    status: MUKTAMAD — pengarang
+    status: MUKTAMAD — belum berkahwin pada B1 (pengarang)
+    suami: Najmuddin bin Megat (WATAK-024) — hanya selepas nikah B2
+    jiran: Najmuddin ialah jiran; mereka bertemu di rumah Halimah dan di masjid. Kedekatan itu yang menjadi asas
+      tangkapan khalwat kemudian.
   keluarga:
     bapa:
       nama: Haji Osman bin Salleh (WATAK-035)
       kerja: Imam Masjid Al-Awab (LOK-005)
       pendapatan: Elaun Jabatan Agama Islam Kedah + sumbangan doa/tahlil/solat jenazah
     ibu: Meninggal dunia; selepas itu keluarga Megat dan Halimah banyak membantu.
+    suami: Najmuddin (WATAK-024) — bakal, B2
+  status_b1: BELUM BERKAHWIN. Hanya jiran kepada keluarga Megat. Tinggal dengan bapa, Haji Osman. Nikah dengan Najmuddin
+    berlaku Bahagian 2.
+  luka_batin_status: cadangan — sesuai keadaan B1
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (bakal berkahwin, nikah Bahagian 2), keluarga
   bapa, seks_dibuka 21'

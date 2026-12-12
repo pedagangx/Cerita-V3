@@ -57,6 +57,8 @@ LALAI_METADATA = {
     '10_UJIAN/uji_yaml_sah.py': ('UJIAN', 'SISTEM', ['02_KANON/JENIS_BAB.yaml']),
     '10_UJIAN/uji_rutin_pelaku.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '10_UJIAN/uji_ekonomi_rumah.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
+    '10_UJIAN/uji_nasab.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
+    '02_KANON/PETA_NASAB.md': ('KANON', 'KANON', ['02_KANON/PETA_HUBUNGAN_KELUARGA.yaml']),
     '10_UJIAN/uji_vokal_beza.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '10_UJIAN/uji_pembeza.py': ('UJIAN', 'SISTEM', ['02_KANON/PANDUAN_WATAK.yaml']),
     '02_KANON/ATURAN_HORMAT.yaml': ('KANON', 'KANON', ['02_KANON/PANDUAN_WATAK.yaml', '10_UJIAN/uji_hormat.py']),

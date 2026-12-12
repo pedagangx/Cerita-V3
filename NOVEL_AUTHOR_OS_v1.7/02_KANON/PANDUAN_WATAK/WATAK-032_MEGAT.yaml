@@ -80,4 +80,8 @@ watak:
     - Najmi
     - Naimah
     nota_anak: Ketiga-tiga sudah dewasa; Naimah sudah berkahwin.
+    isteri:
+    - Halimah (WATAK-003)
+    - Faridah (WATAK-033)
+    nota_isteri: Dua isteri. Halimah terbiar di Felda; Faridah di Taman Bersatu. Bukan perceraian.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): status_hubungan (poligami, corak bermalam)'
