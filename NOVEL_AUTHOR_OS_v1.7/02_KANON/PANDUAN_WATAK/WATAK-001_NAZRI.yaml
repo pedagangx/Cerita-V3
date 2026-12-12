@@ -178,4 +178,16 @@ watak:
   hubungan_darah_intim: Dengan nenek, kemudian ibu, kakak, dan tunang abang.
   ibu: Halimah (WATAK-003)
   bapa: Megat (WATAK-032)
+  ekonomi_london_gbp:
+    fasa: B2 dan seterusnya — hanya selepas tiba di London
+    biasiswa_mara_gbp: 520
+    makan_gbp: 170
+    pengangkutan_gbp: 45
+    buku_gbp: 30
+    baki_gbp: 275
+    sewa_bilik_gbp: 280
+    nota: Bekal MARA masuk bulanan; sewa bilik ditolak terus sebelum wang sampai. Baki £275 mesti menampung pakaian,
+      telefon dan kecemasan.
+    status: cadangan — perlu pengesahan pengarang
+    mata_wang: GBP
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

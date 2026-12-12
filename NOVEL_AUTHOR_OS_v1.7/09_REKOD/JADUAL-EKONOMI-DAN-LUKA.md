@@ -111,9 +111,9 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ### 010 Farah binti Razak
 - **Pekerjaan:** lepasan SPM 1995 — menunggu keputusan (7 Mac 1996); Tingkatan 6 Bawah mulai Mei 1996
 - **Pendapatan:** RM1300 · **Belanja:** RM950 · **Baki:** RM350 · **Kawasan:** Felda Sebelah
-- **Sumber:** Gaji pengurus felda bapa + jualan bahulu dan kerepek ibu
+- **Sumber:** Pendapatan KELUARGA (gaji pengurus bapa + jualan bahulu ibu), bukan pendapatan mutlak Farah
 - **Hutang:** ansuran kereta dan motorsikal
-- **Nota:** Pendapatan rumah paling tinggi antara rumah felda — bapa pengurus, bukan peneroka. Cabar pengarang: ini menjadikan Farah tidak setaraf dari segi kelas dengan yang lain.
+- **Nota:** Keluarga sederhana dan mampu, tetapi Farah tidak memegang wang. Setiap belanja perlu diminta — itu mengawal pergerakannya dan mengecilkan rasa bebasnya.
 - **Rutin:** Hari sekolah biasa; rutin anak dara kampung — membantu ibu di rumah, menemani ibu menjual bahulu, keluar dengan Fauzi bila dibenarkan.
 - **Luka batin:** Tinggal jauh di felda sebelah dan selalu menjadi orang terakhir yang tahu berita.
 - **Hubungan darah intim:** tiada
@@ -346,7 +346,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 ## London
 
 ### 013 Margaret Harrington
-- **Pekerjaan:** Pengarah Pelaburan di firma pengurusan aset antarabangsa terkemuka, City of London
+- **Pekerjaan:** Pengarah Pelaburan Kewangan di firma pengurusan aset antarabangsa terkemuka, City of London
 - **Pendapatan:** £4200 · **Belanja:** £2400 · **Baki:** £1800 · **Kawasan:** London
 - **Sumber:** Gaji dan bonus pengarah pelaburan £3,500 + sewa bilik £700
 - **Hutang:** ansuran rumah
@@ -357,11 +357,11 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 - **Tanda:** [ ] YA / [ ] TUKAR
 
 ### 014 Sophia Clarke
-- **Pekerjaan:** Kerja kreatif sambilan; tiada gaji tetap
-- **Pendapatan:** £400 · **Belanja:** £400 · **Baki:** £0 · **Kawasan:** London
-- **Sumber:** Elaun keluarga dan kerja kreatif sambilan
+- **Pekerjaan:** Pelukis; ada galeri kecil sendiri. Lukisan dibeli kolektor dan orang terkenal.
+- **Pendapatan:** £900 · **Belanja:** £700 · **Baki:** £200 · **Kawasan:** London
+- **Sumber:** Jualan lukisan kepada kolektor; komisen galeri
 - **Hutang:** tiada
-- **Nota:** Bersandar pada kekayaan keluarga dan Maggie; bukan miskin, tetapi tiada wang sendiri.
+- **Nota:** Pendapatan tidak tetap; bulan pameran tinggi, bulan kering kosong. Wang bukan masalah utama kerana keluarga bangsawan, tetapi dia mahu berdiri sendiri.
 - **Rutin:** Mengurus estet; Isnin-Jumaat urusan tanah; Sabtu equestrian; Ahad gereja.
 - **Luka batin:** Estet susut; dia mempertahankan rupa keluarga yang sudah tiada wang.
 - **Hubungan darah intim:** tiada
@@ -380,10 +380,10 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 
 ### 016 Roslina binti Ahmad
 - **Pekerjaan:** Atase Pendidikan (Counsellor) Pejabat MARA London — menjaga kebajikan dan keselamatan pelajar tajaan; pada masa sama mengikuti PhD di King's College dan bekerja sebagai Graduate Teaching Assistant
-- **Pendapatan:** £2200 · **Belanja:** £1450 · **Baki:** £750 · **Kawasan:** London
+- **Pendapatan:** £2200 · **Belanja:** £1600 · **Baki:** £600 · **Kawasan:** London
 - **Sumber:** Gaji atase £1,900 + elaun dan biasiswa PhD + upah GTA £300
 - **Hutang:** tiada
-- **Nota:** Dua punca pendapatan; sara hidup London tinggi, baki sederhana.
+- **Nota:** Dua punca pendapatan. Kiriman anak £150 ialah perbelanjaan tetap yang tidak boleh dipotong; baki £600 untuk dirinya.
 - **Rutin:** Hari kerja di kampus; Sabtu ke Pejabat MARA memeriksa kes pelajar; Ahad sendiri di bilik.
 - **Luka batin:** Dua tahun berjauhan dengan suami; panggilan video menjadi pengganti dan pula menjadi punca rasa bersalah apabila ada lelaki yang benar-benar hadir.
 - **Hubungan darah intim:** tiada
@@ -477,6 +477,7 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 | 039 Zamri bin Samad | 1100 |
 | 030 Rashid bin Manaf | 900 |
 | 026 Suraya binti Hassan | 900 |
+| 014 Sophia Clarke | 900 |
 | 025 Najmi bin Megat | 780 |
 | 023 Hashimah binti Haji Nordin | 700 |
 | 005 Habibah binti Kader | 700 |
@@ -493,7 +494,6 @@ Lajur `Baki` dikira: pendapatan tolak perbelanjaan. Ujian `uji_ekonomi_rumah` me
 | 018 Yuki Tanaka | 450 |
 | 007 Wahida binti Haji Osman | 450 |
 | 024 Najmuddin bin Megat | 420 |
-| 014 Sophia Clarke | 400 |
 | 029 Jalil bin Taib | 380 |
 | 006 Naimah binti Megat | 350 |
 | 027 Salim bin Ujang | 320 |

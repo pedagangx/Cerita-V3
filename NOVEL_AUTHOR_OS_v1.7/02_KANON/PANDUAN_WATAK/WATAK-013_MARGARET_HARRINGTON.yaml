@@ -16,7 +16,7 @@ watak:
   - tuan rumah 190 Strand
   - pasangan Sophia
   profil_dialek: inggeris (British)
-  pekerjaan: Pengarah Pelaburan di firma pengurusan aset antarabangsa terkemuka, City of London
+  pekerjaan: Pengarah Pelaburan Kewangan di firma pengurusan aset antarabangsa terkemuka, City of London
   stabil_rupa:
     buah_dada: sederhana, kencang; puting sederhana
     punggung: sederhana
@@ -83,4 +83,7 @@ watak:
     wanita: mengarah, menuntut; gelak pendek bila menang
     konteks_akustik: 190 Strand; rumah bata merah, tangga kayu
     status: cadangan
+  jawatan_penuh: Pengarah, bukan jurubank biasa. Gaji, bonus dan status berbeza jauh daripada kakitangan bank biasa.
+  gaya_hidup: 'Tinggi: rumah Strand milik sendiri, kereta, makan di luar, cuti luar negara. Status datang daripada
+    jawatan, bukan sewa bilik.'
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

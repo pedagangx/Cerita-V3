@@ -13,8 +13,8 @@ watak:
   - dia
   peranan:
   - anak Duke
+  - pelukis dan pemilik galeri
   - pasangan Maggie
-  - kerja kreatif longgar
   profil_dialek: inggeris (British)
   stabil_rupa:
     buah_dada: sederhana, kencang, otot dada atletik; puting sederhana
@@ -53,7 +53,7 @@ watak:
     fasa_pada_anchor: pra_subur
     status: cadangan
     sumber: cadangan
-  pekerjaan: Kerja kreatif sambilan; tiada gaji tetap
+  pekerjaan: Pelukis; ada galeri kecil sendiri. Lukisan dibeli kolektor dan orang terkenal.
   pekerjaan_status: DILULUSKAN — pengarang 12 Dis 2026
   rutin_mingguan: Mengurus estet; Isnin-Jumaat urusan tanah; Sabtu equestrian; Ahad gereja.
   rutin_status: cadangan
@@ -61,19 +61,21 @@ watak:
     ringkas: Kelas tinggi tetapi estet susut; dia mempertahankan rupa.
     status: cadangan
   ekonomi_rumah:
-    pendapatan_gbp: 400
-    perbelanjaan_gbp: 400
-    baki_gbp: 0
+    pendapatan_gbp: 900
+    perbelanjaan_gbp: 700
+    baki_gbp: 200
     mata_wang: GBP
-    sumber: Elaun keluarga dan kerja kreatif sambilan
-    perbelanjaan: Keperluan peribadi; tinggal di rumah Maggie
+    sumber: Jualan lukisan kepada kolektor; komisen galeri
+    perbelanjaan: Bahan lukisan, galeri, keperluan peribadi
     hutang: tiada
     kawasan: LONDON
     asas_harga: London 1996; kadar RM4.10/£
-    nota: Bersandar pada kekayaan keluarga dan Maggie; bukan miskin, tetapi tiada wang sendiri.
-    status: DILULUSKAN — pengarang 12 Dis 2026
+    nota: Pendapatan tidak tetap; bulan pameran tinggi, bulan kering kosong. Wang bukan masalah utama kerana keluarga
+      bangsawan, tetapi dia mahu berdiri sendiri.
+    status: DILULUSKAN — pengarang
   luka_batin: Estet susut; dia mempertahankan rupa keluarga yang sudah tiada wang.
   luka_batin_status: cadangan G-luka
-  sumber_pendapatan: Elaun keluarga bangsawan + kerja kreatif sekali-sekala
+  sumber_pendapatan: Jualan lukisan; komisen galeri
   peraturan_seks: Berkongsi dan free-use selepas intim keempat; penjagaan selepas penting
+  catatan_gaya: Galeri ialah ruangnya sendiri, bukan ruang Maggie. Di situlah dia berani.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'

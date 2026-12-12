@@ -26,6 +26,13 @@ watak:
     tubuh: gempal profesional; 34C; peha tebal; sawo matang cerah
     bau: wangi pejabat dan kain Melayu; manis bila ghairah
     status: daripada fail lama, diringkaskan
+    kesan_beranak:
+      pinggul: melebar selepas bersalin; bukan lagi pinggul anak dara
+      perut: garis regang putih pudar di bawah pusat; kulit lembut longgar
+      dada: 34C kekal tetapi lebih turun dan berat; areola lebih gelap
+      luka: jahitan kecil episiotomi; kadang masih terasa bila diregang
+      otot_lantai_pelvik: longgar sedikit; dia tahu dan itu membuatnya lebih cemas pada awal
+      status: DILULUSKAN — pengarang 12 Dis 2026
   panggilan:
     naratif: Dr. Roslina
     umum: Dr. Roslina / Puan
@@ -58,8 +65,8 @@ watak:
     kala_panjang: 5 hari
     kitar: 28 hari
     fasa_pada_anchor: subur
-    status: cadangan — fasa subur
-    sumber: cadangan
+    status: DILULUSKAN — selepas bersalin, kembali teratur
+    sumber: pengarang 12 Dis 2026
   pekerjaan: Atase Pendidikan (Counsellor) Pejabat MARA London — menjaga kebajikan dan keselamatan pelajar tajaan;
     pada masa sama mengikuti PhD di King's College dan bekerja sebagai Graduate Teaching Assistant
   sumber_pendapatan: Gaji atase + elaun luar negara + biasiswa PhD + upah GTA
@@ -68,15 +75,16 @@ watak:
   rutin_status: cadangan
   ekonomi_rumah:
     pendapatan_gbp: 2200
-    perbelanjaan_gbp: 1450
-    baki_gbp: 750
+    perbelanjaan_gbp: 1600
+    baki_gbp: 600
     mata_wang: GBP
     sumber: Gaji atase £1,900 + elaun dan biasiswa PhD + upah GTA £300
-    perbelanjaan: Sewa bilik sendiri, makanan, pengangkutan London, kiriman kepada keluarga
+    perbelanjaan: Sewa bilik, makanan, pengangkutan London, kiriman kepada suami untuk nafkah anak £150 sebulan
     hutang: tiada
     kawasan: LONDON
     asas_harga: London 1996; kadar RM4.10/£
-    nota: Dua punca pendapatan; sara hidup London tinggi, baki sederhana.
+    nota: Dua punca pendapatan. Kiriman anak £150 ialah perbelanjaan tetap yang tidak boleh dipotong; baki £600
+      untuk dirinya.
     status: DILULUSKAN — pengarang 12 Dis 2026
   keadaan_jiwa:
     ringkas: Penjaga pelajar tajaan MARA, tetapi dirinya juga bujang dan jauh dari kampung. Ilmu tinggi, kesepian
@@ -91,7 +99,13 @@ watak:
     kerja: Jurutera di Kuala Lumpur
     kahwin: 1993, sebelum dia dihantar ke London
     nota: Latar sahaja; tiada kad watak; tiada adegan bersamanya.
-  anak: Ada; tidak dilibatkan dalam adegan seks.
+  anak:
+    bilangan: 1
+    nama: Anis (lahir 1994)
+    tinggal: Bersama bapa (Hafiz) di Kuala Lumpur, dijaga ibu mentua
+    kesan: Roslina hanya bertemu 2-3 kali setahun. Rasa bersalah ibu yang jauh menjadi lapisan tambahan pada kekosongan
+      suami.
+    nota: Tidak dilibatkan dalam adegan seks.
   peraturan_seks: Pancut luar lebih selamat. Kegentaran tertinggi apabila suami berdekatan secara maya.
   vokal_intim:
     lelaki: rendah; mengikut rentak yang dia tetapkan, bukan mengejut
@@ -101,5 +115,11 @@ watak:
     signature: Panggilan on-call — suara rasmi runtuh jadi Kelantan; selepas itu perbezaan jelas antara suara telefon
       dan suara dalam bilik
     status: DILULUSKAN — pengarang 12 Dis 2026
+  fisiologi:
+    kitar_haid: Kembali teratur selepas bersalin; 28 hari. Kala terakhir 1996-04-17, panjang 5 hari, fasa pada anchor
+      subur.
+    kesuburan: Subur; berpantang melalui jarak, bukan perancang.
+    perbandingan_anak_dara: Badan sudah melalui kelahiran — kurang padat, tetapi dia lebih tahu apa yang dia mahu.
+      Perbezaan itu sendiri jadi sumber malu.
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): kelahiran 1961-09-17, dinamik 34→38, seks_dibuka 34, peranan,
   lokasi_seks'

@@ -165,15 +165,17 @@ watak:
     status: MUKTAMAD — pengarang
   ekonomi_rumah:
     pendapatan_rm: 1300
-    sumber: Gaji pengurus felda bapa + jualan bahulu dan kerepek ibu
+    sumber: Pendapatan KELUARGA (gaji pengurus bapa + jualan bahulu ibu), bukan pendapatan mutlak Farah
     perbelanjaan_rm: 950
     baki_rm: 350
     hutang: ansuran kereta dan motorsikal
     kawasan: FELDA_SEBELAH
     asas_harga: beras 10kg RM12; ayam RM6/kg; petrol RM1.10/l
-    nota: 'Pendapatan rumah paling tinggi antara rumah felda — bapa pengurus, bukan peneroka. Cabar pengarang: ini
-      menjadikan Farah tidak setaraf dari segi kelas dengan yang lain.'
+    nota: Keluarga sederhana dan mampu, tetapi Farah tidak memegang wang. Setiap belanja perlu diminta — itu mengawal
+      pergerakannya dan mengecilkan rasa bebasnya.
     status: DILULUSKAN — pengarang 12 Dis 2026
+    wang_sendiri: Tiada pendapatan sendiri. Wang saku RM50-70 seminggu, minta daripada ibu bapa; kadangkala ditolak
+      kalau dipandang boros.
   luka_batin_status: cadangan — luka sebenar
   ibu:
     kerja: Menjual bahulu dan kerepek
@@ -181,6 +183,8 @@ watak:
   bapa:
     kerja: Pengurus Felda kawasan
     status: pendapatan tetap tinggi
+  kelas_status: 'Keluarga sederhana-mampu di Felda Sebelah: bapa pengurus, bukan peneroka. Bukan kaya; wang ada
+    tetapi bergantung pada izin.'
 signature_seks: 02_KANON/KANON_SIGNATURE_SEKS_WATAK.md (081) — bogel penuh+subang emas; baju kahwin ibu+ayah dipakai
   berdua; uniform Pandu Puteri lengkap (kawad/tabik hormat); VHS+polaroid (beri gambar tetek = bekal); tiada duit
 nota_migrasi: 'DISEMBER-PENOMBORAN-002 (2026-12-10): nombor sahaja'
